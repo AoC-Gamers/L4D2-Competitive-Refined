@@ -1,0 +1,12 @@
+{
+  "name": "Tank Punch Ceiling Stuck Fix",
+  "version": "2.0",
+  "tags": [
+    "fix",
+    "tank"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

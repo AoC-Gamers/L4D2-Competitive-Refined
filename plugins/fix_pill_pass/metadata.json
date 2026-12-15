@@ -1,0 +1,12 @@
+{
+  "name": "[L4D/2] Fix Pill Passing",
+  "version": "1.1",
+  "tags": [
+    "fix",
+    "items"
+  ],
+  "dependencies": [
+    "sourcescramble"
+  ],
+  "install": "optional"
+}

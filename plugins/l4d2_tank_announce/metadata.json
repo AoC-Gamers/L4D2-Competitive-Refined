@@ -1,0 +1,13 @@
+{
+  "name": "L4D2 Tank Announcer",
+  "version": "1.4.1",
+  "tags": [
+    "statistics",
+    "tank"
+  ],
+  "dependencies": [
+    "colors",
+    "l4d_tank_control_eq"
+  ],
+  "install": "optional"
+}

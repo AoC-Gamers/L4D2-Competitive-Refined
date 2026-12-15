@@ -1,0 +1,13 @@
+{
+  "name": "[L4D2] Block Bot Pills",
+  "version": "1.0.1",
+  "tags": [
+    "items"
+  ],
+  "dependencies": [
+    "actions",
+    "colors",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

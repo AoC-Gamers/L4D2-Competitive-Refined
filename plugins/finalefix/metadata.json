@@ -1,0 +1,9 @@
+{
+  "name": "L4D2 Finale Incap Distance Fixifier",
+  "version": "1.0.2",
+  "tags": [
+    "fix",
+    "map"
+  ],
+  "install": "optional"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "No Mercy 3 Ladder Fix",
+  "version": "1.3",
+  "tags": [
+    "collision",
+    "damage"
+  ],
+  "install": "optional"
+}

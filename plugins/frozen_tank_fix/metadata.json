@@ -1,0 +1,9 @@
+{
+  "name": "Fix frozen tanks",
+  "version": "2.2",
+  "tags": [
+    "fix",
+    "tank"
+  ],
+  "install": "fixes"
+}

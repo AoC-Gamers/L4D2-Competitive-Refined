@@ -1,0 +1,13 @@
+{
+  "name": "LerpMonitor++",
+  "version": "2.4.2",
+  "tags": [
+    "api",
+    "network",
+    "server"
+  ],
+  "dependencies": [
+    "colors"
+  ],
+  "install": "optional"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Simple Witch Kill Bonus",
+  "version": "0.9.3",
+  "tags": [
+    "scoring",
+    "witch"
+  ],
+  "dependencies": [
+    "l4d2_penalty_bonus"
+  ],
+  "install": "optional"
+}

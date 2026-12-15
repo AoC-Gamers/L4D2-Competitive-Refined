@@ -1,0 +1,12 @@
+{
+  "name": "L4D2 Drop Secondary",
+  "version": "1.1",
+  "tags": [
+    "items"
+  ],
+  "dependencies": [
+    "colors",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

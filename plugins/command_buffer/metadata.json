@@ -1,0 +1,9 @@
+{
+  "name": "[ANY] Command and ConVar - Buffer Overflow Fixer",
+  "version": "2.9.1",
+  "tags": [
+    "fix",
+    "server"
+  ],
+  "install": "fixes"
+}

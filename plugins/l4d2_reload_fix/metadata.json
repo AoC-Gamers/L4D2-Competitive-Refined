@@ -1,0 +1,9 @@
+{
+  "name": "[L4D2] No Reload Animation Fix",
+  "version": "1.8",
+  "tags": [
+    "fix",
+    "weapons"
+  ],
+  "install": "optional"
+}

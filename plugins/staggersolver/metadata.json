@@ -1,0 +1,11 @@
+{
+  "name": "Super Stagger Solver",
+  "version": "2.4",
+  "tags": [
+    "collision"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

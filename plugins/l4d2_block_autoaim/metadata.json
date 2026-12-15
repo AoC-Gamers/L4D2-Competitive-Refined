@@ -1,0 +1,8 @@
+{
+  "name": "[L4D2] Block Autoaim",
+  "version": "1.0",
+  "tags": [
+    "weapons"
+  ],
+  "install": "optional"
+}

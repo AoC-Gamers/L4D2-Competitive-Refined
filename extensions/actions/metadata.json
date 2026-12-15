@@ -1,0 +1,15 @@
+{
+  "name": "Actions",
+  "version": "3.7.6",
+  "tags": [
+    "nextbot",
+    "api"
+  ],
+  "dependencies": [
+    "sm_detours"
+  ],
+  "autoload": true,
+  "overrides": [
+    "build"
+  ]
+}

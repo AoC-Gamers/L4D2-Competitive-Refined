@@ -1,0 +1,11 @@
+{
+  "name": "Ghost Hurt Management",
+  "version": "1.1",
+  "tags": [
+    "infected"
+  ],
+  "dependencies": [
+    "readyup"
+  ],
+  "install": "optional"
+}

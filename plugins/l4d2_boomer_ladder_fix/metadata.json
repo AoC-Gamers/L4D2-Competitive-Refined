@@ -1,0 +1,13 @@
+{
+  "name": "[L4D2] Boomer Ladder Fix",
+  "version": "git-fea1a63a",
+  "tags": [
+    "fix",
+    "infected",
+    "collision"
+  ],
+  "dependencies": [
+    "sourcescramble"
+  ],
+  "install": "fixes"
+}

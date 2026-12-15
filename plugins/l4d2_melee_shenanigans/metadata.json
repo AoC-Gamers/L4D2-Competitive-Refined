@@ -1,0 +1,11 @@
+{
+  "name": "Shove Shenanigans - REVAMPED",
+  "version": "1.3",
+  "tags": [
+    "weapons"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

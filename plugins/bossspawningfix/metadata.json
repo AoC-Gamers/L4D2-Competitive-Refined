@@ -1,0 +1,13 @@
+{
+  "name": "Versus Boss Spawn Persuasion",
+  "version": "1.3",
+  "tags": [
+    "fix",
+    "infected",
+    "map"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

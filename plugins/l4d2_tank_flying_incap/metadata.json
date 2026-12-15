@@ -1,0 +1,13 @@
+{
+  "name": "[L4D2] Flying Incap - Tank Punch",
+  "version": "2.0",
+  "tags": [
+    "fix",
+    "tank",
+    "damage"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "fixes"
+}

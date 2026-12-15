@@ -1,0 +1,8 @@
+{
+  "name": "Teamflip",
+  "version": "1.0.1.0.1.0",
+  "tags": [
+    "match"
+  ],
+  "install": "optional"
+}

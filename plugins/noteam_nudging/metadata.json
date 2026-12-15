@@ -1,0 +1,8 @@
+{
+  "name": "[L4D/L4D2]noteam_nudging",
+  "version": "1.0",
+  "tags": [
+    "match"
+  ],
+  "install": "optional"
+}

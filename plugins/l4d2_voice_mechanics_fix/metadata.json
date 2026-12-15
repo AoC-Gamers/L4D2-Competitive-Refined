@@ -1,0 +1,9 @@
+{
+  "name": "[L4D2] Voice Chat Mechanics Fix",
+  "version": "1.0",
+  "tags": [
+    "fix",
+    "audio"
+  ],
+  "install": "fixes"
+}

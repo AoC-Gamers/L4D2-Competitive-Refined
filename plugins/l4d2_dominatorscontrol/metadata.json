@@ -1,0 +1,8 @@
+{
+  "name": "Dominators Control",
+  "version": "1.2",
+  "tags": [
+    "infected"
+  ],
+  "install": "optional"
+}

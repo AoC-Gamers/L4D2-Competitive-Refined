@@ -1,0 +1,13 @@
+{
+  "name": "[L4D & 2] Scripted Tank Stage Fix",
+  "version": "2.1",
+  "tags": [
+    "fix",
+    "tank",
+    "server"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "fixes"
+}

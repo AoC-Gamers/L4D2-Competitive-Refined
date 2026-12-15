@@ -1,0 +1,11 @@
+{
+  "name": "L4D2 No Backjump",
+  "version": "1.4",
+  "tags": [
+    "gameplay"
+  ],
+  "dependencies": [
+    "playermanagement"
+  ],
+  "install": "optional"
+}

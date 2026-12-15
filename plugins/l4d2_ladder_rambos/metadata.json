@@ -1,0 +1,11 @@
+{
+  "name": "Ladder Rambos Dhooks [Merged]",
+  "version": "4.2.1",
+  "tags": [
+    "collision"
+  ],
+  "dependencies": [
+    "sourcescramble"
+  ],
+  "install": "optional"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "L4D2 M2 Control",
+  "version": "1.17",
+  "tags": [
+    "gameplay"
+  ],
+  "dependencies": [
+    "l4d2util",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Witch Damage Announce",
+  "version": "1.4",
+  "tags": [
+    "statistics",
+    "witch",
+    "damage"
+  ],
+  "dependencies": [
+    "colors"
+  ],
+  "install": "optional"
+}

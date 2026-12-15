@@ -1,0 +1,9 @@
+{
+  "name": "Temp Health Fixer",
+  "version": "2.1",
+  "tags": [
+    "fix",
+    "damage"
+  ],
+  "install": "optional"
+}

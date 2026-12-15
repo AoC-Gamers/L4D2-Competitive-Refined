@@ -1,0 +1,11 @@
+{
+  "name": "Block Trolls",
+  "version": "2.0.1.2",
+  "tags": [
+    "server"
+  ],
+  "dependencies": [
+    "colors"
+  ],
+  "install": "optional"
+}

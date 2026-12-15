@@ -1,0 +1,53 @@
+# Manual server configurations
+
+[Documentation](../README.md#documentation) · [Installation](../docs/installation.md) · [Match Vote menu](../plugins/match_vote/configs/matchmodes.txt)
+
+Edit the UTF-8 configuration files directly. Packaging preserves their paths under `competitive/cfg/`. Keep credentials, `server.cfg` and `autoexec.cfg` on the server. See the [optional server templates](../templates/cfg/) for a starting point. Back up local edits before merging an update.
+
+## Competitive profiles
+
+Use `!match` to open the menu or run `sm_forcematch <id>` at the server console. The 25 menu entries follow the SirPlease catalog. Links open each profile directory. The last column identifies the [Stripper filter set](../metamod/stripper/README.md) under `cfg/stripper/`.
+
+| Configuration | Main profile | Smaller teams | Stripper |
+| --- | --- | --- | --- |
+| ZoneMod 2.9.2b | [zonemod](cfgogl/zonemod/) | [zm3v3](cfgogl/zm3v3/), [zm2v2](cfgogl/zm2v2/), [zm1v1](cfgogl/zm1v1/) | `zonemod` |
+| ZoneMod Retro 2.9.2b | [zoneretro](cfgogl/zoneretro/) | — | `zonemod` |
+| NeoMod Tourney 0.4a | [neomod](cfgogl/neomod/) | — | `neomod` |
+| NextMod 1.0.5 | [nextmod](cfgogl/nextmod/) | [nextmod3v3](cfgogl/nextmod3v3/), [nextmod2v2](cfgogl/nextmod2v2/), [nextmod1v1](cfgogl/nextmod1v1/) | `nextmod` |
+| Promod Elite 1.1 | [pmelite](cfgogl/pmelite/) | — | `pmelite` |
+| Deadman 5.0.3 | [deadman](cfgogl/deadman/) | — | `deadman` |
+| Acemod RV 1.3 | [acemodrv](cfgogl/acemodrv/) | [amrv3v3](cfgogl/amrv3v3/), [amrv2v2](cfgogl/amrv2v2/), [amrv1v1](cfgogl/amrv1v1/) | `acemodrv` |
+| Equilibrium 3.0c | [eq](cfgogl/eq/) | [eq3v3](cfgogl/eq3v3/), [eq2v2](cfgogl/eq2v2/), [eq1v1](cfgogl/eq1v1/) | `eq` |
+| Apex 1.1.2 | [apex](cfgogl/apex/) | — | `apex` |
+| ZoneHunters 2.9.2b | [zonehunters](cfgogl/zonehunters/) | [zh3v3](cfgogl/zh3v3/), [zh2v2](cfgogl/zh2v2/), [zh1v1](cfgogl/zh1v1/) | `zonemod` |
+
+## Match cycle
+
+1. [Plugin Manager](../plugins/plugin_manager/README.md) protects itself and the entries in [protectedplugins.cfg](protectedplugins.cfg). [Confogl](../plugins/confoglcompmod/README.md) unloads unprotected plugins during transitions.
+2. Confogl runs [generalfixes.cfg](generalfixes.cfg), `confogl_plugins.cfg` and [sharedplugins.cfg](sharedplugins.cfg) in order. Each file resolves inside the profile first, then under `cfg/`. Literal `exec` paths start at `cfg/`. The global fixes list loads 78 plugins. The shared list is a place for local additions.
+3. The profile's `confogl.cfg` applies its settings and shared rules. [cvar_tracking.cfg](cvar_tracking.cfg) starts the 59 client checks. The [Left 4 DHooks CFG](../plugins/left4dhooks/cfg/left4dhooks.cfg) disables client addons.
+4. Use `!chmatch` to vote for a change, `!rmatch` to vote for a reset or `sm_resetmatch` at the console. `confogl_off.cfg` clears the match settings and ends with `pm_unload_plugins refresh`.
+
+The [refined](cfgogl/refined/) test profile uses a small local `generalfixes.cfg` and no tournament balance settings. Run `sm_forcematch refined` by console. This profile stays outside the voting menu. Match autoload remains disabled.
+
+## Shared files and updates
+
+- Each competitive profile has a `mapinfo.txt`. Keep `mapcvars.txt` in the directory selected by `l4d_mapcvars_configdir`. Smaller ZoneHunters teams reuse the corresponding `zm` files. Promod Elite uses its own [holdout settings](cfgogl/pmelite/holdoutmapinfo.txt).
+- Preserve the original plugin order. Promod Elite loads Penalty Bonus before Holdout Bonus. NeoMod unloads Lag Compensation Manager before loading Rock Lag Compensation. Keep one scoring plugin per competitive profile.
+- Keep [confogl_rates.cfg](confogl_rates.cfg) as a comment-only compatibility file. The four NextMod profiles skip it. The other 21 menu profiles execute it. Set the server's rates in the [per-map configuration](../docs/server-configuration.md#per-map-settings).
+- Reserve [confogl_personalize.cfg](confogl_personalize.cfg) for the operator's [match-only settings](../docs/server-configuration.md#match-only-settings). All 25 menu profiles execute it before `confogl_setcvars`. Back up local edits before updating. Refined ships both files without active commands.
+- When adding a selectable profile, keep its `confogl.cfg`, `confogl_plugins.cfg`, `confogl_off.cfg` and maps together. Update the manual menu, this table and the profile inventory test. Follow `exec` references before changing shared files that affect several variants.
+
+Run `make validate-cfg` to check the menu, paths, shared files, plugin lists, scoring, client checks and reset commands. Packaging checks both actual installation trees. On an isolated Versus server, inspect `pm_protect_list`, `sm plugins list`, `stripper_cfg_path` and the logs before and after a profile change and reset. Check ReadyUp, scoring and both halves with players. Static validation cannot confirm game behavior.
+
+## Credits and source code
+
+[SirPlease and contributors, Competitive Rework at 85139a24](https://github.com/SirPlease/L4D2-Competitive-Rework/tree/85139a242fafc913add3862c7066880b0ed9b991/cfg) supplied the competitive profiles and shared lists. The headers credit Sir (ZoneMod, Retro, ZoneHunters and Apex), robex (NeoMod), Spoon (NextMod), Visor and Derpduck (Acemod Revamped), Jacob, Epilimic, Stabby, CircleSquared and NF (ProMod and Deadman), and the Equilibrium contributors including Visor, Jahze, ProdigySim, Vintik, CanadaRox, Blade, Tabun, Stabby and Sir. Further credits including Forgetest and A1m remain in the original files.
+
+Refined removed stray backslashes before the first comment in `eq/shared_plugins.cfg`, added the two comment-only Confogl files and kept a separate test profile. The competitive rules and menu entries are unchanged.
+
+Lechuga provided the four rate presets in [AoC-L4D2-Competitive, revision d2531797](https://github.com/AoC-Gamers/AoC-L4D2-Competitive/tree/d25317977c912900ee65eaa0e3caa013d38c5b7c/left4dead2/cfg/server_rate). Refined retains the rate, interpolation and network pacing values from [Lechuga’s original configuration](https://github.com/lechuga16/aoc_gamers_server), version 2.0. Refined adapted the comments and formatting, moved `fps_max` to `autoexec.cfg` and adjusted [NextBot timing](../docs/tickrate.md) in each rate preset. Refined changed the [door speed multipliers](../docs/door-speed.md) from `1.3` to `1.67` for T100 and from `1.6` to `2.0` for T120. T30 and T60 retain the AoC value of `1.0`. The optional startup and per-map examples follow the AoC layout and reference [SirPlease's server settings](https://github.com/SirPlease/L4D2-Competitive-Rework/blob/85139a242fafc913add3862c7066880b0ed9b991/cfg/server.cfg).
+
+## Licenses and notices
+
+The [repository GPLv3 text](LICENSE) accompanies the original repository files. Profile headers that specify [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode) retain their attribution and license notices. The corrected Equilibrium file and the four Lechuga presets under `templates/cfg/server_rate/` retain those terms.

@@ -1,0 +1,12 @@
+{
+  "name": "Stagger Blocker",
+  "version": "1.4.3",
+  "tags": [
+    "fix"
+  ],
+  "dependencies": [
+    "l4d2util",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

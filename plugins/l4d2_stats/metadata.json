@@ -1,0 +1,12 @@
+{
+  "name": "L4D2 Realtime Stats",
+  "version": "1.2.4",
+  "tags": [
+    "statistics"
+  ],
+  "dependencies": [
+    "colors",
+    "l4d2util"
+  ],
+  "install": "optional"
+}

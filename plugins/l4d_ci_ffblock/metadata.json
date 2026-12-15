@@ -1,0 +1,8 @@
+{
+  "name": "SI - CI FF Block",
+  "version": "1.1",
+  "tags": [
+    "damage"
+  ],
+  "install": "optional"
+}

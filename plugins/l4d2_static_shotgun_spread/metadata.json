@@ -1,0 +1,11 @@
+{
+  "name": "L4D2 Static Shotgun Spread",
+  "version": "1.6.6",
+  "tags": [
+    "weapons"
+  ],
+  "dependencies": [
+    "sourcescramble"
+  ],
+  "install": "optional"
+}

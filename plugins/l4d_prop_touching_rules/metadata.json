@@ -1,0 +1,12 @@
+{
+  "name": "[L4D & 2] Prop Touching Rules",
+  "version": "1.0",
+  "tags": [
+    "fix",
+    "collision"
+  ],
+  "dependencies": [
+    "sourcescramble"
+  ],
+  "install": "fixes"
+}

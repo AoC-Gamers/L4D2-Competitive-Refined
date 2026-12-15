@@ -1,0 +1,9 @@
+{
+  "name": "sv_consistency fixes",
+  "version": "1.4.3",
+  "tags": [
+    "fix",
+    "server"
+  ],
+  "install": "fixes"
+}

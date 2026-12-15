@@ -1,0 +1,12 @@
+{
+  "name": "Player Management Plugin",
+  "version": "7.1.4",
+  "tags": [
+    "match"
+  ],
+  "dependencies": [
+    "colors",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

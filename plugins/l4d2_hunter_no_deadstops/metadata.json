@@ -1,0 +1,11 @@
+{
+  "name": "[L4D2] No Hunter Deadstops",
+  "version": "1.0.3",
+  "tags": [
+    "infected"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "L4D2 Hittable Control",
+  "version": "0.9.3",
+  "tags": [
+    "api",
+    "tank"
+  ],
+  "install": "optional"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Confogl's Competitive Mod",
+  "version": "2.6.1",
+  "tags": [
+    "competitive",
+    "match"
+  ],
+  "dependencies": [
+    "plugin_manager",
+    "left4dhooks",
+    "colors"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "L4D2 Tank & Charger M2 Fix",
+  "version": "1.0",
+  "tags": [
+    "fix",
+    "tank",
+    "infected"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

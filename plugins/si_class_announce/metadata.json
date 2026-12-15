@@ -1,0 +1,12 @@
+{
+  "name": "Special Infected Class Announce",
+  "version": "1.0.6",
+  "tags": [
+    "statistics"
+  ],
+  "dependencies": [
+    "colors",
+    "readyup"
+  ],
+  "install": "optional"
+}

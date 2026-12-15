@@ -1,0 +1,8 @@
+{
+  "name": "Blocks heatseeking chargers",
+  "version": "1.3.2",
+  "tags": [
+    "infected"
+  ],
+  "install": "optional"
+}

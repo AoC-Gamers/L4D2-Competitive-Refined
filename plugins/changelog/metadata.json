@@ -1,0 +1,11 @@
+{
+  "name": "L4D2 Change Log Command",
+  "version": "3.0.6",
+  "tags": [
+    "server"
+  ],
+  "dependencies": [
+    "colors"
+  ],
+  "install": "optional"
+}

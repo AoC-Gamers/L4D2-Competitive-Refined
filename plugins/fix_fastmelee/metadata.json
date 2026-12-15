@@ -1,0 +1,12 @@
+{
+  "name": "Fast melee fix",
+  "version": "2.3",
+  "tags": [
+    "fix",
+    "weapons"
+  ],
+  "dependencies": [
+    "l4d2util"
+  ],
+  "install": "fixes"
+}

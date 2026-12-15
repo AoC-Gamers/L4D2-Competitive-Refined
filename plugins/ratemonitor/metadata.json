@@ -1,0 +1,13 @@
+{
+  "name": "RateMonitor",
+  "version": "2.6.3",
+  "tags": [
+    "network",
+    "server"
+  ],
+  "dependencies": [
+    "colors",
+    "l4d2util"
+  ],
+  "install": "optional"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "PCRE2",
+  "version": "10.47",
+  "tags": ["native", "regex"]
+}

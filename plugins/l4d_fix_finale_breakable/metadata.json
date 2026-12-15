@@ -1,0 +1,12 @@
+{
+  "name": "[L4D & 2] Fix Finale Breakable",
+  "version": "1.1",
+  "tags": [
+    "fix",
+    "map"
+  ],
+  "dependencies": [
+    "sourcescramble"
+  ],
+  "install": "fixes"
+}

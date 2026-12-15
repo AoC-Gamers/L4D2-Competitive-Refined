@@ -1,0 +1,12 @@
+{
+  "name": "L4D2 Tank Claw Fix",
+  "version": "0.5",
+  "tags": [
+    "tank",
+    "weapons"
+  ],
+  "dependencies": [
+    "sourcescramble"
+  ],
+  "install": "optional"
+}

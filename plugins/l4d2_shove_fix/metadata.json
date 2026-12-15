@@ -1,0 +1,12 @@
+{
+  "name": "[L4D2] Shove Direction Fix",
+  "version": "git-73e7b0d3",
+  "tags": [
+    "fix",
+    "collision"
+  ],
+  "dependencies": [
+    "actions"
+  ],
+  "install": "fixes"
+}

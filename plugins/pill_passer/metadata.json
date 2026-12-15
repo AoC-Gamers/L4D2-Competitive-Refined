@@ -1,0 +1,12 @@
+{
+  "name": "Easier Pill Passer",
+  "version": "1.6.3",
+  "tags": [
+    "items"
+  ],
+  "dependencies": [
+    "l4d2_lagcomp_manager",
+    "l4d2util"
+  ],
+  "install": "optional"
+}

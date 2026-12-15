@@ -1,0 +1,8 @@
+{
+  "name": "Config Description",
+  "version": "0.2.1",
+  "tags": [
+    "server"
+  ],
+  "install": "optional"
+}

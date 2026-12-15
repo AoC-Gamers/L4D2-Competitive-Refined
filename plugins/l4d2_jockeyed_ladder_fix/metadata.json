@@ -1,0 +1,13 @@
+{
+  "name": "L4D2 Jockeyed Survivor Ladder Fix",
+  "version": "1.3",
+  "tags": [
+    "fix",
+    "infected",
+    "collision"
+  ],
+  "dependencies": [
+    "collisionhook"
+  ],
+  "install": "fixes"
+}

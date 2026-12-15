@@ -1,0 +1,15 @@
+{
+  "name": "Weapon Loadout",
+  "version": "2.3.2",
+  "tags": [
+    "voting",
+    "weapons"
+  ],
+  "dependencies": [
+    "builtinvotes",
+    "colors",
+    "l4d2util",
+    "readyup"
+  ],
+  "install": "optional"
+}

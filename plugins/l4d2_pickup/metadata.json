@@ -1,0 +1,12 @@
+{
+  "name": "L4D2 Pick-up Changes",
+  "version": "1.2.3",
+  "tags": [
+    "items"
+  ],
+  "dependencies": [
+    "colors",
+    "l4d2util"
+  ],
+  "install": "optional"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Unsilent Jockey",
+  "version": "0.8",
+  "tags": [
+    "infected"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

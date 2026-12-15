@@ -1,0 +1,17 @@
+{
+  "name": "[L4D2] Boss Percents/Vote Boss Hybrid",
+  "version": "3.2.8",
+  "tags": [
+    "api",
+    "infected"
+  ],
+  "dependencies": [
+    "colors",
+    "confoglcompmod",
+    "l4d2util",
+    "left4dhooks",
+    "readyup",
+    "witch_and_tankifier"
+  ],
+  "install": "optional"
+}

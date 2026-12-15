@@ -1,0 +1,11 @@
+{
+  "name": "L4D2 Jockey Skeet",
+  "version": "1.4",
+  "tags": [
+    "infected"
+  ],
+  "dependencies": [
+    "colors"
+  ],
+  "install": "optional"
+}

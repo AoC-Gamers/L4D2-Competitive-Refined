@@ -1,0 +1,12 @@
+{
+  "name": "Charger Impact Fix",
+  "version": "1.4",
+  "tags": [
+    "fix",
+    "collision"
+  ],
+  "dependencies": [
+    "sm_detours"
+  ],
+  "autoload": true
+}

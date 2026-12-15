@@ -1,0 +1,9 @@
+{
+  "name": "No Spitter During Tank",
+  "version": "2.0",
+  "tags": [
+    "tank",
+    "infected"
+  ],
+  "install": "optional"
+}

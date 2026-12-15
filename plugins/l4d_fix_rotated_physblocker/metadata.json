@@ -1,0 +1,9 @@
+{
+  "name": "[L4D & 2] Entity VPhysics Solver",
+  "version": "1.0",
+  "tags": [
+    "fix",
+    "collision"
+  ],
+  "install": "fixes"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "[L4D & 2] Fix Prop LOS",
+  "version": "1.0",
+  "tags": [
+    "fix",
+    "collision"
+  ],
+  "install": "fixes"
+}

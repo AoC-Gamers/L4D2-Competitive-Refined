@@ -1,0 +1,14 @@
+{
+  "name": "Holdout Bonus",
+  "version": "0.1.2",
+  "tags": [
+    "api",
+    "scoring"
+  ],
+  "dependencies": [
+    "l4d2_penalty_bonus",
+    "left4dhooks",
+    "readyup"
+  ],
+  "install": "optional"
+}

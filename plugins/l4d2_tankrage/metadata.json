@@ -1,0 +1,13 @@
+{
+  "name": "L4D2 Tank Rage",
+  "version": "1.0.3",
+  "tags": [
+    "tank"
+  ],
+  "dependencies": [
+    "colors",
+    "l4d_boss_percent",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

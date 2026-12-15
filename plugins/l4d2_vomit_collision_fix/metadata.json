@@ -1,0 +1,9 @@
+{
+  "name": "[L4D2] Vomit Collision Fix",
+  "version": "1.1",
+  "tags": [
+    "fix",
+    "collision"
+  ],
+  "install": "fixes"
+}

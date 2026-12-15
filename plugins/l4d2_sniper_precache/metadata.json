@@ -1,0 +1,11 @@
+{
+  "name": "L4D2 Sniper Precache",
+  "version": "2.2.1",
+  "tags": [
+    "weapons"
+  ],
+  "dependencies": [
+    "l4d2util"
+  ],
+  "install": "optional"
+}

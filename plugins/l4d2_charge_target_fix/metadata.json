@@ -1,0 +1,11 @@
+{
+  "name": "[L4D2] Charger Target Fix",
+  "version": "1.11",
+  "tags": [
+    "fix"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "fixes"
+}

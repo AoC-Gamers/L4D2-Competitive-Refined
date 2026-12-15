@@ -1,0 +1,11 @@
+{
+  "name": "L4D HOTs",
+  "version": "2.4",
+  "tags": [
+    "gameplay"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

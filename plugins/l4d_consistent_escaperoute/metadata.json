@@ -1,0 +1,12 @@
+{
+  "name": "[L4D & 2] Consistent Escape Route",
+  "version": "2.1",
+  "tags": [
+    "fix"
+  ],
+  "dependencies": [
+    "left4dhooks",
+    "sourcescramble"
+  ],
+  "install": "fixes"
+}

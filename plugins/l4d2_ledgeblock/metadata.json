@@ -1,0 +1,11 @@
+{
+  "name": "L4D2 Ledge Blocker",
+  "version": "1.0",
+  "tags": [
+    "collision"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

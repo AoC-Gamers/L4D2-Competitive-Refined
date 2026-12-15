@@ -1,0 +1,13 @@
+{
+  "name": "[L4D2] Proper Sack Order",
+  "version": "4.4.3",
+  "tags": [
+    "fix",
+    "map"
+  ],
+  "dependencies": [
+    "l4d2util",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

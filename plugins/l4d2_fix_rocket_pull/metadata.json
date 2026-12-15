@@ -1,0 +1,9 @@
+{
+  "name": "[L4D2] Fix Rocket Pull",
+  "version": "0.2",
+  "tags": [
+    "fix",
+    "tank"
+  ],
+  "install": "fixes"
+}

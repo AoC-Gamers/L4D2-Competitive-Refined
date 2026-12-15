@@ -1,0 +1,12 @@
+{
+  "name": "L4D2Lib",
+  "version": "3.2.2",
+  "tags": [
+    "api"
+  ],
+  "dependencies": [
+    "confoglcompmod",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

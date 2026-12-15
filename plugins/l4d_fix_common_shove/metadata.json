@@ -1,0 +1,14 @@
+{
+  "name": "[L4D & 2] Fix Common Shove",
+  "version": "1.4.1",
+  "tags": [
+    "fix",
+    "infected",
+    "collision"
+  ],
+  "dependencies": [
+    "actions",
+    "left4dhooks"
+  ],
+  "install": "fixes"
+}

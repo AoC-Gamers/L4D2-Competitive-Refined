@@ -1,0 +1,23 @@
+{
+  "name": "Hyper-V HUD Manager",
+  "version": "3.9.2",
+  "tags": [
+    "spectator"
+  ],
+  "dependencies": [
+    "builtinvotes",
+    "colors",
+    "l4d2_health_temp_bonus",
+    "l4d2_hybrid_scoremod",
+    "l4d2_scoremod",
+    "l4d2util",
+    "l4d_boss_percent",
+    "l4d_tank_control_eq",
+    "left4dhooks",
+    "lerpmonitor",
+    "pause",
+    "readyup",
+    "witch_and_tankifier"
+  ],
+  "install": "optional"
+}

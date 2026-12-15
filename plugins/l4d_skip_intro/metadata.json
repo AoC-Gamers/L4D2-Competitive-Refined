@@ -1,0 +1,9 @@
+{
+  "name": "[L4D & L4D2] First Map - Skip Intro Cutscenes",
+  "version": "1.13",
+  "tags": [
+    "fix",
+    "map"
+  ],
+  "install": "fixes"
+}

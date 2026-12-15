@@ -1,0 +1,12 @@
+{
+  "name": "Tank Attack Control",
+  "version": "0.8",
+  "tags": [
+    "tank"
+  ],
+  "dependencies": [
+    "colors",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

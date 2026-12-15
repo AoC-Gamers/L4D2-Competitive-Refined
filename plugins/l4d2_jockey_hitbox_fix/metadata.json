@@ -1,0 +1,13 @@
+{
+  "name": "[L4D2] Fix Jockey Hitbox",
+  "version": "2.1",
+  "tags": [
+    "fix",
+    "infected",
+    "collision"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "fixes"
+}

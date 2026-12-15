@@ -1,0 +1,147 @@
+name: Build development artifacts
+
+on:
+  push:
+    branches: [develop, main]
+  pull_request:
+    branches: [develop, main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  configure:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      matrix: ${{ steps.config.outputs.matrix }}
+      pins: ${{ steps.config.outputs.pins }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Check manual CFGs and validator tests
+        run: make validate-cfg
+      - name: Test installation paths and archive validation
+        run: python3 -m unittest discover -s tests -p "test_package.py"
+      - name: Test component overrides
+        run: python3 -m unittest discover -s tests -p "test_overrides.py"
+      - id: config
+        name: Check runners, versions and checksums
+        env:
+          L4D2_EXT_WINDOWS_RUNNER: ${{ vars.L4D2_EXT_WINDOWS_RUNNER }}
+          SOURCEMOD_VERSION: ${{ vars.SOURCEMOD_VERSION }}
+          MMS_VERSION: ${{ vars.MMS_VERSION }}
+          MMS_SHA256_LINUX: ${{ vars.MMS_SHA256_LINUX }}
+          MMS_SHA256_WINDOWS: ${{ vars.MMS_SHA256_WINDOWS }}
+          SM_VERSION: ${{ vars.SM_VERSION }}
+          SM_SHA256_LINUX: ${{ vars.SM_SHA256_LINUX }}
+          SM_SHA256_WINDOWS: ${{ vars.SM_SHA256_WINDOWS }}
+          HL2SDK_COMMIT: ${{ vars.HL2SDK_COMMIT }}
+          METAMOD_SOURCE_COMMIT: ${{ vars.METAMOD_SOURCE_COMMIT }}
+          SOURCEMOD_COMMIT: ${{ vars.SOURCEMOD_COMMIT }}
+          AMTL_COMMIT: ${{ vars.AMTL_COMMIT }}
+          SOURCEPAWN_COMMIT: ${{ vars.SOURCEPAWN_COMMIT }}
+        run: python3 -m scripts.ci.configure
+
+  artifacts:
+    needs: configure
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.configure.outputs.matrix) }}
+    name: Build and package (${{ matrix.platform }})
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 30
+    env: ${{ fromJSON(needs.configure.outputs.pins) }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Install Linux multilib support
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y make gcc-multilib g++-multilib binutils
+      - name: Install GNU Make if needed
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          if (-not (Get-Command make -ErrorAction SilentlyContinue)) {
+            choco install make --no-progress -y
+          }
+      - uses: ilammy/msvc-dev-cmd@0b201ec74fa43914dc39ae48a89fd1d8cb592756 # v1
+        if: runner.os == 'Windows'
+        with:
+          arch: x86
+      - name: Select Make parallelism
+        id: parallel
+        shell: python
+        run: |
+          import os
+          cpus = len(os.sched_getaffinity(0)) if hasattr(os, "sched_getaffinity") else os.cpu_count()
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+              print(f"jobs={min(4, cpus or 1)}", file=out)
+
+      # Cache the verified release archive only. Make extracts the compiler and includes.
+      - name: Cache SourceMod release archive
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
+        with:
+          path: deps/sourcemod-${{ env.SM_VERSION }}-${{ matrix.platform }}/${{ matrix.archive }}
+          key: compiler-v1-${{ matrix.runner }}-${{ matrix.platform }}-${{ env.SM_VERSION }}-${{ matrix.sha256 }}
+      - name: Cache Metamod runtime archive
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
+        with:
+          path: deps/metamod-${{ env.MMS_VERSION }}-${{ matrix.platform }}/${{ matrix.archive }}
+          key: metamod-runtime-v1-${{ matrix.runner }}-${{ matrix.platform }}-${{ env.MMS_VERSION }}-${{ matrix.mms_sha256 }}
+      - name: Cache HL2SDK
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
+        with:
+          path: deps/native/hl2sdk
+          key: native-v1-${{ matrix.runner }}-${{ matrix.platform }}-hl2sdk-${{ env.HL2SDK_COMMIT }}
+      - name: Cache Metamod:Source
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
+        with:
+          path: deps/native/metamod-source
+          key: native-v1-${{ matrix.runner }}-${{ matrix.platform }}-metamod-source-${{ env.METAMOD_SOURCE_COMMIT }}
+      - name: Cache SourceMod SDK
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
+        with:
+          path: deps/native/sourcemod
+          key: native-v1-${{ matrix.runner }}-${{ matrix.platform }}-sourcemod-${{ env.SOURCEMOD_COMMIT }}
+      - name: Cache AMTL
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
+        with:
+          path: deps/native/amtl
+          key: native-v1-${{ matrix.runner }}-${{ matrix.platform }}-amtl-${{ env.AMTL_COMMIT }}
+      - name: Cache SourcePawn SDK
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
+        with:
+          path: deps/native/sourcepawn
+          key: native-v1-${{ matrix.runner }}-${{ matrix.platform }}-sourcepawn-${{ env.SOURCEPAWN_COMMIT }}
+
+      - name: Prepare and verify dependencies
+        run: make -j${{ steps.parallel.outputs.jobs }} deps
+      - name: Build all components
+        run: make -j${{ steps.parallel.outputs.jobs }} build
+      - name: Package existing build outputs
+        run: make -o build package
+      - name: Validate the ZIP
+        run: make validate-artifact
+      - name: Test the same Linux ZIP on Ubuntu 24.04 and 26.04
+        if: matrix.platform == 'linux'
+        run: make test-linux-compat
+      - name: Upload verified ZIP
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          path: dist/l4d2cr-${{ matrix.platform }}-dev.zip
+          archive: false
+          if-no-files-found: error
+          overwrite: true

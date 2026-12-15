@@ -1,0 +1,11 @@
+{
+  "name": "[L4D2] Fix First-Hit",
+  "version": "2.5.1",
+  "tags": [
+    "fix"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "fixes"
+}

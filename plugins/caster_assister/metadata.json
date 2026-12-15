@@ -1,0 +1,11 @@
+{
+  "name": "Caster Assister",
+  "version": "2.3.1",
+  "tags": [
+    "spectator"
+  ],
+  "dependencies": [
+    "caster_system"
+  ],
+  "install": "optional"
+}

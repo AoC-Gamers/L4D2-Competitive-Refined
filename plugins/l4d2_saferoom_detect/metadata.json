@@ -1,0 +1,12 @@
+{
+  "name": "Precise saferoom detection",
+  "version": "0.0.8",
+  "tags": [
+    "api",
+    "map"
+  ],
+  "dependencies": [
+    "confoglcompmod"
+  ],
+  "install": "optional"
+}

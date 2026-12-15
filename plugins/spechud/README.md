@@ -1,0 +1,25 @@
+# Hyper-V HUD Manager
+
+Provides different HUDs for spectators.
+
+Build with `make deps-smx` and `make build-smx` from the repository root. The server ZIP installs `addons/sourcemod/plugins/optional/spechud.smx` under `competitive/`.
+
+Player commands include `sm_spechud`, `sm_tankhud`.
+
+Server commands include `finale_tank_default`, `tank_map_flow_and_second_event`, `tank_map_only_first_event`.
+
+Required providers declared by the SMX include `builtinvotes.ext`, `left4dhooks.smx`, `sdkhooks.ext`, `sdktools.ext`.
+
+Optional providers declared by the SMX include `l4d2_health_temp_bonus.smx`, `l4d2_hybrid_scoremod.smx`, `l4d2_scoremod.smx`, `l4d_boss_percent.smx`, `l4d_tank_control_eq.smx`, `pause.smx`, `readyup.smx`, `witch_and_tankifier.smx`.
+
+The package includes [translations](translations/).
+
+The `l4d2_health_temp_bonus` interface is available for compilation only. Its optional plugin is absent. Check the selected hybrid scoring provider against its registered library name.
+
+## Credits and source code
+
+Visor, Forgetest. Imported from [SirPlease and contributors at revision 85139a24](https://github.com/SirPlease/L4D2-Competitive-Rework/blob/85139a242fafc913add3862c7066880b0ed9b991/addons/sourcemod/scripting/spechud.sp).
+
+## Licenses and notices
+
+The [GPLv3 text](LICENSE) comes from the SirPlease repository. The main source has no separate license header. Confirm redistribution terms with the authors before publishing.

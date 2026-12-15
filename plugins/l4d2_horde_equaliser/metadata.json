@@ -1,0 +1,14 @@
+{
+  "name": "L4D2 Horde Equaliser",
+  "version": "3.0.11",
+  "tags": [
+    "infected"
+  ],
+  "dependencies": [
+    "colors",
+    "l4d2_horde",
+    "l4d2lib",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

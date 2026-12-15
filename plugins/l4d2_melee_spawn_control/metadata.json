@@ -1,0 +1,9 @@
+{
+  "name": "l4d2 melee spawn control",
+  "version": "1.4",
+  "tags": [
+    "map",
+    "weapons"
+  ],
+  "install": "optional"
+}

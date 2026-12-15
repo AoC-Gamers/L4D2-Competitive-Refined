@@ -1,0 +1,9 @@
+{
+  "name": "Incapped Charger Damage",
+  "version": "2.1.0",
+  "tags": [
+    "infected",
+    "damage"
+  ],
+  "install": "optional"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "[L4D/2] Incap Fire Fix",
+  "version": "1.0.1",
+  "tags": [
+    "fix",
+    "damage"
+  ],
+  "install": "fixes"
+}

@@ -1,0 +1,840 @@
+{
+  "plugins/l4d2_fix_ladder_collision": {
+    "licenses": ["LICENSE"]
+  },
+  "extensions/collisionhook": {
+    "binary": "addons/sourcemod/extensions/collisionhook.ext",
+    "gamedata": ["collisionhook.txt"],
+    "licenses": ["licenses/SirPlease-GPLv3.txt", "licenses/sourcemod/LICENSE.txt", "licenses/sourcemod/GPLv2.txt", "licenses/sourcemod/GPLv3.txt"]
+  },
+  "metamod/l4dtoolz": {
+    "binary": "addons/l4dtoolz/l4dtoolz_mm",
+    "licenses": ["LICENSE", "licenses/sourcemod/LICENSE.txt", "licenses/sourcemod/GPLv2.txt", "licenses/sourcemod/GPLv3.txt"]
+  },
+  "vsp/tickrate_enabler": {
+    "binary": "addons/tickrate_enabler",
+    "licenses": ["LICENSE", "licenses/sourcemod/LICENSE.txt", "licenses/sourcemod/GPLv2.txt", "licenses/sourcemod/GPLv3.txt", "src/README.MD"]
+  },
+  "plugins/plugin_manager": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/left4dhooks": {
+    "gamedata": ["left4dhooks.l4d2.txt", "lux_library.txt"],
+    "data": ["left4dhooks.l4d2.cfg"],
+    "cfg": ["left4dhooks.cfg"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/command_buffer": {
+    "gamedata": ["command_buffer.games.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/confoglcompmod": {
+    "configs": ["confogl/mapinfo.txt", "confogl/entityremove.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "libraries/colors": {
+    "licenses": ["licenses/SirPlease-GPLv3.txt"]
+  },
+  "libraries/l4d2util": {
+    "licenses": ["licenses/SirPlease-GPLv3.txt"]
+  },
+  "libraries/l4d2_health_temp_bonus": {
+    "licenses": ["licenses/SirPlease-GPLv3.txt"]
+  },
+  "libraries/sm_detours": {
+    "licenses": ["licenses/LICENSE.txt", "licenses/GPLv2.txt", "licenses/GPLv3.txt"]
+  },
+  "extensions/builtinvotes": {
+    "binary": "addons/sourcemod/extensions/builtinvotes.ext.2.l4d2",
+    "licenses": ["LICENSE", "licenses/sourcemod/LICENSE.txt", "licenses/sourcemod/GPLv2.txt", "licenses/sourcemod/GPLv3.txt"]
+  },
+  "extensions/sourcescramble": {
+    "binary": "addons/sourcemod/extensions/sourcescramble.ext",
+    "licenses": ["LICENSE", "licenses/sourcemod/LICENSE.txt", "licenses/sourcemod/GPLv2.txt", "licenses/sourcemod/GPLv3.txt"]
+  },
+  "extensions/impactfix": {
+    "binary": "addons/sourcemod/extensions/impactfix.ext.2.l4d2",
+    "gamedata": ["impactfix.txt"],
+    "licenses": ["LICENSE", "licenses/sourcemod/LICENSE.txt", "licenses/sourcemod/GPLv2.txt", "licenses/sourcemod/GPLv3.txt"]
+  },
+  "extensions/l4d2_resolve_collision_fix": {
+    "binary": "addons/sourcemod/extensions/l4d2_resolve_collision_fix.ext.2.l4d2",
+    "gamedata": ["l4d2_resolve_collision.txt"],
+    "licenses": ["LICENSE", "licenses/sourcemod/LICENSE.txt", "licenses/sourcemod/GPLv2.txt", "licenses/sourcemod/GPLv3.txt"]
+  },
+  "extensions/actions": {
+    "binary": "addons/sourcemod/extensions/actions.ext.2.l4d2",
+    "gamedata": ["actions.games.txt"],
+    "licenses": ["LICENSE", "licenses/sourcemod/LICENSE.txt", "licenses/sourcemod/GPLv2.txt", "licenses/sourcemod/GPLv3.txt"]
+  },
+  "libraries/pcre2": {
+    "licenses": ["LICENSE", "licenses/AUTHORS.md"]
+  },
+  "metamod/stripper": {
+    "binary": "addons/stripper/bin/stripper_mm",
+    "licenses": ["LICENSE", "licenses/SirPlease-GPLv3.txt"]
+  },
+  "plugins/1v1": {
+    "translations": ["1v1.phrases.txt", "chi/1v1.phrases.txt", "es/1v1.phrases.txt", "pt/1v1.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/1v1_skeetstats": {
+    "translations": ["1v1_skeetstats.phrases.txt", "chi/1v1_skeetstats.phrases.txt", "es/1v1_skeetstats.phrases.txt", "pt/1v1_skeetstats.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/8ball": {
+    "translations": ["8ball.phrases.txt", "chi/8ball.phrases.txt", "es/8ball.phrases.txt", "pt/8ball.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/MeleeInTheSafeRoom": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/TickrateFixes": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/aitankgank": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/annoyance_exploit_fixes": {
+    "translations": ["annoyance_exploit_fixes.phrases.txt", "chi/annoyance_exploit_fixes.phrases.txt", "es/annoyance_exploit_fixes.phrases.txt", "pt/annoyance_exploit_fixes.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/autopause": {
+    "translations": ["autopause.phrases.txt", "chi/autopause.phrases.txt", "es/autopause.phrases.txt", "pt/autopause.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/bequiet": {
+    "translations": ["bequiet.phrases.txt", "chi/bequiet.phrases.txt", "pt/bequiet.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/blockheatseekingchargers": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/blocktrolls": {
+    "translations": ["blocktrolls.phrases.txt", "chi/blocktrolls.phrases.txt", "es/blocktrolls.phrases.txt", "pt/blocktrolls.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/boomer_horde_equalizer": {
+    "gamedata": ["boomer_horde_equalizer.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/boomer_horde_equalizer_refactored": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/bossspawningfix": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/caster_assister": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/caster_system": {
+    "translations": ["caster_system.phrases.txt", "chi/caster_system.phrases.txt", "jp/caster_system.phrases.txt", "ko/caster_system.phrases.txt", "pt/caster_system.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/cfg_motd": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/changelog": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/charger_incap_damage": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/checkpoint-rage-control": {
+    "gamedata": ["checkpoint-rage-control.txt"],
+    "translations": ["checkpoint-rage-control.phrases.txt", "chi/checkpoint-rage-control.phrases.txt", "es/checkpoint-rage-control.phrases.txt", "pt/checkpoint-rage-control.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/christmas_surprise": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/coinflip": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/current": {
+    "translations": ["chi/current.phrases.txt", "current.phrases.txt", "es/current.phrases.txt", "pt/current.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/despawn_health": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/eq_finale_tanks": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/finale_tank_blocker": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/finalefix": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/firebulletsfix": {
+    "gamedata": ["firebulletsfix.games.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/fix_engine": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/fix_fastmelee": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/fix_pill_pass": {
+    "gamedata": ["fix_pill_pass.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/frozen_tank_fix": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/ghost_hurt": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/holdout_bonus": {
+    "configs": ["holdoutmapinfo.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_ai_damagefix": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_allow_cs_weapons": {
+    "gamedata": ["l4d2_allow_cs_weapons.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_antibaiter": {
+    "gamedata": ["l4d2_cdirector.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_blind_infected": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_block_autoaim": {
+    "gamedata": ["l4d2_block_autoaim.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_block_bot_pills": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_boomer_ladder_fix": {
+    "gamedata": ["l4d2_boomer_ladder_fix.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_boomer_shenanigans": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_bw_rock_hit": {
+    "gamedata": ["l4d2_bw_rock_hit.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_byedoor": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_car_alarm_hittable_fix": {
+    "gamedata": ["l4d2_car_alarm_bots.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_character_fix": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_charge_target_fix": {
+    "gamedata": ["l4d2_charge_target_fix.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_clipsize_reload_fix": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_collision_adjustments": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_director_commonlimit_block": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_dominatorscontrol": {
+    "gamedata": ["l4d2_dominators.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_drop_secondary": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_ellis_hunter_bandaid_fix": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_explosiondmg_prev": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_fireworks_noise_block": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_fix_changelevel": {
+    "gamedata": ["l4d2_fix_changelevel.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_fix_firsthit": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_fix_rocket_pull": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_fix_spawn_order": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_fix_tank_rock_handoff": {
+    "gamedata": ["l4d2_fix_tank_rock_handoff.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_fix_team_shuffle": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_fullupdate_fix": {
+    "gamedata": ["l4d2_fullupdate_fix.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_getup_fixes": {
+    "gamedata": ["l4d2_getup_fixes.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_getup_slide_fix": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_ghost_warp": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_godframes_control_merge": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_hittable_control": {
+    "gamedata": ["l4d2_hittable_control.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_hltv_crash_fix": {
+    "gamedata": ["l4d2_hltv_crash_fix.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_horde": {
+    "gamedata": ["l4d2_zombiemanager.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_horde_equaliser": {
+    "translations": ["chi/l4d2_horde_equaliser.phrases.txt", "es/l4d2_horde_equaliser.phrases.txt", "l4d2_horde_equaliser.phrases.txt", "pt/l4d2_horde_equaliser.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_hunter_no_deadstops": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_hybrid_scoremod": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_hybrid_scoremod_zone": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_incap_fire_fix": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_jockey_hitbox_fix": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_jockey_jumpcap_patch": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_jockey_skeet": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_jockeyed_ladder_fix": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_ladder_rambos": {
+    "gamedata": ["l4d2_ladderrambos.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_ladderblock": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_lagcomp_manager": {
+    "gamedata": ["l4d2_lagcomp_manager.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_ledgeblock": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_m2_control_eq": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_magnum_incap": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_map_transitions": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_melee_damage_control": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_melee_shenanigans": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_melee_spawn_control": {
+    "gamedata": ["l4d2_melee_spawn_control.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_no_hunter_deadstops": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_no_m2_pulled_and_hunters": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_no_post_jockey_deadstops": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_nobackjumps": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_nobhaps": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_noghostcheat": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_nosecondchances": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_nosey_parker": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_nospitterduringtank": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_notankautoaim": {
+    "gamedata": ["l4d2_notankautoaim.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_null_cusercmd_fix": {
+    "gamedata": ["l4d2_null_cusercmd_fix.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_penalty_bonus": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_pickup": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_pistol_delay": {
+    "gamedata": ["l4d2_pistol_delay.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_playstats": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_profitless_ai_tank": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_reload_fix": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_riotcops": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_rock_trace_unblock": {
+    "gamedata": ["l4d2_rock_trace_unblock.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_saferoom_detect": {
+    "configs": ["saferoominfo.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_saferoom_item_remove": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_scoremod": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_script_cmd_swap": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_scripted_tank_stage_fix": {
+    "gamedata": ["l4d2_scripted_tank_stage_fix.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_setscores": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_sg552_zoom_fix": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_shadow_removal": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_shove_fix": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_si_ffblock": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_si_staggers": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_skill_detect": {
+    "translations": ["chi/l4d2_skill_detect.phrases.txt", "es/l4d2_skill_detect.phrases.txt", "l4d2_skill_detect.phrases.txt", "pt/l4d2_skill_detect.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_slowdown_control": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_smoker_drag_damage_interval": {
+    "gamedata": ["l4d2_smoker_drag_damage_interval.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_sniper_bodyshot": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_sniper_precache": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_sound_manipulation": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_sounds_blocker": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_spit_cooldown_frozen_fix": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_spit_spread_patch": {
+    "gamedata": ["l4d2_spit_spread_patch.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_spitblock": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_static_shotgun_spread": {
+    "gamedata": ["l4d2_static_shotgun_spread.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_stats": {
+    "translations": ["chi/l4d2_stats.phrases.txt", "es/l4d2_stats.phrases.txt", "l4d2_stats.phrases.txt", "pt/l4d2_stats.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_tank_announce": {
+    "translations": ["chi/l4d2_tank_announce.phrases.txt", "es/l4d2_tank_announce.phrases.txt", "l4d2_tank_announce.phrases.txt", "pt/l4d2_tank_announce.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_tank_attack_control": {
+    "translations": ["chi/l4d2_tank_attack_control.phrases.txt", "es/l4d2_tank_attack_control.phrases.txt", "l4d2_tank_attack_control.phrases.txt", "pt/l4d2_tank_attack_control.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_tank_charger_m2_fix": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_tank_damage_cvars": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_tank_flying_incap": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_tank_horde_monitor": {
+    "translations": ["chi/l4d2_tank_horde_monitor.phrases.txt", "es/l4d2_tank_horde_monitor.phrases.txt", "l4d2_tank_horde_monitor.phrases.txt", "pt/l4d2_tank_horde_monitor.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_tank_melee_fury": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_tank_props_glow": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_tank_spawn_antirock_protect": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_tankrage": {
+    "translations": ["chi/l4d2_tankrage.phrases.txt", "es/l4d2_tankrage.phrases.txt", "l4d2_tankrage.phrases.txt", "pt/l4d2_tankrage.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_tongue_timer": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_ultra_witch": {
+    "gamedata": ["l4d2_ultra_witch.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_uncommon_blocker": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_uniform_spit": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_unsilent_jockey": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_voice_mechanics_fix": {
+    "gamedata": ["l4d2_voice_mechanics_fix.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_vomit_collision_fix": {
+    "gamedata": ["l4d2_vomit_collision_fix.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_weapon_attributes": {
+    "gamedata": ["l4d2_weapon_attributes.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_weapon_spawn_variety": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_weaponrules": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2lib": {
+    "configs": ["l4d2lib/mapinfo.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_backjump_fix": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_bash_kills": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_blackandwhite": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_boss_percent": {
+    "translations": ["chi/l4d_boss_percent.phrases.txt", "es/l4d_boss_percent.phrases.txt", "l4d_boss_percent.phrases.txt", "pt/l4d_boss_percent.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_boss_vote": {
+    "translations": ["chi/l4d_boss_vote.phrases.txt", "es/l4d_boss_vote.phrases.txt", "l4d_boss_vote.phrases.txt", "pt/l4d_boss_vote.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_ci_ffblock": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_common_ragdolls_be_gone": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_consistent_escaperoute": {
+    "gamedata": ["l4d_consistent_escaperoute.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_console_spam": {
+    "gamedata": ["l4d_console_spam.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_equalise_alarm_cars": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_fix_common_shove": {
+    "gamedata": ["l4d_fix_common_shove.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_fix_deathfall_cam": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_fix_finale_breakable": {
+    "gamedata": ["l4d_fix_finale_breakable.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_fix_prop_los": {
+    "gamedata": ["l4d_fix_prop_los.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_fix_punch_block": {
+    "gamedata": ["l4d_fix_punch_block.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_fix_rocket_jump": {
+    "gamedata": ["l4d_fix_rocket_jump.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_fix_rotated_physblocker": {
+    "gamedata": ["l4d_fix_rotated_physblocker.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_fix_saferoom_ghostspawn": {
+    "gamedata": ["l4d_fix_saferoom_ghostspawn.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_fix_shove_duration": {
+    "gamedata": ["l4d_fix_shove_duration.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_fix_stagger_dir": {
+    "gamedata": ["l4d_fix_stagger_dir.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_jockey_ledgehang": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_mapbased_cvars": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_no_cans": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_pause_message": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_pounceprotect": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_prop_touching_rules": {
+    "gamedata": ["l4d_prop_touching_rules.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_return_thrown_items": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_rock_lagcomp": {
+    "gamedata": ["rock_lagcomp.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_skip_intro": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_static_punch_getup": {
+    "gamedata": ["l4d_static_punch_getup.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_tank_control_eq": {
+    "translations": ["chi/l4d_tank_control_eq.phrases.txt", "es/l4d_tank_control_eq.phrases.txt", "l4d_tank_control_eq.phrases.txt", "pt/l4d_tank_control_eq.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_tank_damage_announce": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_tank_painfade": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_tank_rush": {
+    "translations": ["chi/tank_rush.phrases.txt", "es/tank_rush.phrases.txt", "pt/tank_rush.phrases.txt", "tank_rush.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_tankpunchstuckfix": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_texture_manager_block": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_thirdpersonshoulderblock": {
+    "translations": ["chi/tpsblock.phrases.txt", "es/tpsblock.phrases.txt", "pt/tpsblock.phrases.txt", "tpsblock.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_tongue_bend_fix": {
+    "gamedata": ["l4d_tongue_bend_fix.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_tongue_block_fix": {
+    "gamedata": ["l4d_tongue_block_fix.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_tongue_float_fix": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_votepoll_fix": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_weapon_limits": {
+    "gamedata": ["l4d_wlimits.txt"],
+    "translations": ["chi/l4d_weapon_limits.phrases.txt", "es/l4d_weapon_limits.phrases.txt", "l4d_weapon_limits.phrases.txt", "pt/l4d_weapon_limits.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_witch_damage_announce": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4dhots": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/lerpmonitor": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/match_vote": {
+    "translations": ["chi/match_vote.phrases.txt", "es/match_vote.phrases.txt", "match_vote.phrases.txt", "pt/match_vote.phrases.txt"],
+    "configs": ["matchmodes.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/nm3_ladder_damage": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/nodeathcamskip": {
+    "translations": ["chi/nodeathcamskip.phrases.txt", "es/nodeathcamskip.phrases.txt", "nodeathcamskip.phrases.txt", "pt/nodeathcamskip.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/nosaferoomkits": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/noteam_nudging": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/panel_text": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/pause": {
+    "translations": ["chi/pause.phrases.txt", "es/pause.phrases.txt", "pause.phrases.txt", "pt/pause.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/pill_passer": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/playermanagement": {
+    "gamedata": ["l4d2_si_ability.txt"],
+    "translations": ["chi/playermanagement.phrases.txt", "es/playermanagement.phrases.txt", "playermanagement.phrases.txt", "pt/playermanagement.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/ratemonitor": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/readyup": {
+    "translations": ["chi/readyup.phrases.txt", "es/readyup.phrases.txt", "jp/readyup.phrases.txt", "ko/readyup.phrases.txt", "pt/readyup.phrases.txt", "readyup.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/rock_stumble_block": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/si_class_announce": {
+    "translations": ["chi/si_class_announce.phrases.txt", "es/si_class_announce.phrases.txt", "pt/si_class_announce.phrases.txt", "si_class_announce.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/si_fire_immunity": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/simple_witch_bonus": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/slots_vote": {
+    "translations": ["chi/slots_vote.phrases.txt", "es/slots_vote.phrases.txt", "pt/slots_vote.phrases.txt", "slots_vote.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/smart_ai_rock": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/spechud": {
+    "translations": ["chi/spechud.phrases.txt", "es/spechud.phrases.txt", "pt/spechud.phrases.txt", "spechud.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/specrates": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/staggersolver": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/starting_items": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/survivor_mvp": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/sv_consistency_fix": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/teamflip": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/temphealthfix": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/visualise_impacts": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/weapon_loadout_vote": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/weapon_spawn_duplicate_fix": {
+    "gamedata": ["weapon_spawn_duplicate_fix.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/witch_and_tankifier": {
+    "licenses": ["LICENSE"]
+  }
+}

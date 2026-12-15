@@ -1,0 +1,9 @@
+{
+  "name": "StopTrolls",
+  "version": "1.2",
+  "tags": [
+    "fix",
+    "collision"
+  ],
+  "install": "fixes"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "L4D2 Scoremod+",
+  "version": "2.2.7",
+  "tags": [
+    "api",
+    "scoring"
+  ],
+  "dependencies": [
+    "l4d2lib",
+    "l4d2util",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

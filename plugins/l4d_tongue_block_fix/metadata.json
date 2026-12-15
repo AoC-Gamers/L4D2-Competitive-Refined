@@ -1,0 +1,13 @@
+{
+  "name": "[L4D & 2] Tongue Block Fix",
+  "version": "1.2.2",
+  "tags": [
+    "fix",
+    "infected"
+  ],
+  "dependencies": [
+    "collisionhook",
+    "sourcescramble"
+  ],
+  "install": "fixes"
+}

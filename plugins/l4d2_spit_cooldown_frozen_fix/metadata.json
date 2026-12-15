@@ -1,0 +1,9 @@
+{
+  "name": "[L4D2] Spit Cooldown Frozen Fix",
+  "version": "1.2",
+  "tags": [
+    "fix",
+    "infected"
+  ],
+  "install": "fixes"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "L4D2 Display Infected HP",
+  "version": "1.5.3",
+  "tags": [
+    "gameplay"
+  ],
+  "dependencies": [
+    "l4d2util"
+  ],
+  "install": "optional"
+}

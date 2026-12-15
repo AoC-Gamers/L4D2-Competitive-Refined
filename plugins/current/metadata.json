@@ -1,0 +1,12 @@
+{
+  "name": "L4D2 Survivor Progress",
+  "version": "2.0.7",
+  "tags": [
+    "gameplay"
+  ],
+  "dependencies": [
+    "colors",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

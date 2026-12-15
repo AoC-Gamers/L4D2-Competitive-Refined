@@ -1,0 +1,12 @@
+{
+  "name": "Death Cam Skip Fix",
+  "version": "2.2",
+  "tags": [
+    "gameplay"
+  ],
+  "dependencies": [
+    "colors",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

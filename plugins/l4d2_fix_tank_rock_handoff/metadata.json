@@ -1,0 +1,12 @@
+{
+  "name": "[L4D2] Fix Tank Rock Stuck",
+  "version": "1.0",
+  "tags": [
+    "fix",
+    "tank"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "fixes"
+}

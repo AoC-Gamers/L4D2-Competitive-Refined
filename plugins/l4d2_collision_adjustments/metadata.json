@@ -1,0 +1,11 @@
+{
+  "name": "L4D2 Collision Adjustments",
+  "version": "1.4",
+  "tags": [
+    "collision"
+  ],
+  "dependencies": [
+    "collisionhook"
+  ],
+  "install": "optional"
+}

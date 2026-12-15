@@ -1,0 +1,12 @@
+{
+  "name": "L4D2 Sniper Hunter Bodyshot",
+  "version": "2.2",
+  "tags": [
+    "weapons"
+  ],
+  "dependencies": [
+    "l4d2util",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

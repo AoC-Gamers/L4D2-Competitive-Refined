@@ -1,0 +1,13 @@
+{
+  "name": "L4D2 Ellis Hunter Band aid Fix",
+  "version": "1.3",
+  "tags": [
+    "fix",
+    "infected"
+  ],
+  "dependencies": [
+    "l4d2util",
+    "left4dhooks"
+  ],
+  "install": "fixes"
+}

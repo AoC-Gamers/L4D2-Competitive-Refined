@@ -1,0 +1,13 @@
+{
+  "name": "Tank Damage Announce L4D2",
+  "version": "0.6.7",
+  "tags": [
+    "statistics",
+    "tank",
+    "damage"
+  ],
+  "dependencies": [
+    "colors"
+  ],
+  "install": "optional"
+}

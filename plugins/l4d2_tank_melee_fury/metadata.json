@@ -1,0 +1,9 @@
+{
+  "name": "L4D2 Tank Melee Fury",
+  "version": "1.0",
+  "tags": [
+    "tank",
+    "weapons"
+  ],
+  "install": "optional"
+}

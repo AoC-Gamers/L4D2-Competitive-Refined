@@ -1,0 +1,8 @@
+{
+  "name": "AI Tank Gank",
+  "version": "0.3",
+  "tags": [
+    "tank"
+  ],
+  "install": "optional"
+}

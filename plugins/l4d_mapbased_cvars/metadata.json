@@ -1,0 +1,12 @@
+{
+  "name": "L4D(2) map-based convar loader.",
+  "version": "0.1b",
+  "tags": [
+    "map",
+    "server"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

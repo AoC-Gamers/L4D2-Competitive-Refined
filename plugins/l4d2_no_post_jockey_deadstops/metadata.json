@@ -1,0 +1,12 @@
+{
+  "name": "L4D2 No Post-Jockeyed Shoves",
+  "version": "1.0",
+  "tags": [
+    "fix",
+    "infected"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "fixes"
+}

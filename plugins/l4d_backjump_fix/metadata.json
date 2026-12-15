@@ -1,0 +1,11 @@
+{
+  "name": "[L4D & 2] Backjump Fix",
+  "version": "1.2b",
+  "tags": [
+    "fix"
+  ],
+  "dependencies": [
+    "playermanagement"
+  ],
+  "install": "fixes"
+}

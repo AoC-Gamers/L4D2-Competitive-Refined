@@ -1,0 +1,71 @@
+# Installing L4D2 Competitive Refined
+
+## Server requirements
+
+Use the ZIP for your server OS and an existing x86 Left 4 Dead 2 dedicated server.
+
+**Linux requires Ubuntu 24.04 LTS or later** on x86-64. The server and native plugins run as 32-bit x86 processes. Make sure the server environment provides the 32-bit versions of glibc, libstdc++ and libgcc. For a containerized server, check the libraries inside the container.
+
+Ubuntu 22.04 LTS is unsupported. Its default glibc 2.35 lacks the `GLIBC_2.38` symbols required by several native components in the Linux build.
+
+## Install or update
+
+Extract the ZIP to a temporary folder first. Stop the server and back up its configuration before applying changes.
+
+Copy **the contents** of the selected folders into the server’s `left4dead2/` directory. Merge folders so that `addons/` and `cfg/` sit directly under `left4dead2/`. Keep the ZIP wrapper folders, documentation, licenses and manifest outside the game.
+
+| Task | Copy in this order |
+| --- | --- |
+| Fresh installation | `base/` first, then `competitive/` |
+| Competitive update or compatible frameworks already installed | Only `competitive/` |
+| Framework update | Review and merge only `base/` |
+
+## Preserve local settings
+
+- `base/` contains the L4D2 x86 runtime from the official AlliedModders releases. SourceMod development tools and other engine builds are excluded. Review SourceMod admins, databases, core settings and enabled stock plugins before replacing files. An update can restore stock plugins you disabled.
+- `competitive/` includes manual CFGs. Merge custom shared and protected plugin lists. The supplied `cfg/sourcemod/left4dhooks.cfg` disables client addons.
+- Back up any local copies of `scripts/vscripts/c1m4_atrium_finale.nut` and `scripts/vscripts/c14m2_lighthouse_finale.nut` before merging `competitive/`. These files replace the Dead Center and The Last Stand finales even outside match mode. To restore the previous behavior, stop the server and restore the two backups. If a file was absent before installation, move the new copy outside the game directory. Restart and reload the affected map.
+- Check `manifest.json` for framework releases, sources, archive checksums, component versions and installed file hashes. Copying over a previous full installation leaves old files in place. Compare the old and new manifests before removing any files.
+
+## Upgrading Tickrate Fixes
+
+The Refined build leaves `sv_gravity` unchanged. An older plugin may have set it to `750` for the current process. After upgrading, restart the server during maintenance and query `sv_gravity` after the first map and after loading a match. Expect `800` on a stock setup or your own configured value. See `docs/gravity.md` in the matching source tree.
+
+## Server configuration
+
+The ZIP includes optional examples under `templates/cfg/`. Skip this directory when updating a configured server. To use the examples on a new server, follow these steps.
+
+1. Review `autoexec.cfg` for startup and `server.cfg` for each map. Copy or merge them into `left4dead2/cfg/`. If the launcher sets `servercfgfile`, merge the per-map example into that file.
+2. Copy `templates/cfg/server_rate/` to `left4dead2/cfg/server_rate/`. Keep the filename case on Linux.
+3. Set the launch option and select the matching file in the per-map CFG. The example uses `-tickrate 100` and `exec "server_rate/T100.cfg"`. For 30, 60 or 120 ticks, change both the launch option and the filename. Keep only one active rate preset. When merging older templates, remove the three `nb_update_*` assignments from the per-map CFG. Each preset now sets them.
+4. Restart the server. Check `plugin_print`, `sm plugins list` and `sm exts list`. Verify the rates, NextBot settings and `tick_door_speed` on the first map and after a map change. Look for Tickrate Enabler, SourceMod BaseCommands, Tickrate Fixes and Resolve Collision Fix.
+
+To adopt the new door timing on an existing server, update the single `tick_door_speed` assignment in the active preset under `cfg/server_rate/`. Use `1.67` in `T100.cfg` or `2.0` in `T120.cfg`. Updating `competitive/` alone leaves the old preset in place. See `docs/door-speed.md` in the matching source tree for the timing experiment.
+
+Keep `cfg/confogl_rates.cfg` in place for compatibility. Restore local match-only settings in `cfg/confogl_personalize.cfg` after an update. Both Confogl files ship with comments only. See `docs/server-configuration.md` and `docs/tickrate.md` in the matching source tree for the preset values and verification steps.
+
+## Plugin loading
+
+SourceMod scans the plugin root, `fixes/` and `anticheat/` on startup. It skips `optional/`. Leave plugins in their original directories. Loading every SMX together can register conflicting natives, particularly the two hybrid scoring variants. The minimal match profile reloads only a small subset after Plugin Manager unloads unprotected plugins.
+
+Check that the server has its own `left4dead2/whitelist.cfg` before startup. The `fixes/sv_consistency_fix.smx` plugin fails to start without this file. The ZIP does not supply or overwrite it.
+
+## Competitive profiles
+
+Back up `cfg/cfgogl/`, `cfg/generalfixes.cfg`, `cfg/confogl_rates.cfg`, `cfg/confogl_personalize.cfg` and `addons/sourcemod/configs/matchmodes.txt` before updating. Merge your overrides afterwards. Review `mv_maxplayers` (default 30) and the server slot settings before enabling player votes.
+
+The Match Vote menu lists 25 profiles. Use `!match` to start a vote, `!chmatch` to change profiles or `!rmatch` to end match mode. Administrators can run `sm_forcematch zonemod` at the server console. Match changes unload plugins, apply client checks and can restart the map or clear lobby reservations. Test on an isolated Versus server first.
+
+When installing only `competitive/`, keep the stock SourceMod plugins `admin-flatfile`, `adminhelp`, `adminmenu`, `basebans`, `basecomm`, `basecommands`, `funcommands` and `playercommands` installed in `addons/sourcemod/plugins/`. The competitive profiles explicitly reload these eight SMX files.
+
+## Verify on a development server
+
+Keep the empty `.autoload` files for Actions, Charger Impact Fix and Resolve Collision Fix beside their binaries in `addons/sourcemod/extensions/`. Install their matching gamedata at the same time. These extensions load at startup, even before a competitive profile starts. Actions needs the stock BinTools extension. Builtin Votes, CollisionHook and Source Scramble load when requested by a consumer.
+
+Keep the three Stripper binaries together in `addons/stripper/bin/`. Back up local map edits under `addons/stripper/`, `cfg/stripper/` and `scripts/vscripts/` before updating. The default `stripper_cfg_path` is `addons/stripper`. The included competitive filter sets remain inactive until selected. Verify Stripper with `meta list` and `stripper_version`.
+
+After restarting, check `meta version`, `meta list`, `sm version`, `sm exts list` and `sm plugins list`. Review SourceMod error logs. On an isolated Versus server, `sm_forcematch refined` exercises the minimal test profile. It can unload plugins, enforce client checks and restart the map. Then test a competitive profile, check ReadyUp and the selected Stripper path, and run `sm_resetmatch` to leave match mode. Confirm that the default plugins return and review the error logs again.
+
+## Credits and licenses
+
+This distribution builds on [SirPlease’s L4D2 Competitive Rework](https://github.com/SirPlease/L4D2-Competitive-Rework). See `CREDITS.md` for authors, original source links and component licenses. Keep the `licenses/` directory with this package.

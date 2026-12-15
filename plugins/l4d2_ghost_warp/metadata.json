@@ -1,0 +1,12 @@
+{
+  "name": "Infected Warp",
+  "version": "2.4.2",
+  "tags": [
+    "infected"
+  ],
+  "dependencies": [
+    "l4d2util",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

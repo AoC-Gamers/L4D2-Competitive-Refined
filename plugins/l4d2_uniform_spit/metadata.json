@@ -1,0 +1,12 @@
+{
+  "name": "L4D2 Uniform Spit",
+  "version": "1.5.1",
+  "tags": [
+    "infected"
+  ],
+  "dependencies": [
+    "left4dhooks",
+    "playermanagement"
+  ],
+  "install": "optional"
+}

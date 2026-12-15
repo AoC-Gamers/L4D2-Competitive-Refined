@@ -1,0 +1,9 @@
+{
+  "name": "L4D(2) Tank Rock Lag Compensation",
+  "version": "1.13",
+  "tags": [
+    "network",
+    "tank"
+  ],
+  "install": "optional"
+}

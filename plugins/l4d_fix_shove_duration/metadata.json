@@ -1,0 +1,12 @@
+{
+  "name": "[L4D & 2] Fix Shove Duration",
+  "version": "1.0",
+  "tags": [
+    "fix",
+    "collision"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "fixes"
+}

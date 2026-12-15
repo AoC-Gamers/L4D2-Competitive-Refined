@@ -1,0 +1,13 @@
+{
+  "name": "[L4D & 2] Fix Saferoom Ghost Spawn",
+  "version": "2.0.1",
+  "tags": [
+    "fix",
+    "infected",
+    "map"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "fixes"
+}

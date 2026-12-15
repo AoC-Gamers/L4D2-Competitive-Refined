@@ -1,0 +1,11 @@
+{
+  "name": "[L4D & 2] Return Thrown Items",
+  "version": "1.0",
+  "tags": [
+    "items"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

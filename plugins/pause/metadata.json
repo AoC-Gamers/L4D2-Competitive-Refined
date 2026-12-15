@@ -1,0 +1,15 @@
+{
+  "name": "Pause plugin",
+  "version": "6.9.2",
+  "tags": [
+    "api",
+    "match"
+  ],
+  "dependencies": [
+    "builtinvotes",
+    "colors",
+    "l4d2util",
+    "readyup"
+  ],
+  "install": "optional"
+}

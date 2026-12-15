@@ -1,0 +1,11 @@
+{
+  "name": "L4D2 Riot Cops",
+  "version": "1.6.1",
+  "tags": [
+    "infected"
+  ],
+  "dependencies": [
+    "l4d2util"
+  ],
+  "install": "optional"
+}

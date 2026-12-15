@@ -1,0 +1,12 @@
+{
+  "name": "Starting Items",
+  "version": "2.2.1",
+  "tags": [
+    "items"
+  ],
+  "dependencies": [
+    "l4d2util",
+    "readyup"
+  ],
+  "install": "optional"
+}

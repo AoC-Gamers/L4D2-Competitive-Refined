@@ -1,0 +1,12 @@
+{
+  "name": "L4D2 Jockey Jump-Cap Patch",
+  "version": "1.6",
+  "tags": [
+    "fix",
+    "infected"
+  ],
+  "dependencies": [
+    "playermanagement"
+  ],
+  "install": "fixes"
+}

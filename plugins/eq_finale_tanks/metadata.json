@@ -1,0 +1,12 @@
+{
+  "name": "EQ2 Finale Tank Manager",
+  "version": "2.5.2",
+  "tags": [
+    "tank",
+    "map"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

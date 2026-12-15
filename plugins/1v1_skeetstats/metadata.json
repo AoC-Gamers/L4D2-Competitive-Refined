@@ -1,0 +1,13 @@
+{
+  "name": "1v1 SkeetStats",
+  "version": "0.1g",
+  "tags": [
+    "statistics",
+    "match"
+  ],
+  "dependencies": [
+    "colors",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

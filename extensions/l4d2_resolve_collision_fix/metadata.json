@@ -1,0 +1,13 @@
+{
+  "name": "Resolve Collision Fix",
+  "version": "1.8",
+  "tags": [
+    "fix",
+    "collision",
+    "infected"
+  ],
+  "dependencies": [
+    "sm_detours"
+  ],
+  "autoload": true
+}

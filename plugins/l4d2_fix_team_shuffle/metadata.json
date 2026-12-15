@@ -1,0 +1,12 @@
+{
+  "name": "L4D2 - Fix team shuffle",
+  "version": "1.0.1",
+  "tags": [
+    "fix",
+    "match"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "fixes"
+}

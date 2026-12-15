@@ -1,0 +1,7 @@
+{
+  "name": "Fix Infected Ladder Collision",
+  "version": "1.1",
+  "tags": ["fix", "collision", "infected"],
+  "dependencies": ["collisionhook"],
+  "install": "fixes"
+}

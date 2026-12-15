@@ -1,0 +1,11 @@
+{
+  "name": "L4D2 Profitless AI Tank",
+  "version": "0.4",
+  "tags": [
+    "tank"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

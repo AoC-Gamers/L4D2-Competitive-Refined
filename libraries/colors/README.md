@@ -1,0 +1,15 @@
+# Colors
+
+Adds color to chat messages. Use `#include <colors>` in a SourcePawn plugin. The library produces no standalone SMX.
+
+## Credits and source code
+
+- **Author** · exvel.
+- **Editors** · Popoklopsi, Powerlord and Bara.
+- **Source code** · [colors.inc in SirPlease/L4D2-Competitive-Rework](https://github.com/SirPlease/L4D2-Competitive-Rework/blob/85139a242fafc913add3862c7066880b0ed9b991/addons/sourcemod/scripting/include/colors.inc)
+
+## Licenses and notices
+
+This copy of `colors.inc` comes from the SirPlease repository. Its header credits the author and editors without specifying a separate license. The [included GPLv3 text](licenses/SirPlease-GPLv3.txt) belongs to the source repository. Confirm the original library license before redistribution.
+
+[Metadata](metadata.json)

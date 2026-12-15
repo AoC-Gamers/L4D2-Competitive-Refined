@@ -1,0 +1,11 @@
+{
+  "name": "Tank Rock Stumble Block",
+  "version": "2.0",
+  "tags": [
+    "tank"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

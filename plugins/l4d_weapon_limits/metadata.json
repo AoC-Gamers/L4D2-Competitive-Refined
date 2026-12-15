@@ -1,0 +1,12 @@
+{
+  "name": "L4D Weapon Limits",
+  "version": "2.2.4",
+  "tags": [
+    "weapons"
+  ],
+  "dependencies": [
+    "colors",
+    "l4d2util"
+  ],
+  "install": "optional"
+}

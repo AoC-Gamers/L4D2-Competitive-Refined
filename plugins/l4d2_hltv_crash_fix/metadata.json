@@ -1,0 +1,9 @@
+{
+  "name": "L4D2 HLTV Crash Exploit Fix",
+  "version": "2.2",
+  "tags": [
+    "fix",
+    "spectator"
+  ],
+  "install": "fixes"
+}

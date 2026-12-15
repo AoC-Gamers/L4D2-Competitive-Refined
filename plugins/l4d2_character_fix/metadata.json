@@ -1,0 +1,8 @@
+{
+  "name": "Character Fix",
+  "version": "0.2.1",
+  "tags": [
+    "fix"
+  ],
+  "install": "optional"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Tank and Witch ifier!",
+  "version": "2.4.1",
+  "tags": [
+    "api",
+    "tank",
+    "witch"
+  ],
+  "dependencies": [
+    "l4d2lib",
+    "l4d2util",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "SI Fire Immunity",
+  "version": "3.3",
+  "tags": [
+    "damage"
+  ],
+  "install": "optional"
+}

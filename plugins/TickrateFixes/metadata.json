@@ -1,0 +1,12 @@
+{
+  "name": "Tickrate Fixes",
+  "version": "1.4.2",
+  "tags": [
+    "fix",
+    "network"
+  ],
+  "dependencies": [
+    "l4d2util"
+  ],
+  "install": "fixes"
+}

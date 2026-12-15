@@ -1,0 +1,11 @@
+{
+  "name": "L4D2 Tank Hittable Glow",
+  "version": "3.0",
+  "tags": [
+    "tank"
+  ],
+  "dependencies": [
+    "l4d2_hittable_control"
+  ],
+  "install": "optional"
+}

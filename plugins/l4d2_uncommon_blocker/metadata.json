@@ -1,0 +1,11 @@
+{
+  "name": "Uncommon Infected Blocker",
+  "version": "2.3.1",
+  "tags": [
+    "infected"
+  ],
+  "dependencies": [
+    "l4d2util"
+  ],
+  "install": "optional"
+}

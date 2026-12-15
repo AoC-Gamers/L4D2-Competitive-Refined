@@ -1,0 +1,13 @@
+{
+  "name": "[L4D & 2] Fix Punch Block",
+  "version": "1.2.3",
+  "tags": [
+    "fix"
+  ],
+  "dependencies": [
+    "collisionhook",
+    "left4dhooks",
+    "sourcescramble"
+  ],
+  "install": "fixes"
+}

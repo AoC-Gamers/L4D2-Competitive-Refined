@@ -1,0 +1,9 @@
+{
+  "name": "[L4D & L4D2] Console Spam Patches",
+  "version": "1.3c",
+  "tags": [
+    "fix",
+    "server"
+  ],
+  "install": "fixes"
+}

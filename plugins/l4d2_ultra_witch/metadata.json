@@ -1,0 +1,12 @@
+{
+  "name": "L4D2 Ultra Witch",
+  "version": "1.2.2",
+  "tags": [
+    "witch"
+  ],
+  "dependencies": [
+    "l4d2util",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

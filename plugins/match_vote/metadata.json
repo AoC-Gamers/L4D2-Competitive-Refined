@@ -1,0 +1,13 @@
+{
+  "name": "Match Vote",
+  "version": "1.5.1",
+  "tags": [
+    "voting",
+    "match"
+  ],
+  "dependencies": [
+    "builtinvotes",
+    "colors",
+    "confoglcompmod"
+  ]
+}

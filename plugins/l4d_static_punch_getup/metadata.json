@@ -1,0 +1,11 @@
+{
+  "name": "[L4D & 2] Static Punch Get-up",
+  "version": "1.0",
+  "tags": [
+    "fix"
+  ],
+  "dependencies": [
+    "sourcescramble"
+  ],
+  "install": "fixes"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "L4D2 Antibaiter",
+  "version": "1.4.0",
+  "tags": [
+    "gameplay"
+  ],
+  "dependencies": [
+    "colors",
+    "l4d2util",
+    "left4dhooks",
+    "pause",
+    "readyup"
+  ],
+  "install": "optional"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "No Safe Room Medkits",
+  "version": "0.1.1",
+  "tags": [
+    "map",
+    "items"
+  ],
+  "install": "optional"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "[L4D2] Spit Spread Patch",
+  "version": "1.22",
+  "tags": [
+    "fix",
+    "infected"
+  ],
+  "dependencies": [
+    "collisionhook",
+    "left4dhooks",
+    "sourcescramble"
+  ],
+  "install": "fixes"
+}

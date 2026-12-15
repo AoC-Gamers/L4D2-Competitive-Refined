@@ -1,0 +1,13 @@
+{
+  "name": "L4D2 Melee Damage Fix&Control",
+  "version": "2.1",
+  "tags": [
+    "fix",
+    "weapons",
+    "damage"
+  ],
+  "dependencies": [
+    "l4d2util"
+  ],
+  "install": "fixes"
+}

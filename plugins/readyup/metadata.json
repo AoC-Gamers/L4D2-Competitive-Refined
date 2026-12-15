@@ -1,0 +1,15 @@
+{
+  "name": "L4D2 Ready-Up with convenience fixes",
+  "version": "10.3.1",
+  "tags": [
+    "api",
+    "match"
+  ],
+  "dependencies": [
+    "builtinvotes",
+    "caster_system",
+    "colors",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

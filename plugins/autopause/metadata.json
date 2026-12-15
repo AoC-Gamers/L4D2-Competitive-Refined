@@ -1,0 +1,14 @@
+{
+  "name": "L4D2 Auto-pause",
+  "version": "2.4.1",
+  "tags": [
+    "match"
+  ],
+  "dependencies": [
+    "colors",
+    "left4dhooks",
+    "pause",
+    "readyup"
+  ],
+  "install": "optional"
+}

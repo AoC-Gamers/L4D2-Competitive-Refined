@@ -1,0 +1,9 @@
+{
+  "name": "[L4D2] Script Command Swap - Mem Leak Fix",
+  "version": "1.0",
+  "tags": [
+    "fix",
+    "server"
+  ],
+  "install": "fixes"
+}

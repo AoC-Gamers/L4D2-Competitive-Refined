@@ -1,0 +1,13 @@
+{
+  "name": "[L4D2] Rock Trace Unblock",
+  "version": "1.10",
+  "tags": [
+    "fix",
+    "tank"
+  ],
+  "dependencies": [
+    "left4dhooks",
+    "sourcescramble"
+  ],
+  "install": "fixes"
+}

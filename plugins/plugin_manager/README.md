@@ -1,0 +1,13 @@
+# Plugin Manager
+
+Registers `pm_unload_plugins`, `pm_protect` and `pm_protect_list`. Requires SourceMod only. It protects itself and executes [protectedplugins.cfg](../../cfg/protectedplugins.cfg) on startup. Unprotected plugins unload in reverse order during match transitions. Review the protection list before using this on a customized server.
+
+Build from the repository root with `make deps-smx` and `make build-smx`. See [metadata](metadata.json) for the imported version.
+
+## Credits and source code
+
+Sir, heavily influenced by keyCat. This copy and its resources come from [SirPlease and contributors at revision 85139a24](https://github.com/SirPlease/L4D2-Competitive-Rework/blob/85139a242fafc913add3862c7066880b0ed9b991/addons/sourcemod/scripting/plugin_manager.sp).
+
+## Licenses and notices
+
+The source has no separate license header. The license below comes from the SirPlease repository. See the [GPLv3 text](LICENSE).

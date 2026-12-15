@@ -1,0 +1,9 @@
+{
+  "name": "Melee In The Saferoom",
+  "version": "3.0",
+  "tags": [
+    "map",
+    "weapons"
+  ],
+  "install": "optional"
+}

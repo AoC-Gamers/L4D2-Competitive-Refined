@@ -1,0 +1,13 @@
+{
+  "name": "Slots?! Voter",
+  "version": "1.0",
+  "tags": [
+    "voting",
+    "match"
+  ],
+  "dependencies": [
+    "builtinvotes",
+    "colors"
+  ],
+  "install": "optional"
+}

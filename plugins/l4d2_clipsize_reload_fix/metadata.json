@@ -1,0 +1,13 @@
+{
+  "name": "[L4D2] Clip Size Reload Fix",
+  "version": "1.0",
+  "tags": [
+    "fix",
+    "weapons"
+  ],
+  "dependencies": [
+    "l4d2util",
+    "left4dhooks"
+  ],
+  "install": "fixes"
+}

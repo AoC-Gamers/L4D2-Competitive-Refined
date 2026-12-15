@@ -1,0 +1,13 @@
+{
+  "name": "Penalty bonus system",
+  "version": "2.1.1",
+  "tags": [
+    "api",
+    "scoring"
+  ],
+  "dependencies": [
+    "l4d2util",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Smart AI Rock",
+  "version": "1.1",
+  "tags": [
+    "tank"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

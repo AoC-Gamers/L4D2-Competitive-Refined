@@ -1,0 +1,13 @@
+{
+  "name": "[L4D2] Merged Get-Up Fixes",
+  "version": "4.19",
+  "tags": [
+    "fix"
+  ],
+  "dependencies": [
+    "l4d2_godframes_control_merge",
+    "l4d2util",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

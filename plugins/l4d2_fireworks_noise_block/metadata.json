@@ -1,0 +1,9 @@
+{
+  "name": "L4D2 Fireworks Noise Blocker",
+  "version": "0.4",
+  "tags": [
+    "damage",
+    "audio"
+  ],
+  "install": "optional"
+}

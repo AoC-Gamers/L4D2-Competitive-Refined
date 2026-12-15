@@ -1,0 +1,11 @@
+{
+  "name": "Blind Infected",
+  "version": "1.2.3",
+  "tags": [
+    "infected"
+  ],
+  "dependencies": [
+    "l4d2util"
+  ],
+  "install": "optional"
+}

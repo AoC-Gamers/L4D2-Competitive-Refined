@@ -1,0 +1,13 @@
+{
+  "name": "L4D2 Tank Damage Cvars",
+  "version": "2.1",
+  "tags": [
+    "tank",
+    "damage",
+    "server"
+  ],
+  "dependencies": [
+    "l4d2util"
+  ],
+  "install": "optional"
+}

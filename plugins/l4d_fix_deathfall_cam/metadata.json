@@ -1,0 +1,11 @@
+{
+  "name": "[L4D2] Fix DeathFall Camera",
+  "version": "1.6",
+  "tags": [
+    "fix"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "fixes"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Boomer Horde Equalizer (Refactored)",
+  "version": "1.6",
+  "tags": [
+    "infected"
+  ],
+  "dependencies": [
+    "boomer_horde_equalizer",
+    "left4dhooks",
+    "sourcescramble"
+  ],
+  "install": "optional"
+}

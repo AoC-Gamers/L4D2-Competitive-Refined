@@ -1,0 +1,9 @@
+{
+  "name": "L4D2 smoker drag damage interval",
+  "version": "2.4",
+  "tags": [
+    "infected",
+    "damage"
+  ],
+  "install": "optional"
+}

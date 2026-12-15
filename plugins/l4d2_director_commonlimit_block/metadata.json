@@ -1,0 +1,11 @@
+{
+  "name": "Director-scripted common limit blocker",
+  "version": "0.4",
+  "tags": [
+    "infected"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

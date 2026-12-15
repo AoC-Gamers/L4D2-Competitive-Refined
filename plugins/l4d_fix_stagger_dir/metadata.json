@@ -1,0 +1,12 @@
+{
+  "name": "[L4D & 2] Fix Stagger Direction",
+  "version": "1.2",
+  "tags": [
+    "fix",
+    "collision"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "fixes"
+}

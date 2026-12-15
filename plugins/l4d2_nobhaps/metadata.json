@@ -1,0 +1,12 @@
+{
+  "name": "Simple Anti-Bunnyhop",
+  "version": "0.5.1",
+  "tags": [
+    "gameplay"
+  ],
+  "dependencies": [
+    "l4d2util",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

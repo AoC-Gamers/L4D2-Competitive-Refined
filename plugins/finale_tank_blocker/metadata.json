@@ -1,0 +1,12 @@
+{
+  "name": "Finale Even-Numbered Tank Blocker",
+  "version": "2.1",
+  "tags": [
+    "tank",
+    "map"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

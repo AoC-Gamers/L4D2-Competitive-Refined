@@ -1,0 +1,11 @@
+{
+  "name": "Add Text To Readyup Panel",
+  "version": "1.2",
+  "tags": [
+    "gameplay"
+  ],
+  "dependencies": [
+    "readyup"
+  ],
+  "install": "optional"
+}

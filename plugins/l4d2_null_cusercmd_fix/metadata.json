@@ -1,0 +1,12 @@
+{
+  "name": "L4D2 Lag Compensation Null CUserCmd fix",
+  "version": "0.2",
+  "tags": [
+    "fix",
+    "server"
+  ],
+  "dependencies": [
+    "sourcescramble"
+  ],
+  "install": "fixes"
+}

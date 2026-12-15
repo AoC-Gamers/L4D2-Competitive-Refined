@@ -1,0 +1,12 @@
+{
+  "name": "L4D2 Infected Friendly Fire Disable",
+  "version": "2.1",
+  "tags": [
+    "infected",
+    "damage"
+  ],
+  "dependencies": [
+    "l4d2util"
+  ],
+  "install": "optional"
+}

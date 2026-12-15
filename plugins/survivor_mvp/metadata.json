@@ -1,0 +1,12 @@
+{
+  "name": "Survivor MVP notification",
+  "version": "0.3.4",
+  "tags": [
+    "statistics"
+  ],
+  "dependencies": [
+    "colors",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}

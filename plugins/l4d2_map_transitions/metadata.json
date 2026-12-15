@@ -1,0 +1,13 @@
+{
+  "name": "Map Transitions",
+  "version": "3.3",
+  "tags": [
+    "map"
+  ],
+  "dependencies": [
+    "colors",
+    "l4d2util",
+    "left4dhooks"
+  ],
+  "install": "optional"
+}
