@@ -7,7 +7,7 @@
 Use an x86-64 host with GNU Make, Python 3.9 or later and curl on the executable search path. Run the commands from the repository root. Native builds also require Git and an x86 toolchain.
 
 - Linux builds target **Ubuntu 24.04 LTS** as the minimum [server environment](installation.md#server-requirements). Use Ubuntu 24.04 LTS with `gcc-multilib`, `g++-multilib` and `binutils` to build for that baseline. Building on a newer distribution can introduce dependencies on newer library versions.
-- Windows requires Visual Studio C++ Build Tools with the Windows SDK. Use an x86 Native Tools prompt with `cl`, `link` and `dumpbin` on PATH and native Windows Python. Windows compilation remains unverified.
+- Windows requires Visual Studio C++ Build Tools with the Windows SDK. Use an x86 Native Tools prompt with `cl`, `link` and `dumpbin` on PATH and native Windows Python. The [first successful Windows build](https://github.com/AoC-Gamers/L4D2-Competitive-Refined/actions/runs/49466688075) used MSVC x86 on `windows-2022`.
 
 ### Full build
 

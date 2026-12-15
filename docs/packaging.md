@@ -17,7 +17,7 @@ The first command prepares the tools and SDKs. Once they are available, `make pa
 | Server OS | Development artifact |
 | --- | --- |
 | Linux (Ubuntu 24.04 LTS or later) | `dist/l4d2cr-linux-dev.zip` |
-| Windows | `dist/l4d2cr-win-dev.zip` (untested) |
+| Windows | `dist/l4d2cr-win-dev.zip` |
 
 Run `make validate-artifact` separately to compare the existing ZIP with the current binaries, resources, metadata and documentation. It needs the verified release archives, local build outputs, SDK headers and platform inspection tools. It does not rebuild or download dependencies. If inputs have changed, rerun `make package`.
 
