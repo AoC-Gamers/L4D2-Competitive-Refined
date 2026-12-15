@@ -2,7 +2,7 @@
 
 [Documentation](../README.md#documentation) · [Review issues](https://github.com/AoC-Gamers/L4D2-Competitive-Refined/issues?q=is%3Aissue+label%3Aupstream) · [Run the monitor](https://github.com/AoC-Gamers/L4D2-Competitive-Refined/actions/workflows/upstream.yml)
 
-The [monitor](../.github/workflows/upstream.yml) checks [SirPlease's Rework](https://github.com/SirPlease/L4D2-Competitive-Rework) at 00:17, 06:17, 12:17 and 18:17 UTC. You can also run **Monitor SirPlease updates** manually on `main`. Changes to the configuration, workflow or monitor script on `main` trigger an immediate check. GitHub may delay scheduled jobs.
+The [monitor](../.github/workflows/upstream.yml) checks [SirPlease's Rework](https://github.com/SirPlease/L4D2-Competitive-Rework) every Monday at 12:17 UTC. You can also run **Monitor SirPlease updates** manually on `main`. Changes to the configuration, workflow or monitor script on `main` trigger an immediate check. GitHub may delay scheduled jobs.
 
 The monitor reads [upstream.json](../upstream.json) from `main`. The `reviewed_commit` field records the last upstream commit the team evaluated, including changes it deliberately skipped. Keep the original import revision in the project README and each component's source attribution intact.
 

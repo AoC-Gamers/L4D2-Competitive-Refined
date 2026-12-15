@@ -2,7 +2,7 @@ name: Monitor SirPlease updates
 
 on:
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '17 12 * * 1'
   workflow_dispatch:
   push:
     branches: [main]
