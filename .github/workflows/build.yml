@@ -1,4 +1,4 @@
-name: Build development artifacts
+name: Build and release
 
 on:
   push:
@@ -11,8 +11,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: build-${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  group: build-${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   configure:
@@ -31,6 +31,8 @@ jobs:
         run: python3 -m unittest discover -s tests -p "test_package.py"
       - name: Test component overrides
         run: python3 -m unittest discover -s tests -p "test_overrides.py"
+      - name: Test release channels and integrity checks
+        run: python3 -m unittest discover -s tests -p "test_release.py"
       - id: config
         name: Check runners, versions and checksums
         env:
@@ -77,10 +79,22 @@ jobs:
           if (-not (Get-Command make -ErrorAction SilentlyContinue)) {
             choco install make --no-progress -y
           }
-      - uses: ilammy/msvc-dev-cmd@0b201ec74fa43914dc39ae48a89fd1d8cb592756 # v1
+      - name: Enable MSVC x86
         if: runner.os == 'Windows'
-        with:
-          arch: x86
+        shell: pwsh
+        run: |
+          $vswhere = "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe"
+          $vs = & $vswhere -latest -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath
+          if (!$vs) { throw 'Visual Studio C++ tools are missing' }
+          $previous = $env:Path -split ';'
+          & "$vs\Common7\Tools\Launch-VsDevShell.ps1" -Arch x86 -HostArch amd64 -SkipAutomaticLocation
+          if ($env:VSCMD_ARG_TGT_ARCH -ne 'x86') { throw 'MSVC must target x86' }
+          $added = @($env:Path -split ';' | Where-Object { $_ -and $_ -notin $previous })
+          [array]::Reverse($added)
+          $added >> $env:GITHUB_PATH
+          foreach ($key in 'INCLUDE','LIB','LIBPATH') {
+            "$key=$([Environment]::GetEnvironmentVariable($key))" >> $env:GITHUB_ENV
+          }
       - name: Select Make parallelism
         id: parallel
         shell: python
@@ -145,3 +159,20 @@ jobs:
           archive: false
           if-no-files-found: error
           overwrite: true
+
+  publish:
+    needs: artifacts
+    if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/develop')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Verify both artifacts and publish the channel
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/ci/publish.sh

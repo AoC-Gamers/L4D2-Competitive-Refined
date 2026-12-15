@@ -6,6 +6,10 @@ Linux servers require **Ubuntu 24.04 LTS or later** on x86-64 with 32-bit x86 ru
 
 CI builds one Linux ZIP on Ubuntu 24.04 LTS and [tests its native libraries](docs/ci.md#linux-compatibility) on Ubuntu 24.04 and 26.04 before upload.
 
+## Downloads
+
+Use the [latest release](https://github.com/AoC-Gamers/L4D2-Competitive-Refined/releases/latest) for the default `main` branch or the [development prerelease](https://github.com/AoC-Gamers/L4D2-Competitive-Refined/releases/tag/channel/develop) to test changes from `develop`. Download the ZIP for your server OS and check it against `SHA256SUMS` before following the [installation guide](docs/installation.md). Each [channel](docs/ci.md#release-channels) tracks its most recent successful publication.
+
 ## Credits
 
 This project builds on **[L4D2 Competitive Rework](https://github.com/SirPlease/L4D2-Competitive-Rework)** by **[SirPlease](https://github.com/SirPlease)** and its contributors. Thank you for developing and maintaining the competitive configurations and server tools that made this project possible.

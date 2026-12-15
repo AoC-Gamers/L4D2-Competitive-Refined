@@ -2,7 +2,7 @@
 
 [Documentation](../README.md#documentation) · [Development](development.md) · [Packaging](packaging.md)
 
-The [build workflow](../.github/workflows/build.yml) runs on pushes and pull requests targeting `develop` or `main`, and on manual dispatch. Both branches currently produce development builds. The workflow has read-only repository permissions. It creates Actions artifacts without tagging commits, creating releases or deploying files.
+The [build workflow](../.github/workflows/build.yml) runs on pushes and pull requests targeting `develop` or `main`, and on manual dispatch. Only branch pushes can publish releases. Pull requests and manual runs build and validate artifacts with read-only permissions. No job deploys to a server.
 
 ## Variables
 
@@ -38,7 +38,7 @@ The configuration job runs [override](overrides.md) and package tests plus `make
 
 One configuration job prepares a two-entry matrix. Linux and Windows run independently with fail-fast disabled. The Linux build uses the fixed `ubuntu-24.04` runner to target the [minimum server version](installation.md#server-requirements). The previous `L4D2_EXT_LINUX_RUNNER` variable has no effect. Each platform keeps the same runner and workspace from checkout through upload.
 
-1. Check out the triggering revision and prepare Python, GNU Make and the x86 toolchain. Linux uses GCC multilib and Windows uses MSVC x86.
+1. Check out the triggering revision and prepare Python, GNU Make and the x86 toolchain. Linux uses GCC multilib. Windows locates Visual Studio 2022 with `vswhere` and runs `Launch-VsDevShell.ps1` with an x64 host and x86 target. The workflow passes the compiler paths, include directories and libraries to later Make steps.
 2. Restore the seven independent caches described below. Run `make deps` once to verify cached inputs and fetch missing dependencies.
 3. Run `make build`. Both setup and compilation use up to four parallel Make jobs, limited by the CPUs available to the runner.
 4. Run `make -o build package` to package the binaries just compiled in this workspace. The GNU Make `-o build` flag skips the build prerequisite for this step only. For local use, run `make package` to rebuild normally.
@@ -69,6 +69,17 @@ Each key includes the runner label and platform. Separate SourceMod and Metamod:
 
 Changing one SDK revision invalidates only its cache on each platform. Changes to unrelated settings and documentation leave the keys intact. If the stored format changes, bump the affected key prefix in the workflow.
 
+## Release channels
+
+| Push to | GitHub Release | Linux | Windows |
+| --- | --- | --- | --- |
+| `main` (default) | [channel/latest](https://github.com/AoC-Gamers/L4D2-Competitive-Refined/releases/latest) | `l4d2cr-linux-latest.zip` | `l4d2cr-win-latest.zip` |
+| `develop` | [channel/develop](https://github.com/AoC-Gamers/L4D2-Competitive-Refined/releases/tag/channel/develop) (prerelease) | `l4d2cr-linux-dev.zip` | `l4d2cr-win-dev.zip` |
+
+Only the `publish` job has `contents: write`. It waits for both platforms, including both Ubuntu checks. The [publisher](../scripts/ci/publish.sh) downloads the two original ZIPs by artifact ID from the current run, checks their SHA-256 digests against Actions and verifies the commit, OS and x86 architecture in each manifest. The main channel changes the filenames only. Both channels include `SHA256SUMS`. To check both downloads in the same directory, run `sha256sum --check SHA256SUMS`.
+
+Each channel reuses its release and moves its tag to the published commit. The publisher skips commits that are no longer at the branch tip. The release notes link the exact source archive and workflow run. Save the commit and checksums when you need to identify an older installation. Rerun a failed push workflow on the current tip to retry publication.
+
 ## Downloads
 
-Open **Actions → Build development artifacts → run → Artifacts** and select `l4d2cr-linux-dev.zip` or `l4d2cr-win-dev.zip`. The job summary links the project source ZIP at the checked-out revision and the matching framework tags. Follow the [installation guide](installation.md) to choose which directories to copy. The package log prints the SHA-256. A passing build verifies the package against its inputs. Server loading and gameplay require separate tests.
+Open **Actions → Build and release → run → Artifacts** and select `l4d2cr-linux-dev.zip` or `l4d2cr-win-dev.zip`. The job summary links the project source ZIP at the checked-out revision and the matching framework tags. Follow the [installation guide](installation.md) to choose which directories to copy. The package log prints the SHA-256. A passing build verifies the package against its inputs. Server loading and gameplay require separate tests.
