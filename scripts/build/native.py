@@ -65,7 +65,7 @@ def compile_native(component, metadata, target, *, extra_includes=(), extra_defi
         "public/vstdlib", "public/tier0", "public/tier1", "public/game/server",
         "public/toolframework", "game/shared", "common"])
     defines = ["NDEBUG", "SOURCE_ENGINE=15", "SE_LEFT4DEAD2=15", "_L4D2",
-               "NETWORK_VARS_ENABLED", "NO_HOOK_MALLOC", "NO_MALLOC_OVERRIDE"]
+               "NETWORK_VARS_ENABLED"]
     if kind == "extensions":
         defines += ["SOURCEMOD_BUILD", "SDK_EXPORTS", "HAVE_STRING_H"]
     if WINDOWS:
@@ -75,7 +75,9 @@ def compile_native(component, metadata, target, *, extra_includes=(), extra_defi
         libs = [HL / "lib/public" / (lib + ".lib") for lib in ["tier1", "mathlib", "tier0", "vstdlib"]]
         link = ["/link", "/MACHINE:X86", "legacy_stdio_definitions.lib", "user32.lib", "advapi32.lib"]
     else:
-        defines += ["_LINUX", "POSIX", "COMPILER_GCC", "HAVE_STDINT_H", "GNUC",
+        # The Windows SDK exposes g_pMemAlloc to Actions only with allocator overrides enabled.
+        defines += ["NO_HOOK_MALLOC", "NO_MALLOC_OVERRIDE",
+                    "_LINUX", "POSIX", "COMPILER_GCC", "HAVE_STDINT_H", "GNUC",
                     "stricmp=strcasecmp", "_stricmp=strcasecmp", "strnicmp=strncasecmp",
                     "_strnicmp=strncasecmp", "_snprintf=snprintf", "_vsnprintf=vsnprintf",
                     "_alloca=alloca", "strcmpi=strcasecmp"]
