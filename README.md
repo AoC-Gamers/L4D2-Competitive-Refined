@@ -72,6 +72,7 @@ These components provide headers for compilation. The runtime ZIP carries their 
 | --- | --- |
 | [Plugin catalog](docs/plugins.md) | Locate each plugin, its installation path, public API and individual documentation. |
 | [Development](docs/development.md) | Build the example, change a component and verify the result. |
+| [SirPlease updates](docs/upstream.md) | Follow upstream notifications, review changes and advance the reviewed commit. |
 | [Continuous integration](docs/ci.md) | Configure GitHub Actions variables and download verified Linux and Windows ZIPs. |
 | [Manual configurations](cfg/README.md) | Choose a competitive profile, edit shared CFGs and check their dependencies. |
 | [Map VScripts](metamod/stripper/README.md#map-vscripts) | Check which finales apply across profiles, review exclusions and test map behavior. |

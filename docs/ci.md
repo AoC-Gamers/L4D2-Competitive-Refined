@@ -4,6 +4,8 @@
 
 The [build workflow](../.github/workflows/build.yml) runs on pushes and pull requests targeting `develop` or `main`, and on manual dispatch. Only branch pushes can publish releases. Pull requests and manual runs build and validate artifacts with read-only permissions. No job deploys to a server.
 
+The independent [upstream monitor](upstream.md) checks SirPlease for changes every six hours and maintains a GitHub review issue. Its scheduled checks run separately from the build and release jobs.
+
 ## Variables
 
 The [configuration step](../scripts/ci/configure.py) resolves the build settings once before either platform starts. Make receives the same eleven public values on both platforms. No local `.env`, secret file or personal compiler path is transferred.

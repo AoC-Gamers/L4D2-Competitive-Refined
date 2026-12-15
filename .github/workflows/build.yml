@@ -33,6 +33,8 @@ jobs:
         run: python3 -m unittest discover -s tests -p "test_overrides.py"
       - name: Test release channels and integrity checks
         run: python3 -m unittest discover -s tests -p "test_release.py"
+      - name: Test upstream review notifications offline
+        run: python3 -m unittest discover -s tests -p "test_upstream.py"
       - id: config
         name: Check runners, versions and checksums
         env:
