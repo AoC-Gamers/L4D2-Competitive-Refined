@@ -16,6 +16,8 @@ This project builds on **[L4D2 Competitive Rework](https://github.com/SirPlease/
 
 The initial import uses [Rework revision `85139a24`](https://github.com/SirPlease/L4D2-Competitive-Rework/tree/85139a242fafc913add3862c7066880b0ed9b991) as its reference. Each component README credits the original authors and links to the source revision used here. See the [redistribution review](docs/packaging.md#redistribution-review) for outstanding license questions.
 
+The [AoC migration](docs/aoc-migration.md) incorporates the maintained plugin changes from [Lechuga and AoC-Gamers](https://github.com/AoC-Gamers/L4D2-Competitive-Rework-Override/tree/0c38a0de748389822988fa20d13ff1f65e3e7fdc). Refined builds them directly from this repository.
+
 ## Project status
 
 The Linux and Windows builds each produce 230 [SourcePawn plugins](docs/plugins.md), six SourceMod extensions, L4DToolZ, Stripper:Source and Tickrate Enabler. The [25 competitive profiles](cfg/README.md#competitive-profiles) are available through Match Vote. [GitHub Actions](https://github.com/AoC-Gamers/L4D2-Competitive-Refined/actions/workflows/build.yml) builds and validates one ZIP per server OS. Server loading and gameplay still need verification in SRCDS. It includes the L4D2 x86 runtime files from official SourceMod and Metamod:Source releases in `base/` and the project files in `competitive/`. The minimal `refined` profile exercises [Confogl](plugins/confoglcompmod/README.md) and [Plugin Manager](plugins/plugin_manager/README.md) with [Left 4 DHooks](plugins/left4dhooks/README.md) and [Match Vote](plugins/match_vote/README.md). Install the dedicated game server separately.
@@ -43,7 +45,8 @@ After `make deps`, run `make package` to rebuild the components and write a veri
 | [extensions/](extensions/) | Native SourceMod extensions | [CollisionHook](extensions/collisionhook/README.md) |
 | [metamod/](metamod/) | Metamod:Source plugins | [L4DToolZ](metamod/l4dtoolz/README.md) and [Stripper:Source](metamod/stripper/README.md) |
 | [vsp/](vsp/) | Valve Server Plugins | [Tickrate Enabler](vsp/tickrate_enabler/README.md) |
-| [libraries/](libraries/) | Shared SourcePawn and native libraries | [Colors](libraries/colors/README.md) and [CDetour](libraries/sm_detours/README.md) |
+| [libraries/](libraries/) | Shared SourcePawn and native libraries | [SteamIDTools](libraries/steamidtools/README.md) | `<steamidtools>` and its adapters | Steam identity conversion and client lookups |
+| [Colors](libraries/colors/README.md) and [CDetour](libraries/sm_detours/README.md) |
 
 ### SourceMod extensions
 
@@ -60,6 +63,7 @@ After `make deps`, run `make package` to rebuild the components and write a veri
 
 | Component | Include | Use |
 | --- | --- | --- |
+| [SteamIDTools](libraries/steamidtools/README.md) | `<steamidtools>` and its adapters | Steam identity conversion and client lookups |
 | [Colors](libraries/colors/README.md) | `<colors>` | Chat formatting |
 | [L4D2 Utilities](libraries/l4d2util/README.md) | `<l4d2util>` or a module | Shared constants and helper functions |
 | [Health and Temporary Bonus API](libraries/l4d2_health_temp_bonus/README.md) | `<l4d2_health_temp_bonus>` | Interface for an optional scoring plugin that is absent from this distribution |
@@ -71,6 +75,7 @@ These components provide headers for compilation. The runtime ZIP carries their 
 | Guide | Use it to… |
 | --- | --- |
 | [Plugin catalog](docs/plugins.md) | Locate each plugin, its installation path, public API and individual documentation. |
+| [Migrating from AoC Override](docs/aoc-migration.md) | Update profiles, plugin APIs and server settings together. |
 | [Development](docs/development.md) | Build the example, change a component and verify the result. |
 | [SirPlease updates](docs/upstream.md) | Follow upstream notifications, review changes and advance the reviewed commit. |
 | [Continuous integration](docs/ci.md) | Configure GitHub Actions variables and download verified Linux and Windows ZIPs. |

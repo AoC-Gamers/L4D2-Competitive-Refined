@@ -4,29 +4,37 @@
 	{
 		"chi"		"{blue}开启{default}"
 	}
-	
+
 	"off"
 	{
 		"chi"		"{red}关闭{default}"
 	}
-	
-	"Notify_SpechudState"
+
+	"Notify_SpechudStateOn"
 	{
-		"#format"	"{1:t}"
-		"chi"		"<{olive}HUD{default}> 旁观面板已 {1}"
+		"chi"		"<{olive}HUD{default}> 旁观面板已 {blue}开启{default}"
 	}
-	
-	"Notify_TankhudState"
+
+	"Notify_SpechudStateOff"
 	{
-		"#format"	"{1:t}"
-		"chi"		"<{olive}HUD{default}> 坦克HUD现在为 {1}"
+		"chi"		"<{olive}HUD{default}> 旁观面板已 {red}关闭{default}"
 	}
-	
+
+	"Notify_TankhudStateOn"
+	{
+		"chi"		"<{olive}HUD{default}> 坦克HUD现在为 {blue}开启{default}"
+	}
+
+	"Notify_TankhudStateOff"
+	{
+		"chi"		"<{olive}HUD{default}> 坦克HUD现在为 {red}关闭{default}"
+	}
+
 	"Notify_SpechudUsage"
 	{
 		"chi"		"<{olive}HUD{default}> 聊天输入 {green}!spechud{default} 切换 {blue}旁观面板开关"
 	}
-	
+
 	"Notify_TankhudUsage"
 	{
 		"chi"		"<{olive}HUD{default}> 聊天输入 {green}!tankhud{default} 切换 {red}Tank 面板开关"

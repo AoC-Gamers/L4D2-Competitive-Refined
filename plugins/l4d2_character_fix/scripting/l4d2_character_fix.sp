@@ -6,27 +6,27 @@
 #define TEAM_SURVIVOR 2
 #define TEAM_INFECTED 3
 
-ConVar g_hCvarMaxZombies = null;
+ConVar g_cvMaxZombies = null;
 
 public Plugin myinfo =
 {
 	name = "Character Fix",
 	author = "someone",
-	version = "0.2.1",
+	version = "0.2.2",
 	description = "Fixes character change exploit in 1v1, 2v2, 3v3",
-	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
+	url = "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 };
 
 public void OnPluginStart()
 {
 	AddCommandListener(TeamCmd, "jointeam");
 
-	g_hCvarMaxZombies = FindConVar("z_max_player_zombies");
+	g_cvMaxZombies = FindConVar("z_max_player_zombies");
 }
 
 Action TeamCmd(int iClient, const char[] sCommand, int iArgc)
 {
-	if (!iClient || !IsClientInGame(iClient) || iArgc < 1) {
+	if (iClient <= 0 || iClient > MaxClients || !IsClientInGame(iClient) || iArgc < 1) {
 		return Plugin_Continue;
 	}
 
@@ -34,11 +34,11 @@ Action TeamCmd(int iClient, const char[] sCommand, int iArgc)
 	GetCmdArg(1, sBuffer, sizeof(sBuffer));
 	int iNewteam = StringToInt(sBuffer);
 
-	if (GetClientTeam(iClient) == TEAM_SURVIVOR 
-		&& (strcmp("Infected", sBuffer, false) == 0 
+	if (GetClientTeam(iClient) == TEAM_SURVIVOR
+		&& (strcmp("Infected", sBuffer, false) == 0
 		|| iNewteam == TEAM_INFECTED)
 	) {
-		if (GetInfectedCount() >= g_hCvarMaxZombies.IntValue) {
+		if (GetInfectedCount() >= g_cvMaxZombies.IntValue) {
 			return Plugin_Handled;
 		}
 	}

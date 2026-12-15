@@ -227,8 +227,26 @@ def check_profile(profile, loads, settings, off):
             raise ValueError(f"{profile}: load Penalty Bonus before Holdout Bonus")
     scoring = {"optional/l4d2_scoremod.smx", "optional/l4d2_hybrid_scoremod.smx",
                "optional/l4d2_hybrid_scoremod_zone.smx"}
-    if len(scoring.intersection(loads)) != 1:
+    selected = scoring.intersection(loads)
+    if len(selected) != 1:
         raise ValueError(f"{profile}: expected one scoring plugin")
+    if "optional/l4d2_hybrid_scoremod.smx" in selected:
+        modes = []
+        for words in settings:
+            if len(words) < 2 or words[0].lower() != "confogl_addcvar":
+                continue
+            name = words[1].lower()
+            if name == "smplus_mode":
+                modes.append(words[2:])
+            if name.startswith("sm2_") or name in {
+                "sm_enable", "sm_healthbonusratio", "sm_survivalbonusratio", "sm_mapmulti",
+                "sm_custommaxdistance", "sm_first_aid_heal_percent", "sm_pain_pills_health_value",
+                "sm_adrenaline_health_buffer", "sm_tempmulti_incap_0", "sm_tempmulti_incap_1",
+                "sm_tempmulti_incap_2", "smplus_zone_mode",
+            }:
+                raise ValueError(f"{profile}: obsolete scoring ConVar {words[1]}")
+        if len(modes) != 1 or modes[0] not in (["0"], ["1"], ["2"]):
+            raise ValueError(f"{profile}: expected exactly one smplus_mode (0, 1 or 2)")
     if ["confogl_startclientchecking"] not in settings:
         raise ValueError(f"{profile}: missing client checks")
     if not off or off[-1] != ["pm_unload_plugins", "refresh"]:

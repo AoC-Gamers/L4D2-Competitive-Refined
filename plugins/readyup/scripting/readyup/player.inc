@@ -19,7 +19,7 @@ bool SetPlayerReady(int client, bool ready)
 {
 	bool prev = isPlayerReady[client];
 	isPlayerReady[client] = ready;
-	
+
 	if (prev && !ready)
 	{
 		if (g_hPlayerUnreadyForward.FunctionCount)
@@ -38,7 +38,7 @@ bool SetPlayerReady(int client, bool ready)
 			Call_Finish();
 		}
 	}
-	
+
 	return prev;
 }
 
@@ -77,20 +77,6 @@ bool IsPlayerAfk(int client)
 	return GetEngineTime() - buttonTime[client] > AFK_DURATION;
 }
 
-void GetClientFixedName(int client, char[] name, int length)
-{
-	GetClientName(client, name, length);
-
-	if (name[0] == '[')
-	{
-		char temp[MAX_NAME_LENGTH];
-		strcopy(temp, sizeof(temp), name);
-		temp[sizeof(temp)-2] = 0;
-		strcopy(name[1], length-1, temp);
-		name[0] = ' ';
-	}
-}
-
 void SetClientFrozen(int client, bool freeze)
 {
 	SetEntityMoveType(client, freeze ? MOVETYPE_NONE : (GetClientTeam(client) == L4D2Team_Spectator ? MOVETYPE_NOCLIP : MOVETYPE_WALK));
@@ -98,8 +84,10 @@ void SetClientFrozen(int client, bool freeze)
 
 bool IsPlayer(int client)
 {
-	if (!client || !IsClientInGame(client))
+	if (client <= 0 || client > MaxClients || !IsClientInGame(client))
+	{
 		return false;
+	}
 
 	int team = GetClientTeam(client);
 	return (team == L4D2Team_Survivor || team == L4D2Team_Infected);
@@ -125,7 +113,7 @@ void ReturnPlayerToSaferoom(int client, bool flagsSet = true)
 	{
 		SetCommandFlags("warp_to_start_area", warp_flags);
 	}
-	
+
 	TeleportEntity(client, NULL_VECTOR, NULL_VECTOR, NULL_VELOCITY);
 	SetEntPropFloat(client, Prop_Send, "m_flFallVelocity", 0.0);
 }

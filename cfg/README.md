@@ -21,6 +21,10 @@ Use `!match` to open the menu or run `sm_forcematch <id>` at the server console.
 | Apex 1.1.2 | [apex](cfgogl/apex/) | — | `apex` |
 | ZoneHunters 2.9.2b | [zonehunters](cfgogl/zonehunters/) | [zh3v3](cfgogl/zh3v3/), [zh2v2](cfgogl/zh2v2/), [zh1v1](cfgogl/zh1v1/) | `zonemod` |
 
+## Scoring
+
+All 25 profiles load `optional/l4d2_hybrid_scoremod.smx`. Each family sets `confogl_addcvar smplus_mode` once in its shared settings or its own CFG. Apex, Deadman and Promod Elite use `0`. Acemod RV and Equilibrium use `1`. The other five families use `2`. Smaller team variants inherit the parent settings. See the [ConVar migration table](../docs/aoc-migration.md#scoring).
+
 ## Match cycle
 
 1. [Plugin Manager](../plugins/plugin_manager/README.md) protects itself and the entries in [protectedplugins.cfg](protectedplugins.cfg). [Confogl](../plugins/confoglcompmod/README.md) unloads unprotected plugins during transitions.
@@ -44,7 +48,7 @@ Run `make validate-cfg` to check the menu, paths, shared files, plugin lists, sc
 
 [SirPlease and contributors, Competitive Rework at 85139a24](https://github.com/SirPlease/L4D2-Competitive-Rework/tree/85139a242fafc913add3862c7066880b0ed9b991/cfg) supplied the competitive profiles and shared lists. The headers credit Sir (ZoneMod, Retro, ZoneHunters and Apex), robex (NeoMod), Spoon (NextMod), Visor and Derpduck (Acemod Revamped), Jacob, Epilimic, Stabby, CircleSquared and NF (ProMod and Deadman), and the Equilibrium contributors including Visor, Jahze, ProdigySim, Vintik, CanadaRox, Blade, Tabun, Stabby and Sir. Further credits including Forgetest and A1m remain in the original files.
 
-Refined removed stray backslashes before the first comment in `eq/shared_plugins.cfg`, added the two comment-only Confogl files and kept a separate test profile. The competitive rules and menu entries are unchanged.
+Refined removed stray backslashes before the first comment in `eq/shared_plugins.cfg`, added the two comment-only Confogl files and kept a separate test profile. The [AoC integration](../docs/aoc-migration.md) changed scoring plugin loads and ConVar names while preserving the menu and configured bonus values.
 
 Lechuga provided the four rate presets in [AoC-L4D2-Competitive, revision d2531797](https://github.com/AoC-Gamers/AoC-L4D2-Competitive/tree/d25317977c912900ee65eaa0e3caa013d38c5b7c/left4dead2/cfg/server_rate). Refined retains the rate, interpolation and network pacing values from [Lechuga’s original configuration](https://github.com/lechuga16/aoc_gamers_server), version 2.0. Refined adapted the comments and formatting, moved `fps_max` to `autoexec.cfg` and adjusted [NextBot timing](../docs/tickrate.md) in each rate preset. Refined changed the [door speed multipliers](../docs/door-speed.md) from `1.3` to `1.67` for T100 and from `1.6` to `2.0` for T120. T30 and T60 retain the AoC value of `1.0`. The optional startup and per-map examples follow the AoC layout and reference [SirPlease's server settings](https://github.com/SirPlease/L4D2-Competitive-Rework/blob/85139a242fafc913add3862c7066880b0ed9b991/cfg/server.cfg).
 

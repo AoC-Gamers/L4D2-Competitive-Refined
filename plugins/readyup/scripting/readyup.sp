@@ -9,7 +9,7 @@
 #undef REQUIRE_PLUGIN
 #include <caster_system>
 
-#define PLUGIN_VERSION "10.3.1"
+#define PLUGIN_VERSION "10.3.2"
 
 public Plugin myinfo =
 {
@@ -17,7 +17,7 @@ public Plugin myinfo =
 	author = "CanadaRox, Target",
 	description = "New and improved ready-up plugin with optimal for convenience.",
 	version = PLUGIN_VERSION,
-	url = "https://github.com/Target5150/MoYu_Server_Stupid_Plugins"
+	url = "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 };
 
 // ========================
@@ -72,7 +72,7 @@ ConVar
 	sv_infinite_primary_ammo;
 
 // Plugin Cvars
-ConVar 
+ConVar
 	// basic
 	l4d_ready_enabled, l4d_ready_cfg_name, l4d_ready_server_cvar, l4d_ready_max_players, l4d_ready_autoready,
 	// game
@@ -92,7 +92,7 @@ Footer
 	nativeFooter;
 float
 	fStartTimestamp;
-	
+
 // Standard Ready Up
 int
 	readyUpMode;
@@ -100,8 +100,7 @@ bool
 	inLiveCountdown,
 	inReadyUp,
 	isForceStart,
-	readySurvFreeze,
-	hasInfectedTeam;
+	readySurvFreeze;
 
 // Spectate Fix
 Handle g_hChangeTeamTimer[MAXPLAYERS+1];
@@ -116,19 +115,53 @@ enum disruptType
 	teamShuffle,
 	playerDisconn,
 	adminAbort,
-	
+
 	disruptType_SIZE
 };
 
 // FIXME: Global const array requires static keyword, then how could I share it between modules?
-//static const char g_sDisruptReason[disruptType_SIZE][] = 
-char g_sDisruptReason[disruptType_SIZE][] = 
+//static const char g_sDisruptReason[disruptType_SIZE][] =
+char g_sDisruptReason[disruptType_SIZE][] =
 {
 	"Player marked unready",
 	"Player switched team",
 	"Player disconnected",
 	"Admin aborted"
 };
+
+bool ValvePanel_ShiftInvalidString(char[] str, int maxlen)
+{
+	switch (str[0])
+	{
+		case '[':
+		{
+			char[] temp = new char[maxlen];
+			strcopy(temp, maxlen, str) + 1;
+
+			int size = strcopy(str[1], maxlen - 1, temp) + 1;
+
+			str[0] = ' ';
+			str[size < maxlen ? size : maxlen - 1] = '\0';
+
+			return true;
+		}
+	}
+
+	return false;
+}
+
+void GetClientFixedName(int client, char[] name, int length, bool truncate = false)
+{
+	GetClientName(client, name, length);
+
+	ValvePanel_ShiftInvalidString(name, length);
+
+	if (truncate && strlen(name) > 18)
+	{
+		name[15] = name[16] = name[17] = '.';
+		name[18] = 0;
+	}
+}
 
 // Sub modules are included here
 #include "readyup/action.inc"
@@ -155,15 +188,15 @@ public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max
 public void OnPluginStart()
 {
 	LoadTranslation();
-	
+
 	SetupConVars();
 	SetupCommands();
-	
+
 	nativeFooter = new Footer();
-	
+
 	readySurvFreeze = l4d_ready_survivor_freeze.BoolValue;
 	l4d_ready_survivor_freeze.AddChangeHook(CvarChg_SurvFreeze);
-	
+
 	l4d_ready_server_cvar.AddChangeHook(CvarChg_ServerCvar);
 
 	HookEvent("round_start",			RoundStart_Event, EventHookMode_Pre);
@@ -173,6 +206,32 @@ public void OnPluginStart()
 
 public void OnPluginEnd()
 {
+	UnhookEvent("round_start", RoundStart_Event, EventHookMode_Pre);
+	UnhookEvent("player_team", PlayerTeam_Event, EventHookMode_Post);
+	UnhookEvent("gameinstructor_draw", GameInstructorDraw_Event, EventHookMode_PostNoCopy);
+
+	l4d_ready_survivor_freeze.RemoveChangeHook(CvarChg_SurvFreeze);
+	l4d_ready_server_cvar.RemoveChangeHook(CvarChg_ServerCvar);
+
+	ToggleCommandListeners(false);
+
+	for (int client = 1; client <= MaxClients; client++)
+	{
+		delete g_hChangeTeamTimer[client];
+		g_hChangeTeamTimer[client] = null;
+	}
+
+	delete nativeFooter;
+	delete g_hPreInitiateForward;
+	delete g_hInitiateForward;
+	delete g_hPreCountdownForward;
+	delete g_hCountdownForward;
+	delete g_hPreLiveForward;
+	delete g_hLiveForward;
+	delete g_hCountdownCancelledForward;
+	delete g_hPlayerReadyForward;
+	delete g_hPlayerUnreadyForward;
+
 	InitiateLive(false);
 }
 
@@ -207,7 +266,7 @@ void FindCasterSystem()
 void CvarChg_SurvFreeze(ConVar convar, const char[] oldValue, const char[] newValue)
 {
 	readySurvFreeze = convar.BoolValue;
-	
+
 	if (inReadyUp)
 	{
 		ReturnTeamToSaferoom(L4D2Team_Survivor);
@@ -241,24 +300,24 @@ void PlayerTeam_Event(Event event, const char[] name, bool dontBroadcast)
 	int client = GetClientOfUserId(userid);
 	if (!client || IsFakeClient(client))
 		return;
-	
+
 	SetButtonTime(client);
-	
+
 	if (!inReadyUp) return;
-	
+
 	SetPlayerReady(client, false);
-	
+
 	if (isForceStart)
 		return;
-	
+
 	int team = event.GetInt("team");
 	int oldteam = event.GetInt("oldteam");
-	
+
 	if (team == L4D2Team_None && oldteam != L4D2Team_Spectator) // Player disconnecting
 	{
 		CancelFullReady(client, playerDisconn);
 	}
-	
+
 	else if (!g_hChangeTeamTimer[client]) // Player in-game swapping team
 	{
 		DataPack dp;
@@ -272,11 +331,11 @@ void PlayerTeam_Event(Event event, const char[] name, bool dontBroadcast)
 Action Timer_PlayerTeam(Handle timer, DataPack dp)
 {
 	dp.Reset();
-	
+
 	int client = dp.ReadCell();
 	int userid = dp.ReadCell();
 	int oldteam = dp.ReadCell();
-	
+
 	if (client == GetClientOfUserId(userid))
 	{
 		if (inLiveCountdown)
@@ -291,7 +350,7 @@ Action Timer_PlayerTeam(Handle timer, DataPack dp)
 			}
 		}
 	}
-	
+
 	g_hChangeTeamTimer[client] = null;
 
 	return Plugin_Stop;
@@ -304,7 +363,7 @@ Action Timer_PlayerTeam(Handle timer, DataPack dp)
 public void OnMapStart()
 {
 	PrecacheSounds();
-	
+
 	for (int client = 1; client <= MAXPLAYERS; client++)
 	{
 		g_hChangeTeamTimer[client] = null;
@@ -344,7 +403,7 @@ public void OnPlayerRunCmdPost(int client, int buttons, int impulse, const float
 		if (!IsFakeClient(client))
 		{
 			static int iLastMouse[MAXPLAYERS+1][2];
-			
+
 			// Mouse Movement Check
 			if (mouse[0] != iLastMouse[client][0] || mouse[1] != iLastMouse[client][1])
 			{
@@ -354,7 +413,7 @@ public void OnPlayerRunCmdPost(int client, int buttons, int impulse, const float
 			}
 			else if (buttons || impulse) SetButtonTime(client);
 		}
-		
+
 		if (GetClientTeam(client) == L4D2Team_Survivor)
 		{
 			if (readySurvFreeze || inLiveCountdown)
@@ -401,8 +460,9 @@ Action Vote_Callback(int client, const char[] command, int argc)
 {
 	// Fast ready / unready through default keybinds for voting
 	if (!client) return Plugin_Continue;
+	if (client < 1 || client > MaxClients || !IsClientInGame(client)) return Plugin_Continue;
 	if (BuiltinVote_IsVoteInProgress() && IsClientInBuiltinVotePool(client)) return Plugin_Continue;
-	
+
 	if (Game_IsVoteInProgress())
 	{
 		int voteteam = Game_GetVoteTeam();
@@ -411,7 +471,7 @@ Action Vote_Callback(int client, const char[] command, int argc)
 			return Plugin_Continue;
 		}
 	}
-	
+
 	char sArg[8];
 	GetCmdArg(1, sArg, sizeof(sArg));
 	if (strcmp(sArg, "Yes", false) == 0)

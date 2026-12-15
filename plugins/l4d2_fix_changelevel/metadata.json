@@ -1,7 +1,8 @@
 {
   "name": "[L4D2] Fix Changelevel",
-  "version": "1.3",
+  "version": "1.3.2",
   "tags": [
+    "api",
     "fix",
     "map"
   ],

@@ -8,6 +8,10 @@ static int
 	s_autoStartDelay,
 	s_expireTime;
 
+static bool
+	s_hasInfectedTeam,
+	s_directorNoSpecials;
+
 static Handle
 	s_readyCountdownTimer,
 	s_autoStartTimer;
@@ -18,46 +22,49 @@ void InitiateReadyUp(bool real = true)
 	{
 		readyUpMode = l4d_ready_enabled.IntValue;
 		if (!readyUpMode) return;
-		
-		hasInfectedTeam = L4D_HasPlayerControlledZombies();
-		
+
+		s_hasInfectedTeam = L4D_HasPlayerControlledZombies();
+
 		UTIL_WrapperForward(g_hPreInitiateForward);
-		
+
 		for (int i = 1; i <= MaxClients; i++)
 		{
 			SetPlayerReady(i, false);
 		}
-		
+
 		InitPanel();
 		UpdatePanel();
 	}
-	
+
+	if (!inReadyUp)
+		s_directorNoSpecials = director_no_specials.BoolValue;
+
 	inReadyUp = true;
 	inLiveCountdown = false;
 	isForceStart = false;
 	s_readyCountdownTimer = null;
-	
+
 	fStartTimestamp = GetGameTime();
-	
+
 	SetAllowSpawns(l4d_ready_disable_spawns.BoolValue);
 	CreateTimer(0.3, Timer_RestartCountdowns, false, TIMER_FLAG_NO_MAPCHANGE);
-	
+
 	sv_infinite_primary_ammo.SetBool(true, .notify = false);
 	god.SetBool(true, .notify = false);
 	sb_stop.SetBool(true, .notify = false);
-	
+
 	if (real)
 	{
 		nativeFooter.Clear();
-		
+
 		ToggleCommandListeners(true);
-		
+
 		if (readyUpMode == ReadyMode_AutoStart)
 		{
 			s_expireTime = l4d_ready_autostart_wait.IntValue;
 			CreateTimer(1.0, Timer_AutoStartHelper, _, TIMER_FLAG_NO_MAPCHANGE | TIMER_REPEAT);
 		}
-		
+
 		UTIL_WrapperForward(g_hInitiateForward);
 	}
 }
@@ -68,28 +75,33 @@ void InitiateLive(bool real = true)
 	{
 		UTIL_WrapperForward(g_hPreLiveForward);
 	}
-	
+
+	if (inReadyUp)
+		SetAllowSpawns(s_directorNoSpecials);
+
 	inReadyUp = false;
 	inLiveCountdown = false;
 	isForceStart = false;
-	
+
 	SetTeamFrozen(L4D2Team_Survivor, false);
-	
+
 	sv_infinite_primary_ammo.SetBool(false, .notify = false);
 	god.SetBool(false, .notify = false);
 	sb_stop.SetBool(false, .notify = false);
-	
+
 	ToggleCommandListeners(false);
-	
+
 	if (real)
 	{
-		ClearSurvivorProgress();
+		if (s_hasInfectedTeam)
+			ClearSurvivorProgress();
+
 		ResetSurvivorState();
 		RestartCountdowns(true);
-		
+
 		UTIL_WrapperForward(g_hLiveForward);
 	}
-	
+
 	s_readyCountdownTimer = null;
 }
 
@@ -98,13 +110,13 @@ void InitiateLiveCountdown()
 	if (s_readyCountdownTimer == null)
 	{
 		UTIL_WrapperForward(g_hPreCountdownForward);
-		
+
 		ReturnTeamToSaferoom(L4D2Team_Survivor);
 		PrintHintTextToAll("%t", "LiveCountdownBegin");
 		inLiveCountdown = true;
 		s_readyDelay = l4d_ready_delay.IntValue + l4d_ready_force_extra.IntValue * view_as<int>(isForceStart);
 		s_readyCountdownTimer = CreateTimer(1.0, ReadyCountdownDelay_Timer, _, TIMER_REPEAT|TIMER_FLAG_NO_MAPCHANGE);
-	
+
 		UTIL_WrapperForward(g_hCountdownForward);
 	}
 }
@@ -119,7 +131,7 @@ static Action ReadyCountdownDelay_Timer(Handle timer)
 		s_readyCountdownTimer = null;
 		return Plugin_Stop;
 	}
-	
+
 	PrintHintTextToAll("%t", "LiveCountdown", s_readyDelay);
 	PlayCountdownSound();
 	s_readyDelay--;
@@ -128,14 +140,14 @@ static Action ReadyCountdownDelay_Timer(Handle timer)
 
 static Action Timer_AutoStartHelper(Handle timer)
 {
-	if (GetSeriousClientCount(true) <= GetMaxAllowedPlayers() * l4d_ready_autostart_min.FloatValue)
+	if (GetSeriousClientCount(true) <= GetMaxAllowedPlayers(s_hasInfectedTeam) * l4d_ready_autostart_min.FloatValue)
 	{
 		// not enough players in game
 		s_expireTime = l4d_ready_autostart_wait.IntValue;
 		PrintHintTextToAll("%t", "AutoStartNotEnoughPlayers");
 		return Plugin_Continue;
 	}
-	
+
 	if (IsAnyPlayerLoading())
 	{
 		if (s_expireTime > 0)
@@ -145,7 +157,7 @@ static Action Timer_AutoStartHelper(Handle timer)
 			return Plugin_Continue;
 		}
 	}
-	
+
 	CreateTimer(8.0, Timer_InitiateAutoStart, _, TIMER_FLAG_NO_MAPCHANGE);
 	return Plugin_Stop;
 }
@@ -163,7 +175,7 @@ void InitiateAutoStart(bool real = true)
 		s_autoStartTimer = null;
 		return;
 	}
-	
+
 	if (s_autoStartTimer == null)
 	{
 		PrintHintTextToAll("%t", "InitiateAutoStart");
@@ -180,7 +192,7 @@ static Action AutoStartDelay_Timer(Handle timer)
 		InitiateLiveCountdown();
 		return Plugin_Stop;
 	}
-	
+
 	PrintHintTextToAll("%t", "AutoStartCountdown", s_autoStartDelay);
 	PlayAutoStartSound();
 	s_autoStartDelay--;
@@ -191,11 +203,11 @@ bool CheckFullReady()
 {
 	if (readyUpMode == ReadyMode_AutoStart)
 		return false;
-	
+
 	int survReadyCount = 0, infReadyCount = 0;
 	for (int i = 1; i <= MaxClients; i++)
 	{
-		if (IsClientInGame(i) && IsPlayerReady(i))
+		if (IsClientInGame(i) && IsPlayerReady(i) && (s_hasInfectedTeam || !IsFakeClient(i)))
 		{
 			switch (GetClientTeam(i))
 			{
@@ -204,30 +216,30 @@ bool CheckFullReady()
 			}
 		}
 	}
-	
+
 	if (readyUpMode == ReadyMode_TeamReady)
-		return survReadyCount && (infReadyCount || !hasInfectedTeam);
-	
-	if (!hasInfectedTeam)
-		return survReadyCount && survReadyCount >= GetTeamHumanCount(L4D2Team_Survivor);
-	
+		return survReadyCount && (infReadyCount || !s_hasInfectedTeam);
+
+	if (!s_hasInfectedTeam)
+		return survReadyCount > 0 && survReadyCount >= GetTeamHumanCount(L4D2Team_Survivor);
+
 	int survLimit = survivor_limit.IntValue;
 	int zombLimit = z_max_player_zombies.IntValue;
-	
+
 	if (l4d_ready_unbalanced_start.BoolValue)
 	{
 		int iBaseline = l4d_ready_unbalanced_min.IntValue;
-		
+
 		if (iBaseline > survLimit) iBaseline = survLimit;
 		if (iBaseline > zombLimit) iBaseline = zombLimit;
-		
+
 		int survCount = GetTeamHumanCount(L4D2Team_Survivor);
 		int infCount = GetTeamHumanCount(L4D2Team_Infected);
-		
+
 		return (iBaseline <= survCount && survCount <= survReadyCount)
 			&& (iBaseline <= infCount && infCount <= infReadyCount);
 	}
-	
+
 	return (survReadyCount + infReadyCount) >= survLimit + zombLimit;
 }
 
@@ -235,19 +247,19 @@ void CancelFullReady(int client, disruptType type)
 {
 	if (readyUpMode == ReadyMode_AutoStart)
 		return;
-	
+
 	if (s_readyCountdownTimer != null)
 	{
 		delete s_readyCountdownTimer;
 		InitiateReadyUp(false);
-		
+
 		SetTeamFrozen(L4D2Team_Survivor, l4d_ready_survivor_freeze.BoolValue);
 		if (type == teamShuffle) // fix spectating
 			SetClientFrozen(client, false);
-		
+
 		PrintHintTextToAll("%t", "LiveCountdownCancelled");
 		CPrintToChatAllEx(client, "%t", g_sDisruptReason[type], client);
-		
+
 		if (g_hCountdownCancelledForward.FunctionCount)
 		{
 			Call_StartForward(g_hCountdownCancelledForward);

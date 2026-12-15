@@ -9,32 +9,32 @@ methodmap Footer < ArrayList {
 	public Footer() {
 		return view_as<Footer>(new ArrayList(ByteCountToCells(MAX_FOOTER_LEN)));
 	}
-	
+
 	/*public void Clear() { // use ArrayList.Clear()
-		
+
 	}*/
-	
+
 	public int Add(const char[] buffer) {
 		if (!IsEmptyString(buffer, MAX_FOOTER_LEN)) {
 			return this.PushString(buffer);
 		}
-		
+
 		return -1;
 	}
-	
+
 	public bool Edit(int index, const char[] str) {
-		if (this.Length > index) {
+		if (index >= 0 && this.Length > index) {
 			this.SetString(index, str);
 			return true;
 		}
-		
+
 		return false;
 	}
-	
+
 	public int Find(const char[] str) {
 		return this.FindString(str);
 	}
-	
+
 	/*public char[] Get(int index) {
 		return FooterGet(this, index);
 	}*/
@@ -43,12 +43,12 @@ methodmap Footer < ArrayList {
 char[] FooterGet(Footer footer, int index)
 {
 	static char buffer[MAX_FOOTER_LEN];
-	if (footer.Length > index) {
+	if (index >= 0 && footer.Length > index) {
 		footer.GetString(index, buffer, sizeof(buffer));
 		return buffer;
 	} else {
 		buffer[0] = '\0';
 	}
-	
+
 	return buffer;
 }

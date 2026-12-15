@@ -1,9 +1,10 @@
 {
   "name": "Match Vote",
-  "version": "1.5.1",
+  "version": "1.6.0",
   "tags": [
-    "voting",
-    "match"
+    "api",
+    "match",
+    "voting"
   ],
   "dependencies": [
     "builtinvotes",

@@ -32,6 +32,9 @@
     "configs": ["confogl/mapinfo.txt", "confogl/entityremove.txt"],
     "licenses": ["LICENSE"]
   },
+  "libraries/steamidtools": {
+    "licenses": ["LICENSE"]
+  },
   "libraries/colors": {
     "licenses": ["licenses/SirPlease-GPLv3.txt"]
   },
@@ -128,7 +131,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/caster_system": {
-    "translations": ["caster_system.phrases.txt", "chi/caster_system.phrases.txt", "jp/caster_system.phrases.txt", "ko/caster_system.phrases.txt", "pt/caster_system.phrases.txt"],
+    "translations": ["caster_system.phrases.txt", "chi/caster_system.phrases.txt", "es/caster_system.phrases.txt", "jp/caster_system.phrases.txt", "ko/caster_system.phrases.txt", "pt/caster_system.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/cfg_motd": {
@@ -280,6 +283,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_fix_team_shuffle": {
+    "translations": ["l4d2_fix_team_shuffle.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_fullupdate_fix": {
@@ -319,6 +323,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_hybrid_scoremod": {
+    "translations": ["es/l4d2_hybrid_scoremod.phrases.txt", "l4d2_hybrid_scoremod.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_hybrid_scoremod_zone": {

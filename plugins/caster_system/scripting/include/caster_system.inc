@@ -1,40 +1,59 @@
 #if defined _caster_system_included
- #endinput
+	#endinput
 #endif
 #define _caster_system_included
 
 /**
- * If this in-game and fully connected client is a caster or not
- *
- * @return          True if this is a registered caster
+ * Supported actions for caster system natives.
  */
-native bool IsClientCaster(int client);
+enum CasterSystemAction
+{
+	CasterSystemAction_Get = 0,
+	CasterSystemAction_Set,
+	CasterSystemAction_Remove
+}
+
 
 /**
- * If this Steam ID is a registered caster or not
+ * Checks, adds or removes an account from the caster list.
  *
- * @param           String containing the user's auth id
- * @return          True if this is a registered caster
+ * @param accountId     Steam AccountID.
+ * @param action        Action to perform.
+ * @return              Result of the requested action.
  */
-native bool IsIDCaster(const char[] AuthID);
+native bool bCaster(int accountId, CasterSystemAction action);
 
 /**
- * Called when a client is registered as a caster
- * 
- * @param		Client index
- * 
- * @noreturn
-*/
-forward void OnCasterRegistered(int client);
+ * Checks, adds or removes an account from the local whitelist.
+ *
+ * @param accountId     Steam AccountID.
+ * @param action        Action to perform.
+ * @return              Result of the requested action.
+ */
+native bool bCasterWhitelist(int accountId, CasterSystemAction action);
 
 /**
- * Called when a client is unregistered as a caster
- * 
- * @param		Client index
- * 
- * @noreturn
-*/
-forward void OnCasterUnregistered(int client);
+ * Checks, adds or removes an account from the spectator immunity list.
+ *
+ * @param accountId     Steam AccountID.
+ * @param action        Action to perform.
+ * @return              Result of the requested action.
+ */
+native bool bKickSpecImmunity(int accountId, CasterSystemAction action);
+
+/**
+ * Fired when a caster entry is created.
+ *
+ * @param accountId     Steam AccountID of the caster entry.
+ */
+forward void OnCaster(int accountId);
+
+/**
+ * Fired when a caster entry is removed.
+ *
+ * @param accountId     Steam AccountID of the caster entry.
+ */
+forward void OffCaster(int accountId);
 
 public SharedPlugin __pl_caster_system =
 {
@@ -50,7 +69,8 @@ public SharedPlugin __pl_caster_system =
 #if !defined REQUIRE_PLUGIN
 public void __pl_caster_system_SetNTVOptional()
 {
-	MarkNativeAsOptional("IsClientCaster");
-	MarkNativeAsOptional("IsIDCaster");
+	MarkNativeAsOptional("bCaster");
+	MarkNativeAsOptional("bCasterWhitelist");
+	MarkNativeAsOptional("bKickSpecImmunity");
 }
 #endif

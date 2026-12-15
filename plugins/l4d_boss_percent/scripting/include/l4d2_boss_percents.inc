@@ -8,6 +8,16 @@
 #define _l4d2_boss_percents_included
 
 /**
+ * @brief Fired whenever the stored tank or witch percentages change.
+ *
+ * @param tankPercent		Stored tank percentage, or -1 if unavailable.
+ * @param witchPercent		Stored witch percentage, or -1 if unavailable.
+ *
+ * @noreturn
+ */
+forward void L4D2_OnBossPercentsUpdated(int tankPercent, int witchPercent);
+
+/**
  * @brief Set the tank as "disabled" on the ready up, and when the !boss command is used.
  * @remarks YOU NEED TO SET THIS EVERY MAP.
  *
@@ -73,7 +83,7 @@ native bool RefreshBossPercentReadyUp();
 native bool IsDarkCarniRemix();
 
 
-public SharedPlugin __pl_l4d2_boss_percents = 
+public SharedPlugin __pl_l4d2_boss_percents =
 {
 	name = "l4d_boss_percent",
 	file = "l4d_boss_percent.smx",

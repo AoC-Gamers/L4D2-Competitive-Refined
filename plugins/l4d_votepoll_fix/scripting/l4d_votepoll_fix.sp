@@ -1,142 +1,181 @@
-#define PLUGIN_VERSION		"1.3"
+#pragma semicolon 1
+#pragma newdecls required
+
+#define PLUGIN_VERSION "1.3.1"
 
 #include <sourcemod>
 #include <sdktools>
 
-#define L4D_VOTE_TEAM_ALL			-1
-#define L4D2_VOTE_TEAM_ALL			255
+static const int L4D_VOTE_TEAM_ALL = -1;
+static const int L4D2_VOTE_TEAM_ALL = 255;
+static const int TEAM_SPECTATOR = 1;
+static const int TEAM_SURVIVOR = 2;
+static const int TEAM_INFECTED = 3;
 
-public Plugin:myinfo =
+int g_iVoteEntity = INVALID_ENT_REFERENCE;
+int g_iVoteTeamAll = 0;
+bool g_bVotePoolFixTriggered = false;
+bool g_bIsLeft4Dead1 = false;
+
+public Plugin myinfo =
 {
 	name = "[L4D & L4D2] Vote Poll Fix",
 	author = "raziEiL [disawar1]",
 	description = "Changes number of players eligible to vote",
 	version = PLUGIN_VERSION,
-	url = "http://steamcommunity.com/id/raziEiL"
-}
+	url = "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
+};
 
-public APLRes:AskPluginLoad2(Handle:myself, bool:late, String:error[], err_max)
+public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max)
 {
 	if (late)
-		VPF_PrepareToFindVoteEnt();
+		PrepareToFindVoteEnt();
 
 	return APLRes_Success;
 }
 
-static g_iVoteEntity = INVALID_ENT_REFERENCE, bool:g_bVotePoolFixTriggered, g_iVoteTeamAll;
-
-public OnPluginStart()
+public void OnPluginStart()
 {
-	CreateConVar("l4d_votepoll_fix_version", PLUGIN_VERSION, "Vote Poll Fix plugin version.", FCVAR_NOTIFY|FCVAR_REPLICATED|FCVAR_DONTRECORD);
+	CreateConVar("l4d_votepoll_fix_version", PLUGIN_VERSION, "Vote Poll Fix plugin version.", FCVAR_NOTIFY | FCVAR_REPLICATED | FCVAR_DONTRECORD);
 
-	decl String:sGameFolder[32];
-	GetGameFolderName(sGameFolder, 32);
+	char gameFolder[32];
+	GetGameFolderName(gameFolder, sizeof(gameFolder));
 
-	if (StrEqual(sGameFolder, "left4dead")){
-
-		g_iVoteTeamAll = L4D_VOTE_TEAM_ALL
-		HookEvent("vote_started", VPF_ev_VoteStarted, EventHookMode_Pre);
+	g_bIsLeft4Dead1 = StrEqual(gameFolder, "left4dead");
+	if (g_bIsLeft4Dead1)
+	{
+		g_iVoteTeamAll = L4D_VOTE_TEAM_ALL;
+		HookEvent("vote_started", Event_VoteStarted, EventHookMode_Pre);
 	}
-	else {
-
-		g_iVoteTeamAll = L4D2_VOTE_TEAM_ALL
-		HookUserMessage(GetUserMessageId("VoteStart"), VPF_mh_OnVoteStart);
+	else
+	{
+		g_iVoteTeamAll = L4D2_VOTE_TEAM_ALL;
+		HookUserMessage(GetUserMessageId("VoteStart"), Message_OnVoteStart);
 	}
 
-	HookEvent("round_start", VPF_ev_RoundStart, EventHookMode_PostNoCopy);
-
-	AddCommandListener(VPF_cmdh_Vote, "vote");
+	HookEvent("round_start", Event_RoundStart, EventHookMode_PostNoCopy);
+	AddCommandListener(Command_Vote, "vote");
 }
 
-Action:VPF_cmdh_Vote(client, const String:command[], argc)
+public void OnPluginEnd()
 {
-	if (g_bVotePoolFixTriggered && GetClientTeam(client) == 1)
+	RemoveCommandListener(Command_Vote, "vote");
+	UnhookEvent("round_start", Event_RoundStart, EventHookMode_PostNoCopy);
+
+	if (g_bIsLeft4Dead1)
+		UnhookEvent("vote_started", Event_VoteStarted, EventHookMode_Pre);
+
+	g_iVoteEntity = INVALID_ENT_REFERENCE;
+	g_bVotePoolFixTriggered = false;
+}
+
+public Action Command_Vote(int client, const char[] command, int argc)
+{
+	if (client <= 0 || client > MaxClients || !IsClientInGame(client))
+		return Plugin_Continue;
+
+	if (g_bVotePoolFixTriggered && GetClientTeam(client) == TEAM_SPECTATOR)
 		return Plugin_Handled;
 
 	return Plugin_Continue;
 }
 
-Action:VPF_ev_RoundStart(Handle:event, const String:name[], bool:dontBroadcast)
+public Action Event_RoundStart(Event event, const char[] name, bool dontBroadcast)
 {
-	VPF_PrepareToFindVoteEnt();
+	PrepareToFindVoteEnt();
+	return Plugin_Continue;
 }
 
-Action:VPF_ev_VoteStarted(Handle:event, const String:name[], bool:dontBroadcast)
+public Action Event_VoteStarted(Event event, const char[] name, bool dontBroadcast)
 {
-	VPF_PrepareToFix(GetEventInt(event, "team"), GetEventInt(event, "initiator"));
+	PrepareToFix(event.GetInt("team"), event.GetInt("initiator"));
+	return Plugin_Continue;
 }
 
-Action:VPF_mh_OnVoteStart(UserMsg:msg_id, Handle:bf, const players[], playersNum, bool:reliable, bool:init)
+public Action Message_OnVoteStart(UserMsg msgId, BfRead bf, const int[] players, int playersNum, bool reliable, bool init)
 {
-	new team = BfReadByte(bf);
-	new client = BfReadByte(bf);
+	int team = bf.ReadByte();
+	int client = bf.ReadByte();
 
-	VPF_PrepareToFix(team, client);
+	PrepareToFix(team, client);
+	return Plugin_Continue;
 }
 
-VPF_PrepareToFix(team, client)
+void PrepareToFix(int team, int client)
 {
-	decl iPolls;
-	if (IsValidInitiator(client) && IsValidVoteEnt() && IsAnyOneSpectator() && ((team == g_iVoteTeamAll && (iPolls = GetTotalPlayers())) || (iPolls = GetTeammateCount(team)))){
-
+	int polls = 0;
+	if (IsValidInitiator(client)
+		&& IsValidVoteEnt()
+		&& IsAnyoneSpectator()
+		&& ((team == g_iVoteTeamAll && (polls = GetTotalPlayers()) > 0) || (polls = GetTeammateCount(team)) > 0))
+	{
 		g_bVotePoolFixTriggered = true;
-		SetEntProp(g_iVoteEntity, Prop_Send, "m_potentialVotes", iPolls);
+		SetEntProp(g_iVoteEntity, Prop_Send, "m_potentialVotes", polls);
 	}
 	else
+	{
 		g_bVotePoolFixTriggered = false;
+	}
 }
 
-VPF_PrepareToFindVoteEnt()
+void PrepareToFindVoteEnt()
 {
 	if (!IsValidVoteEnt())
-		CreateTimer(0.5, VPF_t_FindVoteContollerEnt, _, TIMER_FLAG_NO_MAPCHANGE);
+		CreateTimer(0.5, Timer_FindVoteControllerEnt, _, TIMER_FLAG_NO_MAPCHANGE);
 }
 
-Action:VPF_t_FindVoteContollerEnt(Handle:timer)
+public Action Timer_FindVoteControllerEnt(Handle timer)
 {
 	g_iVoteEntity = EntIndexToEntRef(FindEntityByClassname(-1, "vote_controller"));
+	return Plugin_Stop;
 }
 
-GetTotalPlayers()
+int GetTotalPlayers()
 {
-	new players;
+	int players = 0;
 
-	for (new i = 1; i <= MaxClients; i++)
-		if (IsClientInGame(i) && GetClientTeam(i) > 1 && !IsFakeClient(i))
+	for (int client = 1; client <= MaxClients; client++)
+	{
+		if (IsClientInGame(client) && GetClientTeam(client) > TEAM_SPECTATOR && !IsFakeClient(client))
 			players++;
+	}
 
 	return players;
 }
 
-GetTeammateCount(team)
+int GetTeammateCount(int team)
 {
-	if (team != 2 && team != 3)
+	if (team != TEAM_SURVIVOR && team != TEAM_INFECTED)
 		return 0;
 
-	new teammates;
+	int teammates = 0;
 
-	for (new i = 1; i <= MaxClients; i++)
-		if (IsClientInGame(i) && GetClientTeam(i) == team && !IsFakeClient(i))
+	for (int client = 1; client <= MaxClients; client++)
+	{
+		if (IsClientInGame(client) && GetClientTeam(client) == team && !IsFakeClient(client))
 			teammates++;
+	}
 
 	return teammates;
 }
 
-bool:IsValidInitiator(index)
+bool IsValidInitiator(int client)
 {
-	return index > 0 && index <= MaxClients && IsClientInGame(index) && GetClientTeam(index) != 1;
+	return client > 0 && client <= MaxClients && IsClientInGame(client) && GetClientTeam(client) != TEAM_SPECTATOR;
 }
 
-bool:IsValidVoteEnt()
+bool IsValidVoteEnt()
 {
 	return EntRefToEntIndex(g_iVoteEntity) != INVALID_ENT_REFERENCE;
 }
 
-bool:IsAnyOneSpectator()
+bool IsAnyoneSpectator()
 {
-	for (new i = 1; i <= MaxClients; i++)
-		if (IsClientInGame(i) && GetClientTeam(i) == 1 && !IsFakeClient(i))
+	for (int client = 1; client <= MaxClients; client++)
+	{
+		if (IsClientInGame(client) && GetClientTeam(client) == TEAM_SPECTATOR && !IsFakeClient(client))
 			return true;
+	}
 
 	return false;
 }

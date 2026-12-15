@@ -26,7 +26,7 @@ out what's going on :D Kinda makes my other plugins look bad huh :/
 #include <readyup>
 #include <witch_and_tankifier>
 
-#define PLUGIN_VERSION "3.2.8"
+#define PLUGIN_VERSION "3.3.0"
 
 public Plugin myinfo =
 {
@@ -86,9 +86,15 @@ int  g_fTankPercent;     // Stores current Tank Percent
 char g_sWitchString[32]; // Stores current Witch "State"
 char g_sTankString[32];  // Stores current Tank "State"
 
+GlobalForward g_hBossPercentsUpdated;
+int g_iLastForwardTankPercent = -2;
+int g_iLastForwardWitchPercent = -2;
+
 public void OnPluginStart()
 {
 	LoadTranslations("l4d_boss_percent.phrases");
+
+	g_hBossPercentsUpdated = new GlobalForward("L4D2_OnBossPercentsUpdated", ET_Ignore, Param_Cell, Param_Cell);
 
 	// ConVars
 	g_hCvarGlobalPercent = CreateConVar("l4d_global_percent", "0", "Display boss percentages to entire team when using commands");    // Sets if Percents will be displayed to entire team when boss percentage command is used
@@ -260,6 +266,7 @@ public void OnMapEnd()
 	// g_idkrwaAmount = 0;
 	g_bTankDisabled              = false;
 	g_bWitchDisabled             = false;
+	BroadcastBossPercentsUpdated();
 }
 
 /* Called when survivors leave the saferoom
@@ -341,28 +348,19 @@ bool IsDKR()
 // Finds a percentage from a string
 int GetPercentageFromText(const char[] text)
 {
-	// Check to see if text contains '%' - Store the index if it does
-	int index = StrContains(text, "%", false);
-
-	// Walk back over the digits before our '%' symbol
-	int start = index;
+	int end = FindCharInString(text, '%');
+	int start = end;
 	while (start > 0 && IsCharNumeric(text[start - 1]))
 		start--;
 
-	int digits = index - start;
-	if (digits >= 1 && digits <= 3)
-	{
-		char sBuffer[4];
-		strcopy(sBuffer, digits + 1, text[start]);
+	int digits = end - start;
+	if (digits < 1 || digits > 3)
+		return -1;
 
-		// Convert our string to an int
-		int percentage = StringToInt(sBuffer);
-		if (percentage <= 100)
-			return percentage;
-	}
-
-	// Couldn't find a percentage
-	return -1;
+	char number[4];
+	strcopy(number, digits + 1, text[start]);
+	int percentage = StringToInt(number);
+	return percentage <= 100 ? percentage : -1;
 }
 
 /*
@@ -439,6 +437,7 @@ void DKRWorkaround(Event event, const char[] name, bool dontBroadcast)
 		//}
 
 		ProcessBossString();
+		BroadcastBossPercentsUpdated();
 		UpdateReadyUpFooter();
 	}
 }
@@ -565,6 +564,7 @@ Action GetBossPercents(Handle timer)
 
 	// Finally build up our string for effiency, yea.
 	ProcessBossString();
+	BroadcastBossPercentsUpdated();
 	return Plugin_Stop;
 }
 
@@ -656,11 +656,11 @@ Action Timer_UpdateReadyUpFooter(Handle timer)
 		}
 		else if (g_bCvarWitchPercent)    // Display just Witch Percent
 		{
-			strcopy(p_sNewFooter, sizeof(p_sNewFooter), p_sWitchString);
+			FormatEx(p_sNewFooter, sizeof(p_sNewFooter), "%s", p_sWitchString);
 		}
 		else if (g_bCvarTankPercent)    // Display just Tank Percent
 		{
-			strcopy(p_sNewFooter, sizeof(p_sNewFooter), p_sTankString);
+			FormatEx(p_sNewFooter, sizeof(p_sNewFooter), "%s", p_sTankString);
 		}
 
 		// Check to see if the Ready Up footer has already been added
@@ -692,7 +692,7 @@ Action Timer_UpdateReadyUpFooter(Handle timer)
 Action BossCmd(int client, int args)
 {
 	// Show our boss percents
-	if (client)
+	if (client && IsClientInGame(client))
 	{
 		PrintBossPercents(client);
 		RequestFrame(PrintCurrent, GetClientUserId(client));
@@ -704,7 +704,8 @@ Action BossCmd(int client, int args)
 void PrintCurrent(int userid)
 {
 	int client = GetClientOfUserId(userid);
-	if (client) FakeClientCommand(client, "sm_current");
+	if (client && IsClientInGame(client))
+		FakeClientCommand(client, "sm_current");
 }
 
 void ProcessBossString()
@@ -804,4 +805,21 @@ void PrintBossPercents(int client = 0)
 				CPrintToChat(client, "%t {red}%t", "TagWitch", g_sWitchString);
 		}
 	}
+}
+
+void BroadcastBossPercentsUpdated()
+{
+	if (g_hBossPercentsUpdated == null)
+		return;
+
+	if (g_iLastForwardTankPercent == g_fTankPercent && g_iLastForwardWitchPercent == g_fWitchPercent)
+		return;
+
+	g_iLastForwardTankPercent = g_fTankPercent;
+	g_iLastForwardWitchPercent = g_fWitchPercent;
+
+	Call_StartForward(g_hBossPercentsUpdated);
+	Call_PushCell(g_fTankPercent);
+	Call_PushCell(g_fWitchPercent);
+	Call_Finish();
 }

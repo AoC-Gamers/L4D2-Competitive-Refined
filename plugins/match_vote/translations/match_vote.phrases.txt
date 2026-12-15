@@ -2,7 +2,7 @@
 {
     "Tag"
     {
-        "en"    "[{olive}!{default}]"
+        "en"    "[{olive}MatchVote{default}]"
     }
     "Disabled"
     {
@@ -79,5 +79,25 @@
     "VotePass_Changed"
     {
         "en"    "Matchmode Changed..."
+    }
+    "VIPOnly"
+    {
+        "en"    "the Mode {green}1v1{default} are reserved for {blue}VIP{default} players."
+    }
+    "MatchVoteDesc"
+    {
+       "en"    "This plugin allows users\n{blue}to create a vote{default} to start the {green}1v1{default} mode."
+    }
+	"PanelBack"
+	{
+		"es"	"Volver"
+	}
+	"PanelClose"
+	{
+		"es"	"Salir"
+	}
+    "VIPNotAvailable"
+    {
+        "en"    "VIP mode is {red}not available{default}."
     }
 }

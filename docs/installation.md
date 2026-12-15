@@ -52,7 +52,9 @@ Check that the server has its own `left4dead2/whitelist.cfg` before startup. The
 
 ## Competitive profiles
 
-Back up `cfg/cfgogl/`, `cfg/generalfixes.cfg`, `cfg/confogl_rates.cfg`, `cfg/confogl_personalize.cfg` and `addons/sourcemod/configs/matchmodes.txt` before updating. Merge your overrides afterwards. Review `mv_maxplayers` (default 30) and the server slot settings before enabling player votes.
+Back up `cfg/cfgogl/`, `cfg/generalfixes.cfg`, `cfg/confogl_rates.cfg`, `cfg/confogl_personalize.cfg` and `addons/sourcemod/configs/matchmodes.txt` before updating. Merge your overrides afterwards. Match Vote defaults to `mv_maxplayers -1`, which uses the server slot setting. Review saved values in `cfg/sourcemod/match_vote.cfg` before enabling player votes.
+
+If you previously installed AoC Override over SirPlease, stop applying that overlay when installing Refined. Update the SMX files, translations and profile CFGs together. Keep only `fixes/l4d_votepoll_fix.smx` if an old installer left a duplicate in the plugin root. Review `cfg/sourcemod/caster_system.cfg` for the new in-memory caster policy. The bundled profiles select `optional/l4d2_hybrid_scoremod.smx` with `smplus_mode` set to `0` (legacy), `1` (hybrid) or `2` (Zone). Retire any local script that rewrites these settings. See `docs/aoc-migration.md` in the matching source tree for custom profiles and API changes.
 
 The Match Vote menu lists 25 profiles. Use `!match` to start a vote, `!chmatch` to change profiles or `!rmatch` to end match mode. Administrators can run `sm_forcematch zonemod` at the server console. Match changes unload plugins, apply client checks and can restart the map or clear lobby reservations. Test on an isolated Versus server first.
 

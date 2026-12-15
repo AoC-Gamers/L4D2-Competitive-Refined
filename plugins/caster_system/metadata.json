@@ -1,13 +1,15 @@
 {
-  "name": "L4D2 Caster System (Original built in readyup)",
-  "version": "1.0.1",
+  "name": "L4D2 Caster System",
+  "version": "2.0.1",
   "tags": [
     "api",
     "spectator"
   ],
   "dependencies": [
     "builtinvotes",
-    "colors"
+    "colors",
+    "left4dhooks",
+    "steamidtools"
   ],
   "install": "optional"
 }

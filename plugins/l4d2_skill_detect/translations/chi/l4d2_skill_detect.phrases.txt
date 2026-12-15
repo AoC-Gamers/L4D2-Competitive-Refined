@@ -229,7 +229,7 @@
 	"BunnyHop"
 	{ 
         "#format"   "{1:i},{2:t},{3:.1f}" // 1:streak 2:(streak > 1) ? "s" : "" 3:maxVelocity
-		"chi"		"{olive}你{default} 成功完成一次 {blue}{1} 连跳{default} ({blue}最高速度{default}: {olive}{3}{default})"
+		"chi"		"{olive}你{default} 成功完成 {blue}{1} 次连跳{2}{default} ({blue}最高速度{default}: {olive}{3}{default})"
 	}
 	"PluralCount"
 	{

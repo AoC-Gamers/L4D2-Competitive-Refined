@@ -131,6 +131,21 @@ class ManualConfigTests(unittest.TestCase):
             with self.subTest(name=name), self.assertRaisesRegex(ValueError, error):
                 check_configs({**files, key: files[key] + b"\n" + extra.encode()})
 
+    def test_scoring_configuration(self):
+        files = self.repository_files()
+        shared = "competitive/cfg/cfgogl/zonemod/shared_settings.cfg"
+        mode = b"confogl_addcvar smplus_mode 2"
+        self.assertIn(mode, files[shared])
+        for replacement, error in (
+            (b"", "smplus_mode"),
+            (mode + b"\n" + mode, "smplus_mode"),
+            (b"confogl_addcvar smplus_mode 3", "smplus_mode"),
+            (mode + b"\nconfogl_addcvar sm2_pills_hp_factor 4.0", "obsolete scoring"),
+            (mode + b"\nconfogl_addcvar SM_enable 1", "obsolete scoring"),
+        ):
+            with self.subTest(replacement=replacement), self.assertRaisesRegex(ValueError, error):
+                check_configs({**files, shared: files[shared].replace(mode, replacement)})
+
     def test_refined_match_cycle(self):
         def commands(path):
             source = Path("cfg") / path

@@ -10,15 +10,19 @@ Server commands include `finale_tank_default`, `tank_map_flow_and_second_event`,
 
 Required providers declared by the SMX include `builtinvotes.ext`, `left4dhooks.smx`, `sdkhooks.ext`, `sdktools.ext`.
 
-Optional providers declared by the SMX include `l4d2_health_temp_bonus.smx`, `l4d2_hybrid_scoremod.smx`, `l4d2_scoremod.smx`, `l4d_boss_percent.smx`, `l4d_tank_control_eq.smx`, `pause.smx`, `readyup.smx`, `witch_and_tankifier.smx`.
+Optional providers declared by the SMX include `l4d2_hybrid_scoremod.smx`, `l4d_boss_percent.smx`, `l4d_tank_control_eq.smx`, `pause.smx`, `readyup.smx`, `witch_and_tankifier.smx`.
 
 The package includes [translations](translations/).
 
-The `l4d2_health_temp_bonus` interface is available for compilation only. Its optional plugin is absent. Check the selected hybrid scoring provider against its registered library name.
+The bonus panel reads snapshots from [Scoremod+](../l4d2_hybrid_scoremod/README.md) in all three scoring modes.
+
+[Changelog](CHANGELOG.md)
 
 ## Credits and source code
 
 Visor, Forgetest. Imported from [SirPlease and contributors at revision 85139a24](https://github.com/SirPlease/L4D2-Competitive-Rework/blob/85139a242fafc913add3862c7066880b0ed9b991/addons/sourcemod/scripting/spechud.sp).
+
+Lechuga and AoC-Gamers contributed the [AoC adaptation at revision 0c38a0de](https://github.com/AoC-Gamers/L4D2-Competitive-Rework-Override/blob/0c38a0de748389822988fa20d13ff1f65e3e7fdc/addons/sourcemod/scripting/spechud.sp).
 
 ## Licenses and notices
 

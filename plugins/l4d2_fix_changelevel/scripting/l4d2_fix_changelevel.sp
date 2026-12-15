@@ -6,7 +6,7 @@
 #include <dhooks>
 #include <left4dhooks>
 
-#define PLUGIN_VERSION "1.3"
+#define PLUGIN_VERSION "1.3.2"
 
 public Plugin myinfo =
 {
@@ -110,6 +110,12 @@ methodmap CDirector {
 	}
 }
 CDirector TheDirector;
+
+public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int errMax)
+{
+	RegPluginLibrary("l4d2_fix_changelevel");
+	return APLRes_Success;
+}
 
 public void OnPluginStart()
 {

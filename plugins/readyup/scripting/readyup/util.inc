@@ -3,15 +3,15 @@
 #endif
 #define _readyup_util_included
 
-int GetMaxAllowedPlayers()
+int GetMaxAllowedPlayers(bool hasInfectedTeam)
 {
 	int survLimit = survivor_limit.IntValue;
-	
+
 	if (hasInfectedTeam)
 	{
 		return survLimit + z_max_player_zombies.IntValue;
 	}
-	
+
 	return survLimit;
 }
 
@@ -41,21 +41,21 @@ bool IsEmptyString(const char[] str, int maxlength)
 	int len = strlen(str);
 	if (len == 0)
 		return true;
-	
+
 	if (len > maxlength)
 		len = maxlength;
-	
+
 	for (int i = 0; i < len; ++i)
 	{
 		if (IsCharSpace(str[i]))
 			continue;
-		
+
 		if (str[i] == '\r' || str[i] == '\n')
 			continue;
-		
+
 		return false;
 	}
-	
+
 	return true;
 }
 
@@ -74,7 +74,7 @@ bool IsAnyPlayerLoading()
 int GetSeriousClientCount(bool inGame = false)
 {
 	int clients = 0;
-	
+
 	for (int i = 1; i <= MaxClients; i++)
 	{
 		if (inGame)
@@ -86,7 +86,7 @@ int GetSeriousClientCount(bool inGame = false)
 			if (IsClientConnected(i) && !IsFakeClient(i)) clients++;
 		}
 	}
-	
+
 	return clients;
 }
 
@@ -120,7 +120,7 @@ void SetTeamFrozen(int team, bool freezeStatus)
 int GetTeamHumanCount(int team)
 {
 	int humans = 0;
-	
+
 	for (int client = 1; client <= MaxClients; client++)
 	{
 		if (IsClientInGame(client) && !IsFakeClient(client) && GetClientTeam(client) == team)
@@ -128,6 +128,6 @@ int GetTeamHumanCount(int team)
 			humans++;
 		}
 	}
-	
+
 	return humans;
 }

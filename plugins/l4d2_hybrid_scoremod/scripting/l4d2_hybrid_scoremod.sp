@@ -1,17 +1,270 @@
 #pragma semicolon 1
+#pragma newdecls required
 
 #include <sourcemod>
 #include <sdktools>
 #include <sdkhooks>
+#include <colors>
 #include <left4dhooks>
+
+#undef REQUIRE_PLUGIN
 #include <l4d2lib>
-#include <l4d2util_stocks>
+#include <readyup>
+#define REQUIRE_PLUGIN
 
-#define PLUGIN_TAG "" // \x04[Hybrid Bonus]
+#define SURVIVOR_STATE_LENGTH 64
+#define LIBRARY_L4DLIB "l4d2lib"
+#define LIBRARY_READYUP "readyup"
+#define SMPLUS_BONUS_TYPE_COUNT 4
 
-#define SM2_DEBUG    0
+enum SMPlusBonusType
+{
+	SMPlusBonusType_Total = 0,
+	SMPlusBonusType_Health,
+	SMPlusBonusType_Damage,
+	SMPlusBonusType_Pills
+}
 
-/** 
+enum SMPlusMode
+{
+	SMPlusMode_Legacy = 0,
+	SMPlusMode_Hybrid,
+	SMPlusMode_Zone
+}
+
+enum SMPlusRoundStartSignalType
+{
+	SMPlusRoundStartSignal_None = 0,
+	SMPlusRoundStartSignal_GenericRoundStart,
+	SMPlusRoundStartSignal_ScavengeRoundStart
+}
+
+enum SMPlusRoundEndSignalType
+{
+	SMPlusRoundEndSignal_None = 0,
+	SMPlusRoundEndSignal_GenericRoundEnd,
+	SMPlusRoundEndSignal_ScavengeRoundFinished
+}
+
+enum SMPlusRoundLiveSignalType
+{
+	SMPlusRoundLiveSignal_None = 0,
+	SMPlusRoundLiveSignal_Immediate,
+	SMPlusRoundLiveSignal_SafeArea,
+	SMPlusRoundLiveSignal_ReadyUpOrSafeArea
+}
+
+enum struct SMPlusTeamSnapshot
+{
+	SMPlusMode mode;
+	int		   currentRound;
+	bool	   roundFinalized;
+	bool	   matchFinalized;
+	int		   teamSize;
+	int		   mapDistance;
+	int		   aliveSurvivors;
+	int		   uprightSurvivors;
+	int		   pillWorth;
+	int		   adrenalineWorth;
+	float	   healthBonus;
+	float	   damageBonus;
+	float	   pillsBonus;
+	float	   totalBonus;
+	float	   maxHealthBonus;
+	float	   maxDamageBonus;
+	float	   maxPillsBonus;
+	float	   maxTotalBonus;
+	float	   externalHealthBonus;
+	float	   externalDamageBonus;
+	float	   externalPillsBonus;
+	float	   externalTotalBonus;
+	float	   effectiveHealthBonus;
+	float	   effectiveDamageBonus;
+	float	   effectivePillsBonus;
+	float	   effectiveTotalBonus;
+	float	   roundBonus[2];
+	int		   roundSIDamage[2];
+	char	   roundState1[SURVIVOR_STATE_LENGTH];
+	char	   roundState2[SURVIVOR_STATE_LENGTH];
+}
+
+enum struct SMPlusClientSnapshot
+{
+	int	  client;
+	int	  userid;
+	bool  alive;
+	bool  incapped;
+	bool  ledged;
+	bool  hasPills;
+	bool  hasAdrenaline;
+	int	  permanentHealth;
+	int	  temporaryHealth;
+	int	  reviveCount;
+	float healthBonus;
+	float damageBonus;
+	float pillsBonus;
+	float totalBonus;
+	float externalHealthBonus;
+	float externalDamageBonus;
+	float externalPillsBonus;
+	float externalTotalBonus;
+	float effectiveHealthBonus;
+	float effectiveDamageBonus;
+	float effectivePillsBonus;
+	float effectiveTotalBonus;
+}
+
+enum struct RuntimeState
+{
+	bool lateLoad;
+	bool roundOver;
+	bool roundLive;
+	bool hasL4D2Lib;
+	bool hasReadyUp;
+	bool tiebreakerEligibility[2];
+	int baseMode;
+	SMPlusRoundStartSignalType roundStartSignal;
+	SMPlusRoundEndSignalType roundEndSignal;
+	SMPlusRoundLiveSignalType roundLiveSignal;
+
+	void Reset()
+	{
+		this.lateLoad = false;
+		this.roundOver = false;
+		this.roundLive = false;
+		this.hasL4D2Lib = false;
+		this.hasReadyUp = false;
+		this.tiebreakerEligibility[0] = false;
+		this.tiebreakerEligibility[1] = false;
+		this.baseMode = GAMEMODE_UNKNOWN;
+		this.roundStartSignal = SMPlusRoundStartSignal_None;
+		this.roundEndSignal = SMPlusRoundEndSignal_None;
+		this.roundLiveSignal = SMPlusRoundLiveSignal_None;
+	}
+
+	void Refresh()
+	{
+		this.hasL4D2Lib = LibraryExists(LIBRARY_L4DLIB);
+		this.hasReadyUp = LibraryExists(LIBRARY_READYUP);
+	}
+}
+
+enum struct SMPlusModeContextData
+{
+	int baseMode;
+	bool hasReadyUp;
+	bool isVersusMode;
+
+	void Reset()
+	{
+		this.baseMode = GAMEMODE_UNKNOWN;
+		this.hasReadyUp = false;
+		this.isVersusMode = false;
+	}
+}
+
+enum struct SMPlusLifecyclePolicyData
+{
+	int baseMode;
+	SMPlusRoundStartSignalType roundStartSignal;
+	SMPlusRoundEndSignalType roundEndSignal;
+	SMPlusRoundLiveSignalType roundLiveSignal;
+
+	void Reset()
+	{
+		this.baseMode = GAMEMODE_UNKNOWN;
+		this.roundStartSignal = SMPlusRoundStartSignal_None;
+		this.roundEndSignal = SMPlusRoundEndSignal_None;
+		this.roundLiveSignal = SMPlusRoundLiveSignal_None;
+	}
+}
+
+enum struct LegacyConfigState
+{
+    bool enabled;
+    int defaultSurvivalBonus;
+    int defaultTieBreaker;
+    int pillsHealthValue;
+    int adrenalineHealthBuffer;
+    int customMaxDistance;
+    float firstAidHealPercent;
+    float mapMulti;
+    float healthBonusRatio;
+    float survivalBonusRatio;
+    float tempMulti[3];
+}
+
+enum struct LegacyRoundState
+{
+    bool firstRoundOver;
+    bool secondRoundStarted;
+    bool secondRoundOver;
+    int firstScore;
+    int difference;
+
+    void Reset()
+    {
+        this.firstRoundOver = false;
+        this.secondRoundStarted = false;
+        this.secondRoundOver = false;
+        this.firstScore = 0;
+        this.difference = 0;
+    }
+}
+
+enum struct SurvivorCountCacheState
+{
+	bool dirty;
+	int alive;
+	int upright;
+
+	void Reset()
+	{
+		this.dirty = true;
+		this.alive = 0;
+		this.upright = 0;
+	}
+}
+
+enum struct LegacyEvalCacheState
+{
+	bool dirty;
+	int aliveCount;
+	float averageHealth;
+	int survivalBonus;
+
+	void Reset()
+	{
+		this.dirty = true;
+		this.aliveCount = 0;
+		this.averageHealth = 0.0;
+		this.survivalBonus = 0;
+	}
+}
+
+enum struct TeamSnapshotCacheState
+{
+	bool dirty;
+	SMPlusTeamSnapshot snapshot;
+
+	void Reset()
+	{
+		this.dirty = true;
+	}
+}
+
+enum struct ClientSnapshotCacheState
+{
+	bool dirty;
+	SMPlusClientSnapshot snapshot;
+
+	void Reset()
+	{
+		this.dirty = true;
+	}
+}
+
+/**
 	Bibliography:
 	'l4d2_scoremod' by CanadaRox, ProdigySim
 	'damage_bonus' by CanadaRox, Stabby
@@ -19,571 +272,362 @@
 	'srs.scoringsystem' by AtomicStryker
 **/
 
-new Handle:hCvarBonusPerSurvivorMultiplier;
-new Handle:hCvarPermanentHealthProportion;
-new Handle:hCvarPillsHpFactor;
-new Handle:hCvarPillsMaxBonus;
-// new Handle:hCvarTiebreakerBonus;
+ConVar		  g_cvBonusPerSurvivorMultiplier;
+ConVar		  g_cvPermanentHealthProportion;
+ConVar		  g_cvPillsHpFactor;
+ConVar		  g_cvPillsMaxBonus;
+ConVar		  g_cvBonusTeamPrint;
+ConVar		  g_cvMode;
+ConVar		  g_cvDebug;
+ConVar		  g_cvValveSurvivalBonus;
+ConVar		  g_cvValveTieBreaker;
+ConVar		  g_cvSurvivorLimit;
+ConVar		  g_cvPainPillsDecayRate;
+GlobalForward g_fwOnScoreUpdated;
+GlobalForward g_fwOnRoundFinalized;
+GlobalForward g_fwOnMatchFinalized;
 
-new Handle:hCvarValveSurvivalBonus;
-new Handle:hCvarValveTieBreaker;
+float		  g_fMapBonus;
+float		  g_fMapHealthBonus;
+float		  g_fMapDamageBonus;
+float		  g_fMapTempHealthBonus;
+float		  g_fPermHpWorth;
+float		  g_fTempHpWorth;
+float		  g_fSurvivorBonus[2];
 
-new Float:fMapBonus;
-new Float:fMapHealthBonus;
-new Float:fMapDamageBonus;
-new Float:fMapTempHealthBonus;
-new Float:fPermHpWorth;
-new Float:fTempHpWorth;
-new Float:fSurvivorBonus[2];
+int			  g_iMapDistance;
+int			  g_iTeamSize;
+int			  g_iPillWorth;
+int			  g_iLostTempHealth[2];
+int			  g_iTempHealth[MAXPLAYERS + 1];
+int			  g_iSiDamage[2];
+float		  g_fExternalTeamBonus[SMPLUS_BONUS_TYPE_COUNT];
+float		  g_fExternalClientBonus[MAXPLAYERS + 1][SMPLUS_BONUS_TYPE_COUNT];
 
-new iMapDistance;
-new iTeamSize;
-new iPillWorth;
-new iLostTempHealth[2];
-new iTempHealth[MAXPLAYERS + 1];
-new iSiDamage[2];
+char		  g_sSurvivorState[2][SURVIVOR_STATE_LENGTH];
+RuntimeState  g_Runtime;
+LegacyConfigState g_LegacyConfig;
+LegacyRoundState  g_LegacyRound;
+SurvivorCountCacheState g_SurvivorCountCache;
+LegacyEvalCacheState g_LegacyEvalCache;
+TeamSnapshotCacheState g_TeamSnapshotCache;
+ClientSnapshotCacheState g_ClientSnapshotCache[MAXPLAYERS + 1];
+ConVar		  g_cvLegacyEnable;
+ConVar		  g_cvLegacyHBRatio;
+ConVar		  g_cvLegacySurvivalBonusRatio;
+ConVar		  g_cvLegacyMapMulti;
+ConVar		  g_cvLegacyCustomMaxDistance;
+ConVar		  g_cvLegacyHealPercent;
+ConVar		  g_cvLegacyPillPercent;
+ConVar		  g_cvLegacyAdrenPercent;
+ConVar		  g_cvLegacyTempMulti0;
+ConVar		  g_cvLegacyTempMulti1;
+ConVar		  g_cvLegacyTempMulti2;
 
-new String:sSurvivorState[2][32];
-
-new bool:bLateLoad;
-new bool:bRoundOver;
-new bool:bTiebreakerEligibility[2];
-
-public Plugin:myinfo =
+public Plugin myinfo =
 {
-	name = "L4D2 Scoremod+",
-	author = "Visor",
+	name		= "L4D2 Scoremod+",
+	author		= "Visor, Sir",
 	description = "The next generation scoring mod",
-	version = "2.2.7",
-	url = "https://github.com/Attano/L4D2-Competitive-Framework"
+	version		= "3.0.1",
+	url			= "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 };
 
-public APLRes:AskPluginLoad2(Handle:plugin, bool:late, String:error[], errMax)
-{
-	CreateNative("SMPlus_GetHealthBonus", Native_GetHealthBonus);
-	CreateNative("SMPlus_GetDamageBonus", Native_GetDamageBonus);
-	CreateNative("SMPlus_GetPillsBonus", Native_GetPillsBonus);
-	CreateNative("SMPlus_GetMaxHealthBonus", Native_GetMaxHealthBonus);
-	CreateNative("SMPlus_GetMaxDamageBonus", Native_GetMaxDamageBonus);
-	CreateNative("SMPlus_GetMaxPillsBonus", Native_GetMaxPillsBonus);
+#include "l4d2_hybrid_scoremod/shared.sp"
+#include "l4d2_hybrid_scoremod/external_bonus.sp"
+#include "l4d2_hybrid_scoremod/hybrid.sp"
+#include "l4d2_hybrid_scoremod/legacy.sp"
+#include "l4d2_hybrid_scoremod/snapshot.sp"
+#include "l4d2_hybrid_scoremod/natives.sp"
+#include "l4d2_hybrid_scoremod/commands.sp"
+#include "l4d2_hybrid_scoremod/events.sp"
 
-	RegPluginLibrary("l4d2_hybrid_scoremod_zone");
-	bLateLoad = late;
+public APLRes AskPluginLoad2(Handle plugin, bool late, char[] error, int errMax)
+{
+	CreateNative("SMPlus_GetMode", Native_GetMode);
+	CreateNative("SMPlus_AddExternalBonus", Native_AddExternalBonus);
+	CreateNative("SMPlus_SetExternalBonus", Native_SetExternalBonus);
+	CreateNative("SMPlus_GetExternalBonus", Native_GetExternalBonus);
+	CreateNative("SMPlus_ResetExternalBonus", Native_ResetExternalBonus);
+	CreateNative("SMPlus_FillSnapshot", Native_FillSnapshot);
+	CreateNative("SMPlus_FillClientSnapshot", Native_FillClientSnapshot);
+
+	RegPluginLibrary("l4d2_hybrid_scoremod");
+	g_fwOnScoreUpdated	 = new GlobalForward("SMPlus_OnScoreUpdated", ET_Ignore);
+	g_fwOnRoundFinalized = new GlobalForward("SMPlus_OnRoundFinalized", ET_Ignore, Param_Cell);
+	g_fwOnMatchFinalized = new GlobalForward("SMPlus_OnMatchFinalized", ET_Ignore, Param_Cell);
+	g_Runtime.Reset();
+	g_Runtime.lateLoad = late;
 	return APLRes_Success;
 }
 
-public OnPluginStart()
+public void OnPluginStart()
 {
-	hCvarBonusPerSurvivorMultiplier = CreateConVar("sm2_bonus_per_survivor_multiplier", "0.5", "Total Survivor Bonus = this * Number of Survivors * Map Distance");
-	hCvarPermanentHealthProportion = CreateConVar("sm2_permament_health_proportion", "0.75", "Permanent Health Bonus = this * Map Bonus; rest goes for Temporary Health Bonus");
-	hCvarPillsHpFactor = CreateConVar("sm2_pills_hp_factor", "6.0", "Unused pills HP worth = map bonus HP value / this");
-	hCvarPillsMaxBonus = CreateConVar("sm2_pills_max_bonus", "30", "Unused pills cannot be worth more than this");
-	// hCvarTiebreakerBonus = CreateConVar("sm2_tiebreaker_bonus", "25", "Tiebreaker for those cases when both teams make saferoom with no bonus");
-	
-	hCvarValveSurvivalBonus = FindConVar("vs_survival_bonus");
-	hCvarValveTieBreaker = FindConVar("vs_tiebreak_bonus");
+	LoadTranslations("l4d2_hybrid_scoremod.phrases");
+	g_SurvivorCountCache.Reset();
+	g_LegacyEvalCache.Reset();
+	g_TeamSnapshotCache.Reset();
+	for (int client = 0; client <= MaxClients; client++)
+	{
+		g_ClientSnapshotCache[client].Reset();
+	}
 
-	HookConVarChange(hCvarBonusPerSurvivorMultiplier, CvarChanged);
-	HookConVarChange(hCvarPermanentHealthProportion, CvarChanged);
+	g_cvDebug					   = CreateConVar("smplus_debug", "0", "Enable scoremod debug output", FCVAR_NONE, true, 0.0, true, 1.0);
+	g_cvMode					   = CreateConVar("smplus_mode", "2", "Score mode: 0 = legacy, 1 = hybrid, 2 = zone", FCVAR_NONE, true, 0.0, true, 2.0);
 
+	g_cvBonusPerSurvivorMultiplier = CreateConVar("smplus_bonus_per_survivor_multiplier", "0.5", "Total Survivor Bonus = this * Number of Survivors * Map Distance", FCVAR_NONE, true, 0.0);
+	g_cvPermanentHealthProportion  = CreateConVar("smplus_permanent_health_proportion", "0.75", "Permanent Health Bonus = this * Map Bonus; rest goes for Temporary Health Bonus", FCVAR_NONE, true, 0.0, true, 1.0);
+	g_cvPillsHpFactor			   = CreateConVar("smplus_pills_hp_factor", "6.0", "Unused pills HP worth = map bonus HP value / this", FCVAR_NONE, true, 0.01);
+	g_cvPillsMaxBonus			   = CreateConVar("smplus_pills_max_bonus", "30", "Unused pills cannot be worth more than this", FCVAR_NONE, true, 0.0);
+	g_cvBonusTeamPrint			   = CreateConVar("smplus_bonus_team_print", "1", "Replicate !bonus output to all teammates on the caller's team when a player requests it", FCVAR_NONE, true, 0.0, true, 1.0);
+
+	g_cvLegacyEnable			   = CreateConVar("smplus_legacy_enable", "1", "Legacy score model enabled", FCVAR_NONE, true, 0.0, true, 1.0);
+	g_cvLegacyHBRatio			   = CreateConVar("smplus_legacy_health_bonus_ratio", "2.0", "Legacy health bonus multiplier", FCVAR_NONE, true, 0.25, true, 5.0);
+	g_cvLegacySurvivalBonusRatio   = CreateConVar("smplus_legacy_survival_bonus_ratio", "0.0", "Legacy static survival bonus ratio", FCVAR_NONE, true, 0.0);
+	g_cvLegacyTempMulti0		   = CreateConVar("smplus_legacy_temp_multi_incap_0", "0.30625", "Legacy temp health multiplier for zero incaps", FCVAR_NONE, true, 0.0, true, 1.0);
+	g_cvLegacyTempMulti1		   = CreateConVar("smplus_legacy_temp_multi_incap_1", "0.17500", "Legacy temp health multiplier for one incap", FCVAR_NONE, true, 0.0, true, 1.0);
+	g_cvLegacyTempMulti2		   = CreateConVar("smplus_legacy_temp_multi_incap_2", "0.10000", "Legacy temp health multiplier for two incaps", FCVAR_NONE, true, 0.0, true, 1.0);
+	g_cvLegacyHealPercent		   = CreateConVar("smplus_legacy_first_aid_heal_percent", "0.8", "Legacy first aid heal percent", FCVAR_NONE, true, 0.0, true, 1.0);
+	g_cvLegacyPillPercent		   = CreateConVar("smplus_legacy_pain_pills_health_value", "50", "Legacy pills buffer amount", FCVAR_NONE, true, 0.0);
+	g_cvLegacyAdrenPercent		   = CreateConVar("smplus_legacy_adrenaline_health_buffer", "30", "Legacy adrenaline buffer amount", FCVAR_NONE, true, 0.0);
+	g_cvLegacyMapMulti			   = CreateConVar("smplus_legacy_map_multi", "1", "Legacy max bonus scales to map distance", FCVAR_NONE, true, 0.0, true, 1.0);
+	g_cvLegacyCustomMaxDistance	   = CreateConVar("smplus_legacy_custom_max_distance", "0", "Legacy custom max distance from l4d2lib", FCVAR_NONE, true, 0.0);
+
+	g_cvValveSurvivalBonus		   = FindConVar("vs_survival_bonus");
+	g_cvValveTieBreaker			   = FindConVar("vs_tiebreak_bonus");
+	g_cvSurvivorLimit			   = FindConVar("survivor_limit");
+	g_cvPainPillsDecayRate		   = FindConVar("pain_pills_decay_rate");
+	g_LegacyConfig.defaultSurvivalBonus  = g_cvValveSurvivalBonus.IntValue;
+	g_LegacyConfig.defaultTieBreaker	   = g_cvValveTieBreaker.IntValue;
+	g_Runtime.Refresh();
+
+	g_cvBonusPerSurvivorMultiplier.AddChangeHook(CvarChanged);
+	g_cvPermanentHealthProportion.AddChangeHook(CvarChanged);
+	g_cvPillsHpFactor.AddChangeHook(CvarChanged);
+	g_cvPillsMaxBonus.AddChangeHook(CvarChanged);
+	g_cvMode.AddChangeHook(CvarChanged);
+	g_cvLegacyEnable.AddChangeHook(CvarChanged);
+	g_cvLegacyHBRatio.AddChangeHook(CvarChanged);
+	g_cvLegacySurvivalBonusRatio.AddChangeHook(CvarChanged);
+	g_cvLegacyMapMulti.AddChangeHook(CvarChanged);
+	g_cvLegacyCustomMaxDistance.AddChangeHook(CvarChanged);
+	g_cvLegacyHealPercent.AddChangeHook(CvarChanged);
+	g_cvLegacyPillPercent.AddChangeHook(CvarChanged);
+	g_cvLegacyAdrenPercent.AddChangeHook(CvarChanged);
+	g_cvLegacyTempMulti0.AddChangeHook(CvarChanged);
+	g_cvLegacyTempMulti1.AddChangeHook(CvarChanged);
+	g_cvLegacyTempMulti2.AddChangeHook(CvarChanged);
+
+	HookEvent("door_close", DoorCloseEvent);
 	HookEvent("round_start", RoundStartEvent, EventHookMode_PostNoCopy);
+	HookEvent("round_end", RoundEndEvent);
+	HookEvent("player_left_start_area", OnPlayerLeftStartArea, EventHookMode_PostNoCopy);
+	HookEvent("scavenge_round_start", ScavengeRoundStartEvent, EventHookMode_PostNoCopy);
+	HookEvent("scavenge_round_finished", ScavengeRoundFinishedEvent, EventHookMode_PostNoCopy);
+	HookEvent("scavenge_match_finished", ScavengeMatchFinishedEvent, EventHookMode_PostNoCopy);
+	HookEvent("finale_vehicle_leaving", FinaleVehicleLeavingEvent, EventHookMode_PostNoCopy);
 	HookEvent("player_ledge_grab", OnPlayerLedgeGrab);
+	HookEvent("player_incapacitated", OnPlayerIncapped);
 	HookEvent("player_hurt", OnPlayerHurt);
 	HookEvent("revive_success", OnPlayerRevived, EventHookMode_Post);
+	HookEvent("player_death", OnPlayerDeath);
 
 	RegConsoleCmd("sm_health", CmdBonus);
 	RegConsoleCmd("sm_damage", CmdBonus);
 	RegConsoleCmd("sm_bonus", CmdBonus);
 	RegConsoleCmd("sm_mapinfo", CmdMapInfo);
 
-	if (bLateLoad) 
+	if (g_Runtime.lateLoad)
 	{
-		for (new i = 1; i <= MaxClients; i++) 
+		for (int client = 1; client <= MaxClients; client++)
 		{
-			if (!IsClientInGame(i))
+			if (!IsClientInGame(client))
+			{
 				continue;
+			}
 
-			OnClientPutInServer(i);
+			OnClientPutInServer(client);
 		}
 	}
 }
 
-public OnPluginEnd()
+public void OnPluginEnd()
 {
-	ResetConVar(hCvarValveSurvivalBonus);
-	ResetConVar(hCvarValveTieBreaker);
+	g_cvValveSurvivalBonus.IntValue = g_LegacyConfig.defaultSurvivalBonus;
+	g_cvValveTieBreaker.IntValue	= g_LegacyConfig.defaultTieBreaker;
 }
 
-public OnConfigsExecuted()
+void RefreshScoreConfig(bool refreshModeContext = false)
 {
-	iTeamSize = GetConVarInt(FindConVar("survivor_limit"));
-	SetConVarInt(hCvarValveTieBreaker, 0);
+	float fPermHealthProportion	 = 0.0;
+	float fTempHealthProportion	 = 0.0;
+	InvalidateLegacyEvalCache();
+	InvalidateTeamSnapshotCache();
+	InvalidateClientSnapshotCache();
 
-	iMapDistance = L4D2_GetMapValueInt("max_distance", L4D_GetVersusMaxCompletionScore());
-	L4D_SetVersusMaxCompletionScore(iMapDistance);
+	g_iTeamSize					 = g_cvSurvivorLimit.IntValue;
+	if (refreshModeContext)
+	{
+		SMPlus_RefreshModeContext();
+	}
 
-	new Float:fPermHealthProportion = GetConVarFloat(hCvarPermanentHealthProportion);
-	new Float:fTempHealthProportion = 1.0 - fPermHealthProportion;
-	fMapBonus = iMapDistance * (GetConVarFloat(hCvarBonusPerSurvivorMultiplier) * iTeamSize);
-	fMapHealthBonus = fMapBonus * fPermHealthProportion;
-	fMapDamageBonus = fMapBonus * fTempHealthProportion;
-	fMapTempHealthBonus = iTeamSize * 100/* HP */ / fPermHealthProportion * fTempHealthProportion;
-	fPermHpWorth = fMapBonus / iTeamSize / 100 * fPermHealthProportion;
-	fTempHpWorth = fMapBonus * fTempHealthProportion / fMapTempHealthBonus; // this should be almost equal to the perm hp worth, but for accuracy we'll keep it separate
-	iPillWorth = L4D2Util_Clamp(RoundToNearest(50 * (fPermHpWorth / GetConVarFloat(hCvarPillsHpFactor)) / 5) * 5, 5, GetConVarInt(hCvarPillsMaxBonus)); // make it pretty
-#if SM2_DEBUG
-	PrintToChatAll("\x01Map health bonus: \x05%.1f\x01, temp health bonus: \x05%.1f\x01, perm hp worth: \x03%.1f\x01, temp hp worth: \x03%.1f\x01, pill worth: \x03%i\x01", fMapBonus, fMapTempHealthBonus, fPermHpWorth, fTempHpWorth, iPillWorth);
-#endif
+	if (!SMPlus_IsScoremodSupported())
+	{
+		g_fMapBonus = 0.0;
+		g_fMapHealthBonus = 0.0;
+		g_fMapDamageBonus = 0.0;
+		g_fMapTempHealthBonus = 0.0;
+		g_fPermHpWorth = 0.0;
+		g_fTempHpWorth = 0.0;
+		g_iPillWorth = 0;
+		g_cvValveSurvivalBonus.IntValue = g_LegacyConfig.defaultSurvivalBonus;
+		g_cvValveTieBreaker.IntValue = g_LegacyConfig.defaultTieBreaker;
+		return;
+	}
+
+	g_cvValveTieBreaker.IntValue = 0;
+
+	g_iMapDistance				 = L4D2_GetMapValueInt("max_distance", L4D_GetVersusMaxCompletionScore());
+	L4D_SetVersusMaxCompletionScore(g_iMapDistance);
+
+	fPermHealthProportion = g_cvPermanentHealthProportion.FloatValue;
+	fTempHealthProportion = 1.0 - fPermHealthProportion;
+	g_fMapBonus			  = g_iMapDistance * (g_cvBonusPerSurvivorMultiplier.FloatValue * g_iTeamSize);
+	g_fMapHealthBonus	  = g_fMapBonus * fPermHealthProportion;
+	g_fMapDamageBonus	  = g_fMapBonus * fTempHealthProportion;
+	g_fMapTempHealthBonus = g_iTeamSize * 100.0 / fPermHealthProportion * fTempHealthProportion;
+	g_fPermHpWorth		  = g_fMapBonus / g_iTeamSize / 100.0 * fPermHealthProportion;
+	g_fTempHpWorth		  = g_fMapBonus * fTempHealthProportion / g_fMapTempHealthBonus;
+	g_iPillWorth		  = ClampInt(RoundToNearest(50.0 * (g_fPermHpWorth / g_cvPillsHpFactor.FloatValue) / 5.0) * 5, 5, g_cvPillsMaxBonus.IntValue);
+	g_LegacyConfig.enabled = false;
+	g_LegacyConfig.mapMulti = 0.0;
+	g_LegacyConfig.healthBonusRatio = 0.0;
+	g_LegacyConfig.survivalBonusRatio = 0.0;
+	g_LegacyConfig.firstAidHealPercent = 0.0;
+	g_LegacyConfig.pillsHealthValue = 0;
+	g_LegacyConfig.adrenalineHealthBuffer = 0;
+	g_LegacyConfig.customMaxDistance = 0;
+	g_LegacyConfig.tempMulti[0] = 0.0;
+	g_LegacyConfig.tempMulti[1] = 0.0;
+	g_LegacyConfig.tempMulti[2] = 0.0;
+
+	if (GetScoreMode() == SMPlusMode_Legacy)
+	{
+		g_LegacyConfig.enabled = g_cvLegacyEnable.BoolValue;
+		g_LegacyConfig.mapMulti = g_cvLegacyMapMulti.BoolValue ? float(L4D_GetVersusMaxCompletionScore()) / 400.0 : 1.0;
+
+		if (g_cvLegacyEnable.BoolValue && g_cvLegacyCustomMaxDistance.BoolValue && GetLegacyCustomMapMaxScore() > -1)
+		{
+			L4D_SetVersusMaxCompletionScore(GetLegacyCustomMapMaxScore());
+			if (GetLegacyCustomMapMaxScore() > 0)
+			{
+				g_LegacyConfig.mapMulti = float(GetLegacyCustomMapMaxScore()) / 400.0;
+			}
+		}
+
+		g_iMapDistance = L4D_GetVersusMaxCompletionScore();
+		g_LegacyConfig.healthBonusRatio = g_cvLegacyHBRatio.FloatValue;
+		g_LegacyConfig.survivalBonusRatio = g_cvLegacySurvivalBonusRatio.FloatValue;
+		g_LegacyConfig.firstAidHealPercent = g_cvLegacyHealPercent.FloatValue;
+		g_LegacyConfig.pillsHealthValue = g_cvLegacyPillPercent.IntValue;
+		g_LegacyConfig.adrenalineHealthBuffer = g_cvLegacyAdrenPercent.IntValue;
+		g_LegacyConfig.customMaxDistance = GetLegacyCustomMapMaxScore();
+		g_LegacyConfig.tempMulti[0] = g_cvLegacyTempMulti0.FloatValue;
+		g_LegacyConfig.tempMulti[1] = g_cvLegacyTempMulti1.FloatValue;
+		g_LegacyConfig.tempMulti[2] = g_cvLegacyTempMulti2.FloatValue;
+	}
+	g_cvValveTieBreaker.IntValue = 0;
+	DebugPrint("Map bonus: %.1f, temp health bonus: %.1f, perm HP worth: %.1f, temp HP worth: %.1f, pill worth: %i", g_fMapBonus, g_fMapTempHealthBonus, g_fPermHpWorth, g_fTempHpWorth, g_iPillWorth);
 }
 
-public OnMapStart()
+public void OnConfigsExecuted()
 {
-	OnConfigsExecuted();
-
-	iLostTempHealth[0] = 0;
-	iLostTempHealth[1] = 0;
-	iSiDamage[0] = 0;
-	iSiDamage[1] = 0;
-	bTiebreakerEligibility[0] = false;
-	bTiebreakerEligibility[1] = false;
+	RefreshScoreConfig(true);
 }
 
-void CvarChanged(Handle:convar, const String:oldValue[], const String:newValue[])
+public void OnMapStart()
 {
-	OnConfigsExecuted();
+	RefreshScoreConfig(true);
+	InvalidateSurvivorCountCache();
+	InvalidateLegacyEvalCache();
+	InvalidateTeamSnapshotCache();
+	InvalidateClientSnapshotCache();
+
+	g_iLostTempHealth[0]			   = 0;
+	g_iLostTempHealth[1]			   = 0;
+	g_iSiDamage[0]					   = 0;
+	g_iSiDamage[1]					   = 0;
+	ResetAllExternalBonuses();
+	g_Runtime.tiebreakerEligibility[0] = false;
+	g_Runtime.tiebreakerEligibility[1] = false;
+	g_Runtime.roundLive			   = false;
+	g_LegacyRound.Reset();
+	DebugPrint("Map start reset complete. team_size=%d map_distance=%d", g_iTeamSize, g_iMapDistance);
 }
 
-public OnClientPutInServer(client)
+public void OnLibraryRemoved(const char[] name)
+{
+	if (StrEqual(name, LIBRARY_L4DLIB))
+	{
+		g_Runtime.hasL4D2Lib = false;
+	}
+	else if (StrEqual(name, LIBRARY_READYUP))
+	{
+		g_Runtime.hasReadyUp = false;
+		SMPlus_RefreshModeContext();
+	}
+}
+
+public void OnLibraryAdded(const char[] name)
+{
+	if (StrEqual(name, LIBRARY_L4DLIB))
+	{
+		g_Runtime.hasL4D2Lib = true;
+	}
+	else if (StrEqual(name, LIBRARY_READYUP))
+	{
+		g_Runtime.hasReadyUp = true;
+		SMPlus_RefreshModeContext();
+	}
+}
+
+void CvarChanged(ConVar convar, const char[] oldValue, const char[] newValue)
+{
+	RefreshScoreConfig();
+	if (SMPlus_IsScoremodSupported())
+	{
+		NotifyScoreUpdated();
+	}
+}
+
+public void L4D_OnGameModeChange(int gamemode)
+{
+	g_Runtime.baseMode = gamemode;
+	SMPlus_RefreshModeContext();
+}
+
+public void OnRoundIsLive()
+{
+	if (g_Runtime.roundLiveSignal == SMPlusRoundLiveSignal_ReadyUpOrSafeArea)
+	{
+		g_Runtime.roundLive = true;
+		InvalidateTeamSnapshotCache();
+		InvalidateClientSnapshotCache();
+	}
+}
+
+public void OnClientPutInServer(int client)
 {
 	SDKHook(client, SDKHook_OnTakeDamage, OnTakeDamage);
 	SDKHook(client, SDKHook_OnTakeDamagePost, OnTakeDamagePost);
+	InvalidateSurvivorCountCache();
+	InvalidateClientSnapshotCache(client);
 }
 
-public OnClientDisconnect(client)
+public void OnClientDisconnect(int client)
 {
 	SDKUnhook(client, SDKHook_OnTakeDamage, OnTakeDamage);
 	SDKUnhook(client, SDKHook_OnTakeDamagePost, OnTakeDamagePost);
-}
-
-void RoundStartEvent(Event hEvent, const char[] sEventName, bool bDontBroadcast)
-{
-	for (new i = 0; i <= MAXPLAYERS; i++)
-	{
-		iTempHealth[i] = 0;
-	}
-	bRoundOver = false;
-}
-
-int Native_GetHealthBonus(Handle:plugin, numParams)
-{
-	return RoundToFloor(GetSurvivorHealthBonus());
-}
- 
-int Native_GetMaxHealthBonus(Handle:plugin, numParams)
-{
-	return RoundToFloor(fMapHealthBonus);
-}
- 
-int Native_GetDamageBonus(Handle:plugin, numParams)
-{
-	return RoundToFloor(GetSurvivorDamageBonus());
-}
- 
-int Native_GetMaxDamageBonus(Handle:plugin, numParams)
-{
-	return RoundToFloor(fMapDamageBonus);
-}
- 
-int Native_GetPillsBonus(Handle:plugin, numParams)
-{
-	return RoundToFloor(GetSurvivorPillBonus());
-}
- 
-int Native_GetMaxPillsBonus(Handle:plugin, numParams)
-{
-	return iPillWorth * iTeamSize;
-}
-
-Action:CmdBonus(client, args)
-{
-	if (bRoundOver || !client || !IsClientInGame(client))
-		return Plugin_Handled;
-
-	decl String:sCmdType[64];
-	GetCmdArg(1, sCmdType, sizeof(sCmdType));
-
-	new Float:fHealthBonus = GetSurvivorHealthBonus();
-	new Float:fDamageBonus = GetSurvivorDamageBonus();
-	new Float:fPillsBonus = GetSurvivorPillBonus();
-	new Float:fMaxPillsBonus = float(iPillWorth * iTeamSize);
-
-	if (StrEqual(sCmdType, "full"))
-	{
-		if (InSecondHalfOfRound())
-		{
-			PrintToChat(client, "%s\x01R\x04#1\x01 Bonus: \x05%d\x01/\x05%d\x01 <\x03%.1f%%\x01> [%s]", PLUGIN_TAG, RoundToFloor(fSurvivorBonus[0]), RoundToFloor(fMapBonus + fMaxPillsBonus), CalculateBonusPercent(fSurvivorBonus[0]), sSurvivorState[0]);
-		}
-		PrintToChat(client, "%s\x01R\x04#%i\x01 Bonus: \x05%d\x01 <\x03%.1f%%\x01> [HB: \x05%d\x01 <\x03%.1f%%\x01> | DB: \x05%d\x01 <\x03%.1f%%\x01> | Pills: \x05%d\x01 <\x03%.1f%%\x01>]", PLUGIN_TAG, InSecondHalfOfRound() + 1, RoundToFloor(fHealthBonus + fDamageBonus + fPillsBonus), CalculateBonusPercent(fHealthBonus + fDamageBonus + fPillsBonus, fMapHealthBonus + fMapDamageBonus + fMaxPillsBonus), RoundToFloor(fHealthBonus), CalculateBonusPercent(fHealthBonus, fMapHealthBonus), RoundToFloor(fDamageBonus), CalculateBonusPercent(fDamageBonus, fMapDamageBonus), RoundToFloor(fPillsBonus), CalculateBonusPercent(fPillsBonus, fMaxPillsBonus));
-		// R#1 Bonus: 556 <69.5%> [HB: 439 <73.1%> | DB: 117 <58.5%> | Pills: 90 <75.0%>]
-	}
-	else if (StrEqual(sCmdType, "lite"))
-	{
-		PrintToChat(client, "%s\x01R\x04#%i\x01 Bonus: \x05%d\x01 <\x03%.1f%%\x01>", PLUGIN_TAG, InSecondHalfOfRound() + 1, RoundToFloor(fHealthBonus + fDamageBonus + fPillsBonus), CalculateBonusPercent(fHealthBonus + fDamageBonus + fPillsBonus, fMapHealthBonus + fMapDamageBonus + fMaxPillsBonus));
-		// R#1 Bonus: 556 <69.5%>
-	}
-	else
-	{
-		if (InSecondHalfOfRound())
-		{
-			PrintToChat(client, "%s\x01R\x04#1\x01 Bonus: \x05%d\x01 <\x03%.1f%%\x01>", PLUGIN_TAG, RoundToFloor(fSurvivorBonus[0]), CalculateBonusPercent(fSurvivorBonus[0]));
-		}
-		PrintToChat(client, "%s\x01R\x04#%i\x01 Bonus: \x05%d\x01 <\x03%.1f%%\x01> [HB: \x03%.0f%%\x01 | DB: \x03%.0f%%\x01 | Pills: \x03%.0f%%\x01]", PLUGIN_TAG, InSecondHalfOfRound() + 1, RoundToFloor(fHealthBonus + fDamageBonus + fPillsBonus), CalculateBonusPercent(fHealthBonus + fDamageBonus + fPillsBonus, fMapHealthBonus + fMapDamageBonus + fMaxPillsBonus), CalculateBonusPercent(fHealthBonus, fMapHealthBonus), CalculateBonusPercent(fDamageBonus, fMapDamageBonus), CalculateBonusPercent(fPillsBonus, fMaxPillsBonus));
-		// R#1 Bonus: 556 <69.5%> [HB: 73% | DB: 58% | Pills: 75%]
-	}
-	return Plugin_Handled;
-}
-
-Action:CmdMapInfo(client, args)
-{
-	if (client && !IsClientInGame(client))
-		return Plugin_Handled;
-
-	new Float:fMaxPillsBonus = float(iPillWorth * iTeamSize);
-	new Float:fTotalBonus = fMapBonus + fMaxPillsBonus;
-
-	if (!client)
-	{
-		PrintToServer("[Hybrid Bonus :: %iv%i] Map Info", iTeamSize, iTeamSize);
-		PrintToServer("Distance: %d", iMapDistance);
-		PrintToServer("Total Bonus: %d <100.0%%>", RoundToFloor(fTotalBonus));
-		PrintToServer("Health Bonus: %d <%.1f%%>", RoundToFloor(fMapHealthBonus), CalculateBonusPercent(fMapHealthBonus, fTotalBonus));
-		PrintToServer("Damage Bonus: %d <%.1f%%>", RoundToFloor(fMapDamageBonus), CalculateBonusPercent(fMapDamageBonus, fTotalBonus));
-		PrintToServer("Pills Bonus: %d(max %d) <%.1f%%>", iPillWorth, RoundToFloor(fMaxPillsBonus), CalculateBonusPercent(fMaxPillsBonus, fTotalBonus));
-		PrintToServer("Tiebreaker: %d", iPillWorth);
-		return Plugin_Handled;
-	}
-
-	PrintToChat(client, "\x01[\x04Hybrid Bonus\x01 :: \x03%iv%i\x01] Map Info", iTeamSize, iTeamSize);
-	PrintToChat(client, "\x01Distance: \x05%d\x01", iMapDistance);
-	PrintToChat(client, "\x01Total Bonus: \x05%d\x01 <\x03100.0%%\x01>", RoundToFloor(fTotalBonus));
-	PrintToChat(client, "\x01Health Bonus: \x05%d\x01 <\x03%.1f%%\x01>", RoundToFloor(fMapHealthBonus), CalculateBonusPercent(fMapHealthBonus, fTotalBonus));
-	PrintToChat(client, "\x01Damage Bonus: \x05%d\x01 <\x03%.1f%%\x01>", RoundToFloor(fMapDamageBonus), CalculateBonusPercent(fMapDamageBonus, fTotalBonus));
-	PrintToChat(client, "\x01Pills Bonus: \x05%d\x01(max \x05%d\x01) <\x03%.1f%%\x01>", iPillWorth, RoundToFloor(fMaxPillsBonus), CalculateBonusPercent(fMaxPillsBonus, fTotalBonus));
-	PrintToChat(client, "\x01Tiebreaker: \x05%d\x01", iPillWorth);
-	// [ScoreMod 2 :: 4v4] Map Info
-	// Distance: 400
-	// Bonus: 920 <100.0%>
-	// Health Bonus: 600 <65.2%>
-	// Damage Bonus: 200 <21.7%>
-	// Pills Bonus: 30(max 120) <13.1%>
-	// Tiebreaker: 30
-	return Plugin_Handled;
-}
-
-Action:OnTakeDamage(victim, &attacker, &inflictor, &Float:damage, &damagetype)
-{
-	if (!IsSurvivor(victim) || IsPlayerIncap(victim)) return Plugin_Continue;
-
-#if SM2_DEBUG
-	if (GetSurvivorTemporaryHealth(victim) > 0) PrintToChatAll("\x04%N\x01 has \x05%d\x01 temp HP now(damage: \x03%.1f\x01)", victim, GetSurvivorTemporaryHealth(victim), damage);
-#endif
-	iTempHealth[victim] = GetSurvivorTemporaryHealth(victim);
-	
-	// Small failsafe/workaround for stuff that inflicts more than 100 HP damage (like tank hittables); we don't want to reward that more than it's worth
-	if (!IsAnyInfected(attacker)) iSiDamage[InSecondHalfOfRound()] += (damage <= 100.0 ? RoundFloat(damage) : 100);
-	
-	return Plugin_Continue;
-}
-
-void OnPlayerLedgeGrab(Handle:event, const String:name[], bool:dontBroadcast)
-{
-	new client = GetClientOfUserId(GetEventInt(event, "userid"));
-	iLostTempHealth[InSecondHalfOfRound()] += L4D2Direct_GetPreIncapHealthBuffer(client);
-}
-
-void OnPlayerRevived(Handle:event, const String:name[], bool:dontBroadcast)
-{
-	bool bLedge = GetEventBool(event, "ledge_hang");
-	if (!bLedge) return;
-
-	int client = GetClientOfUserId(GetEventInt(event, "subject"));
-	if (!IsSurvivor(client)) return;
-
-	RequestFrame(Revival, client);
-}
-
-void Revival(int client)
-{
-	iLostTempHealth[InSecondHalfOfRound()] -= GetSurvivorTemporaryHealth(client);
-}
-
-void OnPlayerHurt(Handle:event, const String:name[], bool:dontBroadcast) 
-{
-	new victim = GetClientOfUserId(GetEventInt(event, "userid"));
-	new attacker = GetClientOfUserId(GetEventInt(event, "attacker"));
-	new damage = GetEventInt(event, "dmg_health");
-	new damagetype = GetEventInt(event, "type");
-
-	new fFakeDamage = damage;
-
-	// Victim has to be a Survivor.
-	// Attacker has to be a Survivor.
-	// Player can't be Incapped.
-	// Damage has to be from manipulated Shotgun FF. (Plasma)
-	// Damage has to be higher than the Survivor's permanent health.
-	if (!IsSurvivor(victim) || !IsSurvivor(attacker) || IsPlayerIncap(victim) || damagetype != DMG_PLASMA || fFakeDamage < GetSurvivorPermanentHealth(victim)) {
-		return;
-	}
-	
-	iTempHealth[victim] = GetSurvivorTemporaryHealth(victim);
-	if (fFakeDamage > iTempHealth[victim]) fFakeDamage = iTempHealth[victim];
-
-	iLostTempHealth[InSecondHalfOfRound()] += fFakeDamage;
-	iTempHealth[victim] = GetSurvivorTemporaryHealth(victim) - fFakeDamage;
-}
-
-void OnTakeDamagePost(victim, attacker, inflictor, Float:damage, damagetype)
-{
-	if (!IsSurvivor(victim)) return;
-		
-#if SM2_DEBUG
-	PrintToChatAll("\x03%N\x01\x05 lost %i\x01 temp HP after being attacked(arg damage: \x03%.1f\x01)", victim, iTempHealth[victim] - (IsPlayerAlive(victim) ? GetSurvivorTemporaryHealth(victim) : 0), damage);
-#endif
-	if (!IsPlayerAlive(victim) || (IsPlayerIncap(victim) && !IsPlayerLedged(victim)))
-	{
-		iLostTempHealth[InSecondHalfOfRound()] += iTempHealth[victim];
-	}
-	else if (!IsPlayerLedged(victim))
-	{
-		iLostTempHealth[InSecondHalfOfRound()] += iTempHealth[victim] ? (iTempHealth[victim] - GetSurvivorTemporaryHealth(victim)) : 0;
-	}
-	iTempHealth[victim] = IsPlayerIncap(victim) ? 0 : GetSurvivorTemporaryHealth(victim);
-}
-
-// Compatibility with Alternate Damage Mechanics plugin
-// This plugin(i.e. Scoremod2) will work ideally fine with or without the aforementioned plugin
-public L4D2_ADM_OnTemporaryHealthSubtracted(client, oldHealth, newHealth)
-{
-	new healthLost = oldHealth - newHealth;
-	iTempHealth[client] = newHealth;
-	iLostTempHealth[InSecondHalfOfRound()] += healthLost;
-	iSiDamage[InSecondHalfOfRound()] += healthLost; // this forward doesn't fire for ledged/incapped survivors so we're good
-}
-
-public Action:L4D2_OnEndVersusModeRound(bool:countSurvivors)
-{
-#if SM2_DEBUG
-	PrintToChatAll("CDirector::OnEndVersusModeRound() called. InSecondHalfOfRound(): %d, countSurvivors: %d", InSecondHalfOfRound(), countSurvivors);
-#endif
-	if (bRoundOver)
-		return Plugin_Continue;
-
-	new team = InSecondHalfOfRound();
-	new iSurvivalMultiplier = countSurvivors ? GetAliveSurvivorCount(false) : 0;
-	fSurvivorBonus[team] = GetSurvivorHealthBonus() + GetSurvivorDamageBonus() + GetSurvivorPillBonus();
-	fSurvivorBonus[team] = float(RoundToFloor(fSurvivorBonus[team] / float(iTeamSize)) * iTeamSize); // make it a perfect divisor of team size value
-	if (iSurvivalMultiplier > 0 && RoundToFloor(fSurvivorBonus[team] / iSurvivalMultiplier) >= iTeamSize) // anything lower than team size will result in 0 after division
-	{
-		SetConVarInt(hCvarValveSurvivalBonus, RoundToFloor(fSurvivorBonus[team] / iSurvivalMultiplier));
-		fSurvivorBonus[team] = float(GetConVarInt(hCvarValveSurvivalBonus) * iSurvivalMultiplier);    // workaround for the discrepancy caused by RoundToFloor()
-		FormatEx(sSurvivorState[team], 32, "%s%i\x01/\x05%i\x01", (iSurvivalMultiplier == iTeamSize ? "\x05" : "\x04"), iSurvivalMultiplier, iTeamSize);
-	#if SM2_DEBUG
-		PrintToChatAll("\x01Survival bonus cvar updated. Value: \x05%i\x01 [multiplier: \x05%i\x01]", GetConVarInt(hCvarValveSurvivalBonus), iSurvivalMultiplier);
-	#endif
-	}
-	else
-	{
-		fSurvivorBonus[team] = 0.0;
-		SetConVarInt(hCvarValveSurvivalBonus, 0);
-		FormatEx(sSurvivorState[team], 32, "\x04%s\x01", (iSurvivalMultiplier == 0 ? "wiped out" : "bonus depleted"));
-		bTiebreakerEligibility[team] = (iSurvivalMultiplier == iTeamSize);
-	}
-
-	// Check if it's the end of the second round and a tiebreaker case
-	if (team > 0 && bTiebreakerEligibility[0] && bTiebreakerEligibility[1])
-	{
-		GameRules_SetProp("m_iChapterDamage", iSiDamage[0], _, 0, true);
-		GameRules_SetProp("m_iChapterDamage", iSiDamage[1], _, 1, true);
-		
-		// That would be pretty funny otherwise
-		if (iSiDamage[0] != iSiDamage[1])
-		{
-			SetConVarInt(hCvarValveTieBreaker, iPillWorth);
-		}
-	}
-	
-	// Scores print
-	CreateTimer(3.0, PrintRoundEndStats, _, TIMER_FLAG_NO_MAPCHANGE);
-
-	bRoundOver = true;
-	return Plugin_Continue;
-}
-
-Action:PrintRoundEndStats(Handle:timer) 
-{
-	for (new i = 0; i <= InSecondHalfOfRound(); i++)
-	{
-		PrintToChatAll("%s\x01Round \x04%i\x01 Bonus: \x05%d\x01/\x05%d\x01 <\x03%.1f%%\x01> [%s]", PLUGIN_TAG, (i + 1), RoundToFloor(fSurvivorBonus[i]), RoundToFloor(fMapBonus + float(iPillWorth * iTeamSize)), CalculateBonusPercent(fSurvivorBonus[i]), sSurvivorState[i]);
-		// [EQSM :: Round 1] Bonus: 487/1200 <42.7%> [3/4]
-	}
-	
-	if (InSecondHalfOfRound() && bTiebreakerEligibility[0] && bTiebreakerEligibility[1])
-	{
-		PrintToChatAll("%s\x03TIEBREAKER\x01: Team \x04%#1\x01 - \x05%i\x01, Team \x04%#2\x01 - \x05%i\x01", PLUGIN_TAG, iSiDamage[0], iSiDamage[1]);
-		if (iSiDamage[0] == iSiDamage[1])
-		{
-			PrintToChatAll("%s\x05Teams have performed absolutely equal! Impossible to decide a clear round winner", PLUGIN_TAG);
-		}
-	}
-
-	return Plugin_Stop;
-}
-
-Float:GetSurvivorHealthBonus()
-{
-	new Float:fHealthBonus;
-	new survivorCount;
-	new survivalMultiplier;
-	for (new i = 1; i <= MaxClients && survivorCount < iTeamSize; i++)
-	{
-		if (IsSurvivor(i))
-		{
-			survivorCount++;
-			if (IsPlayerAlive(i) && !IsPlayerIncap(i) && !IsPlayerLedged(i))
-			{
-				survivalMultiplier++;
-				fHealthBonus += GetSurvivorPermanentHealth(i) * fPermHpWorth;
-			#if SM2_DEBUG
-				PrintToChatAll("\x01Adding \x05%N's\x01 perm hp bonus contribution: \x05%d\x01 perm HP -> \x03%.1f\x01 bonus; new total: \x05%.1f\x01", i, GetSurvivorPermanentHealth(i), GetSurvivorPermanentHealth(i) * fPermHpWorth, fHealthBonus);
-			#endif
-			}
-		}
-	}
-	return (fHealthBonus / iTeamSize * survivalMultiplier);
-}
-
-Float:GetSurvivorDamageBonus()
-{
-	new survivalMultiplier = GetAliveSurvivorCount();
-	new Float:fDamageBonus = (fMapTempHealthBonus - float(iLostTempHealth[InSecondHalfOfRound()])) * fTempHpWorth / iTeamSize * survivalMultiplier;
-#if SM2_DEBUG
-	PrintToChatAll("\x01Adding temp hp bonus: \x05%.1f\x01 (eligible survivors: \x05%d\x01)", fDamageBonus, survivalMultiplier);
-#endif
-	return (fDamageBonus > 0.0 && survivalMultiplier > 0) ? fDamageBonus : 0.0;
-}
-
-Float:GetSurvivorPillBonus()
-{			
-	new pillsBonus;
-	new survivorCount;
-	for (new i = 1; i <= MaxClients && survivorCount < iTeamSize; i++)
-	{
-		if (IsSurvivor(i))
-		{
-			survivorCount++;
-			if (IsPlayerAlive(i) && !IsPlayerIncap(i) && HasPills(i))
-			{
-				pillsBonus += iPillWorth;
-			#if SM2_DEBUG
-				PrintToChatAll("\x01Adding \x05%N's\x01 pills contribution, total bonus: \x05%d\x01 pts", i, pillsBonus);
-			#endif
-			}
-		}
-	}
-	return Float:float(pillsBonus);
-}
-
-Float:CalculateBonusPercent(Float:score, Float:maxbonus = -1.0)
-{
-	return score / (maxbonus == -1.0 ? (fMapBonus + float(iPillWorth * iTeamSize)) : maxbonus) * 100;
-}
-
-/************/
-/** Stocks **/
-/************/
-
-InSecondHalfOfRound()
-{
-	return GameRules_GetProp("m_bInSecondHalfOfRound");
-}
-
-bool:IsSurvivor(client)
-{
-	return client > 0 && client <= MaxClients && IsClientInGame(client) && GetClientTeam(client) == 2;
-}
-
-bool:IsAnyInfected(entity)
-{
-	if (entity > 0 && entity <= MaxClients)
-	{
-		return IsClientInGame(entity) && GetClientTeam(entity) == 3;
-	}
-	else if (entity > MaxClients)
-	{
-		decl String:classname[64];
-		GetEdictClassname(entity, classname, sizeof(classname));
-		if (StrEqual(classname, "infected") || StrEqual(classname, "witch")) 
-		{
-			return true;
-		}
-	}
-	return false;
-}
-
-bool:IsPlayerIncap(client)
-{
-	return bool:GetEntProp(client, Prop_Send, "m_isIncapacitated");
-}
-
-bool:IsPlayerLedged(client)
-{
-	return bool:(GetEntProp(client, Prop_Send, "m_isHangingFromLedge") | GetEntProp(client, Prop_Send, "m_isFallingFromLedge"));
-}
-
-GetAliveSurvivorCount(bool uprightOnly = true)
-{
-	new survivorCount, aliveCount, uprightCount;
-
-	for (new i = 1; i <= MaxClients && survivorCount < iTeamSize; i++)
-	{
-		if (IsSurvivor(i))
-		{
-			survivorCount++;
-
-			if (IsPlayerAlive(i))
-				aliveCount++;
-
-			if (!IsPlayerIncap(i) && !IsPlayerLedged(i))
-				uprightCount++;
-		}
-	}
-
-	return uprightOnly ? uprightCount : aliveCount;
-}
-
-GetSurvivorTemporaryHealth(client)
-{
-	new temphp = RoundToCeil(GetEntPropFloat(client, Prop_Send, "m_healthBuffer") - ((GetGameTime() - GetEntPropFloat(client, Prop_Send, "m_healthBufferTime")) * GetConVarFloat(FindConVar("pain_pills_decay_rate")))) - 1;
-	return (temphp > 0 ? temphp : 0);
-}
-
-GetSurvivorPermanentHealth(client)
-{
-	// Survivors always have minimum 1 permanent hp
-	// so that they don't faint in place just like that when all temp hp run out
-	// We'll use a workaround for the sake of fair calculations
-	// Edit 2: "Incapped HP" are stored in m_iHealth too; we heard you like workarounds, dawg, so we've added a workaround in a workaround
-	return GetEntProp(client, Prop_Send, "m_currentReviveCount") > 0 ? 0 : (GetEntProp(client, Prop_Send, "m_iHealth") > 0 ? GetEntProp(client, Prop_Send, "m_iHealth") : 0);
-}
-
-bool:HasPills(client)
-{
-	new item = GetPlayerWeaponSlot(client, 4);
-	if (IsValidEdict(item))
-	{
-		decl String:buffer[64];
-		GetEdictClassname(item, buffer, sizeof(buffer));
-		return StrEqual(buffer, "weapon_pain_pills");
-	}
-	return false;
+	InvalidateSurvivorCountCache();
+	InvalidateClientSnapshotCache(client);
 }
