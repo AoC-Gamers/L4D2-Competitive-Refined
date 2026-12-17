@@ -126,10 +126,20 @@ class ManualConfigTests(unittest.TestCase):
             ("neomod/confogl_plugins.cfg", "sm plugins unload fixes/unknown.smx", "missing SMX"),
             ("zonemod/confogl_plugins.cfg", "sm plugins unload optional/readyup.smx", "missing load"),
             ("eq/confogl_off.cfg", "echo late", "refresh on exit"),
+            ("zm1v1/confogl_plugins.cfg", "sm plugins unload optional/autopause.smx", "missing load"),
         ):
             key = "competitive/cfg/cfgogl/" + name
             with self.subTest(name=name), self.assertRaisesRegex(ValueError, error):
                 check_configs({**files, key: files[key] + b"\n" + extra.encode()})
+
+    def test_inherited_pause_order(self):
+        files = self.repository_files()
+        shared = "competitive/cfg/cfgogl/nextmod/shared_plugins.cfg"
+        pause = b"sm plugins load optional/pause.smx"
+        auto = b"sm plugins load optional/autopause.smx"
+        files[shared] = files[shared].replace(pause, b"").replace(auto, auto + b"\n" + pause)
+        with self.assertRaisesRegex(ValueError, "load Pause before AutoPause"):
+            check_configs(files)
 
     def test_scoring_configuration(self):
         files = self.repository_files()

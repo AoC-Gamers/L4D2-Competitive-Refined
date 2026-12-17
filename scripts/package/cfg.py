@@ -219,6 +219,12 @@ def check_profile(profile, loads, settings, off):
     for path in ("confoglcompmod.smx", "match_vote.smx", "optional/readyup.smx"):
         if path not in loads:
             raise ValueError(f"{profile}: missing load for {path}")
+    if profile.endswith("1v1"):
+        for path in ("optional/pause.smx", "optional/autopause.smx"):
+            if path not in loads:
+                raise ValueError(f"{profile}: missing load for {path}")
+        if loads.index("optional/pause.smx") > loads.index("optional/autopause.smx"):
+            raise ValueError(f"{profile}: load Pause before AutoPause")
     if loads.index("confoglcompmod.smx") > loads.index("match_vote.smx"):
         raise ValueError(f"{profile}: load Confogl before Match Vote")
     if "optional/holdout_bonus.smx" in loads:

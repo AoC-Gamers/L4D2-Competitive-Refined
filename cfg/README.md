@@ -21,9 +21,9 @@ Use `!match` to open the menu or run `sm_forcematch <id>` at the server console.
 | Apex 1.1.2 | [apex](cfgogl/apex/) | — | `apex` |
 | ZoneHunters 2.9.2b | [zonehunters](cfgogl/zonehunters/) | [zh3v3](cfgogl/zh3v3/), [zh2v2](cfgogl/zh2v2/), [zh1v1](cfgogl/zh1v1/) | `zonemod` |
 
-## ZoneMod 1v1 recovery
+## 1v1 recovery
 
-The 1v1 profile loads [AutoPause](../plugins/autopause/README.md) after the shared Pause plugin. A match manager such as Connect can request a timed pause for a disconnected player. Without a manager, AutoPause uses its standalone settings.
+ZoneMod, NextMod, Acemod RV, Equilibrium and ZoneHunters load [AutoPause](../plugins/autopause/README.md) after Pause in 1v1. NextMod shares this load order across team sizes. A match manager such as Connect can request a timed pause for a disconnected player. Without a manager, AutoPause uses its standalone settings.
 
 ## Scoring
 
