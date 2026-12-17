@@ -11,6 +11,10 @@
     "binary": "addons/l4dtoolz/l4dtoolz_mm",
     "licenses": ["LICENSE", "licenses/sourcemod/LICENSE.txt", "licenses/sourcemod/GPLv2.txt", "licenses/sourcemod/GPLv3.txt"]
   },
+  "metamod/query_rate_fix": {
+    "binary": "addons/query_rate_fix/query_rate_fix_mm",
+    "licenses": ["LICENSE"]
+  },
   "vsp/tickrate_enabler": {
     "binary": "addons/tickrate_enabler",
     "licenses": ["LICENSE", "licenses/sourcemod/LICENSE.txt", "licenses/sourcemod/GPLv2.txt", "licenses/sourcemod/GPLv3.txt", "src/README.MD"]

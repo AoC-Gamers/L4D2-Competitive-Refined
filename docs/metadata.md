@@ -38,6 +38,7 @@ The [ladder plugin](../plugins/l4d2_fix_ladder_collision/metadata.json) requires
 - `optional_dependencies` lists local providers whose public headers are used when present. Missing optional providers are allowed. Keep these IDs separate from required dependencies and handle their absence in the component.
 - `autoload` is a boolean for SourceMod extensions only. Set it to `true` to include an empty `<name>.autoload` beside the extension. Omit it by default.
 - `overrides` lists the operations replaced by [component scripts](overrides.md). Use `["build"]`, `["package"]` or `["build", "package"]`. Omit it for the standard flow.
+- `platforms` limits build and packaging to `"linux"`, `"win"` or both. Omit it to support both hosts. Use it when a native fix has verified engine signatures for only one platform.
 - `install` specifies a SourcePawn plugin subdirectory relative to `addons/sourcemod/plugins/`. Omit it when the SMX belongs directly in that directory.
 
 A runtime provider can be optional even when its header is mandatory. A plugin with an unconditional `#include <l4d2_health_temp_bonus>` needs `l4d2_health_temp_bonus` in `dependencies`. The consumer controls runtime availability through the SourcePawn include contract. Reserve `optional_dependencies` for code that compiles successfully without the header.

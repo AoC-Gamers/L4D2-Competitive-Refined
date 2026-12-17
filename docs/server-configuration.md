@@ -56,7 +56,15 @@ These are [SirPlease’s tuning values](https://github.com/SirPlease/L4D2-Compet
 | Network pacing | `net_maxcleartime 0.0001` | Check choke and bandwidth during busy rounds. |
 | Engine | `sv_forcepreload 1`, `fps_max 0` | Check load time, CPU usage and frame stability. |
 | NextBot | `nb_update_frequency 0.01`, `nb_update_maxslide 1`, `nb_update_framelimit 5` | Measure frame times during hordes and Tank fights before adopting these values. |
-| Server queries | `sv_max_queries_sec_global 20`, `sv_max_queries_sec 3`, `sv_max_queries_window 10` | Check discovery and monitoring for your hosting environment. |
+| Server queries | `sv_max_queries_sec_global 20`, `sv_max_queries_sec 3`, `sv_max_queries_window 10` | Keep the engine defaults. The global value of 20 reproduced memory corruption in Competitive DEV. See the analysis below. |
+
+### Query rate limits
+
+The current [L4D2node ConVar catalog](https://convars.l4d2node.org/) lists defaults of `60` for `sv_max_queries_sec_global`, `3.0` for `sv_max_queries_sec` and `15` for `sv_max_queries_window`. The [archived engine source](https://github.com/3kh0/left-4-dead-2/blob/main/engine/sv_ipratelimit.cpp#L143-L170) returns when a query exceeds the global limit. The newer [decompiled `CIPRateLimit::CheckIP`](https://binaries.l4d2node.org/b/engine_srv.so/f/0x001f5570) also writes to an IP-tree entry on that path. Its index can still be `-1` for a newly inserted IP. The exact offsets on L4D2node differ from the engine binary observed on Competitive DEV, so confirm any signature against the installed binary before using it.
+
+On Competitive DEV, setting only the global limit to `20` reproduced heap corruption with SourceMod BaseCommands as the sole plugin. Keeping the engine defaults allowed the full plugin tree to load and survive the observed map and profile changes. The template therefore leaves all three variables unset. Under sufficiently high query traffic, even the defaults may reach the affected engine branch; this is a mitigation, not an engine fix. Use `sm_cvar <name>` to inspect the effective values when BaseCommands is loaded.
+
+The Linux package includes [Query Rate Fix](../metamod/query_rate_fix/README.md). It finds a unique match of the verified instruction sequence without depending on the engine Build ID or a fixed offset. Check `meta list` and the Metamod log after every engine update. A changed or ambiguous instruction sequence leaves the guard unloaded; retain the default query limits and validate the new engine before relying on the native fix.
 
 ## Match-only settings
 

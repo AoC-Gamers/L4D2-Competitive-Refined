@@ -20,7 +20,7 @@ The [AoC migration](docs/aoc-migration.md) incorporates the maintained plugin ch
 
 ## Project status
 
-The Linux and Windows builds each produce 230 [SourcePawn plugins](docs/plugins.md), six SourceMod extensions, L4DToolZ, Stripper:Source and Tickrate Enabler. The [25 competitive profiles](cfg/README.md#competitive-profiles) are available through Match Vote. [GitHub Actions](https://github.com/AoC-Gamers/L4D2-Competitive-Refined/actions/workflows/build.yml) builds and validates one ZIP per server OS. Server loading and gameplay still need verification in SRCDS. It includes the L4D2 x86 runtime files from official SourceMod and Metamod:Source releases in `base/` and the project files in `competitive/`. The minimal `refined` profile exercises [Confogl](plugins/confoglcompmod/README.md) and [Plugin Manager](plugins/plugin_manager/README.md) with [Left 4 DHooks](plugins/left4dhooks/README.md) and [Match Vote](plugins/match_vote/README.md). Install the dedicated game server separately.
+The Linux and Windows builds each produce 230 [SourcePawn plugins](docs/plugins.md), six SourceMod extensions, L4DToolZ, Stripper:Source and Tickrate Enabler. Linux also includes the [Query Rate Fix](metamod/query_rate_fix/README.md) for engines with the verified instruction sequence. The [25 competitive profiles](cfg/README.md#competitive-profiles) are available through Match Vote. [GitHub Actions](https://github.com/AoC-Gamers/L4D2-Competitive-Refined/actions/workflows/build.yml) builds and validates one ZIP per server OS. Server loading has been checked on Competitive DEV; gameplay still needs verification. It includes the L4D2 x86 runtime files from official SourceMod and Metamod:Source releases in `base/` and the project files in `competitive/`. The minimal `refined` profile exercises [Confogl](plugins/confoglcompmod/README.md) and [Plugin Manager](plugins/plugin_manager/README.md) with [Left 4 DHooks](plugins/left4dhooks/README.md) and [Match Vote](plugins/match_vote/README.md). Install the dedicated game server separately.
 
 ## Build the components
 
@@ -43,7 +43,7 @@ After `make deps`, run `make package` to rebuild the components and write a veri
 | --- | --- | --- |
 | [plugins/](plugins/) | SourceMod plugins written in SourcePawn | [Fix Infected Ladder Collision](plugins/l4d2_fix_ladder_collision/README.md) |
 | [extensions/](extensions/) | Native SourceMod extensions | [CollisionHook](extensions/collisionhook/README.md) |
-| [metamod/](metamod/) | Metamod:Source plugins | [L4DToolZ](metamod/l4dtoolz/README.md) and [Stripper:Source](metamod/stripper/README.md) |
+| [metamod/](metamod/) | Metamod:Source plugins | [L4DToolZ](metamod/l4dtoolz/README.md), [Stripper:Source](metamod/stripper/README.md) and the Linux [Query Rate Fix](metamod/query_rate_fix/README.md) |
 | [vsp/](vsp/) | Valve Server Plugins | [Tickrate Enabler](vsp/tickrate_enabler/README.md) |
 | [libraries/](libraries/) | Shared SourcePawn and native libraries | [SteamIDTools](libraries/steamidtools/README.md) | `<steamidtools>` and its adapters | Steam identity conversion and client lookups |
 | [Colors](libraries/colors/README.md) and [CDetour](libraries/sm_detours/README.md) |

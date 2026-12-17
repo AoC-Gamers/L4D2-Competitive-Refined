@@ -154,6 +154,20 @@ assert Path(ctx["includes"][1]) == Path.cwd().parents[1] / "libraries/api/includ
         (self.root / "metadata.json").write_text(json.dumps(self.meta))
         self.assertIn("demo", components())
 
+    def test_platform_selection(self):
+        MAP.parent.mkdir(parents=True)
+        MAP.write_text(json.dumps({"plugins/demo": self.spec}))
+        self.meta["platforms"] = ["linux"]
+        (self.root / "metadata.json").write_text(json.dumps(self.meta))
+        with patch("scripts.components.PLATFORM", "linux"):
+            self.assertIn("demo", components())
+        with patch("scripts.components.PLATFORM", "win"):
+            self.assertNotIn("demo", components())
+        for value in ([], ["linux", "linux"], ["mac"], "linux"):
+            self.meta["platforms"] = value
+            with self.subTest(value=value), self.assertRaises(ValueError):
+                self.item.validate()
+
     def test_native_package_requires_matching_descriptor(self):
         self.meta.pop("install")
         self.meta["overrides"] = ["package"]

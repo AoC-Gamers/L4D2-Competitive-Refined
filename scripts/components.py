@@ -82,6 +82,9 @@ class Component:
             if not isinstance(meta.get(field), str) or not meta[field].strip():
                 raise ValueError(f"{label}: missing or invalid {field}")
         strings(meta.get("tags"), f"{label}: tags")
+        platforms = strings(meta.get("platforms", ["linux", "win"]), f"{label}: platforms")
+        if not platforms or set(platforms) - {"linux", "win"}:
+            raise ValueError(f"{label}: platforms must contain linux and/or win")
         for field in ("dependencies", "optional_dependencies"):
             strings(meta.get(field, []), f"{label}: {field}")
         if "install" in meta:
@@ -187,6 +190,8 @@ def components():
         identifiers.add(name.casefold())
         item = Component(root, spec, json.loads((root / "metadata.json").read_text(encoding="utf-8")))
         item.validate()
+        if PLATFORM not in item.meta.get("platforms", ["linux", "win"]):
+            continue
         if kind != "libraries":
             path = item.output.as_posix().casefold()
             if path in outputs:
