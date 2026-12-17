@@ -244,7 +244,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/pill_passer.smx`](../plugins/pill_passer/README.md) | `1.6.3` | — |
 | [`optional/playermanagement.smx`](../plugins/playermanagement/README.md) | `7.1.4` | — |
 | [`optional/ratemonitor.smx`](../plugins/ratemonitor/README.md) | `2.6.3` | — |
-| [`optional/readyup.smx`](../plugins/readyup/README.md) | `10.3.2` | `readyup.inc` |
+| [`optional/readyup.smx`](../plugins/readyup/README.md) | `10.3.3` | `readyup.inc`, `readyup_server_name.inc` |
 | [`optional/rock_stumble_block.smx`](../plugins/rock_stumble_block/README.md) | `2.0` | — |
 | [`optional/si_class_announce.smx`](../plugins/si_class_announce/README.md) | `1.0.6` | — |
 | [`optional/si_fire_immunity.smx`](../plugins/si_fire_immunity/README.md) | `3.3` | — |

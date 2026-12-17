@@ -84,8 +84,8 @@ void UpdatePanel()
 
 	Panel menuPanel = new Panel();
 
-	char ServerBuffer[128];
-	char ServerName[32];
+	char ServerBuffer[384];
+	char ServerName[192];
 	char cfgName[32];
 
 	int iPassTime = RoundToFloor(GetGameTime() - fStartTimestamp);
@@ -94,7 +94,7 @@ void UpdatePanel()
 	int survivorReady = IsTeamReady(L4D2Team_Survivor);
 	int infectedReady = IsTeamReady(L4D2Team_Infected);
 
-	g_cvServerNamer.GetString(ServerName, sizeof(ServerName));
+	ReadyUp_GetPanelServerName(l4d_ready_server_cvar, ServerName, sizeof(ServerName));
 
 	l4d_ready_cfg_name.GetString(cfgName, sizeof(cfgName));
 	int maxPlayers = GetPanelMaxPlayers();

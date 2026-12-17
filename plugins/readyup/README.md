@@ -8,7 +8,7 @@ Player commands include `sm_hide`, `sm_nr`, `sm_r`, `sm_ready`, `sm_return`, `sm
 
 Admin commands include `sm_forcestart`, `sm_fs`.
 
-Public API files include [readyup.inc](scripting/include/readyup.inc).
+Public API files include [readyup.inc](scripting/include/readyup.inc) and [readyup_server_name.inc](scripting/include/readyup_server_name.inc).
 
 Required providers declared by the SMX include `builtinvotes.ext`, `left4dhooks.smx`, `sdkhooks.ext`, `sdktools.ext`.
 
@@ -19,6 +19,18 @@ The package includes [translations](translations/).
 In co-op, `l4d_ready_enabled 1` requires all human survivors and at least one player. Mode `2` bases the automatic threshold on `survivor_limit`. Mode `3` accepts one ready survivor.
 
 [Changelog](CHANGELOG.md)
+
+## Panel server name
+
+Set `l4d_ready_server_cvar` to the name of a public ConVar. For AoC Server Namer, put this line in [confogl_personalize.cfg](../../cfg/confogl_personalize.cfg).
+
+```cfg
+l4d_ready_server_cvar "sm_sn_main"
+```
+
+ReadyUp and Pause read the selected value once on each panel refresh. A change to the selector or the server name appears on the next refresh, including when the provider loads late. This changes only the panel text.
+
+The default selector is `sn_main_name`. When it has no usable value, or when Pause runs without the selector, the panels try `sm_sn_main`. Missing, empty, protected and non-string sources fall back to `hostname`. Set the selector to `hostname` to use the complete server title explicitly.
 
 ## Credits and source code
 

@@ -6,10 +6,11 @@
 #include <left4dhooks>
 #include <builtinvotes>
 #include <colors>
+#include "include/readyup_server_name.inc"
 #undef REQUIRE_PLUGIN
 #include <caster_system>
 
-#define PLUGIN_VERSION "10.3.2"
+#define PLUGIN_VERSION "10.3.3"
 
 public Plugin myinfo =
 {
@@ -81,10 +82,6 @@ ConVar
 	l4d_ready_enable_sound, l4d_ready_notify_sound, l4d_ready_countdown_sound, l4d_ready_live_sound, l4d_ready_autostart_sound, l4d_ready_chuckle, l4d_ready_secret,
 	// action
 	l4d_ready_delay, l4d_ready_force_extra, l4d_ready_autostart_delay, l4d_ready_autostart_wait, l4d_ready_autostart_min, l4d_ready_unbalanced_start, l4d_ready_unbalanced_min;
-
-// Server Name
-ConVar
-	g_cvServerNamer;
 
 // Ready Panel
 #include "readyup/footer.inc" // sm 1.10 compile fix
@@ -197,8 +194,6 @@ public void OnPluginStart()
 	readySurvFreeze = l4d_ready_survivor_freeze.BoolValue;
 	l4d_ready_survivor_freeze.AddChangeHook(CvarChg_SurvFreeze);
 
-	l4d_ready_server_cvar.AddChangeHook(CvarChg_ServerCvar);
-
 	HookEvent("round_start",			RoundStart_Event, EventHookMode_Pre);
 	HookEvent("player_team",			PlayerTeam_Event, EventHookMode_Post);
 	HookEvent("gameinstructor_draw",	GameInstructorDraw_Event, EventHookMode_PostNoCopy);
@@ -211,7 +206,6 @@ public void OnPluginEnd()
 	UnhookEvent("gameinstructor_draw", GameInstructorDraw_Event, EventHookMode_PostNoCopy);
 
 	l4d_ready_survivor_freeze.RemoveChangeHook(CvarChg_SurvFreeze);
-	l4d_ready_server_cvar.RemoveChangeHook(CvarChg_ServerCvar);
 
 	ToggleCommandListeners(false);
 
@@ -237,21 +231,12 @@ public void OnPluginEnd()
 
 public void OnAllPluginsLoaded()
 {
-	FillServerNamer();
 	FindCasterSystem();
 }
 
 public void OnLibraryRemoved(const char[] name)
 {
 	FindCasterSystem();
-}
-
-void FillServerNamer()
-{
-	char buffer[64];
-	l4d_ready_server_cvar.GetString(buffer, sizeof buffer);
-	if ((g_cvServerNamer = FindConVar(buffer)) == null)
-		g_cvServerNamer = FindConVar("hostname");
 }
 
 void FindCasterSystem()
@@ -272,11 +257,6 @@ void CvarChg_SurvFreeze(ConVar convar, const char[] oldValue, const char[] newVa
 		ReturnTeamToSaferoom(L4D2Team_Survivor);
 		SetTeamFrozen(L4D2Team_Survivor, readySurvFreeze);
 	}
-}
-
-void CvarChg_ServerCvar(ConVar convar, const char[] oldValue, const char[] newValue)
-{
-	FillServerNamer();
 }
 
 // ========================
