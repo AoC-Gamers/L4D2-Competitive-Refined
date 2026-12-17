@@ -28,6 +28,8 @@
 #undef REQUIRE_PLUGIN
 #include <readyup>
 #include <pause>
+#define AUTOPAUSE_PROVIDER
+#include "include/autopause.inc"
 
 #define DEBUG_SM   1
 #define DEBUG_CHAT 2
@@ -39,7 +41,7 @@ public Plugin myinfo =
     name = "L4D2 Auto-pause",
     author = "Darkid, Griffin, StarterX4, Forgetest, J.",
     description = "When a player disconnects due to crash, automatically pause the game. When they rejoin, give them a correct spawn timer.",
-    version = "2.4.2",
+    version = "2.6.1",
     url = "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 }
 
@@ -51,23 +53,32 @@ ConVar
 
 StringMap
     crashedPlayers,
-    generalCrashers,
     teamPlayers;
 
-bool
-    bReadyUpIsAvailable,
-    bPauseIsAvailable,
-    bRoundEnd;
+enum struct AutoPauseRuntime
+{
+    bool lateLoad;
+    bool hasReadyUp;
+    bool hasPause;
+    bool hasOwnership;
+    bool hasPanel;
+    bool providerLost;
+}
+
+AutoPauseRuntime runtime;
+bool bRoundEnd;
+
+#include "autopause/recovery.sp"
 
 public void OnPluginStart()
 {
     convarEnabled = CreateConVar("autopause_enable", "1", "Whether or not to automatically pause when a player crashes.");
     convarForce = CreateConVar("autopause_force", "0", "Whether or not to force pause when a player crashes.");
-    convarForceUnpause = CreateConVar("autopause_forceunpause", "0", "Whether or not we force unpause when the crashed players have loaded back in");
+    convarForceUnpause = CreateConVar("autopause_forceunpause", "0", "Resume owned forced pauses when all crashed players return to their teams.");
     convarDebug = CreateConVar("autopause_apdebug", "0", "0: No Debugging - 1: Sourcemod Logs - 2: PrintToChat - 3: Both", _, true, 0.0, true, 3.0);
 
     crashedPlayers = new StringMap();
-    generalCrashers = new StringMap();
+    convarEnabled.AddChangeHook(EnabledChanged);
     teamPlayers = new StringMap();
 
     HookEvent("round_start", Event_RoundStart);
@@ -76,250 +87,195 @@ public void OnPluginStart()
     HookEvent("player_disconnect", Event_PlayerDisconnect, EventHookMode_Pre);
 
     LoadTranslations("autopause.phrases");
+    if (runtime.lateLoad)
+        RequestFrame(SeedTeams);
+}
+
+void SeedTeams(any data)
+{
+    for (int client = 1; client <= MaxClients; client++)
+        UpdatePlayer(client);
 }
 
 public void OnAllPluginsLoaded()
 {
-    bReadyUpIsAvailable = LibraryExists("readyup");
-    bPauseIsAvailable = LibraryExists("pause");
+    runtime.hasReadyUp = LibraryExists("readyup");
+    runtime.hasPause = LibraryExists("pause");
+    runtime.hasOwnership = runtime.hasPause && HasOwnershipAPI();
+    runtime.hasPanel = runtime.hasPause && HasPanelAPI();
 }
 
 public void OnLibraryRemoved(const char[] name)
 {
     if (strcmp(name, "readyup") == 0)
-        bReadyUpIsAvailable = false;
+        runtime.hasReadyUp = false;
 
     if (strcmp(name, "pause") == 0)
-        bPauseIsAvailable = false;
+    {
+        runtime.hasPause = false;
+        runtime.hasOwnership = false;
+        runtime.hasPanel = false;
+        runtime.providerLost = true;
+    }
 }
 
 public void OnLibraryAdded(const char[] name)
 {
     if (strcmp(name, "readyup") == 0)
-        bReadyUpIsAvailable = true;
+        runtime.hasReadyUp = true;
 
     if (strcmp(name, "pause") == 0)
-        bPauseIsAvailable = true;
+    {
+        runtime.hasPause = true;
+        runtime.hasOwnership = HasOwnershipAPI();
+        runtime.hasPanel = HasPanelAPI();
+    }
 }
 
-public void OnClientPutInServer(int client)
+bool HasOwnershipAPI()
 {
-    char sAuthId[64];
-    GetClientAuthId(client, AuthId_Steam2, sAuthId, sizeof(sAuthId));
+    return GetFeatureStatus(FeatureType_Native, "Pause_Acquire") == FeatureStatus_Available
+        && GetFeatureStatus(FeatureType_Native, "Pause_Release") == FeatureStatus_Available
+        && GetFeatureStatus(FeatureType_Native, "Pause_IsOwner") == FeatureStatus_Available;
+}
 
-    if (strcmp(sAuthId, "BOT") == 0)
-        return;
-
-    if (!generalCrashers.ContainsKey(sAuthId))
-        return;
-
-    generalCrashers.Remove(sAuthId);
-    int remainingCrashers = generalCrashers.Size;
-
-    if (convarDebug.BoolValue)
-    {
-        Format(sDebugMessage, sizeof(sDebugMessage), "[Autopause (OnClientPutInServer)] Crashed Player %s rejoined.", sAuthId);
-        DebugLog(sDebugMessage);
-    }
-
-    if (convarForceUnpause.BoolValue && bPauseIsAvailable && IsInPause())
-    {
-        if (!remainingCrashers)
-        {
-            CPrintToChatAll("%t", "Unpausing");
-            ServerCommand("sm_forceunpause");
-
-            if (convarDebug.BoolValue)
-            {
-                Format(sDebugMessage, sizeof(sDebugMessage), "[Autopause (OnClientPutInServer)] All crashed players rejoined. Force Unpause was triggered.");
-                DebugLog(sDebugMessage);
-            }
-        }
-        else
-        {
-            CPrintToChatAll("%t", "Waiting", remainingCrashers, remainingCrashers > 1 ? "players" : "player");
-            // https://github.com/Target5150/MoYu_Server_Stupid_Plugins/blob/78a5204e757e8a45309872ab2705c509500a9f6e/The%20Last%20Stand/readyup/readyup/panel.inc#L387
-            // to solve plural problem in languages
-        }
-    }
+void EnabledChanged(ConVar cvar, const char[] oldValue, const char[] newValue)
+{
+    if (!cvar.BoolValue)
+        StopRecovery(AutoPauseFinish_Disabled);
 }
 
 public void OnMapEnd()
 {
+    bRoundEnd = true;
+    FinishRecovery(AutoPauseFinish_Reset);
     crashedPlayers.Clear();
-    generalCrashers.Clear();
     teamPlayers.Clear();
 }
 
 public void OnPluginEnd()
 {
-    UnhookEvent("round_start", Event_RoundStart);
-    UnhookEvent("round_end", Event_RoundEnd);
-    UnhookEvent("player_team", Event_PlayerTeam);
-    UnhookEvent("player_disconnect", Event_PlayerDisconnect, EventHookMode_Pre);
-
+    StopRecovery(AutoPauseFinish_Disabled);
     delete crashedPlayers;
-    delete generalCrashers;
     delete teamPlayers;
 }
 
-void Event_RoundStart(Event hEvent, char[] sEventName, bool dontBroadcast)
+void Event_RoundStart(Event event, char[] name, bool dontBroadcast)
 {
+    FinishRecovery(AutoPauseFinish_Reset);
     crashedPlayers.Clear();
-    generalCrashers.Clear();
-
     // @Forgetest: "player_team" happens before "round_start"
-    // teamPlayers.Clear();
-
     bRoundEnd = false;
 }
 
-void Event_RoundEnd(Event hEvent, char[] sEventName, bool dontBroadcast)
+void Event_RoundEnd(Event event, char[] name, bool dontBroadcast)
 {
     bRoundEnd = true;
+    FinishRecovery(AutoPauseFinish_Reset);
 }
 
-void Event_PlayerTeam(Event hEvent, char[] sEventName, bool dontBroadcast)
+public void OnClientPutInServer(int client)
 {
-    int client = GetClientOfUserId(hEvent.GetInt("userid"));
-
-    if (client <= 0 || client > MaxClients)
-        return;
-
-    char sAuthId[64];
-    GetClientAuthId(client, AuthId_Steam2, sAuthId, sizeof(sAuthId));
-
-    if (strcmp(sAuthId, "BOT") == 0)
-        return;
-
-    int newTeam = hEvent.GetInt("team");
-
-    if (newTeam == L4D_TEAM_SURVIVOR)
-    {
-        teamPlayers.SetValue(sAuthId, newTeam);
-
-        if (convarDebug.BoolValue)
-        {
-            Format(sDebugMessage, sizeof(sDebugMessage), "[AutoPause (%s)] Added player %s to the survivor team.", sEventName, sAuthId);
-            DebugLog(sDebugMessage);
-        }
-    }
-    else if (newTeam == L4D_TEAM_INFECTED)
-    {
-        float fSpawnTime;
-
-        if (crashedPlayers.GetValue(sAuthId, fSpawnTime))
-        {
-            L4D_SetPlayerSpawnTime(client, fSpawnTime, true);
-            crashedPlayers.Remove(sAuthId);
-
-            if (convarDebug.BoolValue)
-            {
-                Format(sDebugMessage, sizeof(sDebugMessage), "[AutoPause (%s)] Player %s rejoined the infected, set spawn timer to %f.", sEventName, sAuthId, fSpawnTime);
-                DebugLog(sDebugMessage);
-            }
-        }
-
-        teamPlayers.SetValue(sAuthId, newTeam);
-
-        if (convarDebug.BoolValue)
-        {
-            Format(sDebugMessage, sizeof(sDebugMessage), "[AutoPause (%s)] Added player %s to the infected team.", sEventName, sAuthId);
-            DebugLog(sDebugMessage);
-        }
-    }
-    else if (teamPlayers.GetValue(sAuthId, newTeam))
-    {
-        teamPlayers.Remove(sAuthId);
-
-        if (convarDebug.BoolValue)
-        {
-            Format(sDebugMessage, sizeof(sDebugMessage), "[AutoPause (%s)] Removed player %s from the %s team.", sEventName, sAuthId, newTeam == L4D_TEAM_SURVIVOR ? "survivor" : "infected");
-            DebugLog(sDebugMessage);
-        }
-    }
+    UpdatePlayer(client);
 }
 
-void Event_PlayerDisconnect(Event hEvent, char[] sEventName, bool dontBroadcast)
+public void OnClientPostAdminCheck(int client)
 {
-    int client = GetClientOfUserId(hEvent.GetInt("userid"));
+    UpdatePlayer(client);
+}
 
-    if (client <= 0 || client > MaxClients)
+void Event_PlayerTeam(Event event, char[] name, bool dontBroadcast)
+{
+    // player_team fires inside ChangeClientTeam, before the entity changes.
+    // Defer all team-dependent work and resolve the connection again.
+    if (!event.GetBool("disconnect"))
+        RequestFrame(ConfirmPlayerTeam, event.GetInt("userid"));
+}
+
+void ConfirmPlayerTeam(int userid)
+{
+    UpdatePlayer(GetClientOfUserId(userid));
+}
+
+void UpdatePlayer(int client)
+{
+    char steamId[18];
+    if (!client || !IsClientInGame(client) || IsFakeClient(client)
+        || !GetClientAuthId(client, AuthId_SteamID64, steamId, sizeof(steamId)))
         return;
 
-    char sAuthId[64];
-    GetClientAuthId(client, AuthId_Steam2, sAuthId, sizeof(sAuthId));
+    int team = GetClientTeam(client);
 
-    if (strcmp(sAuthId, "BOT") == 0)
+    if (team == L4D_TEAM_SURVIVOR || team == L4D_TEAM_INFECTED)
+        teamPlayers.SetValue(steamId, team);
+    else
+        teamPlayers.Remove(steamId);
+
+    float spawnTime;
+    if (team == L4D_TEAM_INFECTED && crashedPlayers.GetValue(steamId, spawnTime))
+    {
+        L4D_SetPlayerSpawnTime(client, spawnTime, true);
+        crashedPlayers.Remove(steamId);
+    }
+    if (pendingCount)
+        TrackReturn(steamId, client);
+}
+
+void Event_PlayerDisconnect(Event event, char[] name, bool dontBroadcast)
+{
+    int client = GetClientOfUserId(event.GetInt("userid"));
+    char steamId[18];
+    if (!client || !IsClientConnected(client) || IsFakeClient(client)
+        || !GetClientAuthId(client, AuthId_SteamID64, steamId, sizeof(steamId)))
         return;
 
-	int team;
-	if (!teamPlayers.GetValue(sAuthId, team))
-		return;
+    int i = PendingIndex(steamId);
+    if (i != -1)
+        pending[i].connected = false;
 
-	if (team == L4D_TEAM_SURVIVOR && (!IsClientInGame(client) || !IsPlayerAlive(client)))
-	{
-		if (convarDebug.BoolValue)
-		{
-			Format(sDebugMessage, sizeof(sDebugMessage), "[AutoPause (%s)] Player %N left the game but is a dead Survivor", sEventName, client);
-			DebugLog(sDebugMessage);
-        }
+    int team;
+    if (!teamPlayers.GetValue(steamId, team))
         return;
+    teamPlayers.Remove(steamId);
+    if (team == L4D_TEAM_SURVIVOR && (!IsClientInGame(client) || !IsPlayerAlive(client)))
+        return;
+
+    // The cached team can outlive the player entity during disconnect.
+    if (team == L4D_TEAM_INFECTED && IsClientInGame(client) && IsValidEntity(client))
+    {
+        float timeLeft = L4D_GetPlayerSpawnTime(client);
+        if (timeLeft > 0.0)
+            crashedPlayers.SetValue(steamId, timeLeft);
     }
 
-    char sReason[128];
-    hEvent.GetString("reason", sReason, sizeof(sReason));
+    if (!convarEnabled.BoolValue || bRoundEnd || (runtime.hasReadyUp && IsInReady()))
+        return;
 
-    char sTimedOut[64];
-    Format(sTimedOut, sizeof(sTimedOut), "%N timed out", client);
+    char reason[128], timeout[64];
+    event.GetString("reason", reason, sizeof(reason));
+    Format(timeout, sizeof(timeout), "%N timed out", client);
+    AutoPauseDisconnect cause = AutoPauseDisconnect_Other;
+    if (StrEqual(reason, timeout))
+        cause = AutoPauseDisconnect_Timeout;
+    else if (StrEqual(reason, "No Steam logon"))
+        cause = AutoPauseDisconnect_SteamLogon;
+
+    char playerName[MAX_NAME_LENGTH];
+    event.GetString("name", playerName, sizeof(playerName));
+    if (!playerName[0])
+        GetClientName(client, playerName, sizeof(playerName));
+    CleanPanelName(playerName);
+    bool accepted = HandleDisconnect(steamId, team, cause, client, playerName);
+    if (accepted)
+        CPrintToChatAll("%t", "PlayerDisconnected", client);
 
     if (convarDebug.BoolValue)
     {
-        Format(sDebugMessage, sizeof(sDebugMessage), "[AutoPause (%s)] Player %N (%s) left the game: %s", sEventName, client, sAuthId, sReason);
-        DebugLog(sDebugMessage);
+        Format(sDebugMessage, sizeof(sDebugMessage), "[AutoPause] %s disconnected (cause %d, accepted %d, pending %d)", steamId, cause, accepted, pendingCount);
+        int flags = convarDebug.IntValue;
+        if (flags & DEBUG_SM)
+            LogMessage("%s", sDebugMessage);
+        if (flags & DEBUG_CHAT)
+            PrintToChatAll("[AutoPause] %s disconnected (accepted %d, pending %d)", steamId, accepted, pendingCount);
     }
-
-    if (strcmp(sReason, sTimedOut) == 0 || strcmp(sReason, "No Steam logon") == 0)
-    {
-        if (convarEnabled.BoolValue && (!bReadyUpIsAvailable || !IsInReady()) && !bRoundEnd)
-        {
-            if (convarForce.BoolValue)
-                ServerCommand("sm_forcepause");
-            else
-                FakeClientCommand(client, "sm_pause");
-
-            if (!generalCrashers.ContainsKey(sAuthId))
-                generalCrashers.SetValue(sAuthId, true);
-
-            CPrintToChatAll("%t", "Crashed", client);
-        }
-    }
-
-	// The cached team can outlive the player entity during disconnect.
-	if (team == L4D_TEAM_INFECTED && IsClientInGame(client) && IsValidEntity(client))
-	{
-		float fTimeLeft = L4D_GetPlayerSpawnTime(client);
-
-        if (fTimeLeft > 0.0)
-        {
-            if (convarDebug.BoolValue)
-            {
-                Format(sDebugMessage, sizeof(sDebugMessage), "[AutoPause (%s)] Player %s left the game with %f time until spawn.", sEventName, sAuthId, fTimeLeft);
-                DebugLog(sDebugMessage);
-            }
-
-            crashedPlayers.SetValue(sAuthId, fTimeLeft);
-        }
-    }
-}
-
-void DebugLog(const char[] sMessage)
-{
-    int flags = convarDebug.IntValue;
-
-    if (flags & DEBUG_SM)
-        LogMessage(sMessage);
-
-    if (flags & DEBUG_CHAT)
-        PrintToChatAll(sMessage);
 }

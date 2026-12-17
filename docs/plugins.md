@@ -108,7 +108,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/1v1_skeetstats.smx`](../plugins/1v1_skeetstats/README.md) | `0.1g` | — |
 | [`optional/8ball.smx`](../plugins/8ball/README.md) | `1.3.1` | — |
 | [`optional/aitankgank.smx`](../plugins/aitankgank/README.md) | `0.3` | — |
-| [`optional/autopause.smx`](../plugins/autopause/README.md) | `2.4.2` | — |
+| [`optional/autopause.smx`](../plugins/autopause/README.md) | `2.6.1` | `autopause.inc` |
 | [`optional/blockheatseekingchargers.smx`](../plugins/blockheatseekingchargers/README.md) | `1.3.2` | — |
 | [`optional/blocktrolls.smx`](../plugins/blocktrolls/README.md) | `2.0.1.2` | — |
 | [`optional/boomer_horde_equalizer.smx`](../plugins/boomer_horde_equalizer/README.md) | `1.5` | — |

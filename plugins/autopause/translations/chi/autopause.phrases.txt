@@ -2,19 +2,19 @@
 {
     "Unpausing"
     {
-        "chi"           "{blue}[{default}自动暂停{blue}] {default}所有{green}崩溃的{default}玩家已重连.. {blue}解除暂停{default}!"
+        "chi"           "{blue}[{default}自动暂停{blue}] {default}所有玩家已归队，{blue}即将继续游戏{default}。"
     }
 
     "Waiting"
     {
         "#format"       "{1:i},{2:t}"   // 1: remainingCrashers 2: remainingCrashers > 1 ? "players" : "player"
-        "chi"           "{blue}[{default}自动暂停{blue}] {default}正在等待 {olive}{1} {default}名{green}崩溃的{default}{2}以启动{blue}暂停解除{default}!"
+        "chi"           "{blue}[{default}自动暂停{blue}] {default}还需等待 {olive}{1} {default}名{2}归队。"
     }
 
-    "Crashed"
+    "PlayerDisconnected"
     {
         "#format"       "{1:N}"         // 1: client
-        "chi"           "{blue}[{default}自动暂停{blue}] {olive}{1} {default}游戏崩溃了."
+        "chi"           "{blue}[{default}自动暂停{blue}] {olive}{1} {default}已断开连接。"
     }
 
     "players"           //此种语境下不需要加 '们'
@@ -25,5 +25,29 @@
     "player"
     {
         "chi"           "玩家"
+    }
+    "PanelInfected"
+    {
+        "chi"	"感染者"
+    }
+    "PanelSurvivors"
+    {
+        "chi"	"幸存者"
+    }
+    "PanelTrigger"
+    {
+        "chi"	"▸ 自动暂停\n玩家: %s (%s)"
+    }
+    "PanelWaitingPlayer"
+    {
+        "chi"	"等待重连: %s"
+    }
+    "PanelWaitingTeam"
+    {
+        "chi"	"等待归队: %s"
+    }
+    "PanelPending"
+    {
+        "chi"	"等待玩家数: %d"
     }
 }

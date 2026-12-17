@@ -2,19 +2,19 @@
 {
     "Unpausing"
     {
-        "en"        "{blue}[{default}AutoPause{blue}] {default}All {green}crashed {default}players have reconnected.. {blue}Unpausing{default}!"
+        "en"        "{blue}[{default}AutoPause{blue}] {default}All players are back. {blue}Resuming{default}."
     }
 
     "Waiting"
     {
         "#format"   "{1:i},{2:t}"   // 1: remainingCrashers 2: remainingCrashers > 1 ? "players" : "player"
-        "en"        "{blue}[{default}AutoPause{blue}] {default}Waiting for {olive}{1} {default}more {green}crashed {default}{2} before automatic {blue}Unpause{default}!"
+        "en"        "{blue}[{default}AutoPause{blue}] {default}Waiting for {olive}{1} {default}more {2} before resuming."
     }
 
-    "Crashed"
+    "PlayerDisconnected"
     {
         "#format"   "{1:N}"         // 1: client
-        "en"        "{blue}[{default}AutoPause{blue}] {olive}{1} {default}crashed."
+        "en"        "{blue}[{default}AutoPause{blue}] {olive}{1} {default}disconnected."
     }
 
     "players"
@@ -25,5 +25,29 @@
     "player"
     {
         "en"        "player"
+    }
+    "PanelInfected"
+    {
+        "en"	"Infected"
+    }
+    "PanelSurvivors"
+    {
+        "en"	"Survivors"
+    }
+    "PanelTrigger"
+    {
+        "en"	"▸ Automatic pause\nPlayer: %s (%s)"
+    }
+    "PanelWaitingPlayer"
+    {
+        "en"	"Reconnecting: %s"
+    }
+    "PanelWaitingTeam"
+    {
+        "en"	"Waiting for team: %s"
+    }
+    "PanelPending"
+    {
+        "en"	"Pending players: %d"
     }
 }

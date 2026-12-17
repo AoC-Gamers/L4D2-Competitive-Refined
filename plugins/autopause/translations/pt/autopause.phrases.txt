@@ -2,19 +2,19 @@
 {
     "Unpausing"
     {
-        "pt"        "{blue}[{default}AutoPause{blue}] {default}Todos os jogadores que {green}crasharam {default}reconectaram.. {blue}Despausando{default}!"
+        "pt"        "{blue}[{default}AutoPause{blue}] {default}Todos os jogadores voltaram. {blue}Retomando a partida{default}."
     }
 
     "Waiting"
     {
         "#format"   "{1:i},{2:t}"   // 1: remainingCrashers 2: remainingCrashers > 1 ? "players" : "player"
-        "pt"        "{blue}[{default}AutoPause{blue}] {default}Aguardando mais {olive}{1} {default}{2} {green}com crash {default}antes de {blue}despausar{default} automaticamente!"
+        "pt"        "{blue}[{default}AutoPause{blue}] {default}Aguardando {olive}{1} {default}{2} para retomar a partida."
     }
 
-    "Crashed"
+    "PlayerDisconnected"
     {
         "#format"   "{1:N}"         // 1: client
-        "pt"        "{blue}[{default}AutoPause{blue}] {olive}{1} {default}crashou."
+        "pt"        "{blue}[{default}AutoPause{blue}] {olive}{1} {default}se desconectou."
     }
 
     "players"
@@ -25,5 +25,29 @@
     "player"
     {
         "pt"        "jogador"
+    }
+    "PanelInfected"
+    {
+        "pt"	"Infectados"
+    }
+    "PanelSurvivors"
+    {
+        "pt"	"Sobreviventes"
+    }
+    "PanelTrigger"
+    {
+        "pt"	"▸ Pausa automática\nJogador: %s (%s)"
+    }
+    "PanelWaitingPlayer"
+    {
+        "pt"	"Reconectando: %s"
+    }
+    "PanelWaitingTeam"
+    {
+        "pt"	"Aguardando equipe: %s"
+    }
+    "PanelPending"
+    {
+        "pt"	"Jogadores pendentes: %d"
     }
 }

@@ -1,5 +1,20 @@
 # L4D2 Auto-pause changelog
 
+## 2.6.1 — 2026-12-17
+
+- Keep the disconnect classification in the API and server log. Show the reconnection deadline once and avoid repeating the triggering player’s name.
+
+## 2.6.0 — 2026-12-17
+
+- Confirm the actual team after the engine commits the change before restoring the spawn timer, reporting restoration or starting the countdown.
+- Show the original player's name, team, disconnect cause, next recovery deadline and pending count on the Pause panel.
+
+## 2.5.0 — 2026-12-17
+
+- Publish the AutoPause library with an optional manager, per-player recovery queries and lifecycle forwards.
+- Track authenticated SteamID64 values, individual deadlines and original teams across reconnects. Restore the infected spawn timer before reporting the return to the team.
+- Limit automatic resume to owned pauses. End recovery safely on overrides, provider loss, manager unload and round resets.
+
 ## 2.4.2 — 2026-12-15
 
 - Use the cached team during disconnects and read the infected spawn timer only while the player entity is available. This keeps timeout pauses working during teardown.
