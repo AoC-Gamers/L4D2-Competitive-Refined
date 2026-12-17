@@ -240,7 +240,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/nosaferoomkits.smx`](../plugins/nosaferoomkits/README.md) | `0.1.1` | — |
 | [`optional/noteam_nudging.smx`](../plugins/noteam_nudging/README.md) | `1.0` | — |
 | [`optional/panel_text.smx`](../plugins/panel_text/README.md) | `1.2` | — |
-| [`optional/pause.smx`](../plugins/pause/README.md) | `6.9.2` | `pause.inc` |
+| [`optional/pause.smx`](../plugins/pause/README.md) | `6.12.2` | `pause.inc` |
 | [`optional/pill_passer.smx`](../plugins/pill_passer/README.md) | `1.6.3` | — |
 | [`optional/playermanagement.smx`](../plugins/playermanagement/README.md) | `7.1.4` | — |
 | [`optional/ratemonitor.smx`](../plugins/ratemonitor/README.md) | `2.6.3` | — |

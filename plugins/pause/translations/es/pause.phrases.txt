@@ -22,9 +22,9 @@
 		"es"	"{blue}Pausa en{default}: {olive}%d"
 	}
 	// ForcePause_Cmd
-	"Crashed"
+	"ServerPaused"
 	{
-		"es"	"{olive}El juego {default}se ha {green}puesto en pausa {default}porque un jugador se le ha {blue}cerrado{default}."
+		"es"	"{default}El servidor {green}pausó la partida{default}."
 	}
 	"ForcePause"
 	{
@@ -66,9 +66,13 @@
 		"es"	"{default}como {green}Iniciador "
 	}
 	// ForceUnpause_Cmd
+	"ServerResume"
+	{
+		"es"	"{default}El servidor ha ordenado {green}reanudar la partida{default}."
+	}
 	"ForceUnpause"
 	{
-		"es"	"Un {green}forzar reanudación {default} es emitido por {blue}Administrador {default}({olive}%N{default})"
+		"es"	"{olive}%N {default}ha ordenado {green}reanudar la partida{default}."
 	}
 	// AddPauseCount
 	"PauseLimit"
@@ -131,9 +135,9 @@
 	{
 		"es"	"->0. Iniciador: [X]"
 	}
-	"AutoPauseCrash"
+	"PanelServerPause"
 	{
-		"es"	"▸ Pausa automática forzada -> Crash"
+		"es"	"▸ Pausa del servidor"
 	}
 	"ForcePauseAdmin"
 	{
@@ -177,5 +181,17 @@
 	"CallvoteCannotTargetAdmin"
 	{
 		"es"		"No se puede expulsar a los administradores."
+	}
+	"PanelPlayers"
+	{
+		"es"	"▸ Servidor: %s\n▸ Jugadores: %d"
+	}
+	"PanelConfig"
+	{
+		"es"	"▸ Configuración: %s"
+	}
+	"PanelResuming"
+	{
+		"es"	"▸ Se reanuda en %d s"
 	}
 }

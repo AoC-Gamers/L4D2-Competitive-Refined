@@ -20,9 +20,9 @@
 	{
 		"chi"		"{blue}游戏即将暂停{default}：{olive}%d"
 	}
-	"Crashed"
+	"ServerPaused"
 	{
-		"chi"		"{olive}游戏 {default}因为一名玩家{blue}崩溃{default}而被{green}强制暂停{default}。"
+		"chi"		"{default}服务器已{green}暂停游戏{default}。"
 	}
 	"ForcePause"
 	{
@@ -60,9 +60,13 @@
 	{
 		"chi"		"{default}作为 {green}发起人 "
 	}
+	"ServerResume"
+	{
+		"chi"	"{default}服务器已下令{green}恢复游戏{default}。"
+	}
 	"ForceUnpause"
 	{
-		"chi"		"{blue}管理员 {default}({olive}%N{default}) {green}强制游戏暂停恢复"
+		"chi"	"{olive}%N {default}已下令{green}恢复游戏{default}。"
 	}
 	"PauseLimit"
 	{
@@ -124,9 +128,9 @@
 	{
 		"chi"		"->0. 发起人: [X]"
 	}
-	"AutoPauseCrash"
+	"PanelServerPause"
 	{
-		"chi"		"▸ 强制自动暂停 -> 崩溃"
+		"chi"		"▸ 服务器暂停"
 	}
 	"ForcePauseAdmin"
 	{
@@ -167,5 +171,17 @@
 	"CallvoteCannotTargetAdmin"
 	{
 		"chi"		"你不能踢出管理员。"
+	}
+	"PanelPlayers"
+	{
+		"chi"	"▸ 服务器: %s\n▸ 玩家: %d"
+	}
+	"PanelConfig"
+	{
+		"chi"	"▸ 配置: %s"
+	}
+	"PanelResuming"
+	{
+		"chi"	"▸ %d 秒后继续"
 	}
 }

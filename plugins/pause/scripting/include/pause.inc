@@ -43,6 +43,48 @@ forward void OnUnpause();
  */
 native bool IsInPause();
 
+enum PauseType
+{
+    PauseType_None,
+    PauseType_Player,
+    PauseType_Admin,
+    PauseType_Plugin
+};
+
+enum PauseEndReason
+{
+    PauseEnd_Released,
+    PauseEnd_AdminOverride,
+    PauseEnd_RoundReset,
+    PauseEnd_OwnerUnloaded,
+    PauseEnd_ProviderUnloaded
+};
+
+/** Acquire an immediate exclusive pause. Zero indicates refusal. The reason
+ * is displayed on the panel. During its release countdown only the same
+ * caller may reacquire the same ID to cancel the countdown. */
+native int Pause_Acquire(const char[] reason);
+
+/** Set the extra panel lines for the current owned pause, up to 191 bytes.
+ * Set hasCountdown when the text already shows a remaining time. This hides
+ * elapsed time until the text is replaced, released or ownership is lost. */
+native bool Pause_SetPanelText(int pauseId, const char[] text, bool hasCountdown = false);
+
+/** Start a server pause with a custom label and normal team-ready controls.
+ * This does not acquire ownership or override an existing/pending pause. */
+native bool Pause_ForceWithReason(const char[] reason);
+
+/** Begin the normal countdown. The ID remains owned until ownership is lost. */
+native bool Pause_Release(int pauseId);
+
+/** Checks the calling plugin as well as the ID. */
+native bool Pause_IsOwner(int pauseId);
+native PauseType Pause_GetType();
+
+/** ID invalidated. This may occur without an unpause, e.g. admin takeover. */
+forward void Pause_OnOwnershipLost(int pauseId, PauseEndReason reason);
+
+#if !defined PAUSE_PROVIDER
 public SharedPlugin __pl_pause =
 {
 	name = "pause",
@@ -58,5 +100,12 @@ public SharedPlugin __pl_pause =
 public void __pl_pause_SetNTVOptional()
 {
 	MarkNativeAsOptional("IsInPause");
+    MarkNativeAsOptional("Pause_Acquire");
+    MarkNativeAsOptional("Pause_SetPanelText");
+    MarkNativeAsOptional("Pause_ForceWithReason");
+    MarkNativeAsOptional("Pause_Release");
+    MarkNativeAsOptional("Pause_IsOwner");
+    MarkNativeAsOptional("Pause_GetType");
 }
+#endif
 #endif

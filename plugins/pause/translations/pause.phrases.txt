@@ -22,9 +22,9 @@
 		"en"	"{blue}Pausing in{default}: {olive}%d"
 	}
 	// ForcePause_Cmd
-	"Crashed"
+	"ServerPaused"
 	{
-		"en"	"{olive}Game {default}was {green}force paused {default}because a player has {blue}crashed{default}."
+		"en"	"{default}The server {green}paused the game{default}."
 	}
 	"ForcePause"
 	{
@@ -66,9 +66,13 @@
 		"en"		"{default}as {green}Initiator "
 	}
 	// ForceUnpause_Cmd
+	"ServerResume"
+	{
+		"en"	"{default}The server has ordered play to {green}resume{default}."
+	}
 	"ForceUnpause"
 	{
-		"en"	"A {green}force unpause {default}is issued by {blue}Admin {default}({olive}%N{default})"
+		"en"	"{olive}%N {default}has ordered play to {green}resume{default}."
 	}
 	// AddPauseCount
 	"PauseLimit"
@@ -135,9 +139,9 @@
 	{
 		"en"	"->0. Initiator: [X]"
 	}
-	"AutoPauseCrash"
+	"PanelServerPause"
 	{
-		"en"	"▸ Forced AutoPause -> Crash"
+		"en"	"▸ Server pause"
 	}
 	"ForcePauseAdmin"
 	{
@@ -181,5 +185,17 @@
 	"CallvoteCannotTargetAdmin"
 	{
 		"en"		"You may not kick Admins."
+	}
+	"PanelPlayers"
+	{
+		"en"	"▸ Server: %s\n▸ Players: %d"
+	}
+	"PanelConfig"
+	{
+		"en"	"▸ Config: %s"
+	}
+	"PanelResuming"
+	{
+		"en"	"▸ Resuming in %d s"
 	}
 }

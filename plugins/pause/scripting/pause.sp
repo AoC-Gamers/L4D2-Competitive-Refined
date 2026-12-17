@@ -29,13 +29,16 @@
 #include <l4d2util>
 #undef REQUIRE_PLUGIN
 #include <readyup>
+#include <readyup_server_name>
+#define PAUSE_PROVIDER
+#include "include/pause.inc"
 
 public Plugin myinfo =
 {
     name = "Pause plugin",
     author = "CanadaRox, Sir, Forgetest, A1m`",
     description = "Adds pause functionality without breaking pauses, also prevents SI from spawning because of the Pause.",
-    version = "6.9.2",
+    version = "6.12.2",
     url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
@@ -55,12 +58,12 @@ ConVar
     pauseDelayCvar,
     unpauseDelayCvar,
     initiatorReadyCvar,
-    pauseLimitCvar,
-    serverNamerCvar;
+    pauseLimitCvar;
 
 // Pause Handle
 Handle
     readyCountdownTimer,
+    delayedPauseTimer,
     deferredPauseTimer;
 int
     pauseDelay,
@@ -75,6 +78,7 @@ int
     initiatorId;
 bool
     adminPause,
+    forcedResume,
     teamReady[L4D2Team_Size],
     initiatorReady;
 char
@@ -95,8 +99,11 @@ Handle SpecTimer[MAXPLAYERS+1];
 
 StringMap playerPauseCount;
 
+#include "pause/ownership.sp"
+
 public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max)
 {
+    RegisterOwnership();
     CreateNative("IsInPause", Native_IsInPause);
     pauseForward = CreateGlobalForward("OnPause", ET_Ignore);
     unpauseForward = CreateGlobalForward("OnUnpause", ET_Ignore);
@@ -116,8 +123,6 @@ public void OnPluginStart()
 	
     playerPauseCount = new StringMap();
 
-    FindServerNamer();
-	
     sv_pausable = FindConVar("sv_pausable");
     sv_noclipduringpause = FindConVar("sv_noclipduringpause");
 
@@ -149,28 +154,9 @@ public void OnPluginStart()
 // Readyup Available
 // ======================================
 
-public void OnAllPluginsLoaded() { readyUpIsAvailable = LibraryExists("readyup"); FindServerNamer(); }
-public void OnLibraryAdded(const char[] name) { if (StrEqual(name, "readyup")) readyUpIsAvailable = true; FindServerNamer(); }
-public void OnLibraryRemoved(const char[] name) { if (StrEqual(name, "readyup")) readyUpIsAvailable = false; FindServerNamer(); }
-
-// ======================================
-// Custom Server Namer
-// ======================================
-
-void FindServerNamer()
-{
-    if ((serverNamerCvar = FindConVar("l4d_ready_server_cvar")) != null)
-    {
-        char buffer[128];
-        serverNamerCvar.GetString(buffer, sizeof buffer);
-        serverNamerCvar = FindConVar(buffer);
-    }
-	
-    if (serverNamerCvar == null)
-    {
-        serverNamerCvar = FindConVar("hostname");
-    }
-}
+public void OnAllPluginsLoaded() { readyUpIsAvailable = LibraryExists("readyup"); }
+public void OnLibraryAdded(const char[] name) { if (StrEqual(name, "readyup")) readyUpIsAvailable = true; }
+public void OnLibraryRemoved(const char[] name) { if (StrEqual(name, "readyup")) readyUpIsAvailable = false; }
 
 // ======================================
 // Forwards
@@ -207,24 +193,44 @@ public void OnClientDisconnect_Post(int client)
     hiddenPanel[client] = false;
 }
 
-public void OnMapEnd()
+void CancelPendingPause()
+{
+    delete delayedPauseTimer;
+    delete deferredPauseTimer;
+    pauseDelay = 0;
+}
+
+public void OnPluginEnd()
 {
     RoundEnd = true;
-    Unpause(false);
+    if (ownedPauseId || forcedResume)
+        Unpause(true, PauseEnd_ProviderUnloaded);
+}
+
+void ResetPause(bool mapEnding = false)
+{
+    RoundEnd = true;
+    CancelPendingPause();
+    // A disconnect can end a Versus half while the server is paused.
+    // The engine must run to advance to the next half. Map teardown owns
+    // engine state once OnMapEnd has begun.
+    Unpause(!mapEnding && isPaused && (ownedPauseId != 0 || forcedResume), PauseEnd_RoundReset);
+}
+
+public void OnMapEnd()
+{
+    ResetPause(true);
 }
 
 void RoundEnd_Event(Event event, const char[] name, bool dontBroadcast)
 {
-    if (deferredPauseTimer != null)
-    {
-        delete deferredPauseTimer;
-    }
-    RoundEnd = true;
-    Unpause(false);
+    ResetPause();
 }
 
 void RoundStart_Event(Event event, const char[] name, bool dontBroadcast)
 {
+    if (isPaused || delayedPauseTimer != null || deferredPauseTimer != null)
+        ResetPause();
     RoundEnd = false;
     initiatorId = 0;
 }
@@ -247,7 +253,7 @@ Action Pause_Cmd(int client, int args)
     if (RoundEnd)
         return Plugin_Continue;
 
-    if (pauseDelay == 0 && !isPaused)
+    if (delayedPauseTimer == null && deferredPauseTimer == null && !isPaused)
     {
         if (!AddPauseCount(client))
             return Plugin_Continue;
@@ -265,7 +271,7 @@ Action Pause_Cmd(int client, int args)
         }
         else
         {
-            CreateTimer(1.0, PauseDelay_Timer, _, TIMER_REPEAT|TIMER_FLAG_NO_MAPCHANGE);
+            delayedPauseTimer = CreateTimer(1.0, PauseDelay_Timer, _, TIMER_REPEAT|TIMER_FLAG_NO_MAPCHANGE);
         }
     }
 
@@ -276,6 +282,7 @@ Action PauseDelay_Timer(Handle timer)
 {
     if (pauseDelay == 0)
     {
+        delayedPauseTimer = null;
         CPrintToChatAll("%t %t", "Tag", "PauseAction");
         AttemptPause();
         return Plugin_Stop;
@@ -290,25 +297,34 @@ Action PauseDelay_Timer(Handle timer)
 
 Action ForcePause_Cmd(int client, int args)
 {
-    if (!isPaused)
+    if (!isPaused || ownedPauseId || readyCountdownTimer != null)
     {
+        CancelPendingPause();
+        delete readyCountdownTimer;
+        forcedResume = false;
+        pauseReason[0] = 0;
         adminPause = true;
         if (!client) {
             initiatorId = 0;
-            CPrintToChatAll("%t %t", "Tag", "Crashed");
+            CPrintToChatAll("%t %t", "Tag", "ServerPaused");
         }
         else {
             initiatorId = GetClientUserId(client);
             GetClientName(client, initiatorName, sizeof(initiatorName));
             CPrintToChatAll("%t %t", "Tag", "ForcePause", client);
         }
-        Pause();
+        if (isPaused)
+            RevokeOwnership(PauseEnd_AdminOverride);
+        else
+            Pause();
     }
     return Plugin_Handled;
 }
 
 Action Unpause_Cmd(int client, int args)
 {
+    if (ownedPauseId || forcedResume)
+        return Plugin_Handled;
     if (onlyEnableForce.BoolValue)
         return Plugin_Continue;
 
@@ -360,6 +376,8 @@ Action Unpause_Cmd(int client, int args)
 
 Action Unready_Cmd(int client, int args)
 {
+    if (ownedPauseId || forcedResume)
+        return Plugin_Handled;
     if (onlyEnableForce.BoolValue)
         return Plugin_Continue;
 
@@ -407,7 +425,12 @@ Action ForceUnpause_Cmd(int client, int args)
     if (isPaused)
     {
         adminPause = true;
-        CPrintToChatAll("%t %t", "Tag", "ForceUnpause", client);
+        forcedResume = true;
+        RevokeOwnership(PauseEnd_AdminOverride);
+        if (client == 0)
+            CPrintToChatAll("%t %t", "Tag", "ServerResume");
+        else
+            CPrintToChatAll("%t %t", "Tag", "ForceUnpause", client);
         InitiateLiveCountdown();
     }
 
@@ -416,6 +439,8 @@ Action ForceUnpause_Cmd(int client, int args)
 
 Action ToggleReady_Cmd(int client, int args)
 {
+    if (ownedPauseId || forcedResume)
+        return Plugin_Handled;
     if (onlyEnableForce.BoolValue)
         return Plugin_Continue;
 
@@ -540,11 +565,13 @@ void Pause()
     Call_Finish();
 }
 
-void Unpause(bool real = true)
+void Unpause(bool real = true, PauseEndReason reason = PauseEnd_Released)
 {
     isPaused = false;
     adminPause = false;
-	
+    forcedResume = false;
+    pauseReason[0] = 0;
+
     ToggleCommandListeners(false);
 
     pauseTeam = L4D2Team_None;
@@ -552,8 +579,7 @@ void Unpause(bool real = true)
     initiatorReady = false;
     initiatorName = "";
 	
-    readyCountdownTimer = null;
-	
+    delete readyCountdownTimer;
     if (real)
     {
         bool unpauseProcessed = false;
@@ -577,7 +603,10 @@ void Unpause(bool real = true)
                 }
             }
         }
-		
+    }
+    RevokeOwnership(reason);
+    if (real && reason != PauseEnd_RoundReset)
+    {
         Call_StartForward(unpauseForward);
         Call_Finish();
     }
@@ -627,16 +656,14 @@ Action MenuRefresh_Timer(Handle timer)
 
 int DummyHandler(Menu menu, MenuAction action, int param1, int param2) { return 1; }
 
+#include "pause/panel.sp"
+
 void UpdatePanel()
 {
     Panel menuPanel = new Panel();
-	
     char info[512];
-    serverNamerCvar.GetString(info, sizeof(info));
-	
-    Format(info, sizeof(info), "%T", "PanelSlots", LANG_SERVER , info, GetSeriousClientCount(), FindConVar("sv_maxplayers").IntValue);
-    menuPanel.DrawText(info);
-	
+    DrawPauseHeader(menuPanel);
+
     // passing NULL_STRING will use the rules defined in sm_datetime_format
     FormatTime(info, sizeof(info), NULL_STRING);
     Format(info, sizeof(info), "▸ %s", info);
@@ -644,9 +671,11 @@ void UpdatePanel()
     menuPanel.DrawText(info);
     menuPanel.DrawText(" ");
 
-    char Titlebuffer[32];
-    FormatEx(Titlebuffer, sizeof(Titlebuffer), "%T", "PanelTitle", LANG_SERVER);
-    menuPanel.DrawText(Titlebuffer);
+    if (!ownedPauseId)
+    {
+        FormatEx(info, sizeof(info), "%T", "PanelTitle", LANG_SERVER);
+        menuPanel.DrawText(info);
+    }
 
     if (adminPause && initiatorId > 0)
     {
@@ -655,6 +684,12 @@ void UpdatePanel()
         menuPanel.DrawText(buffer);
         menuPanel.DrawText(teamReady[L4D2Team_Survivor] ? SurvivorUnPaused() : SurvivorPaused() );
         menuPanel.DrawText(teamReady[L4D2Team_Infected] ? InfectedUnPaused() : InfectedPaused() );
+    }
+    else if (ownedPauseId)
+    {
+        menuPanel.DrawText(pauseReason);
+        if (pauseDetails[0])
+            menuPanel.DrawText(pauseDetails);
     }
     else if (initiatorReadyCvar.BoolValue)
     {
@@ -670,41 +705,33 @@ void UpdatePanel()
 
     menuPanel.DrawText(" ");
 	
-    char name[MAX_NAME_LENGTH];
+    if (!ownedPauseId)
+        DrawPauseInitiator(menuPanel);
 
-    int initiator = GetClientOfUserId(initiatorId);
-    if (initiator > 0)
+    if (readyCountdownTimer != null)
     {
-        GetClientName(initiator, name, sizeof(name));
+        FormatEx(info, sizeof(info), "%T", "PanelResuming", LANG_SERVER, unpauseDelay + 1);
+        menuPanel.DrawText(info);
     }
-
-    if (adminPause)
+    else if (!panelHasCountdown)
     {
-        if (!initiatorId) FormatEx(info, sizeof(info), "%T", "AutoPauseCrash", LANG_SERVER);
-        else FormatEx(info, sizeof(info), "%T", "ForcePauseAdmin", LANG_SERVER, strlen(name) ? name : initiatorName);
-    }
-    else
-    {
-        FormatEx(info, sizeof(info), "%T", "InitiatorPause", LANG_SERVER, strlen(name) ? name : initiatorName, L4D2_TeamName[pauseTeam]);
+        int duration = RoundToNearest(GetEngineTime() - pauseTime);
+        FormatEx(info, sizeof(info), "%T", "DurationPause", LANG_SERVER, duration / 60, duration % 60);
+        menuPanel.DrawText(info);
     }
 	
-    menuPanel.DrawText(info);
-		
-    int duration = RoundToNearest(GetEngineTime() - pauseTime);
-    FormatEx(info, sizeof(info), "%T", "DurationPause", LANG_SERVER, duration / 60, duration % 60);
-    menuPanel.DrawText(info);
-	
+    bool builtinVote = BuiltinVote_IsVoteInProgress();
+    int voteTeam = Game_IsVoteInProgress() ? Game_GetVoteTeam() : 0;
     for (int client = 1; client <= MaxClients; client++)
     {
-        if (IsClientInGame(client) && !IsFakeClient(client) && !hiddenPanel[client])
-        {
-            if (!BuiltinVote_IsVoteInProgress() || !IsClientInBuiltinVotePool(client))
-            {
-                menuPanel.Send(client, DummyHandler, 1);
-            }
-        }
+        if (!IsClientInGame(client) || IsFakeClient(client) || hiddenPanel[client])
+            continue;
+        if (builtinVote && IsClientInBuiltinVotePool(client))
+            continue;
+        if (CanDisplayPanel(GetClientMenu(client), voteTeam, GetClientTeam(client)))
+            menuPanel.Send(client, DummyHandler, 1);
     }
-	
+
     delete menuPanel;
 }
 
@@ -716,7 +743,9 @@ void InitiateLiveCountdown()
 {
     if (readyCountdownTimer == null)
     {
-        CPrintToChatAll("%t %t", "Tag", "CountdownCancelNotify");
+        ClearPanelDetails();
+        if (!ownedPauseId && !forcedResume && !(adminPause && initiatorId))
+            CPrintToChatAll("%t %t", "Tag", "CountdownCancelNotify");
         unpauseDelay = unpauseDelayCvar.IntValue;
         readyCountdownTimer = CreateTimer(1.0, ReadyCountdownDelay_Timer, _, TIMER_REPEAT|TIMER_FLAG_NO_MAPCHANGE);
     }
@@ -724,8 +753,11 @@ void InitiateLiveCountdown()
 
 Action ReadyCountdownDelay_Timer(Handle timer)
 {
+    if (timer != readyCountdownTimer)
+        return Plugin_Stop;
     if (unpauseDelay == 0)
     {
+        readyCountdownTimer = null;
         Unpause();
         PrintHintTextToAll("%t", "GameisLive");
         return Plugin_Stop;
