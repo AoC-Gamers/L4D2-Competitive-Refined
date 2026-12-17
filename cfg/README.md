@@ -21,6 +21,10 @@ Use `!match` to open the menu or run `sm_forcematch <id>` at the server console.
 | Apex 1.1.2 | [apex](cfgogl/apex/) | — | `apex` |
 | ZoneHunters 2.9.2b | [zonehunters](cfgogl/zonehunters/) | [zh3v3](cfgogl/zh3v3/), [zh2v2](cfgogl/zh2v2/), [zh1v1](cfgogl/zh1v1/) | `zonemod` |
 
+## ZoneMod 1v1 recovery
+
+The 1v1 profile loads [AutoPause](../plugins/autopause/README.md) after the shared Pause plugin. A match manager such as Connect can request a timed pause for a disconnected player. Without a manager, AutoPause uses its standalone settings.
+
 ## Scoring
 
 All 25 profiles load `optional/l4d2_hybrid_scoremod.smx`. Each family sets `confogl_addcvar smplus_mode` once in its shared settings or its own CFG. Apex, Deadman and Promod Elite use `0`. Acemod RV and Equilibrium use `1`. The other five families use `2`. Smaller team variants inherit the parent settings. See the [ConVar migration table](../docs/aoc-migration.md#scoring).
