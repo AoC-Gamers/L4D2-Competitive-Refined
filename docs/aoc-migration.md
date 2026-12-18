@@ -10,6 +10,23 @@ Refined includes the 15 plugins from [AoC Override `0c38a0de`](https://github.co
 4. Review generated `cfg/sourcemod/` settings. Match Vote defaults to `mv_maxplayers -1` and restores the server slot count. Existing files may still force `30`. Caster System keeps entries in memory. Review `caster_selfreg`, `caster_whitelist` and `caster_addons` before admitting players. Reapply any required account entries after a reload.
 5. Rebuild external consumers of changed APIs before enabling them. Refined keeps the stock match menu and ships no AoC account lists or credentials.
 
+## Competitive ConVar providers
+
+When merging local CFGs, check which plugins the profile actually loads. Remove obsolete declarations from local overrides to avoid unknown commands and pending registrations in Confogl.
+
+| Setting in older CFGs | Current behavior |
+| --- | --- |
+| `confogl_waterslowdown`, `confogl_slowdown_factor` | Load [L4D2 Water Slowdown](../plugins/l4d2_water_slowdown/README.md) after Confogl in Deadman and ProMod Elite. Remove both settings from other profiles unless they load this plugin. |
+| `confogl_password`, `confogl_password_reloaded` | Confogl 3.0.0 removes PasswordSystem. Configure access independently before updating. The engine's `sv_password` is unchanged. |
+| `confogl_remove_parachutist`, `confogl_disable_ghost_hurt`, `confogl_erdata_reload` | Drop these commands and any obsolete `configs/confogl/entityremove.txt` file. Review custom entity changes in Stripper. |
+| `confogl_limit_sniper` | Review the weapon limits plugin and the profile's existing limits. |
+| `confogl_match_allowvoting` | [Match Vote](../plugins/match_vote/README.md) controls `sm_match`, `sm_chmatch` and `sm_rmatch` through `sm_match_vote_enabled` (default `1`). Set it and the minimum player count (`sm_match_player_limit`) in `cfg/sourcemod/match_vote.cfg`. SourceMod runs this file after `server.cfg`. Deadman inherits these settings. |
+| `confogl_match_checkversion` | Remove the line. The current Confogl match module has no version check setting. |
+| `confogl_boss_unprohibit` | [Boss Spawning Fix](../plugins/bossspawningfix/README.md) uses `l4d_obey_boss_spawn_cvars` and `l4d_obey_boss_spawn_except_static`. All 25 profiles already set both to `1`. |
+| `confogl_ghost_warp`, `confogl_ghost_warp_reload` | [Infected Warp](../plugins/l4d2_ghost_warp/README.md) uses `l4d2_ghost_warp_flag` and `l4d2_ghost_warp_delay`. Deadman keeps command-only warp (`1`) with a 0.45 second delay. The optional button is secondary attack. Reload has no equivalent. |
+| `hc_bridge_car_damage` | [Hittable Control](../plugins/l4d2_hittable_control/README.md) has no bridge-only setting. Deadman keeps `hc_car_standing_damage 100.0` and inherits the default `hc_gauntlet_finale_multiplier` of `0.25`. Changing either would affect more than bridge cars. |
+| `l4d2_tank_bypass_extra_flow` | [Tank Horde Monitor](../plugins/l4d2_tank_horde_monitor/README.md) still provides this setting. Keep `1500` in ZoneMod, ZoneHunters, their smaller team variants and ZoneRetro. NeoMod omits the plugin and the setting. |
+
 ## Scoring
 
 The bundled Versus profiles use just `optional/l4d2_hybrid_scoremod.smx`. Choose one mode with `confogl_addcvar smplus_mode <value>` per resolved profile. The smaller team variants inherit their family settings.
@@ -22,7 +39,7 @@ The bundled Versus profiles use just `optional/l4d2_hybrid_scoremod.smx`. Choose
 
 The two older standalone binaries remain in `optional/` for custom configurations. Never load multiple scoring providers together. The standalone Zone plugin advertises the same library name as Scoremod+ but lacks its snapshot API. SpecHUD needs the unified provider to display the new bonus panel.
 
-For custom profiles, keep the previous numerical values and migrate the following names. Leave `confogl_SM_enable` alone. It belongs to Confogl’s internal scoring module.
+For custom profiles, keep the previous numerical values and migrate the following names. Remove `confogl_SM_enable` and other `confogl_SM_*` settings. Confogl 3.0.0 removed its internal scoring module. The 25 competitive profiles already use Scoremod+.
 
 | Previous name | Current name |
 | --- | --- |

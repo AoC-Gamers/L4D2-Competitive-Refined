@@ -132,6 +132,23 @@ class ManualConfigTests(unittest.TestCase):
             with self.subTest(name=name), self.assertRaisesRegex(ValueError, error):
                 check_configs({**files, key: files[key] + b"\n" + extra.encode()})
 
+    def test_mapinfo_provider_order(self):
+        files = self.repository_files()
+        fixes = "competitive/cfg/generalfixes.cfg"
+        minimal = "competitive/cfg/cfgogl/refined/generalfixes.cfg"
+        profile = "competitive/cfg/cfgogl/zm1v1/confogl_plugins.cfg"
+        load = b"sm plugins load optional/l4d2lib.smx"
+        for target in (fixes, minimal):
+            with self.subTest(target=target), self.assertRaisesRegex(ValueError, "missing load for optional/l4d2lib"):
+                check_configs({**files, target: files[target].replace(load, b"")})
+        with self.assertRaisesRegex(ValueError, "load L4D2Lib before"):
+            check_configs({**files, profile: files[profile] + b"\n" + load,
+                           "competitive/cfg/cfgogl/zm1v1/generalfixes.cfg": files[fixes].replace(load, b"")})
+        with self.assertRaisesRegex(ValueError, "load Left 4 DHooks before"):
+            check_configs({**files, fixes: load + b"\n" + files[fixes].replace(load, b"")})
+        with self.assertRaisesRegex(ValueError, "missing load for optional/l4d2_saferoom_detect"):
+            check_configs({**files, profile: files[profile] + b"\nsm plugins unload optional/l4d2_saferoom_detect.smx"})
+
     def test_inherited_pause_order(self):
         files = self.repository_files()
         shared = "competitive/cfg/cfgogl/nextmod/shared_plugins.cfg"
@@ -141,12 +158,104 @@ class ManualConfigTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "load Pause before AutoPause"):
             check_configs(files)
 
+    def test_retired_profile_cvars(self):
+        files = self.repository_files()
+        deadman = "competitive/cfg/cfgogl/deadman/deadman.cfg"
+        for command in (b"confogl_addcvar confogl_boss_unprohibit 0", b"CONFOGL_GHOST_WARP 1",
+                        b"sm_cvar confogl_ghost_warp_reload 1", b"confogl_addcvar hc_bridge_car_damage 25"):
+            with self.subTest(command=command), self.assertRaisesRegex(ValueError, "obsolete profile ConVar"):
+                check_configs({**files, deadman: files[deadman] + b"\n" + command})
+
+    def test_per_map_commands_require_basecommands(self):
+        files = self.repository_files()
+        for profile in ("refined", "deadman"):
+            path = f"competitive/cfg/cfgogl/{profile}/confogl_plugins.cfg"
+            with self.subTest(profile=profile), self.assertRaisesRegex(ValueError, f"{profile}: missing basecommands"):
+                check_configs({**files, path: files[path] + b"\nsm plugins unload basecommands.smx"})
+
+    def test_deadman_inherits_match_vote_policy(self):
+        for path in Path("cfg/cfgogl/deadman").glob("*.cfg"):
+            for where, words in cfg.commands(path.name, path.read_bytes()):
+                for word in words[:2]:
+                    self.assertNotIn(word.lower(), {"sm_match_vote_enabled", "sm_match_player_limit"}, where)
+
+    def test_retired_confogl_modules(self):
+        files = self.repository_files()
+        profile = "competitive/cfg/cfgogl/zonemod/shared_settings.cfg"
+        for name in ("password", "password_reloaded", "limit_sniper", "remove_parachutist",
+                     "disable_ghost_hurt", "boss_unprohibit", "ghost_warp", "ghost_warp_reload"):
+            with self.subTest(name=name), self.assertRaisesRegex(ValueError, f"obsolete profile ConVar confogl_{name}"):
+                check_configs({**files, profile: files[profile] + f"\nconfogl_addcvar confogl_{name} 1".encode()})
+
+    def test_deadman_retired_match_commands(self):
+        files = self.repository_files()
+        profile = "competitive/cfg/cfgogl/deadman/confogl.cfg"
+        for name, value in (("confogl_match_allowvoting", 1), ("confogl_match_checkversion", 0)):
+            for prefix in ("", "sm_cvar ", "confogl_addcvar "):
+                command = f'\n{prefix}{name} "{value}"'.encode()
+                with self.subTest(command=command), self.assertRaisesRegex(ValueError, f"obsolete profile ConVar {name}"):
+                    check_configs({**files, profile: files[profile] + command})
+
+    def test_profile_cvar_providers(self):
+        files = self.repository_files()
+        # A plugin shipped in the ZIP can still be absent from a given match.
+        neo = "competitive/cfg/cfgogl/neomod/shared_settings.cfg"
+        extra = b"\nconfogl_addcvar l4d2_tank_bypass_extra_flow 1500"
+        with self.assertRaisesRegex(ValueError, "neomod: l4d2_tank_bypass_extra_flow requires"):
+            check_configs({**files, neo: files[neo] + extra})
+        variants = "competitive/cfg/cfgogl/zm1v1/confogl_plugins.cfg"
+        for provider in ("bossspawningfix", "l4d2_ghost_warp", "l4d2_hittable_control", "l4d2_tank_horde_monitor"):
+            unload = f"\nsm plugins unload optional/{provider}.smx".encode()
+            with self.subTest(provider=provider), self.assertRaisesRegex(ValueError, f"requires optional/{provider}"):
+                check_configs({**files, variants: files[variants] + unload})
+
+    def test_water_slowdown_profiles(self):
+        files = self.repository_files()
+        plugin = b"sm plugins load optional/l4d2_water_slowdown.smx"
+        expected = {"deadman", "pmelite"}
+        self.assertEqual({Path(path).parent.name for path, data in files.items()
+                          if path.endswith(".cfg") and plugin in data}, expected)
+        for mode in expected:
+            path = f"competitive/cfg/cfgogl/{mode}/confogl_plugins.cfg"
+            without = files[path].replace(plugin, b"")
+            with self.subTest(mode=mode), self.assertRaisesRegex(ValueError, "confogl_waterslowdown requires"):
+                check_configs({**files, path: without})
+            before = without.replace(b"sm plugins load confoglcompmod.smx",
+                                     plugin + b"\nsm plugins load confoglcompmod.smx")
+            with self.assertRaisesRegex(ValueError, "load Confogl before Water Slowdown"):
+                check_configs({**files, path: before})
+
+        path = "competitive/cfg/cfgogl/zonemod/shared_settings.cfg"
+        with self.assertRaisesRegex(ValueError, "confogl_slowdown_factor requires"):
+            check_configs({**files, path: files[path] + b"\nconfogl_addcvar confogl_slowdown_factor 0.9"})
+
+    def test_mvp_cvar_providers(self):
+        files = self.repository_files()
+        for mode in ("amrv2v2", "amrv3v3"):
+            path = f"competitive/cfg/cfgogl/{mode}/confogl_plugins.cfg"
+            unload = b"\nsm plugins unload optional/survivor_mvp.smx"
+            with self.subTest(mode=mode), self.assertRaisesRegex(
+                ValueError, f"{mode}: sm_survivor_mvp_brevity requires optional/survivor_mvp"
+            ):
+                check_configs({**files, path: files[path] + unload})
+
+        # NextMod 1v1 inherits Survivor MVP, but does not run PlayStats.
+        path = "competitive/cfg/cfgogl/nextmod1v1/nextmod1v1.cfg"
+        for name in ("sm_survivor_mvp_brevity_latest", "sm_stats_autoprint_vs_round"):
+            command = f"\nconfogl_addcvar {name} 1".encode()
+            with self.subTest(name=name), self.assertRaisesRegex(
+                ValueError, f"nextmod1v1: {name} requires optional/l4d2_playstats"
+            ):
+                check_configs({**files, path: files[path] + command})
+
     def test_scoring_configuration(self):
         files = self.repository_files()
         shared = "competitive/cfg/cfgogl/zonemod/shared_settings.cfg"
         mode = b"confogl_addcvar smplus_mode 2"
         self.assertIn(mode, files[shared])
         for replacement, error in (
+            (mode + b"\nconfogl_addcvar confogl_SM_enable 0", "obsolete Confogl scoring"),
+            (mode + b"\nconfogl_SM_healthbonusratio 2.0", "obsolete Confogl scoring"),
             (b"", "smplus_mode"),
             (mode + b"\n" + mode, "smplus_mode"),
             (b"confogl_addcvar smplus_mode 3", "smplus_mode"),
@@ -155,6 +264,12 @@ class ManualConfigTests(unittest.TestCase):
         ):
             with self.subTest(replacement=replacement), self.assertRaisesRegex(ValueError, error):
                 check_configs({**files, shared: files[shared].replace(mode, replacement)})
+
+    def test_process_plugins_survive_match_switches(self):
+        path = "protectedplugins.cfg"
+        commands = [words for _, words in cfg.commands(path, (Path("cfg") / path).read_bytes())]
+        for name in ("basecommands.smx", "fixes/l4d_console_spam.smx"):
+            self.assertEqual(commands.count(["pm_protect", name]), 1)
 
     def test_refined_match_cycle(self):
         def commands(path):
@@ -172,8 +287,9 @@ class ManualConfigTests(unittest.TestCase):
         loads = commands(profile + "confogl_plugins.cfg")
         self.assertLess(loads.index(["sm", "plugins", "load", "confoglcompmod.smx"]),
                         loads.index(["sm", "plugins", "load", "match_vote.smx"]))
-        self.assertIn(["exec", "cvar_tracking.cfg"], commands(profile + "confogl.cfg"))
-        self.assertEqual(commands(profile + "confogl_off.cfg")[-1], ["pm_unload_plugins", "refresh"])
+        self.assertNotIn(["exec", "cvar_tracking.cfg"], commands(profile + "confogl.cfg"))
+        self.assertEqual(commands(profile + "confogl_off.cfg")[-2:], [
+            ["confogl_resetcvars"], ["pm_unload_plugins", "refresh"]])
 
     def setUp(self):
         self.plugins = {"fixes/example.smx"}
@@ -223,13 +339,28 @@ class ManualConfigTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "duplicate load"):
             cfg.validate(self.cfg, self.plugins)
 
+    def test_server_registration_belongs_to_the_match(self):
+        files = self.repository_files()
+        shared = "competitive/cfg/cfgogl/zonemod/shared_settings.cfg"
+        for extra, error in ((b"confogl_setcvars", "starts server tracking automatically"),
+                             (b"confogl_addcvar MP_GAMEMODE versus", "duplicate confogl_addcvar mp_gamemode"),
+                             (b"confogl_addcvar test " + b"x" * 64, "invalid confogl_addcvar")):
+            with self.subTest(command=extra), self.assertRaisesRegex(ValueError, error):
+                check_configs({**files, shared: files[shared] + b"\n" + extra})
+
+    def test_profiles_cannot_replay_or_reset_match_checks(self):
+        for command in (b"exec cvar_tracking", b"confogl_resetclientcvars",
+                        b"confogl_trackclientcvar foo 1 0", b"confogl_startclientchecking"):
+            with self.subTest(command=command), self.assertRaisesRegex(ValueError, "client checks belong"):
+                cfg.validate({**self.cfg, "cfgogl/custom/shared_settings.cfg": command}, self.plugins)
+
     def test_invalid_tracking(self):
-        for rule in ["foo 1 10 1 0", "foo 2 1", "foo 1 nan", "foo 1 0 1", "foo 1 0 1 2 9",
+        for rule in ["foo 0 1", "foo 0 1 0 2", "foo 1 10 1 0", "foo 2 1", "foo 1 nan", "foo 1 0 1", "foo 1 0 1 2 9",
                      "foo 1 0; confogl_trackclientcvar FOO 1 0"]:
             with self.subTest(rule=rule), self.assertRaises(ValueError):
                 self.cfg["cvar_tracking.cfg"] = f"confogl_trackclientcvar {rule}; confogl_startclientchecking".encode()
                 cfg.validate(self.cfg, self.plugins)
-        for data in [b"// no start", b"confogl_startclientchecking; confogl_trackclientcvar foo 1 0",
+        for data in [b"// no start", b"confogl_startclientchecking", b"confogl_startclientchecking; confogl_trackclientcvar foo 1 0",
                      b"confogl_startclientchecking; confogl_startclientchecking"]:
             with self.assertRaises(ValueError):
                 cfg.validate({**self.cfg, "cvar_tracking.cfg": data}, self.plugins)

@@ -29,21 +29,32 @@ ZoneMod, NextMod, Acemod RV, Equilibrium and ZoneHunters load [AutoPause](../plu
 
 All 25 profiles load `optional/l4d2_hybrid_scoremod.smx`. Each family sets `confogl_addcvar smplus_mode` once in its shared settings or its own CFG. Apex, Deadman and Promod Elite use `0`. Acemod RV and Equilibrium use `1`. The other five families use `2`. Smaller team variants inherit the parent settings. See the [ConVar migration table](../docs/aoc-migration.md#scoring).
 
+## Water slowdown
+
+Deadman and ProMod Elite load [L4D2 Water Slowdown](../plugins/l4d2_water_slowdown/README.md) after Confogl. Keep `confogl_addcvar confogl_waterslowdown 1` in their match settings. Omit both the plugin and its ConVars in the other profiles. The separate [Slowdown Control](../plugins/l4d2_slowdown_control/README.md) still sets the water speed limits during Tank fights.
+
+## MVP reports
+
+Acemod RV 2v2, 3v3 and 4v4 load [Survivor MVP](../plugins/survivor_mvp/README.md) for the round-end chat report and [Player Statistics](../plugins/l4d2_playstats/README.md) for the statistics tables. Survivor MVP owns `sm_survivor_mvp_brevity`. Player Statistics owns `sm_survivor_mvp_brevity_latest` and `sm_stats_autoprint_vs_round`. NextMod 1v1 only loads Survivor MVP, so the two Player Statistics settings belong to the other NextMod variants.
+
 ## Match cycle
 
 1. [Plugin Manager](../plugins/plugin_manager/README.md) protects itself and the entries in [protectedplugins.cfg](protectedplugins.cfg). [Confogl](../plugins/confoglcompmod/README.md) unloads unprotected plugins during transitions.
+   The default list keeps `basecommands.smx` available for `sm_cvar` without refreshing the map list during each plugin replacement. It also keeps `fixes/l4d_console_spam.smx` resident because its patches last for the entire engine process. When maintaining a custom protected list, merge both entries. Keep the explicit profile loads to recover a missing or failed plugin.
 2. Confogl runs [generalfixes.cfg](generalfixes.cfg), `confogl_plugins.cfg` and [sharedplugins.cfg](sharedplugins.cfg) in order. Each file resolves inside the profile first, then under `cfg/`. Literal `exec` paths start at `cfg/`. The global fixes list loads 78 plugins. The shared list is a place for local additions.
-3. The profile's `confogl.cfg` applies its settings and shared rules. [cvar_tracking.cfg](cvar_tracking.cfg) starts the 59 client checks. The [Left 4 DHooks CFG](../plugins/left4dhooks/cfg/left4dhooks.cfg) disables client addons.
+3. The profile's `confogl.cfg` applies its settings on each map. Confogl runs [cvar_tracking.cfg](cvar_tracking.cfg) once per match for the 59 client checks. Keep tracking commands out of profile and off CFGs. The [Left 4 DHooks CFG](../plugins/left4dhooks/cfg/left4dhooks.cfg) disables client addons.
 4. Use `!chmatch` to vote for a change, `!rmatch` to vote for a reset or `sm_resetmatch` at the console. `confogl_off.cfg` clears the match settings and ends with `pm_unload_plugins refresh`.
 
-The [refined](cfgogl/refined/) test profile uses a small local `generalfixes.cfg` and no tournament balance settings. Run `sm_forcematch refined` by console. This profile stays outside the voting menu. Match autoload remains disabled.
+The [refined](cfgogl/refined/) test profile uses a small local `generalfixes.cfg` and no tournament balance settings. It loads BaseCommands so that `sm_cvar` stays available in `server.cfg` on map changes. Run `sm_forcematch refined` by console. It uses the game’s own scoring and stays outside the voting menu. Match autoload remains disabled.
 
 ## Shared files and updates
 
-- Each competitive profile has a `mapinfo.txt`. Keep `mapcvars.txt` in the directory selected by `l4d_mapcvars_configdir`. Smaller ZoneHunters teams reuse the corresponding `zm` files. Promod Elite uses its own [holdout settings](cfgogl/pmelite/holdoutmapinfo.txt).
+Check the [competitive ConVar providers](../docs/aoc-migration.md#competitive-convar-providers) before copying settings between families. `make validate-cfg` checks these names against the effective plugin lists, including inherited loads and explicit unloads. On a live server, check the Confogl startup count for pending ConVars and compare `confogl_cvarsettings` with the profile.
+
+- Each competitive profile has a `mapinfo.txt`. Load [L4D2Lib](../plugins/l4d2lib/README.md) after Left 4 DHooks and before Confogl, saferoom detection and scoring. The minimal profile uses `configs/l4d2lib/mapinfo.txt`. Keep `mapcvars.txt` in the directory selected by `l4d_mapcvars_configdir`. Smaller ZoneHunters teams reuse the corresponding `zm` files. Promod Elite uses its own [holdout settings](cfgogl/pmelite/holdoutmapinfo.txt).
 - Preserve the original plugin order. Promod Elite loads Penalty Bonus before Holdout Bonus. NeoMod unloads Lag Compensation Manager before loading Rock Lag Compensation. Keep one scoring plugin per competitive profile.
 - Keep [confogl_rates.cfg](confogl_rates.cfg) as a comment-only compatibility file. The four NextMod profiles skip it. The other 21 menu profiles execute it. Set the server's rates in the [per-map configuration](../docs/server-configuration.md#per-map-settings).
-- Reserve [confogl_personalize.cfg](confogl_personalize.cfg) for the operator's [match-only settings](../docs/server-configuration.md#match-only-settings). All 25 menu profiles execute it before `confogl_setcvars`. Back up local edits before updating. Refined ships both files without active commands.
+- Reserve [confogl_personalize.cfg](confogl_personalize.cfg) for the operator's [match-only settings](../docs/server-configuration.md#match-only-settings). All 25 menu profiles execute it before Confogl automatically activates server ConVar tracking. Keep `confogl_setcvars` out of the CFG chain. Back up local edits before updating. Refined ships both files without active commands.
 - When adding a selectable profile, keep its `confogl.cfg`, `confogl_plugins.cfg`, `confogl_off.cfg` and maps together. Update the manual menu, this table and the profile inventory test. Follow `exec` references before changing shared files that affect several variants.
 
 Run `make validate-cfg` to check the menu, paths, shared files, plugin lists, scoring, client checks and reset commands. Packaging checks both actual installation trees. On an isolated Versus server, inspect `pm_protect_list`, `sm plugins list`, `stripper_cfg_path` and the logs before and after a profile change and reset. Check ReadyUp, scoring and both halves with players. Static validation cannot confirm game behavior.
