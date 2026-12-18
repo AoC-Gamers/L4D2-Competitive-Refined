@@ -19,6 +19,14 @@ The example enables content consistency checks and disables the wait command. Re
 
 Use engine commands here. SourceMod and individual plugins may still be loading. Avoid calling `exec autoexec.cfg` from the per-map file, which would repeat startup settings. See the [L4D2 dedicated server guide](https://forums.alliedmods.net/showthread.php?t=224404) for the normal execution order.
 
+### Dedicated Versus test server
+
+For a stopped, disposable SRCDS installation with SourceMod BaseCommands, run `python3 scripts/prepare_versus_lab.py /path/to/server` from the repository root. Pass the directory containing `srcds_linux` or `srcds.exe`. The [helper](../scripts/prepare_versus_lab.py) is optional and lives outside the server ZIP.
+
+- Start with `+map c1m1_hotel`. Remove `+mp_gamemode versus` from the launcher. The dedicated console reports the development-only ConVar as unknown during startup. The helper creates a minimal `left4dead2/cfg/server.cfg` with `sm_cvar mp_gamemode versus` for SourceMod to run when the map loads. On a configured Versus-only server, merge that line into the active per-map CFG. Leave mixed-mode servers under their mode manager's control.
+- Valve's `left4dead2/cfg/modsettings.cfg` can contain `mat_bloom_scalefactor_scalar .5`, a client rendering setting. The helper backs up the file as `modsettings.cfg.bak` and comments out only that stock line. Keep the client installation untouched. Check again after Steam validation or an update.
+- Verify `sm_cvar mp_gamemode` returns `versus` before loading a profile. Check the startup log for unknown commands. Passing `versus` as an extra map argument left the dedicated test server in Coop.
+
 ## Per-map settings
 
 The [server template](../templates/cfg/server.cfg) selects one preset based on the AoC configuration. Match its single `exec` to the launch option. For example, a 60-tick server uses `-tickrate 60` and `exec "server_rate/T60.cfg"`. When merging an older configuration, remove duplicate rates and the old `nb_update_frequency`, `nb_update_maxslide` and `nb_update_framelimit` lines from the active server CFG. Assignments after the `exec` override the selected preset.
