@@ -235,7 +235,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/l4d_witch_damage_announce.smx`](../plugins/l4d_witch_damage_announce/README.md) | `1.4` | — |
 | [`optional/l4dhots.smx`](../plugins/l4dhots/README.md) | `2.4` | — |
 | [`optional/lerpmonitor.smx`](../plugins/lerpmonitor/README.md) | `2.4.2` | `lerpmonitor.inc` |
-| [`optional/MeleeInTheSafeRoom.smx`](../plugins/MeleeInTheSafeRoom/README.md) | `3.0` | — |
+| [`optional/MeleeInTheSafeRoom.smx`](../plugins/MeleeInTheSafeRoom/README.md) | `3.1.0` | — |
 | [`optional/nm3_ladder_damage.smx`](../plugins/nm3_ladder_damage/README.md) | `1.3` | — |
 | [`optional/nodeathcamskip.smx`](../plugins/nodeathcamskip/README.md) | `2.2` | — |
 | [`optional/nosaferoomkits.smx`](../plugins/nosaferoomkits/README.md) | `0.1.1` | — |
@@ -245,7 +245,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/pill_passer.smx`](../plugins/pill_passer/README.md) | `1.6.3` | — |
 | [`optional/playermanagement.smx`](../plugins/playermanagement/README.md) | `7.1.4` | — |
 | [`optional/ratemonitor.smx`](../plugins/ratemonitor/README.md) | `2.6.3` | — |
-| [`optional/readyup.smx`](../plugins/readyup/README.md) | `10.3.3` | `readyup.inc`, `readyup_server_name.inc` |
+| [`optional/readyup.smx`](../plugins/readyup/README.md) | `10.4.0` | `readyup.inc`, `readyup_server_name.inc` |
 | [`optional/rock_stumble_block.smx`](../plugins/rock_stumble_block/README.md) | `2.0` | — |
 | [`optional/si_class_announce.smx`](../plugins/si_class_announce/README.md) | `1.0.6` | — |
 | [`optional/si_fire_immunity.smx`](../plugins/si_fire_immunity/README.md) | `3.3` | — |

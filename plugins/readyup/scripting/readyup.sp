@@ -9,8 +9,10 @@
 #include "include/readyup_server_name.inc"
 #undef REQUIRE_PLUGIN
 #include <caster_system>
+#include <confogl>
+#define REQUIRE_PLUGIN
 
-#define PLUGIN_VERSION "10.3.3"
+#define PLUGIN_VERSION "10.4.0"
 
 public Plugin myinfo =
 {
@@ -102,8 +104,13 @@ bool
 // Spectate Fix
 Handle g_hChangeTeamTimer[MAXPLAYERS+1];
 
-// Caster System
-bool casterSystemAvailable;
+enum struct PluginRuntimeState
+{
+	bool hasCasterSystem;
+	bool hasConfogl;
+	bool soundsReady;
+}
+PluginRuntimeState g_Runtime;
 
 // Reason enum for Countdown cancelling
 enum disruptType
@@ -231,17 +238,32 @@ public void OnPluginEnd()
 
 public void OnAllPluginsLoaded()
 {
-	FindCasterSystem();
+	g_Runtime.hasCasterSystem = LibraryExists("caster_system");
+	g_Runtime.hasConfogl = LibraryExists("confogl");
+}
+
+public void OnLibraryAdded(const char[] name)
+{
+	if (StrEqual(name, "confogl")) g_Runtime.hasConfogl = true;
+	else if (StrEqual(name, "caster_system")) g_Runtime.hasCasterSystem = true;
 }
 
 public void OnLibraryRemoved(const char[] name)
 {
-	FindCasterSystem();
+	if (StrEqual(name, "confogl")) g_Runtime.hasConfogl = false;
+	else if (StrEqual(name, "caster_system")) g_Runtime.hasCasterSystem = false;
 }
 
-void FindCasterSystem()
+public void OnConfigsExecuted()
 {
-	casterSystemAvailable = LibraryExists("caster_system");
+	// The profile can load ReadyUp before Confogl on the outgoing map.
+	if (LGO_CanInitializeMap(g_Runtime.hasConfogl))
+		PrecacheSounds();
+}
+
+public void LGO_OnMatchModeReady(const char[] config)
+{
+	PrecacheSounds();
 }
 
 // ========================
@@ -342,7 +364,7 @@ Action Timer_PlayerTeam(Handle timer, DataPack dp)
 
 public void OnMapStart()
 {
-	PrecacheSounds();
+	g_Runtime.soundsReady = false;
 
 	for (int client = 1; client <= MAXPLAYERS; client++)
 	{

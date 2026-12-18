@@ -12,7 +12,9 @@ Public API files include [readyup.inc](scripting/include/readyup.inc) and [ready
 
 Required providers declared by the SMX include `builtinvotes.ext`, `left4dhooks.smx`, `sdkhooks.ext`, `sdktools.ext`.
 
-Optional providers declared by the SMX include `caster_system.smx`.
+Optional providers include `caster_system.smx` and [Confogl](../confoglcompmod/README.md#initialize-once-per-configured-map). Build with the current `confogl.inc`. When Confogl is installed, use version 3.0.0 or later.
+
+ReadyUp registers commands, events and ConVars immediately. It precaches sounds once the selected map is configured, using the active sound settings. Standalone and late loads use `OnConfigsExecuted`. Sound playback waits for that precache to complete.
 
 The package includes [translations](translations/).
 

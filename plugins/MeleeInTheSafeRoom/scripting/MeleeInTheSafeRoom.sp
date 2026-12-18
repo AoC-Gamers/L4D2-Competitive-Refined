@@ -3,8 +3,11 @@
 
 #include <sourcemod>
 #include <sdktools>
+#undef REQUIRE_PLUGIN
+#include <confogl>
+#define REQUIRE_PLUGIN
 
-#define PLUGIN_VERSION "3.0"
+#define PLUGIN_VERSION "3.1.0"
 
 #define TEAM_SURVIVOR 2
 
@@ -112,6 +115,35 @@ public Plugin myinfo =
 	version = PLUGIN_VERSION
 };
 
+enum struct PluginRuntimeState
+{
+	bool lateLoad;
+	bool hasConfogl;
+	bool assetsReady;
+}
+PluginRuntimeState g_Runtime;
+
+public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int errMax)
+{
+	g_Runtime.lateLoad = late;
+	return APLRes_Success;
+}
+
+public void OnAllPluginsLoaded()
+{
+	g_Runtime.hasConfogl = LibraryExists("confogl");
+}
+
+public void OnLibraryAdded(const char[] name)
+{
+	if (StrEqual(name, "confogl")) g_Runtime.hasConfogl = true;
+}
+
+public void OnLibraryRemoved(const char[] name)
+{
+	if (StrEqual(name, "confogl")) g_Runtime.hasConfogl = false;
+}
+
 public void OnPluginStart()
 {
 	if (GetEngineVersion() != Engine_Left4Dead2) {
@@ -143,6 +175,29 @@ public void OnMapStart()
 	g_bSpawnedMelee = false;
 	g_iMeleeClassCount = 0;
 	g_iSavedSpawnCount = 0;
+	g_Runtime.assetsReady = false;
+
+	// Keep the Scout available before weapon conversion on normal map starts.
+	// A late load can precede Confogl itself on the outgoing map.
+	if (!g_Runtime.lateLoad) PrecacheAssets();
+	g_Runtime.lateLoad = false;
+}
+
+public void OnConfigsExecuted()
+{
+	if (LGO_CanInitializeMap(g_Runtime.hasConfogl))
+		PrecacheAssets();
+}
+
+public void LGO_OnMatchModeReady(const char[] config)
+{
+	PrecacheAssets();
+}
+
+static void PrecacheAssets()
+{
+	if (g_Runtime.assetsReady) return;
+	g_Runtime.assetsReady = true;
 
 	for (int i = 0; i < sizeof(g_sPrecacheModels); i++) {
 		PrecacheModel(g_sPrecacheModels[i], true);
@@ -185,6 +240,8 @@ Action Timer_SpawnMelee(Handle timer)
 		g_hSpawnTimer = null;
 		return Plugin_Stop;
 	}
+
+	if (!g_Runtime.assetsReady) return Plugin_Continue;
 
 	if (g_iMeleeClassCount == 0) {
 		GetMeleeClasses();

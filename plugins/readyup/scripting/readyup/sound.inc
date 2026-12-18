@@ -27,6 +27,8 @@ static char
 
 void PrecacheSounds()
 {
+	if (g_Runtime.soundsReady) return;
+
 	char szPath[PLATFORM_MAX_PATH];
 	
 	l4d_ready_notify_sound.GetString(s_notifySound, sizeof(s_notifySound));
@@ -63,11 +65,12 @@ void PrecacheSounds()
 	{
 		PrecacheSound(s_chuckleSound[i]);
 	}
+	g_Runtime.soundsReady = true;
 }
 
 void PlayLiveSound()
 {
-	if (l4d_ready_enable_sound.BoolValue)
+	if (g_Runtime.soundsReady && l4d_ready_enable_sound.BoolValue)
 	{
 		if (l4d_ready_chuckle.BoolValue)
 		{
@@ -79,7 +82,7 @@ void PlayLiveSound()
 
 void PlayCountdownSound()
 {
-	if (l4d_ready_enable_sound.BoolValue)
+	if (g_Runtime.soundsReady && l4d_ready_enable_sound.BoolValue)
 	{
 		EmitSoundToAll(s_countdownSound, .volume = 0.5);
 	}
@@ -87,7 +90,7 @@ void PlayCountdownSound()
 
 void PlayAutoStartSound()
 {
-	if (l4d_ready_enable_sound.BoolValue)
+	if (g_Runtime.soundsReady && l4d_ready_enable_sound.BoolValue)
 	{
 		EmitSoundToAll(s_autoStartSound, .volume = 0.7);
 	}
@@ -95,7 +98,7 @@ void PlayAutoStartSound()
 
 void PlayNotifySound(int client)
 {
-	if (l4d_ready_enable_sound.BoolValue)
+	if (g_Runtime.soundsReady && l4d_ready_enable_sound.BoolValue)
 	{
 		EmitSoundToClient(client, s_notifySound);
 	}
@@ -111,7 +114,7 @@ static Handle
 
 void DoSecrets(int client)
 {
-	if (GetClientTeam(client) == L4D2Team_Survivor && !blockSecretSpam[client])
+	if (g_Runtime.soundsReady && GetClientTeam(client) == L4D2Team_Survivor && !blockSecretSpam[client])
 	{
 		int particle = CreateEntityByName("info_particle_system");
 		if (particle == -1) return;

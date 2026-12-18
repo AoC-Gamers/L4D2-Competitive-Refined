@@ -146,8 +146,8 @@ void UpdatePanel()
 			else
 			{
 				++specCount;
-				int accountId = casterSystemAvailable ? GetSteamAccountID(client) : 0;
-				if (casterSystemAvailable && accountId > 0 && bCaster(accountId, CasterSystemAction_Get))
+				int accountId = g_Runtime.hasCasterSystem ? GetSteamAccountID(client) : 0;
+				if (g_Runtime.hasCasterSystem && accountId > 0 && bCaster(accountId, CasterSystemAction_Get))
 				{
 					++casterCount;
 					Format(nameBuf, sizeof(nameBuf), "%s\n", nameBuf);
@@ -188,7 +188,7 @@ void UpdatePanel()
 
 	if (specCount && textCount) menuPanel.DrawText(" ");
 
-	if (casterSystemAvailable)
+	if (g_Runtime.hasCasterSystem)
 	{
 		bufLen = strlen(casterBuffer);
 		if (bufLen != 0)

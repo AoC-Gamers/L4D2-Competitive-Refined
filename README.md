@@ -81,6 +81,7 @@ These components provide headers for compilation. The runtime ZIP carries their 
 | [SirPlease updates](docs/upstream.md) | Follow upstream notifications, review changes and advance the reviewed commit. |
 | [Continuous integration](docs/ci.md) | Configure GitHub Actions variables and download verified Linux and Windows ZIPs. |
 | [Manual configurations](cfg/README.md) | Choose a competitive profile, edit shared CFGs and check their dependencies. |
+| [Profile startup CPU](docs/profile-startup.md) | Compare initialization costs for all 25 profiles and review the measurement method. |
 | [Map VScripts](metamod/stripper/README.md#map-vscripts) | Check which finales apply across profiles, review exclusions and test map behavior. |
 | [Installation](docs/installation.md) | Install both trees or update only the competitive files. |
 | [Recommended server configuration](docs/server-configuration.md) | Adapt the [optional templates](templates/cfg/) for 30, 60, 100 or 120 ticks and verify the settings. |

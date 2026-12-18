@@ -1,5 +1,9 @@
 # L4D2 Ready-Up with convenience fixes changelog
 
+## 10.4.0 — 2026-12-18
+
+- Precache sounds once on the configured map. Wait for Confogl during profile replacement and skip playback until sounds are ready. Preserve standalone and late loading. Track caster and Confogl availability independently.
+
 ## 10.3.3 — 2026-12-17
 
 - Share panel name lookup with Pause, pick up late providers and profile changes, and display names longer than 31 bytes.

@@ -1,6 +1,6 @@
 {
   "name": "L4D2 Ready-Up with convenience fixes",
-  "version": "10.3.3",
+  "version": "10.4.0",
   "tags": [
     "api",
     "match"
@@ -9,6 +9,7 @@
     "builtinvotes",
     "caster_system",
     "colors",
+    "confoglcompmod",
     "left4dhooks"
   ],
   "install": "optional"
