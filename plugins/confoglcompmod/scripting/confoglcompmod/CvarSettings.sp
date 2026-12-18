@@ -5,7 +5,6 @@
 
 #define CVS_MODULE_NAME			"CvarSettings"
 
-#define CVARS_DEBUG				0
 #define CVS_CVAR_MAXLEN			64
 
 enum struct CVSEntry
@@ -21,8 +20,11 @@ enum struct CVSPending
 	char CVSP_newval[CVS_CVAR_MAXLEN];
 }
 
-static bool
-	bTrackingStarted = false;
+static bool bTrackingStarted;
+static bool bCollecting;
+static int settingsRevision;
+static bool bApplyingSettings;
+static StringMap RegisteredNames;
 
 static ArrayList
 	CvarSettingsArray = null,
@@ -33,6 +35,7 @@ void CVS_OnModuleStart()
 	CVSEntry cvsetting;
 	CVSPending cvspending;
 
+	RegisteredNames = new StringMap();
 	CvarSettingsArray = new ArrayList(sizeof(cvsetting));
 	PendingCvarsArray = new ArrayList(sizeof(cvspending));
 
@@ -44,6 +47,12 @@ void CVS_OnModuleStart()
 	RegServerCmd("confogl_resetcvars", CVS_ResetCvars_Cmd, "Resets enforced ConVars.  Cannot be used during a match!");
 }
 
+void CVS_BeginMatch()
+{
+	settingsRevision++;
+	bCollecting = true;
+}
+
 void CVS_OnModuleEnd()
 {
 	ClearAllSettings();
@@ -51,11 +60,8 @@ void CVS_OnModuleEnd()
 
 void CVS_OnConfigsExecuted()
 {
-	ResolvePendingCvars();
-
-	if (bTrackingStarted) {
-		SetEnforcedCvars();
-	}
+	// A map may load providers that were unavailable when the match started.
+	if (bTrackingStarted) SetEnforcedCvars();
 }
 
 static Action CVS_SetCvars_Cmd(int args)
@@ -69,19 +75,33 @@ static Action CVS_SetCvars_Cmd(int args)
 		return Plugin_Handled;
 	}
 
-#if CVARS_DEBUG
-	LogMessage("[%s] No longer accepting new ConVars", CVS_MODULE_NAME);
-#endif
+	CVS_Commit();
+	return Plugin_Handled;
+}
 
-	ResolvePendingCvars();
+static void CVS_FinishRegistration(int revision)
+{
+	if (revision == settingsRevision && IsPluginEnabled()) CVS_Commit();
+}
+
+void CVS_Commit()
+{
+	// A minimal profile may have no server rules at all.
+	if (!bCollecting) return;
+	bCollecting = false;
+	if (RegisteredNames.Size == 0) return;
+
 	SetEnforcedCvars();
 	bTrackingStarted = true;
-
-	return Plugin_Handled;
+	PrintToServer("[Confogl] Started tracking %d server CVars (%d pending).",
+		CvarSettingsArray.Length, PendingCvarsArray.Length);
 }
 
 static Action CVS_AddCvar_Cmd(int args)
 {
+	// Map CFGs replay the declarations. Keep the initial values and hooks intact.
+	if (!bCollecting) return Plugin_Handled;
+
 	if (args != 2) {
 		PrintToServer("Usage: confogl_addcvar <cvar> <newValue>");
 
@@ -94,11 +114,15 @@ static Action CVS_AddCvar_Cmd(int args)
 		return Plugin_Handled;
 	}
 
-	char cvar[CVS_CVAR_MAXLEN], newval[CVS_CVAR_MAXLEN];
+	char cvar[CVS_CVAR_MAXLEN + 1], newval[CVS_CVAR_MAXLEN + 1];
 	GetCmdArg(1, cvar, sizeof(cvar));
 	GetCmdArg(2, newval, sizeof(newval));
 
+	bool first = RegisteredNames.Size == 0;
 	AddCvar(cvar, newval);
+	// Nested execs may dispatch the profile marker before the first declaration.
+	// Start from the actual batch and let its remaining commands finish this frame.
+	if (first && RegisteredNames.Size > 0) RequestFrame(CVS_FinishRegistration, settingsRevision);
 
 	return Plugin_Handled;
 }
@@ -118,98 +142,51 @@ static Action CVS_ResetCvars_Cmd(int args)
 
 static Action CVS_CvarSettings_Cmd(int client, int args)
 {
-	if (!IsPluginEnabled()) {
-		return Plugin_Handled;
-	}
-
-	if (!bTrackingStarted) {
-		ReplyToCommand(client, "[Confogl] CVar tracking has not been started!! THIS SHOULD NOT OCCUR DURING A MATCH!");
-		return Plugin_Handled;
-	}
-
-	char buffer[CVS_CVAR_MAXLEN], name[CVS_CVAR_MAXLEN];
-	int cvscount = CvarSettingsArray.Length;
-
-	ReplyToCommand(client, "[Confogl] Enforced Server CVars (Total %d)", cvscount);
-
-	GetCmdArg(1, buffer, sizeof(buffer));
-	int offset = StringToInt(buffer);
-
-	if (offset < 0 || offset > cvscount) {
-		return Plugin_Handled;
-	}
-
-	int temp = cvscount;
-	if ((offset + 20) < cvscount) {
-		temp = offset + 20;
-	}
-
-	CVSEntry cvsetting;
-
-	for (int i = offset; i < temp && i < cvscount; i++) {
-		CvarSettingsArray.GetArray(i, cvsetting, sizeof(cvsetting));
-
-		(cvsetting.CVSE_cvar).GetString(buffer, sizeof(buffer));
-		(cvsetting.CVSE_cvar).GetName(name, sizeof(name));
-
-		ReplyToCommand(client, "[Confogl] Server CVar: %s, Desired Value: %s, Current Value: %s", name, cvsetting.CVSE_newval, buffer);
-	}
-
-	if ((offset + 20) < cvscount) {
-		ReplyToCommand(client, "[Confogl] To see more CVars, use confogl_cvarsettings %d", offset + 20);
-	}
-
-	return Plugin_Handled;
+	return ListServerCvars(client, args, false);
 }
 
 static Action CVS_CvarDiff_Cmd(int client, int args)
 {
-	if (!IsPluginEnabled()) {
-		return Plugin_Handled;
-	}
+	return ListServerCvars(client, args, true);
+}
 
+static Action ListServerCvars(int client, int args, bool differences)
+{
+	if (!IsPluginEnabled()) return Plugin_Handled;
 	if (!bTrackingStarted) {
-		ReplyToCommand(client, "[Confogl] CVar tracking has not been started!! THIS SHOULD NOT OCCUR DURING A MATCH!");
+		ReplyToCommand(client, "[Confogl] Server CVar tracking is inactive.");
 		return Plugin_Handled;
 	}
 
-	char buffer[CVS_CVAR_MAXLEN], name[CVS_CVAR_MAXLEN];
-	int cvscount = CvarSettingsArray.Length;
+	int count = CvarSettingsArray.Length;
+	int offset = args ? GetCmdArgInt(1) : 0;
+	if (offset < 0 || offset > count) return Plugin_Handled;
+	if (!differences) ReplyToCommand(client, "[Confogl] Enforced Server CVars (Total %d)", count);
 
-	GetCmdArg(1, buffer, sizeof(buffer));
-	int offset = StringToInt(buffer);
+	char value[CVS_CVAR_MAXLEN], name[CVS_CVAR_MAXLEN];
+	CVSEntry entry;
+	int shown;
+	while (offset < count && shown < 20) {
+		CvarSettingsArray.GetArray(offset++, entry, sizeof(entry));
+		entry.CVSE_cvar.GetString(value, sizeof(value));
+		if (differences && StrEqual(entry.CVSE_newval, value)) continue;
 
-	if (offset > cvscount) {
-		return Plugin_Handled;
+		entry.CVSE_cvar.GetName(name, sizeof(name));
+		ReplyToCommand(client, "[Confogl] Server CVar: %s, Desired Value: %s, Current Value: %s", name, entry.CVSE_newval, value);
+		shown++;
 	}
-
-	int foundCvars = 0;
-
-	CVSEntry cvsetting;
-
-	while (offset < cvscount && foundCvars < 20) {
-		CvarSettingsArray.GetArray(offset, cvsetting, sizeof(cvsetting));
-
-		(cvsetting.CVSE_cvar).GetString(buffer, sizeof(buffer));
-		(cvsetting.CVSE_cvar).GetName(name, sizeof(name));
-
-		if (strcmp(cvsetting.CVSE_newval, buffer) != 0) {
-			ReplyToCommand(client, "[Confogl] Server CVar: %s, Desired Value: %s, Current Value: %s", name, cvsetting.CVSE_newval, buffer);
-			foundCvars++;
-		}
-
-		offset++;
+	if (offset < count) {
+		ReplyToCommand(client, "[Confogl] To see more CVars, use %s %d",
+			differences ? "confogl_cvardiff" : "confogl_cvarsettings", offset);
 	}
-
-	if (offset < cvscount) {
-		ReplyToCommand(client, "[Confogl] To see more CVars, use confogl_cvarsettings %d", offset);
-	}
-
 	return Plugin_Handled;
 }
 
 static void ClearAllSettings()
 {
+	if (CvarSettingsArray == null) return;
+	settingsRevision++;
+	bCollecting = false;
 	bTrackingStarted = false;
 	int iSize = CvarSettingsArray.Length;
 
@@ -224,85 +201,45 @@ static void ClearAllSettings()
 
 	CvarSettingsArray.Clear();
 	PendingCvarsArray.Clear();
+	RegisteredNames.Clear();
 }
 
 static void SetEnforcedCvars()
 {
-	int iSize = CvarSettingsArray.Length;
-
-	CVSEntry cvsetting;
-
-	for (int i = 0; i < iSize; i++) {
-		CvarSettingsArray.GetArray(i, cvsetting, sizeof(cvsetting));
-
-		#if CVARS_DEBUG
-			char debug_buffer[CVS_CVAR_MAXLEN];
-			(cvsetting.CVSE_cvar).GetName(debug_buffer, sizeof(debug_buffer));
-			LogMessage("[%s] cvar = %s, newval = %s", CVS_MODULE_NAME, debug_buffer, cvsetting.CVSE_newval);
-		#endif
-
-		(cvsetting.CVSE_cvar).SetString(cvsetting.CVSE_newval);
+	ResolvePendingCvars();
+	bApplyingSettings = true;
+	CVSEntry entry;
+	for (int i = 0; i < CvarSettingsArray.Length; i++) {
+		CvarSettingsArray.GetArray(i, entry, sizeof(entry));
+		entry.CVSE_cvar.SetString(entry.CVSE_newval);
 	}
+	bApplyingSettings = false;
 }
 
 static void AddCvar(const char[] cvar, const char[] newval)
 {
-	if (bTrackingStarted) {
-		#if CVARS_DEBUG
-			LogMessage("[%s] Attempt to track new cvar %s during a match!", CVS_MODULE_NAME, cvar);
-		#endif
+	if (!cvar[0] || strlen(cvar) >= CVS_CVAR_MAXLEN || strlen(newval) >= CVS_CVAR_MAXLEN) {
+		Debug_LogError(CVS_MODULE_NAME, "Invalid ConVar name or value length for %s", cvar);
 		return;
 	}
 
-	if (strlen(cvar) >= CVS_CVAR_MAXLEN) {
-		Debug_LogError(CVS_MODULE_NAME, "CVar Specified (%s) is longer than max cvar/value length (%d)", cvar, CVS_CVAR_MAXLEN);
+	// Active and late-bound entries share one case-insensitive namespace.
+	char key[CVS_CVAR_MAXLEN];
+	strcopy(key, sizeof(key), cvar);
+	for (int i = 0; key[i]; i++) key[i] = CharToLower(key[i]);
+	if (!RegisteredNames.SetValue(key, true, false)) {
+		Debug_LogError(CVS_MODULE_NAME, "Duplicate server ConVar %s", cvar);
 		return;
-	}
-
-	if (strlen(newval) >= CVS_CVAR_MAXLEN) {
-		Debug_LogError(CVS_MODULE_NAME, "New Value Specified (%s) is longer than max cvar/value length (%d)", newval, CVS_CVAR_MAXLEN);
-		return;
-	}
-
-	char cvarBuffer[CVS_CVAR_MAXLEN];
-	int iSize = CvarSettingsArray.Length;
-
-	CVSEntry existingEntry;
-
-	for (int i = 0; i < iSize; i++) {
-		CvarSettingsArray.GetArray(i, existingEntry, sizeof(existingEntry));
-
-		(existingEntry.CVSE_cvar).GetName(cvarBuffer, CVS_CVAR_MAXLEN);
-
-		if (strcmp(cvar, cvarBuffer, false) == 0) {
-			Debug_LogError(CVS_MODULE_NAME, "Attempt to track ConVar %s, which is already being tracked.", cvar);
-			return;
-		}
-	}
-
-	int iPendingSize = PendingCvarsArray.Length;
-	CVSPending pendingEntry;
-
-	for (int i = 0; i < iPendingSize; i++) {
-		PendingCvarsArray.GetArray(i, pendingEntry, sizeof(pendingEntry));
-
-		if (strcmp(cvar, pendingEntry.CVSP_name, false) == 0) {
-			Debug_LogError(CVS_MODULE_NAME, "Attempt to track ConVar %s, which is already pending late-bind.", cvar);
-			return;
-		}
 	}
 
 	ConVar newCvar = FindConVar(cvar);
 
 	if (newCvar == null) {
-		// Owning plugin may not be loaded yet; retry from CVS_OnConfigsExecuted.
+		CVSPending pendingEntry;
 		strcopy(pendingEntry.CVSP_name, CVS_CVAR_MAXLEN, cvar);
 		strcopy(pendingEntry.CVSP_newval, CVS_CVAR_MAXLEN, newval);
 		PendingCvarsArray.PushArray(pendingEntry, sizeof(pendingEntry));
 
-	#if CVARS_DEBUG
-		LogMessage("[%s] Pending late-bind for cvar = %s, newval = %s", CVS_MODULE_NAME, cvar, newval);
-	#endif
 		return;
 	}
 
@@ -321,11 +258,6 @@ static void PushTrackedCvar(ConVar cvar, const char[] newval)
 
 	cvar.AddChangeHook(CVS_ConVarChange);
 
-#if CVARS_DEBUG
-	char cvarName[CVS_CVAR_MAXLEN];
-	cvar.GetName(cvarName, sizeof(cvarName));
-	LogMessage("[%s] cvar = %s, newval = %s, oldval = %s", CVS_MODULE_NAME, cvarName, newval, cvarBuffer);
-#endif
 
 	CvarSettingsArray.PushArray(newEntry, sizeof(newEntry));
 }
@@ -355,12 +287,11 @@ static void ResolvePendingCvars()
 
 static void CVS_ConVarChange(ConVar hConVar, const char[] sOldValue, const char[] sNewValue)
 {
-	if (bTrackingStarted) {
+	if (bTrackingStarted && !bApplyingSettings) {
 		char sName[CVS_CVAR_MAXLEN];
 		hConVar.GetName(sName, sizeof(sName));
 
 		PrintToServer("[Confogl] Tracked Server CVar '%s' changed from '%s' to '%s' !!!", sName, sOldValue, sNewValue);
-		//PrintToChatAll("[Confogl] Tracked Server CVar '%s' changed from '%s' to '%s' !!!", sName, sOldValue, sNewValue);
 		CPrintToChatAll("{blue}[{default}Confogl{blue}]{default} Tracked Server CVar '{green}%s{default}' changed from '{blue}%s{default}' to '{blue}%s{default}' !!!", sName, sOldValue, sNewValue);
 	}
 }

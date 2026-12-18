@@ -33,8 +33,12 @@ void Configs_OnModuleStart()
 
 	char cfgString[PLATFORM_MAX_PATH];
 	hCustomConfig.GetString(cfgString, sizeof(cfgString));
-	SetCustomCfg(cfgString);
+	// Keep the profile visible to L4D2Lib across late loads and map changes.
+	if (!SetCustomCfg(cfgString)) hCustomConfig.RestoreDefault();
+}
 
+void Configs_ClearProfile()
+{
 	hCustomConfig.RestoreDefault();
 }
 
@@ -46,40 +50,31 @@ static void InitPaths()
 	DirSeparator = cfgPath[(strlen(cfgPath) - 1)];
 }
 
+void Configs_GetName(char[] buffer, int size)
+{
+	strcopy(buffer, size, customCfgName);
+}
+
+bool Configs_ProfilePath(const char[] name, char[] path, int size)
+{
+	if (!name[0] || name[0] == '.' || strlen(name) >= 128) return false;
+	for (int i = 0; name[i]; i++)
+	{
+		if (!IsCharAlpha(name[i]) && !IsCharNumeric(name[i]) && name[i] != '_' && name[i] != '-' && name[i] != '.')
+			return false;
+	}
+	int length = FormatEx(path, size, "%s%s%c%s%c", cfgPath, customCfgDir, DirSeparator, name, DirSeparator);
+	return length < size - 1 && DirExists(path);
+}
+
 bool SetCustomCfg(const char[] cfgname)
 {
-	if (!strlen(cfgname)) {
-		customCfgPath[0] = 0;
-		hCustomConfig.RestoreDefault();
+	char path[PLATFORM_MAX_PATH];
+	if (cfgname[0] && !Configs_ProfilePath(cfgname, path, sizeof(path))) return false;
 
-		if (IsDebugEnabled()) {
-			LogMessage("[%s] Custom Config Path Reset - Using Default", CONFIGS_MODULE_NAME);
-		}
-
-		return true;
-	}
-
-	FormatEx(customCfgPath, sizeof(customCfgPath), "%s%s%c%s", cfgPath, customCfgDir, DirSeparator, cfgname);
-	if (!DirExists(customCfgPath)) {
-		Debug_LogError(CONFIGS_MODULE_NAME, "Custom config directory %s does not exist!", customCfgPath);
-		// Revert customCfgPath
-		customCfgPath[0] = 0;
-		return false;
-	}
-
-	int thislen = strlen(customCfgPath);
-	if ((thislen + 1) < sizeof(customCfgPath)) {
-		customCfgPath[thislen] = DirSeparator;
-		customCfgPath[(thislen + 1)] = 0;
-	} else {
-		Debug_LogError(CONFIGS_MODULE_NAME, "Custom config directory %s path too long!", customCfgPath);
-		customCfgPath[0] = 0;
-		return false;
-	}
-
+	strcopy(customCfgPath, sizeof(customCfgPath), path);
 	strcopy(customCfgName, sizeof(customCfgName), cfgname);
 	hCustomConfig.SetString(cfgname);
-
 	return true;
 }
 
@@ -107,10 +102,10 @@ void BuildConfigPath(char[] buffer, const int maxlength, const char[] sFileName)
 	}
 }
 
-void ExecuteCfg(const char[] sFileName)
+bool ExecuteCfg(const char[] sFileName)
 {
 	if (strlen(sFileName) == 0) {
-		return;
+		return false;
 	}
 
 	char sFilePath[PLATFORM_MAX_PATH];
@@ -125,7 +120,7 @@ void ExecuteCfg(const char[] sFileName)
 
 			ServerCommand("exec %s%s", customCfgPath[strlen(cfgPath)], sFileName);
 
-			return;
+			return true;
 		} else {
 			if (IsDebugEnabled()) {
 				LogMessage("[%s] Couldn't find custom cfg file %s, trying default", CONFIGS_MODULE_NAME, sFilePath);
@@ -141,9 +136,11 @@ void ExecuteCfg(const char[] sFileName)
 		}
 
 		ServerCommand("exec %s", sFileName);
+		return true;
 	} else {
 		Debug_LogError(CONFIGS_MODULE_NAME, "Could not execute server config \"%s\", file not found", sFilePath);
 	}
+	return false;
 }
 
 static int _native_BuildConfigPath(Handle plugin, int numParams)

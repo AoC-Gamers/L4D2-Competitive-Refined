@@ -7,6 +7,7 @@
 
 #define CLS_CVAR_MAXLEN				64
 #define CLIENT_CHECK_INTERVAL		5.0
+#define CLIENT_CHECK_BATCHES		50
 
 enum /*CLSAction*/
 {
@@ -30,11 +31,21 @@ static ArrayList
 static Handle
 	ClientSettingsCheckTimer = null;
 
+static StringMap ClientSettingNames;
+// The rules stay active while the server is empty, but the timer sleeps.
+static int ActiveRules, CheckBatch;
+static int CheckedClients[MAXPLAYERS], CheckedCount;
+// Reserve a fresh range for each connection, including reconnects in the same slot.
+static int FirstRuleId[MAXPLAYERS + 1], NextRuleId = 1;
+static int SettingsRevision;
+static bool StartPending;
+
 void CLS_OnModuleStart()
 {
 	CLSEntry clsetting;
 
 	ClientSettingsArray = new ArrayList(sizeof(clsetting));
+	ClientSettingNames = new StringMap();
 
 	RegConsoleCmd("confogl_clientsettings", _ClientSettings_Cmd, "List Client settings enforced by confogl");
 
@@ -44,49 +55,94 @@ void CLS_OnModuleStart()
 	RegServerCmd("confogl_startclientchecking", _StartClientChecking_Cmd, "Start checking and enforcing client cvars tracked by this plugin");
 }
 
-static void ClearAllSettings()
+void CLS_BeginMatch()
 {
+	// Profile settings run on every map. The rule set spans the whole match.
+	CLS_EndMatch();
+	ServerCommand("exec cvar_tracking.cfg");
+}
+
+void CLS_EndMatch()
+{
+	SettingsRevision++;
+	StartPending = false;
+	delete ClientSettingsCheckTimer;
+	ActiveRules = 0;
+	while (CheckedCount > 0)
+		FirstRuleId[CheckedClients[--CheckedCount]] = 0;
+	if (ClientSettingsArray == null) return;
+
 	ClientSettingsArray.Clear();
+	ClientSettingNames.Clear();
+}
+
+void CLS_OnClientPutInServer(int client)
+{
+	if (!ActiveRules || FirstRuleId[client] || IsFakeClient(client)) return;
+
+	CheckedClients[CheckedCount++] = client;
+	FirstRuleId[client] = NextRuleId;
+	NextRuleId += ActiveRules;
+
+	if (ClientSettingsCheckTimer == null) {
+		CheckBatch = 0;
+		ClientSettingsCheckTimer = CreateTimer(CLIENT_CHECK_INTERVAL / CLIENT_CHECK_BATCHES,
+			_CheckClientSettings_Timer, _, TIMER_REPEAT);
+	}
+}
+
+void CLS_OnClientDisconnect(int client)
+{
+	if (!FirstRuleId[client]) return;
+
+	FirstRuleId[client] = 0;
+	for (int i = 0; i < CheckedCount; i++) {
+		if (CheckedClients[i] != client) continue;
+
+		CheckedClients[i] = CheckedClients[--CheckedCount];
+		break;
+	}
+	if (!CheckedCount) delete ClientSettingsCheckTimer;
 }
 
 static Action _CheckClientSettings_Timer(Handle hTimer)
 {
+	if (hTimer != ClientSettingsCheckTimer) return Plugin_Stop;
 	if (!IsPluginEnabled()) {
-		if (IsDebugEnabled()) {
-			LogMessage("[%s] Stopping client settings tracking", CLS_MODULE_NAME);
-		}
-
 		ClientSettingsCheckTimer = null;
+		CLS_EndMatch();
 		return Plugin_Stop;
 	}
 
-	EnforceAllCliSettings();
-	return Plugin_Continue;
-}
+	CLSEntry setting;
+	for (int i = 0; i < CheckedCount; i++) {
+		int client = CheckedClients[i];
+		if (!IsClientInGame(client) || IsClientInKickQueue(client)) continue;
 
-static void EnforceAllCliSettings()
-{
-	for (int i = 1; i <= MaxClients; i++) {
-		if (IsClientInGame(i) && !IsFakeClient(i)) {
-			EnforceCliSettings(i);
+		// Adjacent slots take their extra queries in different batches. Keep the
+		// phase tied to the slot so roster changes never shift another player's rules.
+		int offset = ((client - 1) * ActiveRules) % CLIENT_CHECK_BATCHES;
+		int start = CheckBatch * ActiveRules + offset;
+		int end = (start + ActiveRules) / CLIENT_CHECK_BATCHES;
+		for (int rule = start / CLIENT_CHECK_BATCHES; rule < end; rule++) {
+			ClientSettingsArray.GetArray(rule, setting, sizeof(setting));
+			QueryClientConVar(client, setting.CLSE_cvar, _EnforceCliSettings_QueryReply, FirstRuleId[client] + rule);
 		}
 	}
-}
-
-static void EnforceCliSettings(int client)
-{
-	int iSize = ClientSettingsArray.Length;
-	CLSEntry clsetting;
-	for (int i = 0; i < iSize; i++) {
-		ClientSettingsArray.GetArray(i, clsetting, sizeof(clsetting));
-
-		QueryClientConVar(client, clsetting.CLSE_cvar, _EnforceCliSettings_QueryReply, i);
-	}
+	CheckBatch = (CheckBatch + 1) % CLIENT_CHECK_BATCHES;
+	return Plugin_Continue;
 }
 
 static void _EnforceCliSettings_QueryReply(QueryCookie cookie, int client, ConVarQueryResult result, \
 												const char[] cvarName, const char[] cvarValue, any value)
 {
+	if (client < 1 || client > MaxClients || !FirstRuleId[client]) return;
+	int clsetting_index = value - FirstRuleId[client];
+	if (ClientSettingsCheckTimer == null || !IsPluginEnabled()
+		|| clsetting_index < 0 || clsetting_index >= ActiveRules) {
+		return;
+	}
+
 	if (!IsClientConnected(client) || !IsClientInGame(client) || IsClientInKickQueue(client)) {
 		// Client disconnected or got kicked already
 		return;
@@ -99,7 +155,6 @@ static void _EnforceCliSettings_QueryReply(QueryCookie cookie, int client, ConVa
 	}
 
 	float fCvarVal = StringToFloat(cvarValue);
-	int clsetting_index = value;
 
 	CLSEntry clsetting;
 	ClientSettingsArray.GetArray(clsetting_index, clsetting, sizeof(clsetting));
@@ -141,7 +196,8 @@ static void _EnforceCliSettings_QueryReply(QueryCookie cookie, int client, ConVa
 static Action _ClientSettings_Cmd(int client, int args)
 {
 	int iSize = ClientSettingsArray.Length;
-	ReplyToCommand(client, "[Confogl] Tracked Client CVars (Total %d)", iSize);
+	ReplyToCommand(client, "[Confogl] Tracked Client CVars (Total %d) - %s", iSize,
+		ActiveRules ? "active" : "inactive");
 
 	CLSEntry clsetting;
 
@@ -169,7 +225,7 @@ static Action _ClientSettings_Cmd(int client, int args)
 			}
 		}
 
-		ReplyToCommand(client, message);
+		ReplyToCommand(client, "%s", message);
 	}
 
 	return Plugin_Handled;
@@ -177,7 +233,7 @@ static Action _ClientSettings_Cmd(int client, int args)
 
 static Action _TrackClientCvar_Cmd(int args)
 {
-	if (args < 3 || args == 4) {
+	if (args < 3 || args == 4 || args > 6) {
 		PrintToServer("Usage: confogl_trackclientcvar <cvar> <hasMin> <min> [<hasMax> <max> [<action>]]");
 
 		if (IsDebugEnabled()) {
@@ -189,7 +245,7 @@ static Action _TrackClientCvar_Cmd(int args)
 		return Plugin_Handled;
 	}
 
-	char sBuffer[CLS_CVAR_MAXLEN], cvar[CLS_CVAR_MAXLEN];
+	char sBuffer[CLS_CVAR_MAXLEN], cvar[CLS_CVAR_MAXLEN + 1];
 	bool hasMax;
 	float max;
 	int action = CLSA_Kick;
@@ -234,12 +290,12 @@ static Action _TrackClientCvar_Cmd(int args)
 
 static Action _ResetTracking_Cmd(int args)
 {
-	if (ClientSettingsCheckTimer != null) {
+	if (StartPending || ActiveRules) {
 		PrintToServer("Can't reset tracking in the middle of a match");
 		return Plugin_Handled;
 	}
 
-	ClearAllSettings();
+	CLS_EndMatch();
 	PrintToServer("Client CVar Tracking Information Reset!");
 
 	return Plugin_Handled;
@@ -247,27 +303,37 @@ static Action _ResetTracking_Cmd(int args)
 
 static Action _StartClientChecking_Cmd(int args)
 {
-	_StartTracking();
+	if (!IsPluginEnabled() || StartPending || ActiveRules) {
+		PrintToServer("[Confogl] Client checks require an active match without active or pending checks.");
+		return Plugin_Handled;
+	}
 
+	// Nested exec batches may deliver the start command before their last rules.
+	StartPending = true;
+	RequestFrame(StartClientChecks, SettingsRevision);
 	return Plugin_Handled;
 }
 
-static void _StartTracking()
+static void StartClientChecks(int revision)
 {
-	if (IsPluginEnabled() && ClientSettingsCheckTimer == null) {
-		if (IsDebugEnabled()) {
-			LogMessage("[%s] Starting repeating check timer", CLS_MODULE_NAME);
-		}
-
-		ClientSettingsCheckTimer = CreateTimer(CLIENT_CHECK_INTERVAL, _CheckClientSettings_Timer, _, TIMER_REPEAT);
-	} else {
-		PrintToServer("Can't start plugin tracking or tracking already started");
+	if (revision != SettingsRevision || !StartPending) return;
+	StartPending = false;
+	if (!IsPluginEnabled()) return;
+	if (ClientSettingsArray.Length == 0) {
+		LogError("[%s] No client rules loaded from cvar_tracking.cfg.", CLS_MODULE_NAME);
+		return;
 	}
+
+	ActiveRules = ClientSettingsArray.Length;
+	for (int client = 1; client <= MaxClients; client++) {
+		if (IsClientInGame(client)) CLS_OnClientPutInServer(client);
+	}
+	PrintToServer("[Confogl] Started checking %d client CVars.", ActiveRules);
 }
 
 static void _AddClientCvar(const char[] cvar, bool hasMin, float min, bool hasMax, float max, int action)
 {
-	if (ClientSettingsCheckTimer != null) {
+	if (ActiveRules) {
 		PrintToServer("Can't track new cvars in the middle of a match");
 
 		if (IsDebugEnabled()) {
@@ -292,17 +358,22 @@ static void _AddClientCvar(const char[] cvar, bool hasMin, float min, bool hasMa
 		return;
 	}
 
-	int iSize = ClientSettingsArray.Length;
-
-	CLSEntry newEntry;
-	for (int i = 0; i < iSize; i++) {
-		ClientSettingsArray.GetArray(i, newEntry, sizeof(newEntry));
-		if (strcmp(newEntry.CLSE_cvar, cvar, false) == 0) {
-			Debug_LogError(CLS_MODULE_NAME, "Attempt to track CVar %s, which is already being tracked.", cvar);
-			return;
-		}
+	if (action != CLSA_Kick && action != CLSA_Log) {
+		Debug_LogError(CLS_MODULE_NAME, "Unknown action %d for %s", action, cvar);
+		return;
 	}
 
+	char key[CLS_CVAR_MAXLEN];
+	strcopy(key, sizeof(key), cvar);
+	for (int i = 0; key[i]; i++) {
+		key[i] = CharToLower(key[i]);
+	}
+	if (!ClientSettingNames.SetValue(key, true, false)) {
+		Debug_LogError(CLS_MODULE_NAME, "Attempt to track CVar %s, which is already being tracked.", cvar);
+		return;
+	}
+
+	CLSEntry newEntry;
 	newEntry.CLSE_hasMin = hasMin;
 	newEntry.CLSE_min = min;
 	newEntry.CLSE_hasMax = hasMax;

@@ -1,0 +1,7 @@
+{
+  "name": "L4D2 Water Slowdown",
+  "version": "1.0.0",
+  "tags": ["gameplay", "competitive"],
+  "dependencies": ["confoglcompmod"],
+  "install": "optional"
+}

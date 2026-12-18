@@ -9,22 +9,22 @@
 #define MAPRESTARTTIME 3.0
 #define RESETMINTIME   60.0
 
-static bool
-	RM_bDebugEnabled = RM_DEBUG,
-	// RM_bMatchRequest[2] = {false, ...},
-	RM_bIsMatchModeLoaded = false,
-	RM_bIsAMatchActive	  = false,
-	RM_bIsPluginsLoaded	  = false,
-	RM_bIsMapRestarted	  = false;
+#define RM_RECHECK_SECONDS 5.0
 
-static Handle
-	RM_hFwdMatchLoad   = null,
-	RM_hFwdMatchUnload = null;
+static LGO_MatchState RM_state;
+static bool RM_bDebugEnabled = RM_DEBUG;
+static bool RM_bIsPluginsLoaded;
+static bool RM_configsExecuted, RM_profileExecuted, RM_profileQueued;
+static int RM_revision;
+static Handle RM_restartTimer, RM_emptyTimer;
+static float RM_nextCheck, RM_deferUntil;
+static Handle RM_hFwdMatchLoad, RM_hFwdMatchUnload, RM_beforeAutoUnload, RM_unloadedEx, RM_ready;
+static ConVar RM_maxDefer, RM_hFinishing;
 
 static ConVar
 	RM_hSbAllBotGame	   = null,
 	RM_hDoRestart		   = null,
-	// RM_hAllowVoting = null,
+
 	RM_hReloaded		   = null,
 	RM_hChangeMap		   = null,
 	RM_hChangeMatch		   = null,
@@ -39,24 +39,32 @@ void RM_APL()
 	RM_hFwdMatchLoad   = CreateGlobalForward("LGO_OnMatchModeLoaded", ET_Ignore);
 	RM_hFwdMatchUnload = CreateGlobalForward("LGO_OnMatchModeUnloaded", ET_Ignore);
 
+	RM_beforeAutoUnload = CreateGlobalForward("LGO_OnMatchModeAutoUnload_Pre", ET_Hook);
+	RM_unloadedEx = CreateGlobalForward("LGO_OnMatchModeUnloadedEx", ET_Ignore, Param_Cell);
+	RM_ready = CreateGlobalForward("LGO_OnMatchModeReady", ET_Ignore, Param_String);
+
+	CreateNative("LGO_GetMatchState", RM_NativeState);
+	CreateNative("LGO_IsMatchReady", RM_NativeIsReady);
+	CreateNative("LGO_LoadMatchMode", RM_NativeLoad);
+	CreateNative("LGO_UnloadMatchMode", RM_NativeUnload);
+	CreateNative("LGO_GetAutoUnloadRemaining", RM_NativeRemaining);
 	CreateNative("LGO_IsMatchModeLoaded", native_IsMatchModeLoaded);
 }
 
 void RM_OnModuleStart()
 {
 	RM_hDoRestart		   = CreateConVarEx("match_restart", "1", "Sets whether the plugin will restart the map upon match mode being forced or requested", _, true, 0.0, true, 1.0);
-	// RM_hAllowVoting = CreateConVarEx("match_allowvoting", "1", "Sets whether players can vote/request for match mode", _, true, 0.0, true, 1.0);
 	RM_hAutoLoad		   = CreateConVarEx("match_autoload", "0", "Has match mode start up automatically when a player connects and the server is not in match mode", _, true, 0.0, true, 1.0);
 	RM_hAutoCfg			   = CreateConVarEx("match_autoconfig", "", "Specify which config to load if the autoloader is enabled");
 	RM_hConfigFile_On	   = CreateConVarEx("match_execcfg_on", "confogl.cfg", "Execute this config file upon match mode starts and every map after that.");
-	// RM_hConfigFile_Plugins = CreateConVarEx("match_execcfg_plugins", "confogl_plugins.cfg", "Execute this config file upon match mode starts. This will only get executed once and meant for plugins that needs to be loaded."); //original
 	RM_hConfigFile_Plugins = CreateConVarEx("match_execcfg_plugins", "generalfixes.cfg;confogl_plugins.cfg;sharedplugins.cfg", "Execute this config file upon match mode starts. This will only get executed once and meant for plugins that needs to be loaded.");	   // rework
 	RM_hConfigFile_Off	   = CreateConVarEx("match_execcfg_off", "confogl_off.cfg", "Execute this config file upon match mode ends.");
 
-	// RegConsoleCmd("sm_match", RM_Cmd_Match);
+	RM_maxDefer = CreateConVarEx("match_max_deferral", "600", "Maximum extra seconds plugins may defer an empty server unload", _, true, 0.0, true, 3600.0);
+	RegServerCmd("confogl_match_configured", RM_ProfileExecuted);
 	RegAdminCmd("sm_forcematch", RM_Cmd_ForceMatch, ADMFLAG_CONFIG, "Forces the game to use match mode");
 	RegAdminCmd("sm_fm", RM_Cmd_ForceMatch, ADMFLAG_CONFIG, "Forces the game to use match mode");
-	RegAdminCmd("sm_resetmatch", RM_Cmd_ResetMatch, ADMFLAG_CONFIG, "Forces match mode to turn off REGRADLESS for always on or forced match");
+	RegAdminCmd("sm_resetmatch", RM_Cmd_ResetMatch, ADMFLAG_CONFIG, "Unloads match mode immediately");
 	RegAdminCmd("sm_forcechangematch", RM_CMD_ChangeMatch, ADMFLAG_CONFIG, "Forces the match to be changed");
 	RegAdminCmd("sm_fchmatch", RM_CMD_ChangeMatch, ADMFLAG_CONFIG, "Forces the match to be changed");
 
@@ -80,8 +88,25 @@ void RM_OnModuleStart()
 		RM_hChangeMatch = CreateConVarEx("match_change", "", "DONT TOUCH THIS CVAR! This is to store the config that we'll be changing to", FCVAR_DONTRECORD | FCVAR_UNLOGGED);
 	}
 
+	RM_hFinishing = CreateConVarEx("match_finishing", "0", "Internal handoff for the final plugin refresh.", FCVAR_DONTRECORD | FCVAR_UNLOGGED);
+	if (RM_hFinishing.BoolValue)
+	{
+		// The off CFG replaces Confogl. Wait until the rest of the refresh has run.
+		RM_state = LGO_Match_Unloading;
+		RequestFrame(RM_FinishUnload);
+		return;
+	}
+
 	if (RM_hReloaded.BoolValue)
 	{
+		if (!g_bMapProvider)
+		{
+			RM_hReloaded.SetInt(0);
+			Configs_ClearProfile();
+			RM_hSbAllBotGame.SetInt(0);
+			SetFailState("The match profile must load L4D2Lib before Confogl.");
+			return;
+		}
 		if (RM_bDebugEnabled || IsDebugEnabled())
 		{
 			LogMessage("[%s] Plugin was reloaded from match mode, executing match load", RM_MODULE_NAME);
@@ -104,39 +129,93 @@ void RM_OnModuleStart()
 			LogMessage("[%s] Plugin was reloaded by chmatch, loading %s", RM_MODULE_NAME, sConfig);
 		}
 
-		RM_hChangeMatch.SetString("");
-		SetCustomCfg(sConfig);
-		RM_Match_Load();
+		RM_ResumeChange(sConfig);
 	}
+}
+
+static void RM_ResumeChange(const char[] config)
+{
+	RM_hChangeMatch.SetString("");
+	if (SetCustomCfg(config))
+	{
+		RM_Match_Load();
+		if (RM_state == LGO_Match_Loading) return;
+	}
+
+	// The profile or Plugin Manager disappeared during the refresh.
+	LogError("[%s] Could not resume the change to %s.", RM_MODULE_NAME, config);
+	RM_hChangeMap.SetString("");
+	Configs_ClearProfile();
+	RM_hSbAllBotGame.SetInt(0);
+}
+
+static bool RM_IsLoaded()
+{
+	return RM_state == LGO_Match_Restarting || RM_state == LGO_Match_Configuring || RM_state == LGO_Match_Ready;
+}
+
+void RM_OnMapEnd()
+{
+	// The empty-server timer belongs to the match. Map work does not.
+	delete RM_restartTimer;
+	RM_revision++;
+	RM_configsExecuted = false;
+	RM_profileQueued = false;
+	RM_profileExecuted = false;
+	if (RM_IsLoaded()) RM_state = LGO_Match_Configuring;
 }
 
 void RM_OnMapStart()
 {
-	if (!RM_bIsMatchModeLoaded)
-	{
-		return;
-	}
-
-	if (RM_bDebugEnabled || IsDebugEnabled())
-	{
-		LogMessage("[%s] New map, executing match config...", RM_MODULE_NAME);
-	}
-
-	RM_Match_Load();
+	// Late loading can deliver OnMapStart after we already queued this map's profile.
+	if (RM_IsLoaded() && !RM_profileQueued) RM_Match_Load();
 }
 
 void RM_OnClientPutInServer()
 {
-	if (!RM_hAutoLoad.BoolValue || RM_bIsAMatchActive)
+	if (!RM_hAutoLoad.BoolValue || RM_state != LGO_Match_Unloaded) return;
+	char config[128];
+	RM_hAutoCfg.GetString(config, sizeof(config));
+	if (SetCustomCfg(config)) RM_Match_Load();
+}
+
+// Config execution can precede or follow OnConfigsExecuted on a late load.
+// The marker runs behind exec, including nested execs. Ignore stale callbacks.
+static void RM_ScheduleReady()
+{
+	if (RM_state == LGO_Match_Configuring && RM_configsExecuted && RM_profileExecuted)
+		RequestFrame(RM_NotifyReady, RM_revision);
+}
+
+void RM_OnConfigsExecuted()
+{
+	RM_configsExecuted = true;
+	RM_ScheduleReady();
+}
+
+static Action RM_ProfileExecuted(int args)
+{
+	if (args == 1 && GetCmdArgInt(1) == RM_revision && RM_state == LGO_Match_Configuring)
 	{
-		return;
+		RM_profileExecuted = true;
+		RM_ScheduleReady();
 	}
+	return Plugin_Handled;
+}
 
-	char buffer[128];
-	RM_hAutoCfg.GetString(buffer, sizeof(buffer));
-
-	RM_UpdateCfgOn(buffer);
-	RM_Match_Load();
+static void RM_NotifyReady(int revision)
+{
+	if (revision != RM_revision || RM_state != LGO_Match_Configuring || !RM_profileExecuted || !RM_configsExecuted) return;
+#if MODULE_CVARSETTINGS
+	CVS_Commit();
+	if (revision != RM_revision) return;
+#endif
+	RM_state = LGO_Match_Ready;
+	char config[PLATFORM_MAX_PATH];
+	Configs_GetName(config, sizeof(config));
+	Call_StartForward(RM_ready);
+	Call_PushString(config);
+	Call_Finish();
 }
 
 static void RM_Match_Load()
@@ -151,11 +230,6 @@ static void RM_Match_Load()
 		return;
 	}
 
-	if (!RM_bIsAMatchActive)
-	{
-		RM_bIsAMatchActive = true;
-	}
-
 	RM_hSbAllBotGame.SetInt(1);
 	char sBuffer[128];
 
@@ -166,11 +240,10 @@ static void RM_Match_Load()
 			LogMessage("[%s] Loading plugins and reload self", RM_MODULE_NAME);
 		}
 
+		RM_state = LGO_Match_Loading;
 		RM_hReloaded.SetInt(1);
 		RM_hConfigFile_Plugins.GetString(sBuffer, sizeof(sBuffer));
 
-		// ExecuteCfg(sBuffer); //original
-		// rework
 		char sPieces[32][256];
 		int	 iNumPieces = ExplodeString(sBuffer, ";", sPieces, sizeof(sPieces), sizeof(sPieces[]));
 
@@ -182,61 +255,60 @@ static void RM_Match_Load()
 		{
 			ExecuteCfg(sPieces[i]);
 		}
-		// rework end
 
 		return;
 	}
 
+	bool first = !RM_IsLoaded();
+	RM_revision++;
+	RM_profileExecuted = false;
 	RM_hConfigFile_On.GetString(sBuffer, sizeof(sBuffer));
-	ExecuteCfg(sBuffer);
-
-	if (RM_bDebugEnabled || IsDebugEnabled())
+	if (ExecuteCfg(sBuffer))
 	{
-		LogMessage("[%s] Match config executed", RM_MODULE_NAME);
+		RM_profileQueued = true;
+#if MODULE_CVARSETTINGS
+		if (first) CVS_BeginMatch();
+#endif
+#if MODULE_CLIENTSETTINGS
+		if (first) CLS_BeginMatch();
+#endif
+		ServerCommand("confogl_match_configured %d", RM_revision);
 	}
+	else
+		LogError("[%s] Match configuration %s was not queued.", RM_MODULE_NAME, sBuffer);
 
-	if (RM_bIsMatchModeLoaded)
-	{
-		return;
-	}
+	if (!first) return;
 
-	if (RM_bDebugEnabled || IsDebugEnabled())
-	{
-		LogMessage("[%s] Setting match mode active", RM_MODULE_NAME);
-	}
-
-	RM_bIsMatchModeLoaded = true;
+	RM_state = LGO_Match_Configuring;
 	IsPluginEnabled(true, true);
-
-	// PrintToChatAll("\x01[\x05Confogl\x01] Match mode loaded!");
 	CPrintToChatAll("{blue}[{default}Confogl{blue}]{default} Match mode loaded!");
 
-	if (!RM_bIsMapRestarted && RM_hDoRestart.BoolValue)
+	char map[PLATFORM_MAX_PATH];
+	RM_hChangeMap.GetString(map, sizeof(map));
+	RM_hChangeMap.SetString("");
+	if (RM_hDoRestart.BoolValue)
 	{
-		char sMap[PLATFORM_MAX_PATH];
-		RM_hChangeMap.GetString(sMap, sizeof(sMap));
-
-		if (strlen(sMap) > 0)
+		if (map[0])
+			CPrintToChatAll("{blue}[{default}Confogl{blue}]{default} Changing map to {green}%s{default}!", map);
+		else
 		{
-			CPrintToChatAll("{blue}[{default}Confogl{blue}]{default} Changing map to {green}%s{default}!", sMap);
-		}
-		else {
-			GetCurrentMap(sMap, sizeof(sMap));
-
-			// PrintToChatAll("\x01[\x05Confogl\x01] Restarting map!");
+			GetCurrentMap(map, sizeof(map));
 			CPrintToChatAll("{blue}[{default}Confogl{blue}]{default} Restarting map!");
 		}
-
-		DataPack hDp;
-		CreateDataTimer(MAPRESTARTTIME, RM_Match_MapRestart_Timer, hDp);
-		hDp.WriteString(sMap);
+		RM_state = LGO_Match_Restarting;
+		DataPack data;
+		RM_restartTimer = CreateDataTimer(MAPRESTARTTIME, RM_Match_MapRestart_Timer, data, TIMER_FLAG_NO_MAPCHANGE);
+		data.WriteString(map);
 	}
 
-	if (RM_bDebugEnabled || IsDebugEnabled())
-	{
-		LogMessage("[%s] Match mode loaded!", RM_MODULE_NAME);
-	}
+	// The replacement instance is still in OnPluginStart. Optional consumers
+	// can only call our natives after SourceMod has finished binding them.
+	RequestFrame(RM_NotifyLoaded, RM_revision);
+}
 
+static void RM_NotifyLoaded(int revision)
+{
+	if (revision != RM_revision || !RM_IsLoaded()) return;
 	Call_StartForward(RM_hFwdMatchLoad);
 	Call_Finish();
 }
@@ -265,59 +337,72 @@ static bool RM_HasPluginManager(int client)
 	return false;
 }
 
-static void RM_Match_Unload(bool bForced = false)
+static void RM_Match_Unload(LGO_UnloadReason reason)
 {
-	bool bIsHumansOnServer = IsHumansOnServer();
-
-	if (!bIsHumansOnServer || bForced)
-	{
-		if (RM_bDebugEnabled || IsDebugEnabled())
-		{
-			LogMessage("[%s] Match is no longer active, sb_all_bot_game reset to 0, IsHumansOnServer %b, bForced %b", RM_MODULE_NAME, bIsHumansOnServer, bForced);
-		}
-
-		RM_bIsAMatchActive = false;
-		RM_hSbAllBotGame.SetInt(0);
-	}
-
-	if (bIsHumansOnServer && !bForced)
-	{
-		return;
-	}
-
-	if (RM_bDebugEnabled || IsDebugEnabled())
-	{
-		LogMessage("[%s] Unloading match mode...", RM_MODULE_NAME);
-	}
-
-	// Still unload the match, its plugins just stay loaded.
-	RM_HasPluginManager(0);
-
-	char sBuffer[128];
-	RM_bIsMatchModeLoaded = false;
-	IsPluginEnabled(true, false);
-	RM_bIsMapRestarted	= false;
+	if (!RM_IsLoaded()) return;
+	RM_state = LGO_Match_Unloading;
+	RM_revision++;
+	delete RM_restartTimer;
+	RM_CancelAutoUnload();
 	RM_bIsPluginsLoaded = false;
+	RM_profileQueued = false;
+	Configs_ClearProfile();
+	// Releasing sb_all_bot_game here would reset engine ConVars before the off CFG.
+	if (reason != LGO_Unload_Change) RM_hFinishing.SetInt(1);
+	IsPluginEnabled(true, false);
+#if MODULE_CLIENTSETTINGS
+	CLS_EndMatch();
+#endif
 
 	Call_StartForward(RM_hFwdMatchUnload);
 	Call_Finish();
 
-	// PrintToChatAll("\x01[\x05Confogl\x01] Match mode unloaded!");
+	Call_StartForward(RM_unloadedEx);
+	Call_PushCell(reason);
+	Call_Finish();
 	CPrintToChatAll("{blue}[{default}Confogl{blue}]{default} Match mode unloaded!");
 
-	// Ends with "pm_unload_plugins refresh" exec runs a cfg's lines after everything already queued,
-	// so the unload has to be in the cfg itself to come after the rest of it.
-	RM_hConfigFile_Off.GetString(sBuffer, sizeof(sBuffer));
-	ExecuteCfg(sBuffer);
-
-	if (RM_bDebugEnabled || IsDebugEnabled())
+	// The off config queues pm_unload_plugins refresh, which replaces this instance.
+	char config[128];
+	RM_hConfigFile_Off.GetString(config, sizeof(config));
+	bool manager = RM_HasPluginManager(0);
+	if (!ExecuteCfg(config))
 	{
-		LogMessage("[%s] Match mode unloaded!", RM_MODULE_NAME);
+		LogError("[%s] Off config %s was not queued. Refreshing the plugin set.", RM_MODULE_NAME, config);
+		if (manager) ServerCommand("pm_unload_plugins refresh");
 	}
+	if (!manager)
+	{
+		if (reason == LGO_Unload_Change)
+		{
+			RM_hChangeMatch.SetString("");
+			RM_hChangeMap.SetString("");
+			RM_hFinishing.SetInt(1);
+		}
+		// No replacement instance will arrive. Let the queued off CFG run first.
+		RequestFrame(RM_FinishUnload);
+	}
+}
+
+static void RM_FinishUnload()
+{
+	// A map boundary can advance RM_revision while the server is shutting down.
+	if (RM_state != LGO_Match_Unloading || !RM_hFinishing.BoolValue) return;
+	RM_hFinishing.SetInt(0);
+	RM_state = LGO_Match_Unloaded;
+	RM_hSbAllBotGame.SetInt(0);
+}
+
+// Optional Hibernation Manager forward. Other consumers still control their own veto.
+public Action L4D2_OnHibernationEnter_Pre()
+{
+	return RM_state == LGO_Match_Unloaded ? Plugin_Continue : Plugin_Handled;
 }
 
 static Action RM_Match_MapRestart_Timer(Handle hTimer, DataPack hDp)
 {
+	if (hTimer != RM_restartTimer || RM_state != LGO_Match_Restarting) return Plugin_Stop;
+	RM_restartTimer = null;
 	ServerCommand("sm plugins load_lock");	  // rework
 
 	if (RM_bDebugEnabled || IsDebugEnabled())
@@ -331,282 +416,173 @@ static Action RM_Match_MapRestart_Timer(Handle hTimer, DataPack hDp)
 
 	ForceChangeLevel(sMap, "Match restart");
 
-	RM_bIsMapRestarted = true;
-
 	return Plugin_Stop;
 }
 
-static bool RM_UpdateCfgOn(const char[] cfgfile, bool bIsPrint = true)
+enum MatchRequestResult
 {
-	if (SetCustomCfg(cfgfile))
+	MatchRequest_Accepted,
+	MatchRequest_Busy,
+	MatchRequest_NoManager,
+	MatchRequest_BadMap,
+	MatchRequest_BadProfile
+};
+
+static MatchRequestResult RM_Request(const char[] config, const char[] map, bool change, int client)
+{
+	if (RM_hChangeMap == null) return MatchRequest_Busy;
+	if (change ? !RM_IsLoaded() : RM_state != LGO_Match_Unloaded) return MatchRequest_Busy;
+	if (!RM_HasPluginManager(client)) return MatchRequest_NoManager;
+
+	char target[PLATFORM_MAX_PATH];
+	if (strlen(map) >= sizeof(target) || (map[0] && !GetMapDisplayName(map, target, sizeof(target))))
+		return MatchRequest_BadMap;
+	// A change must execute the current profile's off config, not the next one.
+	if (change)
 	{
-		// PrintToChatAll("\x01[\x05Confogl\x01] Using \"\x04%s\x01\" config.", cfgfile);
-		CPrintToChatAll("{blue}[{default}Confogl{blue}]{default} Loading '{olive}%s{default}'.", cfgfile);
-
-		if (RM_bDebugEnabled || IsDebugEnabled())
-		{
-			LogMessage("[%s] Starting match on config %s", RM_MODULE_NAME, cfgfile);
-		}
-
-		return true;
+		char path[PLATFORM_MAX_PATH];
+		if (!Configs_ProfilePath(config, path, sizeof(path))) return MatchRequest_BadProfile;
+		RM_hChangeMatch.SetString(config);
 	}
+	else if (!config[0] || !SetCustomCfg(config)) return MatchRequest_BadProfile;
 
-	if (bIsPrint)
+	RM_hChangeMap.SetString(target);
+	if (change) RM_Match_Unload(LGO_Unload_Change);
+	else
 	{
-		// PrintToChatAll("\x01[\x05Confogl\x01] Config \"\x04%s\x01\" not found, using default config!", cfgfile);
-		CPrintToChatAll("{blue}[{default}Confogl{blue}]{default} Config '{olive}%s{default}' not found, using default config!", cfgfile);
+		CPrintToChatAll("{blue}[{default}Confogl{blue}]{default} Loading '{olive}%s{default}'.", config);
+		RM_Match_Load();
 	}
+	return MatchRequest_Accepted;
+}
 
-	return false;
+static Action RM_Cmd_Request(int client, int args, bool change)
+{
+	if (args < 1 || args > 2)
+	{
+		ReplyToCommand(client, "[Confogl] Specify a config and an optional map.");
+		return Plugin_Handled;
+	}
+	char config[129], map[PLATFORM_MAX_PATH + 1];
+	GetCmdArg(1, config, sizeof(config));
+	if (args == 2) GetCmdArg(2, map, sizeof(map));
+	switch (RM_Request(config, map, change, client))
+	{
+		case MatchRequest_BadProfile: ReplyToCommand(client, "[Confogl] Config %s not found!", config);
+		case MatchRequest_BadMap: ReplyToCommand(client, "[Confogl] Map %s not found!", map);
+	}
+	return Plugin_Handled;
 }
 
 static Action RM_Cmd_ForceMatch(int client, int args)
 {
-	if (RM_bIsMatchModeLoaded)
-	{
-		return Plugin_Handled;
-	}
-
-	if (RM_bDebugEnabled || IsDebugEnabled())
-	{
-		LogMessage("[%s] Match mode forced to load!", RM_MODULE_NAME);
-	}
-
-	if (args < 1)
-	{
-		// SetCustomCfg(""); //old code
-		// RM_Match_Load(); //old code
-
-		if (client == 0)
-		{
-			PrintToServer("[Confogl] Please specify a config to load.");
-		}
-		else {
-			// PrintToChat(client, "\x01[\x05Confogl\x01] Please specify a \x04config\x01 to load.");
-			CPrintToChat(client, "{blue}[{default}Confogl{blue}]{default} Please specify a {olive}config{default} to load.");
-		}
-		return Plugin_Handled;
-	}
-
-	if (!RM_HasPluginManager(client))
-	{
-		return Plugin_Handled;
-	}
-
-	char sBuffer[128];
-	GetCmdArg(1, sBuffer, sizeof(sBuffer));
-
-	// RM_UpdateCfgOn(sBuffer); //old code
-
-	if (!RM_UpdateCfgOn(sBuffer, false))
-	{
-		if (client == 0)
-		{
-			PrintToServer("[Confogl] Config %s not found!", sBuffer);
-		}
-		else {
-			// PrintToChat(client, "\x01[\x05Confogl\x01] Please specify a \"\x04%s\x01\" to load.", sBuffer);
-			CPrintToChat(client, "{blue}[{default}Confogl{blue}]{default} Config '{olive}%s{default}' not found!", sBuffer);
-		}
-
-		return Plugin_Handled;
-	}
-
-	char sMap[PLATFORM_MAX_PATH], sDisplayName[PLATFORM_MAX_PATH];
-
-	if (args == 2)
-	{
-		GetCmdArg(2, sMap, sizeof(sMap));
-
-		if (FindMap(sMap, sDisplayName, sizeof(sDisplayName)) == FindMap_NotFound)
-		{
-			if (client == 0)
-			{
-				PrintToServer("[Confogl] Map %s not found!", sMap);
-			}
-			else {
-				CPrintToChat(client, "{blue}[{default}Confogl{blue}]{default} Map '{olive}%s{default}' not found!", sMap);
-			}
-			return Plugin_Handled;
-		}
-
-		GetMapDisplayName(sDisplayName, sDisplayName, sizeof(sDisplayName));
-		RM_hChangeMap.SetString(sDisplayName);
-	}
-
-	RM_Match_Load();
-
-	return Plugin_Handled;
-}
-
-static Action RM_Cmd_ResetMatch(int client, int args)
-{
-	if (!RM_bIsMatchModeLoaded)
-	{
-		return Plugin_Handled;
-	}
-
-	if (RM_bDebugEnabled || IsDebugEnabled())
-	{
-		LogMessage("[%s] Match mode forced to unload!", RM_MODULE_NAME);
-	}
-
-	RM_Match_Unload(true);
-
-	return Plugin_Handled;
+	return RM_Cmd_Request(client, args, false);
 }
 
 static Action RM_CMD_ChangeMatch(int client, int args)
 {
-	if (args < 1)
-	{
-		if (client == 0)
-		{
-			PrintToServer("[Confogl] Please specify a config to load.");
-		}
-		else {
-			CPrintToChat(client, "{blue}[{default}Confogl{blue}]{default} Please specify a {olive}config{default} to load.");
-		}
-		return Plugin_Handled;
-	}
+	return RM_Cmd_Request(client, args, true);
+}
 
-	if (!RM_HasPluginManager(client))
-	{
-		return Plugin_Handled;
-	}
-
-	char sBuffer[128];
-	GetCmdArg(1, sBuffer, sizeof(sBuffer));
-
-	if (!RM_UpdateCfgOn(sBuffer, false))
-	{
-		if (client == 0)
-		{
-			PrintToServer("[Confogl] Config %s not found!", sBuffer);
-		}
-		else {
-			CPrintToChat(client, "{blue}[{default}Confogl{blue}]{default} Config '{olive}%s{default}' not found!", sBuffer);
-		}
-
-		return Plugin_Handled;
-	}
-
-	char sMap[PLATFORM_MAX_PATH], sDisplayName[PLATFORM_MAX_PATH];
-
-	if (args == 2)
-	{
-		GetCmdArg(2, sMap, sizeof(sMap));
-
-		if (FindMap(sMap, sDisplayName, sizeof(sDisplayName)) == FindMap_NotFound)
-		{
-			if (client == 0)
-			{
-				PrintToServer("[Confogl] Map %s not found!", sMap);
-			}
-			else {
-				CPrintToChat(client, "{blue}[{default}Confogl{blue}]{default} Map '{olive}%s{default}' not found!", sMap);
-			}
-			return Plugin_Handled;
-		}
-
-		GetMapDisplayName(sDisplayName, sDisplayName, sizeof(sDisplayName));
-		RM_hChangeMap.SetString(sDisplayName);
-	}
-
-	// Unload
-	if (!RM_bIsMatchModeLoaded)
-	{
-		return Plugin_Handled;
-	}
-
-	if (RM_bDebugEnabled || IsDebugEnabled())
-	{
-		LogMessage("[%s] Match mode forced to unload! [Change in this case!]", RM_MODULE_NAME);
-	}
-
-	// The unload reloads every plugin, us included. RM_OnModuleStart then loads the new config.
-	RM_hChangeMatch.SetString(sBuffer);
-	RM_Match_Unload(true);
-
+static Action RM_Cmd_ResetMatch(int client, int args)
+{
+	RM_Match_Unload(LGO_Unload_Reset);
 	return Plugin_Handled;
 }
 
-/*static Action RM_Cmd_Match(int client, int args)
+void RM_CancelAutoUnload()
 {
-	if (RM_bIsMatchModeLoaded || (!IsVersus() && !IsScavenge()) || !RM_hAllowVoting.BoolValue) {
-		return Plugin_Handled;
-	}
-
-	int iTeam = GetClientTeam(client);
-	if ((iTeam == L4D2Team_Survivor || iTeam == L4D2Team_Infected) && !RM_bMatchRequest[iTeam - 2]) {
-		RM_bMatchRequest[iTeam - 2] = true;
-	} else {
-		return Plugin_Handled;
-	}
-
-	if (RM_bMatchRequest[0] && RM_bMatchRequest[1]) {
-		//PrintToChatAll("\x01[\x05Confogl\x01] Both teams have agreed to start a competitive match!");
-		CPrintToChatAll("{blue}[{default}Confogl{blue}]{default} Both teams have agreed to start a competitive match!");
-
-		RM_Match_Load();
-	} else if (RM_bMatchRequest[0] || RM_bMatchRequest[1]) {
-		//PrintToChatAll("\x01[\x05Confogl\x01] The \x04%s\x01 have requested to start a competitive match. The \x04%s\x01 must accept with match command!",
-								//g_sTeamName[iTeam + 4], g_sTeamName[iTeam + 3]);
-		CPrintToChatAll("{blue}[{default}Confogl{blue}]{default} The {olive}%s{default} have requested to start a competitive match. The {olive}%s{default} must accept with match command!", \
-								g_sTeamName[iTeam + 4], g_sTeamName[iTeam + 3]);
-
-		if (args > 0) { // cfgfile specified
-			char sBuffer[128];
-			GetCmdArg(1, sBuffer, sizeof(sBuffer));
-			RM_UpdateCfgOn(sBuffer);
-		} else {
-			SetCustomCfg("");
-		}
-
-		CreateTimer(30.0, RM_MatchRequestTimeout);
-	}
-
-	return Plugin_Handled;
+	delete RM_emptyTimer;
+	RM_nextCheck = 0.0;
+	RM_deferUntil = 0.0;
 }
 
-static Action RM_MatchRequestTimeout(Handle hTimer)
+static void RM_ScheduleEmptyCheck(float delay)
 {
-	RM_ResetMatchRequest();
-
-	return Plugin_Stop;
-}*/
+	RM_nextCheck = GetTickedTime() + delay;
+	RM_emptyTimer = CreateTimer(delay, RM_MatchResetTimer);
+}
 
 void RM_OnClientDisconnect(int client)
 {
-	if (!RM_bIsMatchModeLoaded || IsFakeClient(client))
+	if (!RM_IsLoaded() || RM_emptyTimer != null || IsFakeClient(client)) return;
+	// The disconnecting client still counts as connected in this callback.
+	for (int i = 1; i <= MaxClients; i++)
+		if (i != client && IsClientConnected(i) && !IsFakeClient(i)) return;
+
+	RM_ScheduleEmptyCheck(RESETMINTIME);
+	RM_deferUntil = RM_nextCheck + RM_maxDefer.FloatValue;
+}
+
+static Action RM_MatchResetTimer(Handle timer)
+{
+	if (timer != RM_emptyTimer) return Plugin_Stop;
+	RM_emptyTimer = null;
+	if (!RM_IsLoaded() || IsHumansOnServer()) return Plugin_Stop;
+
+	Action decision = Plugin_Continue;
+	if (GetTickedTime() < RM_deferUntil)
 	{
-		return;
+		Call_StartForward(RM_beforeAutoUnload);
+		Call_Finish(decision);
+		// A consumer can explicitly unload the match inside its callback.
+		if (!RM_IsLoaded() || IsHumansOnServer()) return Plugin_Stop;
+		if (decision >= Plugin_Handled)
+		{
+			float left = RM_deferUntil - GetTickedTime();
+			if (left > 0.0)
+			{
+				RM_ScheduleEmptyCheck(left < RM_RECHECK_SECONDS ? left : RM_RECHECK_SECONDS);
+				return Plugin_Stop;
+			}
+		}
 	}
 
-	CreateTimer(RESETMINTIME, RM_MatchResetTimer);
-}
-
-static Action RM_MatchResetTimer(Handle hTimer)
-{
-	RM_Match_Unload();
-
+	RM_Match_Unload(LGO_Unload_Empty);
 	return Plugin_Stop;
-}
-
-/*static void RM_ResetMatchRequest()
-{
-	RM_hConfigFile_On.RestoreDefault();
-
-	RM_bMatchRequest[0] = false;
-	RM_bMatchRequest[1] = false;
-}*/
-
-stock bool IsAMatchActive()
-{
-	return RM_bIsAMatchActive;
 }
 
 static int native_IsMatchModeLoaded(Handle plugin, int numParams)
 {
-	return RM_bIsMatchModeLoaded;
+	return RM_IsLoaded();
+}
+
+static int RM_NativeState(Handle plugin, int numParams)
+{
+	return view_as<int>(RM_state);
+}
+
+static int RM_NativeIsReady(Handle plugin, int numParams)
+{
+	return RM_state == LGO_Match_Ready;
+}
+
+static int RM_NativeRemaining(Handle plugin, int numParams)
+{
+	if (RM_emptyTimer == null) return -1;
+	float left = RM_nextCheck - GetTickedTime();
+	return left > 0.0 ? RoundToCeil(left) : 0;
+}
+
+static int RM_NativeLoad(Handle plugin, int numParams)
+{
+	char config[128], map[PLATFORM_MAX_PATH];
+	int length;
+	GetNativeStringLength(1, length);
+	if (length < 1 || length >= sizeof(config)) return false;
+	GetNativeString(1, config, sizeof(config));
+	if (numParams > 1)
+	{
+		GetNativeStringLength(2, length);
+		if (length >= sizeof(map)) return false;
+		GetNativeString(2, map, sizeof(map));
+	}
+	return RM_Request(config, map, false, 0) == MatchRequest_Accepted;
+}
+
+static int RM_NativeUnload(Handle plugin, int numParams)
+{
+	if (!RM_IsLoaded() || !RM_HasPluginManager(0)) return false;
+	RM_Match_Unload(LGO_Unload_Native);
+	return true;
 }

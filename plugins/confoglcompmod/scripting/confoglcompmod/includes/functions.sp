@@ -8,8 +8,7 @@
 #define CVAR_PRIVATE		(FCVAR_DONTRECORD|FCVAR_PROTECTED)
 
 static ConVar
-	g_hCvarMpGameMode = null,
-	g_hCvarPainPillsDecayRate = null;
+	g_hCvarMpGameMode = null;
 
 static bool
 	bIsPluginEnabled = false;
@@ -17,7 +16,6 @@ static bool
 void Fns_OnModuleStart()
 {
 	g_hCvarMpGameMode = FindConVar("mp_gamemode");
-	g_hCvarPainPillsDecayRate = FindConVar("pain_pills_decay_rate");
 }
 
 stock ConVar CreateConVarEx(const char[] name, const char[] defaultValue, const char[] description = "", int flags = FCVAR_NONE, \
@@ -73,48 +71,6 @@ stock bool IsPluginEnabled(bool bSetStatus = false, bool bStatus = false)
 	}
 
 	return bIsPluginEnabled;
-}
-
-stock int GetSurvivorPermanentHealth(int client)
-{
-	return GetEntProp(client, Prop_Send, "m_iHealth");
-}
-
-stock int GetSurvivorTempHealth(int client)
-{
-	float fHealthBuffer = GetEntPropFloat(client, Prop_Send, "m_healthBuffer");
-	float fHealthBufferDuration = GetGameTime() - GetEntPropFloat(client, Prop_Send, "m_healthBufferTime");
-
-	int iTempHp = RoundToCeil(fHealthBuffer - (fHealthBufferDuration * g_hCvarPainPillsDecayRate.FloatValue)) - 1;
-
-	return (iTempHp > 0) ? iTempHp : 0;
-}
-
-stock int GetSurvivorIncapCount(int client)
-{
-	return GetEntProp(client, Prop_Send, "m_currentReviveCount");
-}
-
-stock bool IsSurvivor(int client)
-{
-	return (IsClientInGame(client) && GetClientTeam(client) == L4D2Team_Survivor);
-}
-
-stock void ZeroVector(float vector[3])
-{
-	vector = NULL_VECTOR;
-}
-
-stock void AddToVector(float to[3], float from[3])
-{
-	to[0] += from[0];
-	to[1] += from[1];
-	to[2] += from[2];
-}
-
-stock void CopyVector(float to[3], float from[3])
-{
-	to = from;
 }
 
 stock int GetURandomIntRange(int min, int max)

@@ -7,9 +7,6 @@
 
 #define NUM_OF_SURVIVORS			4
 
-#define START_SAFEROOM				(1 << 0)
-#define END_SAFEROOM				(1 << 1)
-
 #define SPAWNFLAG_READY				0
 #define SPAWNFLAG_CANSPAWN			(0 << 0)
 #define SPAWNFLAG_DISABLED			(1 << 0)

@@ -33,6 +33,7 @@ class Packaging(unittest.TestCase):
             prefix + "extensions/l4d2_hibernation.autoload": None,
             prefix + "gamedata/l4d2_hibernation.games.txt": ROOT / "gamedata/l4d2_hibernation.games.txt",
         })
+        self.assertIn(NAME, components()["confoglcompmod"].meta["optional_dependencies"])
         self.assertIn(item.meta["version"], (ROOT / "src/smsdk_config.h").read_text())
 
 

@@ -1,13 +1,15 @@
 {
   "name": "Confogl's Competitive Mod",
-  "version": "2.6.1",
+  "version": "3.0.0",
   "tags": [
     "competitive",
     "match"
   ],
+  "optional_dependencies": ["l4d2_hibernation"],
   "dependencies": [
     "plugin_manager",
     "left4dhooks",
-    "colors"
+    "colors",
+    "l4d2lib"
   ]
 }

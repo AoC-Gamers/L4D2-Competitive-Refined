@@ -33,7 +33,6 @@
     "licenses": ["LICENSE"]
   },
   "plugins/confoglcompmod": {
-    "configs": ["confogl/mapinfo.txt", "confogl/entityremove.txt"],
     "licenses": ["LICENSE"]
   },
   "libraries/steamidtools": {
@@ -579,6 +578,9 @@
   },
   "plugins/l4d2_vomit_collision_fix": {
     "gamedata": ["l4d2_vomit_collision_fix.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d2_water_slowdown": {
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_weapon_attributes": {

@@ -1190,15 +1190,11 @@ static void WI_GetMapInfo()
 		return;
 	}
 
-	Weapon_fMapOrigin_Start[0] = GetMapStartOriginX();
-	Weapon_fMapOrigin_Start[1] = GetMapStartOriginY();
-	Weapon_fMapOrigin_Start[2] = GetMapStartOriginZ();
-	Weapon_fMapOrigin_End[0] = GetMapEndOriginX();
-	Weapon_fMapOrigin_End[1] = GetMapEndOriginY();
-	Weapon_fMapOrigin_End[2] = GetMapEndOriginZ();
-	Weapon_fMapDist_Start = GetMapStartDist();
-	Weapon_fMapDist_StartExtra = GetMapStartExtraDist();
-	Weapon_fMapDist_End = GetMapEndDist();
+	L4D2_GetMapStartOrigin(Weapon_fMapOrigin_Start);
+	L4D2_GetMapEndOrigin(Weapon_fMapOrigin_End);
+	Weapon_fMapDist_Start = L4D2_GetMapStartDistance();
+	Weapon_fMapDist_StartExtra = L4D2_GetMapStartExtraDistance();
+	Weapon_fMapDist_End = L4D2_GetMapEndDistance();
 
 	Weapon_bUpdateMapInfo = false;
 }
@@ -1215,7 +1211,7 @@ static void WI_RoundEnd_Event(Event hEvent, const char[] sEventName, bool bDontB
 
 static Action WI_RoundStartLoop(Handle hTimer)
 {
-	if (!IsPluginEnabled()) {
+	if (!g_bMapProvider || !IsPluginEnabled()) {
 		return Plugin_Stop;
 	}
 

@@ -34,132 +34,191 @@
 #endif
 #define _confogl_included
 
-/* Forwards */
+/**
+ * States reported by LGO_GetMatchState() during a match mode transition.
+ */
+enum LGO_MatchState
+{
+	LGO_Match_Unloaded = 0, /**< No match mode is active. */
+	LGO_Match_Loading,      /**< Plugin Manager is replacing the plugin set. */
+	LGO_Match_Restarting,   /**< The initial map change is pending. */
+	LGO_Match_Configuring,  /**< Confogl is waiting for the map and profile configurations. */
+	LGO_Match_Ready,        /**< The current map is configured for the match. */
+	LGO_Match_Unloading     /**< Confogl is leaving the current match mode. */
+};
 
 /**
- * @brief Called when matchmode is fully loaded, before map restart.
- * @remarks Called just before confogl_plugins.cfg executes
+ * Reasons passed to LGO_OnMatchModeUnloadedEx().
+ */
+enum LGO_UnloadReason
+{
+	LGO_Unload_Empty = 0,   /**< The server remained empty until the automatic unload. */
+	LGO_Unload_Reset,       /**< An explicit match reset was requested. */
+	LGO_Unload_Change,      /**< A different match mode was requested. */
+	LGO_Unload_Native       /**< A plugin called LGO_UnloadMatchMode(). */
+};
+
+#if defined CONFOGL_PROVIDER
+	#endinput
+#endif
+
+/**
+ * Called before an empty server automatically unloads its match mode.
  *
- * @noreturn
+ * Confogl skips this forward for explicit unloads and when the deferral
+ * period set by confogl_match_max_deferral has expired.
+ *
+ * @return              Plugin_Continue to allow the unload, or Plugin_Handled
+ *                      or Plugin_Stop to request another check within five
+ *                      seconds, subject to the remaining deferral time.
+ */
+forward Action LGO_OnMatchModeAutoUnload_Pre();
+
+/**
+ * Called after LGO_OnMatchModeUnloaded() and before Confogl queues the
+ * profile's shutdown configuration.
+ *
+ * @param reason        Reason for unloading the match mode.
+ */
+forward void LGO_OnMatchModeUnloadedEx(LGO_UnloadReason reason);
+
+/**
+ * Called once per map after the profile configuration and OnConfigsExecuted()
+ * have completed, including any initial map change.
+ *
+ * Use this forward for map-specific initialization. Plugins loaded after
+ * this forward can check LGO_IsMatchReady() in OnConfigsExecuted().
+ *
+ * @param config        Profile directory name relative to cfg/cfgogl/.
+ */
+forward void LGO_OnMatchModeReady(const char[] config);
+
+/**
+ * Retrieves the current state of the match mode.
+ *
+ * @return              Current LGO_MatchState value.
+ */
+native LGO_MatchState LGO_GetMatchState();
+
+/**
+ * Checks whether Confogl has finished configuring the current map.
+ *
+ * This check is independent of player readiness and server process restarts.
+ *
+ * @return              True if the state is LGO_Match_Ready, false otherwise.
+ */
+native bool LGO_IsMatchReady();
+
+/**
+ * Checks whether a plugin that also runs without Confogl can initialize
+ * the current map from OnConfigsExecuted().
+ *
+ * During plugin replacement, the confogl library may temporarily disappear.
+ * The confogl_match_reloaded flag distinguishes this transition from a
+ * standalone map. If initialization is deferred, wait for LGO_OnMatchModeReady().
+ *
+ * @param hasConfogl    True if the confogl library is currently available.
+ * @return              True for a standalone map, an unloaded match mode or
+ *                      a configured map, false during a pending transition.
+ */
+stock bool LGO_CanInitializeMap(bool hasConfogl)
+{
+	if (hasConfogl)
+		return LGO_IsMatchReady() || LGO_GetMatchState() == LGO_Match_Unloaded;
+
+	ConVar loading = FindConVar("confogl_match_reloaded");
+	return loading == null || !loading.BoolValue;
+}
+
+/**
+ * Requests an installed profile while the match mode is unloaded.
+ *
+ * Loading is asynchronous. Wait for LGO_OnMatchModeReady() before using
+ * resources specific to the destination map.
+ *
+ * @param config        Profile directory name under cfg/cfgogl/ (up to 127 bytes).
+ * @param map           Initial map when confogl_match_restart is enabled.
+ *                      An empty string selects the current map.
+ * @return              True if the request was accepted, false otherwise.
+ */
+native bool LGO_LoadMatchMode(const char[] config, const char[] map = "");
+
+/**
+ * Requests an immediate unload, even when players are connected.
+ *
+ * This bypasses LGO_OnMatchModeAutoUnload_Pre().
+ *
+ * @return              True if unloading started, false if the mode is not
+ *                      loaded or Plugin Manager is unavailable.
+ */
+native bool LGO_UnloadMatchMode();
+
+/**
+ * Retrieves the time until the next empty-server check.
+ *
+ * The timer uses game time and may stop during server hibernation.
+ *
+ * @return              Seconds remaining, rounded up, or -1 if no check
+ *                      is scheduled.
+ */
+native int LGO_GetAutoUnloadRemaining();
+
+/**
+ * Called on the next frame after match mode activation, once SourceMod
+ * has bound the natives. An initial map change may still be pending.
+ *
+ * Use LGO_OnMatchModeReady() to initialize the destination map.
  */
 forward void LGO_OnMatchModeLoaded();
 
 /**
- * @brief Called when matchmode is un-loaded, before map restart.
- * @remarks Plugins are unloaded immediately after this call finishes
+ * Called when Confogl begins unloading the active match mode.
  *
- * @noreturn
+ * LGO_OnMatchModeUnloadedEx() follows with the reason for the unload.
  */
 forward void LGO_OnMatchModeUnloaded();
 
-/* NATIVES */
-
 /**
- * @brief Tells if a confogl match is currently running
- * @remarks Formerly IsPluginEnabled() internally
+ * Checks whether a match mode is active.
  *
- * @return 	True if matchmode is loaded, false otherwise
+ * @return              True while restarting, configuring or ready,
+ *                      false otherwise.
  */
 native bool LGO_IsMatchModeLoaded();
 
 /**
- * @brief Get current match name
- * @remarks Same name as the folder name in cfgogl/
+ * Retrieves the selected profile's directory name.
+ *
+ * @param sConfigName   Buffer to store the name relative to cfg/cfgogl/,
+ *                      or an empty string if no profile is selected.
+ * @param iSize         Maximum length of the buffer.
  */
 native void LGO_GetConfigName(char[] sConfigName, iSize);
 
 /**
- * @brief Build a filepath relative to the current running config.
- * @remarks Should produce a path in cfg/cfgogl/CONFIG/ or addons/sourcemod/configs/confogl
+ * Builds a path to a configuration file in the selected profile.
  *
- * @param buffer	Buffer to write the path to
- * @param maxlength	Buffer size
- * @param sFileName	Name of the file to look for in the config
- * @noreturn
+ * If the file is absent from cfg/cfgogl/<profile>/, the path falls back
+ * to configs/confogl/ under the SourceMod directory. The fallback file
+ * may not exist.
+ *
+ * @param buffer        Buffer to store the resulting path.
+ * @param maxlength     Maximum length of the buffer.
+ * @param sFileName     File name relative to the configuration directory.
  */
 native void LGO_BuildConfigPath(char[] buffer, int maxlength, const char[] sFileName);
 
 /**
- * @brief Execute a cfg file for the current config
- * @remarks Should execute the named .cfg in cfg/ or cfg/cfgogl/CURRENT_CONFIG/
+ * Queues a server configuration file for execution.
  *
- * @param sFileName	Name of the cfg file to execute
- * @noreturn
+ * Confogl checks cfg/cfgogl/<profile>/ first, then cfg/. If neither
+ * directory contains the file, no command is queued.
+ *
+ * @param sFileName     Relative file name, including the .cfg extension.
  */
 native void LGO_ExecuteConfigCfg(const char[] sFileName);
 
-/**
- * @brief Tells if map data is available
- * @remarks Map data should be available when any map is loaded, after OnMapStart()
- *
- * @return 	True if map data is available, false if it is not.
- */
-native bool LGO_IsMapDataAvailable();
-
-/**
- * @brief Get an Int value from the MapInfo keyvalues for the current map with a specific key
- * @remarks Mapinfo keyvalues is used to store static data about maps
- *
- * @param key		Key to read the value from
- * @param defvalue	Default value to return if key is not found (default 0)
- * @return			Integer value for given key, or defvalue if key is not found
- */
-native int LGO_GetMapValueInt(const char[] key, const int defvalue = 0);
-
-/**
- * @brief Get a Float value from the MapInfo keyvalues for the current map with a specific key
- * @remarks Mapinfo keyvalues is used to store static data about maps
- *
- * @param key		Key to read the value from
- * @param defvalue	Default value to return if key is not found (default 0.0)
- * @return			Float value for given key, or defvalue if key is not found
- */
-native float LGO_GetMapValueFloat(const char[] key, const float defvalue = 0.0);
-
-/**
- * @brief Get a Vector from the MapInfo keyvalues for the current map with a specific key
- * @remarks Mapinfo keyvalues is used to store static data about maps
- *
- * @param key		Key to read the value from
- * @param vector	Vector to store the result in
- * @param defvalue	Default value to use if key is not found (default NULL_VECTOR)
- * @noreturn
- */
-native void LGO_GetMapValueVector(const char[] key, float vector[3], const float defvalue[3] = NULL_VECTOR);
-
-/**
- * @brief Get a String from the MapInfo keyvalues for the current map with a specific key
- * @remarks Mapinfo keyvalues is used to store static data about maps
- *
- * @param key		Key to read the value from
- * @param value		String to store the result in
- * @param maxlength Maximum length to write to the value String buffer
- * @param defvalue	Default value to use if key is not found (default "")
- * @noreturn
- */
-native void LGO_GetMapValueString(const char[] key, char[] value, int maxlength, const char[] defvalue = "");
-
-/**
- * @brief Copy a Subsection from the MapInfo keyvalues for the current map
- * @remarks Mapinfo keyvalues is used to store static data about maps
- *
- * @param kv		KeyValues Handle to copy to
- * @param section	Name of the section to copy
- * @noreturn
- */
-native void LGO_CopyMapSubsection(KeyValues kv, const char[] section);
-
-/**
- * @brief Informs if the module 'ScoreMod' is activated now (confogl activated and scoremod activated)
- * @return (bool) returns true if activated, false otherwise
- */
-native bool LGO_IsScoremodEnabled();
-
-/**
- * @brief Returns the amount of bonus if the module 'Scoremod' is activated
- * @return (int) bonus amount, or return -1 if confogl disable or scoremod disable
- */
-native int LGO_GetHealthScore();
+/* DO NOT EDIT BELOW THIS LINE */
 
 public SharedPlugin __pl_confogl =
 {
@@ -175,17 +234,14 @@ public SharedPlugin __pl_confogl =
 #if !defined REQUIRE_PLUGIN
 public void __pl_confogl_SetNTVOptional()
 {
+	MarkNativeAsOptional("LGO_GetMatchState");
+	MarkNativeAsOptional("LGO_IsMatchReady");
+	MarkNativeAsOptional("LGO_LoadMatchMode");
+	MarkNativeAsOptional("LGO_UnloadMatchMode");
+	MarkNativeAsOptional("LGO_GetAutoUnloadRemaining");
 	MarkNativeAsOptional("LGO_BuildConfigPath");
 	MarkNativeAsOptional("LGO_ExecuteConfigCfg");
-	MarkNativeAsOptional("LGO_IsMapDataAvailable");
-	MarkNativeAsOptional("LGO_GetMapValueInt");
-	MarkNativeAsOptional("LGO_GetMapValueFloat");
-	MarkNativeAsOptional("LGO_GetMapValueVector");
-	MarkNativeAsOptional("LGO_GetMapValueString");
-	MarkNativeAsOptional("LGO_CopyMapSubsection");
 	MarkNativeAsOptional("LGO_IsMatchModeLoaded");
 	MarkNativeAsOptional("LGO_GetConfigName");
-	MarkNativeAsOptional("LGO_IsScoremodEnabled");
-	MarkNativeAsOptional("LGO_GetHealthScore");
 }
 #endif

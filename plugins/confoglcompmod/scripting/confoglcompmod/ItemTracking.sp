@@ -187,10 +187,10 @@ void IT_OnMapStart()
     }
 
     int iCvarValue = g_hCvarMapSpecificSpawns.IntValue;
-    if (iCvarValue) {
+    if (iCvarValue && g_bMapProvider) {
         int itemlimit = 0, temp = 0;
         KeyValues kOverrideLimits = new KeyValues("ItemLimits");
-        CopyMapSubsection(kOverrideLimits, "ItemLimits");
+        L4D2_CopyMapSubsection(kOverrideLimits, "ItemLimits");
 
         for (int i = 0; i < ItemList_Size; i++) {
             itemlimit = g_hCvarLimits[i].IntValue;
@@ -217,8 +217,8 @@ static void _IT_RoundEndEvent(Event hEvent, const char[] sEventName, bool bDontB
 
 static void _IT_RoundStartEvent(Event hEvent, const char[] sEventName, bool bDontBroadcast)
 {
-    g_iSaferoomCount[START_SAFEROOM - 1] = 0;
-    g_iSaferoomCount[END_SAFEROOM - 1] = 0;
+    g_iSaferoomCount[eSaferoom_Start - 1] = 0;
+    g_iSaferoomCount[eSaferoom_End - 1] = 0;
 
     // Since OnMapStart only happens once on scavenge mode, g_bIsRound1Over can only be once false because 
     // evey round_end event will turn it to true. This casues items spawning at the same position during the whole scavenge match.
@@ -322,11 +322,12 @@ static void KillRegisteredItems()
         }
 
         itemindex = GetItemIndexFromEntity(i);
-        if (itemindex >= 0/* && !IsEntityInSaferoom(i)*/) {
-            if (IsEntityInSaferoom(i, START_SAFEROOM) && g_iSaferoomCount[START_SAFEROOM - 1] < iSurvivorLimit) {
-                g_iSaferoomCount[START_SAFEROOM - 1]++;
-            } else if (IsEntityInSaferoom(i, END_SAFEROOM) && g_iSaferoomCount[END_SAFEROOM - 1] < iSurvivorLimit) {
-                g_iSaferoomCount[END_SAFEROOM - 1]++;
+        if (itemindex >= 0) {
+            int rooms = L4D2_IsEntityInSaferoom(i);
+            if ((rooms & eSaferoom_Start) && g_iSaferoomCount[eSaferoom_Start - 1] < iSurvivorLimit) {
+                g_iSaferoomCount[eSaferoom_Start - 1]++;
+            } else if ((rooms & eSaferoom_End) && g_iSaferoomCount[eSaferoom_End - 1] < iSurvivorLimit) {
+                g_iSaferoomCount[eSaferoom_End - 1]++;
             } else {
                 // Kill items we're tracking;
                 // Exception for if the item is in a player's inventory.
@@ -413,19 +414,20 @@ static void EnumerateSpawns()
         }
 
         itemindex = GetItemIndexFromEntity(i);
-        if (itemindex >= 0/* && !IsEntityInSaferoom(i)*/) {
-            if (IsEntityInSaferoom(i, START_SAFEROOM)) {
-                if (g_iSaferoomCount[START_SAFEROOM - 1] < iSurvivorLimit) {
-                    g_iSaferoomCount[START_SAFEROOM - 1]++;
+        if (itemindex >= 0) {
+            int rooms = L4D2_IsEntityInSaferoom(i);
+            if (rooms & eSaferoom_Start) {
+                if (g_iSaferoomCount[eSaferoom_Start - 1] < iSurvivorLimit) {
+                    g_iSaferoomCount[eSaferoom_Start - 1]++;
                 } else {
                     KillEntity(i);
                     /*if (!AcceptEntityInput(i, "kill")) {
                         Debug_LogError(IT_MODULE_NAME, "Error killing instance of item %s", g_sItemNames[itemindex][IN_longname]);
                     }*/
                 }
-            } else if (IsEntityInSaferoom(i, END_SAFEROOM)) {
-                if (g_iSaferoomCount[END_SAFEROOM - 1] < iSurvivorLimit) {
-                    g_iSaferoomCount[END_SAFEROOM - 1]++;
+            } else if (rooms & eSaferoom_End) {
+                if (g_iSaferoomCount[eSaferoom_End - 1] < iSurvivorLimit) {
+                    g_iSaferoomCount[eSaferoom_End - 1]++;
                 } else {
                     KillEntity(i);
                     /*if (!AcceptEntityInput(i, "kill")) {
@@ -513,8 +515,8 @@ static void RemoveToLimits()
 
 static float PF_GetSetting(const char[] sKey, ConVar hCvar)
 {
-    if (IsMapDataAvailable()) {
-        return GetMapValueFloat(sKey, hCvar.FloatValue);
+    if (g_bMapProvider && L4D2_IsMapDataAvailable()) {
+        return L4D2_GetMapValueFloat(sKey, hCvar.FloatValue);
     }
 
     return hCvar.FloatValue;
@@ -819,7 +821,7 @@ static int GetItemIndexFromEntity(int entity)
 
 static bool IsModuleEnabled()
 {
-    return (IsPluginEnabled() && g_hCvarEnabled.BoolValue);
+    return (g_bMapProvider && IsPluginEnabled() && g_hCvarEnabled.BoolValue);
 }
 
 stock bool IsScavengeMode()

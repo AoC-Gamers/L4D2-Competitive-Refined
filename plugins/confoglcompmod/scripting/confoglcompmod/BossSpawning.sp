@@ -114,7 +114,7 @@ void BS_OnTankSpawnPost_Forward(int iTankClient)
 		return;
 	}
 
-	if (GetMapValueInt("tank_z_fix")) {
+	if (g_bMapProvider && L4D2_GetMapValueInt("tank_z_fix")) {
 		FixZDistance(iTankClient); // fix stuck tank spawns, ex c1m1
 	}
 
@@ -181,7 +181,7 @@ static Action BS_WitchTimerReset(Handle hTimer)
 static void FixZDistance(int iTankClient)
 {
 	int index = 0;
-	float distance = 99999999999999.9;
+	float distance = L4D2_GetMapValueFloat("max_tank_z", 99999999999999.9);
 	float WarpToLocation[3], TankLocation[3], TempSurvivorLocation[3];
 	GetClientAbsOrigin(iTankClient, TankLocation);
 
@@ -190,7 +190,6 @@ static void FixZDistance(int iTankClient)
 	}
 
 	for (int i = 0; i < NUM_OF_SURVIVORS; i++) {
-		distance = GetMapValueFloat("max_tank_z", 99999999999999.9);
 		index = GetSurvivorIndex(i);
 
 		if (index != 0 && IsValidEntity(index)) {
@@ -201,7 +200,7 @@ static void FixZDistance(int iTankClient)
 			}
 
 			if (FloatAbs(TempSurvivorLocation[2] - TankLocation[2]) > distance) {
-				GetMapValueVector("tank_warpto", WarpToLocation);
+				L4D2_GetMapValueVector("tank_warpto", WarpToLocation);
 
 				if (!GetVectorLength(WarpToLocation, true)) {
 					LogMessage("[%s] tank_warpto missing from mapinfo.txt", BS_MODULE_NAME);
