@@ -177,7 +177,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/l4d2_profitless_ai_tank.smx`](../plugins/l4d2_profitless_ai_tank/README.md) | `0.4` | — |
 | [`optional/l4d2_reload_fix.smx`](../plugins/l4d2_reload_fix/README.md) | `1.8` | — |
 | [`optional/l4d2_riotcops.smx`](../plugins/l4d2_riotcops/README.md) | `1.6.1` | — |
-| [`optional/l4d2_saferoom_detect.smx`](../plugins/l4d2_saferoom_detect/README.md) | `0.0.8` | `l4d2_saferoom_detect.inc` |
+| [`optional/l4d2_saferoom_detect.smx`](../plugins/l4d2_saferoom_detect/README.md) | `0.1.0` | `l4d2_saferoom_detect.inc` |
 | [`optional/l4d2_saferoom_item_remove.smx`](../plugins/l4d2_saferoom_item_remove/README.md) | `1.1.1` | — |
 | [`optional/l4d2_scoremod.smx`](../plugins/l4d2_scoremod/README.md) | `1.1.3` | `l4d2_scoremod.inc` |
 | [`optional/l4d2_setscores.smx`](../plugins/l4d2_setscores/README.md) | `1.5.2` | — |
@@ -209,7 +209,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/l4d2_weapon_attributes.smx`](../plugins/l4d2_weapon_attributes/README.md) | `3.1.1` | — |
 | [`optional/l4d2_weapon_spawn_variety.smx`](../plugins/l4d2_weapon_spawn_variety/README.md) | `1.2` | — |
 | [`optional/l4d2_weaponrules.smx`](../plugins/l4d2_weaponrules/README.md) | `1.0.2` | — |
-| [`optional/l4d2lib.smx`](../plugins/l4d2lib/README.md) | `3.2.2` | `l4d2lib.inc` |
+| [`optional/l4d2lib.smx`](../plugins/l4d2lib/README.md) | `3.3.0` | `l4d2lib.inc` |
 | [`optional/l4d_bash_kills.smx`](../plugins/l4d_bash_kills/README.md) | `1.4` | — |
 | [`optional/l4d_blackandwhite.smx`](../plugins/l4d_blackandwhite/README.md) | `1.31.1` | — |
 | [`optional/l4d_boss_percent.smx`](../plugins/l4d_boss_percent/README.md) | `3.3.0` | `l4d2_boss_percents.inc` |

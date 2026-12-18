@@ -3,9 +3,6 @@
 
 #include <sourcemod>
 #include <left4dhooks>
-#undef REQUIRE_PLUGIN
-#include <confogl>
-#define REQUIRE_PLUGIN
 #include <sdktools>
 
 // A value of 0 will remove the module from the plugin assembly
@@ -20,8 +17,6 @@
 #endif
 
 #if MODULE_MAPINFO
-	bool g_bConfogl = false;
-
 	#include "l4d2lib/mapinfo.sp"
 #endif
 
@@ -38,7 +33,7 @@ public Plugin myinfo =
 	name = "L4D2Lib",
 	author = "Confogl Team",
 	description = "Useful natives and fowards for L4D2 Plugins",
-	version = "3.2.2",
+	version = "3.3.0",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
@@ -110,22 +105,14 @@ public APLRes AskPluginLoad2(Handle hMyself, bool bLate, char[] sError, int iErr
 }
 
 #if MODULE_MAPINFO
-public void OnLibraryAdded(const char[] sPluginName)
+public void OnLibraryAdded(const char[] name)
 {
-	if (strcmp(sPluginName, "confogl", true) == 0) {
-		g_bConfogl = true;
-
-		MapInfo_Reload();
-	}
+	if (StrEqual(name, "confogl")) MapInfo_SelectProfile();
 }
 
-public void OnLibraryRemoved(const char[] sPluginName)
+public void OnLibraryRemoved(const char[] name)
 {
-	if (strcmp(sPluginName, "confogl", true) == 0) {
-		g_bConfogl = false;
-
-		MapInfo_Reload();
-	}
+	if (StrEqual(name, "confogl")) MapInfo_SelectProfile(false);
 }
 #endif
 

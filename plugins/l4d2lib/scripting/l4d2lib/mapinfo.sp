@@ -13,8 +13,9 @@ enum /*Saferoom*/
 	eSaferoom_Both = 3
 };
 
-static KeyValues
-	g_hMIData = null;
+static KeyValues g_hMIData;
+static char g_sDataPath[PLATFORM_MAX_PATH];
+static bool g_bMapStarted;
 
 static bool
 	g_bMapDataAvailable = false;
@@ -32,38 +33,38 @@ static int
 
 void MapInfo_AskPluginLoad2()
 {
-	CreateNative("L4D2_IsMapDataAvailable", _native_IsMapDataAvailable); //never used
-	CreateNative("L4D2_IsEntityInSaferoom", _native_IsEntityInSaferoom); //never used
-	CreateNative("L4D2_GetMapStartOrigin", _native_GetMapStartOrigin); //never used
-	CreateNative("L4D2_GetMapEndOrigin", _native_GetMapEndOrigin); //never used
-	CreateNative("L4D2_GetMapStartDistance", _native_GetMapStartDist); //never used
-	CreateNative("L4D2_GetMapStartExtraDistance", _native_GetMapStartExtraDist); //never used
-	CreateNative("L4D2_GetMapEndDistance", _native_GetMapEndDist); //never used
-	CreateNative("L4D2_GetMapValueInt", _native_GetMapValueInt); //scoremod2, eq2_scoremod, l4d2_horde_equaliser, witch_and_tankifier, l4d2_scoremod, l4d2_hybrid_scoremod_zone, l4d2_hybrid_scoremod
-	CreateNative("L4D2_GetMapValueFloat", _native_GetMapValueFloat); //never used
-	CreateNative("L4D2_GetMapValueVector", _native_GetMapValueVector); //never used
-	CreateNative("L4D2_GetMapValueString", _native_GetMapValueString); //never used
-	CreateNative("L4D2_CopyMapSubsection", _native_CopyMapSubsection); //witch_and_tankifier (rework version)
+	CreateNative("L4D2_IsMapDataAvailable", _native_IsMapDataAvailable);
+	CreateNative("L4D2_IsEntityInSaferoom", _native_IsEntityInSaferoom);
+	CreateNative("L4D2_GetMapStartOrigin", _native_GetMapStartOrigin);
+	CreateNative("L4D2_GetMapEndOrigin", _native_GetMapEndOrigin);
+	CreateNative("L4D2_GetMapStartDistance", _native_GetMapStartDist);
+	CreateNative("L4D2_GetMapStartExtraDistance", _native_GetMapStartExtraDist);
+	CreateNative("L4D2_GetMapEndDistance", _native_GetMapEndDist);
+	CreateNative("L4D2_GetMapValueInt", _native_GetMapValueInt);
+	CreateNative("L4D2_GetMapValueFloat", _native_GetMapValueFloat);
+	CreateNative("L4D2_GetMapValueVector", _native_GetMapValueVector);
+	CreateNative("L4D2_GetMapValueString", _native_GetMapValueString);
+	CreateNative("L4D2_CopyMapSubsection", _native_CopyMapSubsection);
 }
 
 void MapInfo_Init()
 {
-	MI_KV_Load();
-
-	// RegAdminCmd("confogl_midata_reload", MI_KV_CmdReload, ADMFLAG_CONFIG);
+	MapInfo_SelectProfile();
 	RegAdminCmd("confogl_midata_save", MI_KV_CmdSave, ADMFLAG_CONFIG);
 	RegAdminCmd("confogl_save_location", MI_KV_CmdSaveLoc, ADMFLAG_CONFIG);
 }
 
 void MapInfo_OnMapStart_Update()
 {
+	g_bMapStarted = true;
 	MI_KV_UpdateMapInfo();
 }
 
 void MapInfo_OnMapEnd_Update()
 {
-	KvRewind(g_hMIData);
-	g_bMapDataAvailable = false;
+	g_bMapStarted = false;
+	if (g_hMIData != null) g_hMIData.Rewind();
+	MI_ClearMap();
 
 	for (int i = 0; i <= MAXPLAYERS; i++) {
 		g_iIsInEditMode[i] = 0;
@@ -72,13 +73,58 @@ void MapInfo_OnMapEnd_Update()
 
 void MapInfo_OnPluginEnd()
 {
-	MI_KV_Close();
+	delete g_hMIData;
 }
 
-void MapInfo_Reload()
+static void MI_ClearMap()
 {
-	MI_KV_Close();
-	MI_KV_Load();
+	g_bMapDataAvailable = false;
+	g_fStartPoint = NULL_VECTOR;
+	g_fEndPoint = NULL_VECTOR;
+	g_fStartDist = -1.0;
+	g_fStartExtraDist = -1.0;
+	g_fEndDist = -1.0;
+}
+
+// Plugin Manager loads generalfixes before the match plugin. Confogl keeps the
+// selected directory in this handoff ConVar even while its library is absent.
+static bool MI_ProfilePath(const char[] name, char[] path, int size)
+{
+	if (!name[0] || name[0] == '.' || strlen(name) >= 128) return false;
+	for (int i = 0; name[i]; i++)
+	{
+		if (!IsCharAlpha(name[i]) && !IsCharNumeric(name[i]) && name[i] != '-' && name[i] != '_' && name[i] != '.')
+			return false;
+	}
+	FormatEx(path, size, "cfg/cfgogl/%s/mapinfo.txt", name);
+	return FileExists(path);
+}
+
+void MapInfo_SelectProfile(bool useProfile = true)
+{
+	char profile[129], path[PLATFORM_MAX_PATH];
+	ConVar handoff = FindConVar("confogl_customcfg");
+	if (useProfile && handoff != null) handoff.GetString(profile, sizeof(profile));
+	if (!MI_ProfilePath(profile, path, sizeof(path)))
+		BuildPath(Path_SM, path, sizeof(path), MAPINFO_PATH);
+
+	if (g_hMIData != null && StrEqual(path, g_sDataPath)) return;
+	delete g_hMIData;
+	MI_ClearMap();
+	for (int i = 1; i <= MaxClients; i++) g_iIsInEditMode[i] = 0;
+
+	KeyValues data = new KeyValues("MapInfo");
+	if (!data.ImportFromFile(path))
+	{
+		delete data;
+		LogError("[MI] Cannot read %s. Map overrides are disabled.", path);
+	}
+	else
+	{
+		g_hMIData = data;
+		strcopy(g_sDataPath, sizeof(g_sDataPath), path);
+	}
+	if (g_bMapStarted) MI_KV_UpdateMapInfo();
 }
 
 void MapInfo_PlayerDisconnect_Event(Event hEvent)
@@ -89,31 +135,35 @@ void MapInfo_PlayerDisconnect_Event(Event hEvent)
 	}
 }
 
+static bool MI_SelectForEdit(int client)
+{
+	if (g_hMIData == null || !g_bMapStarted)
+	{
+		ReplyToCommand(client, "[MI] MapInfo is unavailable.");
+		return false;
+	}
+	char map[PLATFORM_MAX_PATH];
+	GetCurrentMap(map, sizeof(map));
+	g_hMIData.Rewind();
+	return g_hMIData.JumpToKey(map, true);
+}
+
+static void MI_Save(int client)
+{
+	g_hMIData.Rewind();
+	bool saved = g_hMIData.ExportToFile(g_sDataPath);
+	MI_KV_UpdateMapInfo();
+	if (saved) ReplyToCommand(client, "[MI] Updated %s.", g_sDataPath);
+	else ReplyToCommand(client, "[MI] Could not write %s.", g_sDataPath);
+}
+
 Action MI_KV_CmdSave(int iClient, int iArgs)
 {
-	char sCurMap[128];
-	GetCurrentMap(sCurMap, sizeof(sCurMap));
-
-	if (KvJumpToKey(g_hMIData, sCurMap, true)) {
-		KvSetVector(g_hMIData, "start_point", g_fStartPoint);
-		KvSetFloat(g_hMIData, "start_dist", g_fStartDist);
-		KvSetFloat(g_hMIData, "start_extra_dist", g_fStartExtraDist);
-
-		char sNameBuff[PLATFORM_MAX_PATH];
-		//LGO_BuildConfigPath(sNameBuff, sizeof(sNameBuff), "mapinfo.txt");
-		if (g_bConfogl) {
-			LGO_BuildConfigPath(sNameBuff, sizeof(sNameBuff), "mapinfo.txt");
-		} else {
-			BuildPath(Path_SM, sNameBuff, sizeof(sNameBuff), MAPINFO_PATH);
-		}
-
-		KvRewind(g_hMIData);
-
-		KeyValuesToFile(g_hMIData, sNameBuff);
-
-		ReplyToCommand(iClient, "%s has been added to %s.", sCurMap, sNameBuff);
-	}
-
+	if (!MI_SelectForEdit(iClient)) return Plugin_Handled;
+	g_hMIData.SetVector("start_point", g_fStartPoint);
+	g_hMIData.SetFloat("start_dist", g_fStartDist);
+	g_hMIData.SetFloat("start_extra_dist", g_fStartExtraDist);
+	MI_Save(iClient);
 	return Plugin_Handled;
 }
 
@@ -128,9 +178,7 @@ Action MI_KV_CmdSaveLoc(int iClient, int iArgs)
 		return Plugin_Handled;
 	}
 
-	bool bUpdateInfo;
-	char sCurMap[128];
-	GetCurrentMap(sCurMap, sizeof(sCurMap));
+	if (g_hMIData == null || !g_bMapStarted) return Plugin_Handled;
 
 	if (!g_iIsInEditMode[iClient]) {
 		if (!iArgs) {
@@ -152,12 +200,10 @@ Action MI_KV_CmdSaveLoc(int iClient, int iArgs)
 			return Plugin_Handled;
 		}
 
-		if (KvJumpToKey(g_hMIData, sCurMap, true)) {
-			GetClientAbsOrigin(iClient, g_fLocTemp[iClient]);
-			KvSetVector(g_hMIData, sBuffer, g_fLocTemp[iClient]);
-		}
+		if (!MI_SelectForEdit(iClient)) return Plugin_Handled;
+		GetClientAbsOrigin(iClient, g_fLocTemp[iClient]);
+		KvSetVector(g_hMIData, sBuffer, g_fLocTemp[iClient]);
 
-		bUpdateInfo = true;
 	} else if (g_iIsInEditMode[iClient] == 1) {
 		g_iIsInEditMode[iClient] = 3;
 
@@ -165,13 +211,11 @@ Action MI_KV_CmdSaveLoc(int iClient, int iArgs)
 		GetClientAbsOrigin(iClient, fDistLoc);
 
 		float fDistance = GetVectorDistance(fDistLoc, g_fLocTemp[iClient]);
-		if (KvJumpToKey(g_hMIData, sCurMap, true)) {
-			KvSetFloat(g_hMIData, "start_dist", fDistance);
-		}
+		if (!MI_SelectForEdit(iClient)) return Plugin_Handled;
+		KvSetFloat(g_hMIData, "start_dist", fDistance);
 
 		ReplyToCommand(iClient, "Move to the farthest point in the saferoom and enter this command again to set start_extra_dist for this point");
 
-		bUpdateInfo = true;
 	} else if (g_iIsInEditMode[iClient] == 2) {
 		g_iIsInEditMode[iClient] = 0;
 
@@ -179,11 +223,9 @@ Action MI_KV_CmdSaveLoc(int iClient, int iArgs)
 		GetClientAbsOrigin(iClient, fDistLoc);
 
 		float fDistance = GetVectorDistance(fDistLoc, g_fLocTemp[iClient]);
-		if (KvJumpToKey(g_hMIData, sCurMap, true)) {
-			KvSetFloat(g_hMIData, "end_dist", fDistance);
-		}
+		if (!MI_SelectForEdit(iClient)) return Plugin_Handled;
+		KvSetFloat(g_hMIData, "end_dist", fDistance);
 
-		bUpdateInfo = true;
 	} else if (g_iIsInEditMode[iClient] == 3) {
 		g_iIsInEditMode[iClient] = 0;
 
@@ -191,55 +233,13 @@ Action MI_KV_CmdSaveLoc(int iClient, int iArgs)
 		GetClientAbsOrigin(iClient, fDistLoc);
 
 		float fDistance = GetVectorDistance(fDistLoc, g_fLocTemp[iClient]);
-		if (KvJumpToKey(g_hMIData, sCurMap, true)) {
-			KvSetFloat(g_hMIData, "start_extra_dist", fDistance);
-		}
+		if (!MI_SelectForEdit(iClient)) return Plugin_Handled;
+		KvSetFloat(g_hMIData, "start_extra_dist", fDistance);
 
-		bUpdateInfo = true;
 	}
 
-	if (bUpdateInfo) {
-		char sNameBuff[PLATFORM_MAX_PATH];
-		//LGO_BuildConfigPath(sNameBuff, sizeof(sNameBuff), "mapinfo.txt");
-		if (g_bConfogl) {
-			LGO_BuildConfigPath(sNameBuff, sizeof(sNameBuff), "mapinfo.txt");
-		} else {
-			BuildPath(Path_SM, sNameBuff, sizeof(sNameBuff), MAPINFO_PATH);
-		}
-
-		KvRewind(g_hMIData);
-		KeyValuesToFile(g_hMIData, sNameBuff);
-
-		ReplyToCommand(iClient, "mapinfo.txt has been updated!");
-	}
-
+	MI_Save(iClient);
 	return Plugin_Handled;
-}
-
-static void MI_KV_Close()
-{
-	if (g_hMIData != null) {
-		CloseHandle(g_hMIData);
-		g_hMIData = null;
-	}
-}
-
-static void MI_KV_Load()
-{
-	char sNameBuff[PLATFORM_MAX_PATH];
-
-	g_hMIData = CreateKeyValues("MapInfo");
-	//LGO_BuildConfigPath(sNameBuff, sizeof(sNameBuff), "mapinfo.txt"); //Build our filepath
-	if (g_bConfogl) {
-		LGO_BuildConfigPath(sNameBuff, sizeof(sNameBuff), "mapinfo.txt");
-	} else {
-		BuildPath(Path_SM, sNameBuff, sizeof(sNameBuff), MAPINFO_PATH);
-	}
-
-	if (!FileToKeyValues(g_hMIData, sNameBuff)) {
-		LogError("[MI] Couldn't load MapInfo data!");
-		MI_KV_Close();
-	}
 }
 
 static void MI_KV_UpdateMapInfo()
@@ -247,7 +247,8 @@ static void MI_KV_UpdateMapInfo()
 	char sCurMap[128];
 	GetCurrentMap(sCurMap, sizeof(sCurMap));
 
-	if (KvJumpToKey(g_hMIData, sCurMap)) {
+	if (g_hMIData != null) g_hMIData.Rewind();
+	if (g_hMIData != null && g_hMIData.JumpToKey(sCurMap)) {
 		KvGetVector(g_hMIData, "start_point", g_fStartPoint);
 		KvGetVector(g_hMIData, "end_point", g_fEndPoint);
 
@@ -255,7 +256,6 @@ static void MI_KV_UpdateMapInfo()
 		g_fStartExtraDist = KvGetFloat(g_hMIData, "start_extra_dist");
 		g_fEndDist = KvGetFloat(g_hMIData, "end_dist");
 
-		// KvRewind(g_hMIData);
 		g_bMapDataAvailable = true;
 	} else {
 		g_bMapDataAvailable = false;
@@ -359,29 +359,13 @@ int _native_IsEntityInSaferoom(Handle hPlugin, int iNumParams)
 
 int _native_GetMapStartOrigin(Handle hPlugin, int iNumParams)
 {
-	float fOrigin[3];
-	GetNativeArray(1, fOrigin, sizeof(fOrigin));
-
-	for (int i = 0; i < sizeof(fOrigin); i++) {
-		fOrigin[i] = g_fStartPoint[i];
-	}
-	
-	SetNativeArray(1, fOrigin, sizeof(fOrigin));
-
+	SetNativeArray(1, g_fStartPoint, sizeof(g_fStartPoint));
 	return 1;
 }
 
 int _native_GetMapEndOrigin(Handle hPlugin, int iNumParams)
 {
-	float fOrigin[3];
-	GetNativeArray(1, fOrigin, sizeof(fOrigin));
-	
-	for (int i = 0; i < sizeof(fOrigin); i++) {
-		fOrigin[i] = g_fEndPoint[i];
-	}
-	
-	SetNativeArray(1, fOrigin, sizeof(fOrigin));
-
+	SetNativeArray(1, g_fEndPoint, sizeof(g_fEndPoint));
 	return 1;
 }
 
@@ -410,7 +394,7 @@ int _native_GetMapValueInt(Handle hPlugin, int iNumParams)
 	GetNativeString(1, sKey, iNewLen);
 
 	int iDefVal = GetNativeCell(2);
-	return KvGetNum(g_hMIData, sKey, iDefVal);
+	return g_bMapDataAvailable ? g_hMIData.GetNum(sKey, iDefVal) : iDefVal;
 }
 
 int _native_GetMapValueFloat(Handle hPlugin, int iNumParams)
@@ -424,7 +408,7 @@ int _native_GetMapValueFloat(Handle hPlugin, int iNumParams)
 
 	float fDefVal = GetNativeCell(2);
 
-	return view_as<int>(KvGetFloat(g_hMIData, sKey, fDefVal));
+	return view_as<int>(g_bMapDataAvailable ? g_hMIData.GetFloat(sKey, fDefVal) : fDefVal);
 }
 
 int _native_GetMapValueVector(Handle hPlugin, int iNumParams)
@@ -439,7 +423,8 @@ int _native_GetMapValueVector(Handle hPlugin, int iNumParams)
 	float fDefval[3], fValue[3];
 	GetNativeArray(3, fDefval, 3);
 
-	KvGetVector(g_hMIData, sKey, fValue, fDefval);
+	if (g_bMapDataAvailable) g_hMIData.GetVector(sKey, fValue, fDefval);
+	else fValue = fDefval;
 	
 	SetNativeArray(2, fValue, 3);
 	return 1;
@@ -460,13 +445,12 @@ int _native_GetMapValueString(Handle hPlugin, int iNumParams)
 	char[] sDefVal = new char[iNewLen];
 	GetNativeString(4, sDefVal, iNewLen);
 
-	iLen = GetNativeCell(3);
-	iNewLen = iLen + 1;
-	char[] sBuf = new char[iNewLen];
-	
-	KvGetString(g_hMIData, sKey, sBuf, iNewLen, sDefVal);
-
-	SetNativeString(2, sBuf, iNewLen);
+	int size = GetNativeCell(3);
+	if (size <= 0) return 0;
+	char[] value = new char[size];
+	if (g_bMapDataAvailable) g_hMIData.GetString(sKey, value, size, sDefVal);
+	else strcopy(value, size, sDefVal);
+	SetNativeString(2, value, size);
 	return 1;
 }
 
@@ -481,7 +465,7 @@ int _native_CopyMapSubsection(Handle hPlugin, int iNumParams)
 
 	KeyValues hKv = GetNativeCell(1);
 
-	if (KvJumpToKey(g_hMIData, sKey, false)) {
+	if (g_bMapDataAvailable && g_hMIData.JumpToKey(sKey)) {
 		KvCopySubkeys(g_hMIData, hKv);
 		KvGoBack(g_hMIData);
 	}

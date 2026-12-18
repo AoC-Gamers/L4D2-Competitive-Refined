@@ -10,7 +10,13 @@ Public API files include [l4d2lib.inc](scripting/include/l4d2lib.inc).
 
 Required providers declared by the SMX include `left4dhooks.smx`, `sdkhooks.ext`, `sdktools.ext`.
 
-Optional providers declared by the SMX include `confoglcompmod.smx`.
+## MapInfo
+
+Load L4D2Lib after Left 4 DHooks, before any map consumer. It reads the profile name from `confogl_customcfg` during plugin replacement, without importing Confogl natives. It reselects the file when Confogl appears or disappears and selects the current map after a file change. The server reads the file once per selection and reuses the KeyValues tree across maps.
+
+The selected `cfg/cfgogl/<profile>/mapinfo.txt` takes precedence over [the default file](configs/l4d2lib/mapinfo.txt). The default also works without Confogl. A missing map in a selected file uses caller defaults and the four-medkit start heuristic. It never inherits the previous map. A file that cannot be parsed disables overrides and logs an error. Admin edits write to the selected file and restore the current map cursor.
+
+See the [changelog](CHANGELOG.md) and [runtime check](../../tests/mapinfo/README.md).
 
 The package includes [configs](configs/).
 

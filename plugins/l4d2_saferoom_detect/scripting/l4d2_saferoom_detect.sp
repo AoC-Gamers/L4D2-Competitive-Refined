@@ -3,14 +3,15 @@
 #include <sourcemod>
 #include <sdktools>
 #undef REQUIRE_PLUGIN
-#include <confogl>
+#include <l4d2lib>
+#define REQUIRE_PLUGIN
 
 #define SR_DEBUG_MODE       0               // outputs some coordinate data
 
-#define DETMODE_LGO         0               // use mapinfo.txt (through confogl)
+#define DETMODE_RADIUS         0               // use mapinfo.txt (through L4D2Lib)
 #define DETMODE_EXACT       1               // use exact list (coordinate-in-box)
 
-#define SR_RADIUS           200.0           // the radius used to check distance from saferoom-coordinate (LGO mapinfo default)
+#define SR_RADIUS           200.0           // the radius used to check distance from saferoom-coordinate (L4D2Lib mapinfo default)
 
 #define STRMAX_MAPNAME      64
 
@@ -51,14 +52,14 @@ public Plugin:myinfo =
     name = "Precise saferoom detection",
     author = "Tabun, devilesk",
     description = "Allows checks whether a coordinate/entity/player is in start or end saferoom (uses saferoominfo.txt).",
-    version = "0.0.8",
+    version = "0.1.0",
     url = "https://github.com/devilesk/rl4d2l-plugins"
 }
 
-new     bool:           g_bLGOIsAvailable                                   = false;                // whether confogl is loaded
+new     bool:           g_bMapProvider                                   = false;                // whether L4D2Lib is loaded
 
 new     Handle:         g_kSIData                                           = INVALID_HANDLE;       // keyvalues handle for SaferoomInfo.txt
-new                     g_iMode                                             = DETMODE_LGO;          // detection mode for this map (LGO = mapinfo.txt 'vague radius' mode)
+new                     g_iMode                                             = DETMODE_RADIUS;          // detection mode for this map (radius = mapinfo.txt 'vague radius' mode)
 new     String:         g_sMapname[STRMAX_MAPNAME];
 
 new     bool:           g_bHasStart;                                                                // if DETMODE_EXACT, whether start saferoom is known
@@ -88,9 +89,6 @@ public APLRes:AskPluginLoad2(Handle:myself, bool:late, String:error[], err_max)
 	CreateNative("SAFEDETECT_IsEntityInEndSaferoom", Native_IsEntityInEndSaferoom);
 	CreateNative("SAFEDETECT_IsPlayerInEndSaferoom", Native_IsPlayerInEndSaferoom);    
 
-	MarkNativeAsOptional("LGO_IsMapDataAvailable");
-	MarkNativeAsOptional("LGO_GetMapValueVector");
-	MarkNativeAsOptional("LGO_GetMapValueFloat");
 
 	RegPluginLibrary("l4d2_saferoom_detect");
 
@@ -99,7 +97,17 @@ public APLRes:AskPluginLoad2(Handle:myself, bool:late, String:error[], err_max)
 
 public OnAllPluginsLoaded()
 {
-    g_bLGOIsAvailable = LibraryExists("confogl");
+    g_bMapProvider = LibraryExists("l4d2lib");
+}
+
+public void OnLibraryAdded(const char[] name)
+{
+    if (StrEqual(name, "l4d2lib")) g_bMapProvider = true;
+}
+
+public void OnLibraryRemoved(const char[] name)
+{
+    if (StrEqual(name, "l4d2lib")) g_bMapProvider = false;
 }
 
 int Native_IsEntityInStartSaferoom(Handle:plugin, numParams)
@@ -147,7 +155,7 @@ public OnMapStart()
     // get and store map data for this round
     GetCurrentMap(g_sMapname, sizeof(g_sMapname));
     
-    g_iMode = ( SI_KV_UpdateSaferoomInfo() ) ? DETMODE_EXACT : DETMODE_LGO;
+    g_iMode = ( SI_KV_UpdateSaferoomInfo() ) ? DETMODE_EXACT : DETMODE_RADIUS;
 }
 
 public OnMapEnd()
@@ -262,14 +270,14 @@ bool IsPointInStartSaferoom(Float:location[3], entity=-1)
         
         return inSaferoom;
     }
-    else if (g_bLGOIsAvailable)
+    else if (g_bMapProvider && L4D2_IsMapDataAvailable())
     {
-        // trust confogl / mapinfo
+        // Use the active profile radius when no exact box is available.
         
-        new Float:saferoom_distance = LGO_GetMapValueFloat("start_dist", SR_RADIUS);
-        new Float:saferoom_distance_extra = LGO_GetMapValueFloat("start_extra_dist", 0.0);
+        new Float:saferoom_distance = L4D2_GetMapValueFloat("start_dist", SR_RADIUS);
+        new Float:saferoom_distance_extra = L4D2_GetMapValueFloat("start_extra_dist", 0.0);
         new Float:saferoom[3];
-        LGO_GetMapValueVector("start_point", saferoom, NULL_VECTOR);
+        L4D2_GetMapValueVector("start_point", saferoom, NULL_VECTOR);
         
         if ( entity != -1 && IsValidEntity(entity) && GetEntSendPropOffs(entity, "m_vecOrigin", true) != -1 )
         {
@@ -334,13 +342,13 @@ bool IsPointInEndSaferoom(Float:location[3], entity = -1)
         
         return inSaferoom;
     }
-    else if (g_bLGOIsAvailable)
+    else if (g_bMapProvider && L4D2_IsMapDataAvailable())
     {
-        // trust confogl / mapinfo
+        // Use the active profile radius when no exact box is available.
         
-        new Float:saferoom_distance = LGO_GetMapValueFloat("end_dist", SR_RADIUS);
+        new Float:saferoom_distance = L4D2_GetMapValueFloat("end_dist", SR_RADIUS);
         new Float:saferoom[3];
-        LGO_GetMapValueVector("end_point", saferoom, NULL_VECTOR);
+        L4D2_GetMapValueVector("end_point", saferoom, NULL_VECTOR);
         
         if ( entity != -1 && IsValidEntity(entity) && GetEntSendPropOffs(entity, "m_vecOrigin", true) != -1 )
         {

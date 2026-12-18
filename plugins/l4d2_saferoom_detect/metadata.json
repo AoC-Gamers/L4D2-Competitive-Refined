@@ -1,12 +1,12 @@
 {
   "name": "Precise saferoom detection",
-  "version": "0.0.8",
+  "version": "0.1.0",
   "tags": [
     "api",
     "map"
   ],
   "dependencies": [
-    "confoglcompmod"
+    "l4d2lib"
   ],
   "install": "optional"
 }

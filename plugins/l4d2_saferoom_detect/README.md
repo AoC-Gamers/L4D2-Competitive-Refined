@@ -8,7 +8,7 @@ Public API files include [l4d2_saferoom_detect.inc](scripting/include/l4d2_safer
 
 Required providers declared by the SMX include `sdktools.ext`.
 
-Optional providers declared by the SMX include `confoglcompmod.smx`.
+Exact boxes from `saferoominfo.txt` take priority. When a map has no exact entry the plugin uses the optional [L4D2Lib provider](../l4d2lib/README.md) for map radii. Missing map data returns false. The plugin tracks provider loads and unloads. See the [changelog](CHANGELOG.md).
 
 The package includes [configs](configs/).
 
