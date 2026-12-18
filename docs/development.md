@@ -49,6 +49,10 @@ The SourcePawn compiler is a separate host tool.
 
 The [setup script](../scripts/deps/sourcemod.py) checks each official SourceMod archive against its [pinned SHA-256](../.env.example) before extracting the compiler and standard includes. It reuses verified downloads offline and replaces invalid archives.
 
+## Hibernation Manager on Linux
+
+`make deps-extensions` resolves the `public/safetyhook` Git revision in the verified SourceMod SDK. It checks out that exact revision, including Zydis, into `deps/native/safetyhook`. The offline build verifies the checkout before compiling [Hibernation Manager](../extensions/l4d2_hibernation/README.md). After `make deps`, run `make test-hibernation` to check the platform contract, compile both SourcePawn probes and exercise the native transition policy and simulate engine binding failures across builds.
+
 ## Build targets
 
 `make build` runs the four targets below offline. You can also select individual targets. Outputs are relative to `.build/`. On Windows the native extension is `.dll` instead of `.so`.

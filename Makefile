@@ -18,8 +18,10 @@ deps: deps-smx deps-extensions deps-metamod deps-vsp
 deps-smx:
 	@$(PYTHON) -m scripts.deps.sourcemod "$(HOST_PLATFORM)" deps
 
+EXTENSION_SDKS := sourcepawn $(if $(filter linux,$(HOST_PLATFORM)),safetyhook)
+
 deps-extensions: sdk-engine sdk-sourcemod
-	@$(PYTHON) scripts/deps/native.py sourcepawn
+	@$(PYTHON) scripts/deps/native.py $(EXTENSION_SDKS)
 
 deps-metamod: sdk-engine
 
@@ -43,7 +45,7 @@ build-smx:
 	@$(PYTHON) -m scripts.deps.sourcemod "$(HOST_PLATFORM)" build
 
 build-extensions: check-engine check-sourcemod
-	@$(PYTHON) scripts/deps/native.py --check sourcepawn
+	@$(PYTHON) scripts/deps/native.py --check $(EXTENSION_SDKS)
 	@$(PYTHON) -m scripts.build.native extensions
 
 build-metamod: check-engine
@@ -64,3 +66,7 @@ validate-artifact:
 
 test-linux-compat:
 	@bash scripts/ci/test-linux-compat.sh
+
+.PHONY: test-hibernation
+test-hibernation:
+	@$(PYTHON) -m unittest discover -s tests -p "test_hibernation.py" -v

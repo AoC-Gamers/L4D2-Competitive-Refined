@@ -37,11 +37,12 @@ def sources_in(directory):
 
 
 def compile_native(component, metadata, target, *, extra_includes=(), extra_defines=(),
-                   extra_link=(), source_dir=None):
+                   extra_link=(), extra_sources=(), source_dir=None):
     """Compile a native component, optionally with project-specific toolchain settings."""
     kind = component.parent.name
     src = source_dir or component / "src"
     sources = sources_in(src)
+    sources.extend(extra_sources)
     if not sources:
         raise ValueError(f"Missing native sources: {src}")
     if kind == "vsp":

@@ -1,0 +1,8 @@
+{
+  "name": "L4D2 Hibernation Manager",
+  "version": "0.4.1",
+  "tags": ["engine", "hibernation", "api"],
+  "platforms": ["linux"],
+  "autoload": true,
+  "overrides": ["build"]
+}

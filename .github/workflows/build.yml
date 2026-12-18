@@ -143,10 +143,20 @@ jobs:
           path: deps/native/sourcepawn
           key: native-v1-${{ matrix.runner }}-${{ matrix.platform }}-sourcepawn-${{ env.SOURCEPAWN_COMMIT }}
 
+      - name: Cache SafetyHook from the SourceMod SDK
+        if: matrix.platform == 'linux'
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
+        with:
+          path: deps/native/safetyhook
+          key: native-v1-${{ matrix.runner }}-${{ matrix.platform }}-safetyhook-${{ env.SOURCEMOD_COMMIT }}
+
       - name: Prepare and verify dependencies
         run: make -j${{ steps.parallel.outputs.jobs }} deps
       - name: Build all components
         run: make -j${{ steps.parallel.outputs.jobs }} build
+      - name: Test Hibernation Manager policy and API
+        if: matrix.platform == 'linux'
+        run: make test-hibernation
       - name: Package existing build outputs
         run: make -o build package
       - name: Validate the ZIP

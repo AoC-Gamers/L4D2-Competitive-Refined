@@ -43,8 +43,15 @@ def fetch(name, revision, check_only):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Verify local SDKs offline")
-    parser.add_argument("sdks", nargs="+", choices=SDK_KEYS)
+    parser.add_argument("sdks", nargs="+", choices=[*SDK_KEYS, "safetyhook"])
     args = parser.parse_args()
     config = settings()
     for name in args.sdks:
-        fetch(name, config[SDK_KEYS[name]], args.check)
+        if name == "safetyhook":
+            # Match the gitlink of the verified SourceMod SDK without modifying its checkout.
+            sm = Path("deps/native/sourcemod")
+            check(sm, config["SOURCEMOD_COMMIT"])
+            revision = git(sm, "rev-parse", "HEAD:public/safetyhook")
+        else:
+            revision = config[SDK_KEYS[name]]
+        fetch(name, revision, args.check)

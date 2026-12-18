@@ -20,7 +20,7 @@ The [AoC migration](docs/aoc-migration.md) incorporates the maintained plugin ch
 
 ## Project status
 
-The Linux and Windows builds each produce 230 [SourcePawn plugins](docs/plugins.md), six SourceMod extensions, L4DToolZ, Stripper:Source and Tickrate Enabler. Linux also includes the [Query Rate Fix](metamod/query_rate_fix/README.md) for engines with the verified instruction sequence. The [25 competitive profiles](cfg/README.md#competitive-profiles) are available through Match Vote. [GitHub Actions](https://github.com/AoC-Gamers/L4D2-Competitive-Refined/actions/workflows/build.yml) builds and validates one ZIP per server OS. Server loading has been checked on Competitive DEV; gameplay still needs verification. It includes the L4D2 x86 runtime files from official SourceMod and Metamod:Source releases in `base/` and the project files in `competitive/`. The minimal `refined` profile exercises [Confogl](plugins/confoglcompmod/README.md) and [Plugin Manager](plugins/plugin_manager/README.md) with [Left 4 DHooks](plugins/left4dhooks/README.md) and [Match Vote](plugins/match_vote/README.md). Install the dedicated game server separately.
+The Linux and Windows builds each produce 230 [SourcePawn plugins](docs/plugins.md), six SourceMod extensions, L4DToolZ, Stripper:Source and Tickrate Enabler. Linux also builds a seventh extension, [L4D2 Hibernation Manager](extensions/l4d2_hibernation/README.md) with engine compatibility checks, and includes the [Query Rate Fix](metamod/query_rate_fix/README.md) for engines with the verified instruction sequence. The [25 competitive profiles](cfg/README.md#competitive-profiles) are available through Match Vote. [GitHub Actions](https://github.com/AoC-Gamers/L4D2-Competitive-Refined/actions/workflows/build.yml) builds and validates one ZIP per server OS. Server loading has been checked on Competitive DEV; gameplay still needs verification. It includes the L4D2 x86 runtime files from official SourceMod and Metamod:Source releases in `base/` and the project files in `competitive/`. The minimal `refined` profile exercises [Confogl](plugins/confoglcompmod/README.md) and [Plugin Manager](plugins/plugin_manager/README.md) with [Left 4 DHooks](plugins/left4dhooks/README.md) and [Match Vote](plugins/match_vote/README.md). Install the dedicated game server separately.
 
 ## Build the components
 
@@ -56,6 +56,7 @@ After `make deps`, run `make package` to rebuild the components and write a veri
 | [Builtin Votes](extensions/builtinvotes/README.md) | On demand | `builtinvotes` |
 | [CollisionHook](extensions/collisionhook/README.md) | On demand | `collisionhook` |
 | [Charger Impact Fix](extensions/impactfix/README.md) | Automatic | — |
+| [Hibernation Manager](extensions/l4d2_hibernation/README.md) | Automatic (Linux x86) | `l4d2_hibernation` |
 | [Resolve Collision Fix](extensions/l4d2_resolve_collision_fix/README.md) | Automatic | — |
 | [Source Scramble](extensions/sourcescramble/README.md) | On demand | `sourcescramble` |
 

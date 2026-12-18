@@ -59,6 +59,11 @@
     "binary": "addons/sourcemod/extensions/sourcescramble.ext",
     "licenses": ["LICENSE", "licenses/sourcemod/LICENSE.txt", "licenses/sourcemod/GPLv2.txt", "licenses/sourcemod/GPLv3.txt"]
   },
+  "extensions/l4d2_hibernation": {
+    "binary": "addons/sourcemod/extensions/l4d2_hibernation.ext.2.l4d2",
+    "gamedata": ["l4d2_hibernation.games.txt"],
+    "licenses": ["LICENSE", "NOTICE.md"]
+  },
   "extensions/impactfix": {
     "binary": "addons/sourcemod/extensions/impactfix.ext.2.l4d2",
     "gamedata": ["impactfix.txt"],
