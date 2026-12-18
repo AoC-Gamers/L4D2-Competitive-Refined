@@ -12,7 +12,7 @@ Required providers declared by the SMX include `builtinvotes.ext`, `left4dhooks.
 
 Optional providers declared by the SMX include `l4d2_hybrid_scoremod.smx`, `l4d_boss_percent.smx`, `l4d_tank_control_eq.smx`, `pause.smx`, `readyup.smx`, `witch_and_tankifier.smx`.
 
-The package includes [translations](translations/).
+The [SpecHUD catalog](translations/spechud.phrases.txt) contains English phrases. The `es`, `pt` and `chi` directories provide Spanish, Brazilian Portuguese and Simplified Chinese translations. Keep the same keys and format arguments in all four files.
 
 The bonus panel reads snapshots from [Scoremod+](../l4d2_hybrid_scoremod/README.md) in all three scoring modes.
 

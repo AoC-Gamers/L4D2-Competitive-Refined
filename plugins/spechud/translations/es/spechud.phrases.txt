@@ -2,12 +2,12 @@
 {
 	"on"
 	{
-		"es"		"{blue}on{default}"
+		"es"		"{blue}activado{default}"
 	}
 
 	"off"
 	{
-		"es"		"{red}off{default}"
+		"es"		"{red}desactivado{default}"
 	}
 
 	"Tag"
@@ -168,7 +168,7 @@
 
 	"Spechud_FrustrationAI"
 	{
-		"es"		"Frustr.  : AI"
+		"es"		"Frustr.  : IA"
 	}
 
 	"Spechud_NetworkValue"
@@ -368,6 +368,6 @@
 	"Spechud_NextStats"
 	{
 		"#format"	"{1:i},{2:i},{3:i}"
-		"es"		"> Perm: {1} | Temp: {2} | Pills: {3}"
+		"es"		"> Permanente: {1} | Temporal: {2} | Píldoras: {3}"
 	}
 }

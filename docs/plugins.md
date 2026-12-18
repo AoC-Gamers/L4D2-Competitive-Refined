@@ -252,7 +252,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/simple_witch_bonus.smx`](../plugins/simple_witch_bonus/README.md) | `0.9.3` | — |
 | [`optional/slots_vote.smx`](../plugins/slots_vote/README.md) | `1.0` | — |
 | [`optional/smart_ai_rock.smx`](../plugins/smart_ai_rock/README.md) | `1.1` | — |
-| [`optional/spechud.smx`](../plugins/spechud/README.md) | `3.10.0` | — |
+| [`optional/spechud.smx`](../plugins/spechud/README.md) | `3.10.1` | — |
 | [`optional/specrates.smx`](../plugins/specrates/README.md) | `1.3.1` | `specrates.inc` |
 | [`optional/staggersolver.smx`](../plugins/staggersolver/README.md) | `2.4` | — |
 | [`optional/starting_items.smx`](../plugins/starting_items/README.md) | `2.2.1` | — |

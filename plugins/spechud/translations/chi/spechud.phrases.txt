@@ -10,6 +10,17 @@
 		"chi"		"{red}关闭{default}"
 	}
 
+	"Tag"
+	{
+		"chi"		"[{olive}HUD{default}]"
+	}
+
+	"Notify_SpechudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"chi"		"{1} 旁观面板已{2}"
+	}
+
 	"Notify_SpechudStateOn"
 	{
 		"chi"		"<{olive}HUD{default}> 旁观面板已 {blue}开启{default}"
@@ -18,6 +29,12 @@
 	"Notify_SpechudStateOff"
 	{
 		"chi"		"<{olive}HUD{default}> 旁观面板已 {red}关闭{default}"
+	}
+
+	"Notify_TankhudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"chi"		"{1} 坦克面板已{2}"
 	}
 
 	"Notify_TankhudStateOn"
@@ -38,5 +55,319 @@
 	"Notify_TankhudUsage"
 	{
 		"chi"		"<{olive}HUD{default}> 聊天输入 {green}!tankhud{default} 切换 {red}Tank 面板开关"
+	}
+
+	"Spechud_SurvivorsScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"chi"		"->1. 生还者 [{1}/{2}]"
+	}
+
+	"Spechud_SurvivorsVersusLive"
+	{
+		"#format"	"{1:i}"
+		"chi"		"->1. 生还者 [{1}]"
+	}
+
+	"Spechud_SurvivorsVersus"
+	{
+		"#format"	"{1:i}"
+		"chi"		"->1. 生还者 [{1}]"
+	}
+
+	"Spechud_InfectedScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"chi"		"->2. 感染者 [{1}/{2}]"
+	}
+
+	"Spechud_InfectedVersus"
+	{
+		"#format"	"{1:i}"
+		"chi"		"->2. 感染者 [{1}]"
+	}
+
+	"Spechud_TankHeader"
+	{
+		"chi"		"->3. 坦克"
+	}
+
+	"Spechud_GameRoundScavenge"
+	{
+		"#format"	"{1:s},{2:i}"
+		"chi"		"->3. {1} (第{2}回合)"
+	}
+
+	"Spechud_GameRoundVersus"
+	{
+		"#format"	"{1:s},{2:i}"
+		"chi"		"->3. {1} (第{2}回合)"
+	}
+
+	"Spechud_BestOf"
+	{
+		"#format"	"{1:i}"
+		"chi"		"{1}局制"
+	}
+
+	"Spechud_NoSI"
+	{
+		"chi"		"当前没有特殊感染者。"
+	}
+
+	"Spechud_ServerHeader"
+	{
+		"#format"	"{1:s},{2:i},{3:i},{4:i}"
+		"chi"		"服务器: {1} [人数 {2}/{3} | {4}T]"
+	}
+
+	"Spechud_AccumulatedTime"
+	{
+		"chi"		"> 累计时间"
+	}
+
+	"Spechud_OpponentDuration"
+	{
+		"chi"		"> 对手用时"
+	}
+
+	"Spechud_TankHudTitle"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{1} :: 坦克面板"
+	}
+
+	"Spechud_ControlPlayer"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"操控: {1} ({2})"
+	}
+
+	"Spechud_ControlAI"
+	{
+		"#format"	"{1:s}"
+		"chi"		"操控: 电脑 ({1})"
+	}
+
+	"Spechud_HealthDead"
+	{
+		"chi"		"生命: 已死亡"
+	}
+
+	"Spechud_HealthValue"
+	{
+		"#format"	"{1:i},{2:i}"
+		"chi"		"生命: {1} / {2}%"
+	}
+
+	"Spechud_FrustrationValue"
+	{
+		"#format"	"{1:i}"
+		"chi"		"挫败值: {1}%"
+	}
+
+	"Spechud_FrustrationAI"
+	{
+		"chi"		"挫败值: 电脑"
+	}
+
+	"Spechud_NetworkValue"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"chi"		"网络: {1}ms / lerp {2:.0f}"
+	}
+
+	"Spechud_NetworkValueNoLerp"
+	{
+		"#format"	"{1:i}"
+		"chi"		"网络: {1}ms"
+	}
+
+	"Spechud_NetworkAI"
+	{
+		"chi"		"网络: 电脑"
+	}
+
+	"Spechud_OnFireValue"
+	{
+		"#format"	"{1:i}"
+		"chi"		"燃烧: {1}秒"
+	}
+
+	"Spechud_SurvivorHanging"
+	{
+		"#format"	"{1:s},{2:i}"
+		"chi"		"{1}: <{2}HP@挂边>"
+	}
+
+	"Spechud_SurvivorIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s},{5:i}"
+		"chi"		"{1}: <{2}HP@{3}> [{4} {5}]"
+	}
+
+	"Spechud_SurvivorBleeding"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"chi"		"{1}: {2}HP{3} [{4}]"
+	}
+
+	"Spechud_SurvivorBleedingIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"chi"		"{1}: {2}HP (#{3}) [{4}]"
+	}
+
+	"Spechud_InfectedDead"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{1}: 已死亡"
+	}
+
+	"Spechud_InfectedDeadSpawn"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{1}: 已死亡 ({2})"
+	}
+
+	"Spechud_InfectedGhostHealth"
+	{
+		"#format"	"{1:s},{2:s},{3:i}"
+		"chi"		"{1}: {2} (灵魂@{3}HP)"
+	}
+
+	"Spechud_InfectedGhost"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{1}: {2} (灵魂)"
+	}
+
+	"Spechud_CooldownSuffix"
+	{
+		"#format"	"{1:i}"
+		"chi"		"{1}秒"
+	}
+
+	"Spechud_InfectedOnFire"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"chi"		"{1}: {2} ({3}HP) [燃烧]{4}"
+	}
+
+	"Spechud_InfectedAlive"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"chi"		"{1}: {2} ({3}HP){4}"
+	}
+
+	"Spechud_HybridStats"
+	{
+		"#format"	"{1:d},{2:.0f},{3:d},{4:.0f},{5:d},{6:.0f}"
+		"chi"		"> 生命: {1} <{2:.0f}%%> | 伤害: {3} <{4:.0f}%%> | 药丸: {5} <{6:.0f}%%>"
+	}
+
+	"Spechud_HybridLegacyStats"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"chi"		"> 生命: {1} <{2:.0f}%%>"
+	}
+
+	"Spechud_BonusValue"
+	{
+		"#format"	"{1:d},{2:.1f}"
+		"chi"		"> 奖励分: {1} <{2:.1f}%%>"
+	}
+
+	"Spechud_DistanceValue"
+	{
+		"#format"	"{1:d}"
+		"chi"		"> 距离分: {1}"
+	}
+
+	"Spechud_BossFlowTank"
+	{
+		"#format"	"{1:s}"
+		"chi"		"坦克: {1}"
+	}
+
+	"Spechud_BossFlowWitch"
+	{
+		"#format"	"{1:s}"
+		"chi"		"女巫: {1}"
+	}
+
+	"Spechud_BossFlowCurrent"
+	{
+		"#format"	"{1:i}"
+		"chi"		"当前进度: {1}%"
+	}
+
+	"Spechud_BossFlowStatic"
+	{
+		"chi"		"固定"
+	}
+
+	"Spechud_BossFlowEvent"
+	{
+		"chi"		"事件"
+	}
+
+	"Spechud_TankSelection"
+	{
+		"#format"	"{1:s}"
+		"chi"		"坦克: {1}"
+	}
+
+	"Spechud_NextStats"
+	{
+		"#format"	"{1:i},{2:i},{3:i}"
+		"chi"		"> 实血: {1} | 虚血: {2} | 药丸: {3}"
+	}
+
+	"Spechud_SurvivorDead"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{1}: 已死亡"
+	}
+
+	"Spechud_Spawning"
+	{
+		"chi"		"正在重生..."
+	}
+
+	"Spechud_TankPassNative"
+	{
+		"chi"		"初始"
+	}
+
+	"Spechud_TankPass1"
+	{
+		"chi"		"第1次"
+	}
+
+	"Spechud_TankPass2"
+	{
+		"chi"		"第2次"
+	}
+
+	"Spechud_TankPass3"
+	{
+		"chi"		"第3次"
+	}
+
+	"Spechud_TankPassN"
+	{
+		"#format"	"{1:i}"
+		"chi"		"第{1}次"
+	}
+
+	"Spechud_Ordinal1"
+	{
+		"chi"		"第1"
+	}
+
+	"Spechud_Ordinal2"
+	{
+		"chi"		"第2"
 	}
 }
