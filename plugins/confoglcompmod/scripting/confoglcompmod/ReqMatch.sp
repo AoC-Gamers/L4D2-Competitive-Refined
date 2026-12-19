@@ -24,7 +24,7 @@ static bool RM_joining[MAXPLAYERS + 1];
 static float RM_blockJoinsUntil;
 static float RM_nextCheck, RM_deferUntil;
 static Handle RM_hFwdMatchLoad, RM_hFwdMatchUnload, RM_beforeAutoUnload, RM_unloadedEx, RM_ready;
-static ConVar RM_maxDefer, RM_hFinishing;
+static ConVar RM_maxDefer, RM_hFinishing, RM_hOriginalBotGame;
 
 static ConVar
 	RM_hSbAllBotGame	   = null,
@@ -85,6 +85,7 @@ void RM_OnModuleStart()
 	RegAdminCmd("sm_fchmatch", RM_CMD_ChangeMatch, ADMFLAG_CONFIG, "Forces the match to be changed");
 
 	RM_hSbAllBotGame = FindConVar("sb_all_bot_game");
+	RM_hOriginalBotGame = CreateConVarEx("match_original_bot_game", "", "Internal sb_all_bot_game value before the first profile.", FCVAR_DONTRECORD | FCVAR_UNLOGGED | FCVAR_HIDDEN);
 
 	RM_hReloaded	 = FindConVarEx("match_reloaded");
 	if (RM_hReloaded == null)
@@ -122,7 +123,7 @@ void RM_OnModuleStart()
 			CVS_CancelChange();
 #endif
 			Configs_ClearProfile();
-			RM_hSbAllBotGame.SetInt(0);
+			RM_RestoreBotGame();
 			SetFailState("The match profile must load L4D2Lib before Confogl.");
 			return;
 		}
@@ -189,7 +190,7 @@ static void RM_ResumeChange(const char[] config)
 	if (RM_state == LGO_Match_Unloading)
 		RM_hFinishing.SetInt(1);
 	else
-		RM_hSbAllBotGame.SetInt(0);
+		RM_RestoreBotGame();
 }
 
 static bool RM_IsLoaded()
@@ -342,6 +343,29 @@ static void RM_NotifyReady(int revision)
 	Call_Finish();
 }
 
+// The first load already replaces Confogl, before profile tracking starts.
+// Keep the original through all replacements, including the final refresh.
+static void RM_HoldBotGame()
+{
+	char original[64];
+	RM_hOriginalBotGame.GetString(original, sizeof(original));
+	if (!original[0])
+	{
+		RM_hSbAllBotGame.GetString(original, sizeof(original));
+		RM_hOriginalBotGame.SetString(original);
+	}
+	PM_SetIfChanged(RM_hSbAllBotGame, "1");
+}
+
+static void RM_RestoreBotGame()
+{
+	char original[64];
+	RM_hOriginalBotGame.GetString(original, sizeof(original));
+	if (!original[0]) return;
+	RM_hOriginalBotGame.SetString("");
+	PM_SetIfChanged(RM_hSbAllBotGame, original);
+}
+
 static void RM_Match_Load(bool automatic = false)
 {
 	if (RM_bDebugEnabled || IsDebugEnabled())
@@ -354,7 +378,7 @@ static void RM_Match_Load(bool automatic = false)
 		return;
 	}
 
-	RM_hSbAllBotGame.SetInt(1);
+	RM_HoldBotGame();
 	char sBuffer[128];
 
 	if (!RM_bIsPluginsLoaded)
@@ -521,7 +545,7 @@ static void RM_FinishUnload()
 	if (RM_state != LGO_Match_Unloading || !RM_hFinishing.BoolValue) return;
 	RM_hFinishing.SetInt(0);
 	RM_state = LGO_Match_Unloaded;
-	RM_hSbAllBotGame.SetInt(0);
+	RM_RestoreBotGame();
 }
 
 // Optional Hibernation Manager forward. Other consumers still control their own veto.

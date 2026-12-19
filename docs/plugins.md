@@ -16,11 +16,11 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 
 | Server path | Version | Public API |
 | --- | --- | --- |
-| [`confoglcompmod.smx`](../plugins/confoglcompmod/README.md) | `3.1.1` | `confogl.inc` |
+| [`confoglcompmod.smx`](../plugins/confoglcompmod/README.md) | `3.1.2` | `confogl.inc` |
 | [`l4d_pause_message.smx`](../plugins/l4d_pause_message/README.md) | `1.0` | — |
 | [`left4dhooks.smx`](../plugins/left4dhooks/README.md) | `1.174` | `left4dhooks.inc`, `left4dhooks_anim.inc`, `left4dhooks_lux_library.inc`, `left4dhooks_silver.inc`, `left4dhooks_stocks.inc` |
 | [`match_vote.smx`](../plugins/match_vote/README.md) | `1.6.1` | `match_vote.inc` |
-| [`plugin_manager.smx`](../plugins/plugin_manager/README.md) | `1.2.0` | `plugin_manager.inc` |
+| [`plugin_manager.smx`](../plugins/plugin_manager/README.md) | `1.2.1` | `plugin_manager.inc` |
 
 ## Fixes (67)
 
@@ -219,9 +219,9 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/l4d_ci_ffblock.smx`](../plugins/l4d_ci_ffblock/README.md) | `1.1` | — |
 | [`optional/l4d_common_ragdolls_be_gone.smx`](../plugins/l4d_common_ragdolls_be_gone/README.md) | `1.1` | — |
 | [`optional/l4d_equalise_alarm_cars.smx`](../plugins/l4d_equalise_alarm_cars/README.md) | `3.8.1` | — |
-| [`optional/l4d_InfiniteReserveAmmo.smx`](../plugins/l4d_InfiniteReserveAmmo/README.md) | `1.0` | — |
+| [`optional/l4d_InfiniteReserveAmmo.smx`](../plugins/l4d_InfiniteReserveAmmo/README.md) | `1.0.1` | — |
 | [`optional/l4d_jockey_ledgehang.smx`](../plugins/l4d_jockey_ledgehang/README.md) | `1.3` | — |
-| [`optional/l4d_mapbased_cvars.smx`](../plugins/l4d_mapbased_cvars/README.md) | `0.1b` | — |
+| [`optional/l4d_mapbased_cvars.smx`](../plugins/l4d_mapbased_cvars/README.md) | `0.1.1` | — |
 | [`optional/l4d_no_cans.smx`](../plugins/l4d_no_cans/README.md) | `1.0` | — |
 | [`optional/l4d_pounceprotect.smx`](../plugins/l4d_pounceprotect/README.md) | `2.0` | — |
 | [`optional/l4d_reload_fix.smx`](../plugins/l4d_reload_fix/README.md) | `1.4` | — |
@@ -234,7 +234,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/l4d_texture_manager_block.smx`](../plugins/l4d_texture_manager_block/README.md) | `1.1` | — |
 | [`optional/l4d_thirdpersonshoulderblock.smx`](../plugins/l4d_thirdpersonshoulderblock/README.md) | `1.5` | — |
 | [`optional/l4d_weapon_limits.smx`](../plugins/l4d_weapon_limits/README.md) | `2.2.4` | — |
-| [`optional/l4dhots.smx`](../plugins/l4dhots/README.md) | `2.4` | — |
+| [`optional/l4dhots.smx`](../plugins/l4dhots/README.md) | `2.4.1` | — |
 | [`optional/lerpmonitor.smx`](../plugins/lerpmonitor/README.md) | `2.4.2` | `lerpmonitor.inc` |
 | [`optional/MeleeInTheSafeRoom.smx`](../plugins/MeleeInTheSafeRoom/README.md) | `3.1.0` | — |
 | [`optional/nm3_ladder_damage.smx`](../plugins/nm3_ladder_damage/README.md) | `1.3` | — |
@@ -249,11 +249,11 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/ratemonitor.smx`](../plugins/ratemonitor/README.md) | `2.6.3` | — |
 | [`optional/readyup.smx`](../plugins/readyup/README.md) | `10.4.1` | `readyup.inc`, `readyup_server_name.inc` |
 | [`optional/rock_stumble_block.smx`](../plugins/rock_stumble_block/README.md) | `2.0` | — |
-| [`optional/scavenge_gamemode.smx`](../plugins/scavenge_gamemode/README.md) | `1.2.3` | — |
+| [`optional/scavenge_gamemode.smx`](../plugins/scavenge_gamemode/README.md) | `1.2.4` | — |
 | [`optional/scavenge_no_starting_items.smx`](../plugins/scavenge_no_starting_items/README.md) | `1.0.1` | — |
 | [`optional/scavenge_quick_end.smx`](../plugins/scavenge_quick_end/README.md) | `3.1.2` | — |
 | [`optional/scavenge_readyup_meds.smx`](../plugins/scavenge_readyup_meds/README.md) | `1.0.0` | — |
-| [`optional/scavenge_rounds.smx`](../plugins/scavenge_rounds/README.md) | `1.0.1` | — |
+| [`optional/scavenge_rounds.smx`](../plugins/scavenge_rounds/README.md) | `1.0.2` | — |
 | [`optional/si_class_announce.smx`](../plugins/si_class_announce/README.md) | `1.0.6` | — |
 | [`optional/si_fire_immunity.smx`](../plugins/si_fire_immunity/README.md) | `3.3` | — |
 | [`optional/simple_witch_bonus.smx`](../plugins/simple_witch_bonus/README.md) | `0.9.3` | — |

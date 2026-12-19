@@ -1,11 +1,14 @@
 {
   "name": "L4D HOTs",
-  "version": "2.4",
+  "version": "2.4.1",
   "tags": [
     "gameplay"
   ],
   "dependencies": [
     "left4dhooks"
   ],
-  "install": "optional"
+  "install": "optional",
+  "optional_dependencies": [
+    "confoglcompmod"
+  ]
 }

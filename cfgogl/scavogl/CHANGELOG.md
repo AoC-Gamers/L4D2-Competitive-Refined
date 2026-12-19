@@ -8,6 +8,8 @@
 
 ### Refined integration — 2026-12-19
 
+- Track the match CFG names, lobby reservation setting and restart setting so Confogl restores the server values on unload.
+- Restore infected class limits, voted round settings and the temporary rematch delay on exit.
 - Enable private pin damage reports through Player Stats in `scav2v2` and `scav3v3`. Retire the separate Nosey Parker load.
 - Keep Scavenge scoring, the original gas can rules and the ScavOgl global filters. Use Refined’s Source Scramble extension.
 - Retain native scoring. Confogl 3 activates server settings automatically. Remove `confogl_setcvars` and the disabled settings for `confogl_SM_enable` and `confogl_waterslowdown`.

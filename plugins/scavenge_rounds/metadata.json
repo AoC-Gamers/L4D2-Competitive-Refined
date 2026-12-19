@@ -1,6 +1,6 @@
 {
   "name": "Scavenge Rounds",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "tags": [
     "scavogl"
   ],
@@ -11,6 +11,7 @@
   ],
   "optional_dependencies": [
     "confoglcompmod",
+    "plugin_manager",
     "readyup"
   ],
   "install": "optional"

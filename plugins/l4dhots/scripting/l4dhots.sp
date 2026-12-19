@@ -4,7 +4,43 @@
 #include <sourcemod>
 #include <left4dhooks>
 
-#define PLUGIN_VERSION "2.4"
+#undef REQUIRE_PLUGIN
+#include <confogl>
+#define REQUIRE_PLUGIN
+
+enum struct HealthOverride
+{
+	bool active;
+	int flags;
+	char original[64];
+
+	void Enable(ConVar cvar)
+	{
+		if (!this.active)
+		{
+			this.flags = cvar.Flags;
+			cvar.GetString(this.original, sizeof(this.original));
+			this.active = true;
+		}
+		cvar.Flags &= ~FCVAR_REPLICATED;
+		if (cvar.FloatValue != 0.0) cvar.IntValue = 0;
+	}
+
+	void Restore(ConVar cvar)
+	{
+		if (!this.active) return;
+		this.active = false;
+		cvar.Flags = this.flags;
+		char current[64];
+		cvar.GetString(current, sizeof(current));
+		if (!StrEqual(current, this.original)) cvar.SetString(this.original);
+	}
+}
+
+HealthOverride g_Pills, g_Adrenaline;
+bool g_HasConfogl, g_Configured;
+
+#define PLUGIN_VERSION "2.4.1"
 
 public Plugin myinfo = 
 {
@@ -62,8 +98,7 @@ public void OnPluginStart()
 	hCvarPillIncrement =	CreateConVar("l4d_pills_hot_increment",		"10",	"Increment amount for pills hot",	FCVAR_NOTIFY|FCVAR_SPONLY, true, 1.0);
 	hCvarPillTotal =		CreateConVar("l4d_pills_hot_total",			buffer,	"Total amount for pills hot",		FCVAR_NOTIFY|FCVAR_SPONLY, true, 0.0);
 	
-	if (hCvarPillHot.BoolValue) EnablePillHot();	
-	hCvarPillHot.AddChangeHook(PillHotChanged);
+	hCvarPillHot.AddChangeHook(HealingChanged);
 	
 	if (!g_bLeft4Dead2)
 		return;
@@ -76,14 +111,50 @@ public void OnPluginStart()
 	hCvarAdrenIncrement =	CreateConVar("l4d_adrenaline_hot_increment",	"15",	"Increment amount for adrenaline hot",	FCVAR_NOTIFY|FCVAR_SPONLY, true, 1.0);
 	hCvarAdrenTotal =		CreateConVar("l4d_adrenaline_hot_total",		buffer,	"Total amount for adrenaline hot",		FCVAR_NOTIFY|FCVAR_SPONLY, true, 0.0);
 	
-	if (hCvarAdrenHot.BoolValue) EnableAdrenHot();
-	hCvarAdrenHot.AddChangeHook(AdrenHotChanged);
+	hCvarAdrenHot.AddChangeHook(HealingChanged);
+}
+
+public void OnAllPluginsLoaded()
+{
+	g_HasConfogl = LibraryExists("confogl");
+}
+
+public void OnLibraryAdded(const char[] name)
+{
+	if (StrEqual(name, "confogl")) g_HasConfogl = true;
+}
+
+public void OnLibraryRemoved(const char[] name)
+{
+	if (StrEqual(name, "confogl")) g_HasConfogl = false;
+}
+
+public void OnConfigsExecuted()
+{
+	if (LGO_CanInitializeMap(g_HasConfogl)) ConfigureHealing();
+}
+
+public void LGO_OnMatchModeReady(const char[] config)
+{
+	ConfigureHealing();
+}
+
+void ConfigureHealing()
+{
+	g_Configured = true;
+	ApplyHealing();
+}
+
+public void LGO_OnMatchModeUnloaded()
+{
+	g_Configured = false;
+	ApplyHealing();
 }
 
 public void OnPluginEnd()
 {
-	if (hCvarPillHot.BoolValue) DisablePillHot();
-	if (g_bLeft4Dead2 && hCvarAdrenHot.BoolValue) DisableAdrenHot();
+	g_Pills.Restore(pain_pills_health_value);
+	g_Adrenaline.Restore(adrenaline_health_buffer);
 }
 
 public void OnMapStart()
@@ -216,66 +287,25 @@ void __HealTowardsMax(int client, int amount, int max)
  * ConVar Change
  */
 
-void PillHotChanged(ConVar convar, const char[] oldValue, const char[] newValue)
+void HealingChanged(ConVar convar, const char[] oldValue, const char[] newValue)
 {
-	bool newval = StringToInt(newValue)!=0;
-	if (newval && StringToInt(oldValue) ==0)
-	{
-		EnablePillHot();
-	}
-	else if (!newval && StringToInt(oldValue) != 0)
-	{
-		DisablePillHot();
-	}
+	if (g_Configured) ApplyHealing();
 }
 
-void AdrenHotChanged(ConVar convar, const char[] oldValue, const char[] newValue)
+void ApplyHealing()
 {
-	bool newval = StringToInt(newValue)!=0;
-	if (newval && StringToInt(oldValue) ==0)
-	{
-		EnableAdrenHot();
-	}
-	else if (!newval && StringToInt(oldValue) != 0)
-	{
-		DisableAdrenHot();
-	}
-}
+	bool pills = g_Configured && hCvarPillHot.BoolValue;
+	bool adrenaline = g_Configured && g_bLeft4Dead2 && hCvarAdrenHot.BoolValue;
 
-void EnablePillHot()
-{
-	pain_pills_health_value.Flags &= ~FCVAR_REPLICATED;
-	pain_pills_health_value.IntValue = 0;
-	
-	SwitchGeneralEventHooks(true);
-	SwitchPillHotEventHook(true);
-}
+	if (pills) g_Pills.Enable(pain_pills_health_value);
+	else g_Pills.Restore(pain_pills_health_value);
 
-void EnableAdrenHot()
-{
-	adrenaline_health_buffer.Flags &= ~FCVAR_REPLICATED;
-	adrenaline_health_buffer.IntValue = 0;
-	
-	SwitchGeneralEventHooks(true);
-	SwitchAdrenHotEventHook(true);
-}
+	if (adrenaline) g_Adrenaline.Enable(adrenaline_health_buffer);
+	else g_Adrenaline.Restore(adrenaline_health_buffer);
 
-void DisablePillHot()
-{
-	pain_pills_health_value.Flags &= FCVAR_REPLICATED;
-	pain_pills_health_value.RestoreDefault();
-	
-	SwitchGeneralEventHooks(hCvarAdrenHot.BoolValue);
-	SwitchPillHotEventHook(true);
-}
-
-void DisableAdrenHot()
-{
-	adrenaline_health_buffer.Flags &= FCVAR_REPLICATED;
-	adrenaline_health_buffer.RestoreDefault();
-	
-	SwitchGeneralEventHooks(hCvarPillHot.BoolValue);
-	SwitchAdrenHotEventHook(true);
+	SwitchGeneralEventHooks(pills || adrenaline);
+	SwitchPillHotEventHook(pills);
+	SwitchAdrenHotEventHook(adrenaline);
 }
 
 void SwitchPillHotEventHook(bool hook)

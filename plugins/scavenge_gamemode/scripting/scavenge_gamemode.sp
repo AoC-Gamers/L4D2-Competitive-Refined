@@ -6,6 +6,8 @@
 #include <builtinvotes>
 #include <left4dhooks>
 #undef REQUIRE_PLUGIN
+#include <confogl>
+#include <plugin_manager>
 #include <readyup>
 #define REQUIRE_PLUGIN
 
@@ -33,6 +35,8 @@ Handle
 	g_hVote;
 
 bool g_bReadyupAvailable;
+bool g_HasConfogl;
+StringMap g_OriginalLimits;
 bool g_bHunters;
 
 enum Mode
@@ -86,7 +90,7 @@ enum struct GameMode
 }
 
 GameMode
-	g_gmVote;
+	g_gmVote, g_PendingMode;
 
 /*****************************************************************
 			P L U G I N   I N F O
@@ -96,7 +100,7 @@ public Plugin myinfo =
 	name		= "Scavenge GameMode",
 	author		= "lechuga",
 	description = "Manages cvar related to the game mode and allows changing it",
-	version		= "1.2.3",
+	version		= "1.2.4",
 	url			= "https://github.com/AoC-Gamers/scavogl_rework"
 };
 
@@ -113,17 +117,20 @@ public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max
 
 public void OnAllPluginsLoaded()
 {
+	g_HasConfogl = LibraryExists("confogl");
 	g_bReadyupAvailable = LibraryExists("readyup");
 }
 
 public void OnLibraryAdded(const char[] sName)
 {
+	if (StrEqual(sName, "confogl")) g_HasConfogl = true;
 	if (StrEqual(sName, "readyup"))
 		g_bReadyupAvailable = true;
 }
 
 public void OnLibraryRemoved(const char[] sName)
 {
+	if (StrEqual(sName, "confogl")) g_HasConfogl = false;
 	if (StrEqual(sName, "readyup"))
 		g_bReadyupAvailable = false;
 }
@@ -191,12 +198,6 @@ public Action InfectedLimit(int iArgs)
 		return Plugin_Handled;
 	}
 
-	if (!L4D2_IsScavengeMode())
-	{
-		CReplyToCommand(CONSOLE, "%t %t", "Tag", "GameMode");
-		return Plugin_Handled;
-	}
-
 	char sGamemode[32];
 	GetCmdArg(1, sGamemode, sizeof(sGamemode));
 
@@ -211,18 +212,41 @@ public Action InfectedLimit(int iArgs)
 		return Plugin_Handled;
 	}
 
-	ChangeGameMode(gmTarget.mode, gmTarget.ishunter, false);
+	// The profile command may run before Confogl commits mp_gamemode and
+	// restores limits inherited from the preceding Versus profile.
+	if (!LGO_CanInitializeMap(g_HasConfogl))
+		g_PendingMode = gmTarget;
+	else if (L4D2_IsScavengeMode())
+		ChangeGameMode(gmTarget.mode, gmTarget.ishunter, false);
+	else
+		CReplyToCommand(CONSOLE, "%t %t", "Tag", "GameMode");
+
 	return Plugin_Handled;
+}
+
+public void LGO_OnMatchModeReady(const char[] config)
+{
+	if (g_PendingMode.mode != mode_none && g_cvarEnable.BoolValue && L4D2_IsScavengeMode())
+		ChangeGameMode(g_PendingMode.mode, g_PendingMode.ishunter, false);
+	g_PendingMode.mode = mode_none;
+}
+
+public void LGO_OnMatchModeUnloaded()
+{
+	g_PendingMode.mode = mode_none;
+	g_bHunters = false;
+	RestoreLimits();
 }
 
 public void OnPluginEnd()
 {
-	z_versus_hunter_limit.RestoreDefault();
-	z_versus_boomer_limit.RestoreDefault();
-	z_versus_smoker_limit.RestoreDefault();
-	z_versus_jockey_limit.RestoreDefault();
-	z_versus_charger_limit.RestoreDefault();
-	z_versus_spitter_limit.RestoreDefault();
+	RestoreLimits();
+}
+
+void RestoreLimits()
+{
+	PM_RestoreConVars(g_OriginalLimits);
+	delete g_OriginalLimits;
 }
 
 /*****************************************************************
@@ -480,19 +504,19 @@ void ChangeGameMode(Mode mode, bool bIshunter, bool bAnnounce = true)
 			PrintDebug("Setting limits for mode_1v1");
 			if (bIshunter)
 			{
-				z_versus_jockey_limit.SetInt(0);
+				PM_OverrideConVar(g_OriginalLimits, z_versus_jockey_limit, "0");
 				PrintDebug("Set z_versus_jockey_limit to 0");
 			}
 			else
 			{
-				z_versus_jockey_limit.SetInt(1);
+				PM_OverrideConVar(g_OriginalLimits, z_versus_jockey_limit, "1");
 				PrintDebug("Set z_versus_jockey_limit to 1");
 			}
 
-			z_versus_charger_limit.SetInt(0);
-			z_versus_smoker_limit.SetInt(0);
-			z_versus_boomer_limit.SetInt(0);
-			z_versus_spitter_limit.SetInt(0);
+			PM_OverrideConVar(g_OriginalLimits, z_versus_charger_limit, "0");
+			PM_OverrideConVar(g_OriginalLimits, z_versus_smoker_limit, "0");
+			PM_OverrideConVar(g_OriginalLimits, z_versus_boomer_limit, "0");
+			PM_OverrideConVar(g_OriginalLimits, z_versus_spitter_limit, "0");
 			PrintDebug("Set other limits to 0");
 		}
 		case mode_2v2:
@@ -500,22 +524,22 @@ void ChangeGameMode(Mode mode, bool bIshunter, bool bAnnounce = true)
 			PrintDebug("Setting limits for mode_2v2");
 			if (bIshunter)
 			{
-				z_versus_hunter_limit.SetInt(2);
-				z_versus_jockey_limit.SetInt(0);
-				z_versus_charger_limit.SetInt(0);
+				PM_OverrideConVar(g_OriginalLimits, z_versus_hunter_limit, "2");
+				PM_OverrideConVar(g_OriginalLimits, z_versus_jockey_limit, "0");
+				PM_OverrideConVar(g_OriginalLimits, z_versus_charger_limit, "0");
 				PrintDebug("Set z_versus_hunter_limit to 2, z_versus_jockey_limit and z_versus_charger_limit to 0");
 			}
 			else
 			{
-				z_versus_hunter_limit.SetInt(1);
-				z_versus_jockey_limit.SetInt(1);
-				z_versus_charger_limit.SetInt(1);
+				PM_OverrideConVar(g_OriginalLimits, z_versus_hunter_limit, "1");
+				PM_OverrideConVar(g_OriginalLimits, z_versus_jockey_limit, "1");
+				PM_OverrideConVar(g_OriginalLimits, z_versus_charger_limit, "1");
 				PrintDebug("Set z_versus_hunter_limit, z_versus_jockey_limit, and z_versus_charger_limit to 1");
 			}
 
-			z_versus_smoker_limit.SetInt(0);
-			z_versus_boomer_limit.SetInt(0);
-			z_versus_spitter_limit.SetInt(0);
+			PM_OverrideConVar(g_OriginalLimits, z_versus_smoker_limit, "0");
+			PM_OverrideConVar(g_OriginalLimits, z_versus_boomer_limit, "0");
+			PM_OverrideConVar(g_OriginalLimits, z_versus_spitter_limit, "0");
 			PrintDebug("Set other limits to 0");
 		}
 		case mode_3v3:
@@ -523,23 +547,23 @@ void ChangeGameMode(Mode mode, bool bIshunter, bool bAnnounce = true)
 			PrintDebug("Setting limits for mode_3v3");
 			if (bIshunter)
 			{
-				z_versus_hunter_limit.SetInt(3);
-				z_versus_smoker_limit.SetInt(0);
-				z_versus_jockey_limit.SetInt(0);
-				z_versus_charger_limit.SetInt(0);
+				PM_OverrideConVar(g_OriginalLimits, z_versus_hunter_limit, "3");
+				PM_OverrideConVar(g_OriginalLimits, z_versus_smoker_limit, "0");
+				PM_OverrideConVar(g_OriginalLimits, z_versus_jockey_limit, "0");
+				PM_OverrideConVar(g_OriginalLimits, z_versus_charger_limit, "0");
 				PrintDebug("Set z_versus_hunter_limit to 3, z_versus_smoker_limit, z_versus_jockey_limit, and z_versus_charger_limit to 0");
 			}
 			else
 			{
-				z_versus_hunter_limit.SetInt(1);
-				z_versus_smoker_limit.SetInt(1);
-				z_versus_jockey_limit.SetInt(1);
-				z_versus_charger_limit.SetInt(1);
+				PM_OverrideConVar(g_OriginalLimits, z_versus_hunter_limit, "1");
+				PM_OverrideConVar(g_OriginalLimits, z_versus_smoker_limit, "1");
+				PM_OverrideConVar(g_OriginalLimits, z_versus_jockey_limit, "1");
+				PM_OverrideConVar(g_OriginalLimits, z_versus_charger_limit, "1");
 				PrintDebug("Set z_versus_hunter_limit, z_versus_smoker_limit, z_versus_jockey_limit, and z_versus_charger_limit to 1");
 			}
 
-			z_versus_boomer_limit.SetInt(0);
-			z_versus_spitter_limit.SetInt(0);
+			PM_OverrideConVar(g_OriginalLimits, z_versus_boomer_limit, "0");
+			PM_OverrideConVar(g_OriginalLimits, z_versus_spitter_limit, "0");
 			PrintDebug("Set z_versus_boomer_limit and z_versus_spitter_limit to 0");
 		}
 		case mode_4v4:
@@ -547,22 +571,22 @@ void ChangeGameMode(Mode mode, bool bIshunter, bool bAnnounce = true)
 			PrintDebug("Setting limits for mode_4v4");
 			if (bIshunter)
 			{
-				z_versus_hunter_limit.SetInt(4);
-				z_versus_boomer_limit.SetInt(0);
-				z_versus_smoker_limit.SetInt(0);
-				z_versus_jockey_limit.SetInt(0);
-				z_versus_charger_limit.SetInt(0);
-				z_versus_spitter_limit.SetInt(0);
+				PM_OverrideConVar(g_OriginalLimits, z_versus_hunter_limit, "4");
+				PM_OverrideConVar(g_OriginalLimits, z_versus_boomer_limit, "0");
+				PM_OverrideConVar(g_OriginalLimits, z_versus_smoker_limit, "0");
+				PM_OverrideConVar(g_OriginalLimits, z_versus_jockey_limit, "0");
+				PM_OverrideConVar(g_OriginalLimits, z_versus_charger_limit, "0");
+				PM_OverrideConVar(g_OriginalLimits, z_versus_spitter_limit, "0");
 				PrintDebug("Set z_versus_hunter_limit to 4, other limits to 0");
 			}
 			else
 			{
-				z_versus_hunter_limit.SetInt(1);
-				z_versus_boomer_limit.SetInt(1);
-				z_versus_smoker_limit.SetInt(1);
-				z_versus_jockey_limit.SetInt(1);
-				z_versus_charger_limit.SetInt(1);
-				z_versus_spitter_limit.SetInt(1);
+				PM_OverrideConVar(g_OriginalLimits, z_versus_hunter_limit, "1");
+				PM_OverrideConVar(g_OriginalLimits, z_versus_boomer_limit, "1");
+				PM_OverrideConVar(g_OriginalLimits, z_versus_smoker_limit, "1");
+				PM_OverrideConVar(g_OriginalLimits, z_versus_jockey_limit, "1");
+				PM_OverrideConVar(g_OriginalLimits, z_versus_charger_limit, "1");
+				PM_OverrideConVar(g_OriginalLimits, z_versus_spitter_limit, "1");
 				PrintDebug("Set all limits to 1");
 			}
 		}

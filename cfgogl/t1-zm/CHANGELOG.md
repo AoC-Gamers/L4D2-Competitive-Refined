@@ -8,6 +8,7 @@
 
 ### Refined integration — 2026-12-19
 
+- Track the match CFG names, lobby reservation setting and restart setting so Confogl restores the server values on unload.
 - Keep the Tier 1 weapon rules and reuse the ZoneMod filters.
 - Retain native scoring. Confogl 3 activates server settings automatically. Remove `confogl_setcvars` and the disabled settings for `confogl_SM_enable`, `confogl_waterslowdown` and `confogl_boss_unprohibit`.
 - Load Player Skills followed by Player Stats from the mode’s `shared_plugins.cfg`. The standalone L4D2 CVar Tracking plugin checks client settings independently of match loading.

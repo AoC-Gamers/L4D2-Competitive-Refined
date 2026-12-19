@@ -1,8 +1,12 @@
 {
   "name": "Infinite Reserve Ammo",
-  "version": "1.0",
+  "version": "1.0.1",
   "tags": [
     "practiceogl"
   ],
-  "install": "optional"
+  "install": "optional",
+  "optional_dependencies": [
+    "confoglcompmod",
+    "plugin_manager"
+  ]
 }

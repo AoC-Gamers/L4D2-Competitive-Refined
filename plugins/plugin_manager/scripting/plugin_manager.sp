@@ -20,7 +20,7 @@ public Plugin myinfo =
 {
 	name = "Plugin Manager",
 	author = "Sir (heavily influenced by keyCat)",
-	version = "1.2.0",
+	version = "1.2.1",
 	description = "Unloads plugins from last to first loaded while keeping a protected list loaded at all times.",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 }

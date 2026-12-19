@@ -4,9 +4,9 @@ Loads convars on map-load, based on currently active map and confogl config.
 
 Build with `make deps-smx` and `make build-smx` from the repository root. The server ZIP installs `addons/sourcemod/plugins/optional/l4d_mapbased_cvars.smx` under `competitive/`.
 
-Required providers declared by the SMX include `left4dhooks.smx`, `sdkhooks.ext`, `sdktools.ext`.
+Supply `cfg/mapcvars.txt` or a profile-specific `cfg/cfgogl/<id>/mapcvars.txt`. Use `confogl_addcvar l4d_mapcvars_configdir <id>` in a profile so Confogl restores the server directory on exit.
 
-Supply `cfg/mapcvars.txt` or a profile-specific `cfg/cfgogl/<id>/mapcvars.txt` selected by `l4d_mapcvars_configdir`.
+The loader waits for the profile to be ready. Map values temporarily override the active profile settings. It restores the profile values before changing directories, ending the map or releasing the profile. Confogl then restores the original server settings or applies the next profile. Standalone installations read the file after server configuration.
 
 ## Credits and source code
 

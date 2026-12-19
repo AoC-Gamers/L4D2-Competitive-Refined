@@ -22,9 +22,13 @@
 */
 #include <sourcemod>
 #include <sdktools>
+#undef REQUIRE_PLUGIN
+#include <confogl>
+#include <plugin_manager>
+#define REQUIRE_PLUGIN
 #pragma semicolon 1
 
-#define PLUGIN_VERSION "1.0"
+#define PLUGIN_VERSION "1.0.1"
 #define M60_CLASS "weapon_rifle_m60"
 
 //GUNS
@@ -68,7 +72,7 @@ public OnPluginStart()
 	//PLUGIN CVARS
 	CreateConVar("l4d2_ira_version", PLUGIN_VERSION, "Plugin's Version", FCVAR_NONE|FCVAR_SPONLY|FCVAR_NOTIFY|FCVAR_DONTRECORD);
 	g_hEnable = CreateConVar("l4d2_ira_enable", "1", "Turns the plugin on/off.(works with l4d1 as well)", FCVAR_NONE,true,0.0, true, 1.0);
-	HookConVarChange(g_hEnable, CvarOff);
+	HookConVarChange(g_hEnable, OnAmmoEnabledChanged);
 	
 	//GUNS
 	autoshotguns = CreateConVar("IRA_autoshotguns_enable", "1", "Infinite Reserve for AutoShotguns", FCVAR_NONE);
@@ -92,132 +96,101 @@ public OnPluginStart()
 	
 	// AutoExecConfig(true, "l4d_infinite_reserve_ammo", "sourcemod");
 }
-public OnAllPluginsLoaded()
+
+StringMap g_OriginalAmmo;
+bool g_HasConfogl;
+bool g_Configured;
+
+public void OnAllPluginsLoaded()
 {
-	//Enable for Left 4 Dead 2
-	if (GetConVarInt(g_hEnable)==1 && MOD==2)
+	g_HasConfogl = LibraryExists("confogl");
+}
+
+public void OnLibraryAdded(const char[] name)
+{
+	if (StrEqual(name, "confogl")) g_HasConfogl = true;
+}
+
+public void OnLibraryRemoved(const char[] name)
+{
+	if (StrEqual(name, "confogl")) g_HasConfogl = false;
+}
+
+public void OnConfigsExecuted()
+{
+	if (LGO_CanInitializeMap(g_HasConfogl)) ConfigureAmmo();
+}
+
+public void LGO_OnMatchModeReady(const char[] config)
+{
+	ConfigureAmmo();
+}
+
+public void OnMapEnd()
+{
+	g_Configured = false;
+}
+
+public void LGO_OnMatchModeUnloaded()
+{
+	g_Configured = false;
+	RestoreAmmo();
+}
+
+public void OnPluginEnd()
+{
+	RestoreAmmo();
+}
+
+void RestoreAmmo()
+{
+	PM_RestoreConVars(g_OriginalAmmo);
+	delete g_OriginalAmmo;
+}
+
+void ConfigureAmmo()
+{
+	g_Configured = true;
+	if (!GetConVarBool(g_hEnable)) return;
+
+	if (GetConVarBool(rifle)) OverrideAmmo("ammo_assaultrifle_max");
+	if (GetConVarBool(smgs)) OverrideAmmo("ammo_smg_max");
+	if (GetConVarBool(hrifle)) OverrideAmmo("ammo_huntingrifle_max");
+
+	if (MOD == 1)
 	{
-		if (GetConVarBool(rifle))
-			SetConVarInt(FindConVar("ammo_assaultrifle_max"), -2);
-		else
-			ResetConVar(FindConVar("ammo_assaultrifle_max"), true, true);
-		//---------------
-		if (GetConVarBool(smgs))
-			SetConVarInt(FindConVar("ammo_smg_max"), -2);
-		else
-			ResetConVar(FindConVar("ammo_smg_max"), true, true);
-		//---------------
-		if (GetConVarBool(autoshotguns))
-			SetConVarInt(FindConVar("ammo_autoshotgun_max"), -2);
-		else
-			ResetConVar(FindConVar("ammo_autoshotgun_max"), true, true);
-		//---------------
-		if (GetConVarBool(hrifle))
-			SetConVarInt(FindConVar("ammo_huntingrifle_max"), -2);
-		else
-			ResetConVar(FindConVar("ammo_huntingrifle_max"), true, true);
-		//---------------
-		if (GetConVarBool(sniperrifle))
-			SetConVarInt(FindConVar("ammo_sniperrifle_max"), -2);
-		else
-			ResetConVar(FindConVar("ammo_sniperrifle_max"), true, true);
-		//---------------
-		if (GetConVarBool(noobtube))
-			SetConVarInt(FindConVar("ammo_grenadelauncher_max"), -2);
-		else
-			ResetConVar(FindConVar("ammo_grenadelauncher_max"), true, true);
-		//---------------
-		if (GetConVarBool(m60rifle))
-			SetConVarInt(FindConVar("ammo_m60_max"), -2);
-		else
-			ResetConVar(FindConVar("ammo_m60_max"), true, true);
-		//---------------
-		if (GetConVarBool(pumpshotguns))
-			SetConVarInt(FindConVar("ammo_shotgun_max"), -2);
-		else
-			ResetConVar(FindConVar("ammo_shotgun_max"), true, true);
-		//---------------
-		
-		if(GetConVarInt(pipes)>0)
-			SetConVarInt(FindConVar("ammo_pipebomb_max"), -2);
-		else
-			SetConVarInt(FindConVar("ammo_pipebomb_max"), -1);
-		//---------------
-		if(GetConVarInt(molly)>0)
-			SetConVarInt(FindConVar("ammo_molotov_max"), -2);
-		else
-			SetConVarInt(FindConVar("ammo_molotov_max"), 1);
-		//---------------
-		if(GetConVarInt(bile)>0)
-			SetConVarInt(FindConVar("ammo_vomitjar_max"), -2);
-		else
-			SetConVarInt(FindConVar("ammo_vomitjar_max"), 1);
-		//---------------
-		if (GetConVarBool(minigun))
-		{
-			//For Both the l4d1 Minigun and Mounted Machine Gun. There are few more cvars here..
-			//-but I'm lasy besides it not really that important :D
-			SetConVarFloat(FindConVar("z_minigun_cooldown_time"), 0.1);
-			SetConVarInt(FindConVar("mounted_gun_cooldown_time"), 1);
-			SetConVarInt(FindConVar("mounted_gun_overheat_penalty_time"), 1);
-			SetConVarInt(FindConVar("ammo_minigun_max"), 9999);
-		}
+		if (GetConVarBool(pumpshotguns) || GetConVarBool(autoshotguns)) OverrideAmmo("ammo_buckshot_max");
+		return;
 	}
-	else if(GetConVarInt(g_hEnable)==0 && MOD==2)
+
+	if (GetConVarBool(pumpshotguns)) OverrideAmmo("ammo_shotgun_max");
+	if (GetConVarBool(autoshotguns)) OverrideAmmo("ammo_autoshotgun_max");
+	if (GetConVarBool(sniperrifle)) OverrideAmmo("ammo_sniperrifle_max");
+	if (GetConVarBool(noobtube)) OverrideAmmo("ammo_grenadelauncher_max");
+	if (GetConVarBool(m60rifle)) OverrideAmmo("ammo_m60_max");
+	if (GetConVarInt(pipes) > 0) OverrideAmmo("ammo_pipebomb_max");
+	if (GetConVarInt(molly) > 0) OverrideAmmo("ammo_molotov_max");
+	if (GetConVarInt(bile) > 0) OverrideAmmo("ammo_vomitjar_max");
+	if (GetConVarBool(minigun))
 	{
-		ResetConVar(FindConVar("ammo_assaultrifle_max"), true, true);
-		ResetConVar(FindConVar("ammo_smg_max"), true, true);
-		ResetConVar(FindConVar("ammo_autoshotgun_max"), true, true);
-		ResetConVar(FindConVar("ammo_huntingrifle_max"), true, true);
-		ResetConVar(FindConVar("ammo_sniperrifle_max"), true, true);
-		ResetConVar(FindConVar("ammo_grenadelauncher_max"), true, true);
-		ResetConVar(FindConVar("ammo_m60_max"), true, true);
-		ResetConVar(FindConVar("ammo_shotgun_max"), true, true);
-		//THROWABLES
-		SetConVarInt(FindConVar("ammo_pipebomb_max"), 1);
-		SetConVarInt(FindConVar("ammo_molotov_max"), 1);
-		SetConVarInt(FindConVar("ammo_vomitjar_max"), 1);
-		//Miniguns
-		ResetConVar(FindConVar("z_minigun_cooldown_time"), true, true);
-		ResetConVar(FindConVar("mounted_gun_cooldown_time"), true, true);
-		ResetConVar(FindConVar("mounted_gun_overheat_penalty_time"), true, true);
-		ResetConVar(FindConVar("ammo_minigun_max"), true, true);
-	}
-	//Enable for L4D1
-	if(GetConVarInt(g_hEnable)==1 && MOD==1)
-	{
-		SetConVarInt(FindConVar("ammo_assaultrifle_max"), -2);
-		SetConVarInt(FindConVar("ammo_smg_max"), -2);
-		SetConVarInt(FindConVar("ammo_huntingrifle_max"), -2);
-		SetConVarInt(FindConVar("ammo_buckshot_max"), -2);
-		if (GetConVarBool(rifle))
-			SetConVarInt(FindConVar("ammo_assaultrifle_max"), -2);
-		else
-			ResetConVar(FindConVar("ammo_assaultrifle_max"), true, true);
-		
-		if (GetConVarBool(smgs))
-			SetConVarInt(FindConVar("ammo_smg_max"), -2);
-		else
-			ResetConVar(FindConVar("ammo_smg_max"), true, true);
-		
-		if (GetConVarBool(hrifle))
-			SetConVarInt(FindConVar("ammo_huntingrifle_max"), -2);
-		else
-		ResetConVar(FindConVar("ammo_huntingrifle_max"), true, true);
-		
-		if (GetConVarBool(pumpshotguns) || GetConVarBool(autoshotguns))
-			SetConVarInt(FindConVar("ammo_buckshot_max"), -2);
-		else
-			ResetConVar(FindConVar("ammo_buckshot_max"), true, true);
-	}
-	else if(GetConVarInt(g_hEnable)==0 && MOD==1)
-	{
-		ResetConVar(FindConVar("ammo_assaultrifle_max"), true, true);
-		ResetConVar(FindConVar("ammo_smg_max"), true, true);
-		ResetConVar(FindConVar("ammo_huntingrifle_max"), true, true);
-		ResetConVar(FindConVar("ammo_buckshot_max"), true, true);
+		OverrideAmmo("z_minigun_cooldown_time", "0.1");
+		OverrideAmmo("mounted_gun_cooldown_time", "1");
+		OverrideAmmo("mounted_gun_overheat_penalty_time", "1");
+		OverrideAmmo("ammo_minigun_max", "9999");
 	}
 }
+
+void OverrideAmmo(const char[] name, const char[] target = "-2")
+{
+	PM_OverrideConVar(g_OriginalAmmo, FindConVar(name), target);
+}
+
+void OnAmmoEnabledChanged(ConVar convar, const char[] oldValue, const char[] newValue)
+{
+	if (!convar.BoolValue) RestoreAmmo();
+	else if (g_Configured) ConfigureAmmo();
+}
+
 RemoveFlags()
 {
 	new FLAG = GetCommandFlags("give");
@@ -235,7 +208,7 @@ public Action:Event_WeaponFire(Handle:event, const String:name[], bool:dontBroad
 	new client = GetClientOfUserId(GetEventInt(event, "userid"));
 	GetEventString(event, "weapon", weapon, sizeof(weapon));
 	
-	if (GetConVarInt(g_hEnable)==1)
+	if (g_Configured && GetConVarInt(g_hEnable)==1)
 	{
 		if(client > 0 && IsClientInGame(client) && IsPlayerAlive(client) && GetClientTeam(client) == 2)
 		{
@@ -267,7 +240,7 @@ public Action:Event_WeaponFire(Handle:event, const String:name[], bool:dontBroad
 
 public Action:OnPlayerRunCmd(i_Client, &i_Buttons, &i_Impulse, Float:f_Velocity[3], Float:f_Angles[3], &i_Weapon)
 {
-	if(GetConVarInt(g_hEnable)==1 && GetConVarBool(m60rifle))
+	if(g_Configured && MOD == 2 && GetConVarInt(g_hEnable)==1 && GetConVarBool(m60rifle))
 	{
 		if (i_Buttons & IN_ATTACK)
 		{
@@ -293,49 +266,6 @@ public Action:OnPlayerRunCmd(i_Client, &i_Buttons, &i_Impulse, Float:f_Velocity[
 					PrintHintText(i_Client, "You can pick your m60 back up and reload it.");
 				}
 			}
-		}
-	}
-}
-
-// If the enable convar is turned off in game --this should work for the most part
-public CvarOff(Handle:convar, const String:oldValue[], const String:newValue[])
-{
-	if (convar == g_hEnable)
-	{
-		new oldval = StringToInt(oldValue);
-		new newval = StringToInt(newValue);
-		if (newval == oldval)
-			return;
-		if (newval < 0 || newval > 1)
-		{
-			SetConVarInt(g_hEnable, oldval);
-		}
-		else if (newval==0 && MOD==2)
-		{
-			ResetConVar(FindConVar("ammo_assaultrifle_max"), true, true);
-			ResetConVar(FindConVar("ammo_smg_max"), true, true);
-			ResetConVar(FindConVar("ammo_autoshotgun_max"), true, true);
-			ResetConVar(FindConVar("ammo_huntingrifle_max"), true, true);
-			ResetConVar(FindConVar("ammo_sniperrifle_max"), true, true);
-			ResetConVar(FindConVar("ammo_grenadelauncher_max"), true, true);
-			ResetConVar(FindConVar("ammo_m60_max"), true, true);
-			ResetConVar(FindConVar("ammo_shotgun_max"), true, true);
-			//Miniguns
-			ResetConVar(FindConVar("z_minigun_cooldown_time"),true, true);
-			ResetConVar(FindConVar("mounted_gun_cooldown_time"), true, true);
-			ResetConVar(FindConVar("mounted_gun_overheat_penalty_time"), true, true);
-			ResetConVar(FindConVar("ammo_minigun_max"), true, true);
-			SetConVarInt(FindConVar("ammo_pipebomb_max"), 1);
-			SetConVarInt(FindConVar("ammo_molotov_max"), 1);
-			SetConVarInt(FindConVar("ammo_vomitjar_max"), 1);
-		}
-		//l4d1
-		else if(newval==0 && MOD==1)
-		{
-			ResetConVar(FindConVar("ammo_assaultrifle_max"), true, true);
-			ResetConVar(FindConVar("ammo_smg_max"), true, true);
-			ResetConVar(FindConVar("ammo_huntingrifle_max"), true, true);
-			ResetConVar(FindConVar("ammo_buckshot_max"), true, true);
 		}
 	}
 }

@@ -1,5 +1,10 @@
 # Confogl changelog
 
+## 3.1.2 — 2026-12-19
+
+- Save the server's original `sb_all_bot_game` before loading plugins. Keep it across profile changes and restore it after the final refresh or a failed switch.
+- Track the bundled profiles' match CFG names, lobby reservation setting and restart setting through `confogl_addcvar`.
+
 ## 3.1.1 — 2026-12-19
 
 - Switch directly between match profiles without reloading the idle plugin set in between. Keep the existing off CFGs. Final unloads still refresh SourceMod so the server returns to its normal plugin set.

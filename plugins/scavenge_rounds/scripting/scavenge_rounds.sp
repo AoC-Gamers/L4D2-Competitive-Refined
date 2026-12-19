@@ -7,6 +7,7 @@
 #include <builtinvotes>
 #undef REQUIRE_PLUGIN
 #include <confogl>
+#include <plugin_manager>
 #include <readyup>
 #define REQUIRE_PLUGIN
 
@@ -19,6 +20,12 @@ ConVar
 	g_cvarEnable,
 	g_cvarRounds,
 	g_cvarRestartRound;
+
+StringMap g_OriginalRounds;
+StringMap g_OriginalDelay;
+int g_OriginalRoundLimit;
+bool g_RoundLimitChanged;
+bool g_Restoring;
 
 Handle
 	g_hVote,
@@ -41,7 +48,7 @@ public Plugin myinfo =
 	name		= "Scavenge Rounds",
 	author		= "lechuga",
 	description = "Allows you to adjust the number of rounds",
-	version		= "1.0.1",
+	version		= "1.0.2",
 	url			= "https://github.com/lechuga16/scavogl_rework"
 };
 
@@ -198,7 +205,9 @@ public void MatchVoteResultHandler(Handle vote, int num_votes, int num_clients, 
 			if (item_info[i][BUILTINVOTEINFO_ITEM_VOTES] > (num_votes / 2))
 			{
 				DisplayBuiltinVotePass2(vote, "VotePassed");
-				g_cvarRounds.SetInt(g_iVoteRounds);
+				char value[12];
+				IntToString(g_iVoteRounds, value, sizeof(value));
+				PM_OverrideConVar(g_OriginalRounds, g_cvarRounds, value);
 				g_iVoteRounds = 0;
 				return;
 			}
@@ -208,17 +217,43 @@ public void MatchVoteResultHandler(Handle vote, int num_votes, int num_clients, 
 	DisplayBuiltinVoteFail(vote, BuiltinVoteFail_Loses);
 }
 
+public void OnMapEnd()
+{
+	g_RoundLimitChanged = false;
+	RestoreFinishDelay();
+}
+
+public void LGO_OnMatchModeUnloaded()
+{
+	RestoreRounds();
+}
+
+void RestoreFinishDelay()
+{
+	delete g_hRestartTimer;
+	PM_RestoreConVars(g_OriginalDelay);
+	delete g_OriginalDelay;
+}
+
+void RestoreRounds()
+{
+	RestoreFinishDelay();
+	g_Restoring = true;
+	PM_RestoreConVars(g_OriginalRounds);
+	delete g_OriginalRounds;
+	g_Restoring = false;
+	if (g_RoundLimitChanged)
+	{
+		g_RoundLimitChanged = false;
+		GameRules_SetProp("m_nRoundLimit", g_OriginalRoundLimit);
+	}
+}
+
 public void OnPluginEnd()
 {
-	FindConVar("scavenge_match_finished_delay").RestoreDefault();
+	RestoreRounds();
 
-	if (g_hRestartTimer != null)
-	{
-		delete g_hRestartTimer;
-		g_hRestartTimer = null;
-	}
-
-	if (!IsBuiltinVoteInProgress())
+	if (g_hVote == null || !IsBuiltinVoteInProgress())
 		return;
 
 	CancelBuiltinVote();
@@ -228,6 +263,8 @@ public void OnPluginEnd()
 
 public void OnRoundsChange(ConVar Convar, const char[] sOldValue, const char[] sNewValue)
 {
+	// Restoring a voted setting must not trigger another round restart.
+	if (g_Restoring) return;
 	int iNewValue = StringToInt(sNewValue);
 
 	switch (iNewValue)
@@ -255,10 +292,19 @@ void Event_ScavengeRoundStart(Event event, const char[] name, bool dontBroadcast
 	if (!g_bConfoglAvailable || !LGO_IsMatchModeLoaded())
 		return;
 
-	if (GameRules_GetProp("m_nRoundLimit") == g_cvarRounds.IntValue)
-		return;
+	SetRoundLimit(g_cvarRounds.IntValue);
+}
 
-	GameRules_SetProp("m_nRoundLimit", g_cvarRounds.IntValue);
+void SetRoundLimit(int rounds)
+{
+	int current = GameRules_GetProp("m_nRoundLimit");
+	if (current == rounds) return;
+	if (!g_RoundLimitChanged)
+	{
+		g_OriginalRoundLimit = current;
+		g_RoundLimitChanged = true;
+	}
+	GameRules_SetProp("m_nRoundLimit", rounds);
 }
 
 public void Event_ScavMatchFinished(Event event, const char[] name, bool dontBroadcast)
@@ -269,7 +315,7 @@ public void Event_ScavMatchFinished(Event event, const char[] name, bool dontBro
 	if (g_hRestartTimer != null)
 		delete g_hRestartTimer;
 
-	FindConVar("scavenge_match_finished_delay").SetInt(30);
+	PM_OverrideConVar(g_OriginalDelay, FindConVar("scavenge_match_finished_delay"), "30");
 	g_iTimerRestartMatch = 10;
 	g_hRestartTimer = CreateTimer(1.0, Timer_RestartMatch, _, TIMER_REPEAT);
 }
@@ -283,6 +329,7 @@ Action Timer_RestartMatch(Handle Timer)
 	if(g_iTimerRestartMatch == 0)
 	{
 		g_hRestartTimer = null;
+		RestoreFinishDelay();
 		L4D2_Rematch();
 		return Plugin_Stop;
 	}
@@ -300,7 +347,7 @@ Action Timer_RestartMatch(Handle Timer)
  */
 void ChangeRounds(int iRounds)
 {
-	GameRules_SetProp("m_nRoundLimit", iRounds);
+	SetRoundLimit(iRounds);
 
 	ResetRoundNumber();
 	PrintDebug("Rounds changed to %d", iRounds);

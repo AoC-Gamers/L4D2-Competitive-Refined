@@ -41,6 +41,23 @@ stock void PM_SetIfChanged(ConVar cvar, const char[] target)
 	if (!StrEqual(current, target)) cvar.SetString(target);
 }
 
+// A plugin owns this snapshot until it releases its temporary changes.
+// Repeated changes must keep the value from before the first write.
+stock void PM_OverrideConVar(StringMap &originals, ConVar cvar, const char[] target)
+{
+	if (cvar == null) return;
+
+	char current[PM_CVAR_VALUE_LENGTH];
+	cvar.GetString(current, sizeof(current));
+	if (StrEqual(current, target)) return;
+
+	char name[PM_CVAR_NAME_LENGTH];
+	cvar.GetName(name, sizeof(name));
+	if (originals == null) originals = new StringMap();
+	originals.SetString(name, current, false);
+	cvar.SetString(target);
+}
+
 stock void PM_RestoreOne(StringMap originals, const char[] name)
 {
 	char value[PM_CVAR_VALUE_LENGTH];

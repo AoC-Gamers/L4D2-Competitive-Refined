@@ -8,6 +8,8 @@
 
 ### Refined integration — 2026-12-19
 
+- Track the match CFG names, lobby reservation setting and restart setting so Confogl restores the server values on unload.
+- Let Confogl restore the map settings directory on profile exit. Apply map overrides after profile setup.
 - Split each profile into its own `shared_cvars.cfg`, `shared_plugins.cfg` and `shared_settings.cfg`. Keep the original command order, plugin order and map data for each mode.
 - Replace `l4d2_scoremod.smx` with Scoremod+ (`l4d2_hybrid_scoremod.smx`) in legacy mode (`smplus_mode 0`) for bonus calculation.
 - Load Player Skills before Player Stats in `shared_plugins.cfg` so both follow the match lifecycle.

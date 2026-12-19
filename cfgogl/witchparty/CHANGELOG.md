@@ -8,6 +8,8 @@
 
 ### Refined integration — 2026-12-19
 
+- Track the match CFG names, lobby reservation setting and restart setting so Confogl restores the server values on unload.
+- Let Confogl restore the map settings directory on profile exit. Apply map overrides after profile setup.
 - Enable private pin damage reports through Player Stats in `wp2v2` and `wp3v3`. Retire the separate Nosey Parker load.
 - Keep the original WitchParty filters and Witch bonus through Penalty Bonus. Use Player Skills for Witch crown events.
 - Retain native scoring. Confogl 3 activates server settings automatically. Remove `confogl_setcvars` and the disabled settings for `confogl_SM_enable` and `confogl_waterslowdown`.

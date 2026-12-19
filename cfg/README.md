@@ -74,6 +74,12 @@ All selectable profiles use `confogl_addcvar l4d_ready_enabled 1` for manual rea
 
 Profiles keep `confogl_addcvar l4d_ready_survivor_freeze 0` so survivors can move inside the saferoom. ReadyUp defaults to freezing survivors. The countdown and sound settings use the server’s current values. [ReadyUp defaults](../plugins/readyup/scripting/readyup/setup.inc) are `l4d_ready_delay 3`, `l4d_ready_enable_sound 1` and `l4d_ready_chuckle 0`.
 
+### Temporary ConVars
+
+Register fixed profile settings with `confogl_addcvar`, including `l4d_mapcvars_configdir` and NextMod's `l4d_bandw_type`. The map loader reads `mapcvars.txt` after the profile is ready. On a map change it releases the map settings. On a profile change it releases them before Confogl processes `confogl_resetcvars`.
+
+The practice ammo, healing and ScavOgl plugins own their temporary changes. Each remembers the first value it replaces and releases it on match unload, with plugin unload as a fallback. Keep these plugins in their profile lists. Update the plugins and preserved profile CFGs together.
+
 ## Shared fixes
 
 Keep general crash protection such as [HLTV Crash Fix](../plugins/l4d2_hltv_crash_fix/README.md) active in every mode. A fix with mode-specific behavior should check the current base mode inside the plugin because Confogl can load [generalfixes.cfg](generalfixes.cfg) before applying the profile settings. For example, [Consistent Escape Route](../plugins/l4d_consistent_escaperoute/README.md) only changes spawn positions and checks routes in Versus.

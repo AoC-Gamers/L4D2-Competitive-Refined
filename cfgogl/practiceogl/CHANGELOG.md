@@ -8,6 +8,9 @@
 
 ### Refined integration — 2026-12-19
 
+- Track the match CFG names, lobby reservation setting and restart setting so Confogl restores the server values on unload.
+- Let Confogl restore the map settings directory on profile exit. Apply map overrides after profile setup.
+- Release temporary ammunition limits and mounted gun settings on exit.
 - Combine the only 1v1 profile and its shared files under `practiceogl`. Use that ID for Match Vote, Confogl and map settings. Keep the original 1v1 rules, ZoneMod filters and reset commands.
 - Retain native scoring. Confogl 3 activates server settings automatically. Remove `confogl_setcvars` and the disabled settings for `confogl_SM_enable` and `confogl_waterslowdown`.
 - Load Player Skills followed by Player Stats from the mode’s `shared_plugins.cfg`. The standalone L4D2 CVar Tracking plugin checks client settings independently of match loading.

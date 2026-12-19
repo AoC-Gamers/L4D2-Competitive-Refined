@@ -8,6 +8,7 @@
 
 ### Refined integration — 2026-12-19
 
+- Track the match CFG names, lobby reservation setting and restart setting so Confogl restores the server values on unload.
 - Replace `l4d2_scoremod.smx` with Scoremod+ (`l4d2_hybrid_scoremod.smx`) in legacy mode (`smplus_mode 0`) for bonus calculation.
 - Load Player Skills before Player Stats in `shared_plugins.cfg` so both follow the match lifecycle.
 - Use Player Skills (`l4d2_player_skills.smx`) for skill detection and damage reports in place of `l4d2_skill_detect.smx`, `l4d2_stats.smx` and `l4d_tank_damage_announce.smx`.

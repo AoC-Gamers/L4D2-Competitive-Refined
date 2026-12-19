@@ -8,6 +8,8 @@
 
 ### Refined integration — 2026-12-19
 
+- Track the match CFG names, lobby reservation setting and restart setting so Confogl restores the server values on unload.
+- Let Confogl restore the map settings directory on profile exit. Apply map overrides after profile setup.
 - Enable private pin damage reports through Player Stats in `zh2v2` and `zh3v3`. Retire the separate Nosey Parker load.
 - Replace `l4d2_hybrid_scoremod_zone.smx` with Scoremod+ (`l4d2_hybrid_scoremod.smx`) in Zone mode (`smplus_mode 2`) for bonus calculation.
 - Load Player Skills before Player Stats in `shared_plugins.cfg` so both follow the match lifecycle.

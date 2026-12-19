@@ -18,6 +18,8 @@ The `plugin_manager` library exposes [plugin_manager.inc](scripting/include/plug
 
 [Confogl](../confoglcompmod/README.md#changing-profiles) uses this handoff across plugin refreshes. If the receiver never claims the map, Plugin Manager restores the values after five seconds of server timer time or when Plugin Manager unloads. No state is written to disk.
 
+The compile-time stock `PM_OverrideConVar` lets a plugin keep its own temporary overrides in a `StringMap`. It saves the original string only on the first write. Call `PM_RestoreConVars` and delete the map on release. This local snapshot is independent of the handoff between Confogl instances.
+
 ## Credits and source code
 
 Sir, heavily influenced by keyCat. This copy and its resources come from [SirPlease and contributors at revision 85139a24](https://github.com/SirPlease/L4D2-Competitive-Rework/blob/85139a242fafc913add3862c7066880b0ed9b991/addons/sourcemod/scripting/plugin_manager.sp).
