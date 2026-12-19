@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0 — 2026-12-19
+
+- Integrate private pin damage reports from Nosey Parker. Set `sm_stats_damage_report 1` to show the survivor how much damage they dealt to their attacker. Requires Player Skills 1.2.0 or later. Disabled by default.
+
 ## 1.1.0 — 2026-12-19
 
 - Integrate the SkeetStats 1v1 report, `!skeets`, three `sm_skeetstat_*` settings and four languages. Reuse the shared `[Stats]` prefix on every 1v1 line. Enable the report per profile with `confogl_addcvar sm_stats_1v1 1`. It replaces the automatic chat summary in 1v1 Versus and Scavenge while retaining console tables and manual commands. The default is off.

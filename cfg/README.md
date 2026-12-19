@@ -44,6 +44,8 @@ Deadman and ProMod Elite load [L4D2 Water Slowdown](../plugins/l4d2_water_slowdo
 
 All profiles use [Player Skills](../plugins/l4d2_player_skills/README.md) and [Player Stats](../plugins/l4d2_player_stats/README.md). SourceMod skips `plugins/optional/` at startup. Each mode loads Skills and then Stats in its own `shared_plugins.cfg` before Confogl. Team sizes inherit the pair through `confogl_plugins.cfg`. See [ZoneMod](../cfgogl/zonemod/zonemod/shared_plugins.cfg). Keep both out of the server-wide [sharedplugins.cfg](sharedplugins.cfg) and [protectedplugins.cfg](protectedplugins.cfg) so a profile change starts fresh and a reset unloads them.
 
+The 14 profiles that previously loaded Nosey Parker now enable the [private pin damage report](../plugins/l4d2_player_stats/README.md#pin-damage-report) with `confogl_addcvar sm_stats_damage_report 1` in each individual CFG. The default is off. See [ZoneMod 2v2](../cfgogl/zonemod/zm2v2/zm2v2.cfg).
+
 Each bundled 1v1 profile enables the [Player Stats report](../plugins/l4d2_player_stats/README.md#1v1-report) and `!skeets` with `confogl_addcvar sm_stats_1v1 1` in its individual CFG. See [ZoneMod 1v1](../cfgogl/zonemod/zm1v1/zm1v1.cfg). Omit this setting for the regular MVP/LVP summary. Console tables remain available in both cases. Keep `1v1.smx` for gameplay and remove standalone SkeetStats loads from preserved profiles.
 
 - Use `!skills` and `!skills_stats` for individual plays and team comparisons. Announcement masks default to `sm_skills_announce_tank 15`, `sm_skills_announce_witch 7` and `sm_skills_announce_jockey 127`.

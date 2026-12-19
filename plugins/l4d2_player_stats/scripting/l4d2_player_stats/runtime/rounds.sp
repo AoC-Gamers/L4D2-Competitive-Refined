@@ -21,6 +21,7 @@ PlayerStatsRoundEndReasonType g_PendingMatchEndReason = PlayerStatsRoundEndReaso
 void Round_StartNewSnapshot(PlayerStatsModeContextData context, PlayerStatsLifecyclePolicyData policy)
 {
 	Substitutions_InvalidatePendingTransitions();
+	DamageReport_ResetAll();
 	g_Round.Reset();
 	g_bRoundClosing = false;
 	g_RoundLifecyclePhase = StatsRoundLifecyclePhase_Open;
@@ -89,6 +90,7 @@ void Round_ResetAll(const char[] reason = "unspecified")
 		g_Round.meta.active,
 		g_Runtime.roundLive);
 	Substitutions_InvalidatePendingTransitions();
+	DamageReport_ResetAll();
 	g_Round.Reset();
 	g_bRoundClosing = false;
 	g_RoundLifecyclePhase = StatsRoundLifecyclePhase_Idle;

@@ -414,9 +414,6 @@
   "plugins/l4d2_nosecondchances": {
     "licenses": ["LICENSE"]
   },
-  "plugins/l4d2_nosey_parker": {
-    "licenses": ["LICENSE"]
-  },
   "plugins/l4d2_nospitterduringtank": {
     "licenses": ["LICENSE"]
   },

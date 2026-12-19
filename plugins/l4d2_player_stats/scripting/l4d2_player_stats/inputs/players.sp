@@ -55,6 +55,7 @@ void Input_OnClientDisconnect(int client, StatsTraceContext traceContext)
 	int teamBefore = IsClientInGame(client) ? GetClientTeam(client) : 0;
 	int slotBefore = Stats_GetPlayerRoundIndex(client);
 	Stats_Debug(PlayerStatsDebug_Event, "[OnClientDisconnect] client=%d bot=%d", client, IsFakeClient(client));
+	DamageReport_ResetInfected(client);
 	Detect_OnClientDisconnect(client);
 	SDKUnhook(client, SDKHook_OnTakeDamage, SDK_OnTakeDamage);
 	Stats_OnClientDisconnect(client);

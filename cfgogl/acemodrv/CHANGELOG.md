@@ -8,6 +8,7 @@
 
 ### Refined integration — 2026-12-19
 
+- Enable private pin damage reports through Player Stats in `amrv2v2` and `amrv3v3`. Retire the separate Nosey Parker load.
 - Use the unified Scoremod+ implementation of `l4d2_hybrid_scoremod.smx` in hybrid mode (`smplus_mode 1`). Map the original `sm2_*` bonus settings to `smplus_*`.
 - Load Player Skills before Player Stats in `shared_plugins.cfg` so both follow the match lifecycle.
 - Enable the Player Stats 1v1 chat report and `!skeets` with `confogl_addcvar sm_stats_1v1 1` in `amrv1v1.cfg`. Retire the separate SkeetStats load.

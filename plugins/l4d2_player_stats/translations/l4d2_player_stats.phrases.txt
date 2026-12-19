@@ -8,6 +8,15 @@
 		"chi"		"[{olive}Stats{default}]"
 	}
 
+	"PinDamageReport"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"en"		"You dealt {green}{3}{default} damage to {red}{1}{default} ({2})."
+		"es"		"Le hiciste {green}{3}{default} de daño a {red}{1}{default} ({2})."
+		"pt"		"Você causou {green}{3}{default} de dano a {red}{1}{default} ({2})."
+		"chi"		"你对 {red}{1}{default}（{2}）造成了 {green}{3}{default} 点伤害。"
+	}
+
 	"StatsUnavailable"
 	{
 		"en"		"No round statistics are available yet."

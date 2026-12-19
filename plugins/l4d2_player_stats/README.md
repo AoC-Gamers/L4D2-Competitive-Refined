@@ -4,6 +4,12 @@ Tracks combat, accuracy, support and round MVP/LVP. Use `!mvp`, `!stats_rank`, `
 
 Build with `make deps-smx` and `make build-smx`. The ZIP installs `optional/l4d2_player_stats.smx` under `competitive/addons/sourcemod/plugins/` and the matching translation file. Follow the [profile load order](../../cfg/README.md#player-skills-and-stats) in each mode’s `shared_plugins.cfg`. Consumers use [<l4d2_player_stats>](scripting/include/l4d2_player_stats.inc).
 
+## Pin damage report
+
+`sm_stats_damage_report` defaults to `0`. Add `confogl_addcvar sm_stats_damage_report 1` to the individual profile CFG to replace `l4d2_nosey_parker.smx`. Remove the old load. Install both 1.2.0 plugins and the Stats translations together.
+
+With live tracking and announcements enabled, only the pinned survivor sees the damage they dealt to that Hunter, Jockey, Charger or Smoker. A Smoker reports on choke or after a sustained drag. Repeat reports respect `z_ghost_delay_min` and show only new damage. Missing Skills support or zero damage suppresses the message. The 1v1 summary is independent.
+
 ## 1v1 report
 
 Player Stats uses the regular MVP/LVP summary by default, including in 1v1. To enable the skeet report in a Versus or Scavenge profile with both team limits set to 1, add this line to its individual CFG.
@@ -14,7 +20,7 @@ confogl_addcvar sm_stats_1v1 1
 
 The survivor side's report replaces the automatic chat summary at the end of each half. Console tables and manual `!mvp` remain available. `!skeets` prints the report on demand. Omit the line in profiles that use the regular summary. Confogl restores the previous setting on unload.
 
-Install [Player Skills 1.1.0](../l4d2_player_skills/README.md#hunter-pounce-kills) alongside Player Stats. Skills supplies normal and hurt skeets and deadstops. Stats counts each accepted event once and hides the skeet line if the Skills library is missing. Each shot or melee swing can score one hit. Pellet accuracy is estimated from damage. The counters follow the survivor side through substitutions and reset with the round snapshot.
+Install [Player Skills 1.2.0](../l4d2_player_skills/README.md#hunter-pounce-kills) alongside Player Stats. Skills supplies normal and hurt skeets and deadstops. Stats counts each accepted event once and hides the skeet line if the Skills library is missing. Each shot or melee swing can score one hit. Pellet accuracy is estimated from damage. The counters follow the survivor side through substitutions and reset with the round snapshot.
 
 | ConVar | Default | Effect |
 | --- | --- | --- |
@@ -27,6 +33,7 @@ The report respects `sm_stats_tracking` and `sm_stats_accuracy`. Update the SMX 
 
 ## Credits and source code
 
+- **Pin damage report** · Adapted from [L4D2 Display Infected HP](../l4d2_nosey_parker/README.md) by Visor and A1m\` at `85139a24`.
 - **1v1 report** · Adapted from [Tabun’s SkeetStats](../1v1_skeetstats/README.md) and the translations from SirPlease and contributors at `85139a24`.
 - **Author** · lechuga, AoC-Gamers.
 - **Source** · [L4D2-Player-Stats at `5837322c`](https://github.com/AoC-Gamers/L4D2-Player-Stats/tree/5837322c5d01cbf910cbbc9cbc13b77ca4dceacd). Refined imports the core, public API and translations. See the [changelog](CHANGELOG.md).

@@ -4,6 +4,10 @@ Detects special plays and reports Tank and Witch damage. Use `!skills` for a pla
 
 Build with `make deps-smx` and `make build-smx`. The ZIP installs `optional/l4d2_player_skills.smx` under `competitive/addons/sourcemod/plugins/` and the matching translation file. Follow the [profile load order](../../cfg/README.md#player-skills-and-stats) in each mode’s `shared_plugins.cfg`. Consumers use [<l4d2_player_skills>](scripting/include/l4d2_player_skills.inc).
 
+## Damage per infected life
+
+`PlayerSkills_GetSiLifeDamage(infected, survivor)` reads the damage attributed to that survivor during the special infected's current life. Pass client indexes. The native returns zero outside live play, for invalid clients, dead infected, Tanks or missing damage. It leaves the counters intact. [Player Stats](../l4d2_player_stats/README.md#pin-damage-report) queries this native on capture.
+
 ## Hunter pounce kills
 
 Player Skills 1.1.0 classifies a Hunter killed by bullets or buckshot during a jump. The Hunter counts as hurt if its health at takeoff was below `z_pounce_damage_interrupt`. This classification follows the [1v1 SkeetStats](../1v1_skeetstats/README.md) rule from Tabun.

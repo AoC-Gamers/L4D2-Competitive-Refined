@@ -24,11 +24,13 @@ Refined installs both providers in `plugins/optional/`. Keep Skills before Stats
 | --- | --- | --- |
 | Player Skills | `l4d2_skill_detect`, `l4d2_stats` | `sm_skill_report_enable`, `sm_skill_report_crow`, `sm_skill_report_drawcrow` |
 | Player Skills | `l4d_tank_damage_announce`, `l4d_witch_damage_announce` | `l4d_tankdamage_enabled` |
-| Player Stats | `l4d2_playstats`, `survivor_mvp`, `1v1_skeetstats` | `sm_survivor_mvp_brevity`, `sm_survivor_mvp_brevity_latest`, `sm_stats_autoprint_vs_round` |
+| Player Stats | `l4d2_playstats`, `survivor_mvp`, `1v1_skeetstats`, `l4d2_nosey_parker` | `sm_survivor_mvp_brevity`, `sm_survivor_mvp_brevity_latest`, `sm_stats_autoprint_vs_round` |
 
 Keep [Jockey Skeet](../plugins/l4d2_jockey_skeet/README.md) in the Equilibrium and Acemod RV shared plugin lists. It enforces the original `z_leap_damage_interrupt 215` rule. Set `jockey_skeet_report 0` in both shared settings files so only Player Skills announces the kill. When updating a previous Refined installation, install the optional SMX and merge both CFG changes together.
 
-Update external mode packages together with Refined. Disable separate installers for these two providers. Merge [profile loads](../cfg/README.md#player-skills-and-stats) into preserved CFGs. Remove `1v1_skeetstats.smx` from 1v1 profiles when upgrading Player Skills and Player Stats to 1.1.0. Install both plugins and their translations together. Player Stats now owns `!skeets` and the `sm_skeetstat_*` settings. Add `confogl_addcvar sm_stats_1v1 1` to each preserved 1v1 profile that needs the skeet report. Keep `1v1.smx` for gameplay rules and `l4d2_tank_announce` for the Tank spawn sound in profiles that use them.
+Update external mode packages together with Refined. Disable separate installers for these two providers. Merge [profile loads](../cfg/README.md#player-skills-and-stats) into preserved CFGs. Remove `1v1_skeetstats.smx` from 1v1 profiles when upgrading Player Skills and Player Stats to 1.2.0. Install both plugins and their translations together. Player Stats now owns `!skeets` and the `sm_skeetstat_*` settings. Add `confogl_addcvar sm_stats_1v1 1` to each preserved 1v1 profile that needs the skeet report. Keep `1v1.smx` for gameplay rules and `l4d2_tank_announce` for the Tank spawn sound in profiles that use them.
+
+Replace each `l4d2_nosey_parker.smx` load with `confogl_addcvar sm_stats_damage_report 1` in the corresponding individual profile CFG. The report uses the [current-life damage native](../plugins/l4d2_player_skills/README.md#damage-per-infected-life) from Skills 1.2.0.
 
 Migrate consumers of `PLAYSTATS_*`, `SURVMVP_*` and Skill Detect forwards to the [Skills](../plugins/l4d2_player_skills/scripting/include/l4d2_player_skills.inc) and [Stats](../plugins/l4d2_player_stats/scripting/include/l4d2_player_stats.inc) APIs. Review bindings for the retired aliases `!acc`, `!ff`, `!skill`, `!stats`, `!stats_auto` and `!mvpme`.
 

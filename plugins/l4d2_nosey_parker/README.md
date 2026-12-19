@@ -1,10 +1,6 @@
 # L4D2 Display Infected HP
 
-Survivors receive damage reports after they get capped.
-
-Build with `make deps-smx` and `make build-smx` from the repository root. The server ZIP installs `addons/sourcemod/plugins/optional/l4d2_nosey_parker.smx` under `competitive/`.
-
-Required providers declared by the SMX include `sdktools.ext`.
+Refined retains these sources for reference. The server ZIP uses [Player Stats](../l4d2_player_stats/README.md#pin-damage-report) with `sm_stats_damage_report 1` in the original 2v2 and 3v3 profiles. Remove standalone loads when upgrading.
 
 ## Credits and source code
 

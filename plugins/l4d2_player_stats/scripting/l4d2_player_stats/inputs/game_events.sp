@@ -59,7 +59,16 @@ void Input_PlayerSpawn(Event event)
 		return;
 	}
 
+	DamageReport_ResetInfected(client);
 	Damage_AdvanceTankVictimLife(client, userid, "player_spawn");
+}
+
+void Event_DamageReportPin(Event event, const char[] name, bool dontBroadcast)
+{
+	if (g_cvDamageReport.BoolValue)
+	{
+		DamageReport_OnPin(GetClientOfUserId(event.GetInt("userid")), GetClientOfUserId(event.GetInt("victim")), false);
+	}
 }
 
 void Input_PinEvent(Event event, PlayerStatsControlType type)
@@ -72,6 +81,7 @@ void Input_PinEvent(Event event, PlayerStatsControlType type)
 	observation.victim = GetClientOfUserId(event.GetInt("victim"));
 	PlayerStatsControlApplyResult result = Infected_ApplyControl(observation);
 	Trace_ControlResult(traceContext, type, result);
+	DamageReport_OnPin(observation.attacker, observation.victim, type == PlayerStatsControl_TongueGrab);
 }
 
 void Input_IncapacitatedPost(int victim, int attacker)

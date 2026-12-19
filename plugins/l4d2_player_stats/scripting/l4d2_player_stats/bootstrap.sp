@@ -28,6 +28,8 @@ void Bootstrap_OnPluginStart()
 	g_cvInfectedValidDamage = CreateConVar("sm_stats_infected_valid_damage", "3", "Valid infected damage bitmask. 0=all 1=exclude incap 2=exclude ledge 3=exclude both.");
 	g_cvTankValidDamage = CreateConVar("sm_stats_tank_valid_damage", "3", "Valid tank damage bitmask. 0=all 1=exclude incap 2=exclude ledge 3=exclude both.");
 
+	g_cvDamageReport = CreateConVar("sm_stats_damage_report", "0", "Privately report damage dealt to the special infected pinning you.", FCVAR_NONE, true, 0.0, true, 1.0);
+	g_cvGhostDelayMin = FindConVar("z_ghost_delay_min");
 	g_cvDuelEnabled = CreateConVar("sm_stats_1v1", "0", "Enable !skeets and replace the automatic MVP chat summary in 1v1 Versus or Scavenge.", FCVAR_NONE, true, 0.0, true, 1.0);
 	g_cvDuelEnabled.AddChangeHook(Duel_OnEnabledChanged);
 	g_cvSkeetCountTank = CreateConVar("sm_skeetstat_counttank", "0", "Include Tank damage in the 1v1 report.", FCVAR_NONE, true, 0.0, true, 1.0);
@@ -73,6 +75,9 @@ void Bootstrap_OnPluginStart()
 	HookEvent("infected_death", Event_InfectedDeath, EventHookMode_Post);
 	HookEvent("infected_hurt", Event_InfectedHurt, EventHookMode_Post);
 	HookEvent("weapon_fire", Event_WeaponFire, EventHookMode_Post);
+	HookEvent("charger_carry_start", Event_DamageReportPin, EventHookMode_Post);
+	HookEvent("charger_pummel_start", Event_DamageReportPin, EventHookMode_Post);
+	HookEvent("choke_start", Event_DamageReportPin, EventHookMode_Post);
 	HookEvent("tongue_grab", Event_TongueGrab, EventHookMode_Post);
 	HookEvent("lunge_pounce", Event_LungePounce, EventHookMode_Post);
 	HookEvent("jockey_ride", Event_JockeyRide, EventHookMode_Post);

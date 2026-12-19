@@ -8,6 +8,7 @@
 
 ### Refined integration — 2026-12-19
 
+- Enable private pin damage reports through Player Stats in `sv2v2` and `sv3v3`. Retire the separate Nosey Parker load.
 - Keep the SuperVanilla filters, reload fix and Witch behavior plugins.
 - Retain native scoring. Confogl 3 activates server settings automatically. Remove `confogl_setcvars` and the disabled settings for `confogl_SM_enable`, `confogl_waterslowdown` and `confogl_boss_unprohibit`.
 - Load Player Skills followed by Player Stats from the mode’s `shared_plugins.cfg`. The standalone L4D2 CVar Tracking plugin checks client settings independently of match loading.
