@@ -33,15 +33,21 @@ All 25 profiles load `optional/l4d2_hybrid_scoremod.smx`. Each family sets `conf
 
 Deadman and ProMod Elite load [L4D2 Water Slowdown](../plugins/l4d2_water_slowdown/README.md) after Confogl. Keep `confogl_addcvar confogl_waterslowdown 1` in their match settings. Omit both the plugin and its ConVars in the other profiles. The separate [Slowdown Control](../plugins/l4d2_slowdown_control/README.md) still sets the water speed limits during Tank fights.
 
-## MVP reports
+## Player Skills and Stats
 
-Acemod RV 2v2, 3v3 and 4v4 load [Survivor MVP](../plugins/survivor_mvp/README.md) for the round-end chat report and [Player Statistics](../plugins/l4d2_playstats/README.md) for the statistics tables. Survivor MVP owns `sm_survivor_mvp_brevity`. Player Statistics owns `sm_survivor_mvp_brevity_latest` and `sm_stats_autoprint_vs_round`. NextMod 1v1 only loads Survivor MVP, so the two Player Statistics settings belong to the other NextMod variants.
+All profiles use [Player Skills](../plugins/l4d2_player_skills/README.md) and [Player Stats](../plugins/l4d2_player_stats/README.md). SourceMod skips `plugins/optional/` at startup. Keep one explicit load per plugin in [sharedplugins.cfg](sharedplugins.cfg) and the matching protection entries in [protectedplugins.cfg](protectedplugins.cfg). Local profile overrides must include both if they replace the shared list.
+
+- Use `!skills` and `!skills_stats` for individual plays and team comparisons. Announcement masks default to `sm_skills_announce_tank 15`, `sm_skills_announce_witch 7` and `sm_skills_announce_jockey 127`.
+- Use `!mvp`, `!stats_rank`, `!stats_acc` and `!stats_help` for round results and accuracy. The default `sm_stats_tracking 3` enables tracking and announcements.
+- EQ and AceMod RV use normal game damage. Skills reports a Jockey skeet when the Jockey dies during the leap. There is no extra kill at 215 shotgun damage.
+
+See the [migration table](../docs/aoc-migration.md#player-skills-and-stats) before merging existing server settings.
 
 ## Match cycle
 
 1. [Plugin Manager](../plugins/plugin_manager/README.md) protects itself and the entries in [protectedplugins.cfg](protectedplugins.cfg). [Confogl](../plugins/confoglcompmod/README.md) unloads unprotected plugins during transitions.
    The default list keeps `basecommands.smx` available for `sm_cvar` without refreshing the map list during each plugin replacement. It also keeps `fixes/l4d_console_spam.smx` resident because its patches last for the entire engine process. When maintaining a custom protected list, merge both entries. Keep the explicit profile loads to recover a missing or failed plugin.
-2. Confogl runs [generalfixes.cfg](generalfixes.cfg), `confogl_plugins.cfg` and [sharedplugins.cfg](sharedplugins.cfg) in order. Each file resolves inside the profile first, then under `cfg/`. Literal `exec` paths start at `cfg/`. The global fixes list loads 78 plugins. The shared list is a place for local additions.
+2. Confogl runs [generalfixes.cfg](generalfixes.cfg), `confogl_plugins.cfg` and [sharedplugins.cfg](sharedplugins.cfg) in order. Each file resolves inside the profile first, then under `cfg/`. Literal `exec` paths start at `cfg/`. The global fixes list loads 78 plugins. Append local additions after the two shared providers.
 3. The profile's `confogl.cfg` applies its settings on each map. Confogl runs [cvar_tracking.cfg](cvar_tracking.cfg) once per match for the 59 client checks. Keep tracking commands out of profile and off CFGs. The [Left 4 DHooks CFG](../plugins/left4dhooks/cfg/left4dhooks.cfg) disables client addons.
 4. Use `!chmatch` to vote for a change, `!rmatch` to vote for a reset or `sm_resetmatch` at the console. `confogl_off.cfg` clears the match settings and ends with `pm_unload_plugins refresh`.
 

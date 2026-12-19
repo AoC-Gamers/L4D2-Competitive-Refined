@@ -73,6 +73,8 @@ The initial import includes 209 components whose maintainers still need to verif
 - **Three libraries.** Check the original terms for [Colors](../libraries/colors/README.md), [L4D2 Utilities](../libraries/l4d2util/README.md) and the [Health and Temporary Bonus API](../libraries/l4d2_health_temp_bonus/README.md).
 - **Three native components.** Check the GPL version for [CollisionHook](../extensions/collisionhook/README.md), the Valve header in [Tickrate Enabler](../vsp/tickrate_enabler/README.md) and the individual map and script terms in [Stripper](../metamod/stripper/README.md).
 
+The later Player Skills and Player Stats import shares [Console Table](../libraries/console_table/README.md). Confirm the license of this header before redistribution.
+
 ## Maintaining the package
 
 Declare product files in the [package map](../scripts/package/package-map.json). Declare runtime resources and license files only. The build still resolves dependencies and compiles the entry point of each mapped plugin. Source directories and include files do not belong in the package map. Keep the SMX destination in the plugin metadata. The [packager](../scripts/package/artifact.py) checks declared dependencies, VDF binary references, native architecture and exports, SMX header and size, and destination collisions. The standard flow reads the root VDF of each Metamod plugin and VSP. It rejects unexpected ZIP entries and compares each entry with the expected bytes.

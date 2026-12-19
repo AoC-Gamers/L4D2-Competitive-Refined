@@ -172,7 +172,7 @@ class PublicationTests(unittest.TestCase):
 
     def test_sourcepawn_library_headers(self):
         registry = components()
-        for name in ("colors", "l4d2util", "l4d2_health_temp_bonus"):
+        for name in ("colors", "console_table", "l4d2util", "l4d2_health_temp_bonus"):
             item = registry[name]
             self.assertEqual(item.kind, "libraries")
             header = item.root / "include" / (name + ".inc")
@@ -190,7 +190,12 @@ class PublicationTests(unittest.TestCase):
 
     def test_plugin_catalog_and_resources(self):
         plugins = {item.root for item in components().values() if item.kind == "plugins"}
-        self.assertEqual(plugins, {p.parent for p in Path("plugins").glob("*/metadata.json")})
+        archived = {Path("plugins") / name for name in (
+            "l4d2_skill_detect", "l4d2_stats", "l4d2_jockey_skeet", "l4d_tank_damage_announce",
+            "l4d_witch_damage_announce", "l4d2_playstats", "survivor_mvp",
+        )}
+        self.assertTrue(plugins.isdisjoint(archived))
+        self.assertEqual(plugins | archived, {p.parent for p in Path("plugins").glob("*/metadata.json")})
         catalog = Path("docs/plugins.md").read_text(encoding="utf-8")
         for item in components().values():
             if item.root not in plugins or item.overrides("package"):

@@ -41,6 +41,9 @@
   "libraries/colors": {
     "licenses": ["licenses/SirPlease-GPLv3.txt"]
   },
+  "libraries/console_table": {
+    "licenses": ["LICENSE", "NOTICES.md"]
+  },
   "libraries/l4d2util": {
     "licenses": ["licenses/SirPlease-GPLv3.txt"]
   },
@@ -346,9 +349,6 @@
   "plugins/l4d2_jockey_jumpcap_patch": {
     "licenses": ["LICENSE"]
   },
-  "plugins/l4d2_jockey_skeet": {
-    "licenses": ["LICENSE"]
-  },
   "plugins/l4d2_jockeyed_ladder_fix": {
     "licenses": ["LICENSE"]
   },
@@ -430,8 +430,13 @@
     "gamedata": ["l4d2_pistol_delay.txt"],
     "licenses": ["LICENSE"]
   },
-  "plugins/l4d2_playstats": {
-    "licenses": ["LICENSE"]
+  "plugins/l4d2_player_skills": {
+    "translations": ["l4d2_player_skills.phrases.txt"],
+    "licenses": ["LICENSE", "NOTICES.md"]
+  },
+  "plugins/l4d2_player_stats": {
+    "translations": ["l4d2_player_stats.phrases.txt"],
+    "licenses": ["LICENSE", "NOTICES.md"]
   },
   "plugins/l4d2_profitless_ai_tank": {
     "licenses": ["LICENSE"]
@@ -481,10 +486,6 @@
   "plugins/l4d2_si_staggers": {
     "licenses": ["LICENSE"]
   },
-  "plugins/l4d2_skill_detect": {
-    "translations": ["chi/l4d2_skill_detect.phrases.txt", "es/l4d2_skill_detect.phrases.txt", "l4d2_skill_detect.phrases.txt", "pt/l4d2_skill_detect.phrases.txt"],
-    "licenses": ["LICENSE"]
-  },
   "plugins/l4d2_slowdown_control": {
     "licenses": ["LICENSE"]
   },
@@ -516,10 +517,6 @@
   },
   "plugins/l4d2_static_shotgun_spread": {
     "gamedata": ["l4d2_static_shotgun_spread.txt"],
-    "licenses": ["LICENSE"]
-  },
-  "plugins/l4d2_stats": {
-    "translations": ["chi/l4d2_stats.phrases.txt", "es/l4d2_stats.phrases.txt", "l4d2_stats.phrases.txt", "pt/l4d2_stats.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_tank_announce": {
@@ -707,9 +704,6 @@
     "translations": ["chi/l4d_tank_control_eq.phrases.txt", "es/l4d_tank_control_eq.phrases.txt", "l4d_tank_control_eq.phrases.txt", "pt/l4d_tank_control_eq.phrases.txt"],
     "licenses": ["LICENSE"]
   },
-  "plugins/l4d_tank_damage_announce": {
-    "licenses": ["LICENSE"]
-  },
   "plugins/l4d_tank_painfade": {
     "licenses": ["LICENSE"]
   },
@@ -744,9 +738,6 @@
   "plugins/l4d_weapon_limits": {
     "gamedata": ["l4d_wlimits.txt"],
     "translations": ["chi/l4d_weapon_limits.phrases.txt", "es/l4d_weapon_limits.phrases.txt", "l4d_weapon_limits.phrases.txt", "pt/l4d_weapon_limits.phrases.txt"],
-    "licenses": ["LICENSE"]
-  },
-  "plugins/l4d_witch_damage_announce": {
     "licenses": ["LICENSE"]
   },
   "plugins/l4dhots": {
@@ -826,9 +817,6 @@
     "licenses": ["LICENSE"]
   },
   "plugins/starting_items": {
-    "licenses": ["LICENSE"]
-  },
-  "plugins/survivor_mvp": {
     "licenses": ["LICENSE"]
   },
   "plugins/sv_consistency_fix": {

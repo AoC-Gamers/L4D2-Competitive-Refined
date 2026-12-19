@@ -20,7 +20,7 @@ The [AoC migration](docs/aoc-migration.md) incorporates the maintained plugin ch
 
 ## Project status
 
-The Linux and Windows builds each produce 231 [SourcePawn plugins](docs/plugins.md), six SourceMod extensions, L4DToolZ, Stripper:Source and Tickrate Enabler. Linux also builds a seventh extension, [L4D2 Hibernation Manager](extensions/l4d2_hibernation/README.md) with engine compatibility checks, and includes the [Query Rate Fix](metamod/query_rate_fix/README.md) for engines with the verified instruction sequence. The [25 competitive profiles](cfg/README.md#competitive-profiles) are available through Match Vote. [GitHub Actions](https://github.com/AoC-Gamers/L4D2-Competitive-Refined/actions/workflows/build.yml) builds and validates one ZIP per server OS. Server loading has been checked on Competitive DEV; gameplay still needs verification. It includes the L4D2 x86 runtime files from official SourceMod and Metamod:Source releases in `base/` and the project files in `competitive/`. The minimal `refined` profile exercises [Confogl](plugins/confoglcompmod/README.md) and [Plugin Manager](plugins/plugin_manager/README.md) with [Left 4 DHooks](plugins/left4dhooks/README.md) and [Match Vote](plugins/match_vote/README.md). Install the dedicated game server separately.
+The Linux and Windows builds each produce 226 [SourcePawn plugins](docs/plugins.md), six SourceMod extensions, L4DToolZ, Stripper:Source and Tickrate Enabler. Linux also builds a seventh extension, [L4D2 Hibernation Manager](extensions/l4d2_hibernation/README.md) with engine compatibility checks, and includes the [Query Rate Fix](metamod/query_rate_fix/README.md) for engines with the verified instruction sequence. The [25 competitive profiles](cfg/README.md#competitive-profiles) are available through Match Vote. [GitHub Actions](https://github.com/AoC-Gamers/L4D2-Competitive-Refined/actions/workflows/build.yml) builds and validates one ZIP per server OS. The shared [Player Skills and Player Stats](cfg/README.md#player-skills-and-stats) integration needs verification on Competitive DEV. It includes the L4D2 x86 runtime files from official SourceMod and Metamod:Source releases in `base/` and the project files in `competitive/`. The minimal `refined` profile exercises [Confogl](plugins/confoglcompmod/README.md) and [Plugin Manager](plugins/plugin_manager/README.md) with [Left 4 DHooks](plugins/left4dhooks/README.md) and [Match Vote](plugins/match_vote/README.md). Install the dedicated game server separately.
 
 ## Build the components
 
@@ -66,6 +66,7 @@ After `make deps`, run `make package` to rebuild the components and write a veri
 | --- | --- | --- |
 | [SteamIDTools](libraries/steamidtools/README.md) | `<steamidtools>` and its adapters | Steam identity conversion and client lookups |
 | [Colors](libraries/colors/README.md) | `<colors>` | Chat formatting |
+| [Console Table](libraries/console_table/README.md) | `<console_table>` | Console reports for Player Skills and Player Stats |
 | [L4D2 Utilities](libraries/l4d2util/README.md) | `<l4d2util>` or a module | Shared constants and helper functions |
 | [Health and Temporary Bonus API](libraries/l4d2_health_temp_bonus/README.md) | `<l4d2_health_temp_bonus>` | Interface for an optional scoring plugin that is absent from this distribution |
 

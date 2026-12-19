@@ -229,24 +229,19 @@ class ManualConfigTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "confogl_slowdown_factor requires"):
             check_configs({**files, path: files[path] + b"\nconfogl_addcvar confogl_slowdown_factor 0.9"})
 
-    def test_mvp_cvar_providers(self):
+    def test_shared_statistics(self):
         files = self.repository_files()
-        for mode in ("amrv2v2", "amrv3v3"):
-            path = f"competitive/cfg/cfgogl/{mode}/confogl_plugins.cfg"
-            unload = b"\nsm plugins unload optional/survivor_mvp.smx"
-            with self.subTest(mode=mode), self.assertRaisesRegex(
-                ValueError, f"{mode}: sm_survivor_mvp_brevity requires optional/survivor_mvp"
-            ):
-                check_configs({**files, path: files[path] + unload})
+        shared = "competitive/cfg/sharedplugins.cfg"
+        for name in ("l4d2_player_skills", "l4d2_player_stats"):
+            command = f"sm plugins load optional/{name}.smx".encode()
+            self.assertEqual(files[shared].count(command), 1)
+            with self.subTest(name=name), self.assertRaisesRegex(ValueError, "missing shared provider"):
+                check_configs({**files, shared: files[shared].replace(command, b"")})
 
-        # NextMod 1v1 inherits Survivor MVP, but does not run PlayStats.
-        path = "competitive/cfg/cfgogl/nextmod1v1/nextmod1v1.cfg"
-        for name in ("sm_survivor_mvp_brevity_latest", "sm_stats_autoprint_vs_round"):
-            command = f"\nconfogl_addcvar {name} 1".encode()
-            with self.subTest(name=name), self.assertRaisesRegex(
-                ValueError, f"nextmod1v1: {name} requires optional/l4d2_playstats"
-            ):
-                check_configs({**files, path: files[path] + command})
+        path = "competitive/cfg/cfgogl/eq/shared_settings.cfg"
+        for name in ("z_leap_damage_interrupt", "sm_survivor_mvp_brevity", "sm_stats_autoprint_vs_round"):
+            with self.subTest(name=name), self.assertRaisesRegex(ValueError, "obsolete profile ConVar"):
+                check_configs({**files, path: files[path] + f"\nconfogl_addcvar {name} 1".encode()})
 
     def test_scoring_configuration(self):
         files = self.repository_files()
@@ -268,7 +263,8 @@ class ManualConfigTests(unittest.TestCase):
     def test_process_plugins_survive_match_switches(self):
         path = "protectedplugins.cfg"
         commands = [words for _, words in cfg.commands(path, (Path("cfg") / path).read_bytes())]
-        for name in ("basecommands.smx", "fixes/l4d_console_spam.smx"):
+        for name in ("basecommands.smx", "fixes/l4d_console_spam.smx",
+                     "optional/l4d2_player_skills.smx", "optional/l4d2_player_stats.smx"):
             self.assertEqual(commands.count(["pm_protect", name]), 1)
 
     def test_refined_match_cycle(self):

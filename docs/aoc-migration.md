@@ -1,6 +1,6 @@
 # Migrating from SirPlease and AoC Override
 
-Refined includes the 15 plugins from [AoC Override `0c38a0de`](https://github.com/AoC-Gamers/L4D2-Competitive-Rework-Override/tree/0c38a0de748389822988fa20d13ff1f65e3e7fdc) and compatible Spanish updates for Skill Detection. It builds these sources and their dependencies locally. Each entry below links to the component changelog. The [plugin catalog](plugins.md) lists the installed paths and public headers.
+Refined originally imported the 15 plugins from [AoC Override `0c38a0de`](https://github.com/AoC-Gamers/L4D2-Competitive-Rework-Override/tree/0c38a0de748389822988fa20d13ff1f65e3e7fdc) and compatible Spanish updates for Skill Detection. The version table records that import. Some sources now remain only for reference. Each entry below links to the component changelog. The [plugin catalog](plugins.md) lists the installed paths and public headers.
 
 ## Updating an existing installation
 
@@ -9,6 +9,21 @@ Refined includes the 15 plugins from [AoC Override `0c38a0de`](https://github.co
 3. Install binaries, phrases and CFGs together. Keep one copy of each plugin. In particular, keep `fixes/l4d_votepoll_fix.smx` and remove a stale copy at the plugin root. Keep `gamedata/l4d2_fix_changelevel.txt` with its fix.
 4. Review generated `cfg/sourcemod/` settings. Match Vote defaults to `mv_maxplayers -1` and restores the server slot count. Existing files may still force `30`. Caster System keeps entries in memory. Review `caster_selfreg`, `caster_whitelist` and `caster_addons` before admitting players. Reapply any required account entries after a reload.
 5. Rebuild external consumers of changed APIs before enabling them. Refined keeps the stock match menu and ships no AoC account lists or credentials.
+
+## Player Skills and Stats
+
+Refined installs both providers in `plugins/optional/`. Update the paths in both shared lists and move any old copies out of `plugins/custom/` before restarting. This prevents SourceMod from loading a second copy at startup. The following sources remain in the repository for reference. Remove their loads from private profiles and move stale binaries outside the active plugin tree after backing them up.
+
+| Current provider | Retired plugins | Settings to drop |
+| --- | --- | --- |
+| Player Skills | `l4d2_skill_detect`, `l4d2_stats` | `sm_skill_report_enable`, `sm_skill_report_crow`, `sm_skill_report_drawcrow` |
+| Player Skills | `l4d_tank_damage_announce`, `l4d_witch_damage_announce` | `l4d_tankdamage_enabled` |
+| Player Skills | `l4d2_jockey_skeet` | `z_leap_damage_interrupt`, `jockey_skeet_report` |
+| Player Stats | `l4d2_playstats`, `survivor_mvp` | `sm_survivor_mvp_brevity`, `sm_survivor_mvp_brevity_latest`, `sm_stats_autoprint_vs_round` |
+
+Update external mode packages together with Refined. Disable separate installers for these two providers. Merge [shared loads and protections](../cfg/README.md#player-skills-and-stats) into preserved CFGs. Keep `1v1_skeetstats` for `!skeets` and `l4d2_tank_announce` for the Tank spawn sound in profiles that use them.
+
+Migrate consumers of `PLAYSTATS_*`, `SURVMVP_*` and Skill Detect forwards to the [Skills](../plugins/l4d2_player_skills/scripting/include/l4d2_player_skills.inc) and [Stats](../plugins/l4d2_player_stats/scripting/include/l4d2_player_stats.inc) APIs. Review bindings for the retired aliases `!acc`, `!ff`, `!skill`, `!stats`, `!stats_auto` and `!mvpme`.
 
 ## Competitive ConVar providers
 
@@ -82,7 +97,7 @@ For custom profiles, keep the previous numerical values and migrate the followin
 | [specrates](../plugins/specrates/CHANGELOG.md) | 1.3 | 1.3 | 1.3.1 |
 | [l4d2_skill_detect](../plugins/l4d2_skill_detect/CHANGELOG.md) | 1.1.3 | Translation only | 1.1.4 |
 
-The import keeps Refined’s current Left 4 DHooks and L4D2 Utilities headers. [Colors](../libraries/colors/README.md) includes the two AoC statement terminators. The current Skill Detection plugin uses different argument lists for nine phrases, so its format definitions take precedence. The historical `l4d2_scoremod.phrases.txt` files have no consumer in this build. The unified plugin loads `l4d2_hybrid_scoremod.phrases.txt`.
+The import keeps Refined’s current Left 4 DHooks and L4D2 Utilities headers. [Colors](../libraries/colors/README.md) includes the two AoC statement terminators. The archived Skill Detection plugin uses different argument lists for nine phrases, so the original merge kept its format definitions. The historical `l4d2_scoremod.phrases.txt` files have no consumer in this build. The unified plugin loads `l4d2_hybrid_scoremod.phrases.txt`.
 
 ## Verification
 

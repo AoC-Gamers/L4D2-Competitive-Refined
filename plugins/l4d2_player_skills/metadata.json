@@ -1,0 +1,17 @@
+{
+  "name": "L4D2 Player Skills",
+  "version": "1.0.0",
+  "tags": [
+    "api",
+    "statistics"
+  ],
+  "dependencies": [
+    "colors",
+    "console_table",
+    "left4dhooks",
+    "l4d2util",
+    "l4d2_player_stats",
+    "l4d_tank_control_eq"
+  ],
+  "install": "optional"
+}

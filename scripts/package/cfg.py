@@ -9,6 +9,9 @@ REQUIRED = {"generalfixes.cfg", "sharedplugins.cfg", "protectedplugins.cfg", "cv
 PROFILE_DATA = {"mapinfo.txt", "mapcvars.txt", "holdoutmapinfo.txt"}
 PROFILE_CFGS = ("confogl.cfg", "confogl_plugins.cfg", "confogl_off.cfg")
 RETIRED_PROFILE_CVARS = {
+    "sm_survivor_mvp_brevity", "sm_survivor_mvp_brevity_latest", "sm_stats_autoprint_vs_round",
+    "sm_skill_report_enable", "sm_skill_report_crow", "sm_skill_report_drawcrow",
+    "l4d_tankdamage_enabled", "z_leap_damage_interrupt", "jockey_skeet_report",
     "confogl_match_allowvoting", "confogl_match_checkversion",
     "confogl_password", "confogl_password_reloaded", "confogl_limit_sniper",
     "confogl_remove_parachutist", "confogl_disable_ghost_hurt",
@@ -25,9 +28,6 @@ PROFILE_CVAR_PROVIDERS = {
     "hc_car_standing_damage": "optional/l4d2_hittable_control.smx",
     "hc_gauntlet_finale_multiplier": "optional/l4d2_hittable_control.smx",
     "l4d2_tank_bypass_extra_flow": "optional/l4d2_tank_horde_monitor.smx",
-    "sm_survivor_mvp_brevity": "optional/survivor_mvp.smx",
-    "sm_survivor_mvp_brevity_latest": "optional/l4d2_playstats.smx",
-    "sm_stats_autoprint_vs_round": "optional/l4d2_playstats.smx",
 }
 SERVER_TEMPLATES = (
     "autoexec.cfg", "server.cfg",
@@ -273,6 +273,9 @@ def check_profile(profile, loads, settings, off):
     for path in ("confoglcompmod.smx", "match_vote.smx", "optional/readyup.smx", "optional/l4d2_saferoom_detect.smx"):
         if path not in loads:
             raise ValueError(f"{profile}: missing load for {path}")
+    for provider in ("optional/l4d2_player_skills.smx", "optional/l4d2_player_stats.smx"):
+        if provider not in loads:
+            raise ValueError(f"{profile}: missing shared provider {provider}")
     if profile.endswith("1v1"):
         for path in ("optional/pause.smx", "optional/autopause.smx"):
             if path not in loads:

@@ -1,0 +1,18 @@
+{
+  "name": "L4D2 Player Stats",
+  "version": "1.0.1",
+  "tags": [
+    "api",
+    "statistics"
+  ],
+  "dependencies": [
+    "colors",
+    "console_table",
+    "left4dhooks",
+    "l4d2util",
+    "readyup",
+    "l4d2_player_skills",
+    "l4d_boss_percent"
+  ],
+  "install": "optional"
+}
