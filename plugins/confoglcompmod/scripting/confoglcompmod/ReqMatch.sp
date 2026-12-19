@@ -117,6 +117,9 @@ void RM_OnModuleStart()
 		if (!g_bMapProvider)
 		{
 			RM_hReloaded.SetInt(0);
+#if MODULE_CVARSETTINGS
+			CVS_CancelChange();
+#endif
 			Configs_ClearProfile();
 			RM_hSbAllBotGame.SetInt(0);
 			SetFailState("The match profile must load L4D2Lib before Confogl.");
@@ -159,6 +162,9 @@ static void RM_ResumeChange(const char[] config)
 	}
 
 	// The profile or Plugin Manager disappeared during the refresh.
+#if MODULE_CVARSETTINGS
+	CVS_CancelChange();
+#endif
 	LogError("[%s] Could not resume the change to %s.", RM_MODULE_NAME, config);
 	RM_hChangeMap.SetString("");
 	Configs_ClearProfile();
@@ -372,7 +378,12 @@ static void RM_Match_Load(bool automatic = false)
 		ServerCommand("confogl_match_configured %d", RM_revision);
 	}
 	else
+	{
+#if MODULE_CVARSETTINGS
+		if (first) CVS_CancelChange();
+#endif
 		LogError("[%s] Match configuration %s was not queued.", RM_MODULE_NAME, sBuffer);
+	}
 
 	if (!first) return;
 
@@ -462,6 +473,9 @@ static void RM_Match_Unload(LGO_UnloadReason reason)
 	char config[128];
 	RM_hConfigFile_Off.GetString(config, sizeof(config));
 	bool manager = RM_HasPluginManager(0);
+#if MODULE_CVARSETTINGS
+	if (manager && reason == LGO_Unload_Change) CVS_PrepareChange();
+#endif
 	if (!ExecuteCfg(config))
 	{
 		LogError("[%s] Off config %s was not queued. Refreshing the plugin set.", RM_MODULE_NAME, config);

@@ -2,6 +2,8 @@
 #pragma newdecls required
 
 #include <sourcemod>
+#define PLUGIN_MANAGER_PROVIDER
+#include "include/plugin_manager.inc"
 
 #define UNLOAD_BATCH 32
 
@@ -10,14 +12,67 @@ ArrayList
 	g_aUnloadQueue;
 
 bool g_bRefresh;
+StringMap g_DeferredConVars;
+Handle g_RestoreTimer;
+char g_RestoreOwner[PLATFORM_MAX_PATH];
 
 public Plugin myinfo =
 {
 	name = "Plugin Manager",
 	author = "Sir (heavily influenced by keyCat)",
-	version = "1.0",
+	version = "1.1.0",
 	description = "Unloads plugins from last to first loaded while keeping a protected list loaded at all times.",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
+}
+
+public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int errMax)
+{
+	RegPluginLibrary("plugin_manager");
+	CreateNative("PM_DeferConVarRestore", Native_DeferConVarRestore);
+	CreateNative("PM_TakeConVarRestore", Native_TakeConVarRestore);
+	return APLRes_Success;
+}
+
+int Native_DeferConVarRestore(Handle plugin, int params)
+{
+	if (g_DeferredConVars != null) return false;
+	StringMap originals = GetNativeCell(1);
+	g_DeferredConVars = originals.Clone();
+	if (g_DeferredConVars == null) return false;
+	GetPluginFilename(plugin, g_RestoreOwner, sizeof(g_RestoreOwner));
+	// A failed plugin load may leave no consumer to complete the transition.
+	g_RestoreTimer = CreateTimer(5.0, RestoreExpired);
+	if (g_RestoreTimer != null) return true;
+	delete g_DeferredConVars;
+	return false;
+}
+
+int Native_TakeConVarRestore(Handle plugin, int params)
+{
+	if (g_DeferredConVars == null) return 0;
+	char filename[PLATFORM_MAX_PATH];
+	GetPluginFilename(plugin, filename, sizeof(filename));
+	if (!StrEqual(filename, g_RestoreOwner)) return 0;
+
+	Handle result = CloneHandle(g_DeferredConVars, plugin);
+	if (result == null) PM_RestoreConVars(g_DeferredConVars);
+	delete g_RestoreTimer;
+	delete g_DeferredConVars;
+	return view_as<int>(result);
+}
+
+Action RestoreExpired(Handle timer)
+{
+	g_RestoreTimer = null;
+	LogError("Restoring unclaimed ConVars after %s failed to resume.", g_RestoreOwner);
+	PM_RestoreConVars(g_DeferredConVars);
+	delete g_DeferredConVars;
+	return Plugin_Stop;
+}
+
+public void OnPluginEnd()
+{
+	PM_RestoreConVars(g_DeferredConVars);
 }
 
 public void OnPluginStart()

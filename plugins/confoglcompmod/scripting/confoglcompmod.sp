@@ -29,6 +29,9 @@
 // Confogl also boots outside match mode, before the profile loads L4D2Lib.
 #undef REQUIRE_PLUGIN
 #include <l4d2lib>
+#if MODULE_CVARSETTINGS
+#include <plugin_manager>
+#endif
 #define REQUIRE_PLUGIN
 #undef REQUIRE_EXTENSIONS
 #tryinclude <l4d2_hibernation>

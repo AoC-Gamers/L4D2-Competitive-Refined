@@ -4,6 +4,7 @@
 
 ### ConVar tracking
 
+- Carry original server values across profile changes with [Plugin Manager 1.1.0](../plugin_manager/CHANGELOG.md). Restore dropped settings when the new profile registers its rules and restore shared settings on final unload. Process `mp_gamemode` before other rules. Update both plugins and remove any direct ReadyUp title reset from custom off CFGs.
 - Move client checks to [L4D2 CVar Tracking](../l4d2_cvar_tracking/README.md). Migrate custom rules from `cfg/cvar_tracking.cfg` to `addons/sourcemod/data/cvar_tracking.txt` and use `sm_cvar_tracking_list` in place of `confogl_clientsettings`.
 - Remove `exec cvar_tracking.cfg`, `confogl_trackclientcvar`, `confogl_resetclientcvars` and `confogl_startclientchecking` from custom profiles.
 - Apply or restore tracked server ConVars only when their values differ from the target. This prevents an unchanged `mp_gamemode` from resetting gameplay settings on map changes.

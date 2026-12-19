@@ -5,12 +5,11 @@
 
 #define CVS_MODULE_NAME			"CvarSettings"
 
-#define CVS_CVAR_MAXLEN			64
+#define CVS_CVAR_MAXLEN			PM_CVAR_NAME_LENGTH
 
 enum struct CVSEntry
 {
 	ConVar CVSE_cvar;
-	char CVSE_oldval[CVS_CVAR_MAXLEN];
 	char CVSE_newval[CVS_CVAR_MAXLEN];
 }
 
@@ -25,6 +24,8 @@ static bool bCollecting;
 static int settingsRevision;
 static bool bApplyingSettings;
 static StringMap RegisteredNames;
+static StringMap OriginalValues;
+static bool bChangingProfile;
 
 static ArrayList
 	CvarSettingsArray = null,
@@ -47,8 +48,24 @@ void CVS_OnModuleStart()
 	RegServerCmd("confogl_resetcvars", CVS_ResetCvars_Cmd, "Resets enforced ConVars.  Cannot be used during a match!");
 }
 
+void CVS_PrepareChange()
+{
+	bChangingProfile = true;
+}
+
+void CVS_CancelChange()
+{
+	if (!LibraryExists("plugin_manager")) return;
+	StringMap originals = PM_TakeConVarRestore();
+	PM_RestoreConVars(originals);
+	delete originals;
+}
+
 void CVS_BeginMatch()
 {
+	// Only the instance that queues the new profile can claim the previous settings.
+	if (LibraryExists("plugin_manager")) OriginalValues = PM_TakeConVarRestore();
+	if (OriginalValues == null) OriginalValues = new StringMap();
 	settingsRevision++;
 	bCollecting = true;
 }
@@ -89,9 +106,9 @@ void CVS_Commit()
 	// A minimal profile may have no server rules at all.
 	if (!bCollecting) return;
 	bCollecting = false;
+	SetEnforcedCvars(true);
 	if (RegisteredNames.Size == 0) return;
 
-	SetEnforcedCvars();
 	bTrackingStarted = true;
 	PrintToServer("[Confogl] Started tracking %d server CVars (%d pending).",
 		CvarSettingsArray.Length, PendingCvarsArray.Length);
@@ -182,14 +199,6 @@ static Action ListServerCvars(int client, int args, bool differences)
 	return Plugin_Handled;
 }
 
-static void CVS_SetIfChanged(ConVar cvar, const char[] target)
-{
-	// Rewriting mp_gamemode can reset mode rules even when its value is unchanged.
-	char current[CVS_CVAR_MAXLEN + 1];
-	cvar.GetString(current, sizeof(current));
-	if (!StrEqual(current, target)) cvar.SetString(target);
-}
-
 static void ClearAllSettings()
 {
 	if (CvarSettingsArray == null) return;
@@ -204,22 +213,37 @@ static void ClearAllSettings()
 		CvarSettingsArray.GetArray(i, cvsetting, sizeof(cvsetting));
 
 		(cvsetting.CVSE_cvar).RemoveChangeHook(CVS_ConVarChange);
-		CVS_SetIfChanged(cvsetting.CVSE_cvar, cvsetting.CVSE_oldval);
 	}
 
+	if (OriginalValues != null && OriginalValues.Size > 0)
+	{
+		if (!bChangingProfile || !LibraryExists("plugin_manager") || !PM_DeferConVarRestore(OriginalValues))
+			PM_RestoreConVars(OriginalValues);
+	}
+	delete OriginalValues;
+	bChangingProfile = false;
 	CvarSettingsArray.Clear();
 	PendingCvarsArray.Clear();
 	RegisteredNames.Clear();
 }
 
-static void SetEnforcedCvars()
+static void SetEnforcedCvars(bool first = false)
 {
 	ResolvePendingCvars();
 	bApplyingSettings = true;
 	CVSEntry entry;
+	// Apply a real mode change before restoring dropped rules or applying new ones.
+	int mode = CvarSettingsArray.FindValue(FindConVar("mp_gamemode"), CVSEntry::CVSE_cvar);
+	if (mode != -1)
+	{
+		CvarSettingsArray.GetArray(mode, entry, sizeof(entry));
+		PM_SetIfChanged(entry.CVSE_cvar, entry.CVSE_newval);
+	}
+	if (first) PM_RestoreConVars(OriginalValues, RegisteredNames);
 	for (int i = 0; i < CvarSettingsArray.Length; i++) {
+		if (i == mode) continue;
 		CvarSettingsArray.GetArray(i, entry, sizeof(entry));
-		CVS_SetIfChanged(entry.CVSE_cvar, entry.CVSE_newval);
+		PM_SetIfChanged(entry.CVSE_cvar, entry.CVSE_newval);
 	}
 	bApplyingSettings = false;
 }
@@ -244,28 +268,31 @@ static void AddCvar(const char[] cvar, const char[] newval)
 
 	if (newCvar == null) {
 		CVSPending pendingEntry;
-		strcopy(pendingEntry.CVSP_name, CVS_CVAR_MAXLEN, cvar);
+		strcopy(pendingEntry.CVSP_name, CVS_CVAR_MAXLEN, key);
 		strcopy(pendingEntry.CVSP_newval, CVS_CVAR_MAXLEN, newval);
 		PendingCvarsArray.PushArray(pendingEntry, sizeof(pendingEntry));
 
 		return;
 	}
 
-	PushTrackedCvar(newCvar, newval);
+	PushTrackedCvar(newCvar, key, newval);
 }
 
-static void PushTrackedCvar(ConVar cvar, const char[] newval)
+static void PushTrackedCvar(ConVar cvar, const char[] key, const char[] newval)
 {
-	char cvarBuffer[CVS_CVAR_MAXLEN];
-	cvar.GetString(cvarBuffer, CVS_CVAR_MAXLEN);
+	// Preserve the first value even across multiple changes and late providers.
+	if (!OriginalValues.ContainsKey(key))
+	{
+		char original[PM_CVAR_VALUE_LENGTH];
+		cvar.GetString(original, sizeof(original));
+		OriginalValues.SetString(key, original);
+	}
 
 	CVSEntry newEntry;
 	newEntry.CVSE_cvar = cvar;
-	strcopy(newEntry.CVSE_oldval, CVS_CVAR_MAXLEN, cvarBuffer);
 	strcopy(newEntry.CVSE_newval, CVS_CVAR_MAXLEN, newval);
 
 	cvar.AddChangeHook(CVS_ConVarChange);
-
 
 	CvarSettingsArray.PushArray(newEntry, sizeof(newEntry));
 }
@@ -288,7 +315,7 @@ static void ResolvePendingCvars()
 			continue;
 		}
 
-		PushTrackedCvar(resolved, pendingEntry.CVSP_newval);
+		PushTrackedCvar(resolved, pendingEntry.CVSP_name, pendingEntry.CVSP_newval);
 		PendingCvarsArray.Erase(i);
 	}
 }

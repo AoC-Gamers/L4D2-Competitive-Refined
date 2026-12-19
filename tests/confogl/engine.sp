@@ -5,7 +5,9 @@
 #include <confogl>
 
 #define MODULE_CVARSETTINGS 1
-int registrations, commits;
+int registrations, commits, deferredChanges, cancelledChanges;
+void CVS_PrepareChange() { deferredChanges++; }
+void CVS_CancelChange() { cancelledChanges++; }
 void CVS_BeginMatch() { registrations++; }
 void CVS_Commit() { commits++; }
 

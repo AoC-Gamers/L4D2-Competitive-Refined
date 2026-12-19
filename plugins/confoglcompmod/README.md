@@ -2,7 +2,7 @@
 
 Manages match transitions, map settings and server ConVars. Requires [Left 4 DHooks](../left4dhooks/README.md), [Colors](../../libraries/colors/README.md) at compile time and [Plugin Manager](../plugin_manager/README.md) for transitions. SourceMod provides SDKTools and SDKHooks.
 
-The source tree includes the public `confogl.inc` and the private modules. Confogl 3.0.0 removes password handling. Review [access settings before upgrading](CHANGELOG.md). See the [manual configurations](../../cfg/README.md) for the competitive profiles and minimal Refined match cycle.
+The source tree includes the public `confogl.inc` and the private modules. Confogl 3.0.0 removes password handling. Review [access settings before upgrading](CHANGELOG.md). See the [manual configurations](../../cfg/README.md) for the competitive profiles and match cycle.
 
 Build from the repository root with `make deps-smx` and `make build-smx`. See [metadata](metadata.json) for the current version.
 
@@ -85,7 +85,19 @@ Since 3.1.0, [L4D2 CVar Tracking](../l4d2_cvar_tracking/README.md) checks client
 
 The first profile execution opens registration for `confogl_addcvar <name> <value>`. The first valid declaration schedules activation on the next frame, after nested CFGs and [site settings](../../docs/server-configuration.md#match-only-settings) have run. Confogl also commits outstanding registration before announcing the ready map. Leave `confogl_setcvars` out of profile CFGs. The manual command remains available, and a second explicit start still reports a warning.
 
-Each name is registered once per match, including unresolved ConVars. Confogl saves the original value when the ConVar becomes available. On subsequent maps it retries unresolved names and checks the saved targets after configuration. When applying or restoring settings, Confogl writes only values that differ from the target string. This avoids triggering the engine's mode rules when `mp_gamemode` already matches. External changes still produce notifications. Use `confogl_cvarsettings [offset]` to inspect values and `confogl_cvardiff [offset]` to list differences. The off CFG runs `confogl_resetcvars` before plugin refresh to remove hooks and restore original values. Plugin unload also cleans up any remaining registrations.
+Each name is registered once per match, including unresolved ConVars. Confogl saves the original value when the ConVar becomes available. On subsequent maps it retries unresolved names and checks the saved targets after configuration. When applying or restoring settings, Confogl writes only values that differ from the target string. This avoids triggering the engine's mode rules when `mp_gamemode` already matches. External changes still produce notifications. Use `confogl_cvarsettings [offset]` to inspect values and `confogl_cvardiff [offset]` to list differences. Use the profile CFG to change a target. A live `sm_cvar` edit does not update the registered target.
+
+### Changing profiles
+
+Install Confogl with [Plugin Manager 1.1.0](../plugin_manager/README.md). During `sm_forcechangematch` or a successful change vote, the outgoing profile runs `confogl_resetcvars` to remove its hooks. Plugin Manager holds the original values in memory while replacing Confogl. The next instance compares its actual registrations, including nested CFGs and late providers, with the saved names.
+
+- For a shared setting, keep the first original value and apply the new target only if needed.
+- For a setting absent from the next profile, restore the original and release it. A future profile that registers it again captures the value at that time.
+- For a new setting, save the server value when the ConVar becomes available.
+
+Confogl handles `mp_gamemode` first because the engine can reset other settings when switching game modes. For example, starting on `coop`, loading ZoneMod and changing to Apex writes `versus` only once if the live value stays unchanged. A subsequent switch to ScavOgl goes directly to `scavenge`. A final `sm_resetmatch`, empty-server unload or native unload restores `coop` and the remaining original values.
+
+Keep direct assignments out of the off CFG. Update both SMX files together. Without the Plugin Manager handoff API, Confogl restores all settings during unload. If a transition fails before the replacement claims the saved values, Confogl or Plugin Manager restores them.
 
 ### Test a late provider
 

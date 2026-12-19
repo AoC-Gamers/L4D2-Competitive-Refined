@@ -141,6 +141,7 @@ public int RunTests()
     if (BotReleases() != 3) return 52;
     RM_state = LGO_Match_Ready;
     if (RM_Request("zm1v1", "", true, 0) != MatchRequest_Accepted || lastReason != LGO_Unload_Change) return 24;
+    if (deferredChanges != 1) return 67;
     if (legacyCalls != 4 || reasonCalls != 4 || beforeCalls != 2) return 25;
     if (RM_hFinishing.BoolValue || L4D2_OnHibernationEnter_Pre() != Plugin_Handled) return 62;
     RM_FinishUnload();
@@ -239,5 +240,6 @@ public int RunTests()
     managerAvailable = true;
     RM_ResumeChange("zm1v1");
     if (BotReleases() != releases + 3 || RM_state != LGO_Match_Loading) return 57;
+    if (deferredChanges != 1 || cancelledChanges != 2) return 66;
     return 0;
 }

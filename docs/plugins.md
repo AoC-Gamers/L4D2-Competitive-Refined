@@ -20,7 +20,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`l4d_pause_message.smx`](../plugins/l4d_pause_message/README.md) | `1.0` | — |
 | [`left4dhooks.smx`](../plugins/left4dhooks/README.md) | `1.174` | `left4dhooks.inc`, `left4dhooks_anim.inc`, `left4dhooks_lux_library.inc`, `left4dhooks_silver.inc`, `left4dhooks_stocks.inc` |
 | [`match_vote.smx`](../plugins/match_vote/README.md) | `1.6.1` | `match_vote.inc` |
-| [`plugin_manager.smx`](../plugins/plugin_manager/README.md) | `1.0` | — |
+| [`plugin_manager.smx`](../plugins/plugin_manager/README.md) | `1.1.0` | `plugin_manager.inc` |
 
 ## Fixes (67)
 
