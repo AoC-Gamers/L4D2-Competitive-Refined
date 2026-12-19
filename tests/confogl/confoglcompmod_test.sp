@@ -16,6 +16,13 @@ public void LGO_OnMatchModeUnloaded() {}
 public void LGO_OnMatchModeUnloadedEx(LGO_UnloadReason reason) {}
 public void LGO_OnMatchModeReady(const char[] config) {}
 
+public bool ProbeAutoLoad()
+{
+    char config[128], map[PLATFORM_MAX_PATH];
+    return LGO_GetAutoLoadConfig(config, sizeof(config)) && LGO_GetAutoLoadMap(map, sizeof(map))
+        && LGO_SetAutoLoadConfig(config) && LGO_SetAutoLoadMap(map);
+}
+
 public bool Probe()
 {
     if (LGO_GetMatchState() == LGO_Match_Unloaded)

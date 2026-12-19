@@ -16,7 +16,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 
 | Server path | Version | Public API |
 | --- | --- | --- |
-| [`confoglcompmod.smx`](../plugins/confoglcompmod/README.md) | `3.3.0` | `confogl.inc` |
+| [`confoglcompmod.smx`](../plugins/confoglcompmod/README.md) | `3.4.0` | `confogl.inc` |
 | [`l4d_pause_message.smx`](../plugins/l4d_pause_message/README.md) | `1.0` | — |
 | [`left4dhooks.smx`](../plugins/left4dhooks/README.md) | `1.174` | `left4dhooks.inc`, `left4dhooks_anim.inc`, `left4dhooks_lux_library.inc`, `left4dhooks_silver.inc`, `left4dhooks_stocks.inc` |
 | [`match_vote.smx`](../plugins/match_vote/README.md) | `1.6.0` | `match_vote.inc` |

@@ -36,6 +36,7 @@ static ConVar
 	RM_hAutoLoad		   = null,
 	RM_hAutoLoadKick	   = null,
 	RM_hAutoCfg			   = null,
+	RM_hAutoMap			   = null,
 	RM_hConfigFile_On	   = null,
 	RM_hConfigFile_Plugins = null,
 	RM_hConfigFile_Off	   = null;
@@ -51,6 +52,10 @@ void RM_APL()
 
 	CreateNative("LGO_GetMatchState", RM_NativeState);
 	CreateNative("LGO_IsMatchReady", RM_NativeIsReady);
+	CreateNative("LGO_GetAutoLoadConfig", RM_NativeGetAutoLoadConfig);
+	CreateNative("LGO_SetAutoLoadConfig", RM_NativeSetAutoLoadConfig);
+	CreateNative("LGO_GetAutoLoadMap", RM_NativeGetAutoLoadMap);
+	CreateNative("LGO_SetAutoLoadMap", RM_NativeSetAutoLoadMap);
 	CreateNative("LGO_LoadMatchMode", RM_NativeLoad);
 	CreateNative("LGO_UnloadMatchMode", RM_NativeUnload);
 	CreateNative("LGO_GetAutoUnloadRemaining", RM_NativeRemaining);
@@ -63,6 +68,7 @@ void RM_OnModuleStart()
 	RM_hAutoLoad		   = CreateConVarEx("match_autoload", "0", "Automatically load match mode after the first human finishes connecting", _, true, 0.0, true, 1.0);
 	RM_hAutoLoadKick	   = CreateConVarEx("match_autoload_kick", "1", "Reject new human connections and kick players still connecting during automatic match restarts", _, true, 0.0, true, 1.0);
 	RM_hAutoCfg			   = CreateConVarEx("match_autoconfig", "", "Specify which config to load if the autoloader is enabled");
+	RM_hAutoMap			   = CreateConVarEx("match_automap", "", "Initial map for automatic match restarts. Leave empty to restart the current map.");
 	RM_hConfigFile_On	   = CreateConVarEx("match_execcfg_on", "confogl.cfg", "Execute this config file upon match mode starts and every map after that.");
 	RM_hConfigFile_Plugins = CreateConVarEx("match_execcfg_plugins", "generalfixes.cfg;confogl_plugins.cfg;sharedplugins.cfg", "Execute this config file upon match mode starts. This will only get executed once and meant for plugins that needs to be loaded.");	   // rework
 	RM_hConfigFile_Off	   = CreateConVarEx("match_execcfg_off", "confogl_off.cfg", "Execute this config file upon match mode ends.");
@@ -199,6 +205,19 @@ void RM_OnClientConnected(int client)
 	RM_joining[client] = true;
 }
 
+static bool RM_ResolveMap(const char[] map, char[] target, int size)
+{
+	target[0] = '\0';
+	return !map[0] || (strlen(map) < size && GetMapDisplayName(map, target, size));
+}
+
+static void RM_ReadAutoLoad(char[] config, int configSize, char[] map, int mapSize)
+{
+	RM_hAutoCfg.GetString(config, configSize);
+	map[0] = '\0';
+	if (RM_hDoRestart.BoolValue) RM_hAutoMap.GetString(map, mapSize);
+}
+
 static void RM_PlayerConnectFull(Event event, const char[] name, bool dontBroadcast)
 {
 	int client = GetClientOfUserId(event.GetInt("userid"));
@@ -207,9 +226,10 @@ static void RM_PlayerConnectFull(Event event, const char[] name, bool dontBroadc
 	RM_joining[client] = false;
 	if (RM_state != LGO_Match_Unloaded || !RM_hAutoLoad.BoolValue || RM_autoLoadTimer != null) return;
 
-	char config[128], path[PLATFORM_MAX_PATH];
-	RM_hAutoCfg.GetString(config, sizeof(config));
-	if (!Configs_ProfilePath(config, path, sizeof(path)) || !RM_HasPluginManager(0)) return;
+	// Check both settings before restricting joins. Read an extra byte to detect truncation.
+	char config[129], map[PLATFORM_MAX_PATH + 1], path[PLATFORM_MAX_PATH];
+	RM_ReadAutoLoad(config, sizeof(config), map, sizeof(map));
+	if (!Configs_ProfilePath(config, path, sizeof(path)) || !RM_ResolveMap(map, path, sizeof(path)) || !RM_HasPluginManager(0)) return;
 
 	// Only the first full connection starts the grace period.
 	RM_autoLoadTimer = CreateTimer(RM_AUTOLOAD_GRACE, RM_TryAutoLoad, _, TIMER_REPEAT | TIMER_FLAG_NO_MAPCHANGE);
@@ -236,9 +256,10 @@ static Action RM_TryAutoLoad(Handle timer)
 	if (!RM_configsExecuted) return Plugin_Continue;
 
 	RM_autoLoadTimer = null;
-	char config[128];
-	RM_hAutoCfg.GetString(config, sizeof(config));
-	if (config[0] && SetCustomCfg(config)) RM_Match_Load(true);
+	// A consumer or server CFG may have changed the selection during the grace period.
+	char config[129], map[PLATFORM_MAX_PATH + 1];
+	RM_ReadAutoLoad(config, sizeof(config), map, sizeof(map));
+	RM_Request(config, map, false, 0, true);
 	return Plugin_Stop;
 }
 
@@ -503,14 +524,14 @@ enum MatchRequestResult
 	MatchRequest_BadProfile
 };
 
-static MatchRequestResult RM_Request(const char[] config, const char[] map, bool change, int client)
+static MatchRequestResult RM_Request(const char[] config, const char[] map, bool change, int client, bool automatic = false)
 {
 	if (RM_hChangeMap == null) return MatchRequest_Busy;
 	if (change ? !RM_IsLoaded() : RM_state != LGO_Match_Unloaded) return MatchRequest_Busy;
 	if (!RM_HasPluginManager(client)) return MatchRequest_NoManager;
 
 	char target[PLATFORM_MAX_PATH];
-	if (strlen(map) >= sizeof(target) || (map[0] && !GetMapDisplayName(map, target, sizeof(target))))
+	if (!RM_ResolveMap(map, target, sizeof(target)))
 		return MatchRequest_BadMap;
 	// A change must execute the current profile's off config, not the next one.
 	if (change)
@@ -525,8 +546,8 @@ static MatchRequestResult RM_Request(const char[] config, const char[] map, bool
 	if (change) RM_Match_Unload(LGO_Unload_Change);
 	else
 	{
-		CPrintToChatAll("{blue}[{default}Confogl{blue}]{default} Loading '{olive}%s{default}'.", config);
-		RM_Match_Load();
+		if (!automatic) CPrintToChatAll("{blue}[{default}Confogl{blue}]{default} Loading '{olive}%s{default}'.", config);
+		RM_Match_Load(automatic);
 	}
 	return MatchRequest_Accepted;
 }
@@ -640,6 +661,56 @@ static int RM_NativeRemaining(Handle plugin, int numParams)
 	if (RM_emptyTimer == null) return -1;
 	float left = RM_nextCheck - GetTickedTime();
 	return left > 0.0 ? RoundToCeil(left) : 0;
+}
+
+static bool RM_GetAutoLoadSetting(ConVar setting, int limit)
+{
+	int size = GetNativeCell(2);
+	if (setting == null || size <= 0) return false;
+
+	char value[PLATFORM_MAX_PATH + 1];
+	setting.GetString(value, sizeof(value));
+	int length = strlen(value);
+	if (length >= limit || length >= size)
+	{
+		SetNativeString(1, "", size);
+		return false;
+	}
+	return SetNativeString(1, value, size) == SP_ERROR_NONE;
+}
+
+static int RM_NativeGetAutoLoadConfig(Handle plugin, int numParams)
+{
+	return RM_GetAutoLoadSetting(RM_hAutoCfg, 128);
+}
+
+static int RM_NativeGetAutoLoadMap(Handle plugin, int numParams)
+{
+	return RM_GetAutoLoadSetting(RM_hAutoMap, PLATFORM_MAX_PATH);
+}
+
+static int RM_NativeSetAutoLoadConfig(Handle plugin, int numParams)
+{
+	char config[128], path[PLATFORM_MAX_PATH];
+	int length;
+	GetNativeStringLength(1, length);
+	if (RM_hAutoCfg == null || length >= sizeof(config)) return false;
+	GetNativeString(1, config, sizeof(config));
+	if (config[0] && !Configs_ProfilePath(config, path, sizeof(path))) return false;
+	RM_hAutoCfg.SetString(config);
+	return true;
+}
+
+static int RM_NativeSetAutoLoadMap(Handle plugin, int numParams)
+{
+	char map[PLATFORM_MAX_PATH], target[PLATFORM_MAX_PATH];
+	int length;
+	GetNativeStringLength(1, length);
+	if (RM_hAutoMap == null || length >= sizeof(map)) return false;
+	GetNativeString(1, map, sizeof(map));
+	if (!RM_ResolveMap(map, target, sizeof(target))) return false;
+	RM_hAutoMap.SetString(target);
+	return true;
 }
 
 static int RM_NativeLoad(Handle plugin, int numParams)

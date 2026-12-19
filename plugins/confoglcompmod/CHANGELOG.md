@@ -1,5 +1,10 @@
 # Confogl changelog
 
+## 3.4.0 — 2026-12-19
+
+- Add `confogl_match_automap` to select the initial map for automatic restarts. The default keeps the current map.
+- Expose `LGO_GetAutoLoadConfig`, `LGO_SetAutoLoadConfig`, `LGO_GetAutoLoadMap` and `LGO_SetAutoLoadMap` for runtime selection without starting a match.
+
 ## 3.3.0 — 2026-12-19
 
 - Add `confogl_match_autoload_kick`, enabled by default. Set it to `0` to allow new connections and keep players who are still joining during automatic match restarts.

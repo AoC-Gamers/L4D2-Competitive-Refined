@@ -2,7 +2,7 @@
 
 Manages match transitions, map settings and server ConVars. Requires [Left 4 DHooks](../left4dhooks/README.md), [Colors](../../libraries/colors/README.md) at compile time and [Plugin Manager](../plugin_manager/README.md) for transitions. SourceMod provides SDKTools and SDKHooks.
 
-The package includes the public `confogl.inc` and the private modules. Confogl 3.0.0 removes password handling. Review [access settings before upgrading](CHANGELOG.md). See the [manual configurations](../../cfg/README.md) for the competitive profiles and minimal Refined match cycle.
+The source tree includes the public `confogl.inc` and the private modules. Confogl 3.0.0 removes password handling. Review [access settings before upgrading](CHANGELOG.md). See the [manual configurations](../../cfg/README.md) for the competitive profiles and minimal Refined match cycle.
 
 Build from the repository root with `make deps-smx` and `make build-smx`. See [metadata](metadata.json) for the current version.
 
@@ -18,7 +18,7 @@ Replace `LGO_IsMapDataAvailable`, `LGO_GetMapValueInt/Float/Vector/String` and `
 
 ## Match lifecycle
 
-The [public include](scripting/include/confogl.inc) belongs to the `confogl` library. Install the matching include and SMX together. Plugin Manager replaces Confogl when changing plugin sets. Optional consumers should track library addition and removal and check the match state from a safe lifecycle callback once the provider is available.
+The [public include](scripting/include/confogl.inc) belongs to the `confogl` library. Compile consumers with the include from the same revision as the server SMX. The runtime ZIP excludes compiler includes. Plugin Manager replaces Confogl when changing plugin sets. Optional consumers should track library addition and removal and check the match state from a safe lifecycle callback once the provider is available.
 
 | State | Meaning |
 | --- | --- |
@@ -35,7 +35,24 @@ The [public include](scripting/include/confogl.inc) belongs to the `confogl` lib
 
 `confogl_match_autoload` defaults to `0`. To enable it, set `confogl_match_autoconfig` to an installed profile such as `zonemod` and set `confogl_match_autoload` to `1` in the server configuration.
 
-The first human `player_connect_full` starts a three-second grace period. Later arrivals do not reset it. Confogl waits for map configuration and needs at least one fully connected human to start the profile. Losing the last ready human, ending the map or starting a manual load cancels the pending request.
+Set `confogl_match_automap` to an installed map name to start automatic matches there. An empty value (default) restarts the current map. With `confogl_match_restart 0`, Confogl ignores the map setting. Manual loads and `LGO_LoadMatchMode` keep their own map selection.
+
+Confogl 3.4.0 exposes both settings in [confogl.inc](scripting/include/confogl.inc).
+
+```sourcepawn
+char config[128], map[PLATFORM_MAX_PATH];
+if (LGO_GetAutoLoadConfig(config, sizeof(config)) && LGO_GetAutoLoadMap(map, sizeof(map)))
+    PrintToServer("Autoload profile '%s', map '%s'", config, map);
+
+if (!LGO_SetAutoLoadConfig("zonemod"))
+    LogError("Could not select the autoload profile.");
+if (!LGO_SetAutoLoadMap("c9m1_alleys"))
+    LogError("Could not select the autoload map.");
+```
+
+Each setter updates one live ConVar. Invalid inputs return false and preserve its value. Pass `""` to clear either setting. An empty profile prevents automatic loading. These calls leave the active match and `confogl_match_autoload` unchanged. Use `LGO_GetConfigName` to read the active profile. Keep persistent defaults in the server CFG, which can overwrite runtime selections when executed.
+
+The first human `player_connect_full` starts a three-second grace period. Later arrivals do not reset it. Confogl checks the profile and restart map before restricting joins and reads both again when the grace period ends. Confogl waits for map configuration and needs at least one fully connected human to start the profile. Losing the last ready human, ending the map or starting a manual load cancels the pending request.
 
 With `confogl_match_restart 1`, set `confogl_match_autoload_kick` in the server configuration to control connections during autoload.
 

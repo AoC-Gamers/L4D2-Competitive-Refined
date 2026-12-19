@@ -131,6 +131,40 @@ stock bool LGO_CanInitializeMap(bool hasConfogl)
 }
 
 /**
+ * Reads confogl_match_autoconfig, independently of the active profile.
+ *
+ * @param config        Profile buffer (128 bytes). Empty if unset.
+ * @param maxlength     Buffer size in bytes.
+ * @return              True if the complete setting was copied.
+ */
+native bool LGO_GetAutoLoadConfig(char[] config, int maxlength);
+
+/**
+ * Selects a profile for automatic loading without enabling or starting it.
+ *
+ * @param config        Installed directory under cfg/cfgogl/ or "" to clear.
+ * @return              False if unavailable or invalid. Keeps the old selection on failure.
+ */
+native bool LGO_SetAutoLoadConfig(const char[] config);
+
+/**
+ * Reads confogl_match_automap, even when restarts are disabled.
+ *
+ * @param map           Map buffer (PLATFORM_MAX_PATH bytes). Empty means current map.
+ * @param maxlength     Buffer size in bytes.
+ * @return              True if the complete setting was copied.
+ */
+native bool LGO_GetAutoLoadMap(char[] map, int maxlength);
+
+/**
+ * Selects the initial map for automatic loads with confogl_match_restart enabled.
+ *
+ * @param map           Installed map name or "" to restart the current map.
+ * @return              False if unavailable or invalid. Keeps the old selection on failure.
+ */
+native bool LGO_SetAutoLoadMap(const char[] map);
+
+/**
  * Requests an installed profile while the match mode is unloaded.
  *
  * Loading is asynchronous. Wait for LGO_OnMatchModeReady() before using
@@ -236,6 +270,10 @@ public void __pl_confogl_SetNTVOptional()
 {
 	MarkNativeAsOptional("LGO_GetMatchState");
 	MarkNativeAsOptional("LGO_IsMatchReady");
+	MarkNativeAsOptional("LGO_GetAutoLoadConfig");
+	MarkNativeAsOptional("LGO_SetAutoLoadConfig");
+	MarkNativeAsOptional("LGO_GetAutoLoadMap");
+	MarkNativeAsOptional("LGO_SetAutoLoadMap");
 	MarkNativeAsOptional("LGO_LoadMatchMode");
 	MarkNativeAsOptional("LGO_UnloadMatchMode");
 	MarkNativeAsOptional("LGO_GetAutoUnloadRemaining");

@@ -3,7 +3,7 @@
 
 #define DEBUG_ALL				   0
 
-#define PLUGIN_VERSION			   "3.3.0"
+#define PLUGIN_VERSION			   "3.4.0"
 
 // Using these macros, you can disable unnecessary modules,
 // and they will not be included in the plugin at compile time,
