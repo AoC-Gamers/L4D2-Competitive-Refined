@@ -104,6 +104,6 @@ AoC family sources and credits follow. Each family changelog lists the changes f
 
 ## Licenses and notices
 
-Keep the original [AoC notices](licenses/) with the matching family revisions. Their paths and release instructions refer to the source repositories. Check unresolved rights for third-party plugins, map filters and gamedata before publishing.
+Keep the original AoC notices in `cfgogl/<family>/NOTICES.md` alongside the matching family metadata and changelog. See the [ScavOgl notices](../cfgogl/scavogl/NOTICES.md) for an example. Their paths and release instructions refer to the source repositories. Check unresolved rights for third-party plugins, map filters and gamedata before publishing.
 
 The [repository GPLv3 text](LICENSE) accompanies the original repository files. Profile headers that specify [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode) retain their attribution and license notices. The corrected Equilibrium file and the four Lechuga presets under `templates/cfg/server_rate/` retain those terms.

@@ -127,8 +127,8 @@ def inventory():
     for relative in cfg.SERVER_TEMPLATES:
         path = PurePosixPath("templates/cfg") / relative
         add(Path(path), path)
-    for notice in sorted(Path("cfg/licenses").glob("*.md")):
-        add(notice, notice)
+    for notice in sorted(Path("cfgogl").glob("*/NOTICES.md")):
+        add(notice, f"cfg/{notice.parent.name}.md")
     add(Path("cfg/LICENSE"), "cfg/LICENSE")
     add(Path("cfg/README.md"), "cfg/README.md")
 

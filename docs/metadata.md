@@ -49,7 +49,9 @@ The [package map](../scripts/package/package-map.json) selects the components. T
 
 ## Competitive profile families
 
-Keep one `metadata.json` and one `CHANGELOG.md` in each `cfgogl/<family>/` directory for [profile updates](../cfg/README.md#shared-files-and-updates). For example, [ZoneMod](../cfgogl/zonemod/metadata.json) uses the following fields.
+Keep one `metadata.json` and one `CHANGELOG.md` in each `cfgogl/<family>/` directory for [profile updates](../cfg/README.md#shared-files-and-updates). When the source includes a `NOTICES.md` file, keep it alongside the metadata and update it with the family revision. See [ScavOgl](../cfgogl/scavogl/NOTICES.md).
+
+For example, [ZoneMod](../cfgogl/zonemod/metadata.json) uses the following fields.
 
 ```json
 {
