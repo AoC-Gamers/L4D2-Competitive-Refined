@@ -228,14 +228,10 @@ class ManualConfigTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "confogl_slowdown_factor requires"):
             check_configs({**files, path: files[path] + b"\nconfogl_addcvar confogl_slowdown_factor 0.9"})
 
-    def test_shared_statistics(self):
+    def test_profile_statistics(self):
         files = self.repository_files()
-        shared = "competitive/cfg/sharedplugins.cfg"
-        for name in ("l4d2_player_skills", "l4d2_player_stats"):
-            command = f"sm plugins load optional/{name}.smx".encode()
-            self.assertEqual(files[shared].count(command), 1)
-            with self.subTest(name=name), self.assertRaisesRegex(ValueError, "missing shared provider"):
-                check_configs({**files, shared: files[shared].replace(command, b"")})
+        # Every profile must supply both plugins without a server-wide overlay.
+        check_configs({**files, "competitive/cfg/sharedplugins.cfg": b"// Local plugins"})
 
         path = "competitive/cfg/cfgogl/eq/shared_settings.cfg"
         for name in ("sm_survivor_mvp_brevity", "sm_stats_autoprint_vs_round"):
@@ -262,9 +258,9 @@ class ManualConfigTests(unittest.TestCase):
     def test_process_plugins_survive_match_switches(self):
         path = "protectedplugins.cfg"
         commands = [words for _, words in cfg.commands(path, (Path("cfg") / path).read_bytes())]
+        self.assertIn(["pm_protect_shared", "1"], commands)
         for name in ("basecommands.smx", "fixes/l4d_console_spam.smx", "left4dhooks.smx",
-                     "fixes/command_buffer.smx", "anticheat/l4d2_cvar_tracking.smx",
-                     "optional/l4d2_player_skills.smx", "optional/l4d2_player_stats.smx"):
+                     "fixes/command_buffer.smx", "anticheat/l4d2_cvar_tracking.smx"):
             self.assertEqual(commands.count(["pm_protect", name]), 1)
 
     def setUp(self):

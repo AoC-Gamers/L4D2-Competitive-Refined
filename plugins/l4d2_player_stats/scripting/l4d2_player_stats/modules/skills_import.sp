@@ -204,6 +204,10 @@ StatsSkillsImportResult SkillsImport_ApplyEvent(const StatsSkillsEventObservatio
 				g_Trace.mapGeneration);
 		}
 	}
+	if (!duplicateSiDeath && Duel_IsEnabled())
+	{
+		Duel_RecordSkill(observation);
+	}
 	if (isSiDeath && !duplicateSiDeath)
 	{
 		Combat_ApplySpecialKillByClass(index, zombieClass);

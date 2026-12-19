@@ -28,6 +28,12 @@ void Bootstrap_OnPluginStart()
 	g_cvInfectedValidDamage = CreateConVar("sm_stats_infected_valid_damage", "3", "Valid infected damage bitmask. 0=all 1=exclude incap 2=exclude ledge 3=exclude both.");
 	g_cvTankValidDamage = CreateConVar("sm_stats_tank_valid_damage", "3", "Valid tank damage bitmask. 0=all 1=exclude incap 2=exclude ledge 3=exclude both.");
 
+	g_cvDuelEnabled = CreateConVar("sm_stats_1v1", "0", "Enable !skeets and replace the automatic MVP chat summary in 1v1 Versus or Scavenge.", FCVAR_NONE, true, 0.0, true, 1.0);
+	g_cvDuelEnabled.AddChangeHook(Duel_OnEnabledChanged);
+	g_cvSkeetCountTank = CreateConVar("sm_skeetstat_counttank", "0", "Include Tank damage in the 1v1 report.", FCVAR_NONE, true, 0.0, true, 1.0);
+	g_cvSkeetCountWitch = CreateConVar("sm_skeetstat_countwitch", "0", "Include Witch damage in the 1v1 report.", FCVAR_NONE, true, 0.0, true, 1.0);
+	g_cvSkeetBrevity = CreateConVar("sm_skeetstat_brevity", "32", "Hide 1v1 report fields. 1=kills line 2=common 4=accuracy 8=skeets 32=melee 64=damage.", FCVAR_NONE, true, 0.0);
+
 	g_cvSurvivorLimit		= FindConVar("survivor_limit");
 	g_cvMaxPlayerZombies	= FindConVar("z_max_player_zombies");
 	g_cvVersusBoomerLimit	= FindConVar("z_versus_boomer_limit");
@@ -80,6 +86,7 @@ void Bootstrap_OnPluginStart()
 	HookEvent("revive_success", Event_ReviveSuccess, EventHookMode_Post);
 	HookEvent("survivor_rescued", Event_SurvivorRescued, EventHookMode_Post);
 
+	RegConsoleCmd("sm_skeets", Command_Skeets, "Print the current 1v1 report.");
 	RegConsoleCmd("sm_mvp", Command_MVP, "Print the current survivor MVP summary.");
 	RegConsoleCmd("sm_stats_mvp", Command_MVP, "Print the current survivor MVP summary.");
 	RegConsoleCmd("sm_stats_rank", Command_Rank, "Print the client's current MVP ranks in chat and the global rank table in console.");

@@ -259,9 +259,12 @@ def check_profile(profile, loads, settings, off):
     for path in ("confoglcompmod.smx", "match_vote.smx", "optional/readyup.smx", "optional/l4d2_saferoom_detect.smx"):
         if path not in loads:
             raise ValueError(f"{profile}: missing load for {path}")
-    for provider in ("optional/l4d2_player_skills.smx", "optional/l4d2_player_stats.smx"):
+    skills, stats = "optional/l4d2_player_skills.smx", "optional/l4d2_player_stats.smx"
+    for provider in (skills, stats):
         if provider not in loads:
-            raise ValueError(f"{profile}: missing shared provider {provider}")
+            raise ValueError(f"{profile}: missing profile provider {provider}")
+    if loads.index(skills) > loads.index(stats):
+        raise ValueError(f"{profile}: load Player Skills before Player Stats")
     if profile.endswith("1v1") and "optional/autopause.smx" in loads:
         if "optional/pause.smx" not in loads:
             raise ValueError(f"{profile}: missing load for optional/pause.smx")

@@ -173,6 +173,8 @@ enum PlayerStatsUtilityThrowResult
 
 enum struct StatsShotRecord
 {
+	int weaponId;
+	int count;
 	int userid;
 	int client;
 	bool validPayload;

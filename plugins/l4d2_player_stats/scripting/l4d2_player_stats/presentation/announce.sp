@@ -20,7 +20,7 @@ bool Announce_WasCommandInvokedFromChat(int client)
 
 bool Announce_ShouldPrintFriendlyFireSummary()
 {
-	return g_Round.meta.versusTeamSize != 1;
+	return !Duel_IsContext();
 }
 
 void Announce_NotifyConsoleDelivery(int client)
@@ -76,6 +76,11 @@ void Announce_PrintHelpToConsole(int client)
 	Announce_PrintConsoleLine(client, line);
 	Format(line, sizeof(line), "%T", "HelpCoreOnly", phraseTarget);
 	Announce_PrintConsoleLine(client, line);
+	if (Duel_IsEnabled())
+	{
+		Format(line, sizeof(line), "%T", "DuelHelp", phraseTarget);
+		Announce_PrintConsoleLine(client, line);
+	}
 	Format(line, sizeof(line), "%T", "HelpCommandMVPCurrent", phraseTarget);
 	Announce_PrintConsoleLine(client, line);
 	Format(line, sizeof(line), "%T", "HelpCommandMVPRank", phraseTarget);

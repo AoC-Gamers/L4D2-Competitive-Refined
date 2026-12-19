@@ -43,6 +43,10 @@ int g_iPlayerSkillsLedgerRounds[4][L4D2_PLAYER_STATS_SKILLS_LEDGER_CAPACITY];
 ConVar	g_cvEnable = null;
 ConVar	g_cvDebug	= null;
 ConVar	g_cvTracking = null;
+ConVar g_cvDuelEnabled;
+ConVar g_cvSkeetCountTank;
+ConVar g_cvSkeetCountWitch;
+ConVar g_cvSkeetBrevity;
 ConVar	g_cvAccuracy = null;
 ConVar	g_cvThrowables = null;
 ConVar	g_cvGamemode = null;
@@ -69,7 +73,7 @@ public Plugin myinfo =
 	name		= "L4D2 Player Stats",
 	author		= "lechuga",
 	description = "Modern player statistics core for competitive L4D2.",
-	version		= "1.0.1",
+	version		= "1.1.0",
 	url			= "https://github.com/AoC-Gamers/L4D2-Player-Stats"
 };
 
@@ -82,6 +86,8 @@ public Plugin myinfo =
 #include "l4d2_player_stats/runtime/players.sp"
 #include "l4d2_player_stats/runtime/substitutions.sp"
 #include "l4d2_player_stats/queries.sp"
+#include "l4d2_player_stats/modules/duel.sp"
+#include "l4d2_player_stats/presentation/duel.sp"
 #include "l4d2_player_stats/api/forwards.sp"
 #include "l4d2_player_stats/api/exports.sp"
 #include "l4d2_player_stats/inputs/natives.sp"

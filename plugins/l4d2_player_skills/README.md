@@ -2,7 +2,13 @@
 
 Detects special plays and reports Tank and Witch damage. Use `!skills` for a player or `!skills_stats` for team comparisons. Player Stats supplies round boundaries when available. Tank Control EQ is optional.
 
-Build with `make deps-smx` and `make build-smx`. The ZIP installs `optional/l4d2_player_skills.smx` under `competitive/addons/sourcemod/plugins/` and the matching translation file. Keep the [shared load and protection entries](../../cfg/README.md#player-skills-and-stats) together. Consumers use [<l4d2_player_skills>](scripting/include/l4d2_player_skills.inc).
+Build with `make deps-smx` and `make build-smx`. The ZIP installs `optional/l4d2_player_skills.smx` under `competitive/addons/sourcemod/plugins/` and the matching translation file. Follow the [profile load order](../../cfg/README.md#player-skills-and-stats) in each mode’s `shared_plugins.cfg`. Consumers use [<l4d2_player_skills>](scripting/include/l4d2_player_skills.inc).
+
+## Hunter pounce kills
+
+Player Skills 1.1.0 classifies a Hunter killed by bullets or buckshot during a jump. The Hunter counts as hurt if its health at takeoff was below `z_pounce_damage_interrupt`. This classification follows the [1v1 SkeetStats](../1v1_skeetstats/README.md) rule from Tabun.
+
+The existing `HunterSkeet` or `HunterKill` event carries `properties/hunter_pounce_kill` (`L4D2ApiHunterPounceKill`). A missing key or 0 means no qualifying kill, 1 means normal and 2 means hurt. Only one event owns the death. Consumers can still use `HunterDeadstop` for interrupted jumps. The [Player Stats report](../l4d2_player_stats/README.md#1v1-report) consumes these events.
 
 ## Credits and source code
 

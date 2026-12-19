@@ -4,6 +4,8 @@
 	{
 		"en"		"[{olive}Stats{default}]"
 		"es"		"[{olive}Stats{default}]"
+		"pt"		"[{olive}Stats{default}]"
+		"chi"		"[{olive}Stats{default}]"
 	}
 
 	"StatsUnavailable"
@@ -1047,4 +1049,124 @@
 		"es"		"FF Rank"
 	}
 
+
+	"DuelOnly"
+	{
+		"en"		"The 1v1 report is disabled for this mode."
+		"es"		"El informe 1v1 está desactivado en este modo."
+		"pt"		"O relatório 1v1 está desativado neste modo."
+		"chi"		"此模式未启用 1v1 报告。"
+	}
+
+	"DuelHelp"
+	{
+		"en"		"!skeets - Show 1v1 kills, skeets, deadstops and accuracy."
+		"es"		"!skeets - Muestra bajas, skeets, deadstops y precisión del 1v1."
+		"pt"		"!skeets - Mostra mortes, skeets, deadstops e precisão do 1v1."
+		"chi"		"!skeets - 查看 1v1 击杀、空爆、推停和命中率。"
+	}
+
+	"DuelTagKills"
+	{
+		"en"		"{green}Kills{default}:"
+		"es"		"{green}Bajas{default}:"
+		"pt"		"{green}Mortes{default}:"
+		"chi"		"{green}击杀数{default}:"
+	}
+
+	"DuelTagSkeet"
+	{
+		"en"		"{green}Skeet{default}:"
+		"es"		"{green}Skeet{default}:"
+		"pt"		"{green}Skeet{default}:"
+		"chi"		"{green}空爆数{default}:"
+	}
+
+	"DuelTagAcc"
+	{
+		"en"		"{green}Accuracy{default}:"
+		"es"		"{green}Precisión{default}:"
+		"pt"		"{green}Precisão{default}:"
+		"chi"		"{green}准确度{default}:"
+	}
+
+	"DuelDamageKillsCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"en"		"{olive}{1}{default} damage | {olive}{2}{default} kills | {olive}{3}{default} common"
+		"es"		"{olive}{1}{default} daño | {olive}{2}{default} bajas | {olive}{3}{default} comunes"
+		"pt"		"{olive}{1}{default} de dano | {olive}{2}{default} mortes | {olive}{3}{default} comuns"
+		"chi"		"{olive}{1}{default} 伤害 | {olive}{2}{default} 击杀 | {olive}{3}{default} 丧尸"
+	}
+
+	"DuelDamageKills"
+	{
+		"#format"	"{1:d},{2:d}"
+		"en"		"{olive}{1}{default} damage | {olive}{2}{default} kills"
+		"es"		"{olive}{1}{default} daño | {olive}{2}{default} bajas"
+		"pt"		"{olive}{1}{default} de dano | {olive}{2}{default} mortes"
+		"chi"		"{olive}{1}{default} 伤害 | {olive}{2}{default} 击杀"
+	}
+
+	"DuelKillsCommon"
+	{
+		"#format"	"{1:d},{2:d}"
+		"en"		"{olive}{1}{default} kills | {olive}{2}{default} common"
+		"es"		"{olive}{1}{default} bajas | {olive}{2}{default} comunes"
+		"pt"		"{olive}{1}{default} mortes | {olive}{2}{default} comuns"
+		"chi"		"{olive}{1}{default} 特感 | {olive}{2}{default} 丧尸"
+	}
+
+	"DuelKills"
+	{
+		"#format"	"{1:d}"
+		"en"		"{olive}{1}{default} kills"
+		"es"		"{olive}{1}{default} bajas"
+		"pt"		"{olive}{1}{default} mortes"
+		"chi"		"{olive}{1}{default} 特感"
+	}
+
+	"DuelSkeets"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"en"		"{olive}{1}{default} normal | {olive}{2}{default} hurt | {olive}{3}{default} deadstops"
+		"es"		"{olive}{1}{default} normal | {olive}{2}{default} herido | {olive}{3}{default} deadstops"
+		"pt"		"{olive}{1}{default} normais | {olive}{2}{default} feridos | {olive}{3}{default} deadstops"
+		"chi"		"{olive}{1}{default} 满血 | {olive}{2}{default} 残血 | {olive}{3}{default} 推停"
+	}
+
+	"DuelShots"
+	{
+		"#format"	"{1:d}"
+		"en"		"all shots ({blue}{1}%%{default})"
+		"es"		"Todos los tiros ({blue}{1}%%{default})"
+		"pt"		"{default}todos os tiros ({blue}{1}%%{default})"
+		"chi"		"总命中率 ({blue}{1}%%{default})"
+	}
+
+	"DuelPellets"
+	{
+		"#format"	"{1:d}"
+		"en"		" | buckshot ({blue}{1}%%{default})"
+		"es"		" | perdigones ({blue}{1}%%{default})"
+		"pt"		"{default} | buckshot ({blue}{1}%%{default})"
+		"chi"		" | 铅弹命中率 ({blue}{1}%%{default})"
+	}
+
+	"DuelMelee"
+	{
+		"#format"	"{1:d}"
+		"en"		" | melee ({blue}{1}%%{default})"
+		"es"		" | melee ({blue}{1}%%{default})"
+		"pt"		"{default} | melee ({blue}{1}%%{default})"
+		"chi"		" | 近战命中率 ({blue}{1}%%{default})"
+	}
+
+	"DuelNoShots"
+	{
+		"en"		"No shots fired"
+		"es"		"Sin disparos"
+		"pt"		"Nenhum tiro disparado"
+		"chi"		"没开枪"
+	}
 }

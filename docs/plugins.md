@@ -101,12 +101,11 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`anticheat/l4d2_cvar_tracking.smx`](../plugins/l4d2_cvar_tracking/README.md) | `1.1.1` | — |
 | [`anticheat/l4d2_noghostcheat.smx`](../plugins/l4d2_noghostcheat/README.md) | `1.1` | — |
 
-## Optional plugins (153)
+## Optional plugins (169)
 
 | Server path | Version | Public API |
 | --- | --- | --- |
 | [`optional/1v1.smx`](../plugins/1v1/README.md) | `0.2.4` | — |
-| [`optional/1v1_skeetstats.smx`](../plugins/1v1_skeetstats/README.md) | `0.1h` | — |
 | [`optional/8ball.smx`](../plugins/8ball/README.md) | `1.3.1` | — |
 | [`optional/aitankgank.smx`](../plugins/aitankgank/README.md) | `0.3` | — |
 | [`optional/autopause.smx`](../plugins/autopause/README.md) | `2.6.1` | `autopause.inc` |
@@ -174,8 +173,8 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/l4d2_notankautoaim.smx`](../plugins/l4d2_notankautoaim/README.md) | `0.5` | — |
 | [`optional/l4d2_penalty_bonus.smx`](../plugins/l4d2_penalty_bonus/README.md) | `2.1.1` | `l4d2_penalty_bonus.inc` |
 | [`optional/l4d2_pickup.smx`](../plugins/l4d2_pickup/README.md) | `1.2.3` | — |
-| [`optional/l4d2_player_skills.smx`](../plugins/l4d2_player_skills/README.md) | `1.0.0` | `l4d2_player_skills.inc` |
-| [`optional/l4d2_player_stats.smx`](../plugins/l4d2_player_stats/README.md) | `1.0.1` | `l4d2_player_stats.inc` |
+| [`optional/l4d2_player_skills.smx`](../plugins/l4d2_player_skills/README.md) | `1.1.0` | `l4d2_player_skills.inc` |
+| [`optional/l4d2_player_stats.smx`](../plugins/l4d2_player_stats/README.md) | `1.1.0` | `l4d2_player_stats.inc` |
 | [`optional/l4d2_profitless_ai_tank.smx`](../plugins/l4d2_profitless_ai_tank/README.md) | `0.4` | — |
 | [`optional/l4d2_reload_fix.smx`](../plugins/l4d2_reload_fix/README.md) | `1.8` | — |
 | [`optional/l4d2_riotcops.smx`](../plugins/l4d2_riotcops/README.md) | `1.6.1` | — |

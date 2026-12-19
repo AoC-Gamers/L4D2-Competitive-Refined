@@ -42,7 +42,9 @@ Deadman and ProMod Elite load [L4D2 Water Slowdown](../plugins/l4d2_water_slowdo
 
 ## Player Skills and Stats
 
-All profiles use [Player Skills](../plugins/l4d2_player_skills/README.md) and [Player Stats](../plugins/l4d2_player_stats/README.md). SourceMod skips `plugins/optional/` at startup. Keep one explicit load per plugin in [sharedplugins.cfg](sharedplugins.cfg) and the matching protection entries in [protectedplugins.cfg](protectedplugins.cfg). Local profile overrides must include both if they replace the shared list.
+All profiles use [Player Skills](../plugins/l4d2_player_skills/README.md) and [Player Stats](../plugins/l4d2_player_stats/README.md). SourceMod skips `plugins/optional/` at startup. Each mode loads Skills and then Stats in its own `shared_plugins.cfg` before Confogl. Team sizes inherit the pair through `confogl_plugins.cfg`. See [ZoneMod](../cfgogl/zonemod/zonemod/shared_plugins.cfg). Keep both out of the server-wide [sharedplugins.cfg](sharedplugins.cfg) and [protectedplugins.cfg](protectedplugins.cfg) so a profile change starts fresh and a reset unloads them.
+
+Each bundled 1v1 profile enables the [Player Stats report](../plugins/l4d2_player_stats/README.md#1v1-report) and `!skeets` with `confogl_addcvar sm_stats_1v1 1` in its individual CFG. See [ZoneMod 1v1](../cfgogl/zonemod/zm1v1/zm1v1.cfg). Omit this setting for the regular MVP/LVP summary. Console tables remain available in both cases. Keep `1v1.smx` for gameplay and remove standalone SkeetStats loads from preserved profiles.
 
 - Use `!skills` and `!skills_stats` for individual plays and team comparisons. Announcement masks default to `sm_skills_announce_tank 15`, `sm_skills_announce_witch 7` and `sm_skills_announce_jockey 127`.
 - Use `!mvp`, `!stats_rank`, `!stats_acc` and `!stats_help` for round results and accuracy. The default `sm_stats_tracking 3` enables tracking and announcements.
@@ -60,15 +62,19 @@ See the [migration table](../docs/aoc-migration.md#player-skills-and-stats) befo
 
 ## Match cycle
 
-1. [Plugin Manager](../plugins/plugin_manager/README.md) protects itself and the entries in [protectedplugins.cfg](protectedplugins.cfg). [Confogl](../plugins/confoglcompmod/README.md) unloads unprotected plugins during transitions.
+1. [Plugin Manager](../plugins/plugin_manager/README.md) protects itself, explicit entries in [protectedplugins.cfg](protectedplugins.cfg) and direct loads in the global [sharedplugins.cfg](sharedplugins.cfg) when `pm_protect_shared 1` is set. Keep mode-specific plugins in their profile lists. [Confogl](../plugins/confoglcompmod/README.md) unloads unprotected plugins during transitions.
    The default list keeps `basecommands.smx` available for `sm_cvar` without refreshing the map list during each plugin replacement. It also keeps `fixes/l4d_console_spam.smx` resident because its patches last for the entire engine process. When maintaining a custom protected list, merge both entries. Keep the explicit profile loads to recover a missing or failed plugin.
-2. Confogl runs [generalfixes.cfg](generalfixes.cfg), `confogl_plugins.cfg` and [sharedplugins.cfg](sharedplugins.cfg) in order. Each file resolves inside the profile first, then under `cfg/`. Literal `exec` paths start at `cfg/`. The global fixes list loads 79 plugins. Append local additions after the two shared providers.
+2. Confogl runs [generalfixes.cfg](generalfixes.cfg), `confogl_plugins.cfg` and [sharedplugins.cfg](sharedplugins.cfg) in order. Each file resolves inside the profile first, then under `cfg/`. Literal `exec` paths start at `cfg/`. The global fixes list loads 79 plugins. Reserve the global `sharedplugins.cfg` for server-wide additions.
 3. The profile's `confogl.cfg` applies its settings on each map. The [Left 4 DHooks CFG](../plugins/left4dhooks/cfg/left4dhooks.cfg) disables client addons.
-4. Use `!chmatch` to vote for a change, `!rmatch` to vote for a reset or `sm_resetmatch` at the console. `confogl_off.cfg` runs `confogl_resetcvars` before `pm_unload_plugins refresh`. On a profile change, [Confogl](../plugins/confoglcompmod/README.md#server-convars) restores only the settings the next profile drops.
+4. Use `!chmatch` to vote for a change, `!rmatch` to vote for a reset or `sm_resetmatch` at the console. Keep `confogl_resetcvars` before `pm_unload_plugins refresh` in `confogl_off.cfg`. [Confogl](../plugins/confoglcompmod/README.md#changing-profiles) switches directly to the destination plugin set and restores only the settings the next profile drops. Final unloads use the refresh to restore the idle plugins.
 
 All selectable profiles use `confogl_addcvar l4d_ready_enabled 1` for manual ready-up and `confogl_addcvar l4d_ready_cfg_name "<name>"` for the panel title. Confogl carries both original values across profile changes and restores them on reset. Remove direct assignments from local startup and shutdown CFGs, including `l4d_ready_enabled 0`. To check the current phase in a plugin, use [ReadyUp’s `IsInReady()` native](../plugins/readyup/scripting/include/readyup.inc).
 
 Profiles keep `confogl_addcvar l4d_ready_survivor_freeze 0` so survivors can move inside the saferoom. ReadyUp defaults to freezing survivors. The countdown and sound settings use the server’s current values. [ReadyUp defaults](../plugins/readyup/scripting/readyup/setup.inc) are `l4d_ready_delay 3`, `l4d_ready_enable_sound 1` and `l4d_ready_chuckle 0`.
+
+## Shared fixes
+
+Keep general crash protection such as [HLTV Crash Fix](../plugins/l4d2_hltv_crash_fix/README.md) active in every mode. A fix with mode-specific behavior should check the current base mode inside the plugin because Confogl can load [generalfixes.cfg](generalfixes.cfg) before applying the profile settings. For example, [Consistent Escape Route](../plugins/l4d_consistent_escaperoute/README.md) only changes spawn positions and checks routes in Versus.
 
 ## Shared files and updates
 

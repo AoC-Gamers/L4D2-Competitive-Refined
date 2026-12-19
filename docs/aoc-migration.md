@@ -6,7 +6,7 @@ Refined originally imported the 15 plugins from [AoC Override `0c38a0de`](https:
 
 Refined now ships [PracticeOgl, ScavOgl, SuperVanilla, Tier1 ZoneMod and WitchParty](../cfg/README.md#competitive-profiles). Remove separate downloads and mode-specific installation hooks when switching to a package that includes these families. Merge any local Match Vote menu separately. For PracticeOgl 1v1, replace `pr1v1` with `practiceogl` in local menus, autoload settings and commands. The profile and its shared files now live together in `cfg/cfgogl/practiceogl/`. Other profile IDs stay the same.
 
-Keep native scoring for these modes, including WitchParty’s Penalty Bonus integration. Use the shared Player Skills and Player Stats loads and remove obsolete Confogl client tracking commands. Install ScavOgl’s resources alongside Refined’s Source Scramble extension.
+Keep native scoring for these modes, including WitchParty’s Penalty Bonus integration. Load Player Skills and Player Stats through each mode’s `shared_plugins.cfg` and remove obsolete Confogl client tracking commands. Install ScavOgl’s resources alongside Refined’s Source Scramble extension.
 
 ## Updating an existing installation
 
@@ -18,17 +18,17 @@ Keep native scoring for these modes, including WitchParty’s Penalty Bonus inte
 
 ## Player Skills and Stats
 
-Refined installs both providers in `plugins/optional/`. Update the paths in both shared lists and move any old copies out of `plugins/custom/` before restarting. This prevents SourceMod from loading a second copy at startup. The following sources remain in the repository for reference. Remove their loads from private profiles and move stale binaries outside the active plugin tree after backing them up.
+Refined installs both providers in `plugins/optional/`. Keep Skills before Stats in the mode’s `shared_plugins.cfg`. Remove both from `cfg/sharedplugins.cfg` and `cfg/protectedplugins.cfg`, then move any old copies out of `plugins/custom/` before restarting. This prevents SourceMod from loading a second copy at startup. The following sources remain in the repository for reference. Remove their loads from private profiles and move stale binaries outside the active plugin tree after backing them up.
 
 | Current provider | Retired plugins | Settings to drop |
 | --- | --- | --- |
 | Player Skills | `l4d2_skill_detect`, `l4d2_stats` | `sm_skill_report_enable`, `sm_skill_report_crow`, `sm_skill_report_drawcrow` |
 | Player Skills | `l4d_tank_damage_announce`, `l4d_witch_damage_announce` | `l4d_tankdamage_enabled` |
-| Player Stats | `l4d2_playstats`, `survivor_mvp` | `sm_survivor_mvp_brevity`, `sm_survivor_mvp_brevity_latest`, `sm_stats_autoprint_vs_round` |
+| Player Stats | `l4d2_playstats`, `survivor_mvp`, `1v1_skeetstats` | `sm_survivor_mvp_brevity`, `sm_survivor_mvp_brevity_latest`, `sm_stats_autoprint_vs_round` |
 
 Keep [Jockey Skeet](../plugins/l4d2_jockey_skeet/README.md) in the Equilibrium and Acemod RV shared plugin lists. It enforces the original `z_leap_damage_interrupt 215` rule. Set `jockey_skeet_report 0` in both shared settings files so only Player Skills announces the kill. When updating a previous Refined installation, install the optional SMX and merge both CFG changes together.
 
-Update external mode packages together with Refined. Disable separate installers for these two providers. Merge [shared loads and protections](../cfg/README.md#player-skills-and-stats) into preserved CFGs. Keep `1v1_skeetstats` for `!skeets` and `l4d2_tank_announce` for the Tank spawn sound in profiles that use them.
+Update external mode packages together with Refined. Disable separate installers for these two providers. Merge [profile loads](../cfg/README.md#player-skills-and-stats) into preserved CFGs. Remove `1v1_skeetstats.smx` from 1v1 profiles when upgrading Player Skills and Player Stats to 1.1.0. Install both plugins and their translations together. Player Stats now owns `!skeets` and the `sm_skeetstat_*` settings. Add `confogl_addcvar sm_stats_1v1 1` to each preserved 1v1 profile that needs the skeet report. Keep `1v1.smx` for gameplay rules and `l4d2_tank_announce` for the Tank spawn sound in profiles that use them.
 
 Migrate consumers of `PLAYSTATS_*`, `SURVMVP_*` and Skill Detect forwards to the [Skills](../plugins/l4d2_player_skills/scripting/include/l4d2_player_skills.inc) and [Stats](../plugins/l4d2_player_stats/scripting/include/l4d2_player_stats.inc) APIs. Review bindings for the retired aliases `!acc`, `!ff`, `!skill`, `!stats`, `!stats_auto` and `!mvpme`.
 

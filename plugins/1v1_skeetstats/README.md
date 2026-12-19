@@ -1,16 +1,6 @@
 # 1v1 SkeetStats
 
-Shows 1v1-relevant info at end of round.
-
-Build with `make deps-smx` and `make build-smx` from the repository root. The server ZIP installs `addons/sourcemod/plugins/optional/1v1_skeetstats.smx` under `competitive/`.
-
-Player commands include `say`, `say_team`, `sm_skeets`.
-
-Required providers declared by the SMX include `left4dhooks.smx`, `sdkhooks.ext`, `sdktools.ext`.
-
-[ReadyUp](../readyup/README.md) is optional. SkeetStats checks `IsInReady()` before excluding shots and hits by a frozen survivor. The filter only applies during the ready-up phase. Normal tracking continues if ReadyUp unloads.
-
-The package includes [translations](translations/).
+Refined retains the original source and [translations](translations/) for reference. The server ZIP excludes the standalone plugin and its translations. [Player Stats](../l4d2_player_stats/README.md#1v1-report) now provides `!skeets` and the end-of-half report. Keep [1v1](../1v1/README.md) loaded for gameplay rules.
 
 ## Credits and source code
 

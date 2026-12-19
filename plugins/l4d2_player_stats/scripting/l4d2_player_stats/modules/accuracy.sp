@@ -64,6 +64,10 @@ PlayerStatsShotRouteResult Accuracy_ApplyShot(const StatsShotRecord observation,
 
 	PlayerStatsWeaponDetailType detail = Stats_GetWeaponDetailType(observation.weapon);
 	PlayerStatsWeaponFamily family = Stats_GetWeaponFamilyFromDetail(detail);
+	if (Duel_IsEnabled())
+	{
+		Duel_RecordShot(observation, detail);
+	}
 	Stats_SetLastWeapon(client, detail, GetGameTickCount());
 	Stats_RecordAccuracyShot(index, family);
 	Stats_RecordAccuracyDetailShot(index, detail);

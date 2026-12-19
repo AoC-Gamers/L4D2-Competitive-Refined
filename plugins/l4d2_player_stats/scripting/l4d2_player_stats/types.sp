@@ -1093,10 +1093,35 @@ enum struct PlayerStatsTankSessionData
 	}
 }
 
+// One survivor side per half, including player/bot substitutions.
+enum struct PlayerStatsDuelData
+{
+	int skeets;
+	int hurtSkeets;
+	int deadstops;
+
+	int shots;
+	int hits;
+	int swings;
+	int meleeHits;
+	int pellets;
+	int pelletHits;
+
+	int shooterUserid;
+	float shotTime;
+	bool hit;
+	bool melee;
+	int blastDamage;
+	int pelletCount;
+	int pelletDamage;
+	float commonScale;
+}
+
 enum struct PlayerStatsRoundData
 {
 	PlayerStatsRoundMetaData meta;
 	PlayerStatsRoundTotalsData totals;
+	PlayerStatsDuelData duel;
 	PlayerStatsPlayerRoundData players[L4D2_PLAYER_STATS_MAX_SLOTS];
 	int tankVictimUserIds[L4D2_PLAYER_STATS_MAX_TRACKED_BOSSES];
 	int tankVictimCount;
@@ -1107,6 +1132,12 @@ enum struct PlayerStatsRoundData
 	PlayerStatsTankDamageOperation tankDamageOperations[L4D2_PLAYER_STATS_MAX_TANK_DAMAGE_OPERATIONS];
 	PlayerStatsTankHurtReceipt tankHurtReceipts[L4D2_PLAYER_STATS_MAX_PLAYERS];
 
+	void ResetDuel()
+	{
+		PlayerStatsDuelData emptyDuel;
+		this.duel = emptyDuel;
+	}
+
 	/**
 	 * @brief Resets the current round snapshot and all tracked players.
 	 *
@@ -1116,6 +1147,7 @@ enum struct PlayerStatsRoundData
 	{
 		this.meta.Reset();
 		this.totals.Reset();
+		this.ResetDuel();
 		this.tankVictimCount = 0;
 		this.witchEntityCount = 0;
 		this.tankSessionCount = 0;

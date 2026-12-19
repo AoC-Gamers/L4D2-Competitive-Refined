@@ -93,10 +93,6 @@
     "translations": ["1v1.phrases.txt", "chi/1v1.phrases.txt", "es/1v1.phrases.txt", "pt/1v1.phrases.txt"],
     "licenses": ["LICENSE"]
   },
-  "plugins/1v1_skeetstats": {
-    "translations": ["1v1_skeetstats.phrases.txt", "chi/1v1_skeetstats.phrases.txt", "es/1v1_skeetstats.phrases.txt", "pt/1v1_skeetstats.phrases.txt"],
-    "licenses": ["LICENSE"]
-  },
   "plugins/8ball": {
     "translations": ["8ball.phrases.txt", "chi/8ball.phrases.txt", "es/8ball.phrases.txt", "pt/8ball.phrases.txt"],
     "licenses": ["LICENSE"]

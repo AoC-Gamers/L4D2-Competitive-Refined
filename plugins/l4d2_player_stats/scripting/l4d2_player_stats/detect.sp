@@ -57,6 +57,10 @@ void Detect_ProcessPlayerHurt(const StatsPlayerHurtObservation observation, Stat
 
 	if (IsValidSurvivor(attacker) && IsValidInfected(victim))
 	{
+		if (Duel_IsEnabled())
+		{
+			Duel_RecordHit(observation.attackerUserid, observation.damageType, damage);
+		}
 		Damage_ProcessSurvivorOutgoing(observation);
 		Trace_EventResult(traceContext, "player_hurt", "survivor_damage_routed");
 		return;

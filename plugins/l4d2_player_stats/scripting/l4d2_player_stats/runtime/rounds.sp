@@ -598,7 +598,12 @@ void Round_FinalizeActiveSnapshot(const char[] reason, PlayerStatsRoundEndReason
 	if (broadcast && Stats_IsTrackingAnnounceEnabled())
 	{
 		Stats_Debug(PlayerStatsDebug_Core, "Round presentation dispatch. round=%d end_type=%d", finalizedRoundId, endType);
-		if (Announce_BroadcastRoundSummary())
+		if (Duel_IsEnabled() && Stats_IsTrackingEnabled())
+		{
+			Announce_BroadcastDuel();
+			Announce_BroadcastAutomaticRoundPanelsToHumans();
+		}
+		else if (Announce_BroadcastRoundSummary())
 		{
 			Announce_BroadcastAutomaticRoundPanelsToHumans();
 		}

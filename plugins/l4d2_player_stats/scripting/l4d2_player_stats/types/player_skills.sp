@@ -59,6 +59,7 @@ enum struct StatsSkillsEventObservation
 	int tickId;
 	int suppressedKillType;
 	bool impliesSiDeath;
+	L4D2ApiHunterPounceKill hunterPounceKill;
 	int assistCount;
 	StatsSkillsAssistEntry assists[L4D2_PLAYER_STATS_MAX_SKILLS_ASSISTS];
 }

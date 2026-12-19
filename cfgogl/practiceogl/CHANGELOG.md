@@ -10,7 +10,8 @@
 
 - Combine the only 1v1 profile and its shared files under `practiceogl`. Use that ID for Match Vote, Confogl and map settings. Keep the original 1v1 rules, ZoneMod filters and reset commands.
 - Retain native scoring. Confogl 3 activates server settings automatically. Remove `confogl_setcvars` and the disabled settings for `confogl_SM_enable` and `confogl_waterslowdown`.
-- Use Refined’s shared Player Skills and Player Stats plugins. The standalone L4D2 CVar Tracking plugin checks client settings independently of match loading.
+- Load Player Skills followed by Player Stats from the mode’s `shared_plugins.cfg`. The standalone L4D2 CVar Tracking plugin checks client settings independently of match loading.
+- Enable the Player Stats 1v1 chat report and `!skeets` with `confogl_addcvar sm_stats_1v1 1` in `practiceogl.cfg`. Retire the separate SkeetStats load.
 - Let Confogl manage `l4d_ready_enabled 1` and the profile name (`l4d_ready_cfg_name`) during the match and restore both previous values on exit.
 - Use ReadyUp’s configured countdown delay, sound and chuckle settings. Keep the competitive survivor freeze override.
 - Let Coinflip and Teamflip use the server settings for `coinflip_delay` and `teamflip_delay`. Both default to `-1` (no cooldown).

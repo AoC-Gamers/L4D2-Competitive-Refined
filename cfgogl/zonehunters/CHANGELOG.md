@@ -9,6 +9,8 @@
 ### Refined integration — 2026-12-19
 
 - Replace `l4d2_hybrid_scoremod_zone.smx` with Scoremod+ (`l4d2_hybrid_scoremod.smx`) in Zone mode (`smplus_mode 2`) for bonus calculation.
+- Load Player Skills before Player Stats in `shared_plugins.cfg` so both follow the match lifecycle.
+- Enable the Player Stats 1v1 chat report and `!skeets` with `confogl_addcvar sm_stats_1v1 1` in `zh1v1.cfg`. Retire the separate SkeetStats load.
 - Use Player Skills (`l4d2_player_skills.smx`) for skill detection and damage reports in place of `l4d2_skill_detect.smx`, `l4d2_stats.smx` and `l4d_tank_damage_announce.smx`.
 - Replace `l4d2_playstats.smx` and `survivor_mvp.smx` with Player Stats (`l4d2_player_stats.smx`) for round statistics and MVP rankings.
 - Load AutoPause after Pause in `zh1v1`. Keep the original references to ZoneMod map ConVars for smaller teams.

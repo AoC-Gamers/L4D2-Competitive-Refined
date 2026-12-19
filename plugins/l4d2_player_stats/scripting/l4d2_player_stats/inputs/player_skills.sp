@@ -80,15 +80,7 @@ StatsSkillsImportResult Input_PlayerSkillsSkillDetected(int eventId, L4D2ApiSkil
 	observation.impliesSiDeath = false;
 	observation.assistCount = 0;
 
-	if (KvJumpToKey(kv, "properties", false))
-	{
-		observation.impliesSiDeath = KvGetNum(kv, "implies_si_death", 0) > 0;
-		if (observation.impliesSiDeath)
-		{
-			observation.suppressedKillType = KvGetNum(kv, "suppressed_kill_type_id", 0);
-		}
-		KvGoBack(kv);
-	}
+	Input_PlayerSkillsReadProperties(kv, observation);
 
 	if (observation.impliesSiDeath
 		&& SkillsImport_GetZombieClass(view_as<L4D2ApiKillType>(observation.suppressedKillType)) != L4D2ZombieClass_NotInfected
@@ -178,6 +170,10 @@ StatsSkillsImportResult Input_PlayerSkillsKillDetected(int eventId, L4D2ApiKillT
 	observation.suppressedKillType = L4D2ApiKill_None;
 	observation.impliesSiDeath = false;
 	observation.assistCount = 0;
+	if (type == L4D2ApiKill_HunterKill && Duel_IsEnabled())
+	{
+		Input_PlayerSkillsReadProperties(kv, observation);
+	}
 	if (SkillsImport_GetZombieClass(type) != L4D2ZombieClass_NotInfected && !Input_PlayerSkillsReadAssists(kv, observation))
 	{
 		Stats_Debug(PlayerStatsDebug_Detect, "Ignoring PlayerSkills kill_event because assists exceed the supported payload limit. event=%d type=%d limit=%d",
@@ -438,6 +434,29 @@ bool Input_PlayerSkillsNativePairAvailable(const char[] validNative, const char[
 {
 	return GetFeatureStatus(FeatureType_Native, validNative) == FeatureStatus_Available
 		&& GetFeatureStatus(FeatureType_Native, fillNative) == FeatureStatus_Available;
+}
+
+void Input_PlayerSkillsReadProperties(Handle kv, StatsSkillsEventObservation observation)
+{
+	if (!KvJumpToKey(kv, "properties", false))
+	{
+		return;
+	}
+
+	if (observation.stream == PlayerStatsSkillsStream_SkillEvent)
+	{
+		observation.impliesSiDeath = KvGetNum(kv, "implies_si_death", 0) > 0;
+		if (observation.impliesSiDeath)
+		{
+			observation.suppressedKillType = KvGetNum(kv, "suppressed_kill_type_id", 0);
+		}
+	}
+	if (observation.stream == PlayerStatsSkillsStream_KillEvent
+		|| view_as<L4D2ApiSkillType>(observation.type) == L4D2ApiSkill_HunterSkeet)
+	{
+		observation.hunterPounceKill = view_as<L4D2ApiHunterPounceKill>(KvGetNum(kv, "hunter_pounce_kill", 0));
+	}
+	KvGoBack(kv);
 }
 
 bool Input_PlayerSkillsReadAssists(Handle kv, StatsSkillsEventObservation observation)

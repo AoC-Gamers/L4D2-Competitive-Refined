@@ -10,7 +10,8 @@
 
 - Keep the SuperVanilla filters, reload fix and Witch behavior plugins.
 - Retain native scoring. Confogl 3 activates server settings automatically. Remove `confogl_setcvars` and the disabled settings for `confogl_SM_enable`, `confogl_waterslowdown` and `confogl_boss_unprohibit`.
-- Use Refined’s shared Player Skills and Player Stats plugins. The standalone L4D2 CVar Tracking plugin checks client settings independently of match loading.
+- Load Player Skills followed by Player Stats from the mode’s `shared_plugins.cfg`. The standalone L4D2 CVar Tracking plugin checks client settings independently of match loading.
+- Enable the Player Stats 1v1 chat report and `!skeets` with `confogl_addcvar sm_stats_1v1 1` in `sv1v1.cfg`. Retire the separate SkeetStats load.
 - Let Confogl manage `l4d_ready_enabled 1` and the profile name (`l4d_ready_cfg_name`) during the match and restore both previous values on exit.
 - Use ReadyUp’s configured countdown delay, sound and chuckle settings. Keep the competitive survivor freeze override.
 - Let Coinflip and Teamflip use the server settings for `coinflip_delay` and `teamflip_delay`. Both default to `-1` (no cooldown).
