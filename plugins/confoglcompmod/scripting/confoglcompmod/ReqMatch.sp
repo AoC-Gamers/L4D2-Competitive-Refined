@@ -77,6 +77,7 @@ void RM_OnModuleStart()
 	LoadTranslations("confoglcompmod.phrases");
 	HookEvent("player_connect_full", RM_PlayerConnectFull, EventHookMode_Post);
 	RegServerCmd("confogl_match_configured", RM_ProfileExecuted);
+	AddCommandListener(RM_OnPluginUnload, "pm_unload_plugins");
 	RegAdminCmd("sm_forcematch", RM_Cmd_ForceMatch, ADMFLAG_CONFIG, "Forces the game to use match mode");
 	RegAdminCmd("sm_fm", RM_Cmd_ForceMatch, ADMFLAG_CONFIG, "Forces the game to use match mode");
 	RegAdminCmd("sm_resetmatch", RM_Cmd_ResetMatch, ADMFLAG_CONFIG, "Unloads match mode immediately");
@@ -137,7 +138,7 @@ void RM_OnModuleStart()
 		return;
 	}
 
-	// chmatch - unloading the old match mode reloaded us, now load the new one.
+	// Fallback if the off CFG replaced Confogl before it could resume the change.
 	char sConfig[128];
 	RM_hChangeMatch.GetString(sConfig, sizeof(sConfig));
 
@@ -152,6 +153,23 @@ void RM_OnModuleStart()
 	}
 }
 
+static Action RM_OnPluginUnload(int client, const char[] command, int args)
+{
+	// Only replace the final refresh of an outgoing profile with a pending destination.
+	if (client || args != 1 || RM_state != LGO_Match_Unloading || RM_hFinishing.BoolValue)
+		return Plugin_Continue;
+
+	char action[16], config[128];
+	GetCmdArg(1, action, sizeof(action));
+	if (!StrEqual(action, "refresh", false)) return Plugin_Continue;
+	RM_hChangeMatch.GetString(config, sizeof(config));
+	if (!config[0]) return Plugin_Continue;
+
+	// The normal load path queues one plain unload followed by the destination CFGs.
+	RM_ResumeChange(config);
+	return RM_state == LGO_Match_Loading ? Plugin_Handled : Plugin_Continue;
+}
+
 static void RM_ResumeChange(const char[] config)
 {
 	RM_hChangeMatch.SetString("");
@@ -161,14 +179,17 @@ static void RM_ResumeChange(const char[] config)
 		if (RM_state == LGO_Match_Loading) return;
 	}
 
-	// The profile or Plugin Manager disappeared during the refresh.
+	// A failed switch must restore the idle plugin set and allow hibernation.
 #if MODULE_CVARSETTINGS
 	CVS_CancelChange();
 #endif
 	LogError("[%s] Could not resume the change to %s.", RM_MODULE_NAME, config);
 	RM_hChangeMap.SetString("");
 	Configs_ClearProfile();
-	RM_hSbAllBotGame.SetInt(0);
+	if (RM_state == LGO_Match_Unloading)
+		RM_hFinishing.SetInt(1);
+	else
+		RM_hSbAllBotGame.SetInt(0);
 }
 
 static bool RM_IsLoaded()
@@ -469,7 +490,7 @@ static void RM_Match_Unload(LGO_UnloadReason reason)
 	Call_Finish();
 	CPrintToChatAll("{blue}[{default}Confogl{blue}]{default} Match mode unloaded!");
 
-	// The off config queues pm_unload_plugins refresh, which replaces this instance.
+	// The off CFG resets the outgoing rules before requesting the plugin transition.
 	char config[128];
 	RM_hConfigFile_Off.GetString(config, sizeof(config));
 	bool manager = RM_HasPluginManager(0);

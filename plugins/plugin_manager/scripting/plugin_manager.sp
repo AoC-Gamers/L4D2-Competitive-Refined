@@ -7,9 +7,9 @@
 
 #define UNLOAD_BATCH 32
 
-ArrayList
-	g_aProtected,
-	g_aUnloadQueue;
+StringMap g_Protected;
+ConVar g_ProtectShared;
+ArrayList g_aUnloadQueue;
 
 bool g_bRefresh;
 StringMap g_DeferredConVars;
@@ -20,7 +20,7 @@ public Plugin myinfo =
 {
 	name = "Plugin Manager",
 	author = "Sir (heavily influenced by keyCat)",
-	version = "1.1.0",
+	version = "1.2.0",
 	description = "Unloads plugins from last to first loaded while keeping a protected list loaded at all times.",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 }
@@ -77,13 +77,14 @@ public void OnPluginEnd()
 
 public void OnPluginStart()
 {
-	g_aProtected = new ArrayList(ByteCountToCells(PLATFORM_MAX_PATH));
+	g_Protected = new StringMap();
+	g_ProtectShared = CreateConVar("pm_protect_shared", "0", "Keep plugins listed by sm plugins load in cfg/sharedplugins.cfg across pm_unload_plugins.", FCVAR_NONE, true, 0.0, true, 1.0);
 	g_aUnloadQueue = new ArrayList(ByteCountToCells(PLATFORM_MAX_PATH));
 
 	// Gotta protect ourself of course.
 	char sSelf[PLATFORM_MAX_PATH];
 	GetPluginFilename(null, sSelf, sizeof(sSelf));
-	Protect(sSelf);
+	Protect(g_Protected, sSelf);
 
 	RegServerCmd("pm_unload_plugins", Cmd_UnloadPlugins, "pm_unload_plugins [refresh] - Unloads every unprotected plugin from last to first loaded, then reloads the auto-load plugins if \"refresh\" is given.");
 	RegServerCmd("pm_protect", Cmd_Protect, "pm_protect <plugin> - Keeps a plugin loaded through pm_unload_plugins.");
@@ -117,22 +118,25 @@ Action Cmd_Protect(int args)
 
 	char sArg[PLATFORM_MAX_PATH];
 	GetCmdArg(1, sArg, sizeof(sArg));
-	Protect(sArg);
+	Protect(g_Protected, sArg);
 
 	return Plugin_Handled;
 }
 
 Action Cmd_ProtectList(int args)
 {
-	PrintToServer("[Plugin Manager] %d protected plugin(s):", g_aProtected.Length);
-
-	char sEntry[PLATFORM_MAX_PATH];
-	for (int i = 0; i < g_aProtected.Length; i++)
+	StringMap entries = GetProtectedPlugins();
+	StringMapSnapshot keys = entries.Snapshot();
+	PrintToServer("[Plugin Manager] %d protected plugin(s):", keys.Length);
+	char key[PLATFORM_MAX_PATH], path[PLATFORM_MAX_PATH];
+	for (int i = 0; i < keys.Length; i++)
 	{
-		g_aProtected.GetString(i, sEntry, sizeof(sEntry));
-		PrintToServer("- %s", sEntry);
+		keys.GetKey(i, key, sizeof(key));
+		entries.GetString(key, path, sizeof(path));
+		PrintToServer("- %s", path);
 	}
-
+	delete keys;
+	delete entries;
 	return Plugin_Handled;
 }
 
@@ -142,6 +146,7 @@ void StartUnload(bool bRefresh)
 	g_bRefresh = bRefresh;
 
 	char sFilename[PLATFORM_MAX_PATH];
+	StringMap entries = GetProtectedPlugins();
 	Handle hIterator = GetPluginIterator();
 
 	while (MorePlugins(hIterator))
@@ -150,11 +155,12 @@ void StartUnload(bool bRefresh)
 		GetPluginFilename(hPlugin, sFilename, sizeof(sFilename));
 
 		// A protected plugin that errored is unloaded too, so it'll load fresh again.
-		if (!IsProtected(sFilename) || GetPluginStatus(hPlugin) > Plugin_Paused)
+		if (!IsProtected(entries, sFilename) || GetPluginStatus(hPlugin) > Plugin_Paused)
 			g_aUnloadQueue.PushString(sFilename);
 	}
 
 	delete hIterator;
+	delete entries;
 
 	ServerCommand("sm plugins load_unlock");
 	UnloadNextBatch();
@@ -179,31 +185,63 @@ void UnloadNextBatch()
 		ServerCommand("sm plugins refresh");
 }
 
-void Protect(const char[] sPlugin)
+// Rebuild for each unload so disabling the switch or removing a line takes
+// effect on the next transition without changing explicit pm_protect entries.
+StringMap GetProtectedPlugins()
 {
-	char sPath[PLATFORM_MAX_PATH];
-	NormalizePath(sPlugin, sPath, sizeof(sPath));
+	StringMap entries = g_Protected.Clone();
+	if (!g_ProtectShared.BoolValue) return entries;
 
-	if (sPath[0] == '\0' || IsProtected(sPath))
-		return;
-
-	g_aProtected.PushString(sPath);
-}
-
-bool IsProtected(const char[] sPlugin)
-{
-	char sPath[PLATFORM_MAX_PATH], sEntry[PLATFORM_MAX_PATH];
-	NormalizePath(sPlugin, sPath, sizeof(sPath));
-
-	for (int i = 0; i < g_aProtected.Length; i++)
+	File cfg = OpenFile("cfg/sharedplugins.cfg", "r");
+	if (cfg == null)
 	{
-		g_aProtected.GetString(i, sEntry, sizeof(sEntry));
-
-		if (StrEqual(sEntry, sPath, false))
-			return true;
+		LogError("Could not read cfg/sharedplugins.cfg. Only explicit protections apply.");
+		return entries;
 	}
 
-	return false;
+	// Only direct load commands in the global list are shared by all profiles.
+	char line[1024], token[PLATFORM_MAX_PATH];
+	while (cfg.ReadLine(line, sizeof(line)))
+	{
+		TrimString(line);
+		int pos = BreakString(line, token, sizeof(token));
+		if (pos < 0 || !StrEqual(token, "sm", false)) continue;
+		int next = BreakString(line[pos], token, sizeof(token));
+		if (next < 0 || !StrEqual(token, "plugins", false)) continue;
+		pos += next;
+		next = BreakString(line[pos], token, sizeof(token));
+		if (next < 0 || !StrEqual(token, "load", false)) continue;
+		pos += next;
+		BreakString(line[pos], token, sizeof(token));
+		if (StrContains(token, "//") == 0) continue;
+		Protect(entries, token);
+	}
+	delete cfg;
+	return entries;
+}
+
+void Protect(StringMap entries, const char[] plugin)
+{
+	char path[PLATFORM_MAX_PATH], key[PLATFORM_MAX_PATH];
+	NormalizePath(plugin, path, sizeof(path));
+	if (!path[0]) return;
+	PathKey(path, key);
+	entries.SetString(key, path, false);
+}
+
+bool IsProtected(StringMap entries, const char[] plugin)
+{
+	char path[PLATFORM_MAX_PATH], key[PLATFORM_MAX_PATH];
+	NormalizePath(plugin, path, sizeof(path));
+	PathKey(path, key);
+	return entries.ContainsKey(key);
+}
+
+void PathKey(const char[] path, char key[PLATFORM_MAX_PATH])
+{
+	int i;
+	for (; path[i]; i++) key[i] = CharToLower(path[i]);
+	key[i] = 0;
 }
 
 /*

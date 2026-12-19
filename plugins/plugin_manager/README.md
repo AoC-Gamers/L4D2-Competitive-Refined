@@ -4,6 +4,14 @@ Registers `pm_unload_plugins`, `pm_protect` and `pm_protect_list`. Requires Sour
 
 Build from the repository root with `make deps-smx` and `make build-smx`. See [metadata](metadata.json) for the imported version.
 
+## Shared plugins
+
+The shipped [protectedplugins.cfg](../../cfg/protectedplugins.cfg) sets `pm_protect_shared 1`. On each unload and `pm_protect_list`, the manager combines explicit protections with the direct `sm plugins load` entries in [cfg/sharedplugins.cfg](../../cfg/sharedplugins.cfg). Paths are relative to the plugin directory. Matching ignores case and accepts a missing `.smx` suffix. Use one command per line. Comments, nested `exec` files and profile-specific lists do not add protections.
+
+Confogl still executes the load list so missing plugins can start. SourceMod skips plugins already in memory. The manager still unloads failed plugins for recovery. Manual unloads and process restarts remain possible. Shared plugins must handle changes of mode and provider availability without depending on `OnPluginEnd`.
+
+Set `pm_protect_shared 0` to use only explicit protections and Plugin Manager itself on the next unload. This is also the default for installations with an older configuration. If the global list cannot be read, the manager logs an error and uses only those protections. Install Plugin Manager 1.2.0 before removing duplicate protections from a custom CFG.
+
 ## Deferred ConVar restoration
 
 The `plugin_manager` library exposes [plugin_manager.inc](scripting/include/plugin_manager.inc). `PM_DeferConVarRestore` copies one map of lowercase ConVar names to original strings before the calling plugin unloads. A second pending request is rejected. `PM_TakeConVarRestore` transfers ownership to the replacement with the same filename. The receiver must close the returned map.

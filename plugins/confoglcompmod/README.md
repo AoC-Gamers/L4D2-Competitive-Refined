@@ -89,7 +89,11 @@ Each name is registered once per match, including unresolved ConVars. Confogl sa
 
 ### Changing profiles
 
-Install Confogl with [Plugin Manager 1.1.0](../plugin_manager/README.md). During `sm_forcechangematch` or a successful change vote, the outgoing profile runs `confogl_resetcvars` to remove its hooks. Plugin Manager holds the original values in memory while replacing Confogl. The next instance compares its actual registrations, including nested CFGs and late providers, with the saved names.
+Confogl 3.1.1 handles the outgoing profile's final `pm_unload_plugins refresh` when a destination is pending. It queues the usual reverse unload and the destination's plugin CFGs directly. Plugin Manager preserves protected plugins. The destination still loads a fresh instance of Confogl. Keep `confogl_resetcvars` before that final command in the off CFG.
+
+On `sm_resetmatch`, an empty-server unload or a native unload, the same command runs normally and restores the idle plugins. If the destination directory disappears before the switch, Confogl cancels the handoff and allows the refresh.
+
+Install Confogl with [Plugin Manager 1.2.0](../plugin_manager/README.md). During `sm_forcechangematch` or a successful change vote, the outgoing profile runs `confogl_resetcvars` to remove its hooks. Plugin Manager holds the original values in memory while replacing Confogl. The next instance compares its actual registrations, including nested CFGs and late providers, with the saved names.
 
 - For a shared setting, keep the first original value and apply the new target only if needed.
 - For a setting absent from the next profile, restore the original and release it. A future profile that registers it again captures the value at that time.

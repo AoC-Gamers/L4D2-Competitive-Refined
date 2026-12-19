@@ -1,5 +1,9 @@
 # Confogl changelog
 
+## 3.1.1 — 2026-12-19
+
+- Switch directly between match profiles without reloading the idle plugin set in between. Keep the existing off CFGs. Final unloads still refresh SourceMod so the server returns to its normal plugin set.
+
 ## 3.1.0 — 2026-12-19
 
 ### ConVar tracking
