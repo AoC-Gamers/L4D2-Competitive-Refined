@@ -2,7 +2,7 @@
 #pragma newdecls required
 
 #define DEBUG 1
-#define PLUGIN_VERSION "2.1"
+#define PLUGIN_VERSION "2.1.1"
 #define PLUGIN_TAG "l4d_consistent_escaperoute"
 
 #include <sourcemod>
@@ -116,6 +116,7 @@ methodmap CEscapeRoute < Address
 	}
 }
 bool g_bEscapeRouteChecked = false;
+int g_iRouteGeneration;
 ArrayList g_SavedEscapeRouteAreas;
 
 int g_offs_m_id;
@@ -129,6 +130,8 @@ methodmap TerrorNavArea < Address
 
 MemoryPatch g_patch_SkipSpawnPosIdx;
 Handle g_call_Checkpoint_GetLargestArea;
+static bool g_bInComputeFlowDistances;
+static bool g_bSpawnPatchActive;
 
 public void OnPluginStart()
 {
@@ -160,15 +163,29 @@ public void OnPluginStart()
 
 public void OnMapEnd()
 {
+	ResetEscapeRoute();
+}
+
+public void L4D_OnGameModeChange(int gamemode)
+{
+	ResetEscapeRoute();
+}
+
+void ResetEscapeRoute()
+{
+	RestoreSpawnPosition();
+	g_bInComputeFlowDistances = false;
 #if DEBUG
+	++g_iRouteGeneration;
+	g_bEscapeRouteChecked = false;
 	g_SavedEscapeRouteAreas.Clear();
 #endif
 }
 
-static bool g_bInComputeFlowDistances = false;
 MRESReturn DTR_ComputeFlowDistances(DHookReturn hReturn)
 {
-	g_bInComputeFlowDistances = true;
+	// Confogl can change the base mode after loading the shared fixes.
+	g_bInComputeFlowDistances = L4D_IsVersusMode();
 
 	return MRES_Ignored;
 }
@@ -192,7 +209,8 @@ MRESReturn DTR_GetPlayerSpawnPosition(DHookReturn hReturn, DHookParam hParams)
 // NOTE: The patch here transforms the original code to make "iPosIndexToUse" always zero
 //       which forces the first survivor postion entity to be where the start area is.
 
-	g_patch_SkipSpawnPosIdx.Enable();
+	if (!g_bSpawnPatchActive)
+		g_bSpawnPatchActive = g_patch_SkipSpawnPosIdx.Enable();
 
 	return MRES_Ignored;
 }
@@ -242,20 +260,28 @@ MRESReturn DTR_Checkpoint_GetSpawnPosition_Post(Address pThis, DHookReturn hRetu
 // GetPlayerSpawnPosition(SurvivorCharacterType,Vector *,QAngle *,TerrorNavArea **)
 MRESReturn DTR_GetPlayerSpawnPosition_Post(DHookReturn hReturn, DHookParam hParams)
 {
-	if (!g_bInComputeFlowDistances)
-		return MRES_Ignored;
+	RestoreSpawnPosition();
+	return MRES_Ignored;
+}
+
+void RestoreSpawnPosition()
+{
+	if (!g_bSpawnPatchActive)
+		return;
 
 	g_patch_SkipSpawnPosIdx.Disable();
-
-	return MRES_Ignored;
+	g_bSpawnPatchActive = false;
 }
 
 MRESReturn DTR_ComputeFlowDistances_Post(DHookReturn hReturn)
 {
+	if (!g_bInComputeFlowDistances)
+		return MRES_Ignored;
+
 	g_bInComputeFlowDistances = false;
 
 #if DEBUG
-	RequestFrame(NextFrame_ComputeFlowDistance); // escape route is rebuilt a few calls after
+	RequestFrame(NextFrame_ComputeFlowDistance, g_iRouteGeneration);
 #endif
 
 	return MRES_Ignored;
@@ -264,12 +290,13 @@ MRESReturn DTR_ComputeFlowDistances_Post(DHookReturn hReturn)
 #if DEBUG
 void Event_round_start(Event event, const char[] name, bool dontBroadcast)
 {
-	g_bEscapeRouteChecked = false;
+	if (L4D_IsVersusMode())
+		g_bEscapeRouteChecked = false;
 }
 
-void NextFrame_ComputeFlowDistance()
+void NextFrame_ComputeFlowDistance(int generation)
 {
-	if (g_bEscapeRouteChecked)
+	if (generation != g_iRouteGeneration || g_bEscapeRouteChecked || !L4D_IsVersusMode())
 		return;
 
 	int entity = FindEntityByClassname(INVALID_ENT_REFERENCE, "escape_route");

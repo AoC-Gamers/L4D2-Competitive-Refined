@@ -2,6 +2,10 @@
 
 Keeps the escape route consistent across both halves of a Versus round.
 
+The plugin stays in [generalfixes.cfg](../../cfg/generalfixes.cfg). It uses the base mode reported by Left 4 DHooks when the game computes flow distances. Only Versus runs the spawn corrections and route checks. Changing the base mode or ending the map discards the saved route and pending checks.
+
+[Changelog](CHANGELOG.md)
+
 Build with `make deps-smx` and `make build-smx` from the repository root. The server ZIP installs `addons/sourcemod/plugins/fixes/l4d_consistent_escaperoute.smx` under `competitive/`.
 
 Required providers declared by the SMX include `dhooks.ext`, `left4dhooks.smx`, `sdkhooks.ext`, `sdktools.ext`, `sourcescramble.ext`.

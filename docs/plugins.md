@@ -71,7 +71,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`fixes/l4d2_voice_mechanics_fix.smx`](../plugins/l4d2_voice_mechanics_fix/README.md) | `1.0` | — |
 | [`fixes/l4d2_vomit_collision_fix.smx`](../plugins/l4d2_vomit_collision_fix/README.md) | `1.1` | — |
 | [`fixes/l4d_backjump_fix.smx`](../plugins/l4d_backjump_fix/README.md) | `1.2b` | — |
-| [`fixes/l4d_consistent_escaperoute.smx`](../plugins/l4d_consistent_escaperoute/README.md) | `2.1` | — |
+| [`fixes/l4d_consistent_escaperoute.smx`](../plugins/l4d_consistent_escaperoute/README.md) | `2.1.1` | — |
 | [`fixes/l4d_console_spam.smx`](../plugins/l4d_console_spam/README.md) | `1.3c` | — |
 | [`fixes/l4d_fix_common_shove.smx`](../plugins/l4d_fix_common_shove/README.md) | `1.4.1` | — |
 | [`fixes/l4d_fix_deathfall_cam.smx`](../plugins/l4d_fix_deathfall_cam/README.md) | `1.6` | — |
