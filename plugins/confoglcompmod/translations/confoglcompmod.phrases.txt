@@ -1,0 +1,10 @@
+"Phrases"
+{
+    "ModeLoading"
+    {
+        "en"    "Confogl is loading the game mode. Please reconnect in a few seconds."
+        "es"    "Confogl está cargando el modo de juego. Vuelve a conectarte en unos segundos."
+        "pt"    "O Confogl está carregando o modo de jogo. Tente se conectar novamente em alguns segundos."
+        "chi"   "Confogl 正在加载游戏模式。请稍后重新连接。"
+    }
+}

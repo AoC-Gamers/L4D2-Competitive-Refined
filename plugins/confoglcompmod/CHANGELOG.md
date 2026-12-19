@@ -1,5 +1,20 @@
 # Confogl changelog
 
+## 3.3.0 — 2026-12-19
+
+- Add `confogl_match_autoload_kick`, enabled by default. Set it to `0` to allow new connections and keep players who are still joining during automatic match restarts.
+
+## 3.2.0 — 2026-12-19
+
+- Start the autoload grace period with the first fully connected human. Other connections no longer extend it.
+- For automatic map restarts, reject new human connections and disconnect players still loading when the profile starts. Keep fully connected players and reopen admission on map change.
+- Install `translations/confoglcompmod.phrases.txt` for the localized retry message.
+
+## 3.1.1 — 2026-12-19
+
+- Start the optional autoload countdown on a human `player_connect_full` event. Wait three seconds after the last such event and check for pending connections and map configuration before replacing plugins.
+- Cancel the pending load when the last human leaves, the map ends or a manual load starts. Keep the existing match restart delay and default autoload setting.
+
 ## 3.1.0 — 2026-12-19
 
 - Move client checks to [L4D2 CVar Tracking](../l4d2_cvar_tracking/README.md). Confogl continues to manage server ConVars.

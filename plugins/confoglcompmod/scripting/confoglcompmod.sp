@@ -3,7 +3,7 @@
 
 #define DEBUG_ALL				   0
 
-#define PLUGIN_VERSION			   "3.1.0"
+#define PLUGIN_VERSION			   "3.3.0"
 
 // Using these macros, you can disable unnecessary modules,
 // and they will not be included in the plugin at compile time,
@@ -236,7 +236,7 @@ public void OnConfigsExecuted()
 
 public void OnClientConnected(int client)
 {
-	if (!IsFakeClient(client)) RM_CancelAutoUnload();
+	RM_OnClientConnected(client);
 }
 #endif
 
@@ -247,29 +247,25 @@ public void OnClientDisconnect(int client)
 }
 #endif
 
-#if MODULE_BOTKICK
+#if MODULE_REQMATCH || MODULE_BOTKICK
 
 public bool OnClientConnect(int client, char[] rejectmsg, int maxlen)
 {
-	// Modules
-	if (!BK_OnClientConnect(client))
-	{	 // BotKick
-		return false;
-	}
-
+	#if MODULE_REQMATCH
+	if (!RM_OnClientConnect(client, rejectmsg, maxlen)) return false;
+	#endif
+	#if MODULE_BOTKICK
+	if (!BK_OnClientConnect(client)) return false;
+	#endif
 	return true;
 }
 #endif
 
-#if MODULE_REQMATCH || MODULE_UNRESERVELOBBY || MODULE_FINALESPAWN
+#if MODULE_UNRESERVELOBBY || MODULE_FINALESPAWN
 
 public void OnClientPutInServer(int client)
 {
 	// Modules
-	#if MODULE_REQMATCH
-	RM_OnClientPutInServer();	 // ReqMatch
-	#endif
-
 	#if MODULE_UNRESERVELOBBY
 	UL_OnClientPutInServer();	 // UnreserveLobby
 	#endif

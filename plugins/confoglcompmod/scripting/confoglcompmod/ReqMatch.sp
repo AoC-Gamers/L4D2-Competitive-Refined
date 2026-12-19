@@ -10,13 +10,18 @@
 #define RESETMINTIME   60.0
 
 #define RM_RECHECK_SECONDS 5.0
+#define RM_AUTOLOAD_GRACE 3.0
+// Both handoff values remain true for consumers reading match_reloaded as a bool.
+#define RM_AUTOLOAD_HANDOFF 2
 
 static LGO_MatchState RM_state;
 static bool RM_bDebugEnabled = RM_DEBUG;
 static bool RM_bIsPluginsLoaded;
 static bool RM_configsExecuted, RM_profileExecuted, RM_profileQueued;
 static int RM_revision;
-static Handle RM_restartTimer, RM_emptyTimer;
+static Handle RM_restartTimer, RM_emptyTimer, RM_autoLoadTimer;
+static bool RM_joining[MAXPLAYERS + 1];
+static float RM_blockJoinsUntil;
 static float RM_nextCheck, RM_deferUntil;
 static Handle RM_hFwdMatchLoad, RM_hFwdMatchUnload, RM_beforeAutoUnload, RM_unloadedEx, RM_ready;
 static ConVar RM_maxDefer, RM_hFinishing;
@@ -29,6 +34,7 @@ static ConVar
 	RM_hChangeMap		   = null,
 	RM_hChangeMatch		   = null,
 	RM_hAutoLoad		   = null,
+	RM_hAutoLoadKick	   = null,
 	RM_hAutoCfg			   = null,
 	RM_hConfigFile_On	   = null,
 	RM_hConfigFile_Plugins = null,
@@ -54,13 +60,16 @@ void RM_APL()
 void RM_OnModuleStart()
 {
 	RM_hDoRestart		   = CreateConVarEx("match_restart", "1", "Sets whether the plugin will restart the map upon match mode being forced or requested", _, true, 0.0, true, 1.0);
-	RM_hAutoLoad		   = CreateConVarEx("match_autoload", "0", "Has match mode start up automatically when a player connects and the server is not in match mode", _, true, 0.0, true, 1.0);
+	RM_hAutoLoad		   = CreateConVarEx("match_autoload", "0", "Automatically load match mode after the first human finishes connecting", _, true, 0.0, true, 1.0);
+	RM_hAutoLoadKick	   = CreateConVarEx("match_autoload_kick", "1", "Reject new human connections and kick players still connecting during automatic match restarts", _, true, 0.0, true, 1.0);
 	RM_hAutoCfg			   = CreateConVarEx("match_autoconfig", "", "Specify which config to load if the autoloader is enabled");
 	RM_hConfigFile_On	   = CreateConVarEx("match_execcfg_on", "confogl.cfg", "Execute this config file upon match mode starts and every map after that.");
 	RM_hConfigFile_Plugins = CreateConVarEx("match_execcfg_plugins", "generalfixes.cfg;confogl_plugins.cfg;sharedplugins.cfg", "Execute this config file upon match mode starts. This will only get executed once and meant for plugins that needs to be loaded.");	   // rework
 	RM_hConfigFile_Off	   = CreateConVarEx("match_execcfg_off", "confogl_off.cfg", "Execute this config file upon match mode ends.");
 
 	RM_maxDefer = CreateConVarEx("match_max_deferral", "600", "Maximum extra seconds plugins may defer an empty server unload", _, true, 0.0, true, 3600.0);
+	LoadTranslations("confoglcompmod.phrases");
+	HookEvent("player_connect_full", RM_PlayerConnectFull, EventHookMode_Post);
 	RegServerCmd("confogl_match_configured", RM_ProfileExecuted);
 	RegAdminCmd("sm_forcematch", RM_Cmd_ForceMatch, ADMFLAG_CONFIG, "Forces the game to use match mode");
 	RegAdminCmd("sm_fm", RM_Cmd_ForceMatch, ADMFLAG_CONFIG, "Forces the game to use match mode");
@@ -112,9 +121,10 @@ void RM_OnModuleStart()
 			LogMessage("[%s] Plugin was reloaded from match mode, executing match load", RM_MODULE_NAME);
 		}
 
+		bool automatic = RM_hReloaded.IntValue == RM_AUTOLOAD_HANDOFF;
 		RM_bIsPluginsLoaded = true;
 		RM_hReloaded.SetInt(0);
-		RM_Match_Load();
+		RM_Match_Load(automatic);
 		return;
 	}
 
@@ -157,6 +167,8 @@ static bool RM_IsLoaded()
 void RM_OnMapEnd()
 {
 	// The empty-server timer belongs to the match. Map work does not.
+	delete RM_autoLoadTimer;
+	RM_blockJoinsUntil = 0.0;
 	delete RM_restartTimer;
 	RM_revision++;
 	RM_configsExecuted = false;
@@ -171,12 +183,76 @@ void RM_OnMapStart()
 	if (RM_IsLoaded() && !RM_profileQueued) RM_Match_Load();
 }
 
-void RM_OnClientPutInServer()
+bool RM_OnClientConnect(int client, char[] reject, int length)
 {
-	if (!RM_hAutoLoad.BoolValue || RM_state != LGO_Match_Unloaded) return;
+	if (!RM_hAutoLoadKick.BoolValue) return true;
+	bool countingDown = RM_autoLoadTimer != null && RM_configsExecuted && RM_hAutoLoad.BoolValue && RM_hDoRestart.BoolValue;
+	if ((!countingDown && RM_blockJoinsUntil <= GetTickedTime()) || IsFakeClient(client)) return true;
+	FormatEx(reject, length, "%T", "ModeLoading", client);
+	return false;
+}
+
+void RM_OnClientConnected(int client)
+{
+	if (IsFakeClient(client)) return;
+	RM_CancelAutoUnload();
+	RM_joining[client] = true;
+}
+
+static void RM_PlayerConnectFull(Event event, const char[] name, bool dontBroadcast)
+{
+	int client = GetClientOfUserId(event.GetInt("userid"));
+	if (!client || IsFakeClient(client)) return;
+
+	RM_joining[client] = false;
+	if (RM_state != LGO_Match_Unloaded || !RM_hAutoLoad.BoolValue || RM_autoLoadTimer != null) return;
+
+	char config[128], path[PLATFORM_MAX_PATH];
+	RM_hAutoCfg.GetString(config, sizeof(config));
+	if (!Configs_ProfilePath(config, path, sizeof(path)) || !RM_HasPluginManager(0)) return;
+
+	// Only the first full connection starts the grace period.
+	RM_autoLoadTimer = CreateTimer(RM_AUTOLOAD_GRACE, RM_TryAutoLoad, _, TIMER_REPEAT | TIMER_FLAG_NO_MAPCHANGE);
+}
+
+static bool RM_HasReadyHuman(int except = 0)
+{
+	for (int client = 1; client <= MaxClients; client++)
+	{
+		if (client == except || RM_joining[client] || !IsClientInGame(client)) continue;
+		if (!IsFakeClient(client) && !IsClientInKickQueue(client)) return true;
+	}
+	return false;
+}
+
+static Action RM_TryAutoLoad(Handle timer)
+{
+	if (timer != RM_autoLoadTimer) return Plugin_Stop;
+	if (RM_state != LGO_Match_Unloaded || !RM_hAutoLoad.BoolValue || !RM_HasReadyHuman())
+	{
+		RM_autoLoadTimer = null;
+		return Plugin_Stop;
+	}
+	if (!RM_configsExecuted) return Plugin_Continue;
+
+	RM_autoLoadTimer = null;
 	char config[128];
 	RM_hAutoCfg.GetString(config, sizeof(config));
-	if (SetCustomCfg(config)) RM_Match_Load();
+	if (config[0] && SetCustomCfg(config)) RM_Match_Load(true);
+	return Plugin_Stop;
+}
+
+static void RM_CloseAutoLoadJoins()
+{
+	// Fail open if the map change never arrives. The normal path reopens on map end.
+	RM_blockJoinsUntil = GetTickedTime() + MAPRESTARTTIME + 1.0;
+	if (!RM_hAutoLoadKick.BoolValue) return;
+	for (int client = 1; client <= MaxClients; client++)
+	{
+		if (!IsClientConnected(client) || IsFakeClient(client) || IsClientInKickQueue(client)) continue;
+		if (RM_joining[client] || !IsClientInGame(client))
+			KickClient(client, "%T", "ModeLoading", client);
+	}
 }
 
 // Config execution can precede or follow OnConfigsExecuted on a late load.
@@ -218,7 +294,7 @@ static void RM_NotifyReady(int revision)
 	Call_Finish();
 }
 
-static void RM_Match_Load()
+static void RM_Match_Load(bool automatic = false)
 {
 	if (RM_bDebugEnabled || IsDebugEnabled())
 	{
@@ -240,8 +316,11 @@ static void RM_Match_Load()
 			LogMessage("[%s] Loading plugins and reload self", RM_MODULE_NAME);
 		}
 
+		delete RM_autoLoadTimer;
 		RM_state = LGO_Match_Loading;
-		RM_hReloaded.SetInt(1);
+		RM_hReloaded.SetInt(automatic ? RM_AUTOLOAD_HANDOFF : 1);
+		RM_blockJoinsUntil = 0.0;
+		if (automatic && RM_hDoRestart.BoolValue) RM_CloseAutoLoadJoins();
 		RM_hConfigFile_Plugins.GetString(sBuffer, sizeof(sBuffer));
 
 		char sPieces[32][256];
@@ -293,6 +372,7 @@ static void RM_Match_Load()
 			CPrintToChatAll("{blue}[{default}Confogl{blue}]{default} Restarting map!");
 		}
 		RM_state = LGO_Match_Restarting;
+		if (automatic) RM_CloseAutoLoadJoins();
 		DataPack data;
 		RM_restartTimer = CreateDataTimer(MAPRESTARTTIME, RM_Match_MapRestart_Timer, data, TIMER_FLAG_NO_MAPCHANGE);
 		data.WriteString(map);
@@ -338,6 +418,7 @@ static void RM_Match_Unload(LGO_UnloadReason reason)
 {
 	if (!RM_IsLoaded()) return;
 	RM_state = LGO_Match_Unloading;
+	RM_blockJoinsUntil = 0.0;
 	RM_revision++;
 	delete RM_restartTimer;
 	RM_CancelAutoUnload();
@@ -499,7 +580,10 @@ static void RM_ScheduleEmptyCheck(float delay)
 
 void RM_OnClientDisconnect(int client)
 {
-	if (!RM_IsLoaded() || RM_emptyTimer != null || IsFakeClient(client)) return;
+	if (IsFakeClient(client)) return;
+	RM_joining[client] = false;
+	if (RM_autoLoadTimer != null && !RM_HasReadyHuman(client)) delete RM_autoLoadTimer;
+	if (!RM_IsLoaded() || RM_emptyTimer != null) return;
 	// The disconnecting client still counts as connected in this callback.
 	for (int i = 1; i <= MaxClients; i++)
 		if (i != client && IsClientConnected(i) && !IsFakeClient(i)) return;

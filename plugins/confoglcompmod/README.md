@@ -31,6 +31,23 @@ The [public include](scripting/include/confogl.inc) belongs to the `confogl` lib
 
 `LGO_LoadMatchMode(config, map)` accepts an installed profile while unloaded. The optional map follows `confogl_match_restart`. Use a single directory name under `cfg/cfgogl/` of up to 127 characters with letters, digits, underscores, hyphens or non-leading dots. An accepted request starts an asynchronous transition. The load and change commands use the same validation. A change runs the previous profile's off config.
 
+### Automatic match loading
+
+`confogl_match_autoload` defaults to `0`. To enable it, set `confogl_match_autoconfig` to an installed profile such as `zonemod` and set `confogl_match_autoload` to `1` in the server configuration.
+
+The first human `player_connect_full` starts a three-second grace period. Later arrivals do not reset it. Confogl waits for map configuration and needs at least one fully connected human to start the profile. Losing the last ready human, ending the map or starting a manual load cancels the pending request.
+
+With `confogl_match_restart 1`, set `confogl_match_autoload_kick` in the server configuration to control connections during autoload.
+
+| Value | Behavior |
+| --- | --- |
+| `1` (default) | Reject new human connections during the countdown and restart. Disconnect players still joining when the profile starts. Fully connected players stay. |
+| `0` | Allow new connections and keep players who are still loading. The map can restart while they connect. |
+
+This setting does not change either timer. The usual three-second restart timer begins after plugin replacement. Admission resumes at map end, on reset or after a safety timeout if the transition fails. Manual, vote and native loads bypass this restriction, as does autoload with restarts disabled.
+
+Install [confoglcompmod.phrases.txt](translations/confoglcompmod.phrases.txt) in `addons/sourcemod/translations/` with the plugin. The rejection and kick share the same localized message.
+
 ### Initialize once per configured map
 
 `LGO_IsMatchModeLoaded()` is true while restarting, configuring or ready. `LGO_OnMatchModeLoaded()` fires on the next frame after activation, once SourceMod has bound the natives. The initial map can still be scheduled for replacement. Keep registrations, dependencies and configuration commands available during this phase.

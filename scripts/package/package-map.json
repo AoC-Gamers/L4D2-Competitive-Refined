@@ -33,6 +33,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/confoglcompmod": {
+    "translations": ["confoglcompmod.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "libraries/steamidtools": {

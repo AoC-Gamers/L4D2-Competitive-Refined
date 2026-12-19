@@ -7,9 +7,14 @@ public void OnPluginStart()
     RM_OnModuleStart();
 }
 
-public void OnClientPutInServer(int client)
+public bool OnClientConnect(int client, char[] reject, int length)
 {
-    RM_OnClientPutInServer();
+    return RM_OnClientConnect(client, reject, length);
+}
+
+public void OnClientConnected(int client)
+{
+    RM_OnClientConnected(client);
 }
 
 // This fixture shares the module's file scope so private callbacks stay private in production.
