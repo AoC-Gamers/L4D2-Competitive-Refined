@@ -269,9 +269,6 @@ static void RM_Match_Load()
 #if MODULE_CVARSETTINGS
 		if (first) CVS_BeginMatch();
 #endif
-#if MODULE_CLIENTSETTINGS
-		if (first) CLS_BeginMatch();
-#endif
 		ServerCommand("confogl_match_configured %d", RM_revision);
 	}
 	else
@@ -350,9 +347,6 @@ static void RM_Match_Unload(LGO_UnloadReason reason)
 	// Releasing sb_all_bot_game here would reset engine ConVars before the off CFG.
 	if (reason != LGO_Unload_Change) RM_hFinishing.SetInt(1);
 	IsPluginEnabled(true, false);
-#if MODULE_CLIENTSETTINGS
-	CLS_EndMatch();
-#endif
 
 	Call_StartForward(RM_hFwdMatchUnload);
 	Call_Finish();

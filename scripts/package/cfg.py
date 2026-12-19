@@ -1,11 +1,10 @@
 """Check literal Source CFG commands against the selected game files."""
 
 from collections import deque
-import math
 import re
 from pathlib import Path
 
-REQUIRED = {"generalfixes.cfg", "sharedplugins.cfg", "protectedplugins.cfg", "cvar_tracking.cfg"}
+REQUIRED = {"generalfixes.cfg", "sharedplugins.cfg", "protectedplugins.cfg"}
 PROFILE_DATA = {"mapinfo.txt", "mapcvars.txt", "holdoutmapinfo.txt"}
 PROFILE_CFGS = ("confogl.cfg", "confogl_plugins.cfg", "confogl_off.cfg")
 RETIRED_PROFILE_CVARS = {
@@ -72,21 +71,6 @@ def commands(name, data):
                 words.append(token)
         if words:
             yield where, words
-
-
-def check_rule(where, args):
-    if (len(args) not in (3, 5, 6) or not re.fullmatch(r"[\w.]{1,63}", args[0], re.ASCII)
-            or (args[1] == "0" and (len(args) < 5 or args[3] == "0"))
-            or args[1] not in ("0", "1") or (len(args) >= 5 and args[3] not in ("0", "1"))
-            or (len(args) == 6 and args[5] not in ("0", "1"))):
-        raise ValueError(f"{where}: invalid confogl_trackclientcvar arguments")
-    try:
-        bounds = [float(x) for x in args[2:5:2]]
-    except ValueError as exc:
-        raise ValueError(f"{where}: invalid numeric bound") from exc
-    if not all(map(math.isfinite, bounds)) or (
-            len(bounds) == 2 and args[1] == args[3] == "1" and bounds[0] > bounds[1]):
-        raise ValueError(f"{where}: invalid bounds for {args[0]}")
 
 
 def match_modes(data):
@@ -162,16 +146,12 @@ def validate(configs, plugins, filter_paths=(), resources=(), menu=None):
     def check_chain(roots):
         seen = {}
         loaded = {}
-        started = False
         for root in roots:
             for where, words in expand(root):
                 cmd = words[0].lower()
                 args = words[1:]
-                if root == "cvar_tracking.cfg":
-                    if cmd not in ("confogl_trackclientcvar", "confogl_startclientchecking"):
-                        raise ValueError(f"{where}: unexpected tracking command {cmd}")
-                elif cmd in ("confogl_trackclientcvar", "confogl_startclientchecking", "confogl_resetclientcvars"):
-                    raise ValueError(f"{where}: client checks belong to Confogl, not {root}")
+                if cmd in ("confogl_trackclientcvar", "confogl_startclientchecking", "confogl_resetclientcvars"):
+                    raise ValueError(f"{where}: retired client tracking command {cmd}")
                 setting = args if cmd == "confogl_addcvar" else words
                 if setting and setting[0].lower() == "stripper_cfg_path":
                     if len(setting) != 2 or setting[1].rstrip("/") not in filter_paths:
@@ -207,25 +187,11 @@ def validate(configs, plugins, filter_paths=(), resources=(), menu=None):
                     if len(args) != 2 or not args[0] or any(len(arg.encode()) >= 64 for arg in args):
                         raise ValueError(f"{where}: invalid confogl_addcvar name or value")
                     key = (cmd, args[0].lower())
-                elif cmd == "confogl_trackclientcvar":
-                    check_rule(where, args)
-                    if started:
-                        raise ValueError(f"{where}: tracking rule after client checks started")
-                    key = (cmd, args[0].lower())
-                elif cmd == "confogl_startclientchecking":
-                    if args:
-                        raise ValueError(f"{where}: unexpected arguments to {cmd}")
-                    if not seen:
-                        raise ValueError(f"{where}: client checks require at least one rule")
-                    started = True
-                    key = (cmd, "")
                 else:
                     continue
                 if key in seen:
                     raise ValueError(f"{where}: duplicate {key[0]} {key[1]} (first at {seen[key]})")
                 seen[key] = where
-        if roots == ["cvar_tracking.cfg"] and not started:
-            raise ValueError("cfg/cvar_tracking.cfg: missing confogl_startclientchecking")
         return list(loaded)
 
     for name in parsed:

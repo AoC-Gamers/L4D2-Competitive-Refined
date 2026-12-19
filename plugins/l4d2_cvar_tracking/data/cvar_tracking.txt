@@ -1,0 +1,64 @@
+"CvarTracking"
+{
+    // Bounds are inclusive. Omit either bound for a one-sided check.
+    // Optional action for out-of-range values: "kick" (default) or "log".
+    "cl_bob"                                   { "min" "0.002"  "max" "0.002" }
+    "cl_bobcycle"                              { "min" "0.8"  "max" "0.8" }
+    "cl_bobup"                                 { "min" "0.5"  "max" "0.5" }
+    "cl_clock_correction"                      { "min" "1"  "max" "1" }
+    "cl_interpolate"                           { "min" "1"  "max" "1" }
+    "cl_lagcompensation"                       { "min" "1"  "max" "1" }
+    "cl_max_shadow_renderable_dist"            { "min" "3000"  "max" "3000" }
+    "cl_phys_timescale"                        { "min" "1"  "max" "1" }
+    "cl_predict"                               { "min" "1"  "max" "1" }
+    "cl_smooth"                                { "min" "1"  "max" "1" }
+    "cl_survivor_light_brightness"             { "min" "4"  "max" "4" }
+    "cl_survivor_light_cone"                   { "min" "0"  "max" "0" }
+    "cl_survivor_light_debug"                  { "min" "0"  "max" "0" }
+    "cl_survivor_light_enable"                 { "min" "1"  "max" "1" }
+    "cl_survivor_light_offset_x"               { "min" "5"  "max" "5" }
+    "cl_survivor_light_offset_y"               { "min" "2"  "max" "2" }
+    "cl_survivor_light_offset_z"               { "min" "5"  "max" "5" }
+    "cl_survivor_light_radius"                 { "min" "12"  "max" "12" }
+    "cl_survivor_light_rot"                    { "min" "0"  "max" "0" }
+    "enable_skeleton_draw"                     { "min" "0"  "max" "0" }
+    "fog_enable"                               { "min" "1"  "max" "1" }
+    "fog_enableskybox"                         { "min" "1"  "max" "1" }
+    "fog_end"                                  { "min" "-1"  "max" "-1" }
+    "fog_hdrcolorscale"                        { "min" "-1"  "max" "-1" }
+    "fog_max_brightness_after_tonemapping"     { "min" "1"  "max" "1" }
+    "fog_override"                             { "min" "0"  "max" "0" }
+    "fog_start"                                { "min" "-1"  "max" "-1" }
+    "host_timescale"                           { "min" "1"  "max" "1" }
+    "mat_accelerate_adjust_exposure_down"      { "min" "3.0"  "max" "3.0" }
+    "mat_bloomamount_rate"                     { "min" "0.05"  "max" "0.05" }
+    "mat_colcorrection_forceentitiesclientside" { "min" "0"  "max" "0" }
+    "mat_colorcorrection"                      { "min" "1"  "max" "1" }
+    "mat_debug_bloom"                          { "min" "0"  "max" "0" }
+    "mat_disable_bloom"                        { "min" "0"  "max" "0" }
+    "mat_dof_enabled"                          { "min" "1"  "max" "1" }
+    "mat_dof_override"                         { "min" "0"  "max" "0" }
+    "mat_drawwater"                            { "min" "1"  "max" "1" }
+    "mat_exposure_center_region_x"             { "min" "0.9"  "max" "0.9" }
+    "mat_exposure_center_region_y"             { "min" "0.85"  "max" "0.85" }
+    "mat_force_bloom"                          { "min" "0"  "max" "0" }
+    "mat_fullbright"                           { "min" "0"  "max" "0" }
+    "mat_hdr_level"                            { "min" "2"  "max" "2" }
+    "mat_hdr_uncapexposure"                    { "min" "0"  "max" "0" }
+    "mat_hsv"                                  { "min" "0"  "max" "0" }
+    "mat_postprocess_enable"                   { "min" "1"  "max" "1" }
+    "mat_queue_mode"                           { "min" "-1"  "max" "2" }
+    "mat_showframebuffertexture"               { "min" "0"  "max" "0" }
+    "mat_stub"                                 { "min" "0"  "max" "0" }
+    "mat_tonemap_algorithm"                    { "min" "1"  "max" "1" }
+    "mat_viewportscale"                        { "min" "1.0"  "max" "1.0" }
+    "r_colorstaticprops"                       { "min" "0"  "max" "0" }
+    "r_drawclipbrushes"                        { "min" "0"  "max" "0" }
+    "r_drawothermodels"                        { "min" "1"  "max" "1" }
+    "r_flashlightfov"                          { "min" "53"  "max" "53" }
+    "r_flashlightmuzzleflash"                  { "min" "1"  "max" "1" }
+    "r_flashlightmuzzleflashfov"               { "min" "120"  "max" "120" }
+    "spec_keep_team_cc"                        { "min" "1"  "max" "1" }
+    "sv_cheats"                                { "min" "0"  "max" "0" }
+    "sv_consistency"                           { "min" "1"  "max" "1" }
+}

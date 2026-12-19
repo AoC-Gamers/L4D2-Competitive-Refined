@@ -37,7 +37,7 @@ class Contract(unittest.TestCase):
 
     def test_retired_modules(self):
         source = (SCRIPTING / "confoglcompmod.sp").read_text()
-        for name in ("PasswordSystem", "WeaponCustomization", "EntityRemover", "GhostWarp", "UnprohibitBosses"):
+        for name in ("PasswordSystem", "WeaponCustomization", "EntityRemover", "GhostWarp", "UnprohibitBosses", "ClientSettings"):
             self.assertNotIn("MODULE_" + name.upper(), source)
             self.assertFalse((MODULE.parent / (name + ".sp")).exists())
         self.assertFalse((PLUGIN / "configs/confogl/entityremove.txt").exists())
@@ -89,8 +89,8 @@ class MatchTests(unittest.TestCase):
         self.run_fixture([FIXTURES / "engine.sp", MODULE, FIXTURES / "lifecycle.sp"])
 
     def test_client_settings(self):
-        self.run_fixture([FIXTURES / "client_engine.sp", MODULE.with_name("ClientSettings.sp"),
-                          FIXTURES / "clientsettings.sp"])
+        checks = ROOT / "plugins/l4d2_cvar_tracking/scripting/l4d2_cvar_tracking/checks.sp"
+        self.run_fixture([FIXTURES / "client_engine.sp", checks, FIXTURES / "clientsettings.sp"])
 
     def test_water_slowdown(self):
         water = ROOT / "plugins/l4d2_water_slowdown/scripting/l4d2_water_slowdown.sp"

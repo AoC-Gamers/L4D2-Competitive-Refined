@@ -1,5 +1,11 @@
 # Confogl changelog
 
+## 3.1.0 — 2026-12-19
+
+- Move client checks to [L4D2 CVar Tracking](../l4d2_cvar_tracking/README.md). Confogl continues to manage server ConVars.
+- Remove `exec cvar_tracking.cfg`, `confogl_trackclientcvar`, `confogl_resetclientcvars` and `confogl_startclientchecking` from custom CFGs. Migrate changes to `addons/sourcemod/data/cvar_tracking.txt` before retiring the old CFG.
+- Replace `confogl_clientsettings` with the administrator command `sm_cvar_tracking_list`. The old command is no longer registered.
+
 ## 3.0.0 — 2026-12-18
 
 This release replaces 2.6.1. Update Confogl, its include, dependent plugins and profile CFGs together.

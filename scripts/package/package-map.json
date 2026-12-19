@@ -400,6 +400,11 @@
   "plugins/l4d2_nobhaps": {
     "licenses": ["LICENSE"]
   },
+  "plugins/l4d2_cvar_tracking": {
+    "data": ["cvar_tracking.txt"],
+    "translations": ["l4d2_cvar_tracking.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
   "plugins/l4d2_noghostcheat": {
     "licenses": ["LICENSE"]
   },

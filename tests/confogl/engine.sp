@@ -9,10 +9,6 @@ int registrations, commits;
 void CVS_BeginMatch() { registrations++; }
 void CVS_Commit() { commits++; }
 
-#define MODULE_CLIENTSETTINGS 1
-int checkStarts, checkStops;
-void CLS_BeginMatch() { checkStarts++; }
-void CLS_EndMatch() { checkStops++; }
 void Configs_ClearProfile() {}
 bool g_bMapProvider = true;
 float now;

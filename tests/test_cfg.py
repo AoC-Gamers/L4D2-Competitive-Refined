@@ -278,7 +278,8 @@ class ManualConfigTests(unittest.TestCase):
             self.assertIn(["pm_protect", name], protected)
             self.assertIn(["sm", "plugins", "load", name], fixes)
         profile = "cfgogl/refined/"
-        for name in ("l4d_pause_message.smx", "anticheat/l4d2_noghostcheat.smx"):
+        for name in ("l4d_pause_message.smx", "anticheat/l4d2_noghostcheat.smx",
+                     "anticheat/l4d2_cvar_tracking.smx"):
             self.assertIn(["sm", "plugins", "load", name], fixes)
         loads = commands(profile + "confogl_plugins.cfg")
         self.assertLess(loads.index(["sm", "plugins", "load", "confoglcompmod.smx"]),
@@ -290,7 +291,6 @@ class ManualConfigTests(unittest.TestCase):
     def setUp(self):
         self.plugins = {"fixes/example.smx"}
         self.cfg = {key: b"// empty" for key in cfg.REQUIRED}
-        self.cfg["cvar_tracking.cfg"] = b"confogl_trackclientcvar test 1 0 1 2\nconfogl_startclientchecking"
 
     def test_commands(self):
         self.cfg["generalfixes.cfg"] = b'echo "https://example.org/a;b"; sm plugins load "fixes/example" // ok'
@@ -344,22 +344,11 @@ class ManualConfigTests(unittest.TestCase):
             with self.subTest(command=extra), self.assertRaisesRegex(ValueError, error):
                 check_configs({**files, shared: files[shared] + b"\n" + extra})
 
-    def test_profiles_cannot_replay_or_reset_match_checks(self):
-        for command in (b"exec cvar_tracking", b"confogl_resetclientcvars",
-                        b"confogl_trackclientcvar foo 1 0", b"confogl_startclientchecking"):
-            with self.subTest(command=command), self.assertRaisesRegex(ValueError, "client checks belong"):
+    def test_retired_client_tracking_commands(self):
+        for command in (b"confogl_resetclientcvars", b"confogl_trackclientcvar foo 1 0",
+                        b"confogl_startclientchecking"):
+            with self.subTest(command=command), self.assertRaisesRegex(ValueError, "retired client tracking"):
                 cfg.validate({**self.cfg, "cfgogl/custom/shared_settings.cfg": command}, self.plugins)
-
-    def test_invalid_tracking(self):
-        for rule in ["foo 0 1", "foo 0 1 0 2", "foo 1 10 1 0", "foo 2 1", "foo 1 nan", "foo 1 0 1", "foo 1 0 1 2 9",
-                     "foo 1 0; confogl_trackclientcvar FOO 1 0"]:
-            with self.subTest(rule=rule), self.assertRaises(ValueError):
-                self.cfg["cvar_tracking.cfg"] = f"confogl_trackclientcvar {rule}; confogl_startclientchecking".encode()
-                cfg.validate(self.cfg, self.plugins)
-        for data in [b"// no start", b"confogl_startclientchecking", b"confogl_startclientchecking; confogl_trackclientcvar foo 1 0",
-                     b"confogl_startclientchecking; confogl_startclientchecking"]:
-            with self.assertRaises(ValueError):
-                cfg.validate({**self.cfg, "cvar_tracking.cfg": data}, self.plugins)
 
     def test_resource_selection(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -2,7 +2,7 @@
 #pragma semicolon 1
 #include <sourcemod>
 
-// Keep the actual registration, scheduling and reply callbacks.
+// Keep the actual scheduling and reply callbacks.
 native void SetRuleCount(int count);
 native int ReadRule();
 native bool IsBatchTimer();
@@ -16,30 +16,14 @@ bool Kicking(int client) { return client == inKickQueue; }
 #define IsFakeClient Bot
 #define IsClientInKickQueue Kicking
 #define QueryClientConVar CaptureQuery
-int frames, kicks, commands;
-bool IsPluginEnabled() { return true; }
-bool IsDebugEnabled() { return false; }
-void Ignore(const char[] message, any ...) {
+int kicks, announcements;
+void Announce(const char[] message, any ...) {
     #pragma unused message
-}
-void Report(const char[] module, const char[] message, any ...) {
-    #pragma unused module
-    #pragma unused message
-}
-void Command(const char[] command, any ...) {
-    if (StrEqual(command, "exec cvar_tracking.cfg")) commands++;
-}
-void NextFrame(RequestFrameCallback callback, any data) {
-    #pragma unused callback
-    #pragma unused data
-    frames++;
+    announcements++;
 }
 void Kick(int client, const char[] message, any ...) {
     #pragma unused message
     if (client == 1) kicks++;
 }
-#define CPrintToChatAll Ignore
-#define Debug_LogError Report
-#define RequestFrame NextFrame
-#define ServerCommand Command
+#define CPrintToChatAll Announce
 #define KickClient Kick

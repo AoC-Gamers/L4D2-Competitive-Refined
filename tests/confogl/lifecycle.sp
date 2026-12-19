@@ -47,7 +47,6 @@ public int RunTests()
     if (!native_IsMatchModeLoaded(null, 0) || loadedCalls != 1 || RM_state != LGO_Match_Restarting) return 6;
     // Late loading also triggers OnMapStart before the requested restart.
     RM_OnMapStart();
-    if (checkStarts != 1 || checkStops) return 36;
     if (registrations != 1 || queuedMarkers != 1) return 40;
     marker = RM_revision;
     RM_OnConfigsExecuted();
@@ -80,7 +79,6 @@ public int RunTests()
     RM_OnConfigsExecuted();
     RM_NotifyReady(marker);
     if (readyCalls != 2 || frames != 3 || queuedMarkers != 3) return 12;
-    if (checkStarts != 1 || checkStops) return 37;
     if (registrations != 1 || commits != 2) return 41;
 
     RM_OnClientDisconnect(3); // Bot.
@@ -112,7 +110,6 @@ public int RunTests()
     if (beforeCalls != 2 || RM_NativeRemaining(null, 0) != 2) return 19;
     now += 2.0;
     RM_MatchResetTimer(RM_emptyTimer);
-    if (checkStarts != 1 || checkStops != 1) return 38;
     if (RM_NativeIsReady(null, 0)) return 47;
     if (lastReason != LGO_Unload_Empty || legacyCalls != 1 || reasonCalls != 1 || beforeCalls != 2) return 20;
     if (BotReleases() || !RM_hFinishing.BoolValue || L4D2_OnHibernationEnter_Pre() != Plugin_Handled) return 58;
@@ -219,7 +216,6 @@ public int RunTests()
     if (loadedCalls != 2 || RM_NativeIsReady(null, 0)) return 50;
     RM_Match_MapRestart_Timer(oldRestart, null);
     if (RM_restartTimer != null || RM_emptyTimer != null || lastReason != LGO_Unload_Reset) return 35;
-    if (checkStarts != 3 || checkStops != reasonCalls) return 39;
     if (registrations != 3 || commits != 3) return 42;
     // A failed handoff must allow the empty server to hibernate again.
     RM_FinishUnload();

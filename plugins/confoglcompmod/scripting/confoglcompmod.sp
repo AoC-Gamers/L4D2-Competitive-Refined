@@ -3,7 +3,7 @@
 
 #define DEBUG_ALL				   0
 
-#define PLUGIN_VERSION			   "3.0.0"
+#define PLUGIN_VERSION			   "3.1.0"
 
 // Using these macros, you can disable unnecessary modules,
 // and they will not be included in the plugin at compile time,
@@ -16,7 +16,6 @@
 #define MODULE_BOTKICK			   1	// BotKick
 #define MODULE_FINALESPAWN		   1	// FinaleSpawn
 #define MODULE_BOSSSPAWNING		   1	// BossSpawning
-#define MODULE_CLIENTSETTINGS	   1	// ClientSettings
 #define MODULE_ITEMTRACKING		   1	// ItemTracking
 
 #include <sourcemod>
@@ -74,10 +73,6 @@ bool g_bMapProvider;
 
 #if MODULE_BOSSSPAWNING
 	#include "confoglcompmod/BossSpawning.sp"
-#endif
-
-#if MODULE_CLIENTSETTINGS
-	#include "confoglcompmod/ClientSettings.sp"
 #endif
 
 #if MODULE_ITEMTRACKING
@@ -140,10 +135,6 @@ public void OnPluginStart()
 	WI_OnModuleStart();	   // WeaponInformation
 #endif
 
-#if MODULE_CLIENTSETTINGS
-	CLS_OnModuleStart();	// ClientSettings
-#endif
-
 #if MODULE_CVARSETTINGS
 	CVS_OnModuleStart();	// CvarSettings
 #endif
@@ -184,10 +175,6 @@ public void OnPluginStart()
 public void OnPluginEnd()
 {
 	// Modules
-#if MODULE_CLIENTSETTINGS
-	CLS_EndMatch();
-#endif
-
 #if MODULE_CVARSETTINGS
 	CVS_OnModuleEnd();	  // CvarSettings
 #endif
@@ -253,15 +240,10 @@ public void OnClientConnected(int client)
 }
 #endif
 
-#if MODULE_REQMATCH || MODULE_CLIENTSETTINGS
+#if MODULE_REQMATCH
 public void OnClientDisconnect(int client)
 {
-	#if MODULE_CLIENTSETTINGS
-	CLS_OnClientDisconnect(client);
-	#endif
-	#if MODULE_REQMATCH
-	RM_OnClientDisconnect(client);	  // ReqMatch
-	#endif
+	RM_OnClientDisconnect(client);
 }
 #endif
 
@@ -279,14 +261,10 @@ public bool OnClientConnect(int client, char[] rejectmsg, int maxlen)
 }
 #endif
 
-#if MODULE_REQMATCH || MODULE_UNRESERVELOBBY || MODULE_FINALESPAWN || MODULE_CLIENTSETTINGS
+#if MODULE_REQMATCH || MODULE_UNRESERVELOBBY || MODULE_FINALESPAWN
 
 public void OnClientPutInServer(int client)
 {
-	#if MODULE_CLIENTSETTINGS
-	CLS_OnClientPutInServer(client);
-	#endif
-
 	// Modules
 	#if MODULE_REQMATCH
 	RM_OnClientPutInServer();	 // ReqMatch

@@ -1,0 +1,157 @@
+"Phrases"
+{
+    "Tag"
+    {
+        "en"    "[{olive}CVar Tracking{default}]"
+        "es"    "[{olive}CVar Tracking{default}]"
+        "pt"    "[{olive}CVar Tracking{default}]"
+        "chi"   "[{olive}CVar Tracking{default}]"
+    }
+    "ForbiddenValue"
+    {
+        "en"    "{olive}%N{default} was kicked for using {green}%s{default} = %s (%t)."
+        "es"    "{olive}%N{default} fue expulsado por usar {green}%s{default} = %s (%t)."
+        "pt"    "{olive}%N{default} foi expulso por usar {green}%s{default} = %s (%t)."
+        "chi"   "{olive}%N{default} 因使用 {green}%s{default} = %s（%t）而被踢出。"
+    }
+    "UnavailableConVar"
+    {
+        "en"    "{olive}%N{default} was kicked because the client did not return a value for {green}%s{default}."
+        "es"    "{olive}%N{default} fue expulsado porque su cliente no devolvió el valor de {green}%s{default}."
+        "pt"    "{olive}%N{default} foi expulso porque o cliente não retornou o valor de {green}%s{default}."
+        "chi"   "{olive}%N{default} 因客户端未返回 {green}%s{default} 的值而被踢出。"
+    }
+    "KickForbiddenValue"
+    {
+        "en"    "Invalid setting %s = %s"
+        "es"    "Valor no permitido en %s = %s"
+        "pt"    "Valor não permitido em %s = %s"
+        "chi"   "不允许的设置 %s = %s"
+    }
+    "ExpectedValue"
+    {
+        "en"    "expected %s"
+        "es"    "se esperaba %s"
+        "pt"    "valor esperado %s"
+        "chi"   "应为 %s"
+    }
+    "AllowedRange"
+    {
+        "en"    "allowed range %s to %s"
+        "es"    "rango permitido de %s a %s"
+        "pt"    "intervalo permitido de %s a %s"
+        "chi"   "允许范围为 %s 至 %s"
+    }
+    "MinimumValue"
+    {
+        "en"    "minimum %s"
+        "es"    "mínimo permitido %s"
+        "pt"    "mínimo permitido %s"
+        "chi"   "最小值为 %s"
+    }
+    "MaximumValue"
+    {
+        "en"    "maximum %s"
+        "es"    "máximo permitido %s"
+        "pt"    "máximo permitido %s"
+        "chi"   "最大值为 %s"
+    }
+    "KickMissing"
+    {
+        "en"    "The ConVar %s is missing from your client"
+        "es"    "La ConVar %s no existe en tu cliente"
+        "pt"    "A ConVar %s não existe no seu cliente"
+        "chi"   "你的客户端缺少控制台变量 %s"
+    }
+    "KickProtected"
+    {
+        "en"    "The ConVar %s is protected on your client"
+        "es"    "La ConVar %s está protegida en tu cliente"
+        "pt"    "A ConVar %s está protegida no seu cliente"
+        "chi"   "你的客户端上的控制台变量 %s 受保护"
+    }
+    "KickNotConVar"
+    {
+        "en"    "Your client reports %s as a command instead of a ConVar"
+        "es"    "Tu cliente identifica %s como un comando en lugar de una ConVar"
+        "pt"    "Seu cliente identifica %s como um comando em vez de uma ConVar"
+        "chi"   "你的客户端将 %s 识别为控制台命令而非变量"
+    }
+    "RuleSummary"
+    {
+        "en"    "%d rules, %t. See console for details."
+        "es"    "%d reglas, control %t. Consulta la consola para ver los detalles."
+        "pt"    "%d regras, controle %t. Veja os detalhes no console."
+        "chi"   "共 %d 条规则，检查%t。详情见控制台。"
+    }
+    "Enabled"
+    {
+        "en"    "enabled"
+        "es"    "activado"
+        "pt"    "ativado"
+        "chi"   "已启用"
+    }
+    "Disabled"
+    {
+        "en"    "disabled"
+        "es"    "desactivado"
+        "pt"    "desativado"
+        "chi"   "已禁用"
+    }
+    "RuleDetails"
+    {
+        "en"    "%s%s Action: %s"
+        "es"    "%s%s Acción: %s"
+        "pt"    "%s%s Ação: %s"
+        "chi"   "%s%s 处理方式：%s"
+    }
+    "AddUsage"
+    {
+        "en"    "Usage: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+        "es"    "Uso: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+        "pt"    "Uso: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+        "chi"   "用法：sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+    }
+    "RemoveUsage"
+    {
+        "en"    "Usage: sm_cvar_tracking_remove <cvar>"
+        "es"    "Uso: sm_cvar_tracking_remove <cvar>"
+        "pt"    "Uso: sm_cvar_tracking_remove <cvar>"
+        "chi"   "用法：sm_cvar_tracking_remove <cvar>"
+    }
+    "RuleExists"
+    {
+        "en"    "%s already exists."
+        "es"    "Ya existe una regla para %s."
+        "pt"    "Já existe uma regra para %s."
+        "chi"   "%s 的规则已存在。"
+    }
+    "InvalidRule"
+    {
+        "en"    "Invalid bounds or action for %s."
+        "es"    "Límites o acción no válidos para %s."
+        "pt"    "Limites ou ação inválidos para %s."
+        "chi"   "%s 的范围或操作无效。"
+    }
+    "RuleAdded"
+    {
+        "en"    "Added %s until plugin reload."
+        "es"    "Se agregó %s hasta que se recargue el plugin."
+        "pt"    "%s foi adicionada até a próxima recarga do plugin."
+        "chi"   "已添加 %s，重新加载插件后失效。"
+    }
+    "RuleMissing"
+    {
+        "en"    "No rule for %s."
+        "es"    "No hay ninguna regla para %s."
+        "pt"    "Não há regra para %s."
+        "chi"   "没有为 %s 设置规则。"
+    }
+    "RuleRemoved"
+    {
+        "en"    "Removed %s until plugin reload."
+        "es"    "Se eliminó %s hasta que se recargue el plugin."
+        "pt"    "%s foi removida até a próxima recarga do plugin."
+        "chi"   "已移除 %s，重新加载插件后恢复。"
+    }
+}

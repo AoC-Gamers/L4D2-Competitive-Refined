@@ -1,6 +1,6 @@
 # Confogl's Competitive Mod
 
-Manages match transitions, map settings and client checks. Requires [Left 4 DHooks](../left4dhooks/README.md), [Colors](../../libraries/colors/README.md) at compile time and [Plugin Manager](../plugin_manager/README.md) for transitions. SourceMod provides SDKTools and SDKHooks.
+Manages match transitions, map settings and server ConVars. Requires [Left 4 DHooks](../left4dhooks/README.md), [Colors](../../libraries/colors/README.md) at compile time and [Plugin Manager](../plugin_manager/README.md) for transitions. SourceMod provides SDKTools and SDKHooks.
 
 The package includes the public `confogl.inc` and the private modules. Confogl 3.0.0 removes password handling. Review [access settings before upgrading](CHANGELOG.md). See the [manual configurations](../../cfg/README.md) for the competitive profiles and minimal Refined match cycle.
 
@@ -45,15 +45,7 @@ Standalone-capable consumers can call `LGO_CanInitializeMap(hasConfogl)` in `OnC
 
 ## Client checks
 
-Install the plugin and updated profile CFGs together. Confogl queues [cvar_tracking.cfg](../../cfg/cvar_tracking.cfg) once when the match loads. Define each client ConVar once, with at least one bound, and finish with `confogl_startclientchecking`. The optional action is `0` for kick (default) or `1` for log when a value is outside its bounds. Missing or protected ConVars still cause a kick.
-
-The start command locks the rule list on the next frame so nested CFG commands can finish registering rules. Keep client tracking commands out of profile settings and off CFGs.
-
-One repeating timer divides a five-second cycle into 50 intervals of 100 ms of game time. Actual dispatch times depend on server frames. Each human receives one or two queries per interval with the shipped 59 rules. Each rule runs once per full cycle. Adjacent slots stagger their extra queries. With eight consecutive human slots this gives nine or ten queries per interval, totaling 472 per cycle.
-
-The timer stops when the last human leaves and resumes when a human enters. The active rule list survives empty periods and map changes. A reconnect receives a new range of query IDs so late replies cannot affect another player in the same slot. Unloading cancels polling and invalidates pending starts and replies before the unload callbacks.
-
-Run `confogl_clientsettings` after the match is ready. The shipped rules should show `(Total 59) - active` with one entry per name. Check again after a map change. After `sm_resetmatch` and plugin refresh, expect `(Total 0) - inactive`.
+Since 3.1.0, [L4D2 CVar Tracking](../l4d2_cvar_tracking/README.md) checks client ConVars independently of match mode. Install the anticheat plugin and its KeyValues file together. See the [migration notes](CHANGELOG.md) before updating external modes.
 
 ## Server ConVars
 

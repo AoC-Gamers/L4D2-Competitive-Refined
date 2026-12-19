@@ -16,7 +16,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 
 | Server path | Version | Public API |
 | --- | --- | --- |
-| [`confoglcompmod.smx`](../plugins/confoglcompmod/README.md) | `3.0.0` | `confogl.inc` |
+| [`confoglcompmod.smx`](../plugins/confoglcompmod/README.md) | `3.1.0` | `confogl.inc` |
 | [`l4d_pause_message.smx`](../plugins/l4d_pause_message/README.md) | `1.0` | — |
 | [`left4dhooks.smx`](../plugins/left4dhooks/README.md) | `1.174` | `left4dhooks.inc`, `left4dhooks_anim.inc`, `left4dhooks_lux_library.inc`, `left4dhooks_silver.inc`, `left4dhooks_stocks.inc` |
 | [`match_vote.smx`](../plugins/match_vote/README.md) | `1.6.0` | `match_vote.inc` |
@@ -94,10 +94,11 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`fixes/TickrateFixes.smx`](../plugins/TickrateFixes/README.md) | `1.4.2` | — |
 | [`fixes/weapon_spawn_duplicate_fix.smx`](../plugins/weapon_spawn_duplicate_fix/README.md) | `1.1.1` | — |
 
-## Anticheat (1)
+## Anticheat (2)
 
 | Server path | Version | Public API |
 | --- | --- | --- |
+| [`anticheat/l4d2_cvar_tracking.smx`](../plugins/l4d2_cvar_tracking/README.md) | `1.1.1` | — |
 | [`anticheat/l4d2_noghostcheat.smx`](../plugins/l4d2_noghostcheat/README.md) | `1.1` | — |
 
 ## Optional plugins (153)

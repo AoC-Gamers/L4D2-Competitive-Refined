@@ -14,6 +14,8 @@ Install the VDF and binary from the same ZIP together. Tickrate Enabler, L4DTool
 
 ## Install or update
 
+CVar Tracking runs automatically on every server, including Vanilla. Review `addons/sourcemod/data/cvar_tracking.txt` before starting the server. Missing or protected client ConVars cause a kick. Use `sm_cvar_tracking_enable 0` to disable checks. Install Confogl 3.1.0 and updated mode CFGs together. Back up any custom `cfg/cvar_tracking.cfg`, migrate its bounds to KeyValues and remove old client tracking commands from private profiles.
+
 Extract the ZIP to a temporary folder first. Stop the server and back up its configuration before applying changes.
 
 Copy **the contents** of the selected folders into the server’s `left4dead2/` directory. Merge folders so that `addons/` and `cfg/` sit directly under `left4dead2/`. Keep the ZIP wrapper folders, documentation, licenses and manifest outside the game.
@@ -61,7 +63,7 @@ Back up `cfg/cfgogl/`, `cfg/generalfixes.cfg`, `cfg/confogl_rates.cfg`, `cfg/con
 
 If you previously installed AoC Override over SirPlease, stop applying that overlay when installing Refined. Update the SMX files, translations and profile CFGs together. Keep only `fixes/l4d_votepoll_fix.smx` if an old installer left a duplicate in the plugin root. Review `cfg/sourcemod/caster_system.cfg` for the new in-memory caster policy. The bundled profiles select `optional/l4d2_hybrid_scoremod.smx` with `smplus_mode` set to `0` (legacy), `1` (hybrid) or `2` (Zone). Retire any local script that rewrites these settings. See `docs/aoc-migration.md` in the matching source tree for custom profiles and API changes.
 
-The Match Vote menu lists 25 profiles. Use `!match` to start a vote, `!chmatch` to change profiles or `!rmatch` to end match mode. Administrators can run `sm_forcematch zonemod` at the server console. Match changes unload plugins, apply client checks and can restart the map or clear lobby reservations. Test on an isolated Versus server first.
+The Match Vote menu lists 25 profiles. Use `!match` to start a vote, `!chmatch` to change profiles or `!rmatch` to end match mode. Administrators can run `sm_forcematch zonemod` at the server console. Match changes unload plugins and can restart the map or clear lobby reservations. Test on an isolated Versus server first.
 
 When installing only `competitive/`, keep the stock SourceMod plugins `admin-flatfile`, `adminhelp`, `adminmenu`, `basebans`, `basecomm`, `basecommands`, `funcommands` and `playercommands` installed in `addons/sourcemod/plugins/`. The competitive profiles explicitly reload these eight SMX files.
 
@@ -73,7 +75,7 @@ On Linux x86, install Hibernation Manager 0.4.1. Missing or invalid build number
 
 Keep the three Stripper binaries together in `addons/stripper/bin/`. Back up local map edits under `addons/stripper/`, `cfg/stripper/` and `scripts/vscripts/` before updating. The default `stripper_cfg_path` is `addons/stripper`. The included competitive filter sets remain inactive until selected. Verify Stripper with `meta list` and `stripper_version`.
 
-After restarting, check `meta version`, `meta list`, `sm version`, `sm exts list` and `sm plugins list`. Review SourceMod error logs. On an isolated Versus server, `sm_forcematch refined` exercises the minimal test profile. It can unload plugins, enforce client checks and restart the map. Then test a competitive profile, check ReadyUp and the selected Stripper path, and run `sm_resetmatch` to leave match mode. Confirm that the default plugins return and review the error logs again.
+After restarting, check `meta version`, `meta list`, `sm version`, `sm exts list` and `sm plugins list`. Review SourceMod error logs. On an isolated Versus server, `sm_forcematch refined` exercises the minimal test profile. It can unload plugins and restart the map. Then test a competitive profile, check ReadyUp and the selected Stripper path, and run `sm_resetmatch` to leave match mode. Confirm that the default plugins return and review the error logs again.
 
 ## Credits and licenses
 
