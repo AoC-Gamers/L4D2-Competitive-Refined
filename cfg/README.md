@@ -76,6 +76,8 @@ Preserve the [original mode structure, values and gameplay](../docs/rules.md#gam
 
 A directory under a family can also hold resources shared by several profiles. Packaging drops the family name, so directory names must be unique across families. Only playable profiles belong in the voting menu. Keep the menu and server paths independent of the family name.
 
+[ProMod Elite](../cfgogl/promod/pmelite/) and [Deadman](../cfgogl/promod/deadman/) each have their own shared files. To preserve their original execution order, `confogl.cfg` runs `shared_cvars.cfg` before the team rules, then executes the profile CFG, which ends with `shared_settings.cfg`. The plugin list loads `shared_plugins.cfg` before Confogl, Water Slowdown and Match Vote.
+
 Check the [competitive ConVar providers](../docs/aoc-migration.md#competitive-convar-providers) before copying settings between families. `make validate-cfg` checks these names against the effective plugin lists, including inherited loads and explicit unloads. On a live server, check the Confogl startup count for pending ConVars and compare `confogl_cvarsettings` with the profile.
 
 - Versus profiles include `mapinfo.txt`. ScavOgl omits this file. Load [L4D2Lib](../plugins/l4d2lib/README.md) after Left 4 DHooks and before Confogl, saferoom detection and scoring. The minimal profile uses `configs/l4d2lib/mapinfo.txt`. Keep `mapcvars.txt` in the directory selected by `l4d_mapcvars_configdir`. Smaller ZoneHunters teams reuse the corresponding `zm` files. Promod Elite uses its own [holdout settings](../cfgogl/promod/pmelite/holdoutmapinfo.txt).

@@ -8,6 +8,7 @@
 
 ### Refined integration — 2026-12-19
 
+- Split each profile into its own `shared_cvars.cfg`, `shared_plugins.cfg` and `shared_settings.cfg`. Keep the original command order, plugin order and map data for each mode.
 - Replace `l4d2_scoremod.smx` with Scoremod+ (`l4d2_hybrid_scoremod.smx`) in legacy mode (`smplus_mode 0`) for bonus calculation.
 - Use Player Skills (`l4d2_player_skills.smx`) for skill detection and damage reports in place of `l4d2_skill_detect.smx`, `l4d2_stats.smx`, `l4d_tank_damage_announce.smx` and `l4d_witch_damage_announce.smx`.
 - Replace `l4d2_playstats.smx` and `survivor_mvp.smx` with Player Stats (`l4d2_player_stats.smx`) for round statistics and MVP rankings.
