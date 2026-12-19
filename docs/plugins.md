@@ -251,7 +251,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/ratemonitor.smx`](../plugins/ratemonitor/README.md) | `2.6.3` | — |
 | [`optional/readyup.smx`](../plugins/readyup/README.md) | `10.4.0` | `readyup.inc`, `readyup_server_name.inc` |
 | [`optional/rock_stumble_block.smx`](../plugins/rock_stumble_block/README.md) | `2.0` | — |
-| [`optional/scavenge_gamemode.smx`](../plugins/scavenge_gamemode/README.md) | `1.2.2` | — |
+| [`optional/scavenge_gamemode.smx`](../plugins/scavenge_gamemode/README.md) | `1.2.3` | — |
 | [`optional/scavenge_no_starting_items.smx`](../plugins/scavenge_no_starting_items/README.md) | `1.0.1` | — |
 | [`optional/scavenge_quick_end.smx`](../plugins/scavenge_quick_end/README.md) | `3.1.2` | — |
 | [`optional/scavenge_readyup_meds.smx`](../plugins/scavenge_readyup_meds/README.md) | `1.0.0` | — |

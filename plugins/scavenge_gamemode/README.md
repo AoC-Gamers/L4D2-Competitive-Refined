@@ -2,7 +2,9 @@
 
 Manages Scavenge mode selection and voting. The [ScavOgl Rework profiles](../../cfgogl/scavogl/) load `optional/scavenge_gamemode.smx`. Build with `make deps-smx` and `make build-smx`.
 
-The mode vote updates the ReadyUp title for ScavOgl and ScavHunters. Confogl tracks `l4d_ready_cfg_name` during the match. The [shared ScavOgl shutdown CFG](../../cfgogl/scavogl/scavogl/confogl_off.cfg) clears the title after Confogl restores the server settings.
+Each [ScavOgl profile](../../cfgogl/scavogl/) sets its ReadyUp title through `confogl_addcvar l4d_ready_cfg_name`. The title stays the same when `!scavmode` changes the infected class limits. The plugin remembers the active rules in memory so the next vote offers the other variant. The vote and chat announcement still identify ScavHunters when selected.
+
+Remove `sm_scavenge_gamemode_forcename` from custom CFGs. Confogl restores the original server title on reset.
 
 ## Credits and source code
 

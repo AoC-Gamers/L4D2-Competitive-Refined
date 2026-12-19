@@ -1,6 +1,6 @@
 {
   "name": "Scavenge GameMode",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "tags": [
     "scavogl"
   ],
@@ -10,7 +10,6 @@
     "left4dhooks"
   ],
   "optional_dependencies": [
-    "confoglcompmod",
     "readyup"
   ],
   "install": "optional"
