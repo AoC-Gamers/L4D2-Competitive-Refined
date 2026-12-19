@@ -64,12 +64,12 @@ static int GetPanelMaxPlayers()
 {
 	ConVar matchLimit = FindConVar("mv_maxplayers");
 	int maxPlayers = matchLimit != null ? matchLimit.IntValue : -1;
-	if (maxPlayers != -1)
+	if (maxPlayers > 0)
 		return maxPlayers;
 
 	ConVar serverLimit = FindConVar("sv_maxplayers");
 	maxPlayers = serverLimit != null ? serverLimit.IntValue : -1;
-	return maxPlayers == -1 ? GetMaxHumanPlayers() : maxPlayers;
+	return maxPlayers > 0 ? maxPlayers : GetMaxHumanPlayers();
 }
 
 void UpdatePanel()
@@ -98,7 +98,10 @@ void UpdatePanel()
 
 	l4d_ready_cfg_name.GetString(cfgName, sizeof(cfgName));
 	int maxPlayers = GetPanelMaxPlayers();
-	Format(ServerBuffer, sizeof(ServerBuffer), "▸ Server: %s \n▸ Slots: %d/%d\n▸ Config: %s", ServerName, GetSeriousClientCount(), maxPlayers, cfgName);
+	if (maxPlayers > 0)
+		FormatEx(ServerBuffer, sizeof(ServerBuffer), "▸ Server: %s \n▸ Slots: %d/%d\n▸ Config: %s", ServerName, GetSeriousClientCount(), maxPlayers, cfgName);
+	else
+		FormatEx(ServerBuffer, sizeof(ServerBuffer), "▸ Server: %s \n▸ Players: %d\n▸ Config: %s", ServerName, GetSeriousClientCount(), cfgName);
 	menuPanel.DrawText(ServerBuffer);
 
 	FormatTime(ServerBuffer, sizeof(ServerBuffer), "%m/%d/%Y - %I:%M%p");

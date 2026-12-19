@@ -1,5 +1,9 @@
 # L4D2 Ready-Up with convenience fixes changelog
 
+## 10.4.1 — 2026-12-19
+
+- Skip zero and negative slot limits in the ReadyUp panel. Show only the player count when the engine also reports no positive limit.
+
 ## 10.4.0 — 2026-12-18
 
 - Precache sounds once on the configured map. Wait for Confogl during profile replacement and skip playback until sounds are ready. Preserve standalone and late loading. Track caster and Confogl availability independently.
