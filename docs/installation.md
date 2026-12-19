@@ -14,7 +14,7 @@ Install the VDF and binary from the same ZIP together. Tickrate Enabler, L4DTool
 
 ## Install or update
 
-CVar Tracking runs automatically on every server, including Vanilla. Review `addons/sourcemod/data/cvar_tracking.txt` before starting the server. Missing or protected client ConVars cause a kick. Use `sm_cvar_tracking_enable 0` to disable checks. Install Confogl 3.4.0, its [autoload messages](../plugins/confoglcompmod/translations/confoglcompmod.phrases.txt) and updated mode CFGs together. Back up any custom `cfg/cvar_tracking.cfg`, migrate its bounds to KeyValues and remove old client tracking commands from private profiles.
+CVar Tracking runs automatically on every server, including Vanilla. Review `addons/sourcemod/data/cvar_tracking.txt` before starting the server. Missing or protected client ConVars cause a kick. Use `sm_cvar_tracking_enable 0` to disable checks. Install Confogl 3.1.0, its [autoload messages](../plugins/confoglcompmod/translations/confoglcompmod.phrases.txt) and updated mode CFGs together. Back up any custom `cfg/cvar_tracking.cfg`, migrate its bounds to KeyValues and remove old client tracking commands from private profiles.
 
 Extract the ZIP to a temporary folder first. Stop the server and back up its configuration before applying changes.
 

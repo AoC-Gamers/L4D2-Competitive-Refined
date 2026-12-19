@@ -37,7 +37,7 @@ The [public include](scripting/include/confogl.inc) belongs to the `confogl` lib
 
 Set `confogl_match_automap` to an installed map name to start automatic matches there. An empty value (default) restarts the current map. With `confogl_match_restart 0`, Confogl ignores the map setting. Manual loads and `LGO_LoadMatchMode` keep their own map selection.
 
-Confogl 3.4.0 exposes both settings in [confogl.inc](scripting/include/confogl.inc).
+Confogl 3.1.0 exposes both settings in [confogl.inc](scripting/include/confogl.inc).
 
 ```sourcepawn
 char config[128], map[PLATFORM_MAX_PATH];
@@ -85,7 +85,7 @@ Since 3.1.0, [L4D2 CVar Tracking](../l4d2_cvar_tracking/README.md) checks client
 
 The first profile execution opens registration for `confogl_addcvar <name> <value>`. The first valid declaration schedules activation on the next frame, after nested CFGs and [site settings](../../docs/server-configuration.md#match-only-settings) have run. Confogl also commits outstanding registration before announcing the ready map. Leave `confogl_setcvars` out of profile CFGs. The manual command remains available, and a second explicit start still reports a warning.
 
-Each name is registered once per match, including unresolved ConVars. Confogl saves the original value when the ConVar becomes available. On subsequent maps it retries unresolved names and reapplies the saved targets after configuration. External changes still produce notifications. Use `confogl_cvarsettings [offset]` to inspect values and `confogl_cvardiff [offset]` to list differences. The off CFG runs `confogl_resetcvars` before plugin refresh to remove hooks and restore original values. Plugin unload also cleans up any remaining registrations.
+Each name is registered once per match, including unresolved ConVars. Confogl saves the original value when the ConVar becomes available. On subsequent maps it retries unresolved names and checks the saved targets after configuration. When applying or restoring settings, Confogl writes only values that differ from the target string. This avoids triggering the engine's mode rules when `mp_gamemode` already matches. External changes still produce notifications. Use `confogl_cvarsettings [offset]` to inspect values and `confogl_cvardiff [offset]` to list differences. The off CFG runs `confogl_resetcvars` before plugin refresh to remove hooks and restore original values. Plugin unload also cleans up any remaining registrations.
 
 ### Test a late provider
 

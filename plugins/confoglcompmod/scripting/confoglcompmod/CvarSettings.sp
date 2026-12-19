@@ -163,7 +163,7 @@ static Action ListServerCvars(int client, int args, bool differences)
 	if (offset < 0 || offset > count) return Plugin_Handled;
 	if (!differences) ReplyToCommand(client, "[Confogl] Enforced Server CVars (Total %d)", count);
 
-	char value[CVS_CVAR_MAXLEN], name[CVS_CVAR_MAXLEN];
+	char value[CVS_CVAR_MAXLEN + 1], name[CVS_CVAR_MAXLEN];
 	CVSEntry entry;
 	int shown;
 	while (offset < count && shown < 20) {
@@ -182,6 +182,14 @@ static Action ListServerCvars(int client, int args, bool differences)
 	return Plugin_Handled;
 }
 
+static void CVS_SetIfChanged(ConVar cvar, const char[] target)
+{
+	// Rewriting mp_gamemode can reset mode rules even when its value is unchanged.
+	char current[CVS_CVAR_MAXLEN + 1];
+	cvar.GetString(current, sizeof(current));
+	if (!StrEqual(current, target)) cvar.SetString(target);
+}
+
 static void ClearAllSettings()
 {
 	if (CvarSettingsArray == null) return;
@@ -196,7 +204,7 @@ static void ClearAllSettings()
 		CvarSettingsArray.GetArray(i, cvsetting, sizeof(cvsetting));
 
 		(cvsetting.CVSE_cvar).RemoveChangeHook(CVS_ConVarChange);
-		(cvsetting.CVSE_cvar).SetString(cvsetting.CVSE_oldval);
+		CVS_SetIfChanged(cvsetting.CVSE_cvar, cvsetting.CVSE_oldval);
 	}
 
 	CvarSettingsArray.Clear();
@@ -211,7 +219,7 @@ static void SetEnforcedCvars()
 	CVSEntry entry;
 	for (int i = 0; i < CvarSettingsArray.Length; i++) {
 		CvarSettingsArray.GetArray(i, entry, sizeof(entry));
-		entry.CVSE_cvar.SetString(entry.CVSE_newval);
+		CVS_SetIfChanged(entry.CVSE_cvar, entry.CVSE_newval);
 	}
 	bApplyingSettings = false;
 }

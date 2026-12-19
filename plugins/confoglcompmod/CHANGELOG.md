@@ -1,30 +1,19 @@
 # Confogl changelog
 
-## 3.4.0 — 2026-12-19
-
-- Add `confogl_match_automap` to select the initial map for automatic restarts. The default keeps the current map.
-- Expose `LGO_GetAutoLoadConfig`, `LGO_SetAutoLoadConfig`, `LGO_GetAutoLoadMap` and `LGO_SetAutoLoadMap` for runtime selection without starting a match.
-
-## 3.3.0 — 2026-12-19
-
-- Add `confogl_match_autoload_kick`, enabled by default. Set it to `0` to allow new connections and keep players who are still joining during automatic match restarts.
-
-## 3.2.0 — 2026-12-19
-
-- Start the autoload grace period with the first fully connected human. Other connections no longer extend it.
-- For automatic map restarts, reject new human connections and disconnect players still loading when the profile starts. Keep fully connected players and reopen admission on map change.
-- Install `translations/confoglcompmod.phrases.txt` for the localized retry message.
-
-## 3.1.1 — 2026-12-19
-
-- Start the optional autoload countdown on a human `player_connect_full` event. Wait three seconds after the last such event and check for pending connections and map configuration before replacing plugins.
-- Cancel the pending load when the last human leaves, the map ends or a manual load starts. Keep the existing match restart delay and default autoload setting.
-
 ## 3.1.0 — 2026-12-19
 
-- Move client checks to [L4D2 CVar Tracking](../l4d2_cvar_tracking/README.md). Confogl continues to manage server ConVars.
-- Remove `exec cvar_tracking.cfg`, `confogl_trackclientcvar`, `confogl_resetclientcvars` and `confogl_startclientchecking` from custom CFGs. Migrate changes to `addons/sourcemod/data/cvar_tracking.txt` before retiring the old CFG.
-- Replace `confogl_clientsettings` with the administrator command `sm_cvar_tracking_list`. The old command is no longer registered.
+### ConVar tracking
+
+- Move client checks to [L4D2 CVar Tracking](../l4d2_cvar_tracking/README.md). Migrate custom rules from `cfg/cvar_tracking.cfg` to `addons/sourcemod/data/cvar_tracking.txt` and use `sm_cvar_tracking_list` in place of `confogl_clientsettings`.
+- Remove `exec cvar_tracking.cfg`, `confogl_trackclientcvar`, `confogl_resetclientcvars` and `confogl_startclientchecking` from custom profiles.
+- Apply or restore tracked server ConVars only when their values differ from the target. This prevents an unchanged `mp_gamemode` from resetting gameplay settings on map changes.
+
+### Automatic match loading
+
+- Start the three-second countdown when the first human finishes connecting. Later arrivals do not reset it. Wait for map configuration and cancel the request if the last fully connected human leaves, the map ends or a manual load starts.
+- During automatic map restarts, reject new connections from the countdown until the map changes and disconnect players still joining when the profile starts. Fully connected players stay. Set `confogl_match_autoload_kick 0` to disable this behavior. Install `translations/confoglcompmod.phrases.txt` for the localized retry message.
+- Set `confogl_match_automap` to select the initial map. Leave it empty to restart the current map.
+- Read or change the autoload profile and map without starting a match using `LGO_GetAutoLoadConfig`, `LGO_SetAutoLoadConfig`, `LGO_GetAutoLoadMap` and `LGO_SetAutoLoadMap`.
 
 ## 3.0.0 — 2026-12-18
 
