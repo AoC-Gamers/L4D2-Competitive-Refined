@@ -1,5 +1,9 @@
 # Match Vote changelog
 
+## 1.6.1 — 2026-12-19
+
+- Add the 14 AoC profiles to the default voting menu, including `practiceogl` for 1v1 practice. Merge [matchmodes.txt](configs/matchmodes.txt) into any local menu to expose the new entries.
+
 ## 1.6.0 — 2026-12-15
 
 - Expose menu, vote and configuration operations through `MatchVote_*`. Check `MatchVote_OnCanAccessConfig` when listing and executing configurations.

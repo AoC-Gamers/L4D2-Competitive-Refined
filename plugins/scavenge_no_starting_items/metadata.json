@@ -1,0 +1,11 @@
+{
+  "name": "Scavenge No Starting Items",
+  "version": "1.0.1",
+  "tags": [
+    "scavogl"
+  ],
+  "dependencies": [
+    "sourcescramble"
+  ],
+  "install": "optional"
+}

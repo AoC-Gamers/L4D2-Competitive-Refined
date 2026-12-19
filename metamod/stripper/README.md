@@ -17,9 +17,9 @@ Keep the VDF at `addons/metamod/stripper.vdf`. Its extensionless path is shared 
 ## Map resources
 
 - `defaults/` installs under `addons/stripper/`. The Counter-Strike sample map is omitted.
-- `filters/<set>/` installs under `cfg/stripper/<set>/`. Each set has a `global_filters.cfg` and a `maps/` directory. These files use Stripper syntax. Do not execute them as console commands. The empty `eq/maps/c7m3_port.cfg` is intentional in the package and matches the reference.
+- `filters/<set>/` installs under `cfg/stripper/<set>/`. Each set has a `global_filters.cfg` and may include a `maps/` directory. These files use Stripper syntax. Do not execute them as console commands. The empty `eq/maps/c7m3_port.cfg` is intentional in the package and matches the reference.
 - [`vscripts/`](vscripts/) installs under `scripts/vscripts/` and preserves subdirectories such as `nav_fixes/`.
-- The eight filter sets are `acemodrv`, `apex`, `deadman`, `eq`, `neomod`, `nextmod`, `pmelite` and `zonemod`. Installing them does not enable a competitive profile.
+- The eleven filter sets are `acemodrv`, `apex`, `deadman`, `eq`, `neomod`, `nextmod`, `pmelite`, `scavogl`, `supervanilla`, `witchparty` and `zonemod`. Installing them does not enable a competitive profile.
 
 On an isolated development server, check `meta list`, `stripper_version` and `stripper_cfg_path`. Verify the default filters first. Set `stripper_cfg_path cfg/stripper/zonemod` before loading a test map, inspect the map and server logs, then restore `stripper_cfg_path addons/stripper` and reload the map. Check custom campaign dependencies separately.
 
@@ -57,6 +57,12 @@ These exclusions describe the pinned Rework revision. External campaign files ca
 - **Author** · David “BAILOPAN” Anderson, based on botman's Stripper2 concept. See the [original documentation](https://www.bailopan.net/stripper/).
 - **Source code** · [AlliedModders Stripper:Source 1.2.2 at 00a4e023](https://github.com/alliedmodders/stripper-source/tree/00a4e0232189e764954b31adfbbfab9649b8ca3a). SirPlease ships different Linux and Windows builds of 1.2.2. This revision retains the `stripper.16.l4d2` module layout and provides a PCRE2 parser. The local port uses the local PCRE2 header and stops the filter reader on a failed read.
 - **Runtime resources** · [SirPlease and L4D2 Competitive Rework contributors](https://github.com/SirPlease/L4D2-Competitive-Rework/tree/85139a242fafc913add3862c7066880b0ed9b991) provided the VDF, defaults, map filters and VScripts. Individual credits remain in the files.
+- **AoC filters** · Imported from the following AoC releases. Preserve the original map credits and notices.
+
+- [ScavOgl Rework 2.4.2](https://github.com/AoC-Gamers/Scavogl-Rework/tree/2fcb94c426295cd7ff2979d46f928efc2f1955e2) · [ScavOgl Rework notices](https://github.com/AoC-Gamers/Scavogl-Rework/blob/2fcb94c426295cd7ff2979d46f928efc2f1955e2/NOTICES.md)
+- [SuperVanilla 1.1.2](https://github.com/AoC-Gamers/SuperVanilla/tree/56825df9a816dcdeff14f9678d5e6c6bb3d0bdc5) · [SuperVanilla notices](https://github.com/AoC-Gamers/SuperVanilla/blob/56825df9a816dcdeff14f9678d5e6c6bb3d0bdc5/NOTICES.md)
+- [WitchParty Rework 1.0.2](https://github.com/AoC-Gamers/WitchParty-Rework/tree/0d82ec479b4047afa33ff22e420648e0ce91a8e8) · [WitchParty Rework notices](https://github.com/AoC-Gamers/WitchParty-Rework/blob/0d82ec479b4047afa33ff22e420648e0ce91a8e8/NOTICES.md)
+
 - **Finale scripts** · SirPlease imported both finales into Rework. Derpduck updated [The Last Stand](https://github.com/SirPlease/L4D2-Competitive-Rework/commit/a9a56ff4faf6eb430cdb97237fe93a9b87de6f06). Refined preserves both files unchanged from the [Rework script directory](https://github.com/SirPlease/L4D2-Competitive-Rework/tree/85139a242fafc913add3862c7066880b0ed9b991/scripts/vscripts).
 
 ## Licenses and notices

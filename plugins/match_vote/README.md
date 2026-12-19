@@ -12,7 +12,7 @@ Optional providers declared by the SMX include `confoglcompmod.smx`.
 
 The package includes [translations](translations/) and [configs](configs/).
 
-The `sm_match`, `sm_chmatch` and `sm_rmatch` commands use Confogl. L4DToolZ provides `sv_maxplayers`. The default `mv_maxplayers -1` preserves the server slot setting. Maintain [matchmodes.txt](configs/matchmodes.txt) manually. The upstream menu lists [25 competitive profiles](../../cfg/README.md#competitive-profiles). Use `sm_forcematch refined` at the server console for the separate test profile. Reload this plugin after Confogl during match transitions.
+The `sm_match`, `sm_chmatch` and `sm_rmatch` commands use Confogl. L4DToolZ provides `sv_maxplayers`. The default `mv_maxplayers -1` preserves the server slot setting. Maintain [matchmodes.txt](configs/matchmodes.txt) manually. The default menu lists [39 competitive profiles](../../cfg/README.md#competitive-profiles). Reload this plugin after Confogl during match transitions.
 
 [Changelog](CHANGELOG.md)
 

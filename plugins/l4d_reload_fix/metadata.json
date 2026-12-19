@@ -1,0 +1,8 @@
+{
+  "name": "Reload Fix",
+  "version": "1.4",
+  "tags": [
+    "supervanilla"
+  ],
+  "install": "optional"
+}

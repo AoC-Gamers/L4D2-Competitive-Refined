@@ -20,7 +20,7 @@ The [AoC migration](docs/aoc-migration.md) incorporates the maintained plugin ch
 
 ## Project status
 
-The Linux and Windows builds each produce 227 [SourcePawn plugins](docs/plugins.md), six SourceMod extensions, L4DToolZ, Stripper:Source and Tickrate Enabler. Linux also builds a seventh extension, [L4D2 Hibernation Manager](extensions/l4d2_hibernation/README.md) with engine compatibility checks, and includes the [Query Rate Fix](metamod/query_rate_fix/README.md) for engines with the verified instruction sequence. The [25 competitive profiles](cfg/README.md#competitive-profiles) are available through Match Vote. [GitHub Actions](https://github.com/AoC-Gamers/L4D2-Competitive-Refined/actions/workflows/build.yml) builds and validates one ZIP per server OS. The shared [Player Skills and Player Stats](cfg/README.md#player-skills-and-stats) integration needs verification on Competitive DEV. It includes the L4D2 x86 runtime files from official SourceMod and Metamod:Source releases in `base/` and the project files in `competitive/`. The minimal `refined` profile exercises [Confogl](plugins/confoglcompmod/README.md) and [Plugin Manager](plugins/plugin_manager/README.md) with [Left 4 DHooks](plugins/left4dhooks/README.md) and [Match Vote](plugins/match_vote/README.md). Install the dedicated game server separately.
+The Linux and Windows builds each produce 244 [SourcePawn plugins](docs/plugins.md), six SourceMod extensions, L4DToolZ, Stripper:Source and Tickrate Enabler. Linux also builds a seventh extension, [L4D2 Hibernation Manager](extensions/l4d2_hibernation/README.md) with engine compatibility checks, and includes the [Query Rate Fix](metamod/query_rate_fix/README.md) for engines with the verified instruction sequence. The [39 competitive profiles](cfg/README.md#competitive-profiles) are available through Match Vote. [GitHub Actions](https://github.com/AoC-Gamers/L4D2-Competitive-Refined/actions/workflows/build.yml) builds and validates one ZIP per server OS. The shared [Player Skills and Player Stats](cfg/README.md#player-skills-and-stats) integration needs verification on Competitive DEV. It includes the L4D2 x86 runtime files from official SourceMod and Metamod:Source releases in `base/` and the project files in `competitive/`. Install the dedicated game server separately.
 
 [L4D2 CVar Tracking](plugins/l4d2_cvar_tracking/README.md) checks client ConVars whenever loaded, including on Vanilla. Review the rules before starting a server.
 
@@ -83,8 +83,8 @@ These components provide headers for compilation. The runtime ZIP carries their 
 | [Development](docs/development.md) | Build the example, change a component and verify the result. |
 | [SirPlease updates](docs/upstream.md) | Follow upstream notifications, review changes and advance the reviewed commit. |
 | [Continuous integration](docs/ci.md) | Configure GitHub Actions variables and download verified Linux and Windows ZIPs. |
-| [Manual configurations](cfg/README.md) | Choose a competitive profile, edit shared CFGs and check their dependencies. |
-| [Profile startup CPU](docs/profile-startup.md) | Compare initialization costs for all 25 profiles and review the measurement method. |
+| [Manual configurations](cfg/README.md) | Choose a competitive profile and [preserve the original gameplay](docs/rules.md#game-mode-fidelity) when updating shared CFGs and plugins. |
+| [Profile startup CPU](docs/profile-startup.md) | Compare initialization costs for the 25 benchmarked profiles and review the measurement method. |
 | [Map VScripts](metamod/stripper/README.md#map-vscripts) | Check which finales apply across profiles, review exclusions and test map behavior. |
 | [Installation](docs/installation.md) | Install both trees or update only the competitive files. |
 | [Recommended server configuration](docs/server-configuration.md) | Adapt the [optional templates](templates/cfg/) for 30, 60, 100 or 120 ticks and verify the settings. |

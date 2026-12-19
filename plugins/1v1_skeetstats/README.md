@@ -8,6 +8,8 @@ Player commands include `say`, `say_team`, `sm_skeets`.
 
 Required providers declared by the SMX include `left4dhooks.smx`, `sdkhooks.ext`, `sdktools.ext`.
 
+[ReadyUp](../readyup/README.md) is optional. SkeetStats checks `IsInReady()` before excluding shots and hits by a frozen survivor. The filter only applies during the ready-up phase. Normal tracking continues if ReadyUp unloads.
+
 The package includes [translations](translations/).
 
 ## Credits and source code

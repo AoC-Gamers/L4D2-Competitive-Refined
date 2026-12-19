@@ -1,0 +1,11 @@
+{
+  "name": "Scavenge Gascan Self Burn",
+  "version": "3.0.2",
+  "tags": [
+    "scavogl"
+  ],
+  "dependencies": [
+    "colors"
+  ],
+  "install": "optional"
+}

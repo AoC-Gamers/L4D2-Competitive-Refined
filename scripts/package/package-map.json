@@ -107,6 +107,9 @@
   "plugins/TickrateFixes": {
     "licenses": ["LICENSE"]
   },
+  "plugins/Witch_Double_Startle_Fix": {
+    "licenses": ["LICENSE"]
+  },
   "plugins/aitankgank": {
     "licenses": ["LICENSE"]
   },
@@ -350,6 +353,9 @@
   "plugins/l4d2_jockey_jumpcap_patch": {
     "licenses": ["LICENSE"]
   },
+  "plugins/l4d2_jockey_skeet": {
+    "licenses": ["LICENSE"]
+  },
   "plugins/l4d2_jockeyed_ladder_fix": {
     "licenses": ["LICENSE"]
   },
@@ -464,6 +470,11 @@
   "plugins/l4d2_saferoom_item_remove": {
     "licenses": ["LICENSE"]
   },
+  "plugins/l4d2_scav_gascan_selfburn": {
+    "data": ["l4d2_scav_gascan_selfburn.cfg"],
+    "translations": ["chi/l4d2_scav_gascan_selfburn.phrases.txt", "es/l4d2_scav_gascan_selfburn.phrases.txt", "l4d2_scav_gascan_selfburn.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
   "plugins/l4d2_scoremod": {
     "licenses": ["LICENSE"]
   },
@@ -559,6 +570,9 @@
     "translations": ["chi/l4d2_tankrage.phrases.txt", "es/l4d2_tankrage.phrases.txt", "l4d2_tankrage.phrases.txt", "pt/l4d2_tankrage.phrases.txt"],
     "licenses": ["LICENSE"]
   },
+  "plugins/l4d2_thirdperson": {
+    "licenses": ["LICENSE"]
+  },
   "plugins/l4d2_tongue_timer": {
     "licenses": ["LICENSE"]
   },
@@ -596,8 +610,15 @@
   "plugins/l4d2_weaponrules": {
     "licenses": ["LICENSE"]
   },
+  "plugins/l4d2_zcs": {
+    "gamedata": ["l4d2_zcs.txt"],
+    "licenses": ["LICENSE"]
+  },
   "plugins/l4d2lib": {
     "configs": ["l4d2lib/mapinfo.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_InfiniteReserveAmmo": {
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_backjump_fix": {
@@ -690,6 +711,10 @@
   },
   "plugins/l4d_prop_touching_rules": {
     "gamedata": ["l4d_prop_touching_rules.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/l4d_reload_fix": {
+    "gamedata": ["l4d_reload_fix.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_return_thrown_items": {
@@ -785,6 +810,10 @@
     "translations": ["chi/playermanagement.phrases.txt", "es/playermanagement.phrases.txt", "playermanagement.phrases.txt", "pt/playermanagement.phrases.txt"],
     "licenses": ["LICENSE"]
   },
+  "plugins/practiceogl": {
+    "translations": ["es/practiceogl.phrases.txt", "practiceogl.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
   "plugins/ratemonitor": {
     "licenses": ["LICENSE"]
   },
@@ -793,6 +822,25 @@
     "licenses": ["LICENSE"]
   },
   "plugins/rock_stumble_block": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/scavenge_gamemode": {
+    "translations": ["chi/scavenge_gamemode.phrases.txt", "es/scavenge_gamemode.phrases.txt", "scavenge_gamemode.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/scavenge_no_starting_items": {
+    "gamedata": ["scavenge_no_starting_items.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/scavenge_quick_end": {
+    "translations": ["chi/scavenge_quick_end.phrases.txt", "es/scavenge_quick_end.phrases.txt", "scavenge_quick_end.phrases.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/scavenge_readyup_meds": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/scavenge_rounds": {
+    "translations": ["chi/scavenge_rounds.phrases.txt", "es/scavenge_rounds.phrases.txt", "scavenge_rounds.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/si_class_announce": {
@@ -844,7 +892,22 @@
     "gamedata": ["weapon_spawn_duplicate_fix.txt"],
     "licenses": ["LICENSE"]
   },
+  "plugins/witch_allow_in_safezone": {
+    "gamedata": ["witch_allow_in_safezone.txt"],
+    "licenses": ["LICENSE"]
+  },
   "plugins/witch_and_tankifier": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/witch_glow": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/witch_prevent_target_loss": {
+    "gamedata": ["witch_prevent_target_loss.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/witchparty_rework": {
+    "translations": ["es/witchparty_rework.phrases.txt", "witchparty_rework.phrases.txt"],
     "licenses": ["LICENSE"]
   }
 }

@@ -114,7 +114,7 @@ Check restoration immediately before sleep. L4D2 can reset ConVars again during 
 
 ## Scoring and tests
 
-Confogl 3.0.0 removes internal ScoreMod. See the [changelog](CHANGELOG.md) for migration. The [competitive profiles](../../cfg/README.md#competitive-profiles) use [Scoremod+](../l4d2_hybrid_scoremod/README.md), which provides the bonus commands. The minimal test profile uses game scoring.
+Confogl 3.0.0 removes internal ScoreMod. See the [changelog](CHANGELOG.md) for migration. The [SirPlease profiles](../../cfg/README.md#competitive-profiles) use [Scoremod+](../l4d2_hybrid_scoremod/README.md) for bonus commands. The AoC profiles use game scoring.
 
 After `make deps` on Linux x86_64, run `make test-confogl` and `make validate-cfg`. The tests compile required and optional consumers and exercise the match module in the SourcePawn VM with simulated engine calls and a controlled clock. Check actual plugin replacement, map transitions and hibernation separately on an isolated server.
 

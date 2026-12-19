@@ -1,0 +1,8 @@
+{
+  "name": "Witch Prevent Target Loss",
+  "version": "1.1.1",
+  "tags": [
+    "supervanilla"
+  ],
+  "install": "optional"
+}

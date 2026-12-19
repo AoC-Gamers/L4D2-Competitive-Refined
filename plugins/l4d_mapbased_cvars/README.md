@@ -6,7 +6,7 @@ Build with `make deps-smx` and `make build-smx` from the repository root. The se
 
 Required providers declared by the SMX include `left4dhooks.smx`, `sdkhooks.ext`, `sdktools.ext`.
 
-Supply `cfg/mapcvars.txt` or a profile-specific `cfg/cfgogl/<id>/mapcvars.txt` selected by `l4d_mapcvars_configdir`. The test profile has no such rules.
+Supply `cfg/mapcvars.txt` or a profile-specific `cfg/cfgogl/<id>/mapcvars.txt` selected by `l4d_mapcvars_configdir`.
 
 ## Credits and source code
 

@@ -124,4 +124,75 @@
 			"name" "1v1 ZoneHunters"
 		}
 	}
+	"PracticeOgl Configs"
+	{
+		"practiceogl"
+		{
+			"name" "1v1 PracticeOgl 2.4.2"
+		}
+	}
+	"ScavOgl Configs"
+	{
+		"scavogl"
+		{
+			"name" "ScavOgl 2.4.2"
+		}
+		"scav3v3"
+		{
+			"name" "3v3 ScavOgl"
+		}
+		"scav2v2"
+		{
+			"name" "2v2 ScavOgl"
+		}
+		"scav1v1"
+		{
+			"name" "1v1 ScavOgl"
+		}
+	}
+	"Super Vanilla Configs"
+	{
+		"svanilla"
+		{
+			"name" "Super Vanilla 1.1.2"
+		}
+		"sv3v3"
+		{
+			"name" "3v3 Super Vanilla"
+		}
+		"sv2v2"
+		{
+			"name" "2v2 Super Vanilla"
+		}
+		"sv1v1"
+		{
+			"name" "1v1 Super Vanilla"
+		}
+	}
+	"Tier1 ZM Configs"
+	{
+		"t1_zm"
+		{
+			"name" "Tier1 ZM 2.9.2b"
+		}
+	}
+	"WitchParty Configs"
+	{
+		"witchparty"
+		{
+			"name" "WitchParty 1.0.2"
+		}
+		"wp3v3"
+		{
+			"name" "3v3 WitchParty"
+		}
+		"wp2v2"
+		{
+			"name" "2v2 WitchParty"
+		}
+		"wp1v1"
+		{
+			"name" "1v1 WitchParty"
+		}
+	}
 }

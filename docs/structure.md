@@ -42,7 +42,9 @@ The compiler reads the extension’s include file to check the interface. At run
 - **Component scripts** live under `<type>/<id>/scripts/`. Only [explicit overrides](overrides.md) run. Keep upstream build files in the source tree.
 - **SourceMod resources** retain their relative paths under `configs/`, `gamedata/`, `translations/` or `data/`. For example, keep Spanish translations under `translations/es/`. Store server CFG files intended for `cfg/sourcemod/` separately in `cfg/`.
 
-Keep [manual competitive configurations](../cfg/README.md) in the root `cfg/` tree. Store the [optional startup, per-map and tickrate examples](../templates/cfg/) in `templates/cfg/` so updates leave operator files alone. Reserve `cfg/cfgogl/<id>/` for competitive profiles. Component-local `cfg/` resources still target `cfg/sourcemod/`.
+Keep [shared settings](../cfg/README.md) in `cfg/`. Group [competitive profiles](../cfgogl/) by family under `cfgogl/<family>/<id>/`. Each family has one [metadata file and changelog](metadata.md#competitive-profile-families) for upstream updates. Packaging installs the profile in `cfg/cfgogl/<id>/` on the server. Component-local `cfg/` resources still target `cfg/sourcemod/`.
+
+Store the [optional startup, per-map and tickrate examples](../templates/cfg/) in `templates/cfg/` so updates leave operator files alone.
 
 ## SourcePawn header ownership
 

@@ -47,9 +47,8 @@ class ManualConfigTests(unittest.TestCase):
         files = self.repository_files()
         check_configs(files)
         modes = cfg.match_modes(files["competitive/addons/sourcemod/configs/matchmodes.txt"])
-        profiles = {p.name for p in Path("cfg/cfgogl").iterdir() if p.is_dir()}
-        self.assertEqual(modes, profiles - {"refined"})
-        self.assertEqual(len(modes), 25)
+        profiles = {path.parent.name for path in Path("cfgogl").glob("*/*/confogl.cfg")}
+        self.assertEqual(modes, profiles)
 
     def test_server_templates(self):
         root = Path("templates/cfg")
@@ -126,7 +125,7 @@ class ManualConfigTests(unittest.TestCase):
             ("neomod/confogl_plugins.cfg", "sm plugins unload fixes/unknown.smx", "missing SMX"),
             ("zonemod/confogl_plugins.cfg", "sm plugins unload optional/readyup.smx", "missing load"),
             ("eq/confogl_off.cfg", "echo late", "refresh on exit"),
-            ("zm1v1/confogl_plugins.cfg", "sm plugins unload optional/autopause.smx", "missing load"),
+            ("zm1v1/confogl_plugins.cfg", "sm plugins unload optional/pause.smx", "missing load"),
         ):
             key = "competitive/cfg/cfgogl/" + name
             with self.subTest(name=name), self.assertRaisesRegex(ValueError, error):
@@ -135,12 +134,10 @@ class ManualConfigTests(unittest.TestCase):
     def test_mapinfo_provider_order(self):
         files = self.repository_files()
         fixes = "competitive/cfg/generalfixes.cfg"
-        minimal = "competitive/cfg/cfgogl/refined/generalfixes.cfg"
         profile = "competitive/cfg/cfgogl/zm1v1/confogl_plugins.cfg"
         load = b"sm plugins load optional/l4d2lib.smx"
-        for target in (fixes, minimal):
-            with self.subTest(target=target), self.assertRaisesRegex(ValueError, "missing load for optional/l4d2lib"):
-                check_configs({**files, target: files[target].replace(load, b"")})
+        with self.assertRaisesRegex(ValueError, "missing load for optional/l4d2lib"):
+            check_configs({**files, fixes: files[fixes].replace(load, b"")})
         with self.assertRaisesRegex(ValueError, "load L4D2Lib before"):
             check_configs({**files, profile: files[profile] + b"\n" + load,
                            "competitive/cfg/cfgogl/zm1v1/generalfixes.cfg": files[fixes].replace(load, b"")})
@@ -168,14 +165,16 @@ class ManualConfigTests(unittest.TestCase):
 
     def test_per_map_commands_require_basecommands(self):
         files = self.repository_files()
-        for profile in ("refined", "deadman"):
+        for profile in ("zonemod", "deadman"):
             path = f"competitive/cfg/cfgogl/{profile}/confogl_plugins.cfg"
             with self.subTest(profile=profile), self.assertRaisesRegex(ValueError, f"{profile}: missing basecommands"):
                 check_configs({**files, path: files[path] + b"\nsm plugins unload basecommands.smx"})
 
     def test_deadman_inherits_match_vote_policy(self):
-        for path in Path("cfg/cfgogl/deadman").glob("*.cfg"):
-            for where, words in cfg.commands(path.name, path.read_bytes()):
+        for path, relative in cfg.inputs():
+            if not relative.startswith("cfgogl/deadman/") or path.suffix != ".cfg":
+                continue
+            for where, words in cfg.commands(relative, path.read_bytes()):
                 for word in words[:2]:
                     self.assertNotIn(word.lower(), {"sm_match_vote_enabled", "sm_match_player_limit"}, where)
 
@@ -239,7 +238,7 @@ class ManualConfigTests(unittest.TestCase):
                 check_configs({**files, shared: files[shared].replace(command, b"")})
 
         path = "competitive/cfg/cfgogl/eq/shared_settings.cfg"
-        for name in ("z_leap_damage_interrupt", "sm_survivor_mvp_brevity", "sm_stats_autoprint_vs_round"):
+        for name in ("sm_survivor_mvp_brevity", "sm_stats_autoprint_vs_round"):
             with self.subTest(name=name), self.assertRaisesRegex(ValueError, "obsolete profile ConVar"):
                 check_configs({**files, path: files[path] + f"\nconfogl_addcvar {name} 1".encode()})
 
@@ -263,30 +262,10 @@ class ManualConfigTests(unittest.TestCase):
     def test_process_plugins_survive_match_switches(self):
         path = "protectedplugins.cfg"
         commands = [words for _, words in cfg.commands(path, (Path("cfg") / path).read_bytes())]
-        for name in ("basecommands.smx", "fixes/l4d_console_spam.smx",
+        for name in ("basecommands.smx", "fixes/l4d_console_spam.smx", "left4dhooks.smx",
+                     "fixes/command_buffer.smx", "anticheat/l4d2_cvar_tracking.smx",
                      "optional/l4d2_player_skills.smx", "optional/l4d2_player_stats.smx"):
             self.assertEqual(commands.count(["pm_protect", name]), 1)
-
-    def test_refined_match_cycle(self):
-        def commands(path):
-            source = Path("cfg") / path
-            return [words for _, words in cfg.commands(path, source.read_bytes())]
-
-        protected = commands("protectedplugins.cfg")
-        fixes = commands("cfgogl/refined/generalfixes.cfg")
-        for name in ("left4dhooks.smx", "fixes/command_buffer.smx"):
-            self.assertIn(["pm_protect", name], protected)
-            self.assertIn(["sm", "plugins", "load", name], fixes)
-        profile = "cfgogl/refined/"
-        for name in ("l4d_pause_message.smx", "anticheat/l4d2_noghostcheat.smx",
-                     "anticheat/l4d2_cvar_tracking.smx"):
-            self.assertIn(["sm", "plugins", "load", name], fixes)
-        loads = commands(profile + "confogl_plugins.cfg")
-        self.assertLess(loads.index(["sm", "plugins", "load", "confoglcompmod.smx"]),
-                        loads.index(["sm", "plugins", "load", "match_vote.smx"]))
-        self.assertNotIn(["exec", "cvar_tracking.cfg"], commands(profile + "confogl.cfg"))
-        self.assertEqual(commands(profile + "confogl_off.cfg")[-2:], [
-            ["confogl_resetcvars"], ["pm_unload_plugins", "refresh"]])
 
     def setUp(self):
         self.plugins = {"fixes/example.smx"}
@@ -353,11 +332,24 @@ class ManualConfigTests(unittest.TestCase):
     def test_resource_selection(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            (root / "cfgogl/demo").mkdir(parents=True)
-            for name in ["test.cfg", "cfgogl/demo/mapinfo.txt", "cfgogl/demo/demo.cfg", ".env", "test.cfg.bak"]:
+            (root / "cfg").mkdir()
+            (root / "cfgogl/family/demo").mkdir(parents=True)
+            for name in ["cfg/test.cfg", "cfg/.env", "cfg/test.cfg.bak", "cfgogl/family/metadata.json",
+                         "cfgogl/family/demo/mapinfo.txt", "cfgogl/family/demo/demo.cfg"]:
                 (root / name).touch()
             self.assertEqual({p for _, p in cfg.inputs(root)},
                              {"test.cfg", "cfgogl/demo/mapinfo.txt", "cfgogl/demo/demo.cfg"})
-            (root / "server.cfg").touch()
+            (root / "cfg/server.cfg").touch()
             with self.assertRaisesRegex(ValueError, "server-specific"):
+                list(cfg.inputs(root))
+
+    def test_duplicate_profile_directories(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "cfg").mkdir()
+            for name in ("one/demo/first.cfg", "two/Demo/second.cfg"):
+                path = root / "cfgogl" / name
+                path.parent.mkdir(parents=True)
+                path.touch()
+            with self.assertRaisesRegex(ValueError, "Duplicate profile ID"):
                 list(cfg.inputs(root))

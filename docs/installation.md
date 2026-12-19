@@ -32,6 +32,7 @@ Copy **the contents** of the selected folders into the server’s `left4dead2/` 
 - `competitive/` includes manual CFGs. Merge custom shared and protected plugin lists. The supplied `cfg/sourcemod/left4dhooks.cfg` disables client addons.
 - Update external modes together with Refined. Disable separate installers for Player Skills and Player Stats. Move any previous copies out of `plugins/custom/` before starting the server. Keep the two `optional/` entries in both `cfg/sharedplugins.cfg` and `cfg/protectedplugins.cfg`. Remove old statistics loads and settings from your local profiles using the migration table in the source repository’s `docs/aoc-migration.md`.
 - Back up any local copies of `scripts/vscripts/c1m4_atrium_finale.nut` and `scripts/vscripts/c14m2_lighthouse_finale.nut` before merging `competitive/`. These files replace the Dead Center and The Last Stand finales even outside match mode. To restore the previous behavior, stop the server and restore the two backups. If a file was absent before installation, move the new copy outside the game directory. Restart and reload the affected map.
+- If you used the retired `refined` test profile, update any autoload settings that select it and move `cfg/cfgogl/refined/` outside the game directory.
 - Check `manifest.json` for framework releases, sources, archive checksums, component versions and installed file hashes. Copying over a previous full installation leaves old files in place. Compare the old and new manifests before removing any files.
 
 ## Upgrading Tickrate Fixes
@@ -63,7 +64,7 @@ Back up `cfg/cfgogl/`, `cfg/generalfixes.cfg`, `cfg/confogl_rates.cfg`, `cfg/con
 
 If you previously installed AoC Override over SirPlease, stop applying that overlay when installing Refined. Update the SMX files, translations and profile CFGs together. Keep only `fixes/l4d_votepoll_fix.smx` if an old installer left a duplicate in the plugin root. Review `cfg/sourcemod/caster_system.cfg` for the new in-memory caster policy. The bundled profiles select `optional/l4d2_hybrid_scoremod.smx` with `smplus_mode` set to `0` (legacy), `1` (hybrid) or `2` (Zone). Retire any local script that rewrites these settings. See `docs/aoc-migration.md` in the matching source tree for custom profiles and API changes.
 
-The Match Vote menu lists 25 profiles. Use `!match` to start a vote, `!chmatch` to change profiles or `!rmatch` to end match mode. Administrators can run `sm_forcematch zonemod` at the server console. Match changes unload plugins and can restart the map or clear lobby reservations. Test on an isolated Versus server first.
+The Match Vote menu lists 39 profiles. Use `!match` to start a vote, `!chmatch` to change profiles or `!rmatch` to end match mode. Administrators can run `sm_forcematch zonemod` at the server console. Match changes unload plugins and can restart the map or clear lobby reservations. Test on an isolated Versus server first.
 
 When installing only `competitive/`, keep the stock SourceMod plugins `admin-flatfile`, `adminhelp`, `adminmenu`, `basebans`, `basecomm`, `basecommands`, `funcommands` and `playercommands` installed in `addons/sourcemod/plugins/`. The competitive profiles explicitly reload these eight SMX files.
 
@@ -75,7 +76,7 @@ On Linux x86, install Hibernation Manager 0.4.1. Missing or invalid build number
 
 Keep the three Stripper binaries together in `addons/stripper/bin/`. Back up local map edits under `addons/stripper/`, `cfg/stripper/` and `scripts/vscripts/` before updating. The default `stripper_cfg_path` is `addons/stripper`. The included competitive filter sets remain inactive until selected. Verify Stripper with `meta list` and `stripper_version`.
 
-After restarting, check `meta version`, `meta list`, `sm version`, `sm exts list` and `sm plugins list`. Review SourceMod error logs. On an isolated Versus server, `sm_forcematch refined` exercises the minimal test profile. It can unload plugins and restart the map. Then test a competitive profile, check ReadyUp and the selected Stripper path, and run `sm_resetmatch` to leave match mode. Confirm that the default plugins return and review the error logs again.
+After restarting, check `meta version`, `meta list`, `sm version`, `sm exts list` and `sm plugins list`. Review SourceMod error logs. On an isolated Versus server, run `sm_forcematch zonemod`. This can unload plugins and restart the map. Check ReadyUp and the selected Stripper path, then run `sm_resetmatch` to leave match mode. Confirm that the default plugins return and review the error logs again.
 
 ## Credits and licenses
 

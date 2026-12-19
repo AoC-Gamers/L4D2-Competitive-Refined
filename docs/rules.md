@@ -21,6 +21,16 @@ Copy a specific revision into the repository and record its version. Use the sam
 
 Check whether a local component already provides the API you need. Reuse that copy. When updating it, compare the new revision with the original import, identify local modifications and retest affected consumers.
 
+## Game mode fidelity
+
+Treat the original mode at its recorded revision as the reference for every team size and variant. Preserve profile IDs, the installed file structure, shared CFG execution order, map overrides, rules and effective values. This includes scoring, damage thresholds, spawn timing, movement and other behavior players experience. The family directory exists only in the repository.
+
+When optimizing, replacing or refactoring a plugin, identify every responsibility it owns. Preserve each gameplay effect even when the setting name, units or provider change. For example, Player Skills can report a Jockey skeet, while Jockey Skeet enforces the damage threshold in Equilibrium and Acemod RV. Keep the original provider for any rule its replacement cannot reproduce.
+
+Compare the affected profiles against the original CFGs and follow their shared files. Check the actual plugin defaults and hooks when a setting moves. Document the mapping and flag any unverified behavior for a focused gameplay check. A successful package build verifies files and paths only.
+
+Follow the [family changelog convention](metadata.md#competitive-profile-families). Adopt changes to gameplay from the original mode and link the source revision. Keep the mode version unchanged for Refined maintenance, including corrections that restore the original behavior.
+
 ## Plugin and extension versions
 
 Whenever you modify a plugin or extension in `plugins/`, `extensions/`, `metamod/` or `vsp/`, **bump its version and record the changes in its own `CHANGELOG.md`**. If a change affects multiple components, update each modified component separately.

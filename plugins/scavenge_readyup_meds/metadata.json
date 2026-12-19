@@ -1,0 +1,14 @@
+{
+  "name": "Scavenge ReadyUp Meds",
+  "version": "1.0.0",
+  "tags": [
+    "scavogl"
+  ],
+  "dependencies": [
+    "left4dhooks"
+  ],
+  "optional_dependencies": [
+    "readyup"
+  ],
+  "install": "optional"
+}

@@ -4,7 +4,7 @@ Suppresses pause and unpause messages when the server disallows pausing.
 
 Build with `make deps-smx` and `make build-smx` from the repository root. The server ZIP installs `addons/sourcemod/plugins/l4d_pause_message.smx` under `competitive/`.
 
-The general fixes list reloads this plugin when starting the test profile.
+The [shared fixes list](../../cfg/generalfixes.cfg) loads this plugin at match startup.
 
 ## Credits and source code
 

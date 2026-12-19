@@ -1,0 +1,11 @@
+{
+  "name": "Scavenge Quick End",
+  "version": "3.1.2",
+  "tags": [
+    "scavogl"
+  ],
+  "dependencies": [
+    "colors"
+  ],
+  "install": "optional"
+}

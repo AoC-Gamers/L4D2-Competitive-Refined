@@ -1,0 +1,8 @@
+{
+  "name": "Infinite Reserve Ammo",
+  "version": "1.0",
+  "tags": [
+    "practiceogl"
+  ],
+  "install": "optional"
+}

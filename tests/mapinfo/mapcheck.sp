@@ -58,10 +58,9 @@ static Action Check(int args)
     LGO_GetConfigName(profile, sizeof(profile));
     GetCurrentMap(map, sizeof(map));
     FormatEx(path, sizeof(path), "cfg/cfgogl/%s/mapinfo.txt", profile);
-    bool minimal = StrEqual(profile, "refined");
-    if (minimal) BuildPath(Path_SM, path, sizeof(path), "configs/l4d2lib/mapinfo.txt");
+    if (!FileExists(path)) BuildPath(Path_SM, path, sizeof(path), "configs/l4d2lib/mapinfo.txt");
     KeyValues expected = new KeyValues("MapInfo");
-    bool ok = LibraryExists("l4d2lib") && (minimal || LibraryExists("l4d2_saferoom_detect"))
+    bool ok = LibraryExists("l4d2lib") && LibraryExists("l4d2_saferoom_detect")
         && expected.ImportFromFile(path) && expected.JumpToKey(map) && MatchesMap(expected);
     delete expected;
     PrintToServer("[MapCheck] %s %s %s", ok ? "PASS" : "FAIL", profile, map);

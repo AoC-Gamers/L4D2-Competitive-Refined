@@ -2,6 +2,12 @@
 
 Refined originally imported the 15 plugins from [AoC Override `0c38a0de`](https://github.com/AoC-Gamers/L4D2-Competitive-Rework-Override/tree/0c38a0de748389822988fa20d13ff1f65e3e7fdc) and compatible Spanish updates for Skill Detection. The version table records that import. Some sources now remain only for reference. Each entry below links to the component changelog. The [plugin catalog](plugins.md) lists the installed paths and public headers.
 
+## AoC game modes
+
+Refined now ships [PracticeOgl, ScavOgl, SuperVanilla, Tier1 ZoneMod and WitchParty](../cfg/README.md#competitive-profiles). Remove separate downloads and mode-specific installation hooks when switching to a package that includes these families. Merge any local Match Vote menu separately. For PracticeOgl 1v1, replace `pr1v1` with `practiceogl` in local menus, autoload settings and commands. The profile and its shared files now live together in `cfg/cfgogl/practiceogl/`. Other profile IDs stay the same.
+
+Keep native scoring for these modes, including WitchParty’s Penalty Bonus integration. Use the shared Player Skills and Player Stats loads and remove obsolete Confogl client tracking commands. Install ScavOgl’s resources alongside Refined’s Source Scramble extension.
+
 ## Updating an existing installation
 
 1. Back up the current installation, including local CFGs, `matchmodes.txt`, translations and custom plugins. Stage the [Refined distribution](installation.md) on a development server.
@@ -18,8 +24,9 @@ Refined installs both providers in `plugins/optional/`. Update the paths in both
 | --- | --- | --- |
 | Player Skills | `l4d2_skill_detect`, `l4d2_stats` | `sm_skill_report_enable`, `sm_skill_report_crow`, `sm_skill_report_drawcrow` |
 | Player Skills | `l4d_tank_damage_announce`, `l4d_witch_damage_announce` | `l4d_tankdamage_enabled` |
-| Player Skills | `l4d2_jockey_skeet` | `z_leap_damage_interrupt`, `jockey_skeet_report` |
 | Player Stats | `l4d2_playstats`, `survivor_mvp` | `sm_survivor_mvp_brevity`, `sm_survivor_mvp_brevity_latest`, `sm_stats_autoprint_vs_round` |
+
+Keep [Jockey Skeet](../plugins/l4d2_jockey_skeet/README.md) in the Equilibrium and Acemod RV shared plugin lists. It enforces the original `z_leap_damage_interrupt 215` rule. Set `jockey_skeet_report 0` in both shared settings files so only Player Skills announces the kill. When updating a previous Refined installation, install the optional SMX and merge both CFG changes together.
 
 Update external mode packages together with Refined. Disable separate installers for these two providers. Merge [shared loads and protections](../cfg/README.md#player-skills-and-stats) into preserved CFGs. Keep `1v1_skeetstats` for `!skeets` and `l4d2_tank_announce` for the Tank spawn sound in profiles that use them.
 
@@ -37,7 +44,7 @@ When merging local CFGs, check which plugins the profile actually loads. Remove 
 | `confogl_limit_sniper` | Review the weapon limits plugin and the profile's existing limits. |
 | `confogl_match_allowvoting` | [Match Vote](../plugins/match_vote/README.md) controls `sm_match`, `sm_chmatch` and `sm_rmatch` through `sm_match_vote_enabled` (default `1`). Set it and the minimum player count (`sm_match_player_limit`) in `cfg/sourcemod/match_vote.cfg`. SourceMod runs this file after `server.cfg`. Deadman inherits these settings. |
 | `confogl_match_checkversion` | Remove the line. The current Confogl match module has no version check setting. |
-| `confogl_boss_unprohibit` | [Boss Spawning Fix](../plugins/bossspawningfix/README.md) uses `l4d_obey_boss_spawn_cvars` and `l4d_obey_boss_spawn_except_static`. All 25 profiles already set both to `1`. |
+| `confogl_boss_unprohibit` | [Boss Spawning Fix](../plugins/bossspawningfix/README.md) uses `l4d_obey_boss_spawn_cvars` and `l4d_obey_boss_spawn_except_static`. The 25 SirPlease profiles already set both to `1`. |
 | `confogl_ghost_warp`, `confogl_ghost_warp_reload` | [Infected Warp](../plugins/l4d2_ghost_warp/README.md) uses `l4d2_ghost_warp_flag` and `l4d2_ghost_warp_delay`. Deadman keeps command-only warp (`1`) with a 0.45 second delay. The optional button is secondary attack. Reload has no equivalent. |
 | `hc_bridge_car_damage` | [Hittable Control](../plugins/l4d2_hittable_control/README.md) has no bridge-only setting. Deadman keeps `hc_car_standing_damage 100.0` and inherits the default `hc_gauntlet_finale_multiplier` of `0.25`. Changing either would affect more than bridge cars. |
 | `l4d2_tank_bypass_extra_flow` | [Tank Horde Monitor](../plugins/l4d2_tank_horde_monitor/README.md) still provides this setting. Keep `1500` in ZoneMod, ZoneHunters, their smaller team variants and ZoneRetro. NeoMod omits the plugin and the setting. |
@@ -54,7 +61,7 @@ The bundled Versus profiles use just `optional/l4d2_hybrid_scoremod.smx`. Choose
 
 The two older standalone binaries remain in `optional/` for custom configurations. Never load multiple scoring providers together. The standalone Zone plugin advertises the same library name as Scoremod+ but lacks its snapshot API. SpecHUD needs the unified provider to display the new bonus panel.
 
-For custom profiles, keep the previous numerical values and migrate the following names. Remove `confogl_SM_enable` and other `confogl_SM_*` settings. Confogl 3.0.0 removed its internal scoring module. The 25 competitive profiles already use Scoremod+.
+For custom profiles, keep the previous numerical values and migrate the following names. Remove `confogl_SM_enable` and other `confogl_SM_*` settings. Confogl 3.0.0 removed its internal scoring module. The 25 SirPlease profiles already use Scoremod+.
 
 | Previous name | Current name |
 | --- | --- |

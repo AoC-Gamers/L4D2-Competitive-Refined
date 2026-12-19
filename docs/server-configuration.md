@@ -13,6 +13,8 @@ The repository and ZIP include [optional examples](../templates/cfg/) under `tem
 
 ## Startup
 
+Configure voice chat (`sv_alltalk`, `sv_voiceenable`), logging (`sv_log_onefile`, `sv_logbans`) and lobby access (`sv_allow_lobby_connect_only`) in [autoexec.cfg](../templates/cfg/autoexec.cfg). Use [server.cfg](../templates/cfg/server.cfg) instead for settings you want to reapply on each map. Competitive profiles leave these values unchanged. When upgrading, review local settings before removing the old profile assignments.
+
 Choose the tickrate on the launch command line. The following examples assume `-tickrate 100` and the bundled [Tickrate Enabler](../vsp/tickrate_enabler/README.md). Setting client rates alone cannot change the server tickrate.
 
 The example enables content consistency checks and disables the wait command. Review the optional hosting settings before enabling them.
@@ -76,7 +78,7 @@ The Linux package includes [Query Rate Fix](../metamod/query_rate_fix/README.md)
 
 ## Match-only settings
 
-All 25 menu profiles execute `confogl_personalize.cfg` before [automatic activation](../plugins/confoglcompmod/README.md#server-convars). Remove explicit `confogl_setcvars` commands from local profile CFGs when updating to Confogl 3.0.0. The separate `refined` test profile skips it. For a match-only setting, use `confogl_addcvar <name> <value>` with a ConVar the profile does not already track. Check `confogl_cvarsettings` first. A second registration of the same name is rejected.
+All menu profiles execute `confogl_personalize.cfg` before [automatic activation](../plugins/confoglcompmod/README.md#server-convars). Remove explicit `confogl_setcvars` commands from local profile CFGs when updating to Confogl 3.0.0. For a match-only setting, use `confogl_addcvar <name> <value>` with a ConVar the profile does not already track. Check `confogl_cvarsettings` first. A second registration of the same name is rejected.
 
 [Confogl](../plugins/confoglcompmod/scripting/confoglcompmod/CvarSettings.sp) saves the previous value, applies tracked settings and restores saved values on reset. Direct assignments and `sm_cvar` alone do not register a value for restoration. Keep site-specific choices out of the distributed file and restore local changes after updating.
 

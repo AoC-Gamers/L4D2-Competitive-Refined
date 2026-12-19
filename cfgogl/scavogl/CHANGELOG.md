@@ -1,0 +1,17 @@
+# ScavOgl Rework changelog
+
+## 2.4.2
+
+### Original mode — 2026-12-19
+
+- Import `scavogl`, `scav1v1`, `scav2v2`, `scav3v3` from [Scavogl-Rework at 2fcb94c4](https://github.com/AoC-Gamers/Scavogl-Rework/tree/2fcb94c426295cd7ff2979d46f928efc2f1955e2/cfg/cfgogl). See the [ScavOgl Rework notices](https://github.com/AoC-Gamers/Scavogl-Rework/blob/2fcb94c426295cd7ff2979d46f928efc2f1955e2/NOTICES.md).
+
+### Refined integration — 2026-12-19
+
+- Keep Scavenge scoring, the original gas can rules and the ScavOgl global filters. Use Refined’s Source Scramble extension.
+- Retain native scoring. Confogl 3 activates server settings automatically. Remove `confogl_setcvars` and the disabled settings for `confogl_SM_enable` and `confogl_waterslowdown`.
+- Use Refined’s shared Player Skills and Player Stats plugins. The standalone L4D2 CVar Tracking plugin checks client settings independently of match loading.
+- Let Confogl manage `l4d_ready_enabled 1` and the profile name (`l4d_ready_cfg_name`) during the match. Clear the ReadyUp title after `confogl_resetcvars` for all four team sizes.
+- Use ReadyUp’s configured countdown delay, sound and chuckle settings. Keep the competitive survivor freeze override.
+- Let Coinflip and Teamflip use the server settings for `coinflip_delay` and `teamflip_delay`. Both default to `-1` (no cooldown).
+- Leave voice, logging and lobby access settings to the [server configuration](../../docs/server-configuration.md#startup).

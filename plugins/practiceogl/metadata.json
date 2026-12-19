@@ -1,0 +1,15 @@
+{
+  "name": "Practice Commands",
+  "version": "2",
+  "tags": [
+    "practiceogl"
+  ],
+  "dependencies": [
+    "colors",
+    "left4dhooks"
+  ],
+  "optional_dependencies": [
+    "readyup"
+  ],
+  "install": "optional"
+}

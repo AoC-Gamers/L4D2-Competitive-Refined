@@ -1,0 +1,17 @@
+{
+  "name": "WitchParty Rework",
+  "version": "2.4.1",
+  "tags": [
+    "witchparty"
+  ],
+  "dependencies": [
+    "left4dhooks",
+    "colors"
+  ],
+  "optional_dependencies": [
+    "readyup",
+    "l4d2_penalty_bonus",
+    "l4d2_player_skills"
+  ],
+  "install": "optional"
+}

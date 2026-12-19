@@ -101,7 +101,7 @@ A separate runtime pass checked 6,966 server ConVar entries across 25 competitiv
 
 ## Final unload and hibernation in Confogl 5.4.0
 
-In 5.3.1, releasing `sb_all_bot_game` inside the unload handler let an empty server hibernate before the unload forwards and off CFG. The engine changed `z_jockey_ride_damage` from 2 to 4 and `z_ghost_delay_max` from 24 to 30. The minimal `refined` profile declares no balance rules. The same result occurred when loading it directly or after `zoneretro`. Blocking sleep until after plugin refresh isolated the engine reset. The server retained its Versus values until it slept, including a test with custom values 6 and 31.
+In 5.3.1, releasing `sb_all_bot_game` inside the unload handler let an empty server hibernate before the unload forwards and off CFG. The engine changed `z_jockey_ride_damage` from 2 to 4 and `z_ghost_delay_max` from 24 to 30. The now-retired `refined` test profile declared no balance rules. The same result occurred when loading it directly or after `zoneretro`. Blocking sleep until after plugin refresh isolated the engine reset. The server retained its Versus values until it slept, including a test with custom values 6 and 31.
 
 To check teardown on an empty Versus lab, protect a test listener across refreshes. Record the unload reason and `sb_all_bot_game` in `LGO_OnMatchModeUnloadedEx`. In `L4D2_OnHibernationEnter_Pre` record the match state and the two server values, then return `Plugin_Continue`. Check the following order on `sm_resetmatch`.
 

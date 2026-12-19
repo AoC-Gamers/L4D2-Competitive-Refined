@@ -1,0 +1,17 @@
+{
+  "name": "Scavenge Rounds",
+  "version": "1.0.1",
+  "tags": [
+    "scavogl"
+  ],
+  "dependencies": [
+    "colors",
+    "left4dhooks",
+    "builtinvotes"
+  ],
+  "optional_dependencies": [
+    "confoglcompmod",
+    "readyup"
+  ],
+  "install": "optional"
+}

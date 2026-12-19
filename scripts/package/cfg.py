@@ -10,7 +10,7 @@ PROFILE_CFGS = ("confogl.cfg", "confogl_plugins.cfg", "confogl_off.cfg")
 RETIRED_PROFILE_CVARS = {
     "sm_survivor_mvp_brevity", "sm_survivor_mvp_brevity_latest", "sm_stats_autoprint_vs_round",
     "sm_skill_report_enable", "sm_skill_report_crow", "sm_skill_report_drawcrow",
-    "l4d_tankdamage_enabled", "z_leap_damage_interrupt", "jockey_skeet_report",
+    "l4d_tankdamage_enabled",
     "confogl_match_allowvoting", "confogl_match_checkversion",
     "confogl_password", "confogl_password_reloaded", "confogl_limit_sniper",
     "confogl_remove_parachutist", "confogl_disable_ghost_hurt",
@@ -24,6 +24,8 @@ PROFILE_CVAR_PROVIDERS = {
     "l4d_obey_boss_spawn_except_static": "optional/bossspawningfix.smx",
     "l4d2_ghost_warp_flag": "optional/l4d2_ghost_warp.smx",
     "l4d2_ghost_warp_delay": "optional/l4d2_ghost_warp.smx",
+    "z_leap_damage_interrupt": "optional/l4d2_jockey_skeet.smx",
+    "jockey_skeet_report": "optional/l4d2_jockey_skeet.smx",
     "hc_car_standing_damage": "optional/l4d2_hittable_control.smx",
     "hc_gauntlet_finale_multiplier": "optional/l4d2_hittable_control.smx",
     "l4d2_tank_bypass_extra_flow": "optional/l4d2_tank_horde_monitor.smx",
@@ -34,21 +36,40 @@ SERVER_TEMPLATES = (
 )
 
 
-def inputs(root=Path("cfg")):
-    """Preserve spelling and directory layout even on case-insensitive hosts."""
+def _files(root):
     if root.is_symlink() or not root.is_dir():
         raise ValueError(f"Expected a configuration directory at {root}")
     for path in sorted(root.rglob("*")):
         if path.is_symlink():
             raise ValueError(f"Symlink in CFG tree: {path}")
-        if not path.is_file():
-            continue
-        relative = path.relative_to(root).as_posix()
-        if relative.lower() in ("server.cfg", "autoexec.cfg"):
+        if path.is_file():
+            yield path, path.relative_to(root)
+
+
+def inputs(root=Path(".")):
+    """Map shared settings and family profiles to their paths under the server's cfg/."""
+    for path, relative in _files(root / "cfg"):
+        if relative.parts[0].lower() == "cfgogl":
+            raise ValueError(f"Move profile to cfgogl/<family>/<id>/: {path}")
+        if relative.as_posix().lower() in ("server.cfg", "autoexec.cfg"):
             raise ValueError(f"Keep server-specific settings out of the competitive tree: {path}")
-        parts = relative.split("/")
-        if path.suffix == ".cfg" or (len(parts) == 3 and parts[0] == "cfgogl" and path.name in PROFILE_DATA):
-            yield path, relative
+        if path.suffix == ".cfg":
+            yield path, relative.as_posix()
+
+    # Confogl addresses profiles by ID, even when only shared files live there.
+    owners = {}
+    for path, relative in _files(root / "cfgogl"):
+        if path.suffix != ".cfg" and path.name not in PROFILE_DATA:
+            continue
+        if len(relative.parts) < 3:
+            raise ValueError(f"Expected cfgogl/<family>/<id>/<file>: {path}")
+        family, profile, *files = relative.parts
+        if path.suffix != ".cfg" and len(files) != 1:
+            continue
+        owner = owners.setdefault(profile.casefold(), (family, profile))
+        if owner != (family, profile):
+            raise ValueError(f"Duplicate profile ID: {owner[0]}/{owner[1]} and {family}/{profile}")
+        yield path, "/".join(("cfgogl", profile, *files))
 
 
 def commands(name, data):
@@ -113,15 +134,11 @@ def match_modes(data):
 
 def validate(configs, plugins, filter_paths=(), resources=(), menu=None):
     required = REQUIRED.copy()
-    if "confoglcompmod.smx" in plugins:
-        required.update(f"cfgogl/refined/{name}" for name in PROFILE_CFGS)
     if "match_vote.smx" in plugins and not menu:
         raise ValueError("Missing matchmodes.txt for Match Vote")
     modes = match_modes(menu) if menu else set()
     for mode in modes:
         required.update(f"cfgogl/{mode}/{name}" for name in PROFILE_CFGS)
-        if f"cfgogl/{mode}/mapinfo.txt" not in resources:
-            raise ValueError(f"Missing cfgogl/{mode}/mapinfo.txt")
     missing = required - configs.keys()
     if missing:
         raise ValueError(f"Missing required CFGs: {sorted(missing)}")
@@ -213,6 +230,9 @@ def validate(configs, plugins, filter_paths=(), resources=(), menu=None):
                 raise ValueError(f"{profile}: missing basecommands.smx for sm_cvar in server.cfg")
         if profile.removeprefix("cfgogl/") in modes:
             settings = [words for _, words in expand(f"{profile}/confogl.cfg")]
+            scavenge = any(words[:3] == ["confogl_addcvar", "mp_gamemode", "scavenge"] for words in settings)
+            if not scavenge and f"{profile}/mapinfo.txt" not in resources:
+                raise ValueError(f"Missing {profile}/mapinfo.txt")
             off = [words for _, words in expand(f"{profile}/confogl_off.cfg")]
             check_profile(profile, loads, settings, off)
 
@@ -242,10 +262,9 @@ def check_profile(profile, loads, settings, off):
     for provider in ("optional/l4d2_player_skills.smx", "optional/l4d2_player_stats.smx"):
         if provider not in loads:
             raise ValueError(f"{profile}: missing shared provider {provider}")
-    if profile.endswith("1v1"):
-        for path in ("optional/pause.smx", "optional/autopause.smx"):
-            if path not in loads:
-                raise ValueError(f"{profile}: missing load for {path}")
+    if profile.endswith("1v1") and "optional/autopause.smx" in loads:
+        if "optional/pause.smx" not in loads:
+            raise ValueError(f"{profile}: missing load for optional/pause.smx")
         if loads.index("optional/pause.smx") > loads.index("optional/autopause.smx"):
             raise ValueError(f"{profile}: load Pause before AutoPause")
     if loads.index("confoglcompmod.smx") > loads.index("match_vote.smx"):
@@ -260,12 +279,15 @@ def check_profile(profile, loads, settings, off):
     scoring = {"optional/l4d2_scoremod.smx", "optional/l4d2_hybrid_scoremod.smx",
                "optional/l4d2_hybrid_scoremod_zone.smx"}
     selected = scoring.intersection(loads)
-    if len(selected) != 1:
-        raise ValueError(f"{profile}: expected one scoring plugin")
+    # Modes using the game's scoring need no Scoremod provider.
+    if len(selected) > 1:
+        raise ValueError(f"{profile}: multiple scoring plugins")
     for words in settings:
         name = words[0].lower()
         if name in ("confogl_addcvar", "sm_cvar") and len(words) > 1:
             name = words[1].lower()
+        if name.startswith("smplus_") and not selected:
+            raise ValueError(f"{profile}: {name} requires a scoring plugin")
         if name in RETIRED_PROFILE_CVARS:
             raise ValueError(f"{profile}: obsolete profile ConVar {name}")
         provider = PROFILE_CVAR_PROVIDERS.get(name)

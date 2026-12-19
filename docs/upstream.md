@@ -21,7 +21,7 @@ The [script](../scripts/ci/upstream.py) uses GitHub's API and the workflow token
 
 1. Open the comparison in the issue. The report shows up to ten files per category. GitHub may return only the first 300 files. If the report warns about truncation or divergent history, inspect the complete range in a separate Rework checkout before changing the baseline.
 2. Check local changes, dependencies and both operating systems. For an updated SMX, DLL or SO, identify its matching source. Check shared APIs and gamedata against their consumers. Review unclassified files manually.
-3. Apply selected changes on `develop` following the [component version and changelog rules](rules.md#plugin-and-extension-versions). Record decisions about skipped changes in the issue. Follow the [build and verification steps](development.md#verification).
+3. For competitive profiles, follow the [game mode fidelity rules](rules.md#game-mode-fidelity) and distinguish original mode updates from Refined integration work in the [family changelog](metadata.md#recording-updates). Apply selected changes on `develop` following the [component version and changelog rules](rules.md#plugin-and-extension-versions). Record decisions about skipped changes in the issue. Follow the [build and verification steps](development.md#verification).
 4. Set `reviewed_commit` to the full upstream SHA through which all changes have been reviewed. Use the exact commit in the comparison, even if newer commits have since arrived. Promote the change to `main` to update or close the issue.
 
 ## Preview and tests

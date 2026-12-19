@@ -7,6 +7,7 @@ Use a disposable local Versus server with the packaged `base/` and `competitive/
 1. Start on `c1m1_hotel`. Run `sm_forcematch zm1v1`, wait for the automatic restart and run `mapinfo_check` in the server console.
 2. Expect `[MapCheck] PASS zm1v1 c1m1_hotel`. The probe compares the live provider with a separate read of the selected file, including origins, radii, Tank overrides, item limits, missing-key defaults and score distance.
 3. Run `sm_forcechangematch <profile>` for each remaining entry in [the voting menu](../../plugins/match_vote/configs/matchmodes.txt). Require a PASS for the requested profile and map after each transition. Inspect SourceMod logs for errors.
-4. Change to `refined` and check the default file. Run `sm_resetmatch` and confirm `confogl_customcfg` is empty. Discard the instance.
+   For profiles without a local `mapinfo.txt`, such as ScavOgl, the probe checks the default file in `configs/l4d2lib/`.
+4. Run `sm_resetmatch` and confirm `confogl_customcfg` is empty. Discard the instance.
 
 The test covers server-side data and lifecycle. It does not exercise player interactions.

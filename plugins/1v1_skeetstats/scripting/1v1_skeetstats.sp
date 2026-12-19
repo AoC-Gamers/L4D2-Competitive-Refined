@@ -7,6 +7,10 @@
 #include <sdktools>
 #include <sourcemod>
 
+#undef REQUIRE_PLUGIN
+#include <readyup>
+#define REQUIRE_PLUGIN
+
 #define STR_MAX_WEAPON_LEN 32
 
 #define SHOTGUN_TIME 0.25
@@ -96,7 +100,7 @@ public Plugin myinfo =
 	name        = "1v1 SkeetStats",
 	author      = "Tabun",
 	description = "Shows 1v1-relevant info at end of round.",
-	version     = "0.1g",
+	version     = "0.1h",
 	url         = "nope"
 };
 
@@ -105,7 +109,6 @@ public Plugin myinfo =
 
 Handle
 	hPounceDmgInt     = INVALID_HANDLE,    // skeet-damage per pounce
-	hRUPActive        = INVALID_HANDLE,    // whether the ready up mod is active
 	hCountTankDamage  = INVALID_HANDLE,    // whether we're tracking tank damage
 	hCountWitchDamage = INVALID_HANDLE,    // whether we're tracking witch damage
 	hBrevityFlags     = INVALID_HANDLE;    // how verbose/brief the output should be:
@@ -119,8 +122,7 @@ Handle
 */
 bool
 	bCountTankDamage,
-	bCountWitchDamage,
-	bRUPActive;
+	bCountWitchDamage;
 int
 	iBrevityFlags,
 	iPounceDmgInt;
@@ -158,8 +160,15 @@ int
 	iClientPlaying,                      // which clientId is the survivor this round?
 	iRoundNumber;
 
+enum struct PluginRuntimeState
+{
+	bool lateLoad;
+	bool hasReadyUp;
+}
+
+PluginRuntimeState g_Runtime;
+
 bool
-	bLateLoad,
 	bInRound,
 	bPlayerLeftStartArea;    // used for tracking FF when RUP enabled
 
@@ -179,7 +188,7 @@ int bCurrentShotSkeetInj[MAXPLAYERS + 1];       // whether we got an injured ske
  */
 public APLRes AskPluginLoad2(Handle plugin, bool late, char[] error, int errMax)
 {
-	bLateLoad = late;
+	g_Runtime.lateLoad = late;
 	return APLRes_Success;
 }
 
@@ -223,18 +232,6 @@ public void OnPluginStart()
 	iPounceDmgInt = GetConVarInt(hPounceDmgInt);
 	HookConVarChange(hPounceDmgInt, ConVarChange_PounceDmgInt);
 
-	// RUP?
-	hRUPActive = FindConVar("l4d_ready_enabled");
-	if (hRUPActive != INVALID_HANDLE)
-	{
-		// hook changes for this, and set state appropriately
-		bRUPActive = GetConVarBool(hRUPActive);
-		HookConVarChange(hRUPActive, ConVarChange_RUPActive);
-	}
-	else {
-		// not loaded
-		bRUPActive = false;
-	}
 	bPlayerLeftStartArea = false;
 
 	// Commands
@@ -244,11 +241,28 @@ public void OnPluginStart()
 	RegConsoleCmd("say_team", Say_Cmd);
 
 	// late loading
-	if (bLateLoad)
+	if (g_Runtime.lateLoad)
 	{
 		bPlayerLeftStartArea = true;                    // assume they left it
 		iClientPlaying       = GetCurrentSurvivor();    // find survivor again
 	}
+}
+
+public void OnAllPluginsLoaded()
+{
+	g_Runtime.hasReadyUp = LibraryExists("readyup");
+}
+
+public void OnLibraryAdded(const char[] name)
+{
+	if (StrEqual(name, "readyup"))
+		g_Runtime.hasReadyUp = true;
+}
+
+public void OnLibraryRemoved(const char[] name)
+{
+	if (StrEqual(name, "readyup"))
+		g_Runtime.hasReadyUp = false;
 }
 
 public void OnClientPutInServer(int client)
@@ -299,18 +313,6 @@ void ConVarChange_CountWitchDamage(Handle cvar, const char[] oldValue, const cha
 	iBrevityFlags = StringToInt(newValue);
 }
 
-void ConVarChange_RUPActive(Handle cvar, const char[] oldValue, const char[] newValue)
-{
-	if (StringToInt(newValue) == 0)
-	{
-		bRUPActive = false;
-	}
-	else
-	{
-		bRUPActive = true;
-	}
-}
-
 void ConVarChange_PounceDmgInt(Handle cvar, const char[] oldValue, const char[] newValue)
 {
 	iPounceDmgInt = StringToInt(newValue);
@@ -329,11 +331,11 @@ Action PlayerLeftStartArea(Handle event, const char[] name, bool dontBroadcast)
 
 public void OnMapStart()
 {
-	if (!bLateLoad)    // apparently mapstart gets called even after.. it has already started
+	if (!g_Runtime.lateLoad)    // apparently mapstart gets called even after.. it has already started
 	{
 		bPlayerLeftStartArea = false;
 	}
-	bLateLoad = false;    // make sure leftstartarea gets reset after a lateload
+	g_Runtime.lateLoad = false;    // make sure leftstartarea gets reset after a lateload
 }
 
 public void OnMapEnd()
@@ -503,6 +505,11 @@ void PlayerHurt_Event(Handle event, const char[] name, bool dontBroadcast)
 	}
 }
 
+static bool IsFrozenDuringReadyUp(int client)
+{
+	return g_Runtime.hasReadyUp && GetEntityMoveType(client) == MOVETYPE_NONE && IsInReady();
+}
+
 void InfectedHurt_Event(Handle event, const char[] name, bool dontBroadcast)
 {
 	// check user
@@ -519,7 +526,7 @@ void InfectedHurt_Event(Handle event, const char[] name, bool dontBroadcast)
 	{
 		return;
 	}
-	if (bRUPActive && GetEntityMoveType(user) == MOVETYPE_NONE)    // ignore any shots by RUP-frozen player
+	if (IsFrozenDuringReadyUp(user))
 	{
 		return;
 	}
@@ -799,7 +806,7 @@ void WeaponFire_Event(Handle event, const char[] name, bool dontBroadcast)
 	{
 		return;
 	}
-	if (bRUPActive && GetEntityMoveType(user) == MOVETYPE_NONE)    // ignore any shots by RUP-frozen player
+	if (IsFrozenDuringReadyUp(user))
 	{
 		return;
 	}

@@ -1,0 +1,19 @@
+# ZoneMod changelog
+
+## 2.9.2b
+
+### Original mode — 2026-12-19
+
+- Use ZoneMod, ZoneMod Retro and the 1v1, 2v2 and 3v3 variants from [Competitive Rework at 85139a24](https://github.com/SirPlease/L4D2-Competitive-Rework/tree/85139a242fafc913add3862c7066880b0ed9b991/cfg/cfgogl).
+
+### Refined integration — 2026-12-19
+
+- Replace `l4d2_hybrid_scoremod_zone.smx` with Scoremod+ (`l4d2_hybrid_scoremod.smx`) in Zone mode (`smplus_mode 2`) for bonus calculation.
+- Use Player Skills (`l4d2_player_skills.smx`) for skill detection and damage reports in place of `l4d2_skill_detect.smx`, `l4d2_stats.smx` and `l4d_tank_damage_announce.smx`.
+- Replace `l4d2_playstats.smx` and `survivor_mvp.smx` with Player Stats (`l4d2_player_stats.smx`) for round statistics and MVP rankings.
+- Load AutoPause after Pause in `zm1v1`.
+- Move client ConVar checks from Confogl to the standalone [L4D2 CVar Tracking](../../cfg/README.md#client-convar-tracking) plugin (`anticheat/l4d2_cvar_tracking.smx`). Remove `exec cvar_tracking.cfg` and `confogl_resetclientcvars` from the profile CFGs.
+- Let Confogl manage `l4d_ready_enabled 1` and the profile name (`l4d_ready_cfg_name`) during the match and restore both previous values on exit.
+- Use ReadyUp’s configured countdown delay, sound and chuckle settings. Keep the competitive survivor freeze override.
+- Let Coinflip and Teamflip use the server settings for `coinflip_delay` and `teamflip_delay`. Both default to `-1` (no cooldown).
+- Leave voice, logging and lobby access settings to the [server configuration](../../docs/server-configuration.md#startup).

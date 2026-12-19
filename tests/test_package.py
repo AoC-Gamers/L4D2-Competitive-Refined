@@ -128,7 +128,8 @@ class PublicationTests(unittest.TestCase):
         self.assertTrue(sets.issubset(p.name for p in filters.iterdir()))
         for folder in filters.iterdir():
             self.assertTrue((folder / "global_filters.cfg").is_file())
-            self.assertTrue(any((folder / "maps").glob("*.cfg")))
+            if (folder / "maps").exists():
+                self.assertTrue(any((folder / "maps").glob("*.cfg")))
         self.assertTrue((filters / "eq/maps/c7m3_port.cfg").is_file())
         for path in filters.rglob("*.cfg"):
             for ref in re.findall(rb"nav_fixes/[a-zA-Z0-9_-]+", path.read_bytes()):
@@ -191,7 +192,7 @@ class PublicationTests(unittest.TestCase):
     def test_plugin_catalog_and_resources(self):
         plugins = {item.root for item in components().values() if item.kind == "plugins"}
         archived = {Path("plugins") / name for name in (
-            "l4d2_skill_detect", "l4d2_stats", "l4d2_jockey_skeet", "l4d_tank_damage_announce",
+            "l4d2_skill_detect", "l4d2_stats", "l4d_tank_damage_announce",
             "l4d_witch_damage_announce", "l4d2_playstats", "survivor_mvp",
         )}
         self.assertTrue(plugins.isdisjoint(archived))

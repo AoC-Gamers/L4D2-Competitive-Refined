@@ -20,7 +20,7 @@ Use English for project documentation, new file and directory names, metadata, t
 - Check edited links and JSON files.
 - Use the [root Makefile](Makefile) and the [development guide](docs/development.md) for applicable builds. Run `make deps` followed by `make build`. Both detect the host automatically. For a single component type, pair its setup and build targets, such as `make deps-vsp` followed by `make build-vsp`. Test affected consumers after changing a shared API.
 - For [CI changes](docs/ci.md), run `actionlint .github/workflows/*.yml` and verify the Make commands in a clean checkout without a local `.env`.
-- For [manual configurations](cfg/README.md), edit the CFG files directly and run `make validate-cfg`.
+- For [manual configurations](cfg/README.md), follow the [game mode fidelity rules](docs/rules.md#game-mode-fidelity). Preserve upstream gameplay, structure and effective settings. Separate upstream changes from Refined maintenance in the [family changelog](docs/metadata.md#recording-updates). Edit the CFG files directly and run `make validate-cfg`.
 - For [packaging changes](docs/packaging.md), check the package map and run `make package` followed by `make validate-artifact`.
 - Review new and changed files. Keep local `.env` settings private. Update `.env.example` for deliberate changes to shared defaults. Keep generated binaries, `.build/` and `dist/` out of commits.
 - Report what you verified and what remains untested. Distinguish compilation, server loading and gameplay checks.
