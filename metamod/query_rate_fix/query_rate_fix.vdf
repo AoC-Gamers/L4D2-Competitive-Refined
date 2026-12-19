@@ -1,5 +1,5 @@
 "Metamod Plugin"
 {
     "alias" "query_rate_fix"
-    "file" "addons/query_rate_fix/query_rate_fix_mm"
+    "file" "addons/query_rate_fix/bin/query_rate_fix_mm"
 }

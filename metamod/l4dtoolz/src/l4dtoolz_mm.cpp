@@ -242,7 +242,7 @@ const char *l4dtoolz::GetLicense()
 
 const char *l4dtoolz::GetVersion()
 {
-	return "2.1.0";
+	return "2.1.1";
 }
 
 const char *l4dtoolz::GetDate()

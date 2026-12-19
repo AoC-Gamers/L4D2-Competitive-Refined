@@ -12,6 +12,8 @@ The [archived engine source](https://github.com/3kh0/left-4-dead-2/blob/main/eng
 
 Build on Linux with `make deps-metamod && make build-metamod`. Test installation and query rejection only in an empty development server. Loading the plugin without a reproducer does not prove the corruption is fixed.
 
+The packaged [descriptor](query_rate_fix.vdf) loads `addons/query_rate_fix/bin/query_rate_fix_mm` with the platform suffix. See the [changelog](CHANGELOG.md) for the previous path.
+
 ## Credits and source code
 
 - **Authors:** AoC-Gamers.

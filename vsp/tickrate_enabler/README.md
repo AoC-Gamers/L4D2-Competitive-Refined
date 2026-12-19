@@ -4,6 +4,8 @@ A Valve Server Plugin for setting the server tick rate. [SirPlease pull request 
 
 From the repository root run `make deps-vsp` followed by `make build-vsp`. See the [native build requirements](../../docs/development.md). Linux compilation has been checked. Runtime equivalence with Sir’s binaries remains unverified.
 
+The packaged [descriptor](tickrate_enabler.vdf) loads `addons/tickrate_enabler/bin/tickrate_enabler` with the platform suffix. See the [changelog](CHANGELOG.md) for the previous path.
+
 ## Credits and source code
 
 - **Original author** · Michael “ProdigySim” Busby.

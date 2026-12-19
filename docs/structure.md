@@ -38,7 +38,7 @@ The compiler reads the extension’s include file to check the interface. At run
 
 - **Plugins** use `plugins/<id>/scripting/<id>.sp` as their entry point. Put private modules in `scripting/<id>/` and public APIs in `scripting/include/`.
 - **Extensions and libraries** expose public files in `include/`. A library such as [Colors](../libraries/colors/README.md) becomes part of its consumer at compile time. Native libraries such as [CDetour](../libraries/sm_detours/README.md) keep their shared implementation and headers in `src/`.
-- **Native components** keep the original source tree and build files under `src/`. For Metamod plugins and VSPs, the VDF at the component root comes from SirPlease and specifies the binary path for installation. VDFs inside `src/` belong to the upstream build.
+- **Native components** keep the original source tree and build files under `src/`. For Metamod plugins and VSPs, install the binary under `addons/<component>/bin/`. The VDF at the component root points to that path without the platform suffix. VSP descriptors install in `addons/` and Metamod descriptors in `addons/metamod/`. VDFs inside `src/` belong to the upstream build.
 - **Component scripts** live under `<type>/<id>/scripts/`. Only [explicit overrides](overrides.md) run. Keep upstream build files in the source tree.
 - **SourceMod resources** retain their relative paths under `configs/`, `gamedata/`, `translations/` or `data/`. For example, keep Spanish translations under `translations/es/`. Store server CFG files intended for `cfg/sourcemod/` separately in `cfg/`.
 

@@ -122,7 +122,7 @@ public:
     const char *GetDescription() override { return "Guards the L4D2 global query-limit rejection path"; }
     const char *GetURL() override { return "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"; }
     const char *GetLicense() override { return "GPLv3"; }
-    const char *GetVersion() override { return "0.1.1"; }
+    const char *GetVersion() override { return "0.1.2"; }
     const char *GetDate() override { return "2026-12-17"; }
     const char *GetLogTag() override { return "QueryRateFix"; }
 };

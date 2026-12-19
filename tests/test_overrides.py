@@ -173,13 +173,13 @@ assert Path(ctx["includes"][1]) == Path.cwd().parents[1] / "libraries/api/includ
         self.meta["overrides"] = ["package"]
         self.item.root = Path("metamod/demo")
         self.item.script("package").parent.mkdir(parents=True)
-        self.spec["binary"] = "addons/demo/demo_mm"
+        self.spec["binary"] = "addons/demo/bin/demo_mm"
         self.standard_binary()
         with patch("scripts.package.runtime.verify"):
             self.item.script("package").write_text(PACKAGE)
             with self.assertRaisesRegex(ValueError, "missing VDF"):
                 self.collect()
-            for value in ("addons/other", "addons/demo/demo_mm"):
+            for value in ("addons/other", "addons/demo/bin/demo_mm"):
                 descriptor = f'"Metamod Plugin" {{ "file" "{value}" }}'
                 self.item.script("package").write_text(PACKAGE +
                     '(stage / "addons/metamod").mkdir()\n' +

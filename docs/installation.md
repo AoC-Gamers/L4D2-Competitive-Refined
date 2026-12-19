@@ -8,6 +8,10 @@ Use the ZIP for your server OS and an existing x86 Left 4 Dead 2 dedicated serve
 
 Ubuntu 22.04 LTS is unsupported. Its default glibc 2.35 lacks the `GLIBC_2.38` symbols required by several native components in the Linux build.
 
+## Native plugin paths
+
+Install the VDF and binary from the same ZIP together. Tickrate Enabler, L4DToolZ and Query Rate Fix now ship under `addons/<component>/bin/`. Keep the VSP descriptor in `addons/` and Metamod descriptors in `addons/metamod/`. Disable any installer steps that move these binaries or rewrite their descriptors. After an upgrade, check `plugin_print` and `meta list` before retiring old copies outside `bin/`.
+
 ## Install or update
 
 Extract the ZIP to a temporary folder first. Stop the server and back up its configuration before applying changes.
