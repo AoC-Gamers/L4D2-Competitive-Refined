@@ -194,6 +194,7 @@ class PublicationTests(unittest.TestCase):
         archived = {Path("plugins") / name for name in (
             "l4d2_skill_detect", "l4d2_stats", "l4d_tank_damage_announce",
             "l4d_witch_damage_announce", "l4d2_playstats", "survivor_mvp",
+            "1v1_skeetstats", "l4d2_nosey_parker",
         )}
         self.assertTrue(plugins.isdisjoint(archived))
         self.assertEqual(plugins | archived, {p.parent for p in Path("plugins").glob("*/metadata.json")})
