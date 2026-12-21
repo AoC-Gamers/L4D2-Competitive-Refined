@@ -4,7 +4,7 @@
 
 Edit the UTF-8 configuration files directly. Keep shared settings in `cfg/` and group profiles under [`cfgogl/<family>/<id>/`](../cfgogl/). Packaging installs shared settings in `competitive/cfg/` and each profile in `competitive/cfg/cfgogl/<id>/`. Use the installed paths in `exec` commands. Keep credentials, `server.cfg` and `autoexec.cfg` on the server. See the [optional server templates](../templates/cfg/) for a starting point. Back up local edits before merging an update.
 
-SourceMod loads Call Vote Core and Manager from `fixes/` at startup. [General fixes](generalfixes.cfg) loads Core before Manager when a profile rebuilds the plugin list. Review [Manager defaults](../plugins/callvote_manager/README.md) when upgrading.
+SourceMod loads Call Vote Core and Manager from `fixes/` at startup. [The protected list](protectedplugins.cfg) keeps both loaded across profile changes and resets. [General fixes](generalfixes.cfg) retains the Core and Manager loads in dependency order for recovery. Review [Manager defaults](../plugins/callvote_manager/README.md) when upgrading.
 
 ## Competitive profiles
 

@@ -59,8 +59,11 @@ class ManualConfigTests(unittest.TestCase):
                          if words[:3] == ["sm", "plugins", "load"]]
                 self.assertEqual([name for name in loads if name.startswith("fixes/callvote_")], pair)
                 self.assertLess(loads.index("left4dhooks.smx"), loads.index(pair[0]))
-                for name in ("sharedplugins.cfg", "protectedplugins.cfg"):
-                    self.assertNotIn(b"callvote_", files["competitive/cfg/" + name])
+                self.assertNotIn(b"callvote_", files["competitive/cfg/sharedplugins.cfg"])
+                protected = files["competitive/cfg/protectedplugins.cfg"]
+                protections = [words for _, words in cfg.commands("protectedplugins.cfg", protected)]
+                for plugin in pair:
+                    self.assertEqual(protections.count(["pm_protect", plugin]), 1)
 
     def test_repository(self):
         files = self.repository_files()
