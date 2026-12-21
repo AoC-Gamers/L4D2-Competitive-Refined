@@ -4,7 +4,7 @@
 
 Edit the UTF-8 configuration files directly. Keep shared settings in `cfg/` and group profiles under [`cfgogl/<family>/<id>/`](../cfgogl/). Packaging installs shared settings in `competitive/cfg/` and each profile in `competitive/cfg/cfgogl/<id>/`. Use the installed paths in `exec` commands. Keep credentials, `server.cfg` and `autoexec.cfg` on the server. See the [optional server templates](../templates/cfg/) for a starting point. Back up local edits before merging an update.
 
-SourceMod loads Call Vote Core and Manager from `fixes/` at startup. [The protected list](protectedplugins.cfg) keeps both loaded across profile changes and resets. [General fixes](generalfixes.cfg) retains the Core and Manager loads in dependency order for recovery. Review [Manager defaults](../plugins/callvote_manager/README.md) when upgrading.
+SourceMod loads plugins from `fixes/` at startup. [Plugin Manager](protectedplugins.cfg) keeps the protected fixes, including Call Vote Core and Manager, active across profile changes and resets. Leave these plugins out of [generalfixes.cfg](generalfixes.cfg). Review [Manager defaults](../plugins/callvote_manager/README.md) when upgrading.
 
 ## Competitive profiles
 
@@ -68,7 +68,7 @@ See the [migration table](../docs/aoc-migration.md#player-skills-and-stats) befo
 
 1. [Plugin Manager](../plugins/plugin_manager/README.md) protects itself, explicit entries in [protectedplugins.cfg](protectedplugins.cfg) and direct loads in the global [sharedplugins.cfg](sharedplugins.cfg) when `pm_protect_shared 1` is set. Keep mode-specific plugins in their profile lists. [Confogl](../plugins/confoglcompmod/README.md) unloads unprotected plugins during transitions.
    The default list keeps `basecommands.smx` available for `sm_cvar` without refreshing the map list during each plugin replacement. It also keeps `fixes/l4d_console_spam.smx` resident because its patches last for the entire engine process. When maintaining a custom protected list, merge both entries. Keep the explicit profile loads to recover a missing or failed plugin.
-2. Confogl runs [generalfixes.cfg](generalfixes.cfg), `confogl_plugins.cfg` and [sharedplugins.cfg](sharedplugins.cfg) in order. Each file resolves inside the profile first, then under `cfg/`. Literal `exec` paths start at `cfg/`. The global fixes list loads 79 plugins. Reserve the global `sharedplugins.cfg` for server-wide additions.
+2. Confogl runs [generalfixes.cfg](generalfixes.cfg), `confogl_plugins.cfg` and [sharedplugins.cfg](sharedplugins.cfg) in order. Each file resolves inside the profile first, then under `cfg/`. Literal `exec` paths start at `cfg/`. Reserve the global `sharedplugins.cfg` for server-wide additions.
 3. The profile's `confogl.cfg` applies its settings on each map. The [Left 4 DHooks CFG](../plugins/left4dhooks/cfg/left4dhooks.cfg) disables client addons.
 4. Use `!chmatch` to vote for a change, `!rmatch` to vote for a reset or `sm_resetmatch` at the console. Keep `confogl_resetcvars` before `pm_unload_plugins refresh` in `confogl_off.cfg`. [Confogl](../plugins/confoglcompmod/README.md#changing-profiles) switches directly to the destination plugin set and restores only the settings the next profile drops. Final unloads use the refresh to restore the idle plugins.
 

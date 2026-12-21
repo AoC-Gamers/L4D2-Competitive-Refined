@@ -12,7 +12,7 @@ The change ships as `fixes/TickrateFixes.smx` version `1.4.2`. The [upstream plu
 
 1. Install the updated plugin and restart the server during maintenance. Check the plugin version with `sm plugins info` and the plugin number shown by `sm plugins list`.
 2. Query `sv_gravity` in the server console after the first map loads. Expect `800` with stock settings, or the value chosen in your local configuration.
-3. Check it again after loading a match, changing maps and resetting the match. [General fixes](../cfg/generalfixes.cfg#L9) loads Tickrate Fixes during competitive setup. The value should survive a plugin reload.
+3. Check it again after loading a match, changing maps and resetting the match. [Plugin Manager](../cfg/protectedplugins.cfg) keeps Tickrate Fixes loaded across profile changes.
 4. If the value changes unexpectedly, inspect the active server CFG, launch options, Confogl settings and other plugins. Keep an intentional custom value in the configuration that owns it. None of the four [rate presets](../templates/cfg/server_rate/) writes this ConVar.
 
 ## Where 750 came from

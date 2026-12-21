@@ -54,11 +54,6 @@ class ManualConfigTests(unittest.TestCase):
                 names = {Path(x).name for x in pair}
                 installed = [k[len(prefix):] for k in files if k.startswith(prefix) and Path(k).name in names]
                 self.assertEqual(sorted(installed), pair)
-                general = files["competitive/cfg/generalfixes.cfg"]
-                loads = [words[3] for _, words in cfg.commands("generalfixes.cfg", general)
-                         if words[:3] == ["sm", "plugins", "load"]]
-                self.assertEqual([name for name in loads if name.startswith("fixes/callvote_")], pair)
-                self.assertLess(loads.index("left4dhooks.smx"), loads.index(pair[0]))
                 self.assertNotIn(b"callvote_", files["competitive/cfg/sharedplugins.cfg"])
                 protected = files["competitive/cfg/protectedplugins.cfg"]
                 protections = [words for _, words in cfg.commands("protectedplugins.cfg", protected)]
@@ -284,6 +279,13 @@ class ManualConfigTests(unittest.TestCase):
         for name in ("basecommands.smx", "fixes/l4d_console_spam.smx", "left4dhooks.smx",
                      "fixes/command_buffer.smx", "anticheat/l4d2_cvar_tracking.smx"):
             self.assertEqual(commands.count(["pm_protect", name]), 1)
+
+        protected = {words[1].removesuffix(".smx") for words in commands
+                     if words[0] == "pm_protect" and words[1].startswith("fixes/")}
+        general = Path("cfg/generalfixes.cfg")
+        loads = {words[3].removesuffix(".smx") for _, words in cfg.commands(general.name, general.read_bytes())
+                 if words[:3] == ["sm", "plugins", "load"]}
+        self.assertEqual(protected & loads, set())
 
     def setUp(self):
         self.plugins = {"fixes/example.smx"}

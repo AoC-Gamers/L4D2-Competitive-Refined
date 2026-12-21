@@ -54,7 +54,7 @@ Keep `cfg/confogl_rates.cfg` in place for compatibility. Restore local match-onl
 
 ## Plugin loading
 
-Install `callvote_core.smx` and `callvote_manager.smx` in `plugins/fixes/`. Remove previous copies in `plugins/optional/` and `plugins/callvote/` before starting the server. SourceMod loads both automatically. If you maintain a custom `protectedplugins.cfg`, include `pm_protect fixes/callvote_core.smx` and `pm_protect fixes/callvote_manager.smx` to keep both loaded across match changes. Keep the existing loads in `generalfixes.cfg` for recovery. Leave both out of `sharedplugins.cfg`.
+Install `callvote_core.smx` and `callvote_manager.smx` in `plugins/fixes/`. Remove previous copies in `plugins/optional/` and `plugins/callvote/` before starting the server. SourceMod loads both automatically. If you maintain a custom `protectedplugins.cfg`, include `pm_protect fixes/callvote_core.smx` and `pm_protect fixes/callvote_manager.smx` to keep both loaded across match changes. Leave both out of `generalfixes.cfg` and `sharedplugins.cfg`. If either plugin fails at startup, fix the error and load Core before Manager.
 
 Manager does not create a CFG. To keep custom settings, move `callvote_manager.cfg` from the `callvote/` subfolder to `cfg/sourcemod/` before startup. If the destination already exists, merge your overrides.
 
