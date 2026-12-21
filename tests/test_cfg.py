@@ -45,7 +45,7 @@ class ManualConfigTests(unittest.TestCase):
         return files
 
     def test_callvote_platforms(self):
-        pair = ["optional/callvote_core.smx", "optional/callvote_manager.smx"]
+        pair = ["fixes/callvote_core.smx", "fixes/callvote_manager.smx"]
         for host in ("linux", "win"):
             with self.subTest(host=host), patch("scripts.components.PLATFORM", host):
                 files = self.repository_files()
@@ -57,7 +57,7 @@ class ManualConfigTests(unittest.TestCase):
                 general = files["competitive/cfg/generalfixes.cfg"]
                 loads = [words[3] for _, words in cfg.commands("generalfixes.cfg", general)
                          if words[:3] == ["sm", "plugins", "load"]]
-                self.assertEqual([name for name in loads if name.startswith("optional/callvote_")], pair)
+                self.assertEqual([name for name in loads if name.startswith("fixes/callvote_")], pair)
                 self.assertLess(loads.index("left4dhooks.smx"), loads.index(pair[0]))
                 for name in ("sharedplugins.cfg", "protectedplugins.cfg"):
                     self.assertNotIn(b"callvote_", files["competitive/cfg/" + name])

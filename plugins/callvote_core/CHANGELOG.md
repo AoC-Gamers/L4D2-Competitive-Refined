@@ -1,5 +1,9 @@
 # Call Vote Core changelog
 
+## 2.0.7 — 2026-12-21
+
+- Install `callvote_core.smx` in `plugins/fixes/` for automatic startup. Remove the previous copy in `plugins/optional/` before restarting.
+
 ## 2.0.6 — 2026-12-21
 
 - Use the bare filename `callvote_core.smx` in the shared plugin declaration. Refined still installs the binary under `optional/`.

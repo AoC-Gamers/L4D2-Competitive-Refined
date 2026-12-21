@@ -54,7 +54,9 @@ Keep `cfg/confogl_rates.cfg` in place for compatibility. Restore local match-onl
 
 ## Plugin loading
 
-Remove old copies of `callvote_core.smx` and `callvote_manager.smx` outside `plugins/optional/` when upgrading. Remove their entries from shared and protected lists. Manager does not create a CFG. To keep custom settings, move `callvote_manager.cfg` from the `callvote/` subfolder to `cfg/sourcemod/` before loading the profile. If the destination already exists, merge your overrides. The match loads both through `generalfixes.cfg` and releases them at unload. Vote state and Manager cooldown do not persist across profiles.
+Install `callvote_core.smx` and `callvote_manager.smx` in `plugins/fixes/`. Remove previous copies in `plugins/optional/` and `plugins/callvote/` before starting the server. SourceMod loads both automatically. Keep them out of the shared and protected lists. When Plugin Manager unloads unprotected plugins, `generalfixes.cfg` restores Core before Manager for the match.
+
+Manager does not create a CFG. To keep custom settings, move `callvote_manager.cfg` from the `callvote/` subfolder to `cfg/sourcemod/` before startup. If the destination already exists, merge your overrides.
 
 SourceMod scans the plugin root, `fixes/` and `anticheat/` on startup. It skips `optional/`. Leave plugins in their original directories. Loading every SMX together can register conflicting natives, particularly the two hybrid scoring variants. The minimal match profile reloads only a small subset after Plugin Manager unloads unprotected plugins.
 

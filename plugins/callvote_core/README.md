@@ -1,6 +1,6 @@
 # Call Vote Core
 
-Dedicated L4D2 servers on Linux and Windows x86 require DHooks and the six engine signatures in [callvote_core.games.txt](gamedata/callvote_core.games.txt). Install the gamedata and `optional/callvote_core.smx` together. Remove any older `l4d2_votes.smx` provider before loading the plugin. Keep `sm_callvote_core_enable 1` for competitive play. Disabling it bypasses all Core request policies, including the match-specific checks.
+Dedicated L4D2 servers on Linux and Windows x86 require DHooks and the six engine signatures in [callvote_core.games.txt](gamedata/callvote_core.games.txt). Install the gamedata and `fixes/callvote_core.smx` together. Remove any older `l4d2_votes.smx` provider before loading the plugin. Keep `sm_callvote_core_enable 1` for competitive play. Disabling it bypasses all Core request policies, including the match-specific checks.
 
 The [callvote_core API](scripting/include/callvote_core.inc) separates requests from confirmed votes. Read request data during the callback. Core caches callbacks in plugin order, skips paused consumers and stops on the first veto or callback error. A listener count change, plugin unload or Core pause invalidates the list. The controller can also start a vote without a request. ReadyUp and Pause continue reading the live controller through BuiltinVotes for panel visibility.
 

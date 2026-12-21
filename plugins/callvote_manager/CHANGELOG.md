@@ -1,5 +1,9 @@
 # Call Vote Manager changelog
 
+## 2.2.22 — 2026-12-21
+
+- Install `callvote_manager.smx` in `plugins/fixes/` for automatic startup. Remove the previous copy in `plugins/optional/` before restarting.
+
 ## 2.2.21 — 2026-12-21
 
 - Release Localizer resources on match unload without removing an inactive ConVar hook.

@@ -12,7 +12,7 @@
 #include <builtinvotes>
 #define REQUIRE_EXTENSIONS
 
-#define PLUGIN_VERSION "2.2.21"
+#define PLUGIN_VERSION "2.2.22"
 #define CALLVOTE_BUILTINVOTES_LIBRARY "builtinvotes"
 
 ConVar

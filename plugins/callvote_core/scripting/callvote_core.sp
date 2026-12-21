@@ -14,7 +14,7 @@ public Plugin myinfo =
 	name = "Call Vote Core",
 	author = "AoC-gamers",
 	description = "Lifecycle and policy API for L4D2 game votes",
-	version = "2.0.6"
+	version = "2.0.7"
 };
 
 ConVar g_Enable;

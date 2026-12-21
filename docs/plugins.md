@@ -22,12 +22,14 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`match_vote.smx`](../plugins/match_vote/README.md) | `1.6.1` | `match_vote.inc` |
 | [`plugin_manager.smx`](../plugins/plugin_manager/README.md) | `1.2.1` | `plugin_manager.inc` |
 
-## Fixes (67)
+## Fixes (69)
 
 | Server path | Version | Public API |
 | --- | --- | --- |
 | [`fixes/annoyance_exploit_fixes.smx`](../plugins/annoyance_exploit_fixes/README.md) | `0.2.5` | — |
 | [`fixes/bequiet.smx`](../plugins/bequiet/README.md) | `1.33.8` | — |
+| [`fixes/callvote_core.smx`](../plugins/callvote_core/README.md) | `2.0.7` | `callvote_core.inc`, `callvote_stock.inc` |
+| [`fixes/callvote_manager.smx`](../plugins/callvote_manager/README.md) | `2.2.22` | — |
 | [`fixes/command_buffer.smx`](../plugins/command_buffer/README.md) | `2.9.1` | — |
 | [`fixes/firebulletsfix.smx`](../plugins/firebulletsfix/README.md) | `1.0.3` | — |
 | [`fixes/fix_fastmelee.smx`](../plugins/fix_fastmelee/README.md) | `2.3` | — |
@@ -101,7 +103,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`anticheat/l4d2_cvar_tracking.smx`](../plugins/l4d2_cvar_tracking/README.md) | `1.1.1` | — |
 | [`anticheat/l4d2_noghostcheat.smx`](../plugins/l4d2_noghostcheat/README.md) | `1.1` | — |
 
-## Optional plugins (170)
+## Optional plugins (168)
 
 | Server path | Version | Public API |
 | --- | --- | --- |
@@ -114,8 +116,6 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/boomer_horde_equalizer.smx`](../plugins/boomer_horde_equalizer/README.md) | `1.5` | — |
 | [`optional/boomer_horde_equalizer_refactored.smx`](../plugins/boomer_horde_equalizer_refactored/README.md) | `1.6` | — |
 | [`optional/bossspawningfix.smx`](../plugins/bossspawningfix/README.md) | `1.3` | — |
-| [`optional/callvote_core.smx`](../plugins/callvote_core/README.md) | `2.0.6` | `callvote_core.inc`, `callvote_stock.inc` |
-| [`optional/callvote_manager.smx`](../plugins/callvote_manager/README.md) | `2.2.21` | — |
 | [`optional/caster_assister.smx`](../plugins/caster_assister/README.md) | `2.3.2` | — |
 | [`optional/caster_system.smx`](../plugins/caster_system/README.md) | `2.0.1` | `caster_system.inc` |
 | [`optional/cfg_motd.smx`](../plugins/cfg_motd/README.md) | `0.2.1` | — |
