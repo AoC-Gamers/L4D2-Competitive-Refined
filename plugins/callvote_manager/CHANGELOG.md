@@ -1,5 +1,9 @@
 # Call Vote Manager changelog
 
+## 2.2.21 — 2026-12-21
+
+- Release Localizer resources on match unload without removing an inactive ConVar hook.
+
 ## 2.2.20 — 2026-12-21
 
 - Require the `callvote_core` library from the updated Call Vote Core provider.

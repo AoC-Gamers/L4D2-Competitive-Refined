@@ -115,7 +115,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/boomer_horde_equalizer_refactored.smx`](../plugins/boomer_horde_equalizer_refactored/README.md) | `1.6` | — |
 | [`optional/bossspawningfix.smx`](../plugins/bossspawningfix/README.md) | `1.3` | — |
 | [`optional/callvote_core.smx`](../plugins/callvote_core/README.md) | `2.0.6` | `callvote_core.inc`, `callvote_stock.inc` |
-| [`optional/callvote_manager.smx`](../plugins/callvote_manager/README.md) | `2.2.20` | — |
+| [`optional/callvote_manager.smx`](../plugins/callvote_manager/README.md) | `2.2.21` | — |
 | [`optional/caster_assister.smx`](../plugins/caster_assister/README.md) | `2.3.2` | — |
 | [`optional/caster_system.smx`](../plugins/caster_system/README.md) | `2.0.1` | `caster_system.inc` |
 | [`optional/cfg_motd.smx`](../plugins/cfg_motd/README.md) | `0.2.1` | — |
