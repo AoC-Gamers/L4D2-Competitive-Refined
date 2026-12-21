@@ -1,5 +1,9 @@
 # L4D2 Ready-Up with convenience fixes changelog
 
+## 10.4.2 — 2026-12-21
+
+- Read vote state and team once per panel refresh. Keep per-player eligibility checks.
+
 ## 10.4.1 — 2026-12-19
 
 - Skip zero and negative slot limits in the ReadyUp panel. Show only the player count when the engine also reports no positive limit.

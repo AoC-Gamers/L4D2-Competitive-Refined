@@ -42,6 +42,15 @@
   "libraries/colors": {
     "licenses": ["licenses/SirPlease-GPLv3.txt"]
   },
+  "libraries/localizer": {
+    "licenses": ["LICENSE"]
+  },
+  "libraries/language_manager": {
+    "licenses": ["LICENSE"]
+  },
+  "libraries/campaign_manager": {
+    "licenses": ["LICENSE"]
+  },
   "libraries/console_table": {
     "licenses": ["LICENSE", "NOTICES.md"]
   },
@@ -139,6 +148,14 @@
     "licenses": ["LICENSE"]
   },
   "plugins/caster_assister": {
+    "licenses": ["LICENSE"]
+  },
+  "plugins/callvote_core": {
+    "gamedata": ["callvote_core.games.txt"],
+    "licenses": ["LICENSE"]
+  },
+  "plugins/callvote_manager": {
+    "translations": ["callvote_common.phrases.txt", "callvote_manager.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/caster_system": {

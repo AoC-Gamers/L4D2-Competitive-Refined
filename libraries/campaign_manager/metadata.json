@@ -1,0 +1,12 @@
+{
+  "name": "Campaign Manager",
+  "version": "2.0.0",
+  "tags": [
+    "localization"
+  ],
+  "dependencies": [
+    "language_manager",
+    "left4dhooks",
+    "localizer"
+  ]
+}

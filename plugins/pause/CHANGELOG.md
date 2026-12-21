@@ -1,5 +1,21 @@
 # Pause plugin changelog
 
+## 6.12.6 — 2026-12-21
+
+- Require the `callvote_core` library from the updated Call Vote Core provider.
+
+## 6.12.5 — 2026-12-21
+
+- Read the request snapshot from Call Vote Core 2.0.
+
+## 6.12.4 — 2026-12-21
+
+- Compile against the standalone Call Vote Core headers without renaming the client index helper.
+
+## 6.12.3 — 2026-12-21
+
+- Use the Core request target while pause listeners are active. Preserve the spectator transition timer and SourceMod admin targeting rules. Load [Core](../callvote_core/README.md) and [Manager](../callvote_manager/README.md) first.
+
 ## 6.12.2 — 2026-12-17
 
 - Announce a server-initiated resume without naming Console as an administrator. Keep the player's name for admin commands.

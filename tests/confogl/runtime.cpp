@@ -2,6 +2,7 @@
 #include "../sourcepawn/runner.h"
 
 #include <cmath>
+#include <string>
 
 static cell_t add(IPluginContext*, const cell_t* p) { return sp_ftoc(sp_ctof(p[1]) + sp_ctof(p[2])); }
 static cell_t subtract(IPluginContext*, const cell_t* p) { return sp_ftoc(sp_ctof(p[1]) - sp_ctof(p[2])); }
@@ -24,6 +25,21 @@ static char* text(IPluginContext* ctx, cell_t address) {
     char* value = nullptr;
     ctx->LocalToString(address, &value);
     return value;
+}
+// Track sb_all_bot_game and its saved value across simulated profile reloads.
+static std::string botGame = "0", originalBotGame;
+static cell_t getString(IPluginContext* ctx, const cell_t* p) {
+    if (p[1] == 13 || p[1] == 15)
+        ctx->StringToLocal(p[2], p[3], (p[1] == 13 ? botGame : originalBotGame).c_str());
+    return 0;
+}
+static cell_t setString(IPluginContext* ctx, const cell_t* p) {
+    if (p[1] == 15) originalBotGame = text(ctx, p[2]);
+    if (p[1] == 13) {
+        botGame = text(ctx, p[2]);
+        if (botGame == "0") ++botReleases;
+    }
+    return 0;
 }
 static cell_t copy(IPluginContext* ctx, const cell_t* args) {
     auto value = text(ctx, args[3]);
@@ -61,15 +77,14 @@ int main(int argc, char** argv) {
             return sp_ctof(timerInterval) == 0.1f && timerFlags == 1;
         }},
         {"CloseHandle", yes}, {"Handle.~Handle", yes},
-        {"ConVar.FloatValue.get", limit}, {"ConVar.GetString", noop},
+        {"ConVar.FloatValue.get", limit}, {"ConVar.GetString", getString},
         {"ConVar.BoolValue.get", enabled},
         {"ConVar.SetInt", [](IPluginContext*, const cell_t* p) -> cell_t {
-            if (p[1] == 13 && p[2] == 0) ++botReleases;
             if (p[1] == 14) finishing = p[2];
             return 0;
         }},
         {"BotReleases", [](IPluginContext*, const cell_t*) { return botReleases; }},
-        {"ConVar.SetString", noop},
+        {"ConVar.SetString", setString},
         {"SplitString", noSeparator},
         {"strcopy", copy}, {"strcmp", compare}, {"strlen", length},
         {"GetCurrentMap", noop},

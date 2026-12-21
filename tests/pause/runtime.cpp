@@ -54,8 +54,21 @@ static cell_t phrase(IPluginContext* ctx, const cell_t* p) {
     return std::strlen(buffer);
 }
 
+// The fixture passes the requested vote type as its synthetic request ID.
+static cell_t request(IPluginContext* ctx, const cell_t* p) {
+    // CallVoteCoreRequest contains six scalar cells and a packed 128-byte argument.
+    cell_t *snapshot;
+    if (p[0] != 3 || p[3] != 6 + 128 / sizeof(cell_t) ||
+        ctx->LocalToPhysAddr(p[2], &snapshot) != SP_ERROR_NONE) return 0;
+    snapshot[0] = 1;     // caller
+    snapshot[2] = p[1];  // type
+    snapshot[3] = 2;     // target
+    return 1;
+}
+
 int main(int argc, char** argv) {
     const Binding bindings[] = {
+        {"CallVoteCore_GetRequest", request}, {"GetUserAdmin", yes}, {"CanAdminTarget", noop},
         {"IsClientInGame", yes}, {"IsFakeClient", noop}, {"GetClientTeam", survivor},
         {"FindConVar", noop}, {"GetEngineTime", noop}, {"ConVar.BoolValue.get", yes}, {"ConVar.BoolValue.set", noop}, {"ConVar.IntValue.get", noop},
         {"FakeClientCommand", noop}, {"SetEntPropFloat", noop}, {"HookEvent", noop},

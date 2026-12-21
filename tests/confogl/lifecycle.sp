@@ -22,6 +22,7 @@ public int RunTests()
 {
     RM_hFinishing = view_as<ConVar>(14);
     RM_hSbAllBotGame = view_as<ConVar>(13);
+    RM_hOriginalBotGame = view_as<ConVar>(15);
     RM_hChangeMap = view_as<ConVar>(10);
     RM_hFwdMatchLoad = view_as<Handle>(1);
     RM_hFwdMatchUnload = view_as<Handle>(2);
@@ -126,6 +127,7 @@ public int RunTests()
     if (BotReleases() != 1) return 51;
     if (RM_NativeRemaining(null, 0) != -1 || native_IsMatchModeLoaded(null, 0)) return 21;
 
+    RM_HoldBotGame();
     RM_state = LGO_Match_Ready;
     RM_OnClientDisconnect(1);
     stale = RM_emptyTimer;
@@ -134,11 +136,13 @@ public int RunTests()
     if (lastReason != LGO_Unload_Reset || beforeCalls != 2 || reasonCalls != 2) return 22;
     if (BotReleases() != 1 || !RM_hFinishing.BoolValue) return 60;
     RM_FinishUnload();
+    RM_HoldBotGame();
     RM_state = LGO_Match_Ready;
     if (!RM_NativeUnload(null, 0) || RM_NativeUnload(null, 0) || lastReason != LGO_Unload_Native) return 23;
     if (BotReleases() != 2 || !RM_hFinishing.BoolValue) return 61;
     RM_FinishUnload();
     if (BotReleases() != 3) return 52;
+    RM_HoldBotGame();
     RM_state = LGO_Match_Ready;
     if (RM_Request("zm1v1", "", true, 0) != MatchRequest_Accepted || lastReason != LGO_Unload_Change) return 24;
     if (deferredChanges != 1) return 67;
@@ -146,6 +150,7 @@ public int RunTests()
     if (RM_hFinishing.BoolValue || L4D2_OnHibernationEnter_Pre() != Plugin_Handled) return 62;
     RM_FinishUnload();
     if (BotReleases() != 3) return 53;
+    RM_HoldBotGame();
     RM_state = LGO_Match_Ready;
     resetInside = true;
     RM_OnClientDisconnect(1);
@@ -153,6 +158,7 @@ public int RunTests()
     RM_MatchResetTimer(RM_emptyTimer);
     if (lastReason != LGO_Unload_Reset || reasonCalls != 5 || RM_emptyTimer != null) return 26;
     // A regular unattended match gets the original 60 seconds.
+    RM_HoldBotGame();
     RM_state = LGO_Match_Ready;
     resetInside = false;
     defer = false;
@@ -163,6 +169,7 @@ public int RunTests()
     if (lastReason != LGO_Unload_Empty || reasonCalls != 6 || RM_emptyTimer != null) return 28;
 
     // Stop deferring early. A map boundary must not restart the grace period.
+    RM_HoldBotGame();
     RM_state = LGO_Match_Ready;
     defer = true;
     RM_OnClientDisconnect(1);
@@ -227,11 +234,14 @@ public int RunTests()
     RM_FinishUnload();
     int releases = BotReleases();
     RM_state = LGO_Match_Unloaded;
+    RM_HoldBotGame();
     RM_ResumeChange("missing");
     if (BotReleases() != releases + 1) return 54;
     managerAvailable = false;
+    RM_HoldBotGame();
     RM_ResumeChange("zm1v1");
     if (BotReleases() != releases + 2) return 55;
+    RM_HoldBotGame();
     RM_state = LGO_Match_Ready;
     RM_Match_Unload(LGO_Unload_Change);
     if (BotReleases() != releases + 2 || !RM_hFinishing.BoolValue) return 63;

@@ -68,6 +68,9 @@ After `make deps`, run `make package` to rebuild the components and write a veri
 | --- | --- | --- |
 | [SteamIDTools](libraries/steamidtools/README.md) | `<steamidtools>` and its adapters | Steam identity conversion and client lookups |
 | [Colors](libraries/colors/README.md) | `<colors>` | Chat formatting |
+| [Localizer](libraries/localizer/README.md) | `<localizer>` | Valve translation lookup |
+| [Language Manager](libraries/language_manager/README.md) | `<language_manager>` | Client language detection and translated team names |
+| [Campaign Manager](libraries/campaign_manager/README.md) | `<campaign_manager>` | Campaign and chapter names from map codes |
 | [Console Table](libraries/console_table/README.md) | `<console_table>` | Console reports for Player Skills and Player Stats |
 | [L4D2 Utilities](libraries/l4d2util/README.md) | `<l4d2util>` or a module | Shared constants and helper functions |
 | [Health and Temporary Bonus API](libraries/l4d2_health_temp_bonus/README.md) | `<l4d2_health_temp_bonus>` | Interface for an optional scoring plugin that is absent from this distribution |

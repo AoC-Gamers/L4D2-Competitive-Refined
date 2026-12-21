@@ -1,0 +1,17 @@
+{
+  "name": "Call Vote Manager",
+  "version": "2.2.20",
+  "tags": [
+    "server"
+  ],
+  "dependencies": [
+    "builtinvotes",
+    "callvote_core",
+    "campaign_manager",
+    "colors",
+    "language_manager",
+    "left4dhooks",
+    "localizer"
+  ],
+  "install": "optional"
+}

@@ -3,6 +3,7 @@
 #include <sourcemod>
 #define CONFOGL_PROVIDER
 #include <confogl>
+#include <plugin_manager>
 
 #define MODULE_CVARSETTINGS 1
 int registrations, commits, deferredChanges, cancelledChanges;

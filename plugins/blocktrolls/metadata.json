@@ -1,10 +1,11 @@
 {
   "name": "Block Trolls",
-  "version": "2.0.1.2",
+  "version": "2.0.1.6",
   "tags": [
     "server"
   ],
   "dependencies": [
+    "callvote_core",
     "colors"
   ],
   "install": "optional"

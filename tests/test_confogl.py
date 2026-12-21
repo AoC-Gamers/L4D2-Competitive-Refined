@@ -86,7 +86,8 @@ class MatchTests(unittest.TestCase):
         self.compile(FIXTURES / "confoglcompmod_test.sp", "OPTIONAL_PROVIDER=1")
 
     def test_lifecycle(self):
-        self.run_fixture([FIXTURES / "engine.sp", MODULE, FIXTURES / "lifecycle.sp"])
+        manager = ROOT / "plugins/plugin_manager/scripting/include"
+        self.run_fixture([FIXTURES / "engine.sp", MODULE, FIXTURES / "lifecycle.sp"], options=[f"-i{manager}"])
 
     def test_client_settings(self):
         checks = ROOT / "plugins/l4d2_cvar_tracking/scripting/l4d2_cvar_tracking/checks.sp"

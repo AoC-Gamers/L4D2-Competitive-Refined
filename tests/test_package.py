@@ -217,7 +217,12 @@ class PublicationTests(unittest.TestCase):
             headers[header.name.casefold()] = header
             source = header.read_text(encoding="utf-8-sig")
             for target in re.findall(r'^\s*file\s*=\s*"([^"]+\.smx)"', source, re.M):
-                self.assertEqual(target, header.parents[2].name + ".smx", str(header))
+                owner = header.parents[2]
+                expected = owner.name + ".smx"
+                if "/" in target:
+                    install = json.loads((owner / "metadata.json").read_text())["install"]
+                    expected = f"{install}/{expected}"
+                self.assertEqual(target, expected, str(header))
         for name in ("godframecontrol", "l4d2_boss_percents", "readyup", "l4d2lib"):
             self.assertIn(name + ".inc", headers)
 

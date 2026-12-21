@@ -12,7 +12,7 @@
 #include <confogl>
 #define REQUIRE_PLUGIN
 
-#define PLUGIN_VERSION "10.4.1"
+#define PLUGIN_VERSION "10.4.2"
 
 public Plugin myinfo =
 {

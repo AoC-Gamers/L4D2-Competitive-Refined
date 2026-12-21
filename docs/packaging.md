@@ -23,6 +23,8 @@ Run `make validate-artifact` separately to compare the existing ZIP with the cur
 
 On Linux, `make test-linux-compat` checks native library loading from that same ZIP on [Ubuntu 24.04 and 26.04](ci.md#linux-compatibility) using Docker. CI requires both checks before uploading `l4d2cr-linux-dev.zip`.
 
+Both packages include [Call Vote Core](../plugins/callvote_core/README.md) and [Manager](../plugins/callvote_manager/README.md). Install both from a single distribution to avoid overwriting the matched binaries and gamedata. Windows signatures have only been checked offline.
+
 The Linux `competitive/` tree includes [Hibernation Manager](../extensions/l4d2_hibernation/README.md) with its autoload marker and L4D2 engine gamedata. Its public include is available in the source repository. Windows omits the Linux-only component.
 
 The Linux `competitive/` tree includes [Query Rate Fix](../metamod/query_rate_fix/README.md). Its loader requires one unique match of the verified instruction sequence in the loaded engine before applying the runtime guard; it does not require a fixed Build ID or offset. The Windows package omits this component because its engine path has not been verified. A successful ZIP validation does not establish that the target SRCDS engine accepts the guard; check `meta list` and the Metamod log after installation.

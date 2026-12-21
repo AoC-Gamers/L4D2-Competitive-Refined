@@ -23,6 +23,7 @@
 
 #include <colors>
 #include <sourcemod>
+#include <callvote_core>
 
 #define L4D_TEAM_SPECTATOR 1
 
@@ -31,7 +32,7 @@ public Plugin myinfo =
 	name        = "Block Trolls",
 	description = "Prevents calling votes while others are loading",
 	author      = "ProdigySim, CanadaRox, darkid",
-	version     = "2.0.1.2",
+	version     = "2.0.1.6",
 	url         = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
@@ -41,7 +42,6 @@ int  loadedPlayers 	  = 0;
 public void OnPluginStart()
 {
 	LoadTranslations("blocktrolls.phrases");
-	AddCommandListener(Vote_Listener, "callvote");
 	AddCommandListener(Vote_Listener, "vote");
 	HookEvent("player_team", Event_OnPlayerJoin);
 }
@@ -64,7 +64,23 @@ void Event_OnPlayerJoin(Event event, char[] name, bool dontBroadcast)
 	}
 }
 
+public Action CallVoteCore_OnRequest_Pre(int requestId)
+{
+	if (!g_bBlockCallvote)
+		return Plugin_Continue;
+
+	CallVoteCoreRequest request;
+	if (!CallVoteCore_GetRequest(requestId, request))
+		return Plugin_Handled;
+	return CheckVoteAccess(request.caller);
+}
+
 Action Vote_Listener(int client, const char[] command, int argc)
+{
+	return CheckVoteAccess(client);
+}
+
+Action CheckVoteAccess(int client)
 {
 	if (!client)
 	{

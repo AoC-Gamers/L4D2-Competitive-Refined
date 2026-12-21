@@ -26,7 +26,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 
 | Server path | Version | Public API |
 | --- | --- | --- |
-| [`fixes/annoyance_exploit_fixes.smx`](../plugins/annoyance_exploit_fixes/README.md) | `0.2.1` | — |
+| [`fixes/annoyance_exploit_fixes.smx`](../plugins/annoyance_exploit_fixes/README.md) | `0.2.5` | — |
 | [`fixes/bequiet.smx`](../plugins/bequiet/README.md) | `1.33.8` | — |
 | [`fixes/command_buffer.smx`](../plugins/command_buffer/README.md) | `2.9.1` | — |
 | [`fixes/firebulletsfix.smx`](../plugins/firebulletsfix/README.md) | `1.0.3` | — |
@@ -101,7 +101,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`anticheat/l4d2_cvar_tracking.smx`](../plugins/l4d2_cvar_tracking/README.md) | `1.1.1` | — |
 | [`anticheat/l4d2_noghostcheat.smx`](../plugins/l4d2_noghostcheat/README.md) | `1.1` | — |
 
-## Optional plugins (168)
+## Optional plugins (170)
 
 | Server path | Version | Public API |
 | --- | --- | --- |
@@ -110,10 +110,12 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/aitankgank.smx`](../plugins/aitankgank/README.md) | `0.3` | — |
 | [`optional/autopause.smx`](../plugins/autopause/README.md) | `2.6.1` | `autopause.inc` |
 | [`optional/blockheatseekingchargers.smx`](../plugins/blockheatseekingchargers/README.md) | `1.3.2` | — |
-| [`optional/blocktrolls.smx`](../plugins/blocktrolls/README.md) | `2.0.1.2` | — |
+| [`optional/blocktrolls.smx`](../plugins/blocktrolls/README.md) | `2.0.1.6` | — |
 | [`optional/boomer_horde_equalizer.smx`](../plugins/boomer_horde_equalizer/README.md) | `1.5` | — |
 | [`optional/boomer_horde_equalizer_refactored.smx`](../plugins/boomer_horde_equalizer_refactored/README.md) | `1.6` | — |
 | [`optional/bossspawningfix.smx`](../plugins/bossspawningfix/README.md) | `1.3` | — |
+| [`optional/callvote_core.smx`](../plugins/callvote_core/README.md) | `2.0.6` | `callvote_core.inc`, `callvote_stock.inc` |
+| [`optional/callvote_manager.smx`](../plugins/callvote_manager/README.md) | `2.2.20` | — |
 | [`optional/caster_assister.smx`](../plugins/caster_assister/README.md) | `2.3.2` | — |
 | [`optional/caster_system.smx`](../plugins/caster_system/README.md) | `2.0.1` | `caster_system.inc` |
 | [`optional/cfg_motd.smx`](../plugins/cfg_motd/README.md) | `0.2.1` | — |
@@ -242,12 +244,12 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/nosaferoomkits.smx`](../plugins/nosaferoomkits/README.md) | `0.1.1` | — |
 | [`optional/noteam_nudging.smx`](../plugins/noteam_nudging/README.md) | `1.0` | — |
 | [`optional/panel_text.smx`](../plugins/panel_text/README.md) | `1.2` | — |
-| [`optional/pause.smx`](../plugins/pause/README.md) | `6.12.2` | `pause.inc` |
+| [`optional/pause.smx`](../plugins/pause/README.md) | `6.12.6` | `pause.inc` |
 | [`optional/pill_passer.smx`](../plugins/pill_passer/README.md) | `1.6.3` | — |
 | [`optional/playermanagement.smx`](../plugins/playermanagement/README.md) | `7.1.4` | — |
 | [`optional/practiceogl.smx`](../plugins/practiceogl/README.md) | `2` | — |
 | [`optional/ratemonitor.smx`](../plugins/ratemonitor/README.md) | `2.6.3` | — |
-| [`optional/readyup.smx`](../plugins/readyup/README.md) | `10.4.1` | `readyup.inc`, `readyup_server_name.inc` |
+| [`optional/readyup.smx`](../plugins/readyup/README.md) | `10.4.2` | `readyup.inc`, `readyup_server_name.inc` |
 | [`optional/rock_stumble_block.smx`](../plugins/rock_stumble_block/README.md) | `2.0` | — |
 | [`optional/scavenge_gamemode.smx`](../plugins/scavenge_gamemode/README.md) | `1.2.4` | — |
 | [`optional/scavenge_no_starting_items.smx`](../plugins/scavenge_no_starting_items/README.md) | `1.0.1` | — |

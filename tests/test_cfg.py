@@ -3,6 +3,7 @@
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 
 from scripts.package import cfg
 from scripts.components import components, safe
@@ -42,6 +43,24 @@ class ManualConfigTests(unittest.TestCase):
                 add(GAME / "addons/sourcemod/configs/matchmodes.txt",
                     (item.root / "configs/matchmodes.txt").read_bytes())
         return files
+
+    def test_callvote_platforms(self):
+        pair = ["optional/callvote_core.smx", "optional/callvote_manager.smx"]
+        for host in ("linux", "win"):
+            with self.subTest(host=host), patch("scripts.components.PLATFORM", host):
+                files = self.repository_files()
+                check_configs(files)
+                prefix = "competitive/addons/sourcemod/plugins/"
+                names = {Path(x).name for x in pair}
+                installed = [k[len(prefix):] for k in files if k.startswith(prefix) and Path(k).name in names]
+                self.assertEqual(sorted(installed), pair)
+                general = files["competitive/cfg/generalfixes.cfg"]
+                loads = [words[3] for _, words in cfg.commands("generalfixes.cfg", general)
+                         if words[:3] == ["sm", "plugins", "load"]]
+                self.assertEqual([name for name in loads if name.startswith("optional/callvote_")], pair)
+                self.assertLess(loads.index("left4dhooks.smx"), loads.index(pair[0]))
+                for name in ("sharedplugins.cfg", "protectedplugins.cfg"):
+                    self.assertNotIn(b"callvote_", files["competitive/cfg/" + name])
 
     def test_repository(self):
         files = self.repository_files()

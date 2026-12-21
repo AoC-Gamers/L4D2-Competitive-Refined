@@ -33,11 +33,22 @@ class PauseTests(unittest.TestCase):
                     "libraries/l4d2util/include", "plugins/left4dhooks/scripting/include",
                     "plugins/readyup/scripting/include", "plugins/pause/scripting/include",
                     "plugins/autopause/scripting/include", "plugins/pause/scripting",
-                    "plugins/autopause/scripting"]
+                    "plugins/autopause/scripting", "plugins/callvote_core/scripting/include"]
+        if name == "votes":
+            includes += ["plugins/annoyance_exploit_fixes/scripting", "plugins/blocktrolls/scripting"]
         smx = self.out / f"{name}.smx"
         subprocess.run([SDK / "spcomp64", "-E", *options, *(f"-i{i}" for i in includes),
                         f"-o{smx}", FIXTURES / f"{name}.sp"], cwd=ROOT, check=True)
         return smx
+
+    def test_vote_flags(self):
+        subprocess.run([self.out / "run", self.vm, self.compile_fixture("vote_flags")], check=True)
+
+    def test_callvote_consumers(self):
+        for option in ("TEST_PAUSE", "TEST_BLOCK", "TEST_ANNOYANCE"):
+            with self.subTest(plugin=option):
+                smx = self.compile_fixture("votes", option + "=1")
+                subprocess.run([self.out / "run", self.vm, smx], check=True)
 
     def test_ownership(self):
         subprocess.run([self.out / "run", self.vm, self.compile_fixture("ownership")], check=True)

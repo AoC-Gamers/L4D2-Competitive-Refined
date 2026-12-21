@@ -41,6 +41,8 @@ The owner may update up to 191 bytes of status through `Pause_SetPanelText(id, t
 
 Run `make deps` and `python3 -m unittest discover -s tests -p test_pause.py` on Linux x86-64. The tests execute compiled SourcePawn with simulated game calls and compile both required and optional consumers. On a test server, check the panel, admin takeover during countdown, owner unload and the actual engine pause state.
 
+Use the Core request target while pause listeners are active. Preserve the spectator transition timer and SourceMod admin targeting rules. Load [Core](../callvote_core/README.md) and [Manager](../callvote_manager/README.md) first.
+
 ## Credits and source code
 
 CanadaRox, Sir, Forgetest, A1m\`. Imported from [SirPlease and contributors at revision 85139a24](https://github.com/SirPlease/L4D2-Competitive-Rework/blob/85139a242fafc913add3862c7066880b0ed9b991/addons/sourcemod/scripting/pause.sp).

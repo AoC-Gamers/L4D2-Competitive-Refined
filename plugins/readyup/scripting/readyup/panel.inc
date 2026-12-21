@@ -225,23 +225,17 @@ void UpdatePanel()
 		}
 	}
 
+	bool builtinVote = BuiltinVote_IsVoteInProgress();
+	bool gameVote = Game_IsVoteInProgress();
+	int voteTeam = gameVote ? Game_GetVoteTeam() : 0;
 	for (int client = 1; client <= MaxClients; client++)
 	{
 		if (IsClientInGame(client) && !IsFakeClient(client) && !IsPlayerHiddenPanel(client))
 		{
-			if (BuiltinVote_IsVoteInProgress() && IsClientInBuiltinVotePool(client))
-			{
+			if (builtinVote && IsClientInBuiltinVotePool(client))
 				continue;
-			}
-
-			if (Game_IsVoteInProgress())
-			{
-				int voteteam = Game_GetVoteTeam();
-				if (voteteam == -1 || voteteam == GetClientTeam(client))
-				{
-					continue;
-				}
-			}
+			if (gameVote && (voteTeam == -1 || voteTeam == GetClientTeam(client)))
+				continue;
 
 			switch (GetClientMenu(client))
 			{

@@ -23,6 +23,7 @@
 #pragma newdecls required
 
 #include <sourcemod>
+#include <callvote_core>
 #include <colors>
 #include <builtinvotes>
 #define L4D2UTIL_STOCKS_ONLY 1
@@ -38,7 +39,7 @@ public Plugin myinfo =
     name = "Pause plugin",
     author = "CanadaRox, Sir, Forgetest, A1m`",
     description = "Adds pause functionality without breaking pauses, also prevents SI from spawning because of the Pause.",
-    version = "6.12.2",
+    version = "6.12.6",
     url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
@@ -819,7 +820,6 @@ void ToggleCommandListeners(bool enable)
     if (enable && !listened)
     {
         AddCommandListener(Unpause_Callback, "unpause");
-        AddCommandListener(Callvote_Callback, "callvote");
 
         HookEvent("player_say", Event_PlayerSay, EventHookMode_Post);
 
@@ -828,7 +828,6 @@ void ToggleCommandListeners(bool enable)
     else if (!enable && listened)
     {
         RemoveCommandListener(Unpause_Callback, "unpause");
-        RemoveCommandListener(Callvote_Callback, "callvote");
 
         UnhookEvent("player_say", Event_PlayerSay, EventHookMode_Post);
 
@@ -836,62 +835,40 @@ void ToggleCommandListeners(bool enable)
     }
 }
 
-Action Callvote_Callback(int client, char[] command, int argc)
+public Action CallVoteCore_OnRequest_Pre(int requestId)
 {
-    if (!client || !IsClientInGame(client))
+    if (!listened)
+        return Plugin_Continue;
+
+    CallVoteCoreRequest request;
+    if (!CallVoteCore_GetRequest(requestId, request))
+        return Plugin_Handled;
+    if (!request.caller || !IsClientInGame(request.caller))
     {
         return Plugin_Continue;
     }
 
-    if (GetClientTeam(client) == L4D2Team_Spectator)
+    if (GetClientTeam(request.caller) == L4D2Team_Spectator)
     {
-        CPrintToChat(client, "%t %t", "Tag", "CallvoteNoSpec");
+        CPrintToChat(request.caller, "%t %t", "Tag", "CallvoteNoSpec");
         return Plugin_Handled;
     }
 
-    if (SpecTimer[client])
+    if (SpecTimer[request.caller])
     {
-        CPrintToChat(client, "%t %t", "Tag", "CallvoteNoExploit");
+        CPrintToChat(request.caller, "%t %t", "Tag", "CallvoteNoExploit");
         return Plugin_Handled;
     }
-	
-    // kick vote from client, "callvote %s \"%d %s\"\n;"
-    if (argc < 2)
+
+    if (request.type != Kick)
+        return Plugin_Continue;
+    if (request.target < 1)
     {
         return Plugin_Continue;
     }
 	
-    char votereason[16];
-    GetCmdArg(1, votereason, 16);
-    if (!!strcmp(votereason, "kick", false))
-    {
-        return Plugin_Continue;
-    }
-	
-    char therest[256];
-    GetCmdArg(2, therest, sizeof(therest));
-	
-    int userid;
-    int spacepos = FindCharInString(therest, ' ', false);
-    if (spacepos > -1)
-    {
-        char temp[12];
-        strcopy(temp, L4D2Util_GetMin(spacepos + 1, sizeof(temp)), therest);
-        userid = StringToInt(temp);
-    }
-    else
-    {
-        userid = StringToInt(therest);
-    }
-	
-    int target = GetClientOfUserId(userid);
-    if (target < 1)
-    {
-        return Plugin_Continue;
-    }
-	
-    AdminId clientAdmin = GetUserAdmin(client);
-    AdminId targetAdmin = GetUserAdmin(target);
+    AdminId clientAdmin = GetUserAdmin(request.caller);
+    AdminId targetAdmin = GetUserAdmin(request.target);
     if (clientAdmin == INVALID_ADMIN_ID && targetAdmin == INVALID_ADMIN_ID)
     {
         return Plugin_Continue;
@@ -902,7 +879,7 @@ Action Callvote_Callback(int client, char[] command, int argc)
         return Plugin_Continue;
     }
 	
-    CPrintToChat(client, "%t %t", "Tag", "CallvoteCannotTargetAdmin", target);
+    CPrintToChat(request.caller, "%t %t", "Tag", "CallvoteCannotTargetAdmin", request.target);
     return Plugin_Handled;
 }
 
