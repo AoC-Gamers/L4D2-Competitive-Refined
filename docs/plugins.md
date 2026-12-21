@@ -47,7 +47,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`fixes/l4d2_fix_ladder_collision.smx`](../plugins/l4d2_fix_ladder_collision/README.md) | `1.1` | — |
 | [`fixes/l4d2_fix_rocket_pull.smx`](../plugins/l4d2_fix_rocket_pull/README.md) | `0.2` | — |
 | [`fixes/l4d2_fix_tank_rock_handoff.smx`](../plugins/l4d2_fix_tank_rock_handoff/README.md) | `1.0` | — |
-| [`fixes/l4d2_fix_team_shuffle.smx`](../plugins/l4d2_fix_team_shuffle/README.md) | `1.1.1` | `l4d2_fix_team_shuffle.inc` |
+| [`fixes/l4d2_fix_team_shuffle.smx`](../plugins/l4d2_fix_team_shuffle/README.md) | `1.1.2` | `l4d2_fix_team_shuffle.inc` |
 | [`fixes/l4d2_fullupdate_fix.smx`](../plugins/l4d2_fullupdate_fix/README.md) | `1.0` | — |
 | [`fixes/l4d2_hltv_crash_fix.smx`](../plugins/l4d2_hltv_crash_fix/README.md) | `2.2` | — |
 | [`fixes/l4d2_incap_fire_fix.smx`](../plugins/l4d2_incap_fire_fix/README.md) | `1.0.1` | — |

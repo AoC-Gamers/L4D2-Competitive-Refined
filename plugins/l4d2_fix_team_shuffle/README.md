@@ -10,7 +10,15 @@ Required providers declared by the SMX include `left4dhooks.smx`, `sdkhooks.ext`
 
 The package includes [translations](translations/).
 
-The organization window defaults to 30 seconds. Adjust `l4d2_fix_team_shuffle_organization_time` and `l4d2_fix_team_shuffle_announcer` in `cfg/sourcemod/l4d2_fix_team_shuffle.cfg`.
+## Versus map transitions
+
+The plugin saves both teams at the end of the second half. Only the next map can use that snapshot. A same-map restart, a new match with both scores at zero or a second half skips restoration.
+
+Organization finishes as soon as all saved players are on their expected teams. The maximum wait starts at `round_start` and includes player loading. Set `l4d2_fix_team_shuffle_organization_time` in `cfg/sourcemod/l4d2_fix_team_shuffle.cfg` to adjust the 30-second limit. Zero skips organization. Set `l4d2_fix_team_shuffle_announcer` to control announcements.
+
+On normal completion, including timeout with an active roster, `L4D2FixTeamShuffle_OnSafeToMovePlayers` runs once with the absent players from the previous map. Consumers can inspect saved teams during that callback. The plugin updates the snapshot afterwards.
+
+ReadyUp going live, the first survivor leaving the safe area or a forced Versus start cancels any remaining work. Cancellation ends active organization without calling Autofill. Later connections and team changes are left to the game.
 
 [Changelog](CHANGELOG.md)
 

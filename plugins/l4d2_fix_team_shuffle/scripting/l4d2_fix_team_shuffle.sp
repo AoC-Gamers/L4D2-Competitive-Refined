@@ -7,7 +7,21 @@
 
 #define AUTO_ASSIGN_WARNING_SUPPRESS_ATTEMPTS 2
 
-bool		  g_bFixTeam = false;
+enum TransitionPhase
+{
+	Transition_Idle,
+	Transition_Saved,
+	Transition_Pending,
+	Transition_Waiting,
+	Transition_Organizing,
+	Transition_Finishing
+}
+
+TransitionPhase g_Phase;
+char g_PreviousMap[PLATFORM_MAX_PATH];
+Handle g_hFixTimer;
+Handle g_hDeadline;
+bool g_bApplying;
 
 ConVar		  g_cvEnabled;
 ConVar		  g_cvAnnouncer;
@@ -75,9 +89,10 @@ methodmap	  TeamSnapshot < ArrayList
 	// Moves team members not stored in the snapshot to spectators.
 	//
 	// @param team			Team to validate against the snapshot.
-	// @noreturn
-	public 	void MoveNonMembersToSpectator(L4DTeam team)
+	// @return Whether a player left this team before restoring spectators.
+	public bool MoveNonMembersToSpectator(L4DTeam team)
 	{
+		bool moved;
 		for (int client = 1; client <= MaxClients; client++)
 		{
 			if (!IsClientInGame(client) || IsFakeClient(client) || L4D_GetClientTeam(client) != team)
@@ -87,8 +102,11 @@ methodmap	  TeamSnapshot < ArrayList
 			{
 				DebugPrintAll("Snapshot.MoveNonMembers -> moving=%N from=%d to=%d", client, view_as<int>(team), view_as<int>(L4DTeam_Spectator));
 				MovePlayerToTeam(client, L4DTeam_Spectator);
+				if (!IsClientInGame(client) || L4D_GetClientTeam(client) != team)
+					moved = true;
 			}
 		}
+		return moved;
 	}
 
 	// Moves spectator clients stored in the snapshot back to the specified team.
@@ -216,7 +234,7 @@ public Plugin myinfo =
 	name		= "L4D2 - Fix team shuffle",
 	author		= "Altair Sossai, lechuga",
 	description = "Fix teams shuffling during map switching",
-	version		= "1.1.1",
+	version		= "1.1.2",
 	url			= "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 };
 
@@ -244,7 +262,7 @@ public void OnPluginStart()
 	LoadTranslations("l4d2_fix_team_shuffle.phrases");
 	g_cvEnabled			 = CreateConVar("l4d2_fix_team_shuffle_enabled", "1", "Enable fix team shuffle logic.", FCVAR_NONE, true, 0.0, true, 1.0);
 	g_cvAnnouncer		 = CreateConVar("l4d2_fix_team_shuffle_announcer", "1", "Enable fix team shuffle announcements.", FCVAR_NONE, true, 0.0, true, 1.0);
-	g_cvOrganizationTime = CreateConVar("l4d2_fix_team_shuffle_organization_time", "30.0", "Duration in seconds for the team organization window.", FCVAR_NONE, true, 0.0);
+	g_cvOrganizationTime = CreateConVar("l4d2_fix_team_shuffle_organization_time", "30.0", "Maximum seconds to organize teams during a map transition.", FCVAR_NONE, true, 0.0);
 	g_cvDebug			 = CreateConVar("l4d2_fix_team_shuffle_debug", "0", "Enable debug log messages for fix team shuffle.", FCVAR_NONE, true, 0.0, true, 1.0);
 	g_cvSurvivorLimit	 = FindConVar("survivor_limit");
 	g_cvInfectedLimit	 = FindConVar("z_max_player_zombies");
@@ -268,8 +286,7 @@ public void OnPluginEnd()
 	UnhookEvent("round_start", RoundStart_Event, EventHookMode_PostNoCopy);
 	UnhookEvent("player_team", PlayerTeam_Event);
 	g_cvEnabled.RemoveChangeHook(OnEnabledChanged);
-	DisableFixTeam();
-	ClearTeamsData();
+	CancelTransition();
 
 	delete g_fwdOrganizationStart;
 	delete g_fwdOrganizationEnd;
@@ -296,21 +313,36 @@ public void OnPluginEnd()
 
 public void OnRoundIsLive()
 {
-	DebugPrintAll("OnRoundIsLive -> disable + clear");
-	DisableFixTeam();
-	ClearTeamsData();
+	CancelTransition();
+}
+
+public void L4D_OnFirstSurvivorLeftSafeArea_Post(int client)
+{
+	CancelTransition();
 }
 
 public void L4D2_OnEndVersusModeRound_Post()
 {
-	if (!g_cvEnabled.BoolValue)
-	{
-		DebugPrintAll("EndRound -> plugin disabled");
+	CancelTransition();
+	if (!g_cvEnabled.BoolValue || !L4D_IsVersusMode() || !InSecondHalfOfRound())
 		return;
-	}
 
-	DebugPrintAll("EndRound -> saving teams");
 	SaveTeams();
+	if (!TeamsDataIsEmpty())
+	{
+		GetCurrentMap(g_PreviousMap, sizeof(g_PreviousMap));
+		g_Phase = Transition_Saved;
+		DebugPrintAll("Saved teams at the end of %s", g_PreviousMap);
+	}
+}
+
+public void OnMapEnd()
+{
+	// Only the snapshot from a completed second half may cross one map boundary.
+	if (g_Phase == Transition_Saved)
+		g_Phase = Transition_Pending;
+	else
+		CancelTransition();
 }
 
 void OnEnabledChanged(ConVar convar, const char[] oldValue, const char[] newValue)
@@ -320,196 +352,156 @@ void OnEnabledChanged(ConVar convar, const char[] oldValue, const char[] newValu
 	if (convar.BoolValue)
 		return;
 
-	DisableFixTeam();
-	ClearTeamsData();
+	CancelTransition();
 }
 
 void RoundStart_Event(Event event, const char[] name, bool dontBroadcast)
 {
-	if (!g_cvEnabled.BoolValue)
+	if (g_Phase != Transition_Pending || !g_cvEnabled.BoolValue)
 	{
-		DebugPrintAll("RoundStart -> plugin disabled");
+		CancelTransition();
 		return;
 	}
 
-	bool teamsDataEmpty = TeamsDataIsEmpty();
-	DebugPrintAll("RoundStart -> mapStarted=%d teamsDataEmpty=%d", L4D_HasMapStarted(), teamsDataEmpty);
-	DisableFixTeam();
-
-	if (L4D_HasMapStarted() && IsNewGame())
+	char map[PLATFORM_MAX_PATH];
+	GetCurrentMap(map, sizeof(map));
+	if (StrEqual(map, g_PreviousMap, false))
 	{
-		DebugPrintAll("RoundStart -> new game detected, clearing saved teams");
-		ClearTeamsData();
+		CancelTransition();
 		return;
 	}
 
-	if (teamsDataEmpty)
+	// round_start can precede Left4DHooks map initialization.
+	float limit = g_cvOrganizationTime.FloatValue;
+	if (limit <= 0.0)
 	{
-		DebugPrintAll("RoundStart -> no saved teams, skipping organization");
+		CancelTransition();
 		return;
 	}
 
-	if (InSecondHalfOfRound())
-	{
-		DebugPrintAll("RoundStart -> second half, skipping organization");
-		return;
-	}
-
-	DebugPrintAll("RoundStart -> scheduling enable timer");
-	CreateTimer(2.0, EnableFixTeam_Timer);
+	DebugPrintAll("Transition %s -> %s, maximum %.1f seconds", g_PreviousMap, map, limit);
+	g_Phase = Transition_Waiting;
+	ScheduleFix(limit <= 2.0 ? 0.1 : 2.0);
+	g_hDeadline = CreateTimer(limit, Deadline_Timer, _, TIMER_FLAG_NO_MAPCHANGE);
 }
 
 void PlayerTeam_Event(Event event, const char[] name, bool dontBroadcast)
 {
-	if (!g_cvEnabled.BoolValue)
-	{
-		DebugPrintAll("PlayerTeam -> plugin disabled");
+	if (g_bApplying || !MustFixTheTeams() || event.GetBool("isbot"))
 		return;
-	}
 
-	if (!L4D_HasMapStarted())
-	{
-		DebugPrintAll("PlayerTeam -> map not started");
-		return;
-	}
-
-	if (event.GetBool("isbot"))
+	int client = GetClientOfUserId(event.GetInt("userid"));
+	if (!IsRealClientInGame(client))
 		return;
 
 	if (event.GetBool("disconnect"))
 	{
-		int client = GetClientOfUserId(event.GetInt("userid"));
-		if (client > 0 && client <= MaxClients)
-			g_iSuppressBlockedJoinWarningsLeft[client] = 0;
-
-		DebugPrintAll("PlayerTeam -> disconnect ignored userid=%d", event.GetInt("userid"));
+		g_iSuppressBlockedJoinWarningsLeft[client] = 0;
 		return;
 	}
 
-	int client = GetClientOfUserId(event.GetInt("userid"));
-	if (client <= 0 || !IsClientInGame(client) || IsFakeClient(client))
-	{
-		return;
-	}
-
-	L4DTeam team		 = view_as<L4DTeam>(event.GetInt("team"));
-	L4DTeam oldTeam		 = view_as<L4DTeam>(event.GetInt("oldteam"));
-	bool	mustFixTeams = MustFixTheTeams();
-	DebugPrintAll("PlayerTeam -> client=%N team=%d oldteam=%d fix=%d", client, view_as<int>(team), event.GetInt("oldteam"), mustFixTeams);
-
+	L4DTeam team = view_as<L4DTeam>(event.GetInt("team"));
+	L4DTeam oldTeam = view_as<L4DTeam>(event.GetInt("oldteam"));
 	if (team == L4DTeam_Unassigned)
-	{
-		DebugPrintAll("PlayerTeam -> unassigned transition ignored for %N", client);
 		return;
-	}
 
-	if (mustFixTeams && oldTeam != L4DTeam_Unassigned && team != L4DTeam_Spectator && HandleBlockedTeamJoinAttempt(client, team, oldTeam))
-		return;
+	// Never issue another team change inside the engine's player_team dispatch.
+	ScheduleFix();
 
 	if (team == L4DTeam_Spectator)
 	{
 		if (oldTeam == L4DTeam_Unassigned)
-		{
-			if (mustFixTeams)
-			{
-				g_iSuppressBlockedJoinWarningsLeft[client] = AUTO_ASSIGN_WARNING_SUPPRESS_ATTEMPTS;
-				DebugPrintAll("PlayerTeam -> suppressing next %d blocked warnings for %N", g_iSuppressBlockedJoinWarningsLeft[client], client);
-			}
-
-			DebugPrintAll("PlayerTeam -> scheduling respec for %N", client);
-			CreateTimer(0.5, ReSpec_Timer, GetClientUserId(client));
-		}
-
+			g_iSuppressBlockedJoinWarningsLeft[client] = AUTO_ASSIGN_WARNING_SUPPRESS_ATTEMPTS;
 		return;
 	}
 
-	if (IsNewGame())
-	{
-		DebugPrintAll("PlayerTeam -> new game detected, clearing saved teams");
-		DisableFixTeam();
-		ClearTeamsData();
-		return;
-	}
-
-	if (TeamsDataIsEmpty())
-	{
-		DebugPrintAll("PlayerTeam -> no saved teams, skipping organization");
-		DisableFixTeam();
-		return;
-	}
-
-	DebugPrintAll("PlayerTeam -> scheduling fix timer for %N", client);
-	CreateTimer(1.0, FixTeam_Timer);
+	if (oldTeam != L4DTeam_Unassigned && !ClientBelongsToTeamList(client, team))
+		NotifyBlockedTeamJoin(client, team, oldTeam);
 }
 
-Action ReSpec_Timer(Handle timer, int userId)
+void ScheduleFix(float delay = 0.1)
 {
-	if (EnsureClientStaysSpectator(userId, "ReSpec_Timer", true))
-		CreateTimer(0.1, ReSpec_Recheck_Timer, userId);
-
-	return Plugin_Stop;
-}
-
-Action ReSpec_Recheck_Timer(Handle timer, int userId)
-{
-	if (EnsureClientStaysSpectator(userId, "ReSpec_Recheck", false))
-		CreateTimer(0.1, ReSpec_Recheck_Timer, userId);
-
-	return Plugin_Stop;
+	if (g_hFixTimer == null)
+		g_hFixTimer = CreateTimer(delay, FixTeam_Timer, _, TIMER_FLAG_NO_MAPCHANGE);
 }
 
 Action FixTeam_Timer(Handle timer)
 {
-	DebugPrintAll("FixTeam_Timer -> running FixTeams");
-	FixTeams();
-
-	return Plugin_Continue;
-}
-
-Action EnableFixTeam_Timer(Handle timer)
-{
-	int activePlayers = NumberOfPlayersInTheTeam(L4DTeam_Survivor) + NumberOfPlayersInTheTeam(L4DTeam_Infected);
-	if (activePlayers < 1)
+	g_hFixTimer = null;
+	if (g_Phase == Transition_Waiting && !L4D_HasMapStarted())
 	{
-		DebugPrintAll("EnableFixTeam_Timer -> waiting for players active=%d", activePlayers);
-		CreateTimer(1.0, EnableFixTeam_Timer);
+		ScheduleFix(0.5);
 		return Plugin_Stop;
 	}
 
-	DebugPrintAll("EnableFixTeam_Timer -> enable + fix");
-	EnableFixTeam();
-	FixTeams();
-	CreateTimer(g_cvOrganizationTime.FloatValue, DisableFixTeam_Timer);
+	if ((g_Phase != Transition_Waiting && g_Phase != Transition_Organizing) || !CanOrganize())
+	{
+		CancelTransition();
+		return Plugin_Stop;
+	}
 
-	return Plugin_Continue;
+	if (g_Phase == Transition_Waiting)
+	{
+		if (NumberOfPlayersInTheTeam(L4DTeam_Survivor) + NumberOfPlayersInTheTeam(L4DTeam_Infected) == 0)
+		{
+			ScheduleFix(1.0);
+			return Plugin_Stop;
+		}
+
+		g_Phase = Transition_Organizing;
+		Call_StartForward(g_fwdOrganizationStart);
+		Call_Finish();
+	}
+
+	g_bApplying = true;
+	FixTeams();
+	g_bApplying = false;
+	return Plugin_Stop;
 }
 
-Action DisableFixTeam_Timer(Handle timer)
+Action Deadline_Timer(Handle timer)
 {
-	bool mustFixTeams = MustFixTheTeams();
-	DebugPrintAll("DisableFixTeam_Timer -> announcer=%d mustFix=%d", g_cvAnnouncer.BoolValue, mustFixTeams);
+	g_hDeadline = null;
+	DebugPrintAll("Transition deadline reached");
+	FinishTransition();
+	return Plugin_Stop;
+}
 
-	if (g_cvAnnouncer.BoolValue && mustFixTeams)
+void FinishTransition()
+{
+	if (!MustFixTheTeams())
+	{
+		CancelTransition();
+		return;
+	}
+
+	if (g_cvAnnouncer.BoolValue)
 	{
 		PrintMissingPlayersToAll();
 		CPrintToChatAll("%t %t", "Tag", "TeamsOrganizationFinished");
 	}
 
-	DisableFixTeam();
+	StopOrganization(Transition_Finishing);
+	if (g_Phase != Transition_Finishing)
+		return;
 
-	if (mustFixTeams)
+	if (!CanOrganize())
 	{
-		NormalizeSavedTeamsToActualRosters();
-		NotifySafeToMovePlayers();
+		CancelTransition();
+		return;
 	}
 
-	return Plugin_Continue;
+	// Autofill needs the previous roster to identify absences and reserved players.
+	NotifySafeToMovePlayers();
+	if (g_Phase == Transition_Finishing)
+	{
+		NormalizeSavedTeamsToActualRosters();
+		g_Phase = Transition_Idle;
+	}
 }
 
 void SaveTeams()
 {
-	ClearTeamsData();
-
 	L4DTeam winnerTeam;
 	L4DTeam loserTeam;
 	GetSavedTeamTargets(winnerTeam, loserTeam);
@@ -523,12 +515,8 @@ void SaveTeams()
 
 void FixTeams()
 {
-	bool mustFixTeams = MustFixTheTeams();
-	if (!mustFixTeams)
-	{
-		DebugPrintAll("FixTeams -> skipped enabled=%d fix=%d empty=%d", g_cvEnabled.BoolValue, g_bFixTeam, TeamsDataIsEmpty());
+	if (!MustFixTheTeams())
 		return;
-	}
 
 	DebugPrintAll("FixTeams -> starting winners=%d losers=%d", winners.Length, losers.Length);
 
@@ -539,8 +527,15 @@ void FixTeams()
 
 	SanitizeSavedTeams();
 
-	winners.MoveNonMembersToSpectator(winnerTeam);
-	losers.MoveNonMembersToSpectator(losersTeam);
+	bool movedWinners = winners.MoveNonMembersToSpectator(winnerTeam);
+	bool movedLosers = losers.MoveNonMembersToSpectator(losersTeam);
+	if (movedWinners || movedLosers)
+	{
+		// Let the engine finish creating replacement bots before any takeover.
+		if (MustFixTheTeams())
+			ScheduleFix();
+		return;
+	}
 
 	winners.MoveSpectatorsToTeam(winnerTeam);
 	losers.MoveSpectatorsToTeam(losersTeam);
@@ -563,37 +558,28 @@ void FixTeams()
 		return;
 	}
 
-	DebugPrintAll("FixTeams -> teams placed, keeping organization window active");
+	FinishTransition();
 }
 
-bool HandleBlockedTeamJoinAttempt(int client, L4DTeam team, L4DTeam oldTeam)
+void NotifyBlockedTeamJoin(int client, L4DTeam team, L4DTeam oldTeam)
 {
-	if (ClientBelongsToTeamList(client, team))
-		return false;
-
 	DebugPrintAll("BlockedJoin -> client=%N requested=%d oldteam=%d saved=%d", client, view_as<int>(team), view_as<int>(oldTeam), winners.ContainsClient(client) || losers.ContainsClient(client));
 	Call_StartForward(g_fwdBlockedJoin);
 	Call_PushCell(client);
 	Call_PushCell(view_as<int>(team));
 	Call_PushCell(view_as<int>(oldTeam));
 	Call_Finish();
-	MovePlayerToTeam(client, L4DTeam_Spectator);
-	CreateTimer(0.0, ReSpec_Timer, GetClientUserId(client));
-	DebugVerifyTeamNextFrame(client, L4DTeam_Spectator, "BlockedJoin");
 
 	bool isSuppressedByAutoAssign = IsBlockedJoinWarningSuppressed(client);
-	bool shouldAnnounce = g_cvAnnouncer.BoolValue && oldTeam != L4DTeam_Unassigned && !isSuppressedByAutoAssign;
+	bool shouldAnnounce = g_cvAnnouncer.BoolValue && !isSuppressedByAutoAssign;
 	if (isSuppressedByAutoAssign)
 		DebugPrintAll("BlockedJoin -> warning suppressed for %N due auto-assign chain", client);
 
-	if (!shouldAnnounce)
-		return true;
+	if (!shouldAnnounce || !MustFixTheTeams() || !IsRealClientInGame(client))
+		return;
 
 	CPrintToChat(client, "%t %t", "Tag", "WrongTeamDuringOrganization");
-
 	PrintMissingPlayers(client, team, false);
-
-	return true;
 }
 
 bool ClientBelongsToTeamList(int client, L4DTeam team)
@@ -661,35 +647,6 @@ void PrintMissingPlayersToAll()
 bool BuildMissingPlayersList(TeamSnapshot snapshot, L4DTeam team, char[] buffer, int maxlen)
 {
 	return snapshot != view_as<TeamSnapshot>(null) && snapshot.BuildMissingPlayersList(team, buffer, maxlen);
-}
-
-bool EnsureClientStaysSpectator(int userId, const char[] source, bool allowSpectateCommand)
-{
-	int client = GetClientOfUserId(userId);
-	if (client <= 0 || !IsClientInGame(client) || IsFakeClient(client))
-	{
-		DebugPrintAll("%s -> userid=%d missing", source, userId);
-		return false;
-	}
-
-	bool inWinners = winners.ContainsClient(client);
-	bool inLosers  = losers.ContainsClient(client);
-	DebugPrintAll("%s -> client=%N userid=%d team=%d inWinners=%d inLosers=%d", source, client, userId, view_as<int>(L4D_GetClientTeam(client)), inWinners, inLosers);
-
-	if (inWinners || inLosers || !MustFixTheTeams())
-		return false;
-
-	if (L4D_GetClientTeam(client) == L4DTeam_Spectator)
-	{
-		if (allowSpectateCommand)
-			FakeClientCommand(client, "sm_spectate");
-
-		return allowSpectateCommand;
-	}
-
-	DebugPrintAll("%s -> retrying spectator for %N team=%d", source, client, view_as<int>(L4D_GetClientTeam(client)));
-	ForcePlayerToSpectator(client, source);
-	return true;
 }
 
 void PrintMissingPlayers(int client, L4DTeam team, bool toAll)
@@ -789,30 +746,25 @@ bool SurvivorsAreWinning()
 	return survivorScore >= infectedScore;
 }
 
+bool CanOrganize()
+{
+	return g_cvEnabled.BoolValue && L4D_HasMapStarted() && L4D_IsVersusMode()
+		&& !InSecondHalfOfRound() && !IsNewGame() && !L4D_HasAnySurvivorLeftSafeArea();
+}
+
 bool MustFixTheTeams()
 {
-	return g_cvEnabled.BoolValue && g_bFixTeam && !TeamsDataIsEmpty();
+	return g_Phase == Transition_Organizing && CanOrganize() && !TeamsDataIsEmpty();
 }
 
-void EnableFixTeam()
+void StopOrganization(TransitionPhase next)
 {
-	bool wasActive = g_bFixTeam;
-	g_bFixTeam	   = true;
-	DebugPrintAll("EnableFixTeam -> fixTeam=1");
-
-	if (!wasActive)
-	{
-		Call_StartForward(g_fwdOrganizationStart);
-		Call_Finish();
-	}
-}
-
-void DisableFixTeam()
-{
-	bool wasActive = g_bFixTeam;
-	g_bFixTeam	   = false;
-	DebugPrintAll("DisableFixTeam -> fixTeam=0");
-
+	delete g_hFixTimer;
+	delete g_hDeadline;
+	bool wasActive = g_Phase == Transition_Organizing;
+	if (g_Phase != Transition_Idle)
+		DebugPrintAll("StopOrganization -> phase=%d next=%d", g_Phase, next);
+	g_Phase = next;
 	if (wasActive)
 	{
 		Call_StartForward(g_fwdOrganizationEnd);
@@ -820,11 +772,18 @@ void DisableFixTeam()
 	}
 }
 
+void CancelTransition()
+{
+	StopOrganization(Transition_Idle);
+	ClearTeamsData();
+}
+
 void ClearTeamsData()
 {
 	DebugPrintAll("ClearTeamsData -> winners=%d losers=%d", winners.Length, losers.Length);
 	winners.Clear();
 	losers.Clear();
+	g_smSavedPlayerNames.Clear();
 	ClearAbandonedPlayersCache();
 	ResetBlockedJoinWarningSuppression();
 }
@@ -899,7 +858,7 @@ void DebugVerifyTeamNextFrame_Frame(DataPack pack)
 
 void MovePlayerToTeam(int client, L4DTeam team)
 {
-	if (!IsRealClientInGame(client))
+	if (!MustFixTheTeams() || !IsRealClientInGame(client) || IsClientInKickQueue(client))
 	{
 		DebugPrintAll("MovePlayerToTeam -> skipped invalid client=%d target=%d", client, view_as<int>(team));
 		return;
@@ -937,13 +896,13 @@ void MovePlayerToTeam(int client, L4DTeam team)
 		ChangeClientTeam(client, view_as<int>(L4DTeam_Unassigned));
 
 		client = GetClientOfUserId(userId);
-		if (!IsRealClientInGame(client) || L4D_GetClientTeam(client) != L4DTeam_Unassigned)
+		if (!MustFixTheTeams() || !IsRealClientInGame(client) || L4D_GetClientTeam(client) != L4DTeam_Unassigned)
 			return;
 
 		// Team-change callbacks can remove the bot or reserve it for another player.
 		bot = GetClientOfUserId(botUserId);
-		if (IsSurvivorBot(bot) && L4D_GetIdlePlayerOfBot(bot) <= 0
-			&& L4D_SetHumanSpec(bot, client) && L4D_TakeOverBot(client))
+		if (IsSurvivorBot(bot) && !IsClientInKickQueue(bot) && L4D_GetIdlePlayerOfBot(bot) <= 0
+			&& L4D_SetHumanSpec(bot, client) && MustFixTheTeams() && L4D_TakeOverBot(client))
 		{
 			DebugPrintAll("MovePlayerToTeam -> userid=%d took over survivor bot userid=%d", userId, botUserId);
 			return;
@@ -951,7 +910,7 @@ void MovePlayerToTeam(int client, L4DTeam team)
 
 		DebugPrintAll("MovePlayerToTeam -> takeover failed or bot no longer available, userid=%d bot userid=%d", userId, botUserId);
 		client = GetClientOfUserId(userId);
-		if (IsRealClientInGame(client) && L4D_GetClientTeam(client) == L4DTeam_Unassigned)
+		if (MustFixTheTeams() && IsRealClientInGame(client) && L4D_GetClientTeam(client) == L4DTeam_Unassigned)
 			ChangeClientTeam(client, view_as<int>(previousTeam));
 		return;
 	}
@@ -988,7 +947,7 @@ int FindFreeSurvivorBot(bool &hasSurvivorBots)
 			continue;
 
 		hasSurvivorBots = true;
-		if (L4D_GetIdlePlayerOfBot(client) <= 0)
+		if (!IsClientInKickQueue(client) && L4D_GetIdlePlayerOfBot(client) <= 0)
 			return client;
 	}
 
