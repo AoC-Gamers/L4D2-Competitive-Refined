@@ -38,6 +38,14 @@ The 14 AoC profiles retain native scoring. WitchParty adds its own bonus through
 
 The 25 SirPlease profiles load `optional/l4d2_hybrid_scoremod.smx`. Each family sets `confogl_addcvar smplus_mode` once in its shared settings or its own CFG. Apex, Deadman and Promod Elite use `0`. Acemod RV and Equilibrium use `1`. The other five families use `2`. Smaller team variants inherit the parent settings. See the [ConVar migration table](../docs/aoc-migration.md#scoring).
 
+## Static bosses in Versus
+
+Each Versus profile, including each team size, reads its own `mapinfo.txt`. Set `"static_tank_map" "1"` or `"static_witch_map" "1"` in the chapter section to disable the corresponding flow spawn. Keep both flags when the map supplies both bosses. Leave unrelated flow limits and finale commands in place.
+
+A chapter that only needs these flags can omit saferoom coordinates. [L4D2Lib](../plugins/l4d2lib/README.md#mapinfo) can still estimate the start from four first aid kits. Update the library and [saferoom detector](../plugins/l4d2_saferoom_detect/README.md) with these profiles.
+
+[Witch and Tankifier](../plugins/witch_and_tankifier/README.md#static-bosses-in-versus) still accepts `static_tank_map <map>` and `static_witch_map <map>` for additional registrations. Keep `reset_static_maps` in the unload CFG to clear those registrations. It leaves the selected profile’s flags intact.
+
 ## Water slowdown
 
 Deadman and ProMod Elite load [L4D2 Water Slowdown](../plugins/l4d2_water_slowdown/README.md) after Confogl. Keep `confogl_addcvar confogl_waterslowdown 1` in their match settings. Omit both the plugin and its ConVars in the other profiles. The separate [Slowdown Control](../plugins/l4d2_slowdown_control/README.md) still sets the water speed limits during Tank fights.

@@ -81,6 +81,7 @@
 	}
 	"c1m4_atrium"
 	{
+		"static_tank_map"	"1"
 		"start_point"		"-2207.119141 -4694.244141 615.226318"
 		"end_point"			"-4467.291016 -4060.759277 88.031250"
 		"start_dist"		"50.000000"
@@ -348,6 +349,8 @@
 	}
 	"c4m5_milltown_escape"
 	{
+		"static_tank_map"	"1"
+		"static_witch_map"	"1"
 		"start_point"		"-3378.816895 7770.011230 182.031250"
 		"end_point"			"-6006.484375 7381.770508 192.909409"
 		"start_dist"		"50.000000"
@@ -443,6 +446,8 @@
 	}
 	"c5m5_bridge"
 	{
+		"static_tank_map"	"1"
+		"static_witch_map"	"1"
 		"start_point"		"-11921.506836 5976.045410 547.226318"
 		"start_dist"		"70.112122"
 		"start_extra_dist"	"264.157257"
@@ -455,6 +460,7 @@
 //=============== The Passing (C6) 短暂时刻
 	"c6m1_riverbank"
 	{
+		"static_witch_map"	"1"
 		"start_point"		"930.36016 3843.36181 94.029960"
 		"end_point"			"-4140.35009 1483.70129 765.001281"
 		"start_dist"		"50.000000"
@@ -494,6 +500,7 @@
 	}
 	"c6m3_port"
 	{
+		"static_tank_map"	"1"
 		"start_point"		"-2259.96948 -606.96893 -214.962753"
 		"end_point"			"-283.08215 -823.07836 37.001598"
 		"start_dist"		"50.000000"
@@ -509,6 +516,7 @@
 //=============== The Sacrifice (C7) 消逝
 	"c7m1_docks"
 	{
+		"static_tank_map"	"1"
 		"start_point"		"13552.489258 2207.394043 5.524101"
 		"end_point"			"1975.615234 2353.251465 270.336121"
 		"start_dist"		"75.000000"
@@ -534,6 +542,7 @@
 	}
 	"c7m3_port"
 	{
+		"static_tank_map"	"1"
 		"start_point"		"960.031250 3247.345459 262.430115"
 		"end_point"			"-272.031250 -834.873291 97.001595"
 		"start_dist"		"75.000000"
@@ -955,6 +964,7 @@
 	}
 	"c13m4_cutthroatcreek"
 	{
+		"static_tank_map"	"1"
 		"start_point"		"-3374.723633 -9166.667969 396.031250"
 		"start_dist"		"84.812645"
 		"start_extra_dist"	"349.184357"
@@ -1134,6 +1144,8 @@
 	}
 	"cdta_05finalroad"
 	{
+		"static_tank_map"	"1"
+		"static_witch_map"	"1"
 		"start_point"		"-11259.937500 -12213.681641 1048.943604"
 		"start_dist"		"191.200378"
 		"start_extra_dist"	"269.938385"
@@ -1431,6 +1443,7 @@
 	}
 	"l4d2_stadium5_stadium"
 	{
+		"static_witch_map"	"1"
 		"start_point"		"7589.871094 -5110.670898 12.781250"
 		"start_dist"		"169.033142"
 		"start_extra_dist"	"349.691711"
@@ -1520,6 +1533,7 @@
 //=============== Haunted Forest 战栗森林
 	"hf01_theforest"
 	{
+		"static_witch_map"	"1"
 		"start_point"		"-10749.938477 4779.373535 0.445169"
 		"start_dist"		"212.760223"
 		"start_extra_dist"	"261.492371"
@@ -1545,6 +1559,7 @@
 	}
 	"hf04_escape"
 	{
+		"static_witch_map"	"1"
 		"start_point"		"121.300797 -15342.977539 -136.968750"
 		"start_dist"		"161.615570"
 		"start_extra_dist"	"409.378784"
@@ -1655,6 +1670,7 @@
 	}
 	"l4d_dbd2dc_new_dawn"
 	{
+		"static_tank_map"	"1"
 		"start_point"		"-3574.833740 2068.519531 -1279.968750"
 		"start_dist"		"132.993073"
 		"start_extra_dist"	"306.183685"
@@ -1712,6 +1728,7 @@
 	}
 	"uf4_airfield"
 	{
+		"static_tank_map"	"1"
 		"start_point"		"-3001.363525 1736.132202 28.067249"
 		"start_dist"		"172.756744"
 		"start_extra_dist"	"123.117989"
@@ -2198,6 +2215,7 @@
 	}
 	"l4d2_diescraper4_top_361"
 	{
+		"static_tank_map"	"1"
 		"start_point"		"-10.403743 -485.376556 -497.968750"
 		"end_point"			"1307.318848 3.531982 -68.582138"
 		"start_dist"		"50.000000"
@@ -2540,6 +2558,8 @@
 //=============== Dark Carnival Remix 官图C2改
 	"dkr_m1_motel"
 	{
+		"static_tank_map"	"1"
+		"static_witch_map"	"1"
 		"start_point"		"10893.254883 -4504.161133 -540.146729"
 		"end_point"			"-8153.598145 745.629883 -1004.968750"
 		"start_dist"		"150.000000"
@@ -2548,6 +2568,8 @@
 	}
 	"dkr_m2_carnival"
 	{
+		"static_tank_map"	"1"
+		"static_witch_map"	"1"
 		"start_point"		"9164.375977 461.308594 -84.740158"
 		"end_point"			"-1382.029175 7025.711914 96.031250"
 		"start_dist"		"100.000000"
@@ -2557,6 +2579,8 @@
 	}
 	"dkr_m3_tunneloflove"
 	{
+		"static_tank_map"	"1"
+		"static_witch_map"	"1"
 		"start_point"		"1349.780151 -5061.177734 40.031250"
 		"end_point"			"-3580.425049 5903.968750 -57.968750"
 		"start_dist"		"100.000000"
@@ -2566,6 +2590,8 @@
 	}
 	"dkr_m4_ferris"
 	{
+		"static_tank_map"	"1"
+		"static_witch_map"	"1"
 		"start_point"		"-2594.930664 -11012.232422 70.031250"
 		"end_point"			"-3551.237793 4287.419922 -277.905365"
 		"start_dist"		"100.000000"
@@ -2575,6 +2601,8 @@
 	}
 	"dkr_m5_stadium"
 	{
+		"static_tank_map"	"1"
+		"static_witch_map"	"1"
 		"start_point"		"-3571.710693 4293.029785 -277.905365"
 		"end_point"			"1301.486084 2320.458008 -272.820740"
 		"start_dist"		"200.000000"
@@ -2622,6 +2650,7 @@
 	}
 	"dprm5_milltown_escape"
 	{
+		"static_tank_map"	"1"
 		"start_point"		"-3455.657471 7796.145020 120.031250"
 		"end_point"			"-6443.983887 6488.218262 100.031250"
 		"start_dist"		"500.000000"
@@ -2975,6 +3004,8 @@
 	}
 	"x1m5_salvation"
 	{
+		"static_tank_map"	"1"
+		"static_witch_map"	"1"
 		"start_point"		"3724.242188 -3920.156982 -841.968750"
 		"end_point"			"6660.927246 -2910.637695 -1017.968750"
 		"start_dist"		"300.000000"
@@ -3046,6 +3077,7 @@
 	}
 	"dcr_m4_atrium"
 	{
+		"static_tank_map"	"1"
 		"start_point"		"-2207.119141 -4694.244141 615.226318"
 		"end_point"			"-4467.291016 -4060.759277 88.031250"
 		"start_dist"		"50.000000"
@@ -3103,6 +3135,7 @@
 	}
 	"dc2025_4"
 	{
+		"static_tank_map"	"1"
 		"max_distance"		"600"
 		"ItemLimits"
 		{
@@ -3119,6 +3152,7 @@
 	}
 	"dc2025_5"
 	{
+		"static_tank_map"	"1"
 		"ItemLimits"
 		{
 			"pain_pills" "6"
@@ -3188,6 +3222,12 @@
 		{
 			"pain_pills"    "5"
 		}
+	}
+
+	// Static bosses on maps without saferoom coordinates.
+	"l4d2_darkblood04_extraction"
+	{
+		"static_tank_map"	"1"
 	}
 
 //-------- ↓↓↓ you can add custom info here ↓↓↓

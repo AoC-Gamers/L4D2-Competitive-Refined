@@ -8,6 +8,7 @@
 
 ### Refined integration — 2026-12-25
 
+- Move static Tank and Witch registrations from the shared settings to the per-map flags in `mapinfo.txt` for `practiceogl`. Tankifier reads the same map lists through L4D2Lib.
 - Load `l4d_boss_percent.smx` alone for boss percentages and survivor progress. It now handles the private `!cur` and `!current` commands previously provided by `current.smx`.
 
 ### Refined integration — 2026-12-19
