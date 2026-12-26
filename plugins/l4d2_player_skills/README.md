@@ -4,6 +4,10 @@ Detects special plays and reports Tank and Witch damage. Use `!skills` for a pla
 
 Build with `make deps-smx` and `make build-smx`. The ZIP installs `optional/l4d2_player_skills.smx` under `competitive/addons/sourcemod/plugins/` and the matching translation file. Follow the [profile load order](../../cfg/README.md#player-skills-and-stats) in each mode’s `shared_plugins.cfg`. Consumers use [<l4d2_player_skills>](scripting/include/l4d2_player_skills.inc).
 
+## Tank transfers and deaths
+
+An aborted `player_death` during a pass leaves the Tank session open. Without Tank Control EQ, Player Skills follows the replacement through Left 4 DHooks and confirms the new controller in game. With Tank Control EQ, `TankControl_OnTankEnded` can confirm a death even if the old controller has disconnected. Player Skills waits one frame for a matching game event before closing without killer credit. The round lifecycle still determines wipes and escapes.
+
 ## Damage per infected life
 
 `PlayerSkills_GetSiLifeDamage(infected, survivor)` reads the damage attributed to that survivor during the special infected's current life. Pass client indexes. The native returns zero outside live play, for invalid clients, dead infected, Tanks or missing damage. It leaves the counters intact. [Player Stats](../l4d2_player_stats/README.md#pin-damage-report) queries this native on capture.

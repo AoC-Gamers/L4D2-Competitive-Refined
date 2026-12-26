@@ -2,8 +2,12 @@
 
 ## 1.2.2 — 2026-12-26
 
-- Keep Tank damage and control history across aborted deaths during transfers, including direct passes without Tank Control EQ.
-- Reconcile `TankControl_OnTankEnded` with `player_death` once per Tank. Preserve survivor kill credit and let the round lifecycle determine wipes and escapes.
+- Keep accumulated damage and controller history when the outgoing Tank triggers `player_death` with `abort=1`. Ignore late events from the previous controller so they cannot reopen the session.
+- Use `TankControl_OnTankEnded` to confirm a death even if the controller has disconnected. If Tank Control EQ reports the death first, allow one frame for `player_death` to identify the killer. Close the session once, without awarding a kill if the attacker is unknown.
+- Discard Tank Control IDs when the library unloads so a reused ID cannot close an unrelated session. Round-end events still distinguish a survivor wipe from an escape.
+- Keep Tank Control EQ optional. Without it, Player Skills uses Left 4 DHooks to follow direct passes even when the game skips `tank_spawn`.
+
+Update `l4d2_player_skills.smx` in place. Existing configurations and Player Stats consumers require no changes.
 
 ## 1.2.1 — 2026-12-26
 
