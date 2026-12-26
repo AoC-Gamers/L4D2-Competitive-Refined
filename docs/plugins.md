@@ -4,13 +4,13 @@
 
 Paths below are relative to `competitive/addons/sourcemod/plugins/`. Each link opens the component README. SourceMod scans the root, `fixes/` and `anticheat/` at startup. A match can unload these plugins and load a different set. The `optional/` directory requires explicit loading. Keep its plugins there until a profile selects them.
 
-The [Match Vote menu](../plugins/match_vote/configs/matchmodes.txt) lists the [39 competitive profiles](../cfg/README.md#competitive-profiles). The 14 AoC profiles retain native scoring. The 25 SirPlease profiles use [Scoremod+](aoc-migration.md#scoring). The two older optional providers remain available for custom installations. Load just one provider at a time.
+The [Match Vote menu](../plugins/match_vote/configs/matchmodes.txt) lists the [39 competitive profiles](../cfg/README.md#competitive-profiles). The 14 AoC profiles retain native scoring. The 25 SirPlease profiles use [Scoremod+](aoc-migration.md#scoring). See [historical plugins](#historical-plugins-11) for retired providers and their replacements.
 
 The API column lists public headers from each component. A header dependency can be mandatory at compile time while its plugin is optional at runtime. See [metadata](metadata.md) and the individual plugin notes. Shared gamedata ships once with the owner linked from each consumer.
 
 ## Imported versions
 
-The initial import used the source at [SirPlease revision 85139a24](https://github.com/SirPlease/L4D2-Competitive-Rework/tree/85139a242fafc913add3862c7066880b0ed9b991/addons/sourcemod/scripting). At that revision, 19 of the 230 published SMX files report a different version from the matching source build. For example, Plugin Manager reports `2.0.0` in the upstream binary and `1.0` when compiled from source. Refined builds all plugins locally. The [AoC integration](aoc-migration.md) lists the adaptations and upgrade steps. The [Tickrate Fixes variant](gravity.md) preserves the server’s gravity setting. The two entries with `git-` versions have no declared plugin version.
+The initial import used the source at [SirPlease revision 85139a24](https://github.com/SirPlease/L4D2-Competitive-Rework/tree/85139a242fafc913add3862c7066880b0ed9b991/addons/sourcemod/scripting). At that revision, 19 of the 230 published SMX files report a different version from the matching source build. For example, Plugin Manager reports `2.0.0` in the upstream binary and `1.0` when compiled from source. Refined builds all packaged plugins locally. The [AoC integration](aoc-migration.md) lists the adaptations and upgrade steps. The [Tickrate Fixes variant](gravity.md) preserves the server’s gravity setting. The two entries with `git-` versions have no declared plugin version.
 
 ## Plugin root (5)
 
@@ -103,7 +103,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`anticheat/l4d2_cvar_tracking.smx`](../plugins/l4d2_cvar_tracking/README.md) | `1.1.1` | — |
 | [`anticheat/l4d2_noghostcheat.smx`](../plugins/l4d2_noghostcheat/README.md) | `1.1` | — |
 
-## Optional plugins (168)
+## Optional plugins (165)
 
 | Server path | Version | Public API |
 | --- | --- | --- |
@@ -124,7 +124,6 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/checkpoint-rage-control.smx`](../plugins/checkpoint-rage-control/README.md) | `0.3.2` | — |
 | [`optional/christmas_surprise.smx`](../plugins/christmas_surprise/README.md) | `1.1.1` | — |
 | [`optional/coinflip.smx`](../plugins/coinflip/README.md) | `1.1.0` | — |
-| [`optional/current.smx`](../plugins/current/README.md) | `2.0.7` | — |
 | [`optional/despawn_health.smx`](../plugins/despawn_health/README.md) | `1.3.2` | — |
 | [`optional/eq_finale_tanks.smx`](../plugins/eq_finale_tanks/README.md) | `2.5.2` | — |
 | [`optional/finale_tank_blocker.smx`](../plugins/finale_tank_blocker/README.md) | `2.1` | — |
@@ -155,8 +154,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/l4d2_horde.smx`](../plugins/l4d2_horde/README.md) | `1.3.1` | — |
 | [`optional/l4d2_horde_equaliser.smx`](../plugins/l4d2_horde_equaliser/README.md) | `3.0.11` | — |
 | [`optional/l4d2_hunter_no_deadstops.smx`](../plugins/l4d2_hunter_no_deadstops/README.md) | `1.0.3` | — |
-| [`optional/l4d2_hybrid_scoremod.smx`](../plugins/l4d2_hybrid_scoremod/README.md) | `3.0.1` | `l4d2_hybrid_scoremod.inc` |
-| [`optional/l4d2_hybrid_scoremod_zone.smx`](../plugins/l4d2_hybrid_scoremod_zone/README.md) | `2.2.8` | — |
+| [`optional/l4d2_hybrid_scoremod.smx`](../plugins/l4d2_hybrid_scoremod/README.md) | `3.0.2` | `l4d2_hybrid_scoremod.inc` |
 | [`optional/l4d2_jockey_skeet.smx`](../plugins/l4d2_jockey_skeet/README.md) | `1.4` | — |
 | [`optional/l4d2_ladder_rambos.smx`](../plugins/l4d2_ladder_rambos/README.md) | `4.2.1` | — |
 | [`optional/l4d2_ledgeblock.smx`](../plugins/l4d2_ledgeblock/README.md) | `1.0` | — |
@@ -182,7 +180,6 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/l4d2_saferoom_detect.smx`](../plugins/l4d2_saferoom_detect/README.md) | `0.1.2` | `l4d2_saferoom_detect.inc` |
 | [`optional/l4d2_saferoom_item_remove.smx`](../plugins/l4d2_saferoom_item_remove/README.md) | `1.1.1` | — |
 | [`optional/l4d2_scav_gascan_selfburn.smx`](../plugins/l4d2_scav_gascan_selfburn/README.md) | `3.0.2` | — |
-| [`optional/l4d2_scoremod.smx`](../plugins/l4d2_scoremod/README.md) | `1.1.3` | `l4d2_scoremod.inc` |
 | [`optional/l4d2_setscores.smx`](../plugins/l4d2_setscores/README.md) | `1.5.3` | — |
 | [`optional/l4d2_si_ffblock.smx`](../plugins/l4d2_si_ffblock/README.md) | `2.1` | — |
 | [`optional/l4d2_si_staggers.smx`](../plugins/l4d2_si_staggers/README.md) | `1.3` | — |
@@ -261,7 +258,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/simple_witch_bonus.smx`](../plugins/simple_witch_bonus/README.md) | `0.9.3` | — |
 | [`optional/slots_vote.smx`](../plugins/slots_vote/README.md) | `1.0` | — |
 | [`optional/smart_ai_rock.smx`](../plugins/smart_ai_rock/README.md) | `1.1` | — |
-| [`optional/spechud.smx`](../plugins/spechud/README.md) | `3.10.1` | — |
+| [`optional/spechud.smx`](../plugins/spechud/README.md) | `3.10.3` | — |
 | [`optional/specrates.smx`](../plugins/specrates/README.md) | `1.3.2` | `specrates.inc` |
 | [`optional/staggersolver.smx`](../plugins/staggersolver/README.md) | `2.4` | — |
 | [`optional/starting_items.smx`](../plugins/starting_items/README.md) | `2.2.2` | — |
@@ -275,3 +272,21 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/witch_glow.smx`](../plugins/witch_glow/README.md) | `1.1` | — |
 | [`optional/witch_prevent_target_loss.smx`](../plugins/witch_prevent_target_loss/README.md) | `1.1.1` | — |
 | [`optional/witchparty_rework.smx`](../plugins/witchparty_rework/README.md) | `2.4.2` | — |
+
+## Historical plugins (11)
+
+These plugins are obsolete in Refined. Their sources, changelogs and credits remain in the repository. The build skips their entry points and the server ZIP excludes their binaries and resources. Remove stale loads from custom profiles when upgrading.
+
+| Archived source | Replacement | Migration |
+| --- | --- | --- |
+| [`current`](../plugins/current/README.md) | [Boss Percents](../plugins/l4d_boss_percent/README.md) | Version 3.4.0 handles both `!cur` and `!current`. Remove the separate Current load and install the four Boss Percents translations. |
+| [`l4d2_skill_detect`](../plugins/l4d2_skill_detect/README.md) | [Player Skills](../plugins/l4d2_player_skills/README.md) | Migrate skill event consumers to the Player Skills API. |
+| [`l4d2_stats`](../plugins/l4d2_stats/README.md) | [Player Skills](../plugins/l4d2_player_skills/README.md) | Use the skill announcements in Player Skills for in-game chat. |
+| [`l4d_tank_damage_announce`](../plugins/l4d_tank_damage_announce/README.md) | [Player Skills](../plugins/l4d2_player_skills/README.md) | Remove the standalone Tank damage report to avoid duplicate announcements. |
+| [`l4d_witch_damage_announce`](../plugins/l4d_witch_damage_announce/README.md) | [Player Skills](../plugins/l4d2_player_skills/README.md) | Remove the standalone Witch damage report to avoid duplicate announcements. |
+| [`1v1_skeetstats`](../plugins/1v1_skeetstats/README.md) | [Player Stats](../plugins/l4d2_player_stats/README.md) | Keep [1v1](../plugins/1v1/README.md) loaded for gameplay and set `sm_stats_1v1 1` for `!skeets` and the end-of-half report. |
+| [`l4d2_nosey_parker`](../plugins/l4d2_nosey_parker/README.md) | [Player Stats](../plugins/l4d2_player_stats/README.md) | Set `sm_stats_damage_report 1` for the pin damage report used in the original 2v2 and 3v3 profiles. |
+| [`l4d2_playstats`](../plugins/l4d2_playstats/README.md) | [Player Stats](../plugins/l4d2_player_stats/README.md) | Remove the separate PlayStats load when migrating statistics and MVP reports. |
+| [`survivor_mvp`](../plugins/survivor_mvp/README.md) | [Player Stats](../plugins/l4d2_player_stats/README.md) | Remove the separate Survivor MVP load to avoid duplicate reports. |
+| [`l4d2_hybrid_scoremod_zone`](../plugins/l4d2_hybrid_scoremod_zone/README.md) | [Scoremod+](../plugins/l4d2_hybrid_scoremod/README.md) | Replace the standalone load with `optional/l4d2_hybrid_scoremod.smx` and set `confogl_addcvar smplus_mode 2` for Zone scoring. |
+| [`l4d2_scoremod`](../plugins/l4d2_scoremod/README.md) | [Scoremod+](../plugins/l4d2_hybrid_scoremod/README.md) | Replace the standalone load with `optional/l4d2_hybrid_scoremod.smx` and set `confogl_addcvar smplus_mode 0` for legacy health scoring. |

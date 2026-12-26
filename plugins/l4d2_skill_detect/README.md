@@ -1,16 +1,20 @@
 # Skill Detection (skeets, crowns, levels)
 
-Detects and reports skeets, crowns, levels, highpounces, etc.
+**Obsolete in Refined.** The repository retains the source for historical reference. The default build and server ZIP exclude this plugin and its resources.
 
-Build with `make deps-smx` and `make build-smx` from the repository root. The server ZIP installs `addons/sourcemod/plugins/optional/l4d2_skill_detect.smx` under `competitive/`.
+Use [Player Skills](../l4d2_player_skills/README.md). Migrate skill event consumers to the Player Skills API.
+
+[Changelog](CHANGELOG.md)
+
+## Historical interface
+
+Detects and reports skeets, crowns, levels, highpounces, etc.
 
 Public API files include [l4d2_skill_detect.inc](scripting/include/l4d2_skill_detect.inc).
 
 Required providers declared by the SMX include `left4dhooks.smx`, `sdkhooks.ext`, `sdktools.ext`.
 
-The package includes [translations](translations/).
-
-[Changelog](CHANGELOG.md)
+The repository retains [translations](translations/).
 
 ## Credits and source code
 

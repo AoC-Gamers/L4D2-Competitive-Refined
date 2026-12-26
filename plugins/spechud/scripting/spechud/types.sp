@@ -3,16 +3,6 @@
 #define SPECHUD_DRAW_INTERVAL 1.0
 #define TRANSLATION_FILE "spechud.phrases"
 
-#define LIBRARY_READYUP "readyup"
-#define LIBRARY_PAUSE "pause"
-#define LIBRARY_L4D_BOSS_PERCENT "l4d_boss_percent"
-#define LIBRARY_L4D2_HYBRID_SCOREMOD "l4d2_hybrid_scoremod"
-#if !defined LIBRARY_L4D_TANK_CONTROL_EQ
-	#define LIBRARY_L4D_TANK_CONTROL_EQ "l4d_tank_control_eq"
-#endif
-#define LIBRARY_LERP_MONITOR "lerpmonitor"
-#define LIBRARY_WITCH_AND_TANKIFIER "witch_and_tankifier"
-
 int g_iGamemode;
 
 ConVar g_cvSurvivorLimit;
@@ -197,13 +187,13 @@ enum struct RuntimeState
 	 */
 	void Refresh()
 	{
-		this.readyUp = LibraryExists(LIBRARY_READYUP);
-		this.pause = LibraryExists(LIBRARY_PAUSE);
-		this.l4dBossPercent = LibraryExists(LIBRARY_L4D_BOSS_PERCENT);
-		this.hybridScoremod = LibraryExists(LIBRARY_L4D2_HYBRID_SCOREMOD) && HasScoreSnapshots();
+		this.readyUp = LibraryExists(READYUP_LIBRARY);
+		this.pause = LibraryExists(PAUSE_LIBRARY);
+		this.l4dBossPercent = LibraryExists(L4D2_BOSS_PERCENTS_LIBRARY);
+		this.hybridScoremod = LibraryExists(L4D2_HYBRID_SCOREMOD_LIBRARY) && HasScoreSnapshots();
 		this.tankControlEq = LibraryExists(LIBRARY_L4D_TANK_CONTROL_EQ);
-		this.lerpMonitor = LibraryExists(LIBRARY_LERP_MONITOR);
-		this.witchAndTankifier = LibraryExists(LIBRARY_WITCH_AND_TANKIFIER);
+		this.lerpMonitor = LibraryExists(LERPMONITOR_LIBRARY);
+		this.witchAndTankifier = LibraryExists(WITCH_AND_TANKIFIER_LIBRARY);
 	}
 }
 

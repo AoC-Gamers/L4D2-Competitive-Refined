@@ -246,8 +246,7 @@ def check_mapinfo(profile, loads):
     if "left4dhooks.smx" not in loads[:index]:
         raise ValueError(f"{profile}: load Left 4 DHooks before L4D2Lib")
     consumers = {"confoglcompmod.smx", "optional/l4d2_saferoom_detect.smx",
-                 "optional/l4d2_hybrid_scoremod.smx", "optional/l4d2_hybrid_scoremod_zone.smx",
-                 "optional/l4d2_scoremod.smx", "optional/l4d2_horde_equaliser.smx",
+                 "optional/l4d2_hybrid_scoremod.smx", "optional/l4d2_horde_equaliser.smx",
                  "optional/witch_and_tankifier.smx"}
     for plugin in loads[:index]:
         if plugin in consumers:
@@ -279,17 +278,13 @@ def check_profile(profile, loads, settings, off):
         before = loads[:loads.index("optional/holdout_bonus.smx")]
         if "optional/l4d2_penalty_bonus.smx" not in before:
             raise ValueError(f"{profile}: load Penalty Bonus before Holdout Bonus")
-    scoring = {"optional/l4d2_scoremod.smx", "optional/l4d2_hybrid_scoremod.smx",
-               "optional/l4d2_hybrid_scoremod_zone.smx"}
-    selected = scoring.intersection(loads)
-    # Modes using the game's scoring need no Scoremod provider.
-    if len(selected) > 1:
-        raise ValueError(f"{profile}: multiple scoring plugins")
+    # Profiles using native scoring do not load Scoremod+.
+    uses_scoremod = "optional/l4d2_hybrid_scoremod.smx" in loads
     for words in settings:
         name = words[0].lower()
         if name in ("confogl_addcvar", "sm_cvar") and len(words) > 1:
             name = words[1].lower()
-        if name.startswith("smplus_") and not selected:
+        if name.startswith("smplus_") and not uses_scoremod:
             raise ValueError(f"{profile}: {name} requires a scoring plugin")
         if name in RETIRED_PROFILE_CVARS:
             raise ValueError(f"{profile}: obsolete profile ConVar {name}")
@@ -298,7 +293,7 @@ def check_profile(profile, loads, settings, off):
             raise ValueError(f"{profile}: {name} requires {provider}")
         if any(word.lower().startswith("confogl_sm_") for word in words[:2]):
             raise ValueError(f"{profile}: obsolete Confogl scoring ConVar")
-    if "optional/l4d2_hybrid_scoremod.smx" in selected:
+    if uses_scoremod:
         modes = []
         for words in settings:
             if len(words) < 2 or words[0].lower() != "confogl_addcvar":

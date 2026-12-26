@@ -1,8 +1,14 @@
 # Witch Damage Announce
 
-Print Witch Damage to chat.
+**Obsolete in Refined.** The repository retains the source for historical reference. The default build and server ZIP exclude this plugin and its resources.
 
-Build with `make deps-smx` and `make build-smx` from the repository root. The server ZIP installs `addons/sourcemod/plugins/optional/l4d_witch_damage_announce.smx` under `competitive/`.
+Use [Player Skills](../l4d2_player_skills/README.md). Remove the standalone Witch damage report to avoid duplicate announcements.
+
+[Changelog](CHANGELOG.md)
+
+## Historical interface
+
+Print Witch Damage to chat.
 
 Required providers declared by the SMX include `sdkhooks.ext`, `sdktools.ext`.
 

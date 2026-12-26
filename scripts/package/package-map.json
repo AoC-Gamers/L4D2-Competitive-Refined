@@ -182,10 +182,6 @@
   "plugins/coinflip": {
     "licenses": ["LICENSE"]
   },
-  "plugins/current": {
-    "translations": ["chi/current.phrases.txt", "current.phrases.txt", "es/current.phrases.txt", "pt/current.phrases.txt"],
-    "licenses": ["LICENSE"]
-  },
   "plugins/despawn_health": {
     "licenses": ["LICENSE"]
   },
@@ -354,9 +350,6 @@
     "translations": ["es/l4d2_hybrid_scoremod.phrases.txt", "l4d2_hybrid_scoremod.phrases.txt"],
     "licenses": ["LICENSE"]
   },
-  "plugins/l4d2_hybrid_scoremod_zone": {
-    "licenses": ["LICENSE"]
-  },
   "plugins/l4d2_incap_fire_fix": {
     "licenses": ["LICENSE"]
   },
@@ -483,9 +476,6 @@
   "plugins/l4d2_scav_gascan_selfburn": {
     "data": ["l4d2_scav_gascan_selfburn.cfg"],
     "translations": ["chi/l4d2_scav_gascan_selfburn.phrases.txt", "es/l4d2_scav_gascan_selfburn.phrases.txt", "l4d2_scav_gascan_selfburn.phrases.txt"],
-    "licenses": ["LICENSE"]
-  },
-  "plugins/l4d2_scoremod": {
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_script_cmd_swap": {

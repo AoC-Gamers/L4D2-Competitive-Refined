@@ -8,4 +8,8 @@
 	{
 		"es"		"{green}%d%%{default}"
 	}
+	"CurrentUnavailable"
+	{
+		"es"		"No disponible"
+	}
 }

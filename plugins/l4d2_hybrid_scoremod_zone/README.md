@@ -1,14 +1,18 @@
-# L4D2 Scoremod+
+# L4D2 Scoremod+ (standalone Zone)
 
-The next generation scoring mod.
+**Obsolete in Refined.** The repository retains the source for historical reference. The default build and server ZIP exclude this plugin and its resources.
 
-Build with `make deps-smx` and `make build-smx` from the repository root. The server ZIP installs `addons/sourcemod/plugins/optional/l4d2_hybrid_scoremod_zone.smx` under `competitive/`.
+Use [Scoremod+](../l4d2_hybrid_scoremod/README.md). Replace the standalone load with `optional/l4d2_hybrid_scoremod.smx` and set `confogl_addcvar smplus_mode 2` for Zone scoring.
+
+[Changelog](CHANGELOG.md)
+
+## Historical interface
 
 Player commands include `sm_bonus`, `sm_damage`, `sm_health`, `sm_mapinfo`.
 
 Required providers declared by the SMX include `l4d2lib.smx`, `left4dhooks.smx`, `sdkhooks.ext`, `sdktools.ext`.
 
-Use only one hybrid scoring variant per profile. Both export the same `SMPlus_*` natives. This upstream file registers `l4d2_hybrid_scoremod` as its library name. Check consumers that use `LibraryExists`.
+The archived [Zone include](scripting/include/l4d2_hybrid_scoremod_zone.inc) declares six bonus natives. This implementation registered the same `l4d2_hybrid_scoremod` library name as Scoremod+ and lacked the snapshot API.
 
 ## Credits and source code
 

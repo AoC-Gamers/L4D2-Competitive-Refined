@@ -100,7 +100,7 @@ public Plugin myinfo =
 	name        = "1v1 SkeetStats",
 	author      = "Tabun",
 	description = "Shows 1v1-relevant info at end of round.",
-	version     = "0.1h",
+	version     = "0.1i",
 	url         = "nope"
 };
 
@@ -250,18 +250,18 @@ public void OnPluginStart()
 
 public void OnAllPluginsLoaded()
 {
-	g_Runtime.hasReadyUp = LibraryExists("readyup");
+	g_Runtime.hasReadyUp = LibraryExists(READYUP_LIBRARY);
 }
 
 public void OnLibraryAdded(const char[] name)
 {
-	if (StrEqual(name, "readyup"))
+	if (StrEqual(name, READYUP_LIBRARY))
 		g_Runtime.hasReadyUp = true;
 }
 
 public void OnLibraryRemoved(const char[] name)
 {
-	if (StrEqual(name, "readyup"))
+	if (StrEqual(name, READYUP_LIBRARY))
 		g_Runtime.hasReadyUp = false;
 }
 

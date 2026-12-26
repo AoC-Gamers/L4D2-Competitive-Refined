@@ -1,8 +1,14 @@
 # L4D2 Scoremod
 
-L4D2 Custom Scoring System (Health Bonus).
+**Obsolete in Refined.** The repository retains the source for historical reference. The default build and server ZIP exclude this plugin and its resources.
 
-Build with `make deps-smx` and `make build-smx` from the repository root. The server ZIP installs `addons/sourcemod/plugins/optional/l4d2_scoremod.smx` under `competitive/`.
+Use [Scoremod+](../l4d2_hybrid_scoremod/README.md). Replace the standalone load with `optional/l4d2_hybrid_scoremod.smx` and set `confogl_addcvar smplus_mode 0` for legacy health scoring.
+
+[Changelog](CHANGELOG.md)
+
+## Historical interface
+
+L4D2 Custom Scoring System (Health Bonus).
 
 Player commands include `say`, `say_team`, `sm_health`.
 

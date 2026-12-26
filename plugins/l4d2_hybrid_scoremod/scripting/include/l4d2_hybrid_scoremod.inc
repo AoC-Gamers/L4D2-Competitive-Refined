@@ -3,6 +3,8 @@
 #endif
 #define _l4d2_hybrid_scoremod
 
+#define L4D2_HYBRID_SCOREMOD_LIBRARY "l4d2_hybrid_scoremod"
+
 enum SMPlusMode
 {
     SMPlusMode_Legacy = 0,
@@ -19,6 +21,7 @@ enum SMPlusBonusType
     SMPlusBonusType_Pills
 }
 
+#if !defined L4D2_HYBRID_SCOREMOD_PROVIDER
 /**
  * Returns the active score model mode.
  *
@@ -114,7 +117,7 @@ forward void SMPlus_OnMatchFinalized(int winningTeam);
 
 public SharedPlugin __pl_l4d2_hybrid_scoremod =
 {
-	name = "l4d2_hybrid_scoremod",
+	name = L4D2_HYBRID_SCOREMOD_LIBRARY,
 	file = "l4d2_hybrid_scoremod.smx",
 #if defined REQUIRE_PLUGIN
 	required = 1,
@@ -134,4 +137,5 @@ public void __pl_l4d2_hybrid_scoremod_SetNTVOptional()
 	MarkNativeAsOptional("SMPlus_FillSnapshot");
 	MarkNativeAsOptional("SMPlus_FillClientSnapshot");
 }
+#endif
 #endif

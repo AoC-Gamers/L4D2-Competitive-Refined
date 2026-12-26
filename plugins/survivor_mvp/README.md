@@ -1,8 +1,14 @@
 # Survivor MVP notification
 
-Shows MVP for survivor team at end of round.
+**Obsolete in Refined.** The repository retains the source for historical reference. The default build and server ZIP exclude this plugin and its resources.
 
-Build with `make deps-smx` and `make build-smx` from the repository root. The server ZIP installs `addons/sourcemod/plugins/optional/survivor_mvp.smx` under `competitive/`.
+Use [Player Stats](../l4d2_player_stats/README.md). Remove the separate Survivor MVP load to avoid duplicate reports.
+
+[Changelog](CHANGELOG.md)
+
+## Historical interface
+
+Shows MVP for survivor team at end of round.
 
 Player commands include `say`, `say_team`, `sm_mvp`, `sm_mvpme`.
 

@@ -79,6 +79,8 @@ The later Player Skills and Player Stats import shares [Console Table](../librar
 
 ## Maintaining the package
 
+Keep [historical plugins](plugins.md#historical-plugins-11) in the repository with their changelogs, credits and metadata. Omit their entries from the package map so the build skips them and the ZIP excludes their resources, even if an old SMX remains in the build directory.
+
 Declare product files in the [package map](../scripts/package/package-map.json). Declare runtime resources and license files only. The build still resolves dependencies and compiles the entry point of each mapped plugin. Source directories and include files do not belong in the package map. Keep the SMX destination in the plugin metadata. The [packager](../scripts/package/artifact.py) checks declared dependencies, VDF binary references, native architecture and exports, SMX header and size, and destination collisions. The standard flow reads the root VDF of each Metamod plugin and VSP. It rejects unexpected ZIP entries and compares each entry with the expected bytes.
 
 Linux linking currently produces text relocation warnings from the L4D2 SDK. Validate loading and behavior on a development server before deployment.

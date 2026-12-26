@@ -3,7 +3,6 @@
 
 #include <sourcemod>
 #include <sdktools>
-#include <builtinvotes>
 #include <left4dhooks>
 #include <colors>
 #include <l4d2util_weapons>
@@ -28,7 +27,7 @@ public Plugin myinfo =
 	name = "Hyper-V HUD Manager",
 	author = "Visor, Forgetest",
 	description = "Provides different HUDs for spectators",
-	version = "3.10.1",
+	version = "3.10.3",
 	url = "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 };
 
@@ -86,23 +85,23 @@ public void OnAllPluginsLoaded()
 
 public void OnLibraryAdded(const char[] name)
 {
-	if (StrEqual(name, LIBRARY_READYUP))
+	if (StrEqual(name, READYUP_LIBRARY))
 	{
 		g_Runtime.readyUp = true;
 		RefreshServerNameCache();
 		RefreshReadyCfgName();
 	}
-	else if (StrEqual(name, LIBRARY_PAUSE))
+	else if (StrEqual(name, PAUSE_LIBRARY))
 	{
 		g_Runtime.pause = true;
 	}
-	else if (StrEqual(name, LIBRARY_L4D_BOSS_PERCENT))
+	else if (StrEqual(name, L4D2_BOSS_PERCENTS_LIBRARY))
 	{
 		g_Runtime.l4dBossPercent = true;
 		RefreshBossPercentHandles();
 		RefreshBossPercentCache();
 	}
-	else if (StrEqual(name, LIBRARY_L4D2_HYBRID_SCOREMOD))
+	else if (StrEqual(name, L4D2_HYBRID_SCOREMOD_LIBRARY))
 	{
 		g_Runtime.hybridScoremod = HasScoreSnapshots();
 	}
@@ -110,11 +109,11 @@ public void OnLibraryAdded(const char[] name)
 	{
 		g_Runtime.tankControlEq = true;
 	}
-	else if (StrEqual(name, LIBRARY_LERP_MONITOR))
+	else if (StrEqual(name, LERPMONITOR_LIBRARY))
 	{
 		g_Runtime.lerpMonitor = true;
 	}
-	else if (StrEqual(name, LIBRARY_WITCH_AND_TANKIFIER))
+	else if (StrEqual(name, WITCH_AND_TANKIFIER_LIBRARY))
 	{
 		g_Runtime.witchAndTankifier = true;
 	}
@@ -122,7 +121,7 @@ public void OnLibraryAdded(const char[] name)
 
 public void OnLibraryRemoved(const char[] name)
 {
-	if (StrEqual(name, LIBRARY_READYUP))
+	if (StrEqual(name, READYUP_LIBRARY))
 	{
 		g_Runtime.readyUp = false;
 		if (g_cvReadyServerCvar != null)
@@ -143,18 +142,18 @@ public void OnLibraryRemoved(const char[] name)
 		g_sHostname[0] = '\0';
 		g_sReadyCfgName[0] = '\0';
 	}
-	else if (StrEqual(name, LIBRARY_PAUSE))
+	else if (StrEqual(name, PAUSE_LIBRARY))
 	{
 		g_Runtime.pause = false;
 	}
-	else if (StrEqual(name, LIBRARY_L4D_BOSS_PERCENT))
+	else if (StrEqual(name, L4D2_BOSS_PERCENTS_LIBRARY))
 	{
 		g_Runtime.l4dBossPercent = false;
 		g_cvTankPercent = null;
 		g_cvWitchPercent = null;
 		g_BossFlow.Reset();
 	}
-	else if (StrEqual(name, LIBRARY_L4D2_HYBRID_SCOREMOD))
+	else if (StrEqual(name, L4D2_HYBRID_SCOREMOD_LIBRARY))
 	{
 		g_Runtime.hybridScoremod = false;
 	}
@@ -162,11 +161,11 @@ public void OnLibraryRemoved(const char[] name)
 	{
 		g_Runtime.tankControlEq = false;
 	}
-	else if (StrEqual(name, LIBRARY_LERP_MONITOR))
+	else if (StrEqual(name, LERPMONITOR_LIBRARY))
 	{
 		g_Runtime.lerpMonitor = false;
 	}
-	else if (StrEqual(name, LIBRARY_WITCH_AND_TANKIFIER))
+	else if (StrEqual(name, WITCH_AND_TANKIFIER_LIBRARY))
 	{
 		g_Runtime.witchAndTankifier = false;
 	}

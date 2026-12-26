@@ -8,4 +8,8 @@
 	{
 		"chi"		"当前进度: {green}%d%%{default}"
 	}
+	"CurrentUnavailable"
+	{
+		"chi"		"暂不可用"
+	}
 }

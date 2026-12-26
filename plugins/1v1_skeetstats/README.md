@@ -1,6 +1,10 @@
 # 1v1 SkeetStats
 
-Refined retains the original source and [translations](translations/) for reference. The server ZIP excludes the standalone plugin and its translations. [Player Stats](../l4d2_player_stats/README.md#1v1-report) now provides `!skeets` and the end-of-half report. Keep [1v1](../1v1/README.md) loaded for gameplay rules.
+**Obsolete in Refined.** The repository retains the source for historical reference. The default build and server ZIP exclude this plugin and its resources.
+
+Use [Player Stats](../l4d2_player_stats/README.md). Keep [1v1](../1v1/README.md) loaded for gameplay and set `sm_stats_1v1 1` for `!skeets` and the end-of-half report.
+
+[Changelog](CHANGELOG.md)
 
 ## Credits and source code
 

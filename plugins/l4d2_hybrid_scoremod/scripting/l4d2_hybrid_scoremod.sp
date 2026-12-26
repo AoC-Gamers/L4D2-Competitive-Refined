@@ -7,30 +7,16 @@
 #include <colors>
 #include <left4dhooks>
 
+#define L4D2_HYBRID_SCOREMOD_PROVIDER
+#include <l4d2_hybrid_scoremod>
+
 #undef REQUIRE_PLUGIN
 #include <l4d2lib>
 #include <readyup>
 #define REQUIRE_PLUGIN
 
 #define SURVIVOR_STATE_LENGTH 64
-#define LIBRARY_L4DLIB "l4d2lib"
-#define LIBRARY_READYUP "readyup"
 #define SMPLUS_BONUS_TYPE_COUNT 4
-
-enum SMPlusBonusType
-{
-	SMPlusBonusType_Total = 0,
-	SMPlusBonusType_Health,
-	SMPlusBonusType_Damage,
-	SMPlusBonusType_Pills
-}
-
-enum SMPlusMode
-{
-	SMPlusMode_Legacy = 0,
-	SMPlusMode_Hybrid,
-	SMPlusMode_Zone
-}
 
 enum SMPlusRoundStartSignalType
 {
@@ -144,8 +130,8 @@ enum struct RuntimeState
 
 	void Refresh()
 	{
-		this.hasL4D2Lib = LibraryExists(LIBRARY_L4DLIB);
-		this.hasReadyUp = LibraryExists(LIBRARY_READYUP);
+		this.hasL4D2Lib = LibraryExists(L4D2LIB_LIBRARY);
+		this.hasReadyUp = LibraryExists(READYUP_LIBRARY);
 	}
 }
 
@@ -329,7 +315,7 @@ public Plugin myinfo =
 	name		= "L4D2 Scoremod+",
 	author		= "Visor, Sir",
 	description = "The next generation scoring mod",
-	version		= "3.0.1",
+	version		= "3.0.2",
 	url			= "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 };
 
@@ -352,7 +338,7 @@ public APLRes AskPluginLoad2(Handle plugin, bool late, char[] error, int errMax)
 	CreateNative("SMPlus_FillSnapshot", Native_FillSnapshot);
 	CreateNative("SMPlus_FillClientSnapshot", Native_FillClientSnapshot);
 
-	RegPluginLibrary("l4d2_hybrid_scoremod");
+	RegPluginLibrary(L4D2_HYBRID_SCOREMOD_LIBRARY);
 	g_fwOnScoreUpdated	 = new GlobalForward("SMPlus_OnScoreUpdated", ET_Ignore);
 	g_fwOnRoundFinalized = new GlobalForward("SMPlus_OnRoundFinalized", ET_Ignore, Param_Cell);
 	g_fwOnMatchFinalized = new GlobalForward("SMPlus_OnMatchFinalized", ET_Ignore, Param_Cell);
@@ -567,11 +553,11 @@ public void OnMapStart()
 
 public void OnLibraryRemoved(const char[] name)
 {
-	if (StrEqual(name, LIBRARY_L4DLIB))
+	if (StrEqual(name, L4D2LIB_LIBRARY))
 	{
 		g_Runtime.hasL4D2Lib = false;
 	}
-	else if (StrEqual(name, LIBRARY_READYUP))
+	else if (StrEqual(name, READYUP_LIBRARY))
 	{
 		g_Runtime.hasReadyUp = false;
 		SMPlus_RefreshModeContext();
@@ -580,11 +566,11 @@ public void OnLibraryRemoved(const char[] name)
 
 public void OnLibraryAdded(const char[] name)
 {
-	if (StrEqual(name, LIBRARY_L4DLIB))
+	if (StrEqual(name, L4D2LIB_LIBRARY))
 	{
 		g_Runtime.hasL4D2Lib = true;
 	}
-	else if (StrEqual(name, LIBRARY_READYUP))
+	else if (StrEqual(name, READYUP_LIBRARY))
 	{
 		g_Runtime.hasReadyUp = true;
 		SMPlus_RefreshModeContext();

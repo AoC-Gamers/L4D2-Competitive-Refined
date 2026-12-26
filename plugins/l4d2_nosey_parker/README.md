@@ -1,6 +1,10 @@
 # L4D2 Display Infected HP
 
-Refined retains these sources for reference. The server ZIP uses [Player Stats](../l4d2_player_stats/README.md#pin-damage-report) with `sm_stats_damage_report 1` in the original 2v2 and 3v3 profiles. Remove standalone loads when upgrading.
+**Obsolete in Refined.** The repository retains the source for historical reference. The default build and server ZIP exclude this plugin and its resources.
+
+Use [Player Stats](../l4d2_player_stats/README.md). Set `sm_stats_damage_report 1` for the pin damage report used in the original 2v2 and 3v3 profiles.
+
+[Changelog](CHANGELOG.md)
 
 ## Credits and source code
 

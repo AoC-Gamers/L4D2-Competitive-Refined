@@ -1,7 +1,8 @@
 {
   "name": "L4D2 Scoremod+",
-  "version": "2.2.8",
+  "version": "2.2.9",
   "tags": [
+    "api",
     "scoring"
   ],
   "dependencies": [

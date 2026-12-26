@@ -8,7 +8,7 @@ Player commands include `sm_spechud`, `sm_tankhud`.
 
 Server commands include `finale_tank_default`, `tank_map_flow_and_second_event`, `tank_map_only_first_event`.
 
-Required providers declared by the SMX include `builtinvotes.ext`, `left4dhooks.smx`, `sdkhooks.ext`, `sdktools.ext`.
+Required providers declared by the SMX include `left4dhooks.smx`, `sdkhooks.ext`, `sdktools.ext`.
 
 Optional providers declared by the SMX include `l4d2_hybrid_scoremod.smx`, `l4d_boss_percent.smx`, `l4d_tank_control_eq.smx`, `pause.smx`, `readyup.smx`, `witch_and_tankifier.smx`.
 

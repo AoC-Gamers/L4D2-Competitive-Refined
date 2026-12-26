@@ -1,8 +1,14 @@
 # Player Statistics
 
-Tracks statistics, even when clients disconnect. MVP, Skills, Accuracy, etc.
+**Obsolete in Refined.** The repository retains the source for historical reference. The default build and server ZIP exclude this plugin and its resources.
 
-Build with `make deps-smx` and `make build-smx` from the repository root. The server ZIP installs `addons/sourcemod/plugins/optional/l4d2_playstats.smx` under `competitive/`.
+Use [Player Stats](../l4d2_player_stats/README.md). Remove the separate PlayStats load when migrating statistics and MVP reports.
+
+[Changelog](CHANGELOG.md)
+
+## Historical interface
+
+Tracks statistics, even when clients disconnect. MVP, Skills, Accuracy, etc.
 
 Player commands include `say_team`, `sm_acc`, `sm_ff`, `sm_mvp`, `sm_skill`, `sm_stats`, `sm_stats_auto`.
 

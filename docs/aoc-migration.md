@@ -51,9 +51,13 @@ When merging local CFGs, check which plugins the profile actually loads. Remove 
 | `hc_bridge_car_damage` | [Hittable Control](../plugins/l4d2_hittable_control/README.md) has no bridge-only setting. Deadman keeps `hc_car_standing_damage 100.0` and inherits the default `hc_gauntlet_finale_multiplier` of `0.25`. Changing either would affect more than bridge cars. |
 | `l4d2_tank_bypass_extra_flow` | [Tank Horde Monitor](../plugins/l4d2_tank_horde_monitor/README.md) still provides this setting. Keep `1500` in ZoneMod, ZoneHunters, their smaller team variants and ZoneRetro. NeoMod omits the plugin and the setting. |
 
+## Survivor progress and Tank selection
+
+[Boss Percents](../plugins/l4d_boss_percent/README.md) 3.4.0 provides `!cur` and `!current`. Remove `current.smx` from custom load lists and install the four Boss Percents translations. Deploy [Tank Control](../plugins/l4d_tank_control_eq/README.md) 0.1.4 with [L4D2Lib](../plugins/l4d2lib/README.md) 3.4.5. Tank Control tracks transfers and consults Boss Percents before announcing a selection. L4D2Lib now provides MapInfo only.
+
 ## Scoring
 
-The bundled Versus profiles use just `optional/l4d2_hybrid_scoremod.smx`. Choose one mode with `confogl_addcvar smplus_mode <value>` per resolved profile. The smaller team variants inherit their family settings.
+The 14 AoC profiles retain native scoring. The 25 SirPlease profiles use `optional/l4d2_hybrid_scoremod.smx`. Choose one mode with `confogl_addcvar smplus_mode <value>` per resolved profile. The smaller team variants inherit their family settings.
 
 | Mode | Profiles | Previous provider |
 | --- | --- | --- |
@@ -61,7 +65,7 @@ The bundled Versus profiles use just `optional/l4d2_hybrid_scoremod.smx`. Choose
 | `1` hybrid | Acemod RV, Equilibrium | `l4d2_hybrid_scoremod.smx` |
 | `2` Zone | ZoneMod, ZoneMod Retro, ZoneHunters, NeoMod, NextMod | `l4d2_hybrid_scoremod_zone.smx` |
 
-The two older standalone binaries remain in `optional/` for custom configurations. Never load multiple scoring providers together. The standalone Zone plugin advertises the same library name as Scoremod+ but lacks its snapshot API. SpecHUD needs the unified provider to display the new bonus panel.
+The ZIP excludes the two [obsolete standalone providers](plugins.md#historical-plugins-11). Replace their loads in custom profiles and remove old copies when updating an existing installation. The standalone Zone plugin advertises the same library name as Scoremod+ but lacks its snapshot API. SpecHUD needs the unified provider to display the new bonus panel.
 
 For custom profiles, keep the previous numerical values and migrate the following names. Remove `confogl_SM_enable` and other `confogl_SM_*` settings. Confogl 3.0.0 removed its internal scoring module. The 25 SirPlease profiles already use Scoremod+.
 

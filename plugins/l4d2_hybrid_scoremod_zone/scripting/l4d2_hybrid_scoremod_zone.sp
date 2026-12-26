@@ -54,7 +54,7 @@ public Plugin:myinfo =
 	name = "L4D2 Scoremod+",
 	author = "Visor, Sir",
 	description = "The next generation scoring mod",
-	version = "2.2.8",
+	version = "2.2.9",
 	url = "https://github.com/Attano/L4D2-Competitive-Framework"
 };
 
@@ -66,7 +66,6 @@ public APLRes:AskPluginLoad2(Handle:plugin, bool:late, String:error[], errMax)
     CreateNative("SMPlus_GetMaxHealthBonus", Native_GetMaxHealthBonus);
     CreateNative("SMPlus_GetMaxDamageBonus", Native_GetMaxDamageBonus);
     CreateNative("SMPlus_GetMaxPillsBonus", Native_GetMaxPillsBonus);
-    RegPluginLibrary("l4d2_hybrid_scoremod");
     bLateLoad = late;
     return APLRes_Success;
 }

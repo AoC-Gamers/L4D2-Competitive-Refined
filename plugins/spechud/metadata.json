@@ -1,11 +1,10 @@
 {
   "name": "Hyper-V HUD Manager",
-  "version": "3.10.1",
+  "version": "3.10.3",
   "tags": [
     "spectator"
   ],
   "dependencies": [
-    "builtinvotes",
     "colors",
     "l4d2_hybrid_scoremod",
     "l4d2util",

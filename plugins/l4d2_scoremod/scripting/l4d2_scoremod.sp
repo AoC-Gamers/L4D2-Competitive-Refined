@@ -15,7 +15,7 @@ public Plugin myinfo =
 	name = "L4D2 Scoremod",
 	author = "CanadaRox, ProdigySim",
 	description = "L4D2 Custom Scoring System (Health Bonus)",
-	version = "1.1.3",
+	version = "1.1.4",
 	url = "https://bitbucket.org/CanadaRox/random-sourcemod-stuff"
 };
 
@@ -64,8 +64,6 @@ new iDifference;
 public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max)
 {
 	CreateNative("HealthBonus", _Native_HealthBonus);
-	
-	RegPluginLibrary("l4d2_scoremod");
 	return APLRes_Success;
 }
 
@@ -125,13 +123,13 @@ public OnPluginStart()
 	
 	RegConsoleCmd("sm_health", SM_Cmd_Health);
 	
-	l4d2lib_available = LibraryExists("l4d2lib");
+	l4d2lib_available = LibraryExists(L4D2LIB_LIBRARY);
 	
 }
  
 public OnLibraryRemoved(const String:name[])
 {
-	if (strcmp(name, "l4d2lib") == 0)
+	if (strcmp(name, L4D2LIB_LIBRARY) == 0)
 	{
 		l4d2lib_available = false;
 	}
@@ -139,7 +137,7 @@ public OnLibraryRemoved(const String:name[])
  
 public OnLibraryAdded(const String:name[])
 {
-	if (strcmp(name, "l4d2lib") == 0)
+	if (strcmp(name, L4D2LIB_LIBRARY) == 0)
 	{
 		l4d2lib_available = true;
 	}

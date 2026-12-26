@@ -14,7 +14,7 @@ Optional providers declared by the SMX include `l4d2lib.smx`, `readyup.smx`.
 
 The package includes [translations](translations/).
 
-Use `smplus_mode` to select legacy (`0`), hybrid (`1`) or Zone (`2`, default). The [migration table](../../docs/aoc-migration.md#scoring) lists the settings for each profile. Load only one scoring plugin.
+Use `smplus_mode` to select legacy (`0`), hybrid (`1`) or Zone (`2`, default). The [migration table](../../docs/aoc-migration.md#scoring) lists the settings for each profile. Scoremod+ replaces both [standalone Scoremod](../l4d2_scoremod/README.md) and [standalone Zone](../l4d2_hybrid_scoremod_zone/README.md). Remove their loads from custom profiles.
 
 [Changelog](CHANGELOG.md)
 

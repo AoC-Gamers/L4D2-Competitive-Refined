@@ -16,6 +16,8 @@ Install the VDF and binary from the same ZIP together. Tickrate Enabler, L4DTool
 
 CVar Tracking runs automatically on every server, including Vanilla. Review `addons/sourcemod/data/cvar_tracking.txt` before starting the server. Missing or protected client ConVars cause a kick. Use `sm_cvar_tracking_enable 0` to disable checks. Install Confogl 3.1.0, its [autoload messages](../plugins/confoglcompmod/translations/confoglcompmod.phrases.txt) and updated mode CFGs together. Back up any custom `cfg/cvar_tracking.cfg`, migrate its bounds to KeyValues and remove old client tracking commands from private profiles.
 
+Review the historical plugin list in the source repository (`docs/plugins.md`) before updating custom profiles. Copying a ZIP over an existing installation leaves old binaries in place. Remove obsolete loads and copies, especially standalone Current and the legacy and Zone scoring plugins.
+
 Extract the ZIP to a temporary folder first. Stop the server and back up its configuration before applying changes.
 
 Copy **the contents** of the selected folders into the server’s `left4dead2/` directory. Merge folders so that `addons/` and `cfg/` sit directly under `left4dead2/`. Keep the ZIP wrapper folders, documentation, licenses and manifest outside the game.

@@ -1,12 +1,18 @@
 # L4D2 Realtime Stats
 
-Display Skeets/Etc to Chat to clients.
+**Obsolete in Refined.** The repository retains the source for historical reference. The default build and server ZIP exclude this plugin and its resources.
 
-Build with `make deps-smx` and `make build-smx` from the repository root. The server ZIP installs `addons/sourcemod/plugins/optional/l4d2_stats.smx` under `competitive/`.
+Use [Player Skills](../l4d2_player_skills/README.md). Use the skill announcements in Player Skills for in-game chat.
+
+[Changelog](CHANGELOG.md)
+
+## Historical interface
+
+Display Skeets/Etc to Chat to clients.
 
 Required providers declared by the SMX include `sdktools.ext`.
 
-The package includes [translations](translations/).
+The repository retains [translations](translations/).
 
 ## Credits and source code
 

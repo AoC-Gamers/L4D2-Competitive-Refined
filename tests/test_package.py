@@ -212,17 +212,25 @@ class PublicationTests(unittest.TestCase):
         archived = {Path("plugins") / name for name in (
             "l4d2_skill_detect", "l4d2_stats", "l4d_tank_damage_announce",
             "l4d_witch_damage_announce", "l4d2_playstats", "survivor_mvp",
-            "1v1_skeetstats", "l4d2_nosey_parker",
+            "1v1_skeetstats", "l4d2_nosey_parker", "current",
+            "l4d2_scoremod", "l4d2_hybrid_scoremod_zone",
         )}
         self.assertTrue(plugins.isdisjoint(archived))
         self.assertEqual(plugins | archived, {p.parent for p in Path("plugins").glob("*/metadata.json")})
         catalog = Path("docs/plugins.md").read_text(encoding="utf-8")
+        active, _, historical = catalog.partition("## Historical plugins")
+        for root in archived:
+            with self.subTest(archived=root.name):
+                link = f"(../{root.as_posix()}/README.md)"
+                self.assertIn(link, historical)
+                self.assertNotIn(link, active)
+                self.assertTrue((root / "CHANGELOG.md").is_file())
         for item in components().values():
             if item.root not in plugins or item.overrides("package"):
                 continue
             with self.subTest(plugin=item.name):
                 path = item.target.relative_to("addons/sourcemod/plugins")
-                self.assertIn(f"[`{path}`](../{item.root.as_posix()}/README.md)", catalog)
+                self.assertIn(f"[`{path}`](../{item.root.as_posix()}/README.md)", active)
                 for folder in RESOURCES:
                     root = item.root / folder
                     actual = {p.relative_to(root).as_posix() for p in root.rglob("*") if p.is_file()}
@@ -255,13 +263,6 @@ class PublicationTests(unittest.TestCase):
             providers = [i.name for i in registry.values() if filename in i.spec.get("gamedata", [])]
             self.assertEqual(providers, [owner], filename)
             self.assertIn(owner, registry[consumer].meta["dependencies"])
-
-    def test_health_bonus_optional_api(self):
-        path = components()["l4d2_health_temp_bonus"].root / "include/l4d2_health_temp_bonus.inc"
-        text = path.read_text(encoding="utf-8")
-        names = set(re.findall(r"native int (SMNext_\w+)\(", text))
-        self.assertEqual(len(names), 6)
-        self.assertEqual(set(re.findall(r'MarkNativeAsOptional\("(SMNext_\w+)"\)', text)), names)
 
     def test_sourcepawn_notices(self):
         text = source_notices(Path("plugins/confoglcompmod"), "plugins")

@@ -1,14 +1,20 @@
 # L4D2 Survivor Progress
 
-Print survivor progress in flow percents.
+**Obsolete in Refined.** The repository retains the source for historical reference. The default build and server ZIP exclude this plugin and its resources.
 
-Build with `make deps-smx` and `make build-smx` from the repository root. The server ZIP installs `addons/sourcemod/plugins/optional/current.smx` under `competitive/`.
+Use [Boss Percents](../l4d_boss_percent/README.md). Version 3.4.0 handles both `!cur` and `!current`. Remove the separate Current load and install the four Boss Percents translations.
 
-Player commands include `sm_cur`, `sm_current`.
+[Changelog](CHANGELOG.md)
+
+## Historical interface
+
+`!current` and `!cur` privately show the progress of the leading living survivor, including bots. The percentage stays between 0 and 100. Only Versus adds `versus_boss_buffer`. In Coop, survivor progress and observed [boss spawns](../l4d_boss_percent/README.md) use the same navigation flow scale. It can decrease when the team retreats or the leader dies.
+
+Refined uses `L4D_GetHighestFlowSurvivor()` to select the current leader. If the leader, navigation area or map flow is unavailable, the command reports that progress is unavailable. The plugin requires the game ConVar `versus_boss_buffer` at startup.
 
 Required providers declared by the SMX include `left4dhooks.smx`, `sdkhooks.ext`, `sdktools.ext`.
 
-The package includes [translations](translations/).
+The repository retains [translations](translations/).
 
 ## Credits and source code
 

@@ -67,6 +67,17 @@ class ManualConfigTests(unittest.TestCase):
         profiles = {path.parent.name for path in Path("cfgogl").glob("*/*/confogl.cfg")}
         self.assertEqual(modes, profiles)
 
+    def test_survivor_progress_provider(self):
+        with patch.object(cfg, "check_profile", wraps=cfg.check_profile) as check:
+            check_configs(self.repository_files())
+        self.assertTrue(check.called)
+        for call in check.call_args_list:
+            profile, loads, settings, _ = call.args
+            with self.subTest(profile=profile):
+                scavenge = any(args[:3] == ["confogl_addcvar", "mp_gamemode", "scavenge"] for args in settings)
+                self.assertNotIn("optional/current.smx", loads)
+                self.assertEqual(loads.count("optional/l4d_boss_percent.smx"), 0 if scavenge else 1)
+
     def test_server_templates(self):
         root = Path("templates/cfg")
         templates = {
@@ -138,7 +149,9 @@ class ManualConfigTests(unittest.TestCase):
     def test_profile_load_and_reset(self):
         files = self.repository_files()
         for name, extra, error in (
-            ("zonemod/confogl_plugins.cfg", "sm plugins load optional/l4d2_scoremod.smx", "scoring"),
+            ("zonemod/confogl_plugins.cfg", "sm plugins load optional/l4d2_scoremod.smx", "missing SMX"),
+            ("zonemod/confogl_plugins.cfg", "sm plugins load optional/l4d2_hybrid_scoremod_zone.smx", "missing SMX"),
+            ("zonemod/confogl_plugins.cfg", "sm plugins load optional/current.smx", "missing SMX"),
             ("neomod/confogl_plugins.cfg", "sm plugins unload fixes/unknown.smx", "missing SMX"),
             ("zonemod/confogl_plugins.cfg", "sm plugins unload optional/readyup.smx", "missing load"),
             ("eq/confogl_off.cfg", "echo late", "refresh on exit"),

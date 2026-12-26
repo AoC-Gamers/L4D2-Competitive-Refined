@@ -37,6 +37,11 @@
 #include <sdkhooks>
 #include <left4dhooks>
 #include <clientprefs>
+
+#define PAUSE_LIBRARY_ONLY
+#include "../../pause/scripting/include/pause.inc"
+#undef PAUSE_LIBRARY_ONLY
+
 #undef REQUIRE_PLUGIN
 #include <readyup>
 #include <confogl>
@@ -416,7 +421,6 @@ bool
 	g_bLGOAvailable = false,									// whether confogl is loaded
 	g_bReadyUpAvailable = false,
 	g_bPauseAvailable = false,
-	g_bSkillDetectLoaded = false,
 	g_bCMTActive = false,										// whether custom map transitions is running a mapset
 	g_bCMTSwapped = false,										// whether A/B teams have been swapped
 	g_bModeCampaign = false,
@@ -487,7 +491,7 @@ public Plugin myinfo =
 	name = "Player Statistics",
 	author = "Tabun, A1m`",
 	description = "Tracks statistics, even when clients disconnect. MVP, Skills, Accuracy, etc.",
-	version = "1.1.4",
+	version = "1.1.5",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
@@ -497,8 +501,6 @@ public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max
 
 	CreateNative("PLAYSTATS_BroadcastRoundStats",  Native_BroadcastRoundStats);
 	CreateNative("PLAYSTATS_BroadcastGameStats",  Native_BroadcastGameStats);
-	
-	RegPluginLibrary("l4d2_playstats");
 	return APLRes_Success;
 }
 
@@ -684,10 +686,9 @@ void LateLoad()
 // crox readyup usage
 public void OnAllPluginsLoaded()
 {
-	g_bLGOAvailable = LibraryExists("confogl");
-	g_bReadyUpAvailable = LibraryExists("readyup");
-	g_bPauseAvailable = LibraryExists("pause");
-	g_bSkillDetectLoaded = LibraryExists("skill_detect");
+	g_bLGOAvailable = LibraryExists(CONFOGL_LIBRARY);
+	g_bReadyUpAvailable = LibraryExists(READYUP_LIBRARY);
+	g_bPauseAvailable = LibraryExists(PAUSE_LIBRARY);
 }
 
 public void OnLibraryRemoved(const char[] LibName)
@@ -702,14 +703,12 @@ public void OnLibraryAdded(const char[] LibName)
 
 void CheckLib(const char[] LibName, bool state)
 {
-	if (strcmp(LibName, "confogl") == 0) {
+	if (strcmp(LibName, CONFOGL_LIBRARY) == 0) {
 		g_bLGOAvailable = state;
-	} else if (strcmp(LibName, "readyup") == 0) {
+	} else if (strcmp(LibName, READYUP_LIBRARY) == 0) {
 		g_bReadyUpAvailable = state;
-	} else if (strcmp(LibName, "pause") == 0) {
+	} else if (strcmp(LibName, PAUSE_LIBRARY) == 0) {
 		g_bPauseAvailable = state;
-	} else if (strcmp(LibName, "skill_detect") == 0) {
-		g_bSkillDetectLoaded = state;
 	}
 }
 
@@ -4424,10 +4423,6 @@ void DisplayStatsSpecial(int client, bool bRound = true, bool bTeam = true, bool
 			(bRound) ? "This Round" : "ALL Rounds",
 			(bTeam) ? ((team == LTEAM_A) ? "Team A     " : "Team B     ") : "ALL Players"
 	);
-	 
-	if (!g_bSkillDetectLoaded) {
-		Format(bufBasicHeader, CONBUFSIZE, "%s| ( skill_detect library not loaded: most of these stats won't be tracked )                         |\n", bufBasicHeader);
-	}
 	
 	//															 #### / ### / ###   ### / ###	### / ###   ### / ###   ####   #### / ####
 	Format(bufBasicHeader, CONBUFSIZE, "%s|---------------------------------------------------------------------------------------------------|\n", bufBasicHeader);
@@ -4516,10 +4511,6 @@ void DisplayStatsInfected(int client, bool bRound = true, bool bTeam = true, boo
 			(bRound) ? "This Round" : "ALL Rounds",
 			(bTeam) ? ((team == LTEAM_A) ? "Team A     " : "Team B     ") : "ALL Players"
 	);
-	
-	if (!g_bSkillDetectLoaded) {
-		Format(bufBasicHeader, CONBUFSIZE, "%s| ( skill_detect library not loaded: most of these stats won't be tracked )                |\n", bufBasicHeader);
-	}
 	
 	//															  ##### / #####	#####	   ### / ####	  ####	 ####   ####
 	Format(bufBasicHeader, CONBUFSIZE, "%s|-------------------------------------------------------------------------------------------|\n", bufBasicHeader);

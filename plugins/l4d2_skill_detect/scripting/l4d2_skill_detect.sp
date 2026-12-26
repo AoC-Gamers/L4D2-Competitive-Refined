@@ -61,7 +61,7 @@
 #include <sdktools>
 #include <sourcemod>
 
-#define PLUGIN_VERSION		 "1.1.4"
+#define PLUGIN_VERSION		 "1.1.5"
 
 #define SHOTGUN_BLAST_TIME	 0.1
 #define POUNCE_CHECK_TIME	 0.1
@@ -434,8 +434,6 @@ public Plugin myinfo =
 public APLRes
 	AskPluginLoad2(Handle myself, bool late, char[] error, int err_max)
 {
-	RegPluginLibrary("skill_detect");
-
 	g_hForwardSkeet			  = CreateGlobalForward("OnSkeet", ET_Ignore, Param_Cell, Param_Cell);
 	g_hForwardSkeetHurt		  = CreateGlobalForward("OnSkeetHurt", ET_Ignore, Param_Cell, Param_Cell, Param_Cell, Param_Cell);
 	g_hForwardSkeetMelee	  = CreateGlobalForward("OnSkeetMelee", ET_Ignore, Param_Cell, Param_Cell);
