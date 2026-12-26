@@ -23,31 +23,24 @@ void Input_OnEndVersusModeRoundPost()
 
 void Input_OnAllPluginsLoaded()
 {
-	g_Runtime.hasLeft4DHooks		= LibraryExists(LIBRARY_LEFT4DHOOKS);
-	g_Runtime.hasReadyUp			= LibraryExists(LIBRARY_READYUP);
-	g_Runtime.hasConfogl			= LibraryExists(LIBRARY_CONFOGL);
+	g_Runtime.hasReadyUp			= LibraryExists(READYUP_LIBRARY);
+	g_Runtime.hasConfogl			= LibraryExists(CONFOGL_LIBRARY);
 	g_Runtime.hasPlayerSkills		= LibraryExists(LIBRARY_L4D2_PLAYER_SKILLS);
-	g_Runtime.hasBossPercents		= LibraryExists(LIBRARY_L4D2_BOSS_PERCENTS);
+	g_Runtime.hasBossPercents		= LibraryExists(L4D2_BOSS_PERCENTS_LIBRARY);
 	Stats_RefreshReadyUpConVars();
 	Stats_RefreshConfoglConVars();
 }
 
 void Input_OnLibraryAdded(const char[] name)
 {
-	if (strcmp(name, LIBRARY_LEFT4DHOOKS) == 0)
-	{
-		g_Runtime.hasLeft4DHooks = true;
-		Stats_RefreshModeContext();
-		Round_RefreshLiveState();
-	}
-	else if (strcmp(name, LIBRARY_READYUP) == 0)
+	if (strcmp(name, READYUP_LIBRARY) == 0)
 	{
 		g_Runtime.hasReadyUp = true;
 		Stats_RefreshReadyUpConVars();
 		Stats_RefreshModeContext();
 		Round_RefreshLiveState();
 	}
-	else if (strcmp(name, LIBRARY_CONFOGL) == 0)
+	else if (strcmp(name, CONFOGL_LIBRARY) == 0)
 	{
 		g_Runtime.hasConfogl = true;
 		Stats_RefreshConfoglConVars();
@@ -57,7 +50,7 @@ void Input_OnLibraryAdded(const char[] name)
 		g_Runtime.hasPlayerSkills = true;
 		SkillsImport_OnPlayerSkillsLibraryChanged();
 	}
-	else if (strcmp(name, LIBRARY_L4D2_BOSS_PERCENTS) == 0)
+	else if (strcmp(name, L4D2_BOSS_PERCENTS_LIBRARY) == 0)
 	{
 		g_Runtime.hasBossPercents = true;
 	}
@@ -65,20 +58,14 @@ void Input_OnLibraryAdded(const char[] name)
 
 void Input_OnLibraryRemoved(const char[] name)
 {
-	if (strcmp(name, LIBRARY_LEFT4DHOOKS) == 0)
-	{
-		g_Runtime.hasLeft4DHooks = false;
-		Stats_RefreshModeContext();
-		Round_RefreshLiveState();
-	}
-	else if (strcmp(name, LIBRARY_READYUP) == 0)
+	if (strcmp(name, READYUP_LIBRARY) == 0)
 	{
 		g_Runtime.hasReadyUp = false;
 		Stats_RefreshReadyUpConVars();
 		Stats_RefreshModeContext();
 		Round_RefreshLiveState();
 	}
-	else if (strcmp(name, LIBRARY_CONFOGL) == 0)
+	else if (strcmp(name, CONFOGL_LIBRARY) == 0)
 	{
 		g_Runtime.hasConfogl = false;
 		Stats_ClearConfoglConVars();
@@ -88,7 +75,7 @@ void Input_OnLibraryRemoved(const char[] name)
 		g_Runtime.hasPlayerSkills = false;
 		SkillsImport_OnPlayerSkillsLibraryChanged();
 	}
-	else if (strcmp(name, LIBRARY_L4D2_BOSS_PERCENTS) == 0)
+	else if (strcmp(name, L4D2_BOSS_PERCENTS_LIBRARY) == 0)
 	{
 		g_Runtime.hasBossPercents = false;
 	}

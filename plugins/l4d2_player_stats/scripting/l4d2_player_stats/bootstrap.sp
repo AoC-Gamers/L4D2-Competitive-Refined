@@ -8,7 +8,7 @@ APLRes Bootstrap_OnLoad(bool late)
 	Trace_Init();
 	g_Runtime.Reset();
 	g_Runtime.lateload = late;
-	RegPluginLibrary("l4d2_player_stats");
+	RegPluginLibrary(LIBRARY_L4D2PLAYERSTATS);
 	API_CreateForwards();
 	API_CreateNatives();
 	return APLRes_Success;
@@ -111,11 +111,10 @@ void Bootstrap_OnPluginStart()
 
 	if (!g_Runtime.lateload)
 	{
-		g_Runtime.hasLeft4DHooks		= LibraryExists(LIBRARY_LEFT4DHOOKS);
-		g_Runtime.hasReadyUp			= LibraryExists(LIBRARY_READYUP);
-		g_Runtime.hasConfogl			= LibraryExists(LIBRARY_CONFOGL);
+		g_Runtime.hasReadyUp			= LibraryExists(READYUP_LIBRARY);
+		g_Runtime.hasConfogl			= LibraryExists(CONFOGL_LIBRARY);
 		g_Runtime.hasPlayerSkills		= LibraryExists(LIBRARY_L4D2_PLAYER_SKILLS);
-		g_Runtime.hasBossPercents		= LibraryExists(LIBRARY_L4D2_BOSS_PERCENTS);
+		g_Runtime.hasBossPercents		= LibraryExists(L4D2_BOSS_PERCENTS_LIBRARY);
 	}
 
 	Stats_RefreshReadyUpConVars();

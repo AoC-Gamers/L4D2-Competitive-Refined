@@ -7,6 +7,7 @@
 #include <console_table>
 #include <left4dhooks>
 #include <l4d2util>
+#define L4D2_PLAYER_SKILLS_PROVIDER
 #include <l4d2_player_skills>
 
 #undef REQUIRE_PLUGIN
@@ -17,7 +18,6 @@
 #define MAX_MESSAGE_LENGTH 512
 #include <colors>
 
-#define LIBRARY_LEFT4DHOOKS "left4dhooks"
 #define LOG_DIRECTORY "logs/l4d2_player_skills.log"
 #define TRANSLATION_FILE "l4d2_player_skills.phrases"
 
@@ -30,7 +30,7 @@ public Plugin myinfo =
 	name		= "L4D2 Player Skills",
 	author		= "lechuga",
 	description = "Skill detection, boss damage tracking and public API for competitive L4D2.",
-	version		= "1.2.0",
+	version		= "1.2.1",
 	url			= "https://github.com/AoC-Gamers/L4D2-Player-Skills"
 };
 

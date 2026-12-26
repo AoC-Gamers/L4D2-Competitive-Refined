@@ -2,11 +2,9 @@
 #pragma newdecls required
 
 #include <sourcemod>
-#include <left4dhooks>
+#include <sdktools>
 #include <actions>
 #include <colors>
-
-bool g_bExtensionActions;
 
 ConVar g_cvDebugModeEnabled;
 
@@ -15,20 +13,12 @@ public Plugin myinfo =
 	name = "[L4D2] Block Bot Pills",
 	author = "B[R]UTUS",
 	description = "Prohibits the use of pills to bots",
-	version = "1.0.1",
+	version = "1.0.2",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 }
 
 public void OnPluginStart()
 {
-	// ====================
-	// Validate extensions
-	// ====================
-	g_bExtensionActions = LibraryExists("actionslib");
-
-	if (!g_bExtensionActions)
-		SetFailState("\n==========\nMissing required extensions: \"Actions\".\nRead installation instructions again.\n==========");
-
 	g_cvDebugModeEnabled = CreateConVar("l4d2_bbp_debug_enabled", "0", "Is debug mode enabled?");
 
 	HookEvent("player_bot_replace", playerBotReplace_Event);

@@ -4,7 +4,9 @@ Prohibits the use of pills to bots.
 
 Build with `make deps-smx` and `make build-smx` from the repository root. The server ZIP installs `addons/sourcemod/plugins/optional/l4d2_block_bot_pills.smx` under `competitive/`.
 
-Required providers declared by the SMX include `actions.ext`, `left4dhooks.smx`, `sdkhooks.ext`, `sdktools.ext`.
+Required providers declared by the SMX include `actions.ext`, `sdktools.ext`.
+
+[Changelog](CHANGELOG.md)
 
 ## Credits and source code
 

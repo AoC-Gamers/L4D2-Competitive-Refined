@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.1 — 2026-12-26
+
+- Use the required Left 4 DHooks natives directly for game mode and safe area checks. Keep one pending update for mode changes and Player Stats transitions.
+- Share the public skill types with the provider without a dependency on its own SMX. Document the infected and survivor indices for `PlayerSkills_GetSiLifeDamage`.
+- Use this provider for skill announcements and Tank and Witch damage reports. The [standalone reporters](../../docs/plugins.md#historical-plugins-11) remain archived.
+
 ## 1.2.0 — 2026-12-19
 
 - Expose `PlayerSkills_GetSiLifeDamage(infected, survivor)` for current-life damage queries. Reading the counter leaves assists, kill credit and skill classification unchanged.

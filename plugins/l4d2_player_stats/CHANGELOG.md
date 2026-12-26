@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.1 — 2026-12-26
+
+- Read the game mode directly from the required Left 4 DHooks provider. Keep the existing trace flags and optional ReadyUp checks when refreshing a round.
+- Check `CONFOGL_LIBRARY`, `READYUP_LIBRARY` and `L4D2_BOSS_PERCENTS_LIBRARY` at startup, on late load and when providers change.
+- Share the statistics types with the provider without declaring a dependency on itself.
+
 ## 1.2.0 — 2026-12-19
 
 - Integrate private pin damage reports from Nosey Parker. Set `sm_stats_damage_report 1` to show the survivor how much damage they dealt to their attacker. Requires Player Skills 1.2.0 or later. Disabled by default.

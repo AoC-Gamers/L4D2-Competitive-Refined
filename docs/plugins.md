@@ -137,7 +137,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/l4d2_antibaiter.smx`](../plugins/l4d2_antibaiter/README.md) | `1.4.1` | — |
 | [`optional/l4d2_blind_infected.smx`](../plugins/l4d2_blind_infected/README.md) | `1.2.3` | — |
 | [`optional/l4d2_block_autoaim.smx`](../plugins/l4d2_block_autoaim/README.md) | `1.0` | — |
-| [`optional/l4d2_block_bot_pills.smx`](../plugins/l4d2_block_bot_pills/README.md) | `1.0.1` | — |
+| [`optional/l4d2_block_bot_pills.smx`](../plugins/l4d2_block_bot_pills/README.md) | `1.0.2` | — |
 | [`optional/l4d2_bw_rock_hit.smx`](../plugins/l4d2_bw_rock_hit/README.md) | `1.3` | — |
 | [`optional/l4d2_byedoor.smx`](../plugins/l4d2_byedoor/README.md) | `1.2` | — |
 | [`optional/l4d2_character_fix.smx`](../plugins/l4d2_character_fix/README.md) | `0.2.2` | — |
@@ -174,8 +174,8 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/l4d2_notankautoaim.smx`](../plugins/l4d2_notankautoaim/README.md) | `0.5` | — |
 | [`optional/l4d2_penalty_bonus.smx`](../plugins/l4d2_penalty_bonus/README.md) | `2.1.2` | `l4d2_penalty_bonus.inc` |
 | [`optional/l4d2_pickup.smx`](../plugins/l4d2_pickup/README.md) | `1.2.3` | — |
-| [`optional/l4d2_player_skills.smx`](../plugins/l4d2_player_skills/README.md) | `1.2.0` | `l4d2_player_skills.inc` |
-| [`optional/l4d2_player_stats.smx`](../plugins/l4d2_player_stats/README.md) | `1.2.0` | `l4d2_player_stats.inc` |
+| [`optional/l4d2_player_skills.smx`](../plugins/l4d2_player_skills/README.md) | `1.2.1` | `l4d2_player_skills.inc` |
+| [`optional/l4d2_player_stats.smx`](../plugins/l4d2_player_stats/README.md) | `1.2.1` | `l4d2_player_stats.inc` |
 | [`optional/l4d2_profitless_ai_tank.smx`](../plugins/l4d2_profitless_ai_tank/README.md) | `0.4` | — |
 | [`optional/l4d2_reload_fix.smx`](../plugins/l4d2_reload_fix/README.md) | `1.8.1` | `l4d2_reload_fix.inc` |
 | [`optional/l4d2_riotcops.smx`](../plugins/l4d2_riotcops/README.md) | `1.6.1` | — |
@@ -274,4 +274,4 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/Witch_Double_Startle_Fix.smx`](../plugins/Witch_Double_Startle_Fix/README.md) | `1.0` | — |
 | [`optional/witch_glow.smx`](../plugins/witch_glow/README.md) | `1.1` | — |
 | [`optional/witch_prevent_target_loss.smx`](../plugins/witch_prevent_target_loss/README.md) | `1.1.1` | — |
-| [`optional/witchparty_rework.smx`](../plugins/witchparty_rework/README.md) | `2.4.1` | — |
+| [`optional/witchparty_rework.smx`](../plugins/witchparty_rework/README.md) | `2.4.2` | — |

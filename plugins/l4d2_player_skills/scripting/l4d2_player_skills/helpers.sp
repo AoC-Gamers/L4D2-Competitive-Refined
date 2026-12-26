@@ -12,7 +12,6 @@ enum TankHealthContextError
 {
 	TankHealthContextError_None = 0,
 	TankHealthContextError_BaseHealth,
-	TankHealthContextError_ModeDependency,
 	TankHealthContextError_UnknownMode,
 	TankHealthContextError_DifficultyUnavailable,
 	TankHealthContextError_DifficultyUnknown
@@ -107,14 +106,7 @@ stock int Skills_ContextualizeTankHealth(int baseHealth)
 	PlayerSkillsGameMode mode = Skills_GetCurrentGameMode();
 	if (mode == PlayerSkillsGameMode_Unknown)
 	{
-		if (!g_Runtime.hasLeft4DHooks || GetFeatureStatus(FeatureType_Native, "L4D_GetGameModeType") != FeatureStatus_Available)
-		{
-			Skills_TankHealthContextError(TankHealthContextError_ModeDependency, "Left4DHooks game-mode native is unavailable");
-		}
-		else
-		{
-			Skills_TankHealthContextError(TankHealthContextError_UnknownMode, "Left4DHooks could not resolve the current base mode");
-		}
+		Skills_TankHealthContextError(TankHealthContextError_UnknownMode, "Left4DHooks could not resolve the current base mode");
 		return 0;
 	}
 

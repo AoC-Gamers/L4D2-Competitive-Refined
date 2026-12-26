@@ -19,30 +19,20 @@
 #define DEBUG 			0
 #define PATCH_DEBUG		"logs/wpRework.log"
 
-#define LIBRARY_LEFT4DHOOKS "left4dhooks"
-#define LIBRARY_READYUP "readyup"
-#define LIBRARY_L4D2_PENALTY_BONUS "l4d2_penalty_bonus"
-#define LIBRARY_L4D2_SKILL_DETECT "l4d2_skill_detect"
 #define Position_rhand	1
 #define Position_lhand	2
 
 enum struct WitchPartyRuntimeState
 {
 	bool isLate;
-	bool hasLeft4DHooks;
 	bool hasReadyUp;
 	bool hasPenaltyBonus;
-	bool hasPlayerSkills;
-	bool hasSkillDetect;
 
 	void Reset()
 	{
 		this.isLate = false;
-		this.hasLeft4DHooks = false;
 		this.hasReadyUp = false;
 		this.hasPenaltyBonus = false;
-		this.hasPlayerSkills = false;
-		this.hasSkillDetect = false;
 	}
 }
 
@@ -93,7 +83,7 @@ public Plugin myinfo =
 	name		= "WirchParty Rework",
 	author		= "Lechuga",
 	description = "Essential features for witchparty",
-	version		= "2.4.1",
+	version		= "2.4.2",
 	url			= "https://github.com/AoC-Gamers/WitchParty-Rework"
 }
 
@@ -168,65 +158,29 @@ public void OnAllPluginsLoaded()
 
 public void OnLibraryAdded(const char[] name)
 {
-	if (strcmp(name, LIBRARY_LEFT4DHOOKS) == 0)
-	{
-		g_Runtime.hasLeft4DHooks = true;
-		return;
-	}
-
-	if (strcmp(name, LIBRARY_READYUP) == 0)
+	if (strcmp(name, READYUP_LIBRARY) == 0)
 	{
 		g_Runtime.hasReadyUp = true;
 		return;
 	}
 
-	if (strcmp(name, LIBRARY_L4D2_PENALTY_BONUS) == 0)
+	if (strcmp(name, L4D2_PENALTY_BONUS_LIBRARY) == 0)
 	{
 		g_Runtime.hasPenaltyBonus = true;
-		return;
-	}
-
-	if (strcmp(name, LIBRARY_L4D2_PLAYER_SKILLS) == 0)
-	{
-		g_Runtime.hasPlayerSkills = true;
-		return;
-	}
-
-	if (strcmp(name, LIBRARY_L4D2_SKILL_DETECT) == 0)
-	{
-		g_Runtime.hasSkillDetect = true;
 	}
 }
 
 public void OnLibraryRemoved(const char[] name)
 {
-	if (strcmp(name, LIBRARY_LEFT4DHOOKS) == 0)
-	{
-		g_Runtime.hasLeft4DHooks = false;
-		return;
-	}
-
-	if (strcmp(name, LIBRARY_READYUP) == 0)
+	if (strcmp(name, READYUP_LIBRARY) == 0)
 	{
 		g_Runtime.hasReadyUp = false;
 		return;
 	}
 
-	if (strcmp(name, LIBRARY_L4D2_PENALTY_BONUS) == 0)
+	if (strcmp(name, L4D2_PENALTY_BONUS_LIBRARY) == 0)
 	{
 		g_Runtime.hasPenaltyBonus = false;
-		return;
-	}
-
-	if (strcmp(name, LIBRARY_L4D2_PLAYER_SKILLS) == 0)
-	{
-		g_Runtime.hasPlayerSkills = false;
-		return;
-	}
-
-	if (strcmp(name, LIBRARY_L4D2_SKILL_DETECT) == 0)
-	{
-		g_Runtime.hasSkillDetect = false;
 	}
 }
 
@@ -265,25 +219,9 @@ public void OnMapEnd()
 			F O R W A R D   P L U G I N
 *****************************************************************/
 
-public void OnWitchCrown(int survivor, int damage)
-{
-	if (!g_Runtime.hasSkillDetect || g_Runtime.hasPlayerSkills)
-		return;
-
-	HandleWitchCrownReward(survivor, damage, 0);
-}
-
-public void OnWitchCrownHurt(int survivor, int damage, int chipdamage)
-{
-	if (!g_Runtime.hasSkillDetect || g_Runtime.hasPlayerSkills)
-		return;
-
-	HandleWitchCrownReward(survivor, damage, chipdamage);
-}
-
 public Action PlayerSkills_OnBossEventDetected(int eventId, L4D2ApiBossEventType type)
 {
-	if (!g_Runtime.hasPlayerSkills || type != L4D2ApiBossEvent_WitchCrown)
+	if (type != L4D2ApiBossEvent_WitchCrown)
 		return Plugin_Continue;
 
 	Handle kv = CreateKeyValues("root");
@@ -304,26 +242,9 @@ public Action PlayerSkills_OnBossEventDetected(int eventId, L4D2ApiBossEventType
 	}
 
 	int survivor = GetClientOfUserId(KvGetNum(kv, "actor_userid"));
-	int damage = 0;
-	int chipdamage = 0;
-	int assistsCount = KvGetNum(kv, "assists_count");
-
-	if (KvJumpToKey(kv, "properties"))
-	{
-		damage = KvGetNum(kv, "actor_damage");
-		chipdamage = KvGetNum(kv, "chip_damage");
-		KvGoBack(kv);
-	}
-
-	KvGoBack(kv);
 	delete kv;
 
-	if (chipdamage <= 0 && assistsCount > 0)
-	{
-		chipdamage = 1;
-	}
-
-	HandleWitchCrownReward(survivor, damage, chipdamage);
+	HandleWitchCrownReward(survivor);
 	return Plugin_Continue;
 }
 
@@ -505,18 +426,12 @@ public void L4D_OnWitchSetHarasser(int witch, int victim)
 
 void Runtime_RefreshLibraries()
 {
-	g_Runtime.hasLeft4DHooks = LibraryExists(LIBRARY_LEFT4DHOOKS);
-	g_Runtime.hasReadyUp = LibraryExists(LIBRARY_READYUP);
-	g_Runtime.hasPenaltyBonus = LibraryExists(LIBRARY_L4D2_PENALTY_BONUS);
-	g_Runtime.hasPlayerSkills = LibraryExists(LIBRARY_L4D2_PLAYER_SKILLS);
-	g_Runtime.hasSkillDetect = LibraryExists(LIBRARY_L4D2_SKILL_DETECT);
+	g_Runtime.hasReadyUp = LibraryExists(READYUP_LIBRARY);
+	g_Runtime.hasPenaltyBonus = LibraryExists(L4D2_PENALTY_BONUS_LIBRARY);
 }
 
-void HandleWitchCrownReward(int survivor, int damage, int chipdamage)
+void HandleWitchCrownReward(int survivor)
 {
-	#pragma unused damage
-	#pragma unused chipdamage
-
 	if (!IsValidClientIndex(survivor) || !IsClientInGame(survivor))
 		return;
 

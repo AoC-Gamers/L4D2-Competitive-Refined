@@ -65,7 +65,7 @@ stock void Skills_RefreshRoundLiveState()
 		return;
 	}
 
-	if (g_Runtime.roundLiveSignal == PlayerSkillsRoundLiveSignal_SafeArea && g_Runtime.hasLeft4DHooks && GetFeatureStatus(FeatureType_Native, "L4D_HasAnySurvivorLeftSafeArea") != FeatureStatus_Unknown && L4D_HasAnySurvivorLeftSafeArea())
+	if (g_Runtime.roundLiveSignal == PlayerSkillsRoundLiveSignal_SafeArea && L4D_HasAnySurvivorLeftSafeArea())
 	{
 		g_Runtime.roundLive = true;
 		return;
@@ -79,12 +79,6 @@ stock void Skills_RefreshRoundLiveState()
  */
 stock PlayerSkillsGameMode Skills_GetCurrentGameMode()
 {
-	if (!g_Runtime.hasLeft4DHooks
-		|| GetFeatureStatus(FeatureType_Native, "L4D_GetGameModeType") != FeatureStatus_Available)
-	{
-		return PlayerSkillsGameMode_Unknown;
-	}
-
 	switch (L4D_GetGameModeType())
 	{
 		case GAMEMODE_COOP:

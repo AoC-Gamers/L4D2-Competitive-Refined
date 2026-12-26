@@ -10,6 +10,11 @@
 #include <l4d2util_rounds>
 #include <l4d2util_stocks>
 #include <l4d2util_weapons>
+
+#define CONFOGL_LIBRARY_ONLY
+#include "../../confoglcompmod/scripting/include/confogl.inc"
+#undef CONFOGL_LIBRARY_ONLY
+#define L4D2_PLAYER_STATS_PROVIDER
 #include <l4d2_player_stats>
 
 #undef REQUIRE_PLUGIN
@@ -24,10 +29,6 @@
 #include "l4d2_player_stats/types/trace.sp"
 #include "l4d2_player_stats/types/damage.sp"
 
-#define LIBRARY_READYUP "readyup"
-#define LIBRARY_CONFOGL "confogl"
-#define LIBRARY_L4D2_BOSS_PERCENTS "l4d_boss_percent"
-#define LIBRARY_LEFT4DHOOKS "left4dhooks"
 #define LOG_DIRECTORY "logs/l4d2_player_stats.log"
 #define TRANSLATION_FILE "l4d2_player_stats.phrases"
 
@@ -75,7 +76,7 @@ public Plugin myinfo =
 	name		= "L4D2 Player Stats",
 	author		= "lechuga",
 	description = "Modern player statistics core for competitive L4D2.",
-	version		= "1.2.0",
+	version		= "1.2.1",
 	url			= "https://github.com/AoC-Gamers/L4D2-Player-Stats"
 };
 

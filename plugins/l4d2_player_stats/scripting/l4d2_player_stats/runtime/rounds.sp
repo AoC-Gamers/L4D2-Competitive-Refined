@@ -123,11 +123,7 @@ void Round_OnStartSignal(StatsLifecycleSignal signal)
 
 	if (g_Runtime.baseMode == GAMEMODE_UNKNOWN)
 	{
-		if (!g_Runtime.hasLeft4DHooks && LibraryExists(LIBRARY_LEFT4DHOOKS))
-		{
-			g_Runtime.hasLeft4DHooks = true;
-		}
-		if (!g_Runtime.hasReadyUp && LibraryExists(LIBRARY_READYUP))
+		if (!g_Runtime.hasReadyUp && LibraryExists(READYUP_LIBRARY))
 		{
 			g_Runtime.hasReadyUp = true;
 		}
@@ -443,11 +439,6 @@ void Round_RefreshLiveState()
 		case PlayerStatsRoundLiveSignal_SafeArea, PlayerStatsRoundLiveSignal_ReadyUpOrSafeArea:
 		{
 			if (g_Runtime.baseMode == GAMEMODE_VERSUS && g_Runtime.hasReadyUp)
-			{
-				return;
-			}
-
-			if (!g_Runtime.hasLeft4DHooks)
 			{
 				return;
 			}

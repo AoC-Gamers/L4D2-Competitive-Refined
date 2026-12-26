@@ -299,15 +299,13 @@ enum struct PlayerSkillsLifecyclePolicyData
 enum struct PlayerSkillsRuntimeState
 {
 	PlayerSkillsGameMode baseMode;
-	bool hasLeft4DHooks;
 	bool hasTankControlEq;
 	bool hasPlayerStats;
 	bool usesExternalLifecycle;
 	bool lateLoad;
 	bool librariesReady;
 	bool configsReady;
-	bool left4DHooksNeedsSync;
-	bool playerStatsNeedsSync;
+	bool lifecycleNeedsSync;
 	bool roundLive;
 	bool roundClosed;
 	int lifecycleEpoch;
@@ -332,15 +330,13 @@ enum struct PlayerSkillsRuntimeState
 	void Reset()
 	{
 		this.baseMode = PlayerSkillsGameMode_Unknown;
-		this.hasLeft4DHooks = false;
 		this.hasTankControlEq = false;
 		this.hasPlayerStats = false;
 		this.usesExternalLifecycle = false;
 		this.lateLoad = false;
 		this.librariesReady = false;
 		this.configsReady = false;
-		this.left4DHooksNeedsSync = true;
-		this.playerStatsNeedsSync = true;
+		this.lifecycleNeedsSync = true;
 		this.roundLive = false;
 		this.roundClosed = false;
 		this.lifecycleEpoch = 0;
@@ -365,25 +361,18 @@ enum struct PlayerSkillsRuntimeState
 
 	void DetectLibraries()
 	{
-		this.hasLeft4DHooks = LibraryExists(LIBRARY_LEFT4DHOOKS);
 		this.hasTankControlEq = LibraryExists(LIBRARY_L4D_TANK_CONTROL_EQ);
 		this.hasPlayerStats = LibraryExists(LIBRARY_L4D2PLAYERSTATS);
 		this.librariesReady = true;
-		this.left4DHooksNeedsSync = true;
-		this.playerStatsNeedsSync = true;
+		this.lifecycleNeedsSync = true;
 	}
 
 	void SetLibraryAvailability(const char[] name, bool available)
 	{
-		if (StrEqual(name, LIBRARY_LEFT4DHOOKS))
-		{
-			this.hasLeft4DHooks = available;
-			this.left4DHooksNeedsSync = true;
-		}
-		else if (StrEqual(name, LIBRARY_L4D2PLAYERSTATS))
+		if (StrEqual(name, LIBRARY_L4D2PLAYERSTATS))
 		{
 			this.hasPlayerStats = available;
-			this.playerStatsNeedsSync = true;
+			this.lifecycleNeedsSync = true;
 			if (!available)
 			{
 				this.usesExternalLifecycle = false;
@@ -398,12 +387,6 @@ enum struct PlayerSkillsRuntimeState
 			this.hasTankControlEq = available;
 		}
 	}
-
-	bool NeedsLifecycleSync()
-	{
-		return this.left4DHooksNeedsSync || this.playerStatsNeedsSync;
-	}
-
 }
 
 /**

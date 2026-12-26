@@ -1180,7 +1180,6 @@ enum struct PlayerStatsRoundData
 enum struct PlayerStatsRuntimeState
 {
 	bool roundLive;
-	bool hasLeft4DHooks;
 	bool hasReadyUp;
 	bool hasConfogl;
 	bool hasPlayerSkills;
@@ -1216,7 +1215,6 @@ enum struct PlayerStatsRuntimeState
 	void Reset()
 	{
 		this.roundLive = false;
-		this.hasLeft4DHooks = false;
 		this.hasReadyUp = false;
 		this.hasConfogl = false;
 		this.hasPlayerSkills = false;

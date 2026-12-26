@@ -26,6 +26,7 @@ enum StatsEndType
 	StatsEndType_Match
 }
 
+#if !defined L4D2_PLAYER_STATS_PROVIDER
 /**
  * Called when the current round enters live state.
  *
@@ -193,4 +194,5 @@ public void __pl_l4d2_player_stats_SetNTVOptional()
 	MarkNativeAsOptional("PlayerStats_ApplySubstitutionSnapshotToSlot");
 	MarkNativeAsOptional("PlayerStats_BroadcastRoundStats");
 }
+#endif
 #endif

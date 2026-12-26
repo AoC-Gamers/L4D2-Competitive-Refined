@@ -70,13 +70,12 @@ void Skills_SyncLifecycleState()
 	Skills_RefreshExternalLifecycleAvailability();
 	Skills_RefreshModeContext();
 	Skills_RefreshRoundLiveState();
-	g_Runtime.left4DHooksNeedsSync = false;
-	g_Runtime.playerStatsNeedsSync = false;
+	g_Runtime.lifecycleNeedsSync = false;
 }
 
 void Lifecycle_ReconcilePending()
 {
-	if (g_Runtime.librariesReady && g_Runtime.configsReady && g_Runtime.NeedsLifecycleSync())
+	if (g_Runtime.lifecycleNeedsSync)
 	{
 		Skills_SyncLifecycleState();
 	}
@@ -106,8 +105,7 @@ void Lifecycle_OnMapStart()
 	g_Runtime.lifecycleEpoch++;
 	g_Runtime.roundClosed = false;
 	g_Runtime.configsReady = false;
-	g_Runtime.left4DHooksNeedsSync = true;
-	g_Runtime.playerStatsNeedsSync = true;
+	g_Runtime.lifecycleNeedsSync = true;
 	g_Runtime.roundLive = false;
 	Skills_ResetIdentityCache();
 	API_ResetRoundSummaryState();
@@ -159,8 +157,7 @@ void Lifecycle_FinishMapEnd()
 	g_Runtime.lifecycleEpoch++;
 	g_Runtime.roundClosed = true;
 	g_Runtime.configsReady = false;
-	g_Runtime.left4DHooksNeedsSync = true;
-	g_Runtime.playerStatsNeedsSync = true;
+	g_Runtime.lifecycleNeedsSync = true;
 	g_Runtime.roundLive = false;
 	Skills_ResetIdentityCache();
 	Skills_ResetEvents();
@@ -180,7 +177,7 @@ void Lifecycle_OnConfigsExecuted()
 
 void Lifecycle_L4D_OnGameModeChange(int gamemode)
 {
-	g_Runtime.left4DHooksNeedsSync = true;
+	g_Runtime.lifecycleNeedsSync = true;
 	Skills_Debug(PlayerSkillsDebug_Event, "[L4D_OnGameModeChange] gamemode=%d", gamemode);
 }
 
@@ -220,7 +217,7 @@ void Lifecycle_PlayerStats_OnRoundLive(int roundId)
 	// Receipt confirms provider availability even when applying live must wait.
 	g_Runtime.hasPlayerStats = true;
 	g_Runtime.usesExternalLifecycle = true;
-	g_Runtime.playerStatsNeedsSync = true;
+	g_Runtime.lifecycleNeedsSync = true;
 	if (g_Runtime.closeInProgress)
 	{
 		g_Runtime.pendingStatsLive = true;
@@ -265,7 +262,7 @@ void Lifecycle_PlayerStats_OnRoundEnded(int roundId, StatsEndType endType, int e
 	// A direct provider forward is authoritative even before the next reconciliation.
 	g_Runtime.hasPlayerStats = true;
 	g_Runtime.usesExternalLifecycle = true;
-	g_Runtime.playerStatsNeedsSync = true;
+	g_Runtime.lifecycleNeedsSync = true;
 
 	Skills_Debug(PlayerSkillsDebug_Event, "[PlayerStats_OnRoundEnded] round=%d type=%d reason=%d", roundId, endType, endReason);
 	Lifecycle_CloseRound();

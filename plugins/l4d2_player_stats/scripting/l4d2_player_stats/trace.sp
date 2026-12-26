@@ -536,7 +536,8 @@ void Trace_CaptureRuntimeSnapshot(StatsRuntimeTraceSnapshot snapshot)
 		| (view_as<int>(g_Runtime.roundEndSignal) << 4)
 		| (view_as<int>(g_Runtime.roundLiveSignal) << 8)
 		| (view_as<int>(g_Runtime.restartPolicy) << 12);
-	snapshot.libraries = (g_Runtime.hasLeft4DHooks ? 1 : 0)
+	// Keep bit 0 set for the required Left 4 DHooks provider in existing traces.
+	snapshot.libraries = 1
 		| (g_Runtime.hasReadyUp ? 2 : 0)
 		| (g_Runtime.hasConfogl ? 4 : 0)
 		| (g_Runtime.hasPlayerSkills ? 8 : 0)

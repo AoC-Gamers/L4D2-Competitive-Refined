@@ -273,6 +273,7 @@ enum L4D2TankSessionEndReason
 	L4D2TankSessionEnd_SurvivorsWiped
 }
 
+#if !defined L4D2_PLAYER_SKILLS_PROVIDER
 /**
  * Called whenever a public `skills` event is detected.
  *
@@ -340,6 +341,9 @@ forward void PlayerSkills_OnKillSummaryFinalized(int summaryId);
  * infected (Smoker through Charger). Both arguments are client indexes.
  * Returns zero outside live play, for invalid clients or without damage.
  * Reading this counter never consumes damage or changes kill attribution.
+ *
+ * @param infected        Client index of the special infected taking damage.
+ * @param survivor        Client index of the survivor dealing damage.
  */
 native int PlayerSkills_GetSiLifeDamage(int infected, int survivor);
 
@@ -479,4 +483,5 @@ public void __pl_l4d2_player_skills_SetNTVOptional()
 	MarkNativeAsOptional("PlayerSkills_IsKillSummaryValid");
 	MarkNativeAsOptional("PlayerSkills_FillKillSummaryKeyValues");
 }
+#endif
 #endif

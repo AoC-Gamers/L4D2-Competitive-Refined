@@ -3,19 +3,9 @@
 #endif
 #define _l4d2_player_stats_runtime_context_included
 
-stock int Stats_GetModeBase()
-{
-	if (!g_Runtime.hasLeft4DHooks)
-	{
-		return GAMEMODE_UNKNOWN;
-	}
-
-	return L4D_GetGameModeType();
-}
-
 stock bool Stats_IsMode(int gameMode)
 {
-	return Stats_GetModeBase() == gameMode;
+	return L4D_GetGameModeType() == gameMode;
 }
 
 stock int Stats_GetConfiguredSurvivorLimit()
@@ -175,7 +165,7 @@ stock PlayerStatsVersusContextType Stats_ClassifyVersusContext(int survivorLimit
 stock void Stats_BuildCurrentModeContext(PlayerStatsModeContextData context)
 {
 	context.Reset();
-	context.baseMode = Stats_GetModeBase();
+	context.baseMode = L4D_GetGameModeType();
 	context.isVersusMode = context.baseMode == GAMEMODE_VERSUS || context.baseMode == GAMEMODE_SCAVENGE;
 	context.hasReadyUp = g_Runtime.hasReadyUp;
 	context.configuredSurvivorLimit = Stats_GetConfiguredSurvivorLimit();
