@@ -371,6 +371,7 @@ public Action L4D2_OnEndVersusModeRound(bool countSurvivors)
 	{
 		g_cvValveSurvivalBonus.IntValue = RoundToFloor(g_fSurvivorBonus[team] / survivalMultiplier);
 		g_fSurvivorBonus[team]			= float(g_cvValveSurvivalBonus.IntValue * survivalMultiplier);
+		g_sStatePhrase[team][0] = '\0';
 		Format(g_sSurvivorState[team], sizeof(g_sSurvivorState[]), "%s%i{default}/{green}%i{default}", (survivalMultiplier == g_iTeamSize ? "{green}" : "{olive}"), survivalMultiplier, g_iTeamSize);
 		DebugPrint("Survival bonus cvar updated. Value: %i [multiplier: %i]", g_cvValveSurvivalBonus.IntValue, survivalMultiplier);
 	}
@@ -378,7 +379,8 @@ public Action L4D2_OnEndVersusModeRound(bool countSurvivors)
 	{
 		g_fSurvivorBonus[team]			= 0.0;
 		g_cvValveSurvivalBonus.IntValue = 0;
-		Format(g_sSurvivorState[team], sizeof(g_sSurvivorState[]), "%s", (survivalMultiplier == 0 ? "{olive}wiped out{default}" : "{olive}bonus depleted{default}"));
+		strcopy(g_sStatePhrase[team], sizeof(g_sStatePhrase[]), survivalMultiplier == 0 ? "TeamWiped" : "BonusDepleted");
+		FormatEx(g_sSurvivorState[team], sizeof(g_sSurvivorState[]), "%T", g_sStatePhrase[team], LANG_SERVER);
 		g_Runtime.tiebreakerEligibility[team] = (survivalMultiplier == g_iTeamSize);
 	}
 
@@ -410,7 +412,7 @@ Action PrintRoundEndStats(Handle timer)
 
 	for (int team = 0; team <= GameRules_GetProp("m_bInSecondHalfOfRound"); team++)
 	{
-		CPrintToChatAllEx(author, "%t %t", "Tag", "RoundBonusSummary", team + 1, RoundToFloor(g_fSurvivorBonus[team]), RoundToFloor(g_fMapBonus + float(g_iPillWorth * g_iTeamSize)), CalculateBonusPercent(g_fSurvivorBonus[team]), g_sSurvivorState[team]);
+		PrintBonusSummary(0, author, team, g_fSurvivorBonus[team], RoundToFloor(g_fMapBonus + float(g_iPillWorth * g_iTeamSize)), "");
 	}
 
 	if (GameRules_GetProp("m_bInSecondHalfOfRound") && g_Runtime.tiebreakerEligibility[0] && g_Runtime.tiebreakerEligibility[1])

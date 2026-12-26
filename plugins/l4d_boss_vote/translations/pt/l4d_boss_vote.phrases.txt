@@ -7,23 +7,23 @@
     // RunVoteChecks
     "NotAvailable"
     {
-        "pt"        "A votação de bosses não está disponível neste mapa."
+        "pt"        "Este mapa não permite votar no spawn dos bosses."
     }
     "Available"
     {
-        "pt"        "A votação de bosses só está disponível durante o ready up."
+        "pt"        "Só dá para votar no spawn dos bosses durante o ReadyUp."
     }
     "FirstRound"
     {
-        "pt"        "A votação de bosses só está disponível durante a primeira rodada de um mapa."
+        "pt"        "Só dá para votar no spawn dos bosses na primeira rodada do mapa."
     }
     "NotAvailableForSpec"
     {
-        "pt"        "A votação de bosses não está disponível para espectadores."
+        "pt"        "Espectadores não podem votar no spawn dos bosses."
     }
     "CannotBeCalled"
     {
-        "pt"        "A votação de bosses não pode ser iniciada agora..."
+        "pt"        "Não é possível iniciar a votação de spawn dos bosses agora."
     }
     // VoteBossCmd
     "Usage"
@@ -32,11 +32,11 @@
     }
     "Usage2"
     {
-        "pt"        "{default}Use {default}\"{blue}0{default}\" para {olive}Sem Spawn{default}, \"{blue}-1{default}\" para {olive}Ignorar."
+        "pt"        "Use {blue}0{default} para {olive}desativar o spawn{default} e {blue}-1{default} para {olive}manter o atual{default}."
     }
     "Invalid"
     {
-        "pt"        "{default}As porcentagens são {olive}inválidas{default}."
+        "pt"        "Porcentagens de spawn {olive}inválidas{default}."
     }
     "TankStatic"
     {
@@ -48,64 +48,64 @@
     }
     "TankBanned"
     {
-        "pt"        "{default}A porcentagem do Tank está {blue}banida{default}."
+        "pt"        "Spawn do Tank {blue}bloqueado{default} nesse ponto do mapa."
     }
     "WitchBanned"
     {
-        "pt"        "{default}A porcentagem da Witch está {blue}banida{default}."
+        "pt"        "Spawn da Witch {blue}bloqueado{default} nesse ponto do mapa."
     }
     "SetBosses"
     {
-        "pt"        "Definir Tank para: %s e Witch para: %s?"
+        "pt"        "Spawn do Tank em %s e da Witch em %s?"
     }
     "SetTank"
     {
-        "pt"        "Definir Tank para: %s e Witch para: Desativada?"
+        "pt"        "Tank em %s e Witch desativada?"
     }
     "SetOnlyTank"
     {
-        "pt"        "Definir Tank para: %s?"
+        "pt"        "Spawn do Tank em %s?"
     }
     "SetWitch"
     {
-        "pt"        "Definir Tank para: Desativado e Witch para: %s?"
+        "pt"        "Desativar o Tank e pôr a Witch em %s?"
     }
     "SetOnlyWitch"
     {
-        "pt"        "Definir Witch para: %s?"
+        "pt"        "Spawn da Witch em %s?"
     }
     "SetBossesDisabled"
     {
-        "pt"        "Definir Bosses para: Desativados?"
+        "pt"        "Desativar o Tank e a Witch?"
     }
     "SetTankDisabled"
     {
-        "pt"        "Definir Tank para: Desativado?"
+        "pt"        "Desativar o Tank?"
     }
     "SetWitchDisabled"
     {
-        "pt"        "Definir Witch para: Desativada?"
+        "pt"        "Desativar a Witch?"
     }
     // BossVoteResultHandler
     "OnlyReadyUp"
     {
-        "pt"        "Os spawns só podem ser definidos durante o ready up."
+        "pt"        "Só dá para definir os spawns durante o ReadyUp."
     }
     "SettingBoss"
     {
-        "pt"        "Definindo spawns dos bosses..."
+        "pt"        "Definindo os spawns dos bosses..."
     }
     "SettingTank"
     {
-        "pt"        "Definindo spawn do Tank..."
+        "pt"        "Definindo o spawn do Tank..."
     }
     "SettingWitch"
     {
-        "pt"        "Definindo spawn da Witch..."
+        "pt"        "Definindo o spawn da Witch..."
     }
     "SettingBossDisabled"
     {
-        "pt"        "Desativando bosses..."
+        "pt"        "Desativando os bosses..."
     }
     // ForceTankCommand
     "CommandNotAvailable"
@@ -118,16 +118,16 @@
     }
     "PercentageInvalid"
     {
-        "pt"        "{default}A porcentagem é {blue}inválida{default}."
+        "pt"        "Porcentagem de spawn {blue}inválida{default}."
     }
     "Percentagebanned"
     {
-        "pt"        "{default}A porcentagem está {blue}banida{default}."
+        "pt"        "Spawn {blue}bloqueado{default} nesse ponto do mapa."
     }
     "TankSpawnAdmin"
     {
 		"#format"   "{1:i},{2:s}" // 1:p_iRequestedPercent 2:clientName
-        "pt"        "{default}Spawn do Tank definido para {olive}{1}%{default} pelo Administrador {blue}{2}{default}."
+        "pt"        "O admin {blue}{2}{default} definiu o spawn do Tank em {olive}{1}%{default}."
     }
     // ForceWitchCommand
     "WitchSpawnStatic"
@@ -137,6 +137,11 @@
     "WitchSpawnAdmin"
     {
 		"#format"   "{1:i},{2:s}" // 1:p_iRequestedPercent 2:clientName
-        "pt"        "{default}Spawn da Witch definido para {olive}{1}%{default} pelo Administrador {blue}{2}{default}."
+        "pt"        "O admin {blue}{2}{default} definiu o spawn da Witch em {olive}{1}%{default}."
     }
+
+	"VoteInGame"
+	{
+		"pt"		"[Boss Vote] Use este comando dentro do jogo."
+	}
 }

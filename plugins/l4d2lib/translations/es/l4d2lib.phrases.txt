@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"es"		"[MI] MapInfo no está disponible."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"es"		"[MI] Se actualizó {1}."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"es"		"[MI] No se pudo escribir en {1}."
+	}
+
+	"PositionInGame"
+	{
+		"es"		"Este comando guarda tu posición actual. Solo se puede usar dentro del juego."
+	}
+
+	"PointLocation"
+	{
+		"es"		"Ve a los botiquines e indica el tipo de punto (start_point o end_point)."
+	}
+
+	"StartDistance"
+	{
+		"es"		"Aléjate unos pasos de los botiquines y repite este comando para fijar start_dist."
+	}
+
+	"EndDistance"
+	{
+		"es"		"Ve al punto más alejado del refugio y repite este comando para fijar end_dist."
+	}
+
+	"PointType"
+	{
+		"es"		"Indica el tipo de punto: start_point o end_point."
+	}
+
+	"ExtraDistance"
+	{
+		"es"		"Ve al punto más alejado del refugio y repite este comando para fijar start_extra_dist."
+	}
+}

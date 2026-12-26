@@ -48,7 +48,7 @@ public Plugin myinfo =
 	name = "RateMonitor",
 	author = "Visor, Sir, A1m`",
 	description = "Keep track of players' netsettings",
-	version = "2.6.3",
+	version = "2.6.7",
 	url = "https://github.com/A1mDev/L4D2-Competitive-Plugins"
 };
 
@@ -60,6 +60,7 @@ public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max
 
 public void OnPluginStart()
 {
+	LoadTranslations("ratemonitor.phrases");
 	hCvarAllowedRateChanges = CreateConVar("rm_allowed_rate_changes", "-1", "Allowed number of rate changes during a live round(-1: no limit)");
 	hCvarPublicNotice = CreateConVar ("rm_public_notice", "0", "Print Rate Changes to the Public? (rm_countermeasure 1 and 3 will still be Public Notice)");
 	hCvarMinRate = CreateConVar("rm_min_rate", "20000", "Minimum allowed value of rate(-1: none)");
@@ -159,7 +160,7 @@ public void OnClientSettingsChanged(int client)
 
 Action ListRates(int client, int args)
 {
-	ReplyToCommand(client, "\x01[RateMonitor] List of player netsettings(\x03cmd\x01/\x04upd\x01/\x05rate\x01):");
+	ReplyToCommand(client, "\x01[RateMonitor] %T (\x03cmd\x01/\x04upd\x01/\x05rate\x01):", "RateList", client);
 	
 	int iSize = hClientSettingsArray.Length;
 
@@ -210,7 +211,7 @@ void RegisterSettings(int client)
 		bIsUpdateRateClean = IsNatural(sUpdateRate);
 
 		if (!bIsCmdRateClean || !bIsUpdateRateClean) {
-			sCounter = "[bad cmd/upd]";
+			sCounter = "BadDigits";
 			Format(sCmdRate, sizeof(sCmdRate), "%s", sCmdRate);
 			Format(sUpdateRate, sizeof(sUpdateRate), "%s", sUpdateRate);
 			FormatEx(sRate, sizeof(sRate), "%d", iRate);
@@ -222,7 +223,7 @@ void RegisterSettings(int client)
 
 	 // Punish for low rate settings(if we're good on previous check)
 	if ((iCmdRate < iMinCmd && iMinCmd > -1) || (iRate < iMinRate && iMinRate > -1) || (iUpdateRate < iMinUpd && iMinUpd > -1)) {
-		sCounter = "[low cmd/update/rate]";
+		sCounter = "LowRates";
 		FormatEx(sCmdRate, sizeof(sCmdRate), "%s%d%s", iCmdRate < iMinCmd ? ">" : "", iCmdRate, iCmdRate < iMinCmd ? "<" : "");
 		FormatEx(sUpdateRate, sizeof(sCmdRate), "%s%d%s", iUpdateRate < iMinUpd ? ">" : "", iUpdateRate, iUpdateRate < iMinUpd ? "<" : "");
 		FormatEx(sRate, sizeof(sRate), "%s%d%s", iRate < iMinRate ? ">" : "", iRate, iRate < iMinRate ? "<" : "");
@@ -249,13 +250,13 @@ void RegisterSettings(int client)
 				FormatEx(sUpdateRate, sizeof(sUpdateRate), "%s%d\x01", iUpdateRate != player.Client_Updaterate ? "*" : "", iUpdateRate);
 				FormatEx(sRate, sizeof(sRate), "%s%d\x01", iRate != player.Client_Rate ? "*" : "", iRate);
 			
-				PunishPlayer(client, sCmdRate, sUpdateRate, sRate, sCounter, iIndex);
+				PunishPlayer(client, sCmdRate, sUpdateRate, sRate, "ChangeCount", iIndex, player.Client_Changes);
 				return;
 			}
 		}
 		
 		if (bPublic) {
-			CPrintToChatAllEx(client, "{default}<{olive}Rates{default}> {teamcolor}%N{default}'s netsettings changed from {teamcolor}%d/%d/%d {default}to {teamcolor}%d/%d/%d {olive}%s", \
+			CPrintToChatAllEx(client, "%t", "RateChange", \
 						client, player.Client_Cmdrate, player.Client_Updaterate, player.Client_Rate, iCmdRate, iUpdateRate, iRate, sCounter);
 		}
 		
@@ -273,13 +274,13 @@ void RegisterSettings(int client)
 		
 		hClientSettingsArray.PushArray(player, sizeof(NetsettingsStruct));
 		if (bPublic) {
-			CPrintToChatAllEx(client, "{default}<{olive}Rates{default}> {teamcolor}%N{default}'s netsettings set to {teamcolor}%d/%d/%d", \
+			CPrintToChatAllEx(client, "%t", "RateInitial", \
 						client, player.Client_Cmdrate, player.Client_Updaterate, player.Client_Rate);
 		}
 	}
 }
 
-void PunishPlayer(int client, const char[] sCmdRate, const char[] sUpdateRate, const char[] sRate, const char[] sCounter, int iIndex)
+void PunishPlayer(int client, const char[] sCmdRate, const char[] sUpdateRate, const char[] sRate, const char[] reason, int iIndex, int changes = 0)
 {
 	bool bInitialRegister = (iIndex > -1) ? false : true;
 
@@ -287,11 +288,11 @@ void PunishPlayer(int client, const char[] sCmdRate, const char[] sUpdateRate, c
 	{
 		case 1: {// Just notify all players(zero punishment)
 			if (bInitialRegister) {
-				CPrintToChatAllEx(client, "{default}<{olive}Rates{default}> {teamcolor}%N{default}'s netsettings set to illegal values: {teamcolor}%s/%s/%s {olive}%s", \
-								client, sCmdRate, sUpdateRate, sRate, sCounter);
+				CPrintToChatAllEx(client, "%t", "InvalidRates", \
+								client, sCmdRate, sUpdateRate, sRate, reason, changes, iAllowedRateChanges);
 			} else {
-				CPrintToChatAllEx(client, "{default}<{olive}Rates{default}> {teamcolor}%N{default}'s illegaly changed netsettings midgame: {teamcolor}%s/%s/%s {olive}%s", \
-								client, sCmdRate, sUpdateRate, sRate, sCounter);
+				CPrintToChatAllEx(client, "%t", "InvalidChange", \
+								client, sCmdRate, sUpdateRate, sRate, reason, changes, iAllowedRateChanges);
 			}
 		}
 		case 2: {// Move to spec
@@ -299,40 +300,40 @@ void PunishPlayer(int client, const char[] sCmdRate, const char[] sUpdateRate, c
 			
 			if (bInitialRegister) {
 				if (bPublic) {
-					CPrintToChatAllEx(client, "{default}<{olive}Rates{default}> {teamcolor}%N {default}was moved to spectators for illegal netsettings: {teamcolor}%s/%s/%s {olive}%s", \
-								client, sCmdRate, sUpdateRate, sRate, sCounter);
+					CPrintToChatAllEx(client, "%t", "RateSpectator", \
+								client, sCmdRate, sUpdateRate, sRate, reason, changes, iAllowedRateChanges);
 				}
 
-				CPrintToChatEx(client, client, "{default}<{olive}Rates{default}> Please adjust your rates to values higher than {olive}%d/%d/%d%s", \
-								iMinCmd, iMinUpd, iMinRate, bProhibitFakePing ? " and remove any non-digital characters" : "");
+				CPrintToChatEx(client, client, "%T", bProhibitFakePing ? "AdjustRatesDigits" : "AdjustRates", client,
+					iMinCmd, iMinUpd, iMinRate);
 			} else {
 				NetsettingsStruct player;
 				hClientSettingsArray.GetArray(iIndex, player, sizeof(NetsettingsStruct));
 		
 				if (bPublic) {
-					CPrintToChatAllEx(client, "{default}<{olive}Rates{default}> {teamcolor}%N {default}was moved to spectators for illegal netsettings: {teamcolor}%s/%s/%s {olive}%s", \
-							client, sCmdRate, sUpdateRate, sRate, sCounter);
+					CPrintToChatAllEx(client, "%t", "RateSpectator", \
+							client, sCmdRate, sUpdateRate, sRate, reason, changes, iAllowedRateChanges);
 				}
-				CPrintToChatEx(client, client, "{default}<{olive}Rates{default}> Change your netsettings back to: {teamcolor}%d/%d/%d", \
+				CPrintToChatEx(client, client, "%t", "RestoreRates", \
 							player.Client_Cmdrate, player.Client_Updaterate, player.Client_Rate);
 			}
 		}
 		case 3: {// Kick
 			if (bInitialRegister) {
-				KickClient(client, "Please use rates higher than %d/%d/%d%s", \
-								iMinCmd, iMinUpd, iMinRate, bProhibitFakePing ? " and remove any non-digits" : "");
+				KickClient(client, "%T", bProhibitFakePing ? "AdjustKickDigits" : "AdjustKick", client,
+					iMinCmd, iMinUpd, iMinRate);
 
-				CPrintToChatAllEx(client, "{default}<{olive}Rates{default}> {teamcolor}%N {default}was kicked for illegal netsettings: {teamcolor}%s/%s/%s {olive}%s", \
-								client, sCmdRate, sUpdateRate, sRate, sCounter);
+				CPrintToChatAllEx(client, "%t", "RateKick", \
+								client, sCmdRate, sUpdateRate, sRate, reason, changes, iAllowedRateChanges);
 			} else {
 				NetsettingsStruct player;
 				hClientSettingsArray.GetArray(iIndex, player, sizeof(NetsettingsStruct));
 
-				KickClient(client, "Change your rates to previous values and remove non-digits: %d/%d/%d", \
+				KickClient(client, "%T", "RestoreKick", client, \
 							player.Client_Cmdrate, player.Client_Updaterate, player.Client_Rate);
 				
-				CPrintToChatAllEx(client, "{default}<{olive}Rates{default}> {teamcolor}%N {default}was kicked due to illegal netsettings change: {teamcolor}%s/%s/%s {olive}%s", \
-									client, sCmdRate, sUpdateRate, sRate, sCounter);
+				CPrintToChatAllEx(client, "%t", "RateChangeKick", \
+									client, sCmdRate, sUpdateRate, sRate, reason, changes, iAllowedRateChanges);
 			}
 		}
 	}

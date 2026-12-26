@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"ko"		"[MI] MapInfo를 사용할 수 없습니다."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"ko"		"[MI] {1} 업데이트 완료."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"ko"		"[MI] {1}에 기록하지 못했습니다."
+	}
+
+	"PositionInGame"
+	{
+		"ko"		"현재 위치를 저장하므로 게임 안에서만 사용할 수 있습니다."
+	}
+
+	"PointLocation"
+	{
+		"ko"		"구급상자 위치에서 지점 유형(start_point 또는 end_point)을 입력하세요"
+	}
+
+	"StartDistance"
+	{
+		"ko"		"구급상자에서 몇 걸음 떨어져 다시 명령을 입력해 이 지점의 start_dist를 설정하세요"
+	}
+
+	"EndDistance"
+	{
+		"ko"		"안전실에서 가장 먼 곳으로 가서 다시 명령을 입력해 이 지점의 end_dist를 설정하세요"
+	}
+
+	"PointType"
+	{
+		"ko"		"지점 유형 입력: start_point, end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"ko"		"안전실에서 가장 먼 곳으로 가서 다시 명령을 입력해 이 지점의 start_extra_dist를 설정하세요"
+	}
+}

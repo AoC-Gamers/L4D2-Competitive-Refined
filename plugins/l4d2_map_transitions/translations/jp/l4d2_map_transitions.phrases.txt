@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"MapTransition"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}[MT]{default} {blue}{1}{default}から{blue}{2}{default}への移行を開始"
+	}
+}

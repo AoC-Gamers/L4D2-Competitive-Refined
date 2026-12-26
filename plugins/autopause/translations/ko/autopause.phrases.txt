@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"Unpausing"
+	{
+		"ko"		"{blue}[{default}AutoPause{blue}] {default}전원이 돌아왔습니다. {blue}재개합니다{default}."
+	}
+
+	"Waiting"
+	{
+		"#format"	"{1:i},{2:t}"
+		"ko"		"{blue}[{default}AutoPause{blue}] {default}재개하려면 {2} {olive}{1}{default}명이 더 필요합니다."
+	}
+
+	"PlayerDisconnected"
+	{
+		"#format"	"{1:N}"
+		"ko"		"{blue}[{default}AutoPause{blue}] {default}{olive}{1}{default} 님의 연결이 끊겼습니다."
+	}
+
+	"players"
+	{
+		"ko"		"플레이어"
+	}
+
+	"player"
+	{
+		"ko"		"플레이어"
+	}
+
+	"PanelInfected"
+	{
+		"ko"		"감염자"
+	}
+
+	"PanelSurvivors"
+	{
+		"ko"		"생존자"
+	}
+
+	"PanelTrigger"
+	{
+		"ko"		"▸ 자동 일시 정지\n플레이어: %s (%s)"
+	}
+
+	"PanelWaitingPlayer"
+	{
+		"ko"		"재접속 중: %s"
+	}
+
+	"PanelWaitingTeam"
+	{
+		"ko"		"팀 대기 중: %s"
+	}
+
+	"PanelPending"
+	{
+		"ko"		"복귀 대기: %d명"
+	}
+}

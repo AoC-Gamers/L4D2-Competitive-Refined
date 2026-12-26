@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"HordeIncoming"
+	{
+		"jp"		"{blue}[{default}Anti-baiter{blue}]{default} ラッシュに備えてください！"
+	}
+}

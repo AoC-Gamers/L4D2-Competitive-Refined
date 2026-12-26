@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"jp"		"{olive}%N{default}の読み込みが完了しました"
+	}
+
+	"PauseCommand"
+	{
+		"jp"		"{olive}%N{default}が{blue}一時停止{default}しました。"
+	}
+
+	"PauseAction"
+	{
+		"jp"		"{red}一時停止中"
+	}
+
+	"PauseDelay"
+	{
+		"jp"		"{blue}一時停止まであと{olive}%d{default}秒"
+	}
+
+	"ServerPaused"
+	{
+		"jp"		"{default}サーバーが{green}一時停止{default}しました。"
+	}
+
+	"ForcePause"
+	{
+		"jp"		"{blue}管理者{default}の{olive}%N{default}が試合を{green}強制的に一時停止{default}しました。"
+	}
+
+	"UnpauseSurvivors"
+	{
+		"jp"		"{olive}%N%s{default}が{blue}%s{default}チームの準備を完了しました。"
+	}
+
+	"UnpauseInfected"
+	{
+		"jp"		"{olive}%N%s{default}が{red}%s{default}チームの準備を完了しました。"
+	}
+
+	"UnpauseInitiator"
+	{
+		"jp"		"{green}一時停止を申請した{default}{olive}%N{default}が再開の準備を完了しました。"
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"jp"		"{olive}両チーム{default}の準備完了。{blue}管理者{default}の{green}確認{default}待ちです。"
+	}
+
+	"UnreadySurvivors"
+	{
+		"jp"		"{olive}%N%s{default}が{blue}%s{default}チームの準備を取り消しました。"
+	}
+
+	"UnreadyInfected"
+	{
+		"jp"		"{olive}%N%s{default}が{red}%s{default}チームの準備を取り消しました。"
+	}
+
+	"UnreadyInitiator"
+	{
+		"jp"		"{green}一時停止を申請した{default}{olive}%N{default}が再開の準備を取り消しました。"
+	}
+
+	"AsInitiator"
+	{
+		"jp"		"{default}（{green}一時停止の申請者{default}）"
+	}
+
+	"ServerResume"
+	{
+		"jp"		"{default}サーバーが試合の{green}再開{default}を決定しました。"
+	}
+
+	"ForceUnpause"
+	{
+		"jp"		"{olive}%N{default}が試合の{green}再開{default}を決定しました。"
+	}
+
+	"PauseLimit"
+	{
+		"jp"		"一時停止の回数が上限に達しました。"
+	}
+
+	"PauseDeferred"
+	{
+		"jp"		"{red}仲間を起こしているため、一時停止を延期しました！"
+	}
+
+	"PausePreventSpawn"
+	{
+		"jp"		"{default}一時停止中は{red}スポーン{default}できません。"
+	}
+
+	"PanelShow"
+	{
+		"jp"		"一時停止パネルを{blue}表示{default}しました。"
+	}
+
+	"PanelHide"
+	{
+		"jp"		"一時停止パネルを{red}非表示{default}にしました。"
+	}
+
+	"PanelSlots"
+	{
+		"jp"		"▸ サーバー: %s\n▸ 枠: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"jp"		"▸ %Y/%m/%d - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"jp"		"▸ 準備状況"
+	}
+
+	"RequireAdmin"
+	{
+		"jp"		"->0. 再開には管理者が必要"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"jp"		"->1. 生存者: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"jp"		"->1. 生存者: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"jp"		"->2. 感染者: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"jp"		"->2. 感染者: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"jp"		"->0. 申請者: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"jp"		"->0. 申請者: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"jp"		"▸ サーバーによる一時停止"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"jp"		"▸ 強制一時停止 -> %s (管理者)"
+	}
+
+	"InitiatorPause"
+	{
+		"jp"		"▸ 申請者 -> %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"jp"		"▸ 経過: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"jp"		"{olive}!unready{default} で再開をキャンセル"
+	}
+
+	"GameisLive"
+	{
+		"jp"		"試合再開！"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"jp"		"{blue}再開まであと{olive}%d{default}秒…"
+	}
+
+	"CountdownCancelled"
+	{
+		"jp"		"{olive}%N{default}がカウントダウンを中止しました！"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"jp"		"観戦者は投票を開始できません。"
+	}
+
+	"CallvoteNoExploit"
+	{
+		"jp"		"チーム変更後の数秒間は投票できません。"
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"jp"		"管理者はキックできません。"
+	}
+
+	"PanelPlayers"
+	{
+		"jp"		"▸ サーバー: %s\n▸ 人数: %d"
+	}
+
+	"PanelConfig"
+	{
+		"jp"		"▸ 設定: %s"
+	}
+
+	"PanelResuming"
+	{
+		"jp"		"▸ 再開まで%d秒"
+	}
+
+	"SideSurvivors"
+	{
+		"jp"		"生存者"
+	}
+
+	"SideInfected"
+	{
+		"jp"		"感染者"
+	}
+
+	"SideSpectator"
+	{
+		"jp"		"観戦者"
+	}
+
+	"SideUnassigned"
+	{
+		"jp"		"未所属"
+	}
+}

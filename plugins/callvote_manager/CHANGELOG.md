@@ -1,5 +1,25 @@
 # Call Vote Manager changelog
 
+## 2.2.27 — 2026-12-26
+
+- Localize the shared Localizer progress notices and consumer details. Install the updated translations with the plugin.
+
+## 2.2.26 — 2026-12-26
+
+- Clarify messages about vote announcements, eligibility and cooldowns. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.
+
+## 2.2.25 — 2026-12-26
+
+- Revise the Spanish wording for vote announcements, eligibility and cooldowns. Install the updated Spanish phrase files with the plugin.
+
+## 2.2.24 — 2026-12-26
+
+- Complete the Simplified Chinese, Japanese, Korean and Brazilian Portuguese translations. Install the full translations directory with the plugin.
+
+## 2.2.23 — 2026-12-26
+
+- Move Spanish messages for both Call Vote phrase files to `translations/es/`. Install both Spanish files alongside their English counterparts.
+
 ## 2.2.22 — 2026-12-21
 
 - Install `callvote_manager.smx` in `plugins/fixes/` for automatic startup. Remove the previous copy in `plugins/optional/` before restarting.

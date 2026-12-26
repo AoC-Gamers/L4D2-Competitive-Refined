@@ -3,191 +3,191 @@
 	"Tag"
 	{
 		"en" 		"[{olive}CallVote{default}]"
-		"es" 		"[{olive}CallVote{default}]"
 	}
 	"ValidClientOnly"
 	{
 		"en" 		"Votes can only be issued by a valid client."
-		"es" 		"Las votaciones solo pueden ser iniciadas por un cliente válido."
 	}
 
 	"TryAgain"
 	{
 		"#format" 	"{1:i}"
 		"en" 		"A vote can't be called right now, try again in {1}s!"
-		"es" 		"No se puede solicitar una votación en este momento, ¡inténtalo de nuevo en {1}s!"
 	}
 	"ChangeDifficulty"
 	{
 		"#format" 	"{1:N},{2:s}"
 		"en" 		"{green}{1}{default} started a vote to {olive}change difficulty{default}: {green}{2}{default}"
-		"es" 		"{green}{1}{default} inició una votación para {olive}cambiar la dificultad{default}: {green}{2}{default}"
 	}
 	"ChangeMission"
 	{
 		"#format" 	"{1:N},{2:s}"
 		"en" 		"{green}{1}{default} started a vote to {olive}change campaign{default}: {green}{2}{default}"
-		"es" 		"{green}{1}{default} inició una votación para {olive}cambiar la campaña{default}: {green}{2}{default}"
 	}
 	"ChangeChapter"
 	{
 		"#format" 	"{1:N},{2:s}"
 		"en" 		"{green}{1}{default} started a vote to {olive}change chapter{default}: {green}{2}{default}"
-		"es" 		"{green}{1}{default} inició una votación para {olive}cambiar el capítulo{default}: {green}{2}{default}"
 	}
 	"ChangeAllTalk"
 	{
 		"#format" 	"{1:N},{2:s},{3:s}"
 		"en" 		"{green}{1}{default} started a vote for {olive}{2}{default}: {green}{3}{default}"
-		"es" 		"{green}{1}{default} inició una votación para {olive}{2}{default}: {green}{3}{default}"
 	}
 	"VoteDisabled"
 	{
 		"en"        "This vote type is {red}disabled{default}."
-		"es"        "Este tipo de votación está {red}desactivado{default}."
 	}
 	"SourceTVKick"
 	{
 		"en"        "It is not allowed to {red}kick{default} the {olive}SourceTV{default} bot"
-		"es"        "No está permitido {red}expulsar{default} al bot {olive}SourceTV{default}"
 	}
 	"BotKick"
 	{
 		"en" 		"It is not allowed to {red}kick{default} a bot"
-		"es" 		"No está permitido {red}expulsar{default} a un bot"
 	}
 	"KickSelf"
 	{
 		"en"        "You can't {red}kick{default} yourself"
-		"es"        "No puedes {red}expulsarte{default} a ti mismo"
 	}
 	"KickDifferentTeam"
 	{
 		"en"        "You can only {red}kick{default} players from your {olive}same team{default}"
-		"es"        "Solo puedes {red}expulsar{default} jugadores de tu {olive}mismo equipo{default}"
 	}
 	"Immunity"
 	{
 		"en"        "You can't {red}kick{default} this player"
-		"es"        "No puedes {red}expulsar{default} a este jugador"
 	}
 	"ImmunityTarget"
 	{
 		"#format" 	"{1:N}"
 		"en"        "{1} tried to {red}kick{default} you"
-		"es"        "{1} intentó {red}expulsarte{default}"
 	}
 	"SpecVote"
 	{
 		"en"        "You can't call a vote while you are {olive}spectating{default}"
-		"es"        "No puedes iniciar una votación mientras estás {olive}espectando{default}"
 	}
 	"SameDifficulty"
 	{
 		"en" 		"Same difficulty"
-		"es" 		"Es la misma dificultad"
 	}
 	"VoteCastAnon"
 	{
 		"#format" 	"{1:s},{2:s}"
 		"en" 		"A {olive}{1}{default}: {2}"
-		"es" 		"Un {olive}{1}{default}: {2}"
 	}
 	"VoteCast"
 	{
 		"#format" 	"{1:N},{2:s},{3:s}"
 		"en" 		"{green}{1}{default} from team {olive}{2}{default}: {3}"
-		"es" 		"{green}{1}{default} del equipo {olive}{2}{default}: {3}"
 	}
 	"InvalidTarget"
 	{
 		"en" 		"Invalid target for kick vote"
-		"es" 		"Objetivo inválido para el voto de expulsión"
 	}
 	"VoteNotAllowedInGameMode"
 	{
 		"en" 		"This type of vote is not enabled in this game mode"
-		"es" 		"Este tipo de votación no está habilitado en este modo de juego"
 	}
 
 	"KickVote"
 	{
 		"#format"	"{1:N},{2:N}"
 		"en"	"{green}{1}{default} started a vote to {olive}kick{default} {green}{2}{default}"
-		"es"	"{green}{1}{default} inició una votación para {olive}expulsar{default} a {green}{2}{default}"
 	}
 
 	"RestartVote"
 	{
 		"#format"	"{1:N},{2:s}"
 		"en"	"{green}{1}{default} started a vote to {olive}{2}{default}"
-		"es"	"{green}{1}{default} inició una votación para {olive}{2}{default}"
 	}
 
 	"LobbyVote"
 	{
 		"#format"	"{1:N}"
 		"en"	"{green}{1}{default} started a vote to {olive}return to lobby{default}"
-		"es"	"{green}{1}{default} inició una votación para {olive}volver al lobby{default}"
 	}
 
 	"AllTalkLabel"
 	{
 		"en"	"change AllTalk"
-		"es"	"cambiar AllTalk"
 	}
 
 	"StateEnabled"
 	{
 		"en"	"Enabled"
-		"es"	"Activado"
 	}
 
 	"StateDisabled"
 	{
 		"en"	"Disabled"
-		"es"	"Desactivado"
 	}
 
 	"RestartCampaignLabel"
 	{
 		"en"	"restart campaign"
-		"es"	"reiniciar la campaña"
 	}
 
 	"RestartRoundLabel"
 	{
 		"en"	"restart round"
-		"es"	"reiniciar la ronda"
 	}
 
 	"RestartChapterLabel"
 	{
 		"en"	"restart chapter"
-		"es"	"reiniciar el capítulo"
 	}
 
 	"RestartGameLabel"
 	{
 		"en"	"restart game"
-		"es"	"reiniciar la partida"
 	}
 
 	"TeamSurvivor"
 	{
 		"en"	"Survivor"
-		"es"	"Superviviente"
 	}
 
 	"TeamInfected"
 	{
 		"en"	"Infected"
-		"es"	"Infectado"
 	}
 
 	"TeamSpectator"
 	{
 		"en"	"Spectator"
-		"es"	"Espectador"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"en"		"{1} | Install mode: {2} | API version: {3}"
+	}
+
+	"LocalizerStart"
+	{
+		"en"		"Converting language files..."
+	}
+
+	"LocalizerWait"
+	{
+		"en"		"The server may freeze briefly."
+	}
+
+	"LocalizerOnce"
+	{
+		"en"		"This only happens once."
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"en"		"Files to process: {1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"en"		"Decoded [{1}/{2}]: {3}"
 	}
 }

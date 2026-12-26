@@ -1,5 +1,25 @@
 # L4D2 Ready-Up with convenience fixes changelog
 
+## 10.4.8 — 2026-12-26
+
+- Translate the command argument hints on each player’s ready panel. Install the updated translations with the plugin.
+
+## 10.4.7 — 2026-12-26
+
+- Clarify ready status, countdowns and cancellation of forced starts. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.
+
+## 10.4.6 — 2026-12-26
+
+- Clarify ready status, key bindings, countdowns and start cancellations. Install the updated Spanish phrase file with the plugin.
+
+## 10.4.5 — 2026-12-26
+
+- Complete the Simplified Chinese, Japanese, Korean and Brazilian Portuguese translations. Install the full translations directory with the plugin.
+
+## 10.4.4 — 2026-12-26
+
+- Localize the ReadyUp panel by viewer language and keep one player list per refresh. Install the base and Spanish phrase files with the plugin.
+
 ## 10.4.3 — 2026-12-26
 
 - Expose `READYUP_LIBRARY` for library lookups. Document public API parameters in the include.

@@ -6,14 +6,14 @@
 	}
 	"freeze"
 	{
-		"chi"		"{red}Tank {default}生成. {olive}冻结 {default}路程分!"
+		"chi"		"{red}Tank{default} 出场，路程分{olive}暂停计算{default}！"
 	}
 	"unfreeze"
 	{
-		"chi"		"{red}Tank {default}死亡. {olive}解冻 {default}路程分!"
+		"chi"		"{red}Tank{default} 死亡，路程分{olive}恢复计算{default}！"
 	}
 	"saferoom"
 	{
-		"chi"		"{red}生还者 {default}已经到达安全门. {olive}解冻 {default}路程分!"
+		"chi"		"{red}生还者{default}到达安全室，路程分{olive}恢复计算{default}！"
 	}
 }

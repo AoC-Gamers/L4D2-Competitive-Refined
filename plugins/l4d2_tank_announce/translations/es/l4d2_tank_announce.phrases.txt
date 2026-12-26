@@ -6,10 +6,10 @@
 	}
 	"Spawned"
 	{
-    	"es"	"¡Se ha generado un {olive}Tank {default}({red}Control: %s{default})!"
+		"es"	"¡Apareció el {olive}Tank{default}! Lo controla {red}%s{default}."
 	}
 	"Spawned2"
 	{
-		"es"	"¡Se ha generado un {olive}Tank {default}({red}Control: %N{default})!"
+		"es"	"¡Apareció el {olive}Tank{default}! Lo controla {red}%N{default}."
 	}
 }

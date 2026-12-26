@@ -1,0 +1,52 @@
+"Phrases"
+{
+	"TagRage"
+	{
+		"ko"		"{red}<{default}Tank 조종 게이지{red}>"
+	}
+
+	"Refilled"
+	{
+		"ko"		"{green}%N{default} 님의 {olive}조종 게이지{default}가 {red}가득 찼습니다{default}."
+	}
+
+	"RefilledBot"
+	{
+		"ko"		"{olive}조종 게이지{default}가 {red}가득 찼습니다{default}."
+	}
+
+	"TagSelection"
+	{
+		"ko"		"{red}<{default}Tank 선택{red}>"
+	}
+
+	"YouBecomeTank"
+	{
+		"ko"		"{green}당신{default}이 {red}Tank{default}가 됩니다!"
+	}
+
+	"BecomeTank"
+	{
+		"ko"		"{olive}%N{default} 님이 {red}Tank{default}가 됩니다!"
+	}
+
+	"TagControl"
+	{
+		"ko"		"{green}[{olive}Tank 조종{green}]"
+	}
+
+	"InvalidTarget"
+	{
+		"ko"		"{default}잘못된 대상입니다. Tank를 넘길 수 없습니다"
+	}
+
+	"NoInfected"
+	{
+		"ko"		"{olive}%N{default} 님이 감염자가 아니어서 Tank를 넘길 수 없습니다"
+	}
+
+	"HintText"
+	{
+		"ko"		"{olive}조종 게이지{default}가 {red}가득 찼습니다{default}."
+	}
+}

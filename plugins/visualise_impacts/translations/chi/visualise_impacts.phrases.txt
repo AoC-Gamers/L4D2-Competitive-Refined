@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"chi"		"[提示] 在客户端使用 `r_removedecals` 清除旧贴花。"
+	}
+}

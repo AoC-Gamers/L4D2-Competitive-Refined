@@ -2,26 +2,26 @@
 {
 	"Tag"
 	{
-		"es"		"<{olive}Horde{default}>"
+		"es"		"<{olive}Horda{default}>"
 	}
 	"TankPlay"
 	{
-        "es"        "La horda se ha {blue}pausado{default} debido a que hay un tanque en juego! Progresar un {blue}%0.1f%%{default} iniciará la horda."
+        "es"        "La horda está {blue}en pausa{default} porque hay un Tank en juego. Se reactivará si avanzan un {blue}%0.1f%%{default} más."
 	}
 	"UntilHordeStarts"
 	{
-        "es"        "{blue}%0.1f%%{default} restante hasta que comience la horda..."
+        "es"        "Falta un {blue}%0.1f%%{default} para que vuelva la horda."
 	}
 	"HordeResumed"
 	{
-        "es"        "La horda ha {blue}resumido{default} con una fuerza del {green}%i%%{default}, empujar aumentará la horda."
+        "es"        "La horda {blue}volvió{default} al {green}%i%%{default} de intensidad. Cuanto más avancen, más comunes saldrán."
 	}
 	"HordeStrength"
 	{
-        "es"        "La horda está al {green}%i%% de fuerza{default}..."
+        "es"        "Intensidad de la horda: {green}%i%%{default}."
 	}
 	"HordeVeryStrength"
 	{
-        "es"        "{red}Los supervivientes han empujado demasiado lejos{default}, la horda está al {green}100%% de fuerza{default}!"
+        "es"        "¡{red}Los supervivientes avanzaron demasiado{default}! La horda está al {green}100%%{default}."
 	}
 }

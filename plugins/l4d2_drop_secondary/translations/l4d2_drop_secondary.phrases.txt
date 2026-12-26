@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"en"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}ERROR {default}- Something went wrong determining the melee script for your secondary weapon, report this issue to the {olive}Plugin Author{default}."
+	}
+}

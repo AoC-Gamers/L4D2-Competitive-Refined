@@ -1,0 +1,1064 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"chi"		"[{olive}Stats{default}]"
+	}
+
+	"PinDamageReport"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"chi"		"你对 {red}{1}{default}（{2}）造成了 {green}{3}{default} 点伤害。"
+	}
+
+
+	"DuelOnly"
+	{
+		"chi"		"此模式未启用 1v1 报告。"
+	}
+
+	"DuelHelp"
+	{
+		"chi"		"!skeets - 查看 1v1 击杀、空爆、推停和命中率。"
+	}
+
+	"DuelTagKills"
+	{
+		"chi"		"{green}击杀数{default}:"
+	}
+
+	"DuelTagSkeet"
+	{
+		"chi"		"{green}空爆数{default}:"
+	}
+
+	"DuelTagAcc"
+	{
+		"chi"		"{green}命中率{default}:"
+	}
+
+	"DuelDamageKillsCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"chi"		"{olive}{1}{default} 伤害 | {olive}{2}{default} 击杀 | {olive}{3}{default} 普感击杀"
+	}
+
+	"DuelDamageKills"
+	{
+		"#format"	"{1:d},{2:d}"
+		"chi"		"{olive}{1}{default} 伤害 | {olive}{2}{default} 击杀"
+	}
+
+	"DuelKillsCommon"
+	{
+		"#format"	"{1:d},{2:d}"
+		"chi"		"{olive}{1}{default} 特感击杀 | {olive}{2}{default} 普感击杀"
+	}
+
+	"DuelKills"
+	{
+		"#format"	"{1:d}"
+		"chi"		"{olive}{1}{default} 特感击杀"
+	}
+
+	"DuelSkeets"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"chi"		"满血空爆 {olive}{1}{default} | 残血空爆 {olive}{2}{default} | 推停 {olive}{3}{default}"
+	}
+
+	"DuelShots"
+	{
+		"#format"	"{1:d}"
+		"chi"		"总命中率 ({blue}{1}%%{default})"
+	}
+
+	"DuelPellets"
+	{
+		"#format"	"{1:d}"
+		"chi"		" | 铅弹命中率 ({blue}{1}%%{default})"
+	}
+
+	"DuelMelee"
+	{
+		"#format"	"{1:d}"
+		"chi"		" | 近战命中率 ({blue}{1}%%{default})"
+	}
+
+	"DuelNoShots"
+	{
+		"chi"		"没开枪"
+	}
+
+	"StatsUnavailable"
+	{
+		"chi"		"暂无回合统计。"
+	}
+
+	"CompetitiveCommandOnly"
+	{
+		"chi"		"此命令仅适用于对抗或清道夫模式。"
+	}
+
+	"RoundSnapshotUnavailable"
+	{
+		"chi"		"暂无本回合的记录。"
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"chi"		"信息已发送至你的控制台。"
+	}
+
+	"HelpHeader"
+	{
+		"chi"		"==== L4D2 玩家统计帮助 ===="
+	}
+
+	"HelpCoreOnly"
+	{
+		"chi"		"PlayerStats 基本命令："
+	}
+
+	"HelpCommandMVPCurrent"
+	{
+		"chi"		"sm_stats_mvp - 显示本回合的 MVP 摘要。"
+	}
+
+	"HelpCommandMVPRank"
+	{
+		"chi"		"sm_stats_rank - 显示当前个人排名和总排行榜。"
+	}
+
+	"HelpCommandMVPAcc"
+	{
+		"chi"		"sm_stats_acc - 显示本回合的命中率摘要。"
+	}
+
+	"HelpCommandMVPUtils"
+	{
+		"chi"		"sm_stats_utils - 显示本回合投掷物使用统计。"
+	}
+
+	"HelpCommandMVPItems"
+	{
+		"chi"		"sm_stats_items - 显示本回合消耗品使用情况。"
+	}
+
+	"HelpCommandMVPSupport"
+	{
+		"chi"		"sm_stats_support - 显示本回合支援统计。"
+	}
+
+	"HelpCommandMVPScavenge"
+	{
+		"chi"		"sm_stats_scavenge - 显示本回合清道夫模式专属统计。"
+	}
+
+	"HelpCommandMVPInfect"
+	{
+		"chi"		"sm_stats_infect - 显示本半场感染者控制和支援统计。"
+	}
+
+	"HelpCommandMVPTank"
+	{
+		"chi"		"sm_stats_tank - 显示本半场各次 Tank 出场的统计。"
+	}
+
+	"HelpCommandMVPHelp"
+	{
+		"chi"		"sm_stats_help - 在控制台显示此帮助。"
+	}
+
+	"HelpOptionalSeries"
+	{
+		"chi"		"安装可选插件 l4d2_player_stats_series 后可用 sm_stats_series。"
+	}
+
+	"ModeNameUnknown"
+	{
+		"chi"		"未知"
+	}
+
+	"ModeNameCoop"
+	{
+		"chi"		"合作"
+	}
+
+	"ModeNameVersus"
+	{
+		"chi"		"对抗"
+	}
+
+	"ModeNameScavenge"
+	{
+		"chi"		"清道夫"
+	}
+
+	"ModeNameSurvival"
+	{
+		"chi"		"生存"
+	}
+
+	"RoundMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"chi"		"{blue}[{olive}SI MVP{blue}] {olive}{1}{blue} 特感伤害 {green}{2}{blue} [{green}{3}%%{blue}]"
+	}
+
+	"RoundMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"chi"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} 普感击杀 {green}{2}{blue} [{green}{3}%%{blue}]"
+	}
+
+	"RoundLVPFF"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"chi"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} 友伤 {green}{2}{blue} [{green}{3}%%{blue}]"
+	}
+
+	"RoundNoFF"
+	{
+		"chi"		"{blue}[{olive}FF LVP{blue}] {green}无友伤。"
+	}
+
+	"RoundMVPInfected"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} 控制伤害 {green}{2}{blue}。"
+	}
+
+	"RoundSupportInfected"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"chi"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} 呕吐 {green}{2}{blue}，酸液伤害 {green}{3}{blue}。"
+	}
+
+	"YourRankDamage"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"chi"		"{blue}[{olive}SI Rank{blue}] #{green}{1}{blue} 总伤害 {green}{2}{blue} [{green}{3}%%{blue}]"
+	}
+
+	"YourRankCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"chi"		"{blue}[{olive}CI Rank{blue}] #{green}{1}{blue} 普感击杀 {green}{2}{blue} [{green}{3}%%{blue}]"
+	}
+
+	"YourRankFF"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"chi"		"{blue}[{olive}FF Rank{blue}] #{green}{1}{blue} 友伤 {green}{2}{blue} [{green}{3}%%{blue}]"
+	}
+
+	"HistoryTitleCampaignMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"chi"		"{1} - 战役各回合概览 -- 第{2}次 -- {3}"
+	}
+
+	"HistoryTitleCampaignAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{1} - 战役各回合概览 -- 第{2}次 -- 所有地图"
+	}
+
+	"HistoryTitleSeriesMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"chi"		"{1} - 系列赛各回合概览 -- 系列赛{2} -- {3}"
+	}
+
+	"HistoryTitleSeriesAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{1} - 系列赛各回合概览 -- 系列赛{2} -- 所有地图"
+	}
+
+	"HistoryTitleScavengeMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"chi"		"{1} - 清道夫半场概览 -- 比赛{2} -- {3}"
+	}
+
+	"HistoryTitleScavengeAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{1} - 清道夫半场概览 -- 比赛{2} -- 所有地图"
+	}
+
+	"HistoryTitleSurvivalMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"chi"		"{1} - 生存模式各次概览 -- 第{2}组 -- {3}"
+	}
+
+	"HistoryTitleSurvivalAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{1} - 生存模式各次概览 -- 第{2}组 -- 所有地图"
+	}
+
+	"HistoryTitleSessionMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"chi"		"{1} - 各回合概览 -- 会话{2} -- {3}"
+	}
+
+	"HistoryTitleSessionAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{1} - 各回合概览 -- 会话{2} -- 所有地图"
+	}
+
+	"HistorySummaryCampaign"
+	{
+		"#format"	"{1:d}"
+		"chi"		"战役记录：{1}"
+	}
+
+	"HistorySummarySeries"
+	{
+		"#format"	"{1:d}"
+		"chi"		"系列赛回合：{1}"
+	}
+
+	"HistorySummaryScavenge"
+	{
+		"#format"	"{1:d}"
+		"chi"		"清道夫半场：{1}"
+	}
+
+	"HistorySummarySurvival"
+	{
+		"#format"	"{1:d},{2:s}"
+		"chi"		"生存次数：{1} | 最佳时间：{2}"
+	}
+
+	"HistorySummaryGeneric"
+	{
+		"#format"	"{1:d}"
+		"chi"		"历史记录：{1}"
+	}
+
+	"HistoryCampaignScore"
+	{
+		"#format"	"{1:d},{2:d}"
+		"chi"		"战役得分 A/B：{1} / {2}"
+	}
+
+	"PanelTitleAccuracyStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{1} - 命中率 -- 回合 {2}"
+	}
+
+	"PanelLegendAccuracyHitsShotsPercent"
+	{
+		"chi"		"格式：命中数/射击数（命中率）"
+	}
+
+	"PanelTitleMolotovStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{1} - 燃烧瓶统计 -- 回合 {2}"
+	}
+
+	"PanelTitleBileStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{1} - 胆汁统计 -- 回合 {2}"
+	}
+
+	"PanelTitlePipeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{1} - 土制炸弹统计 -- 回合 {2}"
+	}
+
+	"PanelTitleInfectedGrab"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{1} - 感染者控制 -- 回合 {2}"
+	}
+
+	"PanelTotalsInfectedGrab"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"chi"		"总计: 伤害 {1} | 舌缠 {2} | 控制 {3}"
+	}
+
+	"PanelTitleInfectedSupport"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{1} - 感染者支援 -- 回合 {2}"
+	}
+
+	"PanelTitleSiKillAssistBreakdown"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{1} - 特感击杀与助攻明细 -- 回合 {2}"
+	}
+
+	"PanelTitleBossDamageDetail"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{1} - 首领伤害明细 -- 回合 {2}"
+	}
+
+	"PanelTotalsInfectedSupport"
+	{
+		"#format"	"{1:d},{2:d}"
+		"chi"		"总计: 吐中人数 {1} | 酸液伤害 {2}"
+	}
+
+	"PanelTitleTankStats"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"chi"		"{1} - 第 {3} 只 Tank -- 第 {2} 回合"
+	}
+
+	"PanelTotalsTank"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"chi"		"总计: 伤害 {1} | 倒地 {2} | 死亡 {3}"
+	}
+
+	"PanelTitleConsumableStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{1} - 消耗品统计 -- 回合 {2}"
+	}
+
+	"PanelTitleSupportStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{1} - 支援统计 -- 回合 {2}"
+	}
+
+	"PanelTitleScavengeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{1} - 清道夫统计 -- 回合 {2}"
+	}
+
+	"PanelTitleGlobalRank"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{1} - 总排名"
+	}
+
+	"PanelGlobalRankPlayer"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"玩家: {1} | 回合 {2}"
+	}
+
+	"PanelTitleRound"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{1} - 回合 {2}"
+	}
+
+	"PanelTitleRoundTank"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"chi"		"{1} - 回合 {2} | Tank x{3}"
+	}
+
+	"PanelTitleRoundWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"chi"		"{1} - 回合 {2} | Witch x{3}"
+	}
+
+	"PanelTitleRoundTankWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:d}"
+		"chi"		"{1} - 回合 {2} | Tank x{3} | Witch x{4}"
+	}
+
+	"PanelTotalsCombat"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"chi"		"总计: 伤害 {1} | 特感击杀 {2} | 普感击杀 {3} | 友伤 {4}"
+	}
+
+	"PanelTotalsMolotov"
+	{
+		"#format"	"{1:d},{2:d}"
+		"chi"		"总计: 投掷 {1} | 点燃丧尸 {2}"
+	}
+
+	"PanelTotalsBile"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"chi"		"总计: 投掷 {1} | 胆汁命中玩家 {2} | 胆汁命中 Tank {3}"
+	}
+
+	"PanelTotalsPipe"
+	{
+		"#format"	"{1:d}"
+		"chi"		"总计: 投掷 {1}"
+	}
+
+	"PanelTotalsConsumables"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"chi"		"总计: 止痛药 {1} | 肾上腺素 {2} | 急救包 {3} | 除颤 {4}"
+	}
+
+	"PanelTotalsSupport"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"chi"		"总计: 治疗 {1} | 扶起 {2} | 营救 {3}"
+	}
+
+	"PanelTotalsScavenge"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"chi"		"总计: 加油 {1} | 掉落 {2} | 摧毁 {3}"
+	}
+
+	"PanelScavengeGoal"
+	{
+		"#format"	"{1:d}"
+		"chi"		"目标：{1}"
+	}
+
+	"PanelScavengeHalfFirst"
+	{
+		"chi"		"上半场"
+	}
+
+	"PanelScavengeHalfSecond"
+	{
+		"chi"		"下半场"
+	}
+
+	"PanelScavengeOvertimeYes"
+	{
+		"chi"		"加时：是"
+	}
+
+	"PanelScavengeOvertimeNo"
+	{
+		"chi"		"加时：否"
+	}
+
+	"PanelScavengeScoreTiedYes"
+	{
+		"chi"		"平分：是"
+	}
+
+	"PanelScavengeScoreTiedNo"
+	{
+		"chi"		"平分：否"
+	}
+
+	"PanelSupportHeals"
+	{
+		"chi"		"治疗"
+	}
+
+	"PanelSupportRevives"
+	{
+		"chi"		"扶起"
+	}
+
+	"PanelSupportRescues"
+	{
+		"chi"		"营救"
+	}
+
+	"PanelRoundDuration"
+	{
+		"#format"	"{1:s}"
+		"chi"		"回合时长：{1}"
+	}
+
+	"PanelMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"chi"		"普感 MVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelFFLVPNone"
+	{
+		"chi"		"无友伤"
+	}
+
+	"PanelFFLVP"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"chi"		"友伤 LVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"chi"		"特感 MVP：{1} 对特感伤害 {2} [{3}%%]"
+	}
+
+	"ColumnRound"
+	{
+		"chi"		"回合"
+	}
+
+	"ColumnRun"
+	{
+		"chi"		"尝试"
+	}
+
+	"ColumnMap"
+	{
+		"chi"		"地图"
+	}
+
+	"ColumnTime"
+	{
+		"chi"		"时间"
+	}
+
+	"ColumnSIKills"
+	{
+		"chi"		"特感击杀"
+	}
+
+	"ColumnCommon"
+	{
+		"chi"		"普感击杀"
+	}
+
+	"ColumnSpecialInfected"
+	{
+		"chi"		"特殊感染者"
+	}
+
+	"ColumnCommonInfected"
+	{
+		"chi"		"普通感染者"
+	}
+
+	"ColumnFriendlyFire"
+	{
+		"chi"		"友伤"
+	}
+
+	"PanelLegendDamageKill"
+	{
+		"chi"		"图例：伤害/击杀"
+	}
+
+	"PanelLegendSiDamageKillBossDamageShots"
+	{
+		"chi"		"图例：特感=伤害/击杀，Tank/Witch=伤害/射击"
+	}
+
+	"PanelLegendBossDamageHit"
+	{
+		"chi"		"图例：Tank/Witch=伤害/命中"
+	}
+
+	"PanelLegendDamageShots"
+	{
+		"chi"		"图例：伤害/射击"
+	}
+
+	"PanelLegendDamageKillAssistDamage"
+	{
+		"chi"		"图例：伤害/击杀/助攻伤害"
+	}
+
+	"ColumnDeaths"
+	{
+		"chi"		"死亡"
+	}
+
+	"ColumnIncaps"
+	{
+		"chi"		"倒地"
+	}
+
+	"ColumnKits"
+	{
+		"chi"		"急救包"
+	}
+
+	"ColumnPills"
+	{
+		"chi"		"止痛药"
+	}
+
+	"ColumnRestarts"
+	{
+		"chi"		"重开"
+	}
+
+	"ColumnPlayer"
+	{
+		"chi"		"玩家"
+	}
+
+	"ColumnAI"
+	{
+		"chi"		"电脑"
+	}
+
+	"ColumnMetric"
+	{
+		"chi"		"指标"
+	}
+
+	"ColumnCount"
+	{
+		"chi"		"投掷"
+	}
+
+	"ColumnTotal"
+	{
+		"chi"		"总计"
+	}
+
+	"ColumnPoured"
+	{
+		"chi"		"加油"
+	}
+
+	"ColumnDropped"
+	{
+		"chi"		"掉落"
+	}
+
+	"ColumnDestroyed"
+	{
+		"chi"		"摧毁"
+	}
+
+	"ColumnIgnited"
+	{
+		"chi"		"点燃丧尸"
+	}
+
+	"ColumnSmoker"
+	{
+		"chi"		"Smoker"
+	}
+
+	"ColumnHunter"
+	{
+		"chi"		"Hunter"
+	}
+
+	"ColumnJockey"
+	{
+		"chi"		"Jockey"
+	}
+
+	"ColumnCharger"
+	{
+		"chi"		"Charger"
+	}
+
+	"ColumnTongues"
+	{
+		"chi"		"舌缠"
+	}
+
+	"ColumnPounces"
+	{
+		"chi"		"飞扑"
+	}
+
+	"ColumnRides"
+	{
+		"chi"		"骑乘"
+	}
+
+	"ColumnBoomerHits"
+	{
+		"chi"		"吐中人数"
+	}
+
+	"ColumnSpit"
+	{
+		"chi"		"酸液"
+	}
+
+	"ColumnShotgun"
+	{
+		"chi"		"霰弹枪"
+	}
+
+	"ColumnSmgRifle"
+	{
+		"chi"		"冲锋枪/步枪"
+	}
+
+	"ColumnSmgGroup"
+	{
+		"chi"		"冲锋枪"
+	}
+
+	"ColumnRifleGroup"
+	{
+		"chi"		"步枪"
+	}
+
+	"ColumnSniper"
+	{
+		"chi"		"狙击枪"
+	}
+
+	"ColumnPistol"
+	{
+		"chi"		"手枪"
+	}
+
+	"ColumnShotgunTotal"
+	{
+		"chi"		"霰弹枪合计"
+	}
+
+	"ColumnSmgTotal"
+	{
+		"chi"		"冲锋枪合计"
+	}
+
+	"ColumnRifleTotal"
+	{
+		"chi"		"步枪合计"
+	}
+
+	"ColumnSniperTotal"
+	{
+		"chi"		"狙击枪合计"
+	}
+
+	"ColumnPistolTotal"
+	{
+		"chi"		"手枪合计"
+	}
+
+	"ColumnMolo"
+	{
+		"chi"		"燃烧瓶"
+	}
+
+	"ColumnPipe"
+	{
+		"chi"		"土制炸弹"
+	}
+
+	"ColumnBile"
+	{
+		"chi"		"胆汁"
+	}
+
+	"ColumnIgn"
+	{
+		"chi"		"点燃"
+	}
+
+	"ColumnPlayers"
+	{
+		"chi"		"胆汁命中玩家"
+	}
+
+	"ColumnTank"
+	{
+		"chi"		"Tank"
+	}
+
+	"ColumnTanksBiled"
+	{
+		"chi"		"胆汁命中 Tank"
+	}
+
+	"ColumnAdr"
+	{
+		"chi"		"肾上腺素"
+	}
+
+	"ColumnDefib"
+	{
+		"chi"		"除颤"
+	}
+
+	"ColumnHeals"
+	{
+		"chi"		"治疗"
+	}
+
+	"ColumnRev"
+	{
+		"chi"		"扶起"
+	}
+
+	"ColumnResc"
+	{
+		"chi"		"营救"
+	}
+
+	"ColumnDamage"
+	{
+		"chi"		"伤害"
+	}
+
+	"ColumnDamageShort"
+	{
+		"chi"		"伤害"
+	}
+
+	"ColumnSI"
+	{
+		"chi"		"特感"
+	}
+
+	"ColumnWitch"
+	{
+		"chi"		"Witch"
+	}
+
+	"ColumnCI"
+	{
+		"chi"		"普感"
+	}
+
+	"ColumnFF"
+	{
+		"chi"		"友伤"
+	}
+
+	"ColumnWipe"
+	{
+		"chi"		"团灭"
+	}
+
+	"ColumnPunches"
+	{
+		"chi"		"拳击"
+	}
+
+	"ColumnRocks"
+	{
+		"chi"		"投石"
+	}
+
+	"ColumnHittables"
+	{
+		"chi"		"可击飞物"
+	}
+
+	"ColumnSIRank"
+	{
+		"chi"		"特感排名"
+	}
+
+	"ColumnCIRank"
+	{
+		"chi"		"普感排名"
+	}
+
+	"ColumnFFRank"
+	{
+		"chi"		"友伤排名"
+	}
+
+	"WeaponUnknown"
+	{
+		"chi"		"未知"
+	}
+
+	"WeaponPump"
+	{
+		"chi"		"木喷"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"chi"		"连喷"
+	}
+
+	"WeaponChrome"
+	{
+		"chi"		"铁喷"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"chi"		"SPAS"
+	}
+
+	"WeaponUzi"
+	{
+		"chi"		"Uzi"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"chi"		"消音 SMG"
+	}
+
+	"WeaponMP5"
+	{
+		"chi"		"MP5"
+	}
+
+	"WeaponM16"
+	{
+		"chi"		"M-16"
+	}
+
+	"WeaponAK47"
+	{
+		"chi"		"AK-47"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"chi"		"SCAR"
+	}
+
+	"WeaponSG552"
+	{
+		"chi"		"SG552"
+	}
+
+	"WeaponM60"
+	{
+		"chi"		"M60"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"chi"		"猎枪"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"chi"		"军用狙击步枪"
+	}
+
+	"WeaponAWP"
+	{
+		"chi"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"chi"		"Scout"
+	}
+
+	"WeaponPistol"
+	{
+		"chi"		"手枪"
+	}
+
+	"WeaponMagnum"
+	{
+		"chi"		"马格南"
+	}
+}

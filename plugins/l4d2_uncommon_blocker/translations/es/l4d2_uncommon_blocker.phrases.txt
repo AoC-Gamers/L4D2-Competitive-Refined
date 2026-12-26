@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"UncommonBlocked"
+	{
+		"#format"	"{1:s},{2:d}"
+		"es"		"Infectado poco común bloqueado: {1}. Flag: {2}."
+	}
+
+	"UncommonUnblocked"
+	{
+		"#format"	"{1:s},{2:d}"
+		"es"		"Infectado poco común habilitado: {1}. Flag: {2}."
+	}
+}

@@ -1,0 +1,128 @@
+"Phrases"
+{
+	"FirstReadyOnly"
+	{
+		"chi"		"{blue}[{green}Zone{blue}]{default} 只能在本回合第一次准备阶段（ReadyUp）发起投票。"
+	}
+
+	"VoteBusy"
+	{
+		"chi"		"暂时无法发起投票，请稍后重试。"
+	}
+
+	"FullTeams"
+	{
+		"chi"		"{blue}[{green}Zone{blue}]{default}: 双方队伍都必须满员。"
+	}
+
+	"VoteExpired"
+	{
+		"chi"		"{blue}[{green}Zone{blue}]{default} 准备阶段已结束，投票未通过。"
+	}
+
+	"WelcomeHunters"
+	{
+		"chi"		"{blue}[{green}Zone{blue}]{default}: 欢迎来到 {blue}Zone{green}Hunters{default}。"
+	}
+
+	"ModeHint"
+	{
+		"chi"		"{blue}[{green}Zone{blue}]{default}: 在聊天中输入 {olive}!mode{default} 投票选择武器。"
+	}
+
+	"HuntersTitle"
+	{
+		"chi"		"Hunter 对战 ???"
+	}
+
+	"WeaponQuestion"
+	{
+		"#format"	"{1:s}"
+		"chi"		"给生还者发放{1}？"
+	}
+
+	"WeaponsSet"
+	{
+		"chi"		"生还者武器已设置！"
+	}
+
+	"MenuPump"
+	{
+		"chi"		"木喷"
+	}
+
+	"VotePump"
+	{
+		"chi"		"木喷"
+	}
+
+	"MenuChrome"
+	{
+		"chi"		"铁喷"
+	}
+
+	"VoteChrome"
+	{
+		"chi"		"铁喷"
+	}
+
+	"MenuUzi"
+	{
+		"chi"		"Uzi"
+	}
+
+	"VoteUzi"
+	{
+		"chi"		"Uzi"
+	}
+
+	"MenuSilenced"
+	{
+		"chi"		"消音 Uzi"
+	}
+
+	"VoteSilenced"
+	{
+		"chi"		"消音 Uzi"
+	}
+
+	"MenuScout"
+	{
+		"chi"		"Scout"
+	}
+
+	"VoteScout"
+	{
+		"chi"		"Scout"
+	}
+
+	"MenuAWP"
+	{
+		"chi"		"AWP"
+	}
+
+	"VoteAWP"
+	{
+		"chi"		"AWP"
+	}
+
+	"MenuGrenade"
+	{
+		"chi"		"榴弹发射器"
+	}
+
+	"VoteGrenade"
+	{
+		"chi"		"榴弹发射器"
+	}
+
+	"MenuDeagle"
+	{
+		"chi"		"Deagle"
+	}
+
+	"VoteDeagle"
+	{
+		"chi"		"Deagle"
+	}
+}

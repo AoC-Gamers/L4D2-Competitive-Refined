@@ -31,6 +31,7 @@
 #pragma newdecls required
 
 #include <sourcemod>
+#include <colors>
 #include <sdktools>
 #define L4D2UTIL_STOCKS_ONLY 1
 #include <l4d2util> //IsTank
@@ -86,7 +87,7 @@ public Plugin myinfo =
 	name = "Penalty bonus system",
 	author = "Tabun, A1m`",
 	description = "Allows other plugins to set bonuses for a round that will be given even if the saferoom is not reached.",
-	version = "2.1.2",
+	version = "2.1.6",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
@@ -94,6 +95,7 @@ public Plugin myinfo =
 // -----------------------
 public void OnPluginStart()
 {
+	LoadTranslations("l4d2_penalty_bonus.phrases");
 	// store original penalty
 	g_hCvarDefibPenalty = FindConVar("vs_defib_penalty");
 
@@ -320,49 +322,40 @@ int CalculateBonus()
 
 void DisplayBonus(int iClient = -1)
 {
-	char sMsgPartHdr[48], sMsgPartBon[48];
+	int lastRound = RoundNum();
+	for (int client = 1; client <= MaxClients; client++) {
+		if ((iClient != -1 && client != iClient) || !IsClientInGame(client) || (IsFakeClient(client) && !IsClientSourceTV(client)))
+			continue;
 
-	int iRoundNum = RoundNum();
+		for (int round = 0; round <= lastRound; round++) {
+			char title[96], penalty[96];
+			if (g_bRoundOver[round])
+				FormatEx(title, sizeof(title), "%T", "RoundExtra", client, round + 1);
+			else
+				FormatEx(title, sizeof(title), "%T", "CurrentExtra", client);
 
-	for (int iRound = 0; iRound <= iRoundNum; iRound++) {
-		if (g_bRoundOver[iRound]) {
-			FormatEx(sMsgPartHdr, sizeof(sMsgPartHdr), "Round \x05%i\x01 extra bonus", iRound + 1);
-		} else {
-			strcopy(sMsgPartHdr, sizeof(sMsgPartHdr), "Current extra bonus");
-		}
-
-		FormatEx(sMsgPartBon, sizeof(sMsgPartBon), "\x04%4d\x01", g_iBonus[iRound]);
-
-		if (g_iDefibsUsed[iRound]) {
-			Format(sMsgPartBon, sizeof(sMsgPartBon), "%s (- \x04%d\x01 defib penalty)", sMsgPartBon, g_iOriginalPenalty * g_iDefibsUsed[iRound]);
-		}
-
-		if (iClient == -1) {
-			PrintToChatAll("\x01%s: %s", sMsgPartHdr, sMsgPartBon);
-		} else if (iClient) {
-			PrintToChat(iClient, "\x01%s: %s", sMsgPartHdr, sMsgPartBon);
+			penalty[0] = '\0';
+			if (g_iDefibsUsed[round])
+				FormatEx(penalty, sizeof(penalty), "%T", "DefibPenalty", client, g_iOriginalPenalty * g_iDefibsUsed[round]);
+			CPrintToChat(client, "%s: {green}%4d{default}%s", title, g_iBonus[round], penalty);
 		}
 	}
 }
 
 void ReportChange(int iBonusChange, int iClient = -1, bool bAbsoluteSet = false)
 {
-	if (iBonusChange == 0 && !bAbsoluteSet) {
+	if (iBonusChange == 0 && !bAbsoluteSet)
 		return;
-	}
 
-	// report bonus to all
-	char sMsgPartBon[48];
-	if (bAbsoluteSet) { // set to a specific value
-		FormatEx(sMsgPartBon, sizeof(sMsgPartBon), "Extra bonus set to: \x04%i\x01", g_iBonus[RoundNum()]);
-	} else {
-		FormatEx(sMsgPartBon, sizeof(sMsgPartBon), "Extra bonus change: %s\x04%i\x01", (iBonusChange > 0) ? "\x04+\x01" : "\x03-\x01", RoundFloat(FloatAbs(float(iBonusChange))));
-	}
+	int amount = bAbsoluteSet ? g_iBonus[RoundNum()] : RoundFloat(FloatAbs(float(iBonusChange)));
+	for (int client = 1; client <= MaxClients; client++) {
+		if ((iClient != -1 && client != iClient) || !IsClientInGame(client) || (IsFakeClient(client) && !IsClientSourceTV(client)))
+			continue;
 
-	if (iClient == -1) {
-		PrintToChatAll("\x01%s", sMsgPartBon);
-	} else if (iClient) {
-		PrintToChat(iClient, "\x01%s", sMsgPartBon);
+		if (bAbsoluteSet)
+			CPrintToChat(client, "%t", "ExtraSet", amount);
+		else
+			CPrintToChat(client, "%t", "ExtraChange", iBonusChange > 0 ? "{green}+" : "{lightgreen}-", amount);
 	}
 }
 

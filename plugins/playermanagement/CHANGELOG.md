@@ -1,0 +1,17 @@
+# Player Management Plugin changelog
+
+## 7.1.8 — 2026-12-26
+
+- Translate swap command arguments and team numbers. Install the updated translations with the plugin.
+
+## 7.1.7 — 2026-12-26
+
+- Explain when players can switch to spectators or take over a bot. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.
+
+## 7.1.6 — 2026-12-26
+
+- Explain when players can switch to spectators or take over a bot. Install the updated Spanish phrase file with the plugin.
+
+## 7.1.5 — 2026-12-26
+
+- Complete the Japanese and Korean translations. Install the full translations directory with the plugin.

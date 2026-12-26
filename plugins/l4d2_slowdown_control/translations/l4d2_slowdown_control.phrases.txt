@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"WaterReduced"
+	{
+		"en"		"{olive}Water Slowdown{default} has been reduced while Tank is in play."
+	}
+
+	"WaterRestored"
+	{
+		"en"		"{olive}Water Slowdown{default} has been restored to normal."
+	}
+}

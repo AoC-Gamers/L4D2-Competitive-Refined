@@ -1,5 +1,29 @@
 # Changelog
 
+## 1.2.9 — 2026-12-26
+
+- Localize command replies, skill events, mode names and damage summaries for each recipient. Install the updated translations with the plugin.
+
+## 1.2.8 — 2026-12-26
+
+- Align skeet, deadstop, crown, level and clear announcements with their skill labels and clarify assists. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.
+
+## 1.2.7 — 2026-12-26
+
+- Restore competitive skill names for skeets, deadstops, levels, crowns and clears. Clarify attackers, targets and assists in Spanish announcements. Install the updated Spanish phrase file with the plugin.
+
+## 1.2.6 — 2026-12-26
+
+- Complete the Simplified Chinese, Japanese, Korean and Brazilian Portuguese translations. Translate remaining English labels in the Spanish catalog. Install the full translations directory with the plugin.
+
+## 1.2.5 — 2026-12-26
+
+- Localize weapon names in chat and team headings and metrics in console reports. Update the plugin and translations together for the nested weapon phrases. Remove unused format arguments from perfect skeet announcements. Install the base and Spanish phrase files with the plugin.
+
+## 1.2.4 — 2026-12-26
+
+- Move Spanish messages to `translations/es/`. Install the language folder with the English base file.
+
 ## 1.2.3 — 2026-12-26
 
 - Credit survivors for the combat health each hit removes from a Tank. Ignore blocked hits, ghost protection and damage during the death animation. Limit a lethal hit to the health left before incapacitation or death.

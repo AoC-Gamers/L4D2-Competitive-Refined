@@ -1,0 +1,43 @@
+"Phrases"
+{
+	"HoldoutStart"
+	{
+		"#format"	"{1:i},{2:i}"
+		"es"		"{default}¡Empieza el holdout! ({green}{1}{default} puntos de bonus en {olive}{2}{default} s)"
+	}
+
+	"HoldoutTotal"
+	{
+		"#format"	"{1:i},{2:i}"
+		"es"		"{default}Bonus de holdout: {green}{1}{default} de {olive}{2}{default}."
+	}
+
+	"NoHoldout"
+	{
+		"es"		"no hay holdout en esta ronda."
+	}
+
+	"HoldoutRunning"
+	{
+		"#format"	"{1:i},{2:i},{3:i},{4:i}"
+		"es"		"{green}{1}{default} de {olive}{2}{default} [{green}{3}{default}/{olive}{4}{default} s]."
+	}
+
+	"HoldoutOver"
+	{
+		"#format"	"{1:i},{2:i}"
+		"es"		"{green}{1}{default} de {olive}{2}{default} [evento finalizado]."
+	}
+
+	"HoldoutPending"
+	{
+		"#format"	"{1:i},{2:i}"
+		"es"		"{green}{1}{default} de {olive}{2}{default} [aún no comienza]."
+	}
+
+	"HoldoutStatus"
+	{
+		"#format"	"{1:s}"
+		"es"		"Bonus de holdout: {1}"
+	}
+}

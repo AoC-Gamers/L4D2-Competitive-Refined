@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"jp"		"このマップではボスの出現位置を投票で変更できません。"
+	}
+
+	"Available"
+	{
+		"jp"		"ボスの出現位置を投票で決められるのは準備中（ReadyUp）だけです。"
+	}
+
+	"FirstRound"
+	{
+		"jp"		"ボス投票はマップの第1ラウンド限定です。"
+	}
+
+	"NotAvailableForSpec"
+	{
+		"jp"		"観戦者はボス投票ができません。"
+	}
+
+	"CannotBeCalled"
+	{
+		"jp"		"今はボス投票を開始できません…"
+	}
+
+	"Usage"
+	{
+		"jp"		"使い方: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"jp"		"{blue}0{default} で{olive}出現なし{default}、{blue}-1{default} で{olive}変更なし{default}。"
+	}
+
+	"Invalid"
+	{
+		"jp"		"出現地点のパーセント指定が{olive}無効{default}です。"
+	}
+
+	"TankStatic"
+	{
+		"jp"		"このマップではTankの出現位置が固定されているため変更できません。"
+	}
+
+	"WitchStatic"
+	{
+		"jp"		"このマップではWitchの出現位置が固定されているため変更できません。"
+	}
+
+	"TankBanned"
+	{
+		"jp"		"この地点ではTankの出現が{blue}禁止{default}されています。"
+	}
+
+	"WitchBanned"
+	{
+		"jp"		"この地点ではWitchの出現が{blue}禁止{default}されています。"
+	}
+
+	"SetBosses"
+	{
+		"jp"		"出現位置をTank %s、Witch %sに変更？"
+	}
+
+	"SetTank"
+	{
+		"jp"		"Tankを%sに変更し、Witchを無効にする？"
+	}
+
+	"SetOnlyTank"
+	{
+		"jp"		"Tankの出現位置を%sに変更？"
+	}
+
+	"SetWitch"
+	{
+		"jp"		"Tankを無効にし、Witchを%sに変更？"
+	}
+
+	"SetOnlyWitch"
+	{
+		"jp"		"Witchの出現位置を%sに変更？"
+	}
+
+	"SetBossesDisabled"
+	{
+		"jp"		"TankとWitchの出現を無効にする？"
+	}
+
+	"SetTankDisabled"
+	{
+		"jp"		"Tankの出現を無効にしますか？"
+	}
+
+	"SetWitchDisabled"
+	{
+		"jp"		"Witchの出現を無効にしますか？"
+	}
+
+	"OnlyReadyUp"
+	{
+		"jp"		"出現位置を設定できるのは準備中（ReadyUp）だけです。"
+	}
+
+	"SettingBoss"
+	{
+		"jp"		"ボスの出現位置を設定中…"
+	}
+
+	"SettingTank"
+	{
+		"jp"		"Tankの出現位置を設定中…"
+	}
+
+	"SettingWitch"
+	{
+		"jp"		"Witchの出現位置を設定中…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"jp"		"ボスの出現を無効化中…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"jp"		"このマップでは使えません。"
+	}
+
+	"TankSpawnStatic"
+	{
+		"jp"		"このマップではTankの出現位置が固定されているため変更できません。"
+	}
+
+	"PercentageInvalid"
+	{
+		"jp"		"出現地点の指定が{blue}無効{default}です。"
+	}
+
+	"Percentagebanned"
+	{
+		"jp"		"この地点では出現が{blue}禁止{default}されています。"
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"jp"		"管理者{blue}{2}{default}がTankの出現位置を{olive}{1}%{default}に設定しました。"
+	}
+
+	"WitchSpawnStatic"
+	{
+		"jp"		"このマップではWitchの出現位置が固定されているため変更できません。"
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"jp"		"管理者{blue}{2}{default}がWitchの出現位置を{olive}{1}%{default}に設定しました。"
+	}
+
+	"VoteInGame"
+	{
+		"jp"		"[Boss Vote] ゲーム内のプレイヤーのみ使用できます。"
+	}
+}

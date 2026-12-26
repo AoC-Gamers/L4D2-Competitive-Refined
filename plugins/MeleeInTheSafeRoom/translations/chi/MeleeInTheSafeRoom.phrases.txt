@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"MeleeCount"
+	{
+		"#format"	"{1:d}"
+		"chi"		"[MITSR] 可用的近战武器共 {1} 种："
+	}
+}

@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"ko"		"생존자가 {olive}안전실{default}에 있어도 {red}Tank{default}의 조종 게이지는 {green}계속 줄어듭니다{default}."
+	}
+
+	"KeepFrustration"
+	{
+		"ko"		"생존자가 {olive}안전실{default}에 있으면 {red}Tank{default}의 조종 게이지가 {green}줄어들지 않습니다{default}."
+	}
+}

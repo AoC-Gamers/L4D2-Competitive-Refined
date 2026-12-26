@@ -68,12 +68,13 @@ public Plugin myinfo =
 	name = "L4D2 Antibaiter",
 	author = "Visor, Sir (assisted by Devilesk), A1m`",
 	description = "Makes you think twice before attempting to bait that shit",
-	version = "1.4.1",
+	version = "1.4.4",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
 public void OnPluginStart()
 {
+	LoadTranslations("l4d2_antibaiter.phrases");
 	InitGameData();
 	
 	hCvarTimerStartDelay = CreateConVar("l4d2_antibaiter_delay", "20", "Delay in seconds before the antibait algorithm kicks in");
@@ -265,7 +266,7 @@ Action AntibaiterThink(Handle hTimer)
 					HideCountdown();
 					LaunchHorde();
 					hordeDelayChecks = 0;
-					CPrintToChatAll("{blue}[{default}Anti-baiter{blue}]{default} Prepare for the incoming horde!");
+					CPrintToChatAll("%t", "HordeIncoming");
 				}
 			} else {
 				#if DEBUG

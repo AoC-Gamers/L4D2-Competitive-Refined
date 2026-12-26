@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"jp"		"このコマンドを使う権限がありません！"
+	}
+
+	"AttributesUsage"
+	{
+		"jp"		"使い方: sm_weapon_attributes [武器]"
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{blue}[{default}近接武器の性能: {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{blue}[{default}武器の性能: {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"jp"		"武器名が無効です: {1}。"
+	}
+
+	"Damage"
+	{
+		"jp"		"ダメージ"
+	}
+
+	"Bullets"
+	{
+		"jp"		"1発あたりの弾数"
+	}
+
+	"Clip Size"
+	{
+		"jp"		"装弾数"
+	}
+
+	"Default Clip"
+	{
+		"jp"		"初期装弾数"
+	}
+
+	"Bucket"
+	{
+		"jp"		"武器スロット"
+	}
+
+	"Tier"
+	{
+		"jp"		"ティア"
+	}
+
+	"Max player speed"
+	{
+		"jp"		"プレイヤー最高速度"
+	}
+
+	"Spread per shot"
+	{
+		"jp"		"1発ごとの拡散"
+	}
+
+	"Max spread"
+	{
+		"jp"		"最大拡散"
+	}
+
+	"Spread decay"
+	{
+		"jp"		"拡散の減衰"
+	}
+
+	"Min ducking spread"
+	{
+		"jp"		"しゃがみ時の最小拡散"
+	}
+
+	"Min standing spread"
+	{
+		"jp"		"直立時の最小拡散"
+	}
+
+	"Min in air spread"
+	{
+		"jp"		"空中の最小拡散"
+	}
+
+	"Max movement spread"
+	{
+		"jp"		"移動時の最大拡散"
+	}
+
+	"Penetration num layers"
+	{
+		"jp"		"貫通層数"
+	}
+
+	"Penetration power"
+	{
+		"jp"		"貫通力"
+	}
+
+	"Penetration max dist"
+	{
+		"jp"		"最大貫通距離"
+	}
+
+	"Char penetration max dist"
+	{
+		"jp"		"キャラクター最大貫通距離"
+	}
+
+	"Range"
+	{
+		"jp"		"射程"
+	}
+
+	"Range modifier"
+	{
+		"jp"		"射程補正"
+	}
+
+	"Cycle time"
+	{
+		"jp"		"射撃間隔"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"jp"		"散弾の縦拡散"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"jp"		"散弾の横拡散"
+	}
+
+	"Vertical punch"
+	{
+		"jp"		"縦反動"
+	}
+
+	"Horizontal punch"
+	{
+		"jp"		"横反動"
+	}
+
+	"Gain range"
+	{
+		"jp"		"ゲイン範囲"
+	}
+
+	"Reload duration"
+	{
+		"jp"		"リロード時間"
+	}
+
+	"Tank damage multiplier"
+	{
+		"jp"		"Tankダメージ倍率"
+	}
+
+	"Reload duration multiplier"
+	{
+		"jp"		"リロード時間倍率"
+	}
+
+	"Damage flags"
+	{
+		"jp"		"ダメージフラグ"
+	}
+
+	"Rumble effect"
+	{
+		"jp"		"振動効果"
+	}
+
+	"Decapitates"
+	{
+		"jp"		"首切断"
+	}
+
+	"Refire delay"
+	{
+		"jp"		"次の攻撃までの時間"
+	}
+
+	"Weapon idle time"
+	{
+		"jp"		"武器待機時間"
+	}
+
+	"AttrTrue"
+	{
+		"jp"		"はい"
+	}
+
+	"AttrFalse"
+	{
+		"jp"		"いいえ"
+	}
+}

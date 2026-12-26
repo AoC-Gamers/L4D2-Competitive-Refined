@@ -6,14 +6,14 @@
 	}
 	"VotingNotEnabled"
 	{
-		"es"	"La votación no está habilitada hasta los {olive}40s{default} segundos en la ronda."
+		"es"	"Puedes votar a partir de los {olive}40 segundos{default} de la ronda."
 	}
 	"NotConsoleVote"
 	{
-		"es"	"[!] Debes estar dentro del juego para votar."
+		"es"	"[!] Entra a la partida para votar."
 	}
 	"NotSpectatorVote"
 	{
-		"es"	"Los {olive}espectadores{default} no pueden votar"
+		"es"	"Los {olive}espectadores{default} no pueden votar."
 	}
 }

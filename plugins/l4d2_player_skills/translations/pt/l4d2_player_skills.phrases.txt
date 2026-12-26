@@ -1,0 +1,1479 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt"		"[{olive}Jogada{default}]"
+	}
+
+	"Tag1"
+	{
+		"pt"		"[{olive}★{default}]"
+	}
+
+	"SkillsSummaryHeader"
+	{
+		"#format"	"{1:s}"
+		"pt"		"Jogadas de {olive}{1}{default} neste mapa:"
+	}
+
+	"SkillsSummaryEmpty"
+	{
+		"#format"	"{1:s}"
+		"pt"		"{olive}{1}{default} ainda não registrou jogadas neste mapa."
+	}
+
+	"SkillsComparableTableUnavailable"
+	{
+		"pt"		"Não há dados para comparar as jogadas desse time."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"pt"		"Dados enviados ao seu console."
+	}
+
+	"SkillsStatsUsage"
+	{
+		"pt"		"Uso: sm_skills_stats <surv|infect|all>"
+	}
+
+	"SkillsLabelSkeet"
+	{
+		"pt"		"Skeet"
+	}
+
+	"SkillsLabelSkeetMelee"
+	{
+		"pt"		"Melee skeet"
+	}
+
+	"SkillsLabelDeadstop"
+	{
+		"pt"		"Deadstop"
+	}
+
+	"SkillsLabelPop"
+	{
+		"pt"		"Pop"
+	}
+
+	"SkillsLabelLevel"
+	{
+		"pt"		"Level"
+	}
+
+	"SkillsLabelCrown"
+	{
+		"pt"		"Crown"
+	}
+
+	"SkillsLabelTongueCut"
+	{
+		"pt"		"Corte de língua"
+	}
+
+	"SkillsLabelSelfClear"
+	{
+		"pt"		"Self-clear"
+	}
+
+	"SkillsLabelInstaKill"
+	{
+		"pt"		"Insta-kill"
+	}
+
+	"SkillsLabelDeathSetup"
+	{
+		"pt"		"Death setup"
+	}
+
+	"SkillsLabelPinClear"
+	{
+		"pt"		"Clear"
+	}
+
+	"SkillsLabelBHop"
+	{
+		"pt"		"Bhop"
+	}
+
+	"SkillsLabelHunterHighPounce"
+	{
+		"pt"		"High pounce"
+	}
+
+	"SkillsLabelJockeyHighLeap"
+	{
+		"pt"		"High leap"
+	}
+
+	"SkillsLabelVomit"
+	{
+		"pt"		"Vômito"
+	}
+
+	"SkillsLabelCarAlarm"
+	{
+		"pt"		"Alarme de carro"
+	}
+
+	"SkillsLabelRockSkeet"
+	{
+		"pt"		"Rock skeet"
+	}
+
+	"SkillsLabelBowl"
+	{
+		"pt"		"Bowl"
+	}
+
+	"SkillsLabelJumpStop"
+	{
+		"pt"		"Jumpstop"
+	}
+
+	"SkillsLabelJockeySkeetMelee"
+	{
+		"pt"		"Jockey: Melee skeet"
+	}
+
+	"SkillsLabelJockeySkeet"
+	{
+		"pt"		"Jockey: Skeet"
+	}
+
+	"ShoveAttempt"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} tentou empurrar {olive}{2}{blue}."
+	}
+
+	"SkeetSingleShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}skeet{blue} em {olive}{2}{blue} ({green}{3}/{4}{blue}), com ajuda de {olive}{5}{blue}."
+	}
+
+	"SkeetMultiShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}skeet{blue} em {olive}{2}{blue} ({green}{3}/{4}{blue}), com ajuda de {olive}{5}{blue}."
+	}
+
+	"SkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"pt"		"{olive}{1}{blue} fez um {green}skeet{blue} em {olive}{2}{blue} ({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"pt"		"{olive}{1}{blue} fez um {green}skeet{blue} em {olive}{2}{blue} ({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}melee skeet{blue} em {olive}{2}{blue}."
+	}
+
+	"SkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}melee skeet{blue} em {olive}{2}{blue} ({green}perfeito{blue})."
+	}
+
+	"SkeetMeleeStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}melee skeet{blue} em {olive}{2}{blue} ({green}{3}{blue})."
+	}
+
+	"SkeetMeleeStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}melee skeet{blue} em {olive}{2}{blue} ({green}{3}{blue}), com ajuda de {olive}{4}{blue}."
+	}
+
+	"HunterSkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}skeet{blue} em {olive}{2}{blue} com {green}{3}{blue} ({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"pt"		"{olive}{1}{blue} fez um {green}skeet{blue} em {olive}{2}{blue} com {green}{3}{blue} ({green}perfeito{blue})."
+	}
+
+	"HunterSkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}skeet de HS{blue} em {olive}{2}{blue} com {green}{3}{blue} ({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}skeet{blue} em {olive}{2}{blue} com {green}{3}{blue} ({green}{4}{blue}), com ajuda de {olive}{5}{blue}."
+	}
+
+	"HunterSkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}skeet de HS{blue} em {olive}{2}{blue} com {green}{3}{blue} ({green}{4}{blue}), com ajuda de {olive}{5}{blue}."
+	}
+
+	"PerfectSkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}skeet{blue} em {olive}{2}{blue} ({green}perfeito{blue})."
+	}
+
+	"PerfectSkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}skeet{blue} em {olive}{2}{blue} ({green}perfeito{blue})."
+	}
+
+	"HunterDeadstop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}deadstop{blue} em {olive}{2}{blue}."
+	}
+
+	"HunterHighPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"pt"		"{olive}{1}{red} acertou um {green}high pounce{red} em {olive}{2}{red} (dano {green}{3}{red}, altura {green}{4}{red})."
+	}
+
+	"HunterIncapPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"pt"		"{olive}{1}{red} tentou um {green}high pounce{red} em {olive}{2}{red}, mas o alvo já estava caído (dano {green}{3}{red}, altura {green}{4}{red})."
+	}
+
+	"JockeyHighLeap"
+	{
+		"#format"	"{1:s},{2:s},{3:.0f}"
+		"pt"		"{olive}{1}{red} acertou um {green}high leap{red} em {olive}{2}{red} (altura {green}{3}{red})."
+	}
+
+	"SmokerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{red} deixou {olive}{2}{red} pendurado na borda."
+	}
+
+	"JockeyLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{red} deixou {olive}{2}{red} pendurado na borda."
+	}
+
+	"JockeyJumpStop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}jumpstop{blue} em {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}melee skeet{blue} em {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}melee skeet{blue} em {olive}{2}{blue} ({green}perfeito{blue})."
+	}
+
+	"JockeySkeet"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}skeet{blue} em {olive}{2}{blue} ({green}{3}{blue})."
+	}
+
+	"JockeySkeetPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}skeet{blue} em {olive}{2}{blue} ({green}perfeito{blue})."
+	}
+
+	"JockeySkeetAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}skeet{blue} em {olive}{2}{blue} ({green}{3}{blue}), com ajuda de {olive}{4}{blue}."
+	}
+
+	"JockeySkeetHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}skeet de HS{blue} em {olive}{2}{blue} ({green}{3}{blue})."
+	}
+
+	"JockeySkeetHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}skeet de HS{blue} em {olive}{2}{blue} ({green}{3}{blue}), com ajuda de {olive}{4}{blue}."
+	}
+
+	"JockeySkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}skeet{blue} em {olive}{2}{blue} com {green}{3}{blue} ({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"pt"		"{olive}{1}{blue} fez um {green}skeet{blue} em {olive}{2}{blue} com {green}{3}{blue} ({green}perfeito{blue})."
+	}
+
+	"JockeySkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}skeet{blue} em {olive}{2}{blue} com {green}{3}{blue} ({green}{4}{blue}), com ajuda de {olive}{5}{blue}."
+	}
+
+	"JockeySkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}skeet de HS{blue} em {olive}{2}{blue} com {green}{3}{blue} ({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}skeet de HS{blue} em {olive}{2}{blue} com {green}{3}{blue} ({green}{4}{blue}), com ajuda de {olive}{5}{blue}."
+	}
+
+	"SpecialPinClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt"		"{olive}{1}{blue} deu {green}clear{blue} em {olive}{2}{blue} e salvou {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearShove"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt"		"{olive}{1}{blue} {green}empurrou{blue} {olive}{2}{blue} e salvou {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"pt"		"{olive}{1}{blue} matou {olive}{2}{blue} ({green}{3}{blue}) e salvou {olive}{4}{blue}."
+	}
+
+	"SpecialPinClearKillHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"pt"		"{olive}{1}{blue} matou {olive}{2}{blue} com {green}HS{blue} ({green}{3}{blue}) e salvou {olive}{4}{blue}."
+	}
+
+	"SmokerSpecialPinClearShot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt"		"{olive}{1}{blue} {green}atirou{blue} na língua de {olive}{2}{blue} e salvou {olive}{3}{blue}."
+	}
+
+	"SmokerSpecialPinClearCut"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt"		"{olive}{1}{blue} {green}cortou{blue} a língua de {olive}{2}{blue} e salvou {olive}{3}{blue}."
+	}
+
+	"SmokerTongueCut"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} {green}cortou{blue} a língua de {olive}{2}{blue}."
+	}
+
+	"SmokerTongueCutShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} {green}cortou{blue} a língua de {olive}{2}{blue} com um tiro."
+	}
+
+	"SmokerTongueCutWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"pt"		"{olive}{1}{blue} {green}cortou{blue} a língua de {olive}{2}{blue} com {olive}{3}{blue}."
+	}
+
+	"SmokerSelfClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"pt"		"{olive}{1}{blue} {green}fez um self-clear{blue} em {olive}{2}{blue} ({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearKillAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"pt"		"{olive}{1}{blue} {green}fez um self-clear{blue} em {olive}{2}{blue} ({green}{3}/{4}{blue}), com ajuda de {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"pt"		"{olive}{1}{blue} {green}fez um self-clear de HS{blue} em {olive}{2}{blue} ({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"pt"		"{olive}{1}{blue} {green}fez um self-clear de HS{blue} em {olive}{2}{blue} ({green}{3}/{4}{blue}), com ajuda de {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearShove"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} {green}se libertou{blue} empurrando {olive}{2}{blue}."
+	}
+
+	"SmokerSelfClearShoveAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt"		"{olive}{1}{blue} {green}se libertou{blue} empurrando {olive}{2}{blue}, com ajuda de {olive}{3}{blue}."
+	}
+
+	"BoomerPopBot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}pop{blue} no Boomer (IA) em {green}{2}{blue} s."
+	}
+
+	"BoomerPopBotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}pop{blue} no Boomer (IA) em {green}{2}{blue} s, com ajuda de {olive}{3}{blue}."
+	}
+
+	"BoomerPopBotHeadshot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}pop de HS{blue} no Boomer (IA) em {green}{2}{blue} s."
+	}
+
+	"BoomerPopBotHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}pop de HS{blue} no Boomer (IA) em {green}{2}{blue} s, com ajuda de {olive}{3}{blue}."
+	}
+
+	"BoomerPopPlayer"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}pop{blue} em {olive}{2}{blue} em {green}{3}{blue} s."
+	}
+
+	"BoomerPopPlayerAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}pop{blue} em {olive}{2}{blue} em {green}{3}{blue} s, com ajuda de {olive}{4}{blue}."
+	}
+
+	"BoomerPopPlayerHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}pop de HS{blue} em {olive}{2}{blue} em {green}{3}{blue} s."
+	}
+
+	"BoomerPopPlayerHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}pop de HS{blue} em {olive}{2}{blue} em {green}{3}{blue} s, com ajuda de {olive}{4}{blue}."
+	}
+
+	"BoomerVomitLandedSingle"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt"		"{olive}{1}{red} vomitou em {green}{2}{red} sobrevivente."
+	}
+
+	"BoomerVomitLandedMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt"		"{olive}{1}{red} vomitou em {green}{2}{red} sobreviventes."
+	}
+
+	"ChargerLevel"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}level{blue} em {olive}{2}{blue}."
+	}
+
+	"ChargerLevelClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}level{blue} em {olive}{2}{blue} e salvou {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}level{blue} em {olive}{2}{blue}, com ajuda de {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}level{blue} em {olive}{2}{blue} e salvou {olive}{3}{blue}, com ajuda de {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}level{blue} em {olive}{2}{blue} ({green}{3}{blue})."
+	}
+
+	"ChargerLevelStatClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}level{blue} em {olive}{2}{blue} ({green}{3}{blue}) e salvou {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}level{blue} em {olive}{2}{blue} ({green}{3}{blue}), com ajuda de {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}level{blue} em {olive}{2}{blue} ({green}{3}{blue}) e salvou {olive}{4}{blue}, com ajuda de {olive}{5}{blue}."
+	}
+
+	"ChargerLevelPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}level{blue} em {olive}{2}{blue} ({green}perfeito{blue})."
+	}
+
+	"ChargerLevelPerfectClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}level{blue} em {olive}{2}{blue} e salvou {olive}{3}{blue} ({green}perfeito{blue})."
+	}
+
+	"ChargerBowl"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt"		"{olive}{1}{blue} acertou um {green}bowl{blue} em {green}{2}{blue}."
+	}
+
+	"ChargerBowlPair"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt"		"{olive}{1}{blue} acertou um {green}bowl{blue} em {olive}{2}{blue} e {olive}{3}{blue}."
+	}
+
+	"ChargerBowlTeam"
+	{
+		"#format"	"{1:s}"
+		"pt"		"{olive}{1}{blue} acertou um {green}bowl{blue} em {green}toda a equipe{blue}."
+	}
+
+	"ChargerClawSummary"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"pt"		"{olive}{1}{blue} acertou {green}{2}{blue} garradas: {olive}{3}{blue}."
+	}
+
+	"SkillAssistSuffix"
+	{
+		"#format"	"{1:s}"
+		"pt"		"{blue}, com ajuda de {olive}{1}{blue}"
+	}
+
+	"ChargerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{red} deixou {olive}{2}{red} pendurado na borda."
+	}
+
+	"ChargerDeathSetupIncap"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{red} incapacitou {olive}{2}{red}."
+	}
+
+	"TankLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{red} deixou {olive}{2}{red} pendurado na borda."
+	}
+
+	"CarAlarmTriggered"
+	{
+		"#format"	"{1:s}"
+		"pt"		"{olive}{1}{blue} acionou o {green}alarme do carro{blue}."
+	}
+
+	"CarAlarmHit"
+	{
+		"#format"	"{1:s}"
+		"pt"		"{olive}{1}{blue} disparou o {green}alarme do carro{blue} (impacto)."
+	}
+
+	"CarAlarmHitAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} disparou o {green}alarme do carro{blue} (impacto, por causa de {olive}{2}{blue})."
+	}
+
+	"CarAlarmHitIndirect"
+	{
+		"#format"	"{1:s}"
+		"pt"		"{olive}{1}{blue} disparou indiretamente o {green}alarme do carro{blue} (impacto)."
+	}
+
+	"CarAlarmHitForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} disparou indiretamente o {green}alarme do carro{blue} (impacto, por causa de {olive}{2}{blue})."
+	}
+
+	"CarAlarmTouched"
+	{
+		"#format"	"{1:s}"
+		"pt"		"{olive}{1}{blue} disparou o {green}alarme do carro{blue} (contato)."
+	}
+
+	"CarAlarmTouchedAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} disparou o {green}alarme do carro{blue} (contato, por causa de {olive}{2}{blue})."
+	}
+
+	"CarAlarmTouchedIndirect"
+	{
+		"#format"	"{1:s}"
+		"pt"		"{olive}{1}{blue} disparou indiretamente o {green}alarme do carro{blue} (contato)."
+	}
+
+	"CarAlarmTouchedForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} disparou indiretamente o {green}alarme do carro{blue} (contato, por causa de {olive}{2}{blue})."
+	}
+
+	"CarAlarmExplosion"
+	{
+		"#format"	"{1:s}"
+		"pt"		"{olive}{1}{blue} disparou o {green}alarme do carro{blue} (explosão)."
+	}
+
+	"CarAlarmExplosionAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} disparou o {green}alarme do carro{blue} (explosão, por causa de {olive}{2}{blue})."
+	}
+
+	"CarAlarmExplosionIndirect"
+	{
+		"#format"	"{1:s}"
+		"pt"		"{olive}{1}{blue} disparou indiretamente o {green}alarme do carro{blue} (explosão)."
+	}
+
+	"CarAlarmExplosionForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} disparou indiretamente o {green}alarme do carro{blue} (explosão, por causa de {olive}{2}{blue})."
+	}
+
+	"CarAlarmBoomer"
+	{
+		"#format"	"{1:s}"
+		"pt"		"{olive}{1}{blue} acionou o {green}alarme do carro{blue} por causa de Boomer."
+	}
+
+	"CarAlarmBoomerAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} acionou o {green}alarme do carro{blue} por causa de {olive}{2}{blue}."
+	}
+
+	"BunnyHopStreakSingle"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"pt"		"{olive}{1}{blue} fez {green}{2}{blue} {green}bhop{blue} (velocidade máxima: {green}{3}{blue})."
+	}
+
+	"BunnyHopStreakMulti"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"pt"		"{olive}{1}{blue} fez {green}{2}{blue} {green}bhops{blue} seguidos (velocidade máxima: {green}{3}{blue})."
+	}
+
+	"WitchCrown"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}crown{blue} na {olive}Witch{blue} ({green}{2}{blue})."
+	}
+
+	"WitchCrownPerfect"
+	{
+		"#format"	"{1:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}crown{blue} na {olive}Witch{blue} ({green}perfeito{blue})."
+	}
+
+	"WitchCrownAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}crown{blue} na {olive}Witch{blue} ({green}{2}{blue}), com ajuda de {olive}{3}{blue}."
+	}
+
+	"TankRockSkeet"
+	{
+		"#format"	"{1:s}"
+		"pt"		"{olive}{1}{blue} fez um {green}rock skeet{blue}!"
+	}
+
+	"TankRockSkeetMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt"		"{olive}{1}{blue} fez {green}{2}{blue} {green}rock skeets{blue}!"
+	}
+
+	"TankRockHit"
+	{
+		"#format"	"{1:s}"
+		"pt"		"{olive}{1}{red} foi atingido por uma pedra do Tank."
+	}
+
+	"TankRockHitMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt"		"{olive}{1}{red} levou {green}{2}{red} pedradas do Tank."
+	}
+
+	"SpecialInfectedKillLead"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt"		"{olive}{1}{blue} morreu para {olive}{2}{blue} ({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillLeadHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt"		"{olive}{1}{blue} morreu com {green}HS{blue} de {olive}{2}{blue} ({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillAssistHead"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{blue}, com ajuda de {olive}{1}{blue} ({green}{2}{blue})"
+	}
+
+	"SpecialInfectedKillAssistTail"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{blue}, {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"BossTankHealthRemaining"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt"		"{blue}Tank {default}({olive}{1}{default}) ficou com {green}{2}{default} HP."
+	}
+
+	"BossTankHealthRemainingTime"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"pt"		"{blue}Tank {default}({olive}{1}{default}) ficou com {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+	}
+
+	"BossTankHealthRemainingTimeRocks"
+	{
+		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
+		"pt"		"{blue}Tank {default}({olive}{1}{default}) ficou com {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Pedras {green}{4}/{5}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitle"
+	{
+		"#format"	"{1:s}"
+		"pt"		"{blue}Dano{default} causado ao {blue}Tank {default}({olive}{1}{default}):"
+	}
+
+	"BossTankDamageTitleTime"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"{blue}Dano{default} causado ao {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitleTimeRocks"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"pt"		"{blue}Dano{default} causado ao {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Pedras {green}{3}/{4}{blue}]{default}:"
+	}
+
+	"BossWitchHealthRemaining"
+	{
+		"#format"	"{1:d}"
+		"pt"		"{blue}A Witch ficou com {green}{1}{blue} HP."
+	}
+
+	"BossWitchHealthRemainingIncap"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt"		"{red}A Witch incapacitou {olive}{1}{red} e ficou com {green}{2}{red} HP."
+	}
+
+	"BossWitchDamageTitle"
+	{
+		"pt"		"{blue}Dano causado à Witch:"
+	}
+
+	"BossDamageEntry"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"pt"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3}"
+	}
+
+	"BossDamageEntryRockSkeet"
+	{
+		"#format"	"{1:d},{2:d},{3:s},{4:d}"
+		"pt"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {blue}[{green}Rock skeet {4}{blue}]"
+	}
+
+	"BossDamageEntryCrown"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"pt"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {green}(Crown){default}"
+	}
+
+	"BossWitchDamageCombined"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"pt"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {green}{3}"
+	}
+
+	"BossWitchDamageCombinedName"
+	{
+		"pt"		"Outros sobreviventes"
+	}
+
+	"WitchKilledByTank"
+	{
+		"#format"	"{1:s}"
+		"pt"		"{blue}Tank {default}({olive}{1}{default}) matou a {olive}Witch{blue}."
+	}
+
+	"WitchKilledByWorld"
+	{
+		"pt"		"{blue}A {olive}Witch {blue}morreu por dano do mapa."
+	}
+
+	"SurvivorSkills"
+	{
+		"pt"		"Jogadas -- Sobreviventes"
+	}
+
+	"InfectedSkills"
+	{
+		"pt"		"Jogadas -- Infectados"
+	}
+
+	"SkillsModeContext"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt"		"Modo: {1} | Contexto: {2}"
+	}
+
+	"SkillsMode"
+	{
+		"#format"	"{1:s}"
+		"pt"		"Modo: {1}"
+	}
+
+	"SkillsMetric"
+	{
+		"pt"		"Métrica"
+	}
+
+	"SkillsAI"
+	{
+		"pt"		"IA"
+	}
+
+	"MetricSkeets"
+	{
+		"pt"		"Skeet"
+	}
+
+	"MetricSkeetPerfect"
+	{
+		"pt"		"Skeet perfeito"
+	}
+
+	"MetricSkeetMelees"
+	{
+		"pt"		"Melee skeet"
+	}
+
+	"MetricDeadstops"
+	{
+		"pt"		"Deadstop"
+	}
+
+	"MetricJockeyJumpStops"
+	{
+		"pt"		"Jumpstop"
+	}
+
+	"MetricJockeySkeetMelees"
+	{
+		"pt"		"Jockey: Melee skeet"
+	}
+
+	"MetricJockeySkeets"
+	{
+		"pt"		"Jockey: Skeet"
+	}
+
+	"MetricTongueCuts"
+	{
+		"pt"		"Corte de língua"
+	}
+
+	"MetricSmokerClears"
+	{
+		"pt"		"Clears de Smoker"
+	}
+
+	"MetricSpecialClears"
+	{
+		"pt"		"Clears de SI"
+	}
+
+	"MetricBoomerPops"
+	{
+		"pt"		"Pops de Boomer"
+	}
+
+	"MetricChargerLevels"
+	{
+		"pt"		"Level"
+	}
+
+	"MetricLevelPerfect"
+	{
+		"pt"		"Level perfeito"
+	}
+
+	"MetricWitchCrowns"
+	{
+		"pt"		"Crown"
+	}
+
+	"MetricTankRockSkeets"
+	{
+		"pt"		"Rock skeet"
+	}
+
+	"MetricBunnyHopStreaks"
+	{
+		"pt"		"Bhop"
+	}
+
+	"MetricCarAlarms"
+	{
+		"pt"		"Alarme de carro"
+	}
+
+	"MetricSpecialInfectedKills"
+	{
+		"pt"		"Kills de SI"
+	}
+
+	"MetricHunterPounces"
+	{
+		"pt"		"Pounces"
+	}
+
+	"MetricHunterPounceBest"
+	{
+		"pt"		"Melhor pounce"
+	}
+
+	"MetricJockeyPounces"
+	{
+		"pt"		"Leaps"
+	}
+
+	"MetricJockeyPounceBest"
+	{
+		"pt"		"Melhor leap"
+	}
+
+	"MetricJockeyLedgeHangs"
+	{
+		"pt"		"Ledge: Jockey"
+	}
+
+	"MetricSmokerLedgeHangs"
+	{
+		"pt"		"Ledge: Smoker"
+	}
+
+	"MetricBoomerVomit"
+	{
+		"pt"		"Vômito"
+	}
+
+	"MetricBoomerVomitTargets"
+	{
+		"pt"		"Sobreviventes vomitados"
+	}
+
+	"MetricBoomerVomitPerfect"
+	{
+		"pt"		"Vômitos no time todo"
+	}
+
+	"MetricBoomerVomitBest"
+	{
+		"pt"		"Melhor vômito"
+	}
+
+	"MetricChargerInstaKills"
+	{
+		"pt"		"Insta-kills de Charger"
+	}
+
+	"MetricChargerDeathSetups"
+	{
+		"pt"		"Death setups"
+	}
+
+	"MetricChargerLedgeHangs"
+	{
+		"pt"		"Ledge: Charger"
+	}
+
+	"MetricChargerBowls"
+	{
+		"pt"		"Bowl"
+	}
+
+	"MetricChargerBowlTargets"
+	{
+		"pt"		"Alvos do bowl"
+	}
+
+	"MetricChargerBowlBest"
+	{
+		"pt"		"Melhor bowl"
+	}
+
+	"MetricTankRockHits"
+	{
+		"pt"		"Pedras acertadas"
+	}
+
+	"MetricTankLedgeHangs"
+	{
+		"pt"		"Ledge: Tank"
+	}
+
+	"GroupBosses"
+	{
+		"pt"		"[Chefes]"
+	}
+
+	"GroupMisc"
+	{
+		"pt"		"[Outros]"
+	}
+
+	"WeaponNone"
+	{
+		"pt"		"Nenhum"
+	}
+
+	"WeaponPistol"
+	{
+		"pt"		"Pistola"
+	}
+
+	"WeaponUzi"
+	{
+		"pt"		"Uzi"
+	}
+
+	"WeaponPump"
+	{
+		"pt"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"pt"		"Auto shotgun"
+	}
+
+	"WeaponM16"
+	{
+		"pt"		"M-16"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"pt"		"Rifle de caça"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"pt"		"SMG silenciada"
+	}
+
+	"WeaponChrome"
+	{
+		"pt"		"Chrome"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"pt"		"SCAR"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"pt"		"Rifle de precisão militar"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"pt"		"SPAS"
+	}
+
+	"WeaponFirstAidKit"
+	{
+		"pt"		"Kit médico"
+	}
+
+	"WeaponMolotov"
+	{
+		"pt"		"Molotov"
+	}
+
+	"WeaponPipeBomb"
+	{
+		"pt"		"Pipe bomb"
+	}
+
+	"WeaponPills"
+	{
+		"pt"		"Pills"
+	}
+
+	"WeaponGascan"
+	{
+		"pt"		"Galão de gasolina"
+	}
+
+	"WeaponPropaneTank"
+	{
+		"pt"		"Botijão de propano"
+	}
+
+	"WeaponOxygenTank"
+	{
+		"pt"		"Cilindro de oxigênio"
+	}
+
+	"WeaponMelee"
+	{
+		"pt"		"Melee"
+	}
+
+	"WeaponChainsaw"
+	{
+		"pt"		"Motosserra"
+	}
+
+	"WeaponGrenadeLauncher"
+	{
+		"pt"		"Lança-granadas"
+	}
+
+	"WeaponAmmoPack"
+	{
+		"pt"		"Pacote de munição"
+	}
+
+	"WeaponAdrenaline"
+	{
+		"pt"		"Adrenalina"
+	}
+
+	"WeaponDefibrillator"
+	{
+		"pt"		"Desfibrilador"
+	}
+
+	"WeaponBileBomb"
+	{
+		"pt"		"Bomba de bile"
+	}
+
+	"WeaponAK47"
+	{
+		"pt"		"AK-47"
+	}
+
+	"WeaponGnome"
+	{
+		"pt"		"Gnomo"
+	}
+
+	"WeaponColaBottles"
+	{
+		"pt"		"Garrafas de cola"
+	}
+
+	"WeaponFireworks"
+	{
+		"pt"		"Fogos de artifício"
+	}
+
+	"WeaponIncendiaryAmmoPack"
+	{
+		"pt"		"Pacote incendiário"
+	}
+
+	"WeaponExplosiveAmmoPack"
+	{
+		"pt"		"Pacote explosivo"
+	}
+
+	"WeaponMagnum"
+	{
+		"pt"		"Magnum"
+	}
+
+	"WeaponMP5"
+	{
+		"pt"		"MP5"
+	}
+
+	"WeaponSG552"
+	{
+		"pt"		"SG552"
+	}
+
+	"WeaponAWP"
+	{
+		"pt"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"pt"		"Scout"
+	}
+
+	"WeaponM60"
+	{
+		"pt"		"M60"
+	}
+
+	"WeaponTankClaw"
+	{
+		"pt"		"Soco do Tank"
+	}
+
+	"WeaponHunterClaw"
+	{
+		"pt"		"Garra de Hunter"
+	}
+
+	"WeaponChargerClaw"
+	{
+		"pt"		"Garra de Charger"
+	}
+
+	"WeaponBoomerClaw"
+	{
+		"pt"		"Garra de Boomer"
+	}
+
+	"WeaponSmokerClaw"
+	{
+		"pt"		"Garra de Smoker"
+	}
+
+	"WeaponSpitterClaw"
+	{
+		"pt"		"Garra de Spitter"
+	}
+
+	"WeaponJockeyClaw"
+	{
+		"pt"		"Garra de Jockey"
+	}
+
+	"WeaponMachinegun"
+	{
+		"pt"		"Metralhadora"
+	}
+
+	"WeaponVomit"
+	{
+		"pt"		"Vômito"
+	}
+
+	"WeaponSplat"
+	{
+		"pt"		"Impacto"
+	}
+
+	"WeaponPounce"
+	{
+		"pt"		"Bote"
+	}
+
+	"WeaponLounge"
+	{
+		"pt"		"Investida"
+	}
+
+	"WeaponPull"
+	{
+		"pt"		"Puxão"
+	}
+
+	"WeaponChoke"
+	{
+		"pt"		"Estrangulamento"
+	}
+
+	"WeaponRock"
+	{
+		"pt"		"Pedra"
+	}
+
+	"WeaponPhysics"
+	{
+		"pt"		"Dano físico"
+	}
+
+	"WeaponAmmo"
+	{
+		"pt"		"Munição"
+	}
+
+	"WeaponUpgradeItem"
+	{
+		"pt"		"Melhoria"
+	}
+
+	"WeaponUnknown"
+	{
+		"pt"		"Arma"
+	}
+
+	"SkillsInGame"
+	{
+		"#format"	"{1:s}"
+		"pt"		"Use {1} durante a partida."
+	}
+
+	"SkillsDisabled"
+	{
+		"pt"		"{red}O plugin está desativado.{default}"
+	}
+
+	"SkillsOthers"
+	{
+		"pt"		"Outros"
+	}
+
+	"SkillsDisconnected"
+	{
+		"pt"		"Desconectado"
+	}
+
+	"SkillsMultiple"
+	{
+		"pt"		"Vários jogadores"
+	}
+
+	"SkillsCustom"
+	{
+		"pt"		"Times personalizados"
+	}
+
+	"ChargerImpact"
+	{
+		"pt"		"Impacto"
+	}
+
+	"ChargerSlam"
+	{
+		"pt"		"Pancada no chão"
+	}
+
+	"ChargerFall"
+	{
+		"pt"		"Queda"
+	}
+
+	"ChargerHeight"
+	{
+		"#format"	"{1:.0f}"
+		"pt"		"Altura: {1}"
+	}
+
+	"ChargerInstant"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt"		"{olive}{1} {red}deu um {green}InstaKill {red}em {olive}{2}{3}{red}."
+	}
+
+	"ChargerInstantAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"pt"		"{olive}{1} {red}deu um {green}InstaKill {red}em {olive}{2}{3}{red} com ajuda de {olive}{4}{red}."
+	}
+
+	"ModeNameUnknown"
+	{
+		"pt"		"Desconhecido"
+	}
+
+	"ModeNameVersus"
+	{
+		"pt"		"Versus"
+	}
+
+	"ModeNameSurvival"
+	{
+		"pt"		"Sobrevivência"
+	}
+
+	"ModeNameCoop"
+	{
+		"pt"		"Cooperativo"
+	}
+
+	"ModeNameScavenge"
+	{
+		"pt"		"Scavenge"
+	}
+
+	"Tag2"
+	{
+		"pt"		"[{olive}★★{default}]"
+	}
+
+	"Tag3"
+	{
+		"pt"		"[{olive}★★★{default}]"
+	}
+}

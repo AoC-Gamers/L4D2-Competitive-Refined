@@ -28,7 +28,7 @@
 #define REQUIRE_PLUGIN
 #pragma semicolon 1
 
-#define PLUGIN_VERSION "1.0.2"
+#define PLUGIN_VERSION "1.0.4"
 #define M60_CLASS "weapon_rifle_m60"
 
 //GUNS
@@ -62,6 +62,7 @@ public Plugin:myinfo =
 
 public OnPluginStart()
 {
+	LoadTranslations("l4d_InfiniteReserveAmmo.phrases");
 	decl String:game_name[64];
 	GetGameFolderName(game_name, sizeof(game_name));
 	if (!StrEqual(game_name, "left4dead", false) && !StrEqual(game_name, "left4dead2", false))
@@ -263,7 +264,7 @@ public Action:OnPlayerRunCmd(i_Client, &i_Buttons, &i_Impulse, Float:f_Velocity[
 					decl i_Ent;
 					i_Ent = CreateEntityByName(M60_CLASS);
 					EquipPlayerWeapon(i_Client, i_Ent);
-					PrintHintText(i_Client, "You can pick your m60 back up and reload it.");
+					PrintHintText(i_Client, "%t", "ReloadM60");
 				}
 			}
 		}

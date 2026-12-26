@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"RateChange"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:s}"
+		"chi"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default}的 rates 从{teamcolor}{2}/{3}/{4}{default}变为{teamcolor}{5}/{6}/{7}{default} {olive}{8}{default}"
+	}
+
+	"RateInitial"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d}"
+		"chi"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default}的 rates：{teamcolor}{2}/{3}/{4}{default}"
+	}
+
+	"RestoreRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"chi"		"{default}<{olive}Rates{default}> 请恢复原 rates ：{teamcolor}{1}/{2}/{3}{default}"
+	}
+
+	"RestoreKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"chi"		"请恢复之前的 rates 并去除非数字字符：{1}/{2}/{3}"
+	}
+
+	"RateList"
+	{
+		"chi"		"玩家 rates 列表"
+	}
+
+	"InvalidRates"
+	{
+		"chi"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}的 rates 违规: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"InvalidChange"
+	{
+		"chi"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}在比赛中违规修改 rates： {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateSpectator"
+	{
+		"chi"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}因 rates 违规被移至旁观席: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateKick"
+	{
+		"chi"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}因 rates 违规被踢出: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateChangeKick"
+	{
+		"chi"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}因违规修改 rates 被踢出: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"BadDigits"
+	{
+		"chi"		"[cmd/upd 无效]"
+	}
+
+	"LowRates"
+	{
+		"chi"		"[cmd/update/rate 过低]"
+	}
+
+	"ChangeCount"
+	{
+		"#format"	"{1:d},{2:d}"
+		"chi"		"[{1}/{2}]"
+	}
+
+	"AdjustRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"chi"		"{default}<{olive}Rates{default}> 请将 rates 设为高于{olive}{1}/{2}/{3}{default}的值"
+	}
+
+	"AdjustRatesDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"chi"		"{default}<{olive}Rates{default}> 请将 rates 设为高于{olive}{1}/{2}/{3}{default}的值，并去除非数字字符"
+	}
+
+	"AdjustKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"chi"		"请将 rates 设为高于{1}/{2}/{3}的值"
+	}
+
+	"AdjustKickDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"chi"		"请将 rates 设为高于{1}/{2}/{3}的值，并去除非数字字符"
+	}
+}

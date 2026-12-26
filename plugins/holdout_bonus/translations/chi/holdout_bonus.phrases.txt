@@ -1,0 +1,43 @@
+"Phrases"
+{
+	"HoldoutStart"
+	{
+		"#format"	"{1:i},{2:i}"
+		"chi"		"{default}坚守事件开始！守住 {olive}{2}{default} 秒可获得 {green}{1}{default} 奖励分。"
+	}
+
+	"HoldoutTotal"
+	{
+		"#format"	"{1:i},{2:i}"
+		"chi"		"{default}坚守奖励：{green}{1}{default} / {olive}{2}{default}。"
+	}
+
+	"NoHoldout"
+	{
+		"chi"		"本回合没有坚守事件。"
+	}
+
+	"HoldoutRunning"
+	{
+		"#format"	"{1:i},{2:i},{3:i},{4:i}"
+		"chi"		"{green}{1}{default} / {olive}{2}{default} [{green}{3}{default}/{olive}{4}{default}秒]。"
+	}
+
+	"HoldoutOver"
+	{
+		"#format"	"{1:i},{2:i}"
+		"chi"		"{green}{1}{default} / {olive}{2}{default} [事件结束]。"
+	}
+
+	"HoldoutPending"
+	{
+		"#format"	"{1:i},{2:i}"
+		"chi"		"{green}{1}{default} / {olive}{2}{default} [尚未开始]。"
+	}
+
+	"HoldoutStatus"
+	{
+		"#format"	"{1:s}"
+		"chi"		"坚守奖励：{1}"
+	}
+}

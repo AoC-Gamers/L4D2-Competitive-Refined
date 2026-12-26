@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"es"		"[Nota] Usa el comando r_removedecals para borrar las marcas anteriores."
+	}
+}

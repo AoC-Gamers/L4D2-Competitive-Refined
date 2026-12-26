@@ -6,39 +6,39 @@
 	}
 	"NotConsoleVote"
 	{
-		"es"		"[Slots] Debes estar dentro del juego."
+		"es"		"[Slots] Debes estar en la partida."
 	}
 	"LimitSlotsAbove"
 	{
-		"es"		"No puede limitar los espacios por encima de {olive}%i{default} en este servidor."
+		"es"		"Este servidor admite un máximo de {olive}%i{default} slots."
 	}
 	"LimitedSlotsTo"
 	{
 		"#format"   "{1:s},{2:i}" // 1:sName 2:Int
-		"es"		"{olive}{1}{default} ha limitado los espacios a {blue}{2}{default}"
+		"es"		"{olive}{1}{default} limitó el servidor a {blue}{2}{default} slots."
 	}
 	"RequiredPlayers"
 	{
-		"es"		"No se pueden limitar los espacios por debajo de los jugadores requeridos."
+		"es"		"No puedes poner menos slots que el mínimo de jugadores del modo."
 	}
 	"SlotsUsage"
 	{
-		"es"		"Uso: {olive}!slots{default} <{olive}numero{default}> {blue}|{default} Ejemplo: {olive}!slots 8{default}"
+		"es"		"Uso: {olive}!slots{default} <{olive}número{default}> {blue}|{default} Ejemplo: {olive}!slots 8{default}"
 	}
 	"Spectators"
 	{
-		"es"		"El voto no está permitido para los espectadores."
+		"es"		"Los espectadores no pueden votar."
 	}
 	"LimitSlots"
 	{
-		"es"		"¿Limitar los espacios a '%s'?"
+		"es"		"¿Limitar el servidor a %s slots?"
 	}
 	"CannotBeStarted"
 	{
-		"es"		"La votación no puede iniciarse ahora."
+		"es"		"Ahora no se puede iniciar una votación."
 	}
 	"LimitingSlots"
 	{
-		"es"		"Limitando los espacios..."
+		"es"		"Ajustando el límite de slots..."
 	}
 }

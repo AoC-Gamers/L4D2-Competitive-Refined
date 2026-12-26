@@ -10,62 +10,72 @@
 	}
 	"ShowItems"
 	{
-		"es"		"Revisa tu consola para ver la lista de items"
+		"es"		"Revisa la lista de objetos en la consola."
 	}
 	"ItemsInfo"
 	{
-		"es"		"Esta es la lista de items disponibles:\nPuedes puedes usarlos sin el prefijo 'weapon_'"
+		"es"		"Objetos disponibles:\nPuedes omitir el prefijo 'weapon_'."
 	}
 	"ShowInfected"
 	{
-		"es"		"Revisa tu consola para ver la lista de infectados"
+		"es"		"Revisa la lista de infectados en la consola."
 	}
 	"InfectedInfo"
 	{
-		"es"		"Esta es la lista de infectados disponibles:"
+		"es"		"Infectados disponibles:"
 	}
 	"AddLife"
 	{
 		"#format"	"{1:d}"
-		"es"		"{blue}+{1}{default} de vida"
+		"es"		"{blue}+{1}{default} HP"
 	}
 	"ClientNotInGame"
 	{
-		"es"		"Debes estar dentro del juego."
+		"es"		"Debes estar en la partida."
 	}
 	"ClientNotInTeam"
 	{
-		"es"		"Debes estar en el equipo de sobrevivientes."
+		"es"		"Debes jugar como superviviente."
 	}
 	"AddedItem"
 	{
 		"#format"	"{1:s}"
-		"es"		"Recibiste un(a) {olive}{1}{default}."
+		"es"		"Recibiste: {olive}{1}{default}."
 	}
 	"TargetConsole"
 	{
-		"es"		"No puedes apuntar a la consola."
+		"es"		"No puedes seleccionar la consola como objetivo."
 	}
 	"ConsoleNotInGame"
 	{
-		"es"		"El jugador debe estar dentro del juego."
+		"es"		"El jugador debe estar en la partida."
 	}
 	"ConsoleNotInTeam"
 	{
-		"es"		"El jugador debe estar en el equipo de sobrevivientes."
+		"es"		"El jugador debe ser superviviente."
 	}
 	"ConsoleAddedItem"
 	{
 		"#format"	"{1:s}"
-		"es"		"Recibiste un(a) {olive}{1}{default} desde la consola."
+		"es"		"La consola te dio: {olive}{1}{default}."
 	}
 	"ClientNotInAnyTeam"
 	{
-		"es"		"Debes estar en el equipo de sobrevivientes."
+		"es"		"Debes jugar como superviviente."
 	}
 	"Spawned"
 	{
 		"#format"	"{1:s}"
-		"es"		"Has respawneado un(a) {olive}{1}{default}."
+		"es"		"Generaste: {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"es"		"<objeto>"
+	}
+
+	"SpawnClass"
+	{
+		"es"		"<infectado>"
 	}
 }

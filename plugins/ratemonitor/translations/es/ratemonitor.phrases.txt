@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"RateChange"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:s}"
+		"es"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} cambió sus rates de {teamcolor}{2}/{3}/{4} {default}a {teamcolor}{5}/{6}/{7} {olive}{8}"
+	}
+
+	"RateInitial"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d}"
+		"es"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} usa los rates {teamcolor}{2}/{3}/{4}"
+	}
+
+	"RestoreRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"es"		"{default}<{olive}Rates{default}> Restablece tus rates a {teamcolor}{1}/{2}/{3}"
+	}
+
+	"RestoreKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"es"		"Restablece los valores anteriores y usa solo dígitos: {1}/{2}/{3}"
+	}
+
+	"RateList"
+	{
+		"es"		"Rates de los jugadores"
+	}
+
+	"InvalidRates"
+	{
+		"es"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}usa rates no permitidos: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"InvalidChange"
+	{
+		"es"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}cambió sus rates durante la partida: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateSpectator"
+	{
+		"es"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}pasó a espectador por usar rates no permitidos: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateKick"
+	{
+		"es"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}fue expulsado por usar rates no permitidos: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateChangeKick"
+	{
+		"es"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}fue expulsado por cambiar sus rates: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"BadDigits"
+	{
+		"es"		"[cmd/upd inválidos]"
+	}
+
+	"LowRates"
+	{
+		"es"		"[cmd/update/rate bajos]"
+	}
+
+	"ChangeCount"
+	{
+		"#format"	"{1:d},{2:d}"
+		"es"		"[{1}/{2}]"
+	}
+
+	"AdjustRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"es"		"{default}<{olive}Rates{default}> Ajusta tus rates por encima de {olive}{1}/{2}/{3}"
+	}
+
+	"AdjustRatesDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"es"		"{default}<{olive}Rates{default}> Ajusta tus rates por encima de {olive}{1}/{2}/{3} y escribe solo números"
+	}
+
+	"AdjustKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"es"		"Ajusta tus rates por encima de {1}/{2}/{3}"
+	}
+
+	"AdjustKickDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"es"		"Ajusta tus rates por encima de {1}/{2}/{3} y escribe solo números"
+	}
+}

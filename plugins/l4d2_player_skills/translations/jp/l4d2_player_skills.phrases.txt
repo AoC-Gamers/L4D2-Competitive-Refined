@@ -1,0 +1,1479 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"[{olive}スキル{default}]"
+	}
+
+	"Tag1"
+	{
+		"jp"		"[{olive}★{default}]"
+	}
+
+	"SkillsSummaryHeader"
+	{
+		"#format"	"{1:s}"
+		"jp"		"このマップでの{olive}{1}{default}のスキル記録:"
+	}
+
+	"SkillsSummaryEmpty"
+	{
+		"#format"	"{1:s}"
+		"jp"		"このマップではまだ{olive}{1}{default}のスキル記録がありません。"
+	}
+
+	"SkillsComparableTableUnavailable"
+	{
+		"jp"		"このチームはスキルを比較できるデータがありません。"
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"jp"		"コンソールに情報を送信しました。"
+	}
+
+	"SkillsStatsUsage"
+	{
+		"jp"		"使い方: sm_skills_stats <surv|infect|all>"
+	}
+
+	"SkillsLabelSkeet"
+	{
+		"jp"		"Skeet"
+	}
+
+	"SkillsLabelSkeetMelee"
+	{
+		"jp"		"Melee skeet"
+	}
+
+	"SkillsLabelDeadstop"
+	{
+		"jp"		"Deadstop"
+	}
+
+	"SkillsLabelPop"
+	{
+		"jp"		"Pop"
+	}
+
+	"SkillsLabelLevel"
+	{
+		"jp"		"Level"
+	}
+
+	"SkillsLabelCrown"
+	{
+		"jp"		"Crown"
+	}
+
+	"SkillsLabelTongueCut"
+	{
+		"jp"		"舌切り"
+	}
+
+	"SkillsLabelSelfClear"
+	{
+		"jp"		"Self-clear"
+	}
+
+	"SkillsLabelInstaKill"
+	{
+		"jp"		"Insta-kill"
+	}
+
+	"SkillsLabelDeathSetup"
+	{
+		"jp"		"Death setup"
+	}
+
+	"SkillsLabelPinClear"
+	{
+		"jp"		"Clear"
+	}
+
+	"SkillsLabelBHop"
+	{
+		"jp"		"バニホ"
+	}
+
+	"SkillsLabelHunterHighPounce"
+	{
+		"jp"		"High pounce"
+	}
+
+	"SkillsLabelJockeyHighLeap"
+	{
+		"jp"		"High leap"
+	}
+
+	"SkillsLabelVomit"
+	{
+		"jp"		"嘔吐"
+	}
+
+	"SkillsLabelCarAlarm"
+	{
+		"jp"		"車のアラーム"
+	}
+
+	"SkillsLabelRockSkeet"
+	{
+		"jp"		"Rock skeet"
+	}
+
+	"SkillsLabelBowl"
+	{
+		"jp"		"Bowl"
+	}
+
+	"SkillsLabelJumpStop"
+	{
+		"jp"		"Jumpstop"
+	}
+
+	"SkillsLabelJockeySkeetMelee"
+	{
+		"jp"		"Jockey Melee skeet"
+	}
+
+	"SkillsLabelJockeySkeet"
+	{
+		"jp"		"Jockey Skeet"
+	}
+
+	"ShoveAttempt"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}を突き飛ばそうとした。"
+	}
+
+	"SkeetSingleShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Skeet{blue}を決めた（{green}{3}/{4}{blue}）　アシスト: {olive}{5}{blue}。"
+	}
+
+	"SkeetMultiShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Skeet{blue}を決めた（{green}{3}/{4}{blue}）　アシスト: {olive}{5}{blue}。"
+	}
+
+	"SkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Skeet{blue}を決めた（{green}{3}/{4}{blue}）。"
+	}
+
+	"SkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Skeet{blue}を決めた（{green}{3}/{4}{blue}）。"
+	}
+
+	"SkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Melee skeet{blue}を決めた。"
+	}
+
+	"SkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Melee skeet{blue}を決めた（{green}完璧{blue}）。"
+	}
+
+	"SkeetMeleeStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Melee skeet{blue}を決めた（{green}{3}{blue}）。"
+	}
+
+	"SkeetMeleeStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Melee skeet{blue}を決めた（{green}{3}{blue}）　アシスト: {olive}{4}{blue}。"
+	}
+
+	"HunterSkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"jp"		"{olive}{1}{blue}が{green}{3}{blue}で{olive}{2}{blue}に{green}Skeet{blue}を決めた（{green}{4}{blue}）。"
+	}
+
+	"HunterSkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"jp"		"{olive}{1}{blue}が{green}{3}{blue}で{olive}{2}{blue}に{green}Skeet{blue}を決めた（{green}完璧{blue}）。"
+	}
+
+	"HunterSkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"jp"		"{olive}{1}{blue}が{green}{3}{blue}で{olive}{2}{blue}に{green}HS skeet{blue}を決めた（{green}{4}{blue}）。"
+	}
+
+	"HunterSkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"jp"		"{olive}{1}{blue}が{green}{3}{blue}で{olive}{2}{blue}に{green}Skeet{blue}を決めた（{green}{4}{blue}）　アシスト: {olive}{5}{blue}。"
+	}
+
+	"HunterSkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"jp"		"{olive}{1}{blue}が{green}{3}{blue}で{olive}{2}{blue}に{green}HS skeet{blue}を決めた（{green}{4}{blue}）　アシスト: {olive}{5}{blue}。"
+	}
+
+	"PerfectSkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Skeet{blue}を決めた（{green}完璧{blue}）。"
+	}
+
+	"PerfectSkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Skeet{blue}を決めた（{green}完璧{blue}）。"
+	}
+
+	"HunterDeadstop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Deadstop{blue}を決めた。"
+	}
+
+	"HunterHighPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"jp"		"{olive}{1}{red}が{olive}{2}{red}に{green}High pounce{red}を決めた（ダメージ{green}{3}{red}、高さ{green}{4}{red}）。"
+	}
+
+	"HunterIncapPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"jp"		"{olive}{1}{red}が{olive}{2}{red}に{green}High pounce{red}を試みたが、相手はダウン済み（ダメージ{green}{3}{red}、高さ{green}{4}{red}）。"
+	}
+
+	"JockeyHighLeap"
+	{
+		"#format"	"{1:s},{2:s},{3:.0f}"
+		"jp"		"{olive}{1}{red}が{olive}{2}{red}に{green}High leap{red}を決めた（高さ{green}{3}{red}）。"
+	}
+
+	"SmokerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{red}が{olive}{2}{red}を足場から落とし、宙づりにした。"
+	}
+
+	"JockeyLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{red}が{olive}{2}{red}を足場から落とし、宙づりにした。"
+	}
+
+	"JockeyJumpStop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Jumpstop{blue}を決めた。"
+	}
+
+	"JockeySkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Melee skeet{blue}を決めた。"
+	}
+
+	"JockeySkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Melee skeet{blue}を決めた（{green}完璧{blue}）。"
+	}
+
+	"JockeySkeet"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Skeet{blue}を決めた（{green}{3}{blue}）。"
+	}
+
+	"JockeySkeetPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Skeet{blue}を決めた（{green}完璧{blue}）。"
+	}
+
+	"JockeySkeetAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Skeet{blue}を決めた（{green}{3}{blue}）　アシスト: {olive}{4}{blue}。"
+	}
+
+	"JockeySkeetHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}HS skeet{blue}を決めた（{green}{3}{blue}）。"
+	}
+
+	"JockeySkeetHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}HS skeet{blue}を決めた（{green}{3}{blue}）　アシスト: {olive}{4}{blue}。"
+	}
+
+	"JockeySkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"jp"		"{olive}{1}{blue}が{green}{3}{blue}で{olive}{2}{blue}に{green}Skeet{blue}を決めた（{green}{4}{blue}）。"
+	}
+
+	"JockeySkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"jp"		"{olive}{1}{blue}が{green}{3}{blue}で{olive}{2}{blue}に{green}Skeet{blue}を決めた（{green}完璧{blue}）。"
+	}
+
+	"JockeySkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"jp"		"{olive}{1}{blue}が{green}{3}{blue}で{olive}{2}{blue}に{green}Skeet{blue}を決めた（{green}{4}{blue}）　アシスト: {olive}{5}{blue}。"
+	}
+
+	"JockeySkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"jp"		"{olive}{1}{blue}が{green}{3}{blue}で{olive}{2}{blue}に{green}HS skeet{blue}を決めた（{green}{4}{blue}）。"
+	}
+
+	"JockeySkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"jp"		"{olive}{1}{blue}が{green}{3}{blue}で{olive}{2}{blue}に{green}HS skeet{blue}を決めた（{green}{4}{blue}）　アシスト: {olive}{5}{blue}。"
+	}
+
+	"SpecialPinClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に捕まった{olive}{3}{blue}を{green}救出{blue}。"
+	}
+
+	"SpecialPinClearShove"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}を{green}押しのけ{blue}、{olive}{3}{blue}を救出。"
+	}
+
+	"SpecialPinClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}を倒し（{green}{3}{blue}）、{olive}{4}{blue}を救出。"
+	}
+
+	"SpecialPinClearKillHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}を{green}ヘッドショット{blue}で倒し（{green}{3}{blue}）、{olive}{4}{blue}を救出。"
+	}
+
+	"SmokerSpecialPinClearShot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}の舌を{green}撃ち抜き{blue}、{olive}{3}{blue}を救出。"
+	}
+
+	"SmokerSpecialPinClearCut"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}の舌を{green}切り{blue}、{olive}{3}{blue}を救出。"
+	}
+
+	"SmokerTongueCut"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}の舌を{green}切断{blue}。"
+	}
+
+	"SmokerTongueCutShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}の舌を{green}銃撃で切断{blue}。"
+	}
+
+	"SmokerTongueCutWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"jp"		"{olive}{1}{blue}が{olive}{3}{blue}で{olive}{2}{blue}の舌を{green}切断{blue}。"
+	}
+
+	"SmokerSelfClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}の拘束から{green}自力脱出{blue}（{green}{3}/{4}{blue}）。"
+	}
+
+	"SmokerSelfClearKillAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}の拘束から{green}自力脱出{blue}（{green}{3}/{4}{blue}）　アシスト: {olive}{5}{blue}。"
+	}
+
+	"SmokerSelfClearHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}から{green}ヘッドショットで自力脱出{blue}（{green}{3}/{4}{blue}）。"
+	}
+
+	"SmokerSelfClearHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}から{green}ヘッドショットで自力脱出{blue}（{green}{3}/{4}{blue}）　アシスト: {olive}{5}{blue}。"
+	}
+
+	"SmokerSelfClearShove"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}を押して{green}自力脱出{blue}。"
+	}
+
+	"SmokerSelfClearShoveAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}を押して{green}自力脱出{blue}　アシスト: {olive}{3}{blue}。"
+	}
+
+	"BoomerPopBot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が{olive}Boomer (AI){blue}に{green}{2}{blue}秒で{green}Pop{blue}を決めた。"
+	}
+
+	"BoomerPopBotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"{olive}{1}{blue}が{olive}Boomer (AI){blue}に{green}{2}{blue}秒で{green}Pop{blue}を決めた（アシスト：{olive}{3}{blue}）。"
+	}
+
+	"BoomerPopBotHeadshot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が{olive}Boomer (AI){blue}に{green}{2}{blue}秒で{green}HS Pop{blue}を決めた。"
+	}
+
+	"BoomerPopBotHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"{olive}{1}{blue}が{olive}Boomer (AI){blue}に{green}{2}{blue}秒で{green}HS Pop{blue}を決めた（アシスト：{olive}{3}{blue}）。"
+	}
+
+	"BoomerPopPlayer"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}{3}{blue}秒で{green}Pop{blue}を決めた。"
+	}
+
+	"BoomerPopPlayerAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}{3}{blue}秒で{green}Pop{blue}を決めた（アシスト：{olive}{4}{blue}）。"
+	}
+
+	"BoomerPopPlayerHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}{3}{blue}秒で{green}HS Pop{blue}を決めた。"
+	}
+
+	"BoomerPopPlayerHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}{3}{blue}秒で{green}HS Pop{blue}を決めた（アシスト：{olive}{4}{blue}）。"
+	}
+
+	"BoomerVomitLandedSingle"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{olive}{1}{red}が生存者{green}{2}{red}人に胆汁を浴びせた。"
+	}
+
+	"BoomerVomitLandedMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{olive}{1}{red}が生存者{green}{2}{red}人に胆汁を浴びせた。"
+	}
+
+	"ChargerLevel"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Level{blue}を決めた。"
+	}
+
+	"ChargerLevelClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Level{blue}を決め、{olive}{3}{blue}を救出。"
+	}
+
+	"ChargerLevelAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Level{blue}を決めた　アシスト: {olive}{3}{blue}。"
+	}
+
+	"ChargerLevelAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Level{blue}を決め、{olive}{3}{blue}を救出　アシスト: {olive}{4}{blue}。"
+	}
+
+	"ChargerLevelStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Level{blue}を決めた（{green}{3}{blue}）。"
+	}
+
+	"ChargerLevelStatClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Level{blue}を決めた（{green}{3}{blue}）。{olive}{4}{blue}を救出。"
+	}
+
+	"ChargerLevelStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Level{blue}を決めた（{green}{3}{blue}）　アシスト: {olive}{4}{blue}。"
+	}
+
+	"ChargerLevelStatAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Level{blue}を決めた（{green}{3}{blue}）。{olive}{4}{blue}を救出　アシスト: {olive}{5}{blue}。"
+	}
+
+	"ChargerLevelPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Level{blue}を決めた（{green}完璧{blue}）。"
+	}
+
+	"ChargerLevelPerfectClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Level{blue}を決め、{olive}{3}{blue}を救出（{green}完璧{blue}）。"
+	}
+
+	"ChargerBowl"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{olive}{1}{blue}がBowlで{green}{2}{blue}を{green}吹き飛ばした{blue}。"
+	}
+
+	"ChargerBowlPair"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"{olive}{1}{blue}がBowlで{olive}{2}{blue}と{olive}{3}{blue}を{green}吹き飛ばした{blue}。"
+	}
+
+	"ChargerBowlTeam"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{olive}{1}{blue}がBowlで{green}チーム全員{blue}を{green}吹き飛ばした{blue}。"
+	}
+
+	"ChargerClawSummary"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"jp"		"{olive}{1}{blue}の爪攻撃が{green}{2}{blue}回命中: {olive}{3}{blue}。"
+	}
+
+	"SkillAssistSuffix"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{blue}　アシスト: {olive}{1}{blue}"
+	}
+
+	"ChargerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{red}が{olive}{2}{red}を足場から落とし、宙づりにした。"
+	}
+
+	"ChargerDeathSetupIncap"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{red}が{olive}{2}{red}をダウンさせた。"
+	}
+
+	"TankLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{red}が{olive}{2}{red}を足場から落とし、宙づりにした。"
+	}
+
+	"CarAlarmTriggered"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{olive}{1}{blue}が{green}車のアラーム{blue}を鳴らした。"
+	}
+
+	"CarAlarmHit"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{olive}{1}{blue}が{green}車のアラーム{blue}を鳴らした（攻撃）。"
+	}
+
+	"CarAlarmHitAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が{green}車のアラーム{blue}を鳴らした（攻撃、原因：{olive}{2}{blue}）。"
+	}
+
+	"CarAlarmHitIndirect"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{olive}{1}{blue}が間接的に{green}車のアラーム{blue}を鳴らした（攻撃）。"
+	}
+
+	"CarAlarmHitForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が間接的に{green}車のアラーム{blue}を鳴らした（攻撃、原因：{olive}{2}{blue}）。"
+	}
+
+	"CarAlarmTouched"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{olive}{1}{blue}が{green}車のアラーム{blue}を鳴らした（接触）。"
+	}
+
+	"CarAlarmTouchedAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が{green}車のアラーム{blue}を鳴らした（接触、原因：{olive}{2}{blue}）。"
+	}
+
+	"CarAlarmTouchedIndirect"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{olive}{1}{blue}が間接的に{green}車のアラーム{blue}を鳴らした（接触）。"
+	}
+
+	"CarAlarmTouchedForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が間接的に{green}車のアラーム{blue}を鳴らした（接触、原因：{olive}{2}{blue}）。"
+	}
+
+	"CarAlarmExplosion"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{olive}{1}{blue}が{green}車のアラーム{blue}を鳴らした（爆発）。"
+	}
+
+	"CarAlarmExplosionAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が{green}車のアラーム{blue}を鳴らした（爆発、原因：{olive}{2}{blue}）。"
+	}
+
+	"CarAlarmExplosionIndirect"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{olive}{1}{blue}が間接的に{green}車のアラーム{blue}を鳴らした（爆発）。"
+	}
+
+	"CarAlarmExplosionForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が間接的に{green}車のアラーム{blue}を鳴らした（爆発、原因：{olive}{2}{blue}）。"
+	}
+
+	"CarAlarmBoomer"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{olive}{1}{blue}がBoomerの影響で{green}車のアラーム{blue}を鳴らした。"
+	}
+
+	"CarAlarmBoomerAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}の影響で{green}車のアラーム{blue}を鳴らした。"
+	}
+
+	"BunnyHopStreakSingle"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"jp"		"{olive}{1}{blue}が{green}バニホ{blue}を{green}{2}{blue}回決めた（最高速度{green}{3}{blue}）。"
+	}
+
+	"BunnyHopStreakMulti"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"jp"		"{olive}{1}{blue}が{green}バニホ{blue}を{green}{2}{blue}回連続で決めた（最高速度{green}{3}{blue}）。"
+	}
+
+	"WitchCrown"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{blue}が{olive}Witch{blue}に{green}Crown{blue}を決めた（{green}{2}{blue}）。"
+	}
+
+	"WitchCrownPerfect"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{olive}{1}{blue}が{olive}Witch{blue}に{green}Crown{blue}を決めた（{green}完璧{blue}）。"
+	}
+
+	"WitchCrownAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"{olive}{1}{blue}が{olive}Witch{blue}に{green}Crown{blue}を決めた（{green}{2}{blue}）　アシスト: {olive}{3}{blue}。"
+	}
+
+	"TankRockSkeet"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{olive}{1}{blue}が{green}Rock skeet{blue}を決めた！"
+	}
+
+	"TankRockSkeetMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{olive}{1}{blue}が{green}Rock skeet{blue}を{green}{2}{blue}回決めた！"
+	}
+
+	"TankRockHit"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{olive}{1}{red}にTankの岩が命中。"
+	}
+
+	"TankRockHitMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{olive}{1}{red}にTankの岩が{green}{2}{red}回命中。"
+	}
+
+	"SpecialInfectedKillLead"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"{olive}{1}{blue}は{olive}{2}{blue}に倒された（{green}{3}{blue}）"
+	}
+
+	"SpecialInfectedKillLeadHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"{olive}{1}{blue}は{olive}{2}{blue}の{green}ヘッドショット{blue}で死亡（{green}{3}{blue}）"
+	}
+
+	"SpecialInfectedKillAssistHead"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{blue}　アシスト: {olive}{1}{blue}（{green}{2}{blue}）"
+	}
+
+	"SpecialInfectedKillAssistTail"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{blue}, {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"BossTankHealthRemaining"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{blue}Tank {default}({olive}{1}{default})の残りHP: {green}{2}{default}。"
+	}
+
+	"BossTankHealthRemainingTime"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"jp"		"{blue}Tank {default}({olive}{1}{default})の残りHP: {green}{2}{default} {blue}[{green}{3}{blue}]{default}:"
+	}
+
+	"BossTankHealthRemainingTimeRocks"
+	{
+		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
+		"jp"		"{blue}Tank {default}({olive}{1}{default})の残りHP: {green}{2}{default} {blue}[{green}{3}{blue}] [{blue}投石 {green}{4}/{5}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitle"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{blue}Tank {default}({olive}{1}{default}) への{blue}ダメージ{default}:"
+	}
+
+	"BossTankDamageTitleTime"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{blue}Tank {default}({olive}{1}{default}) への{blue}ダメージ{default} {blue}[{green}{2}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitleTimeRocks"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"jp"		"{blue}Tank {default}({olive}{1}{default}) への{blue}ダメージ{default} {blue}[{green}{2}{blue}] [{blue}投石 {green}{3}/{4}{blue}]{default}:"
+	}
+
+	"BossWitchHealthRemaining"
+	{
+		"#format"	"{1:d}"
+		"jp"		"{blue}Witchの残りHP: {green}{1}{blue}。"
+	}
+
+	"BossWitchHealthRemainingIncap"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{red}Witchが{olive}{1}{red}をダウンさせた時の残りHP: {green}{2}{red}。"
+	}
+
+	"BossWitchDamageTitle"
+	{
+		"jp"		"{blue}Witchへのダメージ:"
+	}
+
+	"BossDamageEntry"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"jp"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3}"
+	}
+
+	"BossDamageEntryRockSkeet"
+	{
+		"#format"	"{1:d},{2:d},{3:s},{4:d}"
+		"jp"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {blue}[{green}Rock skeet {4}{blue}]"
+	}
+
+	"BossDamageEntryCrown"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"jp"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {green}(Crown){default}"
+	}
+
+	"BossWitchDamageCombined"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"jp"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {green}{3}"
+	}
+
+	"BossWitchDamageCombinedName"
+	{
+		"jp"		"他の生存者"
+	}
+
+	"WitchKilledByTank"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{blue}Tank {default}({olive}{1}{default}) が{olive}Witch{blue}を倒した。"
+	}
+
+	"WitchKilledByWorld"
+	{
+		"jp"		"{olive}Witch{blue}はマップのダメージで死亡。"
+	}
+
+	"SurvivorSkills"
+	{
+		"jp"		"スキル -- 生存者"
+	}
+
+	"InfectedSkills"
+	{
+		"jp"		"スキル -- 感染者"
+	}
+
+	"SkillsModeContext"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"モード: {1} | 対象: {2}"
+	}
+
+	"SkillsMode"
+	{
+		"#format"	"{1:s}"
+		"jp"		"モード: {1}"
+	}
+
+	"SkillsMetric"
+	{
+		"jp"		"項目"
+	}
+
+	"SkillsAI"
+	{
+		"jp"		"AI"
+	}
+
+	"MetricSkeets"
+	{
+		"jp"		"Skeet"
+	}
+
+	"MetricSkeetPerfect"
+	{
+		"jp"		"Perfect skeet"
+	}
+
+	"MetricSkeetMelees"
+	{
+		"jp"		"Melee skeet"
+	}
+
+	"MetricDeadstops"
+	{
+		"jp"		"Deadstop"
+	}
+
+	"MetricJockeyJumpStops"
+	{
+		"jp"		"Jumpstop"
+	}
+
+	"MetricJockeySkeetMelees"
+	{
+		"jp"		"Jockey Melee skeet"
+	}
+
+	"MetricJockeySkeets"
+	{
+		"jp"		"Jockey Skeet"
+	}
+
+	"MetricTongueCuts"
+	{
+		"jp"		"舌切り"
+	}
+
+	"MetricSmokerClears"
+	{
+		"jp"		"Smokerから救出"
+	}
+
+	"MetricSpecialClears"
+	{
+		"jp"		"特殊感染者から救出"
+	}
+
+	"MetricBoomerPops"
+	{
+		"jp"		"Boomer Pop"
+	}
+
+	"MetricChargerLevels"
+	{
+		"jp"		"Level"
+	}
+
+	"MetricLevelPerfect"
+	{
+		"jp"		"Perfect level"
+	}
+
+	"MetricWitchCrowns"
+	{
+		"jp"		"Crown"
+	}
+
+	"MetricTankRockSkeets"
+	{
+		"jp"		"Rock skeet"
+	}
+
+	"MetricBunnyHopStreaks"
+	{
+		"jp"		"バニホ"
+	}
+
+	"MetricCarAlarms"
+	{
+		"jp"		"車のアラーム"
+	}
+
+	"MetricSpecialInfectedKills"
+	{
+		"jp"		"特殊感染者キル"
+	}
+
+	"MetricHunterPounces"
+	{
+		"jp"		"Pounce"
+	}
+
+	"MetricHunterPounceBest"
+	{
+		"jp"		"ベストPounce"
+	}
+
+	"MetricJockeyPounces"
+	{
+		"jp"		"Leap"
+	}
+
+	"MetricJockeyPounceBest"
+	{
+		"jp"		"ベストLeap"
+	}
+
+	"MetricJockeyLedgeHangs"
+	{
+		"jp"		"Jockeyによる宙づり"
+	}
+
+	"MetricSmokerLedgeHangs"
+	{
+		"jp"		"Smokerによる宙づり"
+	}
+
+	"MetricBoomerVomit"
+	{
+		"jp"		"嘔吐"
+	}
+
+	"MetricBoomerVomitTargets"
+	{
+		"jp"		"胆汁命中人数"
+	}
+
+	"MetricBoomerVomitPerfect"
+	{
+		"jp"		"全員に胆汁命中"
+	}
+
+	"MetricBoomerVomitBest"
+	{
+		"jp"		"最大命中人数"
+	}
+
+	"MetricChargerInstaKills"
+	{
+		"jp"		"Charger即死攻撃"
+	}
+
+	"MetricChargerDeathSetups"
+	{
+		"jp"		"Death setup"
+	}
+
+	"MetricChargerLedgeHangs"
+	{
+		"jp"		"Chargerによる宙づり"
+	}
+
+	"MetricChargerBowls"
+	{
+		"jp"		"Bowl"
+	}
+
+	"MetricChargerBowlTargets"
+	{
+		"jp"		"Bowl命中人数"
+	}
+
+	"MetricChargerBowlBest"
+	{
+		"jp"		"ベストBowl"
+	}
+
+	"MetricTankRockHits"
+	{
+		"jp"		"投石命中"
+	}
+
+	"MetricTankLedgeHangs"
+	{
+		"jp"		"Tankによる宙づり"
+	}
+
+	"GroupBosses"
+	{
+		"jp"		"[ボス]"
+	}
+
+	"GroupMisc"
+	{
+		"jp"		"[その他]"
+	}
+
+	"WeaponNone"
+	{
+		"jp"		"なし"
+	}
+
+	"WeaponPistol"
+	{
+		"jp"		"ピストル"
+	}
+
+	"WeaponUzi"
+	{
+		"jp"		"Uzi"
+	}
+
+	"WeaponPump"
+	{
+		"jp"		"ポンプショットガン"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"jp"		"オートショットガン"
+	}
+
+	"WeaponM16"
+	{
+		"jp"		"M-16"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"jp"		"ハンティングライフル"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"jp"		"消音SMG"
+	}
+
+	"WeaponChrome"
+	{
+		"jp"		"クロームショットガン"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"jp"		"SCAR"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"jp"		"軍用スナイパーライフル"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"jp"		"SPAS"
+	}
+
+	"WeaponFirstAidKit"
+	{
+		"jp"		"救急キット"
+	}
+
+	"WeaponMolotov"
+	{
+		"jp"		"火炎びん"
+	}
+
+	"WeaponPipeBomb"
+	{
+		"jp"		"パイプ爆弾"
+	}
+
+	"WeaponPills"
+	{
+		"jp"		"鎮痛剤"
+	}
+
+	"WeaponGascan"
+	{
+		"jp"		"ガソリン缶"
+	}
+
+	"WeaponPropaneTank"
+	{
+		"jp"		"プロパンタンク"
+	}
+
+	"WeaponOxygenTank"
+	{
+		"jp"		"酸素ボンベ"
+	}
+
+	"WeaponMelee"
+	{
+		"jp"		"近接武器"
+	}
+
+	"WeaponChainsaw"
+	{
+		"jp"		"チェーンソー"
+	}
+
+	"WeaponGrenadeLauncher"
+	{
+		"jp"		"グレネードランチャー"
+	}
+
+	"WeaponAmmoPack"
+	{
+		"jp"		"弾薬パック"
+	}
+
+	"WeaponAdrenaline"
+	{
+		"jp"		"アドレナリン"
+	}
+
+	"WeaponDefibrillator"
+	{
+		"jp"		"除細動器"
+	}
+
+	"WeaponBileBomb"
+	{
+		"jp"		"胆汁爆弾"
+	}
+
+	"WeaponAK47"
+	{
+		"jp"		"AK-47"
+	}
+
+	"WeaponGnome"
+	{
+		"jp"		"ノーム"
+	}
+
+	"WeaponColaBottles"
+	{
+		"jp"		"コーラの瓶"
+	}
+
+	"WeaponFireworks"
+	{
+		"jp"		"花火"
+	}
+
+	"WeaponIncendiaryAmmoPack"
+	{
+		"jp"		"焼夷弾パック"
+	}
+
+	"WeaponExplosiveAmmoPack"
+	{
+		"jp"		"爆発弾パック"
+	}
+
+	"WeaponMagnum"
+	{
+		"jp"		"マグナム"
+	}
+
+	"WeaponMP5"
+	{
+		"jp"		"MP5"
+	}
+
+	"WeaponSG552"
+	{
+		"jp"		"SG552"
+	}
+
+	"WeaponAWP"
+	{
+		"jp"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"jp"		"Scout"
+	}
+
+	"WeaponM60"
+	{
+		"jp"		"M60"
+	}
+
+	"WeaponTankClaw"
+	{
+		"jp"		"Tankのパンチ"
+	}
+
+	"WeaponHunterClaw"
+	{
+		"jp"		"Hunterの爪"
+	}
+
+	"WeaponChargerClaw"
+	{
+		"jp"		"Chargerの爪"
+	}
+
+	"WeaponBoomerClaw"
+	{
+		"jp"		"Boomerの爪"
+	}
+
+	"WeaponSmokerClaw"
+	{
+		"jp"		"Smokerの爪"
+	}
+
+	"WeaponSpitterClaw"
+	{
+		"jp"		"Spitterの爪"
+	}
+
+	"WeaponJockeyClaw"
+	{
+		"jp"		"Jockeyの爪"
+	}
+
+	"WeaponMachinegun"
+	{
+		"jp"		"機関銃"
+	}
+
+	"WeaponVomit"
+	{
+		"jp"		"嘔吐"
+	}
+
+	"WeaponSplat"
+	{
+		"jp"		"衝突"
+	}
+
+	"WeaponPounce"
+	{
+		"jp"		"飛びかかり"
+	}
+
+	"WeaponLounge"
+	{
+		"jp"		"突進"
+	}
+
+	"WeaponPull"
+	{
+		"jp"		"引き寄せ"
+	}
+
+	"WeaponChoke"
+	{
+		"jp"		"締め付け"
+	}
+
+	"WeaponRock"
+	{
+		"jp"		"岩"
+	}
+
+	"WeaponPhysics"
+	{
+		"jp"		"物理ダメージ"
+	}
+
+	"WeaponAmmo"
+	{
+		"jp"		"弾薬"
+	}
+
+	"WeaponUpgradeItem"
+	{
+		"jp"		"強化アイテム"
+	}
+
+	"WeaponUnknown"
+	{
+		"jp"		"武器"
+	}
+
+	"SkillsInGame"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{1} はゲーム内で使用してください。"
+	}
+
+	"SkillsDisabled"
+	{
+		"jp"		"{red}プラグインは無効です。{default}"
+	}
+
+	"SkillsOthers"
+	{
+		"jp"		"その他"
+	}
+
+	"SkillsDisconnected"
+	{
+		"jp"		"切断済み"
+	}
+
+	"SkillsMultiple"
+	{
+		"jp"		"複数のプレイヤー"
+	}
+
+	"SkillsCustom"
+	{
+		"jp"		"カスタムチーム"
+	}
+
+	"ChargerImpact"
+	{
+		"jp"		"衝突"
+	}
+
+	"ChargerSlam"
+	{
+		"jp"		"叩きつけ"
+	}
+
+	"ChargerFall"
+	{
+		"jp"		"落下"
+	}
+
+	"ChargerHeight"
+	{
+		"#format"	"{1:.0f}"
+		"jp"		"高さ: {1}"
+	}
+
+	"ChargerInstant"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"{olive}{1} {red}が {olive}{2} {red}を{green}即死{red}させた{3}{red}。"
+	}
+
+	"ChargerInstantAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"jp"		"{olive}{1} {red}が {olive}{4} {red}のアシストで {olive}{2} {red}を{green}即死{red}させた{3}{red}。"
+	}
+
+	"ModeNameUnknown"
+	{
+		"jp"		"不明"
+	}
+
+	"ModeNameVersus"
+	{
+		"jp"		"対戦"
+	}
+
+	"ModeNameSurvival"
+	{
+		"jp"		"サバイバル"
+	}
+
+	"ModeNameCoop"
+	{
+		"jp"		"協力"
+	}
+
+	"ModeNameScavenge"
+	{
+		"jp"		"スカベンジ"
+	}
+
+	"Tag2"
+	{
+		"jp"		"[{olive}★★{default}]"
+	}
+
+	"Tag3"
+	{
+		"jp"		"[{olive}★★★{default}]"
+	}
+}

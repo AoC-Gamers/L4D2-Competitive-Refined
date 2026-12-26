@@ -1,0 +1,39 @@
+"Phrases"
+{
+	"WelcomeServer"
+	{
+		"#format"	"{1:s}"
+		"jp"		"/| --> {1}へようこそ <--"
+	}
+
+	"SoundsChecked"
+	{
+		"jp"		"| サウンドファイルを確認しました。"
+	}
+
+	"FairPlay"
+	{
+		"jp"		"| チートは使わず、フェアに遊びましょう。"
+	}
+
+	"EnjoyStay"
+	{
+		"jp"		"| 楽しむかどうかはご自由に。"
+	}
+
+	"CheckEveryone"
+	{
+		"jp"		"全員のファイル整合性チェックを開始しました！"
+	}
+
+	"CheckPlayer"
+	{
+		"#format"	"{1:N},{2:d}"
+		"jp"		"{1}（{2}）のファイル整合性チェックを開始"
+	}
+
+	"SoundMServer"
+	{
+		"jp"		"SoundM で保護されたサーバー"
+	}
+}

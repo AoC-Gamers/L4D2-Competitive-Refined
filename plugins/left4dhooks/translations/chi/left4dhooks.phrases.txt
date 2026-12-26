@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ReloadTime"
+	{
+		"#format"	"{1:f}"
+		"chi"		"[Left4DHooks] 已重新加载钩子，耗时{1}秒。"
+	}
+}

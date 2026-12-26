@@ -1,6 +1,7 @@
 {
   "name": "Mathack Block",
-  "version": "1.1",
+  "version": "1.1.5",
+  "dependencies": ["colors"],
   "tags": [
     "gameplay"
   ],

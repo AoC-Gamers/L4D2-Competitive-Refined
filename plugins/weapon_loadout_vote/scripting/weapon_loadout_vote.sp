@@ -70,12 +70,13 @@ public Plugin myinfo =
 	name = "Weapon Loadout",
 	author = "Sir, A1m`",
 	description = "Allows the Players to choose which weapons to play the mode in.",
-	version = "2.3.2",
+	version = "2.3.6",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
 public void OnPluginStart()
 {
+	LoadTranslations("weapon_loadout_vote.phrases");
 	HookEvent("round_start", Event_RoundStart);
 	HookEvent("player_team", Event_PlayerTeam);
 
@@ -88,17 +89,16 @@ public void OnPluginStart()
 
 void InitMenu()
 {
-	g_hMenu = new Menu(Menu_VoteMenuHandler);
+	g_hMenu = new Menu(Menu_VoteMenuHandler, MENU_ACTIONS_DEFAULT | MenuAction_Display | MenuAction_DisplayItem);
 
-	g_hMenu.SetTitle("Hunters vs ???");
-	g_hMenu.AddItem("Pump Shotguns", "Pump Shotgun");
-	g_hMenu.AddItem("Chrome Shotguns", "Chrome Shotgun");
-	g_hMenu.AddItem("Uzis", "Uzi");
-	g_hMenu.AddItem("Silenced Uzis", "Silenced Uzi");
-	g_hMenu.AddItem("Scouts", "Scout");
-	g_hMenu.AddItem("AWPs", "AWP");
-	g_hMenu.AddItem("Grenade Launchers", "Grenade Launcher");
-	g_hMenu.AddItem("Deagles", "Deagle");
+	g_hMenu.AddItem("VotePump", "MenuPump");
+	g_hMenu.AddItem("VoteChrome", "MenuChrome");
+	g_hMenu.AddItem("VoteUzi", "MenuUzi");
+	g_hMenu.AddItem("VoteSilenced", "MenuSilenced");
+	g_hMenu.AddItem("VoteScout", "MenuScout");
+	g_hMenu.AddItem("VoteAWP", "MenuAWP");
+	g_hMenu.AddItem("VoteGrenade", "MenuGrenade");
+	g_hMenu.AddItem("VoteDeagle", "MenuDeagle");
 	g_hMenu.ExitButton = true;
 }
 
@@ -157,7 +157,7 @@ Action Cmd_VoteMode(int iClient, int iArgs)
 
 	// We've already decided on a mode.
 	if (!IsInReady() || InSecondHalfOfRound()) {
-		CPrintToChat(iClient, "{blue}[{green}Zone{blue}]{default}: You can only call for the vote during the first ready-up of a round");
+		CPrintToChat(iClient, "%t", "FirstReadyOnly");
 		return Plugin_Handled;
 	}
 
@@ -166,13 +166,13 @@ Action Cmd_VoteMode(int iClient, int iArgs)
 
 	// Is a new vote allowed?
 	if (!IsNewBuiltinVoteAllowed()) {
-		CPrintToChat(iClient, "A vote cannot be called at this moment, try again in a second or five.");
+		CPrintToChat(iClient, "%t", "VoteBusy");
 		return Plugin_Handled;
 	}
 
 	// Check if all players are present, if not.. tell them about it.
 	if (ReadyPlayers() != GetMaxPlayers()) {
-		CPrintToChat(iClient, "{blue}[{green}Zone{blue}]{default}: Both teams need to be full.");
+		CPrintToChat(iClient, "%t", "FullTeams");
 		return Plugin_Handled;
 	}
 
@@ -192,7 +192,7 @@ Action Cmd_ForceVoteMode(int iClient, int iArgs)
 
 	// Is a new vote allowed?
 	if (!IsNewBuiltinVoteAllowed()) {
-		CPrintToChat(iClient, "A vote cannot be called at this moment, try again in a second or five.");
+		CPrintToChat(iClient, "%t", "VoteBusy");
 		return Plugin_Handled;
 	}
 
@@ -213,16 +213,29 @@ void ShowMenu(int iClient)
 int Menu_VoteMenuHandler(Menu hMenu, MenuAction iAction, int iClient, int iIndex)
 {
 	switch (iAction) {
+		case MenuAction_Display: {
+			char title[64];
+			FormatEx(title, sizeof(title), "%T", "HuntersTitle", iClient);
+			SetPanelTitle(view_as<Handle>(iIndex), title);
+		}
+		case MenuAction_DisplayItem: {
+			char info[32], phrase[32], label[64];
+			hMenu.GetItem(iIndex, info, sizeof(info), _, phrase, sizeof(phrase));
+			FormatEx(label, sizeof(label), "%T", phrase, iClient);
+			return RedrawMenuItem(label);
+		}
 		case MenuAction_Select: {
 			// Is a new vote allowed?
 			if (!IsNewBuiltinVoteAllowed()) {
-				CPrintToChat(iClient, "A vote cannot be called at this moment, try again in a second or five.");
+				CPrintToChat(iClient, "%t", "VoteBusy");
 				return 0;
 			}
 
-			char sInfo[32], sVoteTitle[64];
+			char sInfo[32], sVoteTitle[128];
 			if (hMenu.GetItem(iIndex, sInfo, sizeof(sInfo))) {
-				FormatEx(sVoteTitle, sizeof(sVoteTitle), "Survivors get %s?", sInfo);
+				char weapons[64];
+				FormatEx(weapons, sizeof(weapons), "%T", sInfo, LANG_SERVER);
+				FormatEx(sVoteTitle, sizeof(sVoteTitle), "%T", "WeaponQuestion", LANG_SERVER, weapons);
 				g_iVotingMode = iIndex + 1;
 
 				// Get all non-spectating players
@@ -282,12 +295,14 @@ void BV_VoteResultHandler(Handle vote, int num_votes, int num_clients, const int
 				// Allow Admins though
 				if (!IsInReady() && g_iCurrentMode != eUndecided && !g_bIsAdminVote) {
 					DisplayBuiltinVoteFail(vote, BuiltinVoteFail_Loses);
-					CPrintToChatAll("{blue}[{green}Zone{blue}]{default}: Vote didn't pass before you left ready-up.");
+					CPrintToChatAll("%t", "VoteExpired");
 					return;
 				}
 
 				g_bIsAdminVote = false;
-				DisplayBuiltinVotePass(vote, "Survivor Weapons Set!");
+				char message[96];
+				FormatEx(message, sizeof(message), "%T", "WeaponsSet", LANG_SERVER);
+				DisplayBuiltinVotePass(vote, message);
 				g_iCurrentMode = g_iVotingMode;
 				GiveSurvivorsWeapons();
 				return;
@@ -425,8 +440,8 @@ Action Timer_InformPlayers(Handle hTimer)
 
 	for (int i = 1; i <= MaxClients; i++) {
 		if (IsClientInGame(i) && GetClientTeam(i) != L4D2Team_Spectator && !g_bVoteUnderstood[i]) {
-			CPrintToChat(i, "{blue}[{green}Zone{blue}]{default}: Welcome to {blue}Zone{green}Hunters{default}.");
-			CPrintToChat(i, "{blue}[{green}Zone{blue}]{default}: Type {olive}!mode {default}in chat to vote on weapons used.");
+			CPrintToChat(i, "%t", "WelcomeHunters");
+			CPrintToChat(i, "%t", "ModeHint");
 		}
 	}
 

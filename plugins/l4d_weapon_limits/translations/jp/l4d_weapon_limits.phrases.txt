@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"{default}[{olive}武器制限{default}]"
+	}
+
+	"Full"
+	{
+		"jp"		"この種類の武器は上限の{green}%d{default}丁に達しました！"
+	}
+}

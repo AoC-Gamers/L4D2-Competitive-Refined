@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"MeleeCount"
+	{
+		"#format"	"{1:d}"
+		"jp"		"[MITSR] 使用可能な近接武器（{1}種類）:"
+	}
+}

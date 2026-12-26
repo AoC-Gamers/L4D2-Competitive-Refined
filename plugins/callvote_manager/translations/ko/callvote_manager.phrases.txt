@@ -1,0 +1,211 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"[{olive}CallVote{default}]"
+	}
+
+	"ValidClientOnly"
+	{
+		"ko"		"게임에 접속한 뒤 투표를 시작하세요."
+	}
+
+	"TryAgain"
+	{
+		"#format"	"{1:i}"
+		"ko"		"지금은 투표를 시작할 수 없습니다. {1}초 후 다시 시도하세요!"
+	}
+
+	"ChangeDifficulty"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ko"		"{green}{1}{default} 님이 {olive}난이도 변경{default} 투표를 시작했습니다: {green}{2}{default}"
+	}
+
+	"ChangeMission"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ko"		"{green}{1}{default} 님이 {olive}캠페인 변경{default} 투표를 시작했습니다: {green}{2}{default}"
+	}
+
+	"ChangeChapter"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ko"		"{green}{1}{default} 님이 {olive}챕터 변경{default} 투표를 시작했습니다: {green}{2}{default}"
+	}
+
+	"ChangeAllTalk"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"ko"		"{green}{1}{default} 님이 {olive}{2}{default} 투표를 시작했습니다: {green}{3}{default}"
+	}
+
+	"VoteDisabled"
+	{
+		"ko"		"이 투표 유형은 {red}비활성화{default}되어 있습니다."
+	}
+
+	"SourceTVKick"
+	{
+		"ko"		"{olive}SourceTV{default} 봇을 {red}추방{default}할 수 없습니다"
+	}
+
+	"BotKick"
+	{
+		"ko"		"봇을 {red}추방{default}할 수 없습니다"
+	}
+
+	"KickSelf"
+	{
+		"ko"		"자신을 {red}추방{default}할 수 없습니다"
+	}
+
+	"KickDifferentTeam"
+	{
+		"ko"		"{olive}같은 팀{default} 플레이어만 {red}추방{default}할 수 있습니다"
+	}
+
+	"Immunity"
+	{
+		"ko"		"이 플레이어를 {red}추방{default}할 수 없습니다"
+	}
+
+	"ImmunityTarget"
+	{
+		"#format"	"{1:N}"
+		"ko"		"{1} 님이 나를 {red}추방{default}하려 했습니다"
+	}
+
+	"SpecVote"
+	{
+		"ko"		"{olive}관전 중{default}에는 투표를 시작할 수 없습니다"
+	}
+
+	"SameDifficulty"
+	{
+		"ko"		"현재 난이도와 같습니다"
+	}
+
+	"VoteCastAnon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{default}: {2}"
+	}
+
+	"VoteCast"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"ko"		"{olive}{2}{default} 팀의 {green}{1}{default}: {3}"
+	}
+
+	"InvalidTarget"
+	{
+		"ko"		"추방 투표 대상이 잘못되었습니다"
+	}
+
+	"VoteNotAllowedInGameMode"
+	{
+		"ko"		"이 모드에서는 해당 투표를 할 수 없습니다"
+	}
+
+	"KickVote"
+	{
+		"#format"	"{1:N},{2:N}"
+		"ko"		"{green}{1}{default} 님이 {green}{2}{default} {olive}추방{default} 투표를 시작했습니다"
+	}
+
+	"RestartVote"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ko"		"{green}{1}{default} 님이 투표를 시작했습니다: {olive}{2}{default}"
+	}
+
+	"LobbyVote"
+	{
+		"#format"	"{1:N}"
+		"ko"		"{green}{1}{default} 님이 {olive}로비 복귀{default} 투표를 시작했습니다"
+	}
+
+	"AllTalkLabel"
+	{
+		"ko"		"전체 음성 채팅 전환"
+	}
+
+	"StateEnabled"
+	{
+		"ko"		"활성화"
+	}
+
+	"StateDisabled"
+	{
+		"ko"		"비활성화"
+	}
+
+	"RestartCampaignLabel"
+	{
+		"ko"		"캠페인 다시 시작"
+	}
+
+	"RestartRoundLabel"
+	{
+		"ko"		"라운드 다시 시작"
+	}
+
+	"RestartChapterLabel"
+	{
+		"ko"		"챕터 다시 시작"
+	}
+
+	"RestartGameLabel"
+	{
+		"ko"		"게임 다시 시작"
+	}
+
+	"TeamSurvivor"
+	{
+		"ko"		"생존자"
+	}
+
+	"TeamInfected"
+	{
+		"ko"		"감염자"
+	}
+
+	"TeamSpectator"
+	{
+		"ko"		"관전자"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"{1} | 설치 모드: {2} | API 버전: {3}"
+	}
+
+	"LocalizerStart"
+	{
+		"ko"		"언어 파일 변환 중…"
+	}
+
+	"LocalizerWait"
+	{
+		"ko"		"서버가 잠시 멈출 수 있습니다."
+	}
+
+	"LocalizerOnce"
+	{
+		"ko"		"이 작업은 한 번만 실행됩니다."
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"ko"		"처리할 파일 수: {1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"ko"		"디코딩 완료 [{1}/{2}]: {3}"
+	}
+}

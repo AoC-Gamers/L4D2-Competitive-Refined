@@ -1,0 +1,43 @@
+"Phrases"
+{
+	"HoldoutStart"
+	{
+		"#format"	"{1:i},{2:i}"
+		"jp"		"{default}防衛開始！{olive}{2}秒間{default}守り切るとボーナス{green}{1}{default}点。"
+	}
+
+	"HoldoutTotal"
+	{
+		"#format"	"{1:i},{2:i}"
+		"jp"		"{default}防衛ボーナス: {green}{1}{default} / {olive}{2}{default}。"
+	}
+
+	"NoHoldout"
+	{
+		"jp"		"このラウンドは防衛イベントなし。"
+	}
+
+	"HoldoutRunning"
+	{
+		"#format"	"{1:i},{2:i},{3:i},{4:i}"
+		"jp"		"{green}{1}{default} / {olive}{2}{default} [{green}{3}{default}/{olive}{4}{default}秒]。"
+	}
+
+	"HoldoutOver"
+	{
+		"#format"	"{1:i},{2:i}"
+		"jp"		"{green}{1}{default} / {olive}{2}{default} [終了]。"
+	}
+
+	"HoldoutPending"
+	{
+		"#format"	"{1:i},{2:i}"
+		"jp"		"{green}{1}{default} / {olive}{2}{default} [開始前]。"
+	}
+
+	"HoldoutStatus"
+	{
+		"#format"	"{1:s}"
+		"jp"		"防衛ボーナス: {1}"
+	}
+}

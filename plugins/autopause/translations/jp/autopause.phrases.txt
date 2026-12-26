@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"Unpausing"
+	{
+		"jp"		"{blue}[{default}AutoPause{blue}] {default}全員戻りました。{blue}再開します{default}。"
+	}
+
+	"Waiting"
+	{
+		"#format"	"{1:i},{2:t}"
+		"jp"		"{blue}[{default}AutoPause{blue}]{default} あと{olive}{1}{default}人の{2}が戻り次第、再開します。"
+	}
+
+	"PlayerDisconnected"
+	{
+		"#format"	"{1:N}"
+		"jp"		"{blue}[{default}AutoPause{blue}]{default} {olive}{1}{default}の接続が切れました。"
+	}
+
+	"players"
+	{
+		"jp"		"プレイヤー"
+	}
+
+	"player"
+	{
+		"jp"		"プレイヤー"
+	}
+
+	"PanelInfected"
+	{
+		"jp"		"感染者"
+	}
+
+	"PanelSurvivors"
+	{
+		"jp"		"生存者"
+	}
+
+	"PanelTrigger"
+	{
+		"jp"		"▸ 自動一時停止\nプレイヤー: %s (%s)"
+	}
+
+	"PanelWaitingPlayer"
+	{
+		"jp"		"再接続中: %s"
+	}
+
+	"PanelWaitingTeam"
+	{
+		"jp"		"チーム待ち: %s"
+	}
+
+	"PanelPending"
+	{
+		"jp"		"復帰待ち: %d人"
+	}
+}

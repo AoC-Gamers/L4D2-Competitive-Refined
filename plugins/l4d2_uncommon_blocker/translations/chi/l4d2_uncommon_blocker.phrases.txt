@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"UncommonBlocked"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"已禁用非常见感染者“{1}”。标志：{2}。"
+	}
+
+	"UncommonUnblocked"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"已解除非常见感染者“{1}”的限制。标志：{2}。"
+	}
+}

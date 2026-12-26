@@ -21,10 +21,10 @@ void InitPanel()
 		cmdFooter = new Footer();
 		cmdFooter.Add("->1. !ready|!r / !unready|!nr");
 		cmdFooter.Add("->2. !slots #");
-		cmdFooter.Add("->3. !voteboss <tank> <witch>");
+		cmdFooter.Add("ReadyBossHint");
 		cmdFooter.Add("->4. !match / !rmatch");
 		cmdFooter.Add("->5. !show / !hide");
-		cmdFooter.Add("->6. !setscores <survs> <inf>");
+		cmdFooter.Add("ReadyScoresHint");
 		cmdFooter.Add("->7. !lerps");
 		cmdFooter.Add("->8. !secondary");
 		cmdFooter.Add("->9. !forcestart / !fs");
@@ -82,11 +82,13 @@ void UpdatePanel()
 	int casterCount = 0;
 	int specCount = 0;
 
-	Panel menuPanel = new Panel();
-
 	char ServerBuffer[384];
 	char ServerName[192];
 	char cfgName[32];
+
+	char command[MAX_FOOTER_LEN];
+	strcopy(command, sizeof(command), FooterGet(cmdFooter, curCmd));
+	bool translateCommand = TranslationPhraseExists(command);
 
 	int iPassTime = RoundToFloor(GetGameTime() - fStartTimestamp);
 
@@ -98,21 +100,7 @@ void UpdatePanel()
 
 	l4d_ready_cfg_name.GetString(cfgName, sizeof(cfgName));
 	int maxPlayers = GetPanelMaxPlayers();
-	if (maxPlayers > 0)
-		FormatEx(ServerBuffer, sizeof(ServerBuffer), "▸ Server: %s \n▸ Slots: %d/%d\n▸ Config: %s", ServerName, GetSeriousClientCount(), maxPlayers, cfgName);
-	else
-		FormatEx(ServerBuffer, sizeof(ServerBuffer), "▸ Server: %s \n▸ Players: %d\n▸ Config: %s", ServerName, GetSeriousClientCount(), cfgName);
-	menuPanel.DrawText(ServerBuffer);
-
-	FormatTime(ServerBuffer, sizeof(ServerBuffer), "%m/%d/%Y - %I:%M%p");
-	Format(ServerBuffer, sizeof(ServerBuffer), "▸ %s (%02d:%02d)", ServerBuffer, iPassTime / 60, iPassTime % 60);
-	menuPanel.DrawText(ServerBuffer);
-
-	menuPanel.DrawText(" ");
-	menuPanel.DrawText("▸ Commands:");
-	menuPanel.DrawText(FooterGet(cmdFooter, curCmd));
-	menuPanel.DrawText(" ");
-
+	int seriousPlayers = GetSeriousClientCount();
 	char nameBuf[64];
 
 	for (int client = 1; client <= MaxClients; client++)
@@ -168,83 +156,111 @@ void UpdatePanel()
 		}
 	}
 
-	int textCount = 0;
-	int bufLen = strlen(survivorBuffer);
-	if (bufLen != 0)
-	{
-		survivorBuffer[bufLen] = '\0';
-		ReplaceString(survivorBuffer, sizeof(survivorBuffer), "#", "_");
-		Format(nameBuf, sizeof(nameBuf), "->%d. Survivors%s", ++textCount, isTeamReadyMode ? teamReadySymbol[survivorReady] : "");
-		menuPanel.DrawText(nameBuf);
-		menuPanel.DrawText(survivorBuffer);
-	}
+	ReplaceString(survivorBuffer, sizeof(survivorBuffer), "#", "_");
+	ReplaceString(infectedBuffer, sizeof(infectedBuffer), "#", "_");
+	ReplaceString(casterBuffer, sizeof(casterBuffer), "#", "_");
+	ReplaceString(specBuffer, sizeof(specBuffer), "#", "_");
 
-	bufLen = strlen(infectedBuffer);
-	if (bufLen != 0)
-	{
-		infectedBuffer[bufLen] = '\0';
-		ReplaceString(infectedBuffer, sizeof(infectedBuffer), "#", "_");
-		Format(nameBuf, sizeof(nameBuf), "->%d. Infected%s", ++textCount, isTeamReadyMode ? teamReadySymbol[infectedReady] : "");
-		menuPanel.DrawText(nameBuf);
-		menuPanel.DrawText(infectedBuffer);
-	}
-
-	if (specCount && textCount) menuPanel.DrawText(" ");
-
-	if (g_Runtime.hasCasterSystem)
-	{
-		bufLen = strlen(casterBuffer);
-		if (bufLen != 0)
-		{
-			casterBuffer[bufLen] = '\0';
-			Format(nameBuf, sizeof(nameBuf), "->%d. Caster%s", ++textCount, casterCount > 1 ? "s" : "");
-			menuPanel.DrawText(nameBuf);
-			ReplaceString(casterBuffer, sizeof(casterBuffer), "#", "_", true);
-			menuPanel.DrawText(casterBuffer);
-		}
-	}
-
-	bufLen = strlen(specBuffer);
-	if (bufLen != 0)
-	{
-		specBuffer[bufLen] = '\0';
-		Format(nameBuf, sizeof(nameBuf), "->%d. Spectator%s", ++textCount, specCount > 1 ? "s" : "");
-		menuPanel.DrawText(nameBuf);
-		ReplaceString(specBuffer, sizeof(specBuffer), "#", "_");
-		if (playerCount > l4d_ready_max_players.IntValue && specCount - casterCount > 1)
-			FormatEx(specBuffer, sizeof(specBuffer), "**Many** (%d)", specCount - casterCount);
-		menuPanel.DrawText(specBuffer);
-	}
-
-	if (nativeFooter.Length)
-	{
-		menuPanel.DrawText(" ");
-		for (int i = 0; i < nativeFooter.Length; i++)
-		{
-			menuPanel.DrawText(FooterGet(nativeFooter, i));
-		}
-	}
-
+	int languages = GetLanguageCount();
+	Panel[] panels = new Panel[languages];
 	bool builtinVote = BuiltinVote_IsVoteInProgress();
 	bool gameVote = Game_IsVoteInProgress();
 	int voteTeam = gameVote ? Game_GetVoteTeam() : 0;
 	for (int client = 1; client <= MaxClients; client++)
 	{
-		if (IsClientInGame(client) && !IsFakeClient(client) && !IsPlayerHiddenPanel(client))
-		{
-			if (builtinVote && IsClientInBuiltinVotePool(client))
-				continue;
-			if (gameVote && (voteTeam == -1 || voteTeam == GetClientTeam(client)))
-				continue;
+		if (!IsClientInGame(client) || IsFakeClient(client) || IsPlayerHiddenPanel(client))
+			continue;
+		if (builtinVote && IsClientInBuiltinVotePool(client))
+			continue;
+		if (gameVote && (voteTeam == -1 || voteTeam == GetClientTeam(client)))
+			continue;
 
-			switch (GetClientMenu(client))
+		switch (GetClientMenu(client))
+		{
+			case MenuSource_External, MenuSource_Normal: continue;
+		}
+
+		int language = GetClientLanguage(client);
+		if (panels[language] == null)
+		{
+			Panel menuPanel = new Panel();
+			panels[language] = menuPanel;
+
+			if (maxPlayers > 0)
+				FormatEx(ServerBuffer, sizeof(ServerBuffer), "%T", "ReadySlots", client, ServerName, seriousPlayers, maxPlayers, cfgName);
+			else
+				FormatEx(ServerBuffer, sizeof(ServerBuffer), "%T", "ReadyPlayers", client, ServerName, seriousPlayers, cfgName);
+			menuPanel.DrawText(ServerBuffer);
+
+			FormatTime(ServerBuffer, sizeof(ServerBuffer), "%m/%d/%Y - %I:%M%p");
+			Format(ServerBuffer, sizeof(ServerBuffer), "▸ %s (%02d:%02d)", ServerBuffer, iPassTime / 60, iPassTime % 60);
+			menuPanel.DrawText(ServerBuffer);
+
+			menuPanel.DrawText(" ");
+			FormatEx(ServerBuffer, sizeof(ServerBuffer), "%T", "ReadyCommands", client);
+			menuPanel.DrawText(ServerBuffer);
+			if (translateCommand)
 			{
-				case MenuSource_External, MenuSource_Normal: continue;
+				FormatEx(ServerBuffer, sizeof(ServerBuffer), "%T", command, client);
+				menuPanel.DrawText(ServerBuffer);
+			}
+			else
+			{
+				menuPanel.DrawText(command);
+			}
+			menuPanel.DrawText(" ");
+
+			int textCount = 0;
+
+			if (survivorBuffer[0])
+			{
+				FormatEx(nameBuf, sizeof(nameBuf), "%T", "ReadySurvivors", client, ++textCount, isTeamReadyMode ? teamReadySymbol[survivorReady] : "");
+				menuPanel.DrawText(nameBuf);
+				menuPanel.DrawText(survivorBuffer);
 			}
 
-			menuPanel.Send(client, DummyHandler, 1);
+			if (infectedBuffer[0])
+			{
+				FormatEx(nameBuf, sizeof(nameBuf), "%T", "ReadyInfected", client, ++textCount, isTeamReadyMode ? teamReadySymbol[infectedReady] : "");
+				menuPanel.DrawText(nameBuf);
+				menuPanel.DrawText(infectedBuffer);
+			}
+
+			if (specCount && textCount) menuPanel.DrawText(" ");
+
+			if (casterBuffer[0])
+			{
+				FormatEx(nameBuf, sizeof(nameBuf), "%T", casterCount > 1 ? "ReadyCasters" : "ReadyCaster", client, ++textCount);
+				menuPanel.DrawText(nameBuf);
+				menuPanel.DrawText(casterBuffer);
+			}
+
+			if (specBuffer[0])
+			{
+				FormatEx(nameBuf, sizeof(nameBuf), "%T", specCount - casterCount > 1 ? "ReadySpectators" : "ReadySpectator", client, ++textCount);
+				menuPanel.DrawText(nameBuf);
+
+				if (playerCount > l4d_ready_max_players.IntValue && specCount - casterCount > 1)
+				{
+					FormatEx(nameBuf, sizeof(nameBuf), "%T", "ManySpectators", client, specCount - casterCount);
+					menuPanel.DrawText(nameBuf);
+				}
+				else
+					menuPanel.DrawText(specBuffer);
+			}
+
+			if (nativeFooter.Length)
+			{
+				menuPanel.DrawText(" ");
+				for (int i = 0; i < nativeFooter.Length; i++)
+				{
+					menuPanel.DrawText(FooterGet(nativeFooter, i));
+				}
+			}
 		}
+		panels[language].Send(client, DummyHandler, 1);
 	}
 
-	delete menuPanel;
+	for (int i = 0; i < languages; i++)
+		delete panels[i];
 }

@@ -2,7 +2,7 @@
 
 Detects special plays and reports Tank and Witch damage. Use `!skills` for a player or `!skills_stats` for team comparisons. Player Stats supplies round boundaries when available. Tank Control EQ is optional.
 
-Build with `make deps-smx` and `make build-smx`. The ZIP installs `optional/l4d2_player_skills.smx` under `competitive/addons/sourcemod/plugins/` and the matching translation file. Follow the [profile load order](../../cfg/README.md#player-skills-and-stats) in each mode’s `shared_plugins.cfg`. Consumers use [<l4d2_player_skills>](scripting/include/l4d2_player_skills.inc).
+Build with `make deps-smx` and `make build-smx`. The ZIP installs `optional/l4d2_player_skills.smx` under `competitive/addons/sourcemod/plugins/` and the matching [translation files](translations/) under `competitive/addons/sourcemod/translations/`. Follow the [profile load order](../../cfg/README.md#player-skills-and-stats) in each mode’s `shared_plugins.cfg`. Consumers use [<l4d2_player_skills>](scripting/include/l4d2_player_skills.inc).
 
 ## Tank transfers and deaths
 

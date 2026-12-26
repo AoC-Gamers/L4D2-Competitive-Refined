@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"HordeIncoming"
+	{
+		"ko"		"{blue}[{default}Anti-baiter{blue}]{default} 호드에 대비하세요!"
+	}
+}

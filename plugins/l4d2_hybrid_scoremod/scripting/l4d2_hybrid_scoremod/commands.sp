@@ -62,14 +62,8 @@ Action CmdBonus(int client, int args)
 	{
 		if (GameRules_GetProp("m_bInSecondHalfOfRound"))
 		{
-			if (fExternalTotalBonus != 0.0)
-			{
-				PrintBonusMessage(client, author, "%t %t", "Tag", "RoundBonusSummaryCustom", 1, RoundToFloor(g_fSurvivorBonus[0] + fExternalTotalBonus), RoundToFloor(g_fMapBonus + fMaxPillsBonus), CalculateBonusPercent(g_fSurvivorBonus[0] + fExternalTotalBonus), g_sSurvivorState[0], sCustomPercent);
-			}
-			else
-			{
-				PrintBonusMessage(client, author, "%t %t", "Tag", "RoundBonusSummary", 1, RoundToFloor(g_fSurvivorBonus[0]), RoundToFloor(g_fMapBonus + fMaxPillsBonus), CalculateBonusPercent(g_fSurvivorBonus[0]), g_sSurvivorState[0]);
-			}
+			PrintBonusSummary(client, author, 0, g_fSurvivorBonus[0] + fExternalTotalBonus,
+				RoundToFloor(g_fMapBonus + fMaxPillsBonus), fExternalTotalBonus != 0.0 ? sCustomPercent : "");
 		}
 
 		if (fExternalTotalBonus != 0.0)
@@ -112,27 +106,47 @@ Action CmdBonus(int client, int args)
 	return Plugin_Handled;
 }
 
+bool IsBonusRecipient(int recipient, int client, bool teamOnly)
+{
+	if (!IsClientInGame(recipient) || (IsFakeClient(recipient) && (client || !IsClientSourceTV(recipient))))
+		return false;
+	if (!client)
+		return true;
+	return teamOnly ? L4D_GetClientTeam(recipient) == L4D_GetClientTeam(client) : recipient == client;
+}
+
+void PrintBonusSummary(int client, int author, int team, float bonus, int maximum, const char[] custom)
+{
+	bool teamOnly = client > 0 && ShouldPrintBonusToTeam(client);
+	float percent = CalculateBonusPercent(bonus);
+	for (int target = 1; target <= MaxClients; target++)
+	{
+		if (!IsBonusRecipient(target, client, teamOnly))
+			continue;
+
+		char state[SURVIVOR_STATE_LENGTH];
+		if (g_sStatePhrase[team][0])
+			FormatEx(state, sizeof(state), "%T", g_sStatePhrase[team], target);
+		else
+			strcopy(state, sizeof(state), g_sSurvivorState[team]);
+
+		CPrintToChatEx(target, author, "%t %t", "Tag", custom[0] ? "RoundBonusSummaryCustom" : "RoundBonusSummary",
+			team + 1, RoundToFloor(bonus), maximum, percent, state, custom);
+	}
+}
+
 void PrintBonusMessage(int client, int author, const char[] format, any ...)
 {
-	char message[256];
-	VFormat(message, sizeof(message), format, 4);
-
-	if (!ShouldPrintBonusToTeam(client))
+	bool teamOnly = ShouldPrintBonusToTeam(client);
+	for (int target = 1; target <= MaxClients; target++)
 	{
-		CPrintToChatEx(client, author, "%s", message);
-		return;
-	}
-
-	L4DTeam team = L4D_GetClientTeam(client);
-
-	for (int teammate = 1; teammate <= MaxClients; teammate++)
-	{
-		if (!IsClientInGame(teammate) || IsFakeClient(teammate) || L4D_GetClientTeam(teammate) != team)
-		{
+		if (!IsBonusRecipient(target, client, teamOnly))
 			continue;
-		}
 
-		CPrintToChatEx(teammate, author, "%s", message);
+		char message[512];
+		SetGlobalTransTarget(target);
+		VFormat(message, sizeof(message), format, 4);
+		CPrintToChatEx(target, author, "%s", message);
 	}
 }
 

@@ -1,0 +1,27 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"[{green}!{default}]"
+	}
+
+	"Cvar_Invalid"
+	{
+		"jp"		"{olive}c_thirdpersonshoulder{default} は無効または保護されています。"
+	}
+
+	"Cvar_Value1"
+	{
+		"jp"		"プレイするにはコンソールで {olive}c_thirdpersonshoulder 0{default} と入力してください。"
+	}
+
+	"Cvar_Invalid_Nocolor"
+	{
+		"jp"		"c_thirdpersonshoulder は無効または保護されています。"
+	}
+
+	"Cvar_Value1_Nocolor"
+	{
+		"jp"		"プレイするにはコンソールで c_thirdpersonshoulder 0 と入力してください。"
+	}
+}

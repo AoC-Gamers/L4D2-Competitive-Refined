@@ -31,12 +31,13 @@ public Plugin myinfo =
 	name = "Map Transitions",
 	author = "Derpduck, Forgetest",
 	description = "Define map transitions to combine campaigns",
-	version = "3.3",
+	version = "3.3.3",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
 public void OnPluginStart()
 {
+	LoadTranslations("l4d2_map_transitions.phrases");
 	CheckGame();
 
 	g_hMapTransitionPair = new StringMap();
@@ -82,7 +83,7 @@ Action OnRoundEnd_Post(Handle hTimer)
 			LogMessage("Map transitioned from: %s to: %s", sCurrentMapName, sNextMapName);
 		#endif
 
-		CPrintToChatAll("{olive}[MT]{default} Starting transition from: {blue}%s{default} to: {blue}%s", sCurrentMapName, sNextMapName);
+		CPrintToChatAll("%t", "MapTransition", sCurrentMapName, sNextMapName);
 		ForceChangeLevel(sNextMapName, "Map Transitions");
 	}
 

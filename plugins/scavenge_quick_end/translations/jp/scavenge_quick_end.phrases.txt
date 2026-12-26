@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"jp"		"ラウンド{orange}{1}{default}（{blue}前半{default}）: {orange}{2}{default}缶、タイム {orange}{3}{default}:{orange}{4}{default}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"jp"		"ラウンド{orange}{1}{default}（{red}後半{default}）: {orange}{2}{default}缶、タイム {orange}{3}{default}:{orange}{4}{default}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"jp"		"ラウンド{orange}{1}{default}（{blue}前半{default}）: {orange}{2}{default}缶、タイム {orange}{3}{default}:{orange}{4}{default}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"jp"		"ラウンド{orange}{1}{default}（{red}後半{default}）: {orange}{2}{default}缶、タイム {orange}{3}{default}:{orange}{4}{default}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"jp"		"ラウンド終了！{blue}生存者{default}が{orange}相手{default}よりも短い時間で同じ得点に達しました。"
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"jp"		"ラウンド終了！{blue}生存者{default}は{orange}相手{default}と同じ時間内に追いつけませんでした。"
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"jp"		"ラウンド終了！{blue}生存者{default}の生存時間が長かったか、{red}感染者{default}側のチームが前のラウンドで無得点でした。"
+	}
+}

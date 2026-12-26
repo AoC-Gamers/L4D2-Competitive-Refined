@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"HordeIncoming"
+	{
+		"chi"		"{blue}[{default}Anti-baiter{blue}]{default} 准备迎接尸潮！"
+	}
+}

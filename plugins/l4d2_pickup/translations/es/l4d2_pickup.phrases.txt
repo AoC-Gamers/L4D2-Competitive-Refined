@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"es"		"{blue}[{default}ItemSwitch{blue}] {default}Equipar el melee al recogerlo: {blue}No"
+	}
+
+	"SwitchOn"
+	{
+		"es"		"{blue}[{default}ItemSwitch{blue}] {default}Equipar el melee al recogerlo: {blue}Sí"
+	}
+}

@@ -169,7 +169,7 @@ public Plugin myinfo =
     name = "L4D2 Tank Control",
     author = "arti, (Contributions by: Sheo, Sir, Altair-Sossai)",
     description = "Distributes the role of the tank evenly throughout the team, allows for overrides. (Includes forwards)",
-    version = "0.1.4",
+    version = "0.1.7",
     url = "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 }
 

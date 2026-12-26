@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"ko"		"라운드 {orange}{1}{default}({blue}전반{default}): {orange}{2}{default}통, 시간 {orange}{3}{default}:{orange}{4}{default}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"ko"		"라운드 {orange}{1}{default}({red}후반{default}): {orange}{2}{default}통, 시간 {orange}{3}{default}:{orange}{4}{default}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"ko"		"라운드 {orange}{1}{default}({blue}전반{default}): {orange}{2}{default}통, 시간 {orange}{3}{default}:{orange}{4}{default}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"ko"		"라운드 {orange}{1}{default}({red}후반{default}): {orange}{2}{default}통, 시간 {orange}{3}{default}:{orange}{4}{default}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"ko"		"라운드 종료! {blue}생존자{default}가 {orange}상대 팀{default}보다 빠르게 같은 점수를 냈습니다."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"ko"		"라운드 종료! {blue}생존자{default}가 같은 시간 안에 {orange}상대 팀{default}의 점수를 따라잡지 못했습니다."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"ko"		"라운드 종료! {blue}생존자{default}가 더 오래 버텼거나 {red}감염자{default} 팀이 지난 라운드에서 득점하지 못했습니다."
+	}
+}

@@ -29,7 +29,7 @@ public Plugin myinfo =
 	name = "[L4D2] Scavenge Gascan Self Burn",
 	author = "ratchetx, blueblur",
 	description = "Burn unreachable gascans with custom settings in scavenge mode.",
-	version	= "3.0.2",
+	version	= "3.0.5",
 	url	= "https://github.com/blueblur0730/modified-plugins"
 };
 

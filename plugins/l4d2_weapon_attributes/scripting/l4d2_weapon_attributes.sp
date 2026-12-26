@@ -221,12 +221,13 @@ public Plugin myinfo =
 {
     name = "L4D2 Weapon Attributes",
     author = "Jahze, A1m`, Forgetest",
-    version = "3.1.2",
+    version = "3.1.6",
     description = "Allowing tweaking of the attributes of all weapons"
 };
 
 public void OnPluginStart()
 {
+    LoadTranslations("l4d2_weapon_attributes.phrases");
     GameData gd = new GameData(GAMEDATA_FILE);
     if (!gd)
         SetFailState("Missing gamedata \""...GAMEDATA_FILE..."\"");
@@ -446,12 +447,12 @@ Action Cmd_WeaponAttributes(int client, int args)
     if (iCvarValue == eDisableCommand || 
         (iCvarValue == eShowToOnlyAdmin && client != 0 && GetUserAdmin(client) == INVALID_ADMIN_ID)
     ) {
-        ReplyToCommand(client, "This command is not available to you!");
+        ReplyToCommand(client, "%T", "AttributesUnavailable", client);
         return Plugin_Handled;
     }
     
     if (args > 1) {
-        ReplyToCommand(client, "Syntax: sm_weapon_attributes [weapon].");
+        ReplyToCommand(client, "%T", "AttributesUsage", client);
         return Plugin_Handled;
     }
     
@@ -473,49 +474,49 @@ Action Cmd_WeaponAttributes(int client, int args)
     }
     
     if (IsSupportedMelee(sWeaponName)) {
-        CReplyToCommand(client, "{blue}[{default}Melee stats for {green}%s{blue}]", sWeaponName);
+        CReplyToCommand(client, "%T", "MeleeStats", client, sWeaponName);
     
         for (int iAtrriIndex = 0; iAtrriIndex < GAME_MELEE_MAX_ATTRS; iAtrriIndex++) {
             if (iAtrriIndex < INT_MELEE_MAX_ATTRS) {
                 int iValue = GetMeleeAttributeInt(sWeaponName, iAtrriIndex);
-                CReplyToCommand(client, "- {lightgreen}%s{default}: {olive}%d", sMeleeAttrNames[iAtrriIndex], iValue);
+                CReplyToCommand(client, "- {lightgreen}%T{default}: {olive}%d", sMeleeAttrNames[iAtrriIndex], client, iValue);
             } else if (iAtrriIndex < INT_MELEE_MAX_ATTRS + BOOL_MELEE_MAX_ATTRS) {
                 bool bValue = GetMeleeAttributeBool(sWeaponName, iAtrriIndex);
-                CReplyToCommand(client, "- {lightgreen}%s{default}: {olive}%s", sMeleeAttrNames[iAtrriIndex], bValue ? "true" : "false");
+                CReplyToCommand(client, "- {lightgreen}%T{default}: {olive}%T", sMeleeAttrNames[iAtrriIndex], client, bValue ? "AttrTrue" : "AttrFalse", client);
             } else {
                 float fValue = GetMeleeAttributeFloat(sWeaponName, iAtrriIndex);
-                CReplyToCommand(client, "- {lightgreen}%s{default}: {olive}%.2f", sMeleeAttrNames[iAtrriIndex], fValue);
+                CReplyToCommand(client, "- {lightgreen}%T{default}: {olive}%.2f", sMeleeAttrNames[iAtrriIndex], client, fValue);
             }
         }
         
         float fBuff = 0.0;
         if (hTankDamageAttri.GetValue(sWeaponName, fBuff)) {
-            CReplyToCommand(client, "- {lightgreen}%s{default}: {olive}%.2f", sMeleeAttrNames[GAME_MELEE_MAX_ATTRS], fBuff);
+            CReplyToCommand(client, "- {lightgreen}%T{default}: {olive}%.2f", sMeleeAttrNames[GAME_MELEE_MAX_ATTRS], client, fBuff);
         }
     } else if (L4D2_IsValidWeapon(sWeaponName)) {
-        CReplyToCommand(client, "{blue}[{default}Weapon stats for {green}%s{blue}]", sWeaponName);
+        CReplyToCommand(client, "%T", "WeaponStats", client, sWeaponName);
     
         for (int iAtrriIndex = 0; iAtrriIndex < GAME_WEAPON_MAX_ATTRS; iAtrriIndex++) {
             if (iAtrriIndex < INT_WEAPON_MAX_ATTRS) {
                 int iValue = GetWeaponAttributeInt(sWeaponName, iAtrriIndex);
-                CReplyToCommand(client, "- {lightgreen}%s{default}: {olive}%d", sWeaponAttrNames[iAtrriIndex], iValue);
+                CReplyToCommand(client, "- {lightgreen}%T{default}: {olive}%d", sWeaponAttrNames[iAtrriIndex], client, iValue);
             } else {
                 float fValue = GetWeaponAttributeFloat(sWeaponName, iAtrriIndex);
-                CReplyToCommand(client, "- {lightgreen}%s{default}: {olive}%.2f", sWeaponAttrNames[iAtrriIndex], fValue);
+                CReplyToCommand(client, "- {lightgreen}%T{default}: {olive}%.2f", sWeaponAttrNames[iAtrriIndex], client, fValue);
             }
         }
         
         float fBuff = 0.0;
         if (hTankDamageAttri.GetValue(sWeaponName, fBuff)) {
-            CReplyToCommand(client, "- {lightgreen}%s{default}: {olive}%.2f", sWeaponAttrNames[GAME_WEAPON_MAX_ATTRS], fBuff);
+            CReplyToCommand(client, "- {lightgreen}%T{default}: {olive}%.2f", sWeaponAttrNames[GAME_WEAPON_MAX_ATTRS], client, fBuff);
         }
         
         fBuff = 0.0;
         if (hReloadDurationAttri.GetValue(sWeaponName, fBuff)) {
-            CReplyToCommand(client, "- {lightgreen}%s{default}: {olive}%.2f", sWeaponAttrNames[GAME_WEAPON_MAX_ATTRS+1], fBuff);
+            CReplyToCommand(client, "- {lightgreen}%T{default}: {olive}%.2f", sWeaponAttrNames[GAME_WEAPON_MAX_ATTRS+1], client, fBuff);
         }
     } else {
-        ReplyToCommand(client, "Bad weapon name: %s.", sWeaponName);
+        ReplyToCommand(client, "%T", "UnknownWeapon", client, sWeaponName);
         return Plugin_Handled;
     }
 

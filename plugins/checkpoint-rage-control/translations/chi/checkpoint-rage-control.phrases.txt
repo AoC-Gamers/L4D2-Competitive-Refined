@@ -6,10 +6,10 @@
 	}
 	"LoseFrustration"
 	{
-		"chi"	"{red}Tank{default} 当生还者都在 {olive}安全室{default}时 {green}依旧会逐渐失去{default} 控制权 ."
+		"chi"	"即使生还者都在{olive}安全室{default}，{red}Tank{default} 的控制条也{green}会继续下降{default}。"
 	}
 	"KeepFrustration"
 	{
-		"chi"	"{red}Tank{default} 当生还者都在 {olive}安全室{default}时 {green}不会失去{default} 控制权."
+		"chi"	"生还者都在{olive}安全室{default}时，{red}Tank{default} 的控制条{green}不会下降{default}。"
 	}
 }

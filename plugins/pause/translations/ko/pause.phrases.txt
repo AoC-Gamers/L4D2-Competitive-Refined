@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"ko"		"{olive}%N{default} 님이 로딩을 마쳤습니다"
+	}
+
+	"PauseCommand"
+	{
+		"ko"		"{olive}%N{default} 님이 {blue}일시 정지{default}했습니다."
+	}
+
+	"PauseAction"
+	{
+		"ko"		"{red}일시 정지"
+	}
+
+	"PauseDelay"
+	{
+		"ko"		"{olive}%d{default}초 후 {blue}일시 정지{default}"
+	}
+
+	"ServerPaused"
+	{
+		"ko"		"{default}서버가 경기를 {green}일시 정지{default}했습니다."
+	}
+
+	"ForcePause"
+	{
+		"ko"		"{blue}관리자{default} {olive}%N{default} 님이 경기를 {green}강제로 일시 정지{default}했습니다."
+	}
+
+	"UnpauseSurvivors"
+	{
+		"ko"		"{olive}%N{default} 님%s이 {blue}%s{default} 팀의 준비를 완료했습니다."
+	}
+
+	"UnpauseInfected"
+	{
+		"ko"		"{olive}%N{default} 님%s이 {red}%s{default} 팀의 준비를 완료했습니다."
+	}
+
+	"UnpauseInitiator"
+	{
+		"ko"		"{green}일시 정지를 요청한{default} {olive}%N{default} 님이 재개 준비를 마쳤습니다."
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"ko"		"{olive}양 팀{default} 준비 완료. {blue}관리자{default}의 {green}확인{default}을 기다리세요."
+	}
+
+	"UnreadySurvivors"
+	{
+		"ko"		"{olive}%N{default} 님%s이 {blue}%s{default} 팀의 준비를 취소했습니다."
+	}
+
+	"UnreadyInfected"
+	{
+		"ko"		"{olive}%N{default} 님%s이 {red}%s{default} 팀의 준비를 취소했습니다."
+	}
+
+	"UnreadyInitiator"
+	{
+		"ko"		"{green}일시 정지를 요청한{default} {olive}%N{default} 님이 재개 준비를 취소했습니다."
+	}
+
+	"AsInitiator"
+	{
+		"ko"		" {default}({green}일시 정지 요청자{default})"
+	}
+
+	"ServerResume"
+	{
+		"ko"		"{default}서버에서 경기 {green}재개{default}를 확정했습니다."
+	}
+
+	"ForceUnpause"
+	{
+		"ko"		"{olive}%N{default} 님이 경기 {green}재개{default}를 확정했습니다."
+	}
+
+	"PauseLimit"
+	{
+		"ko"		"일시 정지 횟수를 모두 사용했습니다."
+	}
+
+	"PauseDeferred"
+	{
+		"ko"		"{red}팀원을 일으키는 중이라 일시 정지가 미뤄졌습니다!"
+	}
+
+	"PausePreventSpawn"
+	{
+		"ko"		"{default}일시 정지 중에는 {red}스폰{default}할 수 없습니다."
+	}
+
+	"PanelShow"
+	{
+		"ko"		"일시 정지 패널을 {blue}켰습니다{default}."
+	}
+
+	"PanelHide"
+	{
+		"ko"		"일시 정지 패널을 {red}껐습니다{default}."
+	}
+
+	"PanelSlots"
+	{
+		"ko"		"▸ 서버: %s\n▸ 슬롯: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"ko"		"▸ %Y/%m/%d - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"ko"		"▸ 준비 상태"
+	}
+
+	"RequireAdmin"
+	{
+		"ko"		"->0. 관리자만 재개 가능"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"ko"		"->1. 생존자: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"ko"		"->1. 생존자: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"ko"		"->2. 감염자: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"ko"		"->2. 감염자: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"ko"		"->0. 요청자: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"ko"		"->0. 요청자: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"ko"		"▸ 서버 일시 정지"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"ko"		"▸ 강제 정지 -> %s (관리자)"
+	}
+
+	"InitiatorPause"
+	{
+		"ko"		"▸ 요청자 -> %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"ko"		"▸ 경과: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"ko"		"{olive}!unready{default} 입력 시 재개 취소"
+	}
+
+	"GameisLive"
+	{
+		"ko"		"경기 재개!"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"ko"		"{olive}%d{default}초 후 {blue}경기 재개{default}…"
+	}
+
+	"CountdownCancelled"
+	{
+		"ko"		"{olive}%N{default} 님이 카운트다운을 취소했습니다!"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"ko"		"관전자는 투표를 시작할 수 없습니다."
+	}
+
+	"CallvoteNoExploit"
+	{
+		"ko"		"팀 변경 후 몇 초 동안 투표할 수 없습니다."
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"ko"		"관리자는 추방할 수 없습니다."
+	}
+
+	"PanelPlayers"
+	{
+		"ko"		"▸ 서버: %s\n▸ 인원: %d"
+	}
+
+	"PanelConfig"
+	{
+		"ko"		"▸ 설정: %s"
+	}
+
+	"PanelResuming"
+	{
+		"ko"		"▸ %d초 후 재개"
+	}
+
+	"SideSurvivors"
+	{
+		"ko"		"생존자"
+	}
+
+	"SideInfected"
+	{
+		"ko"		"감염자"
+	}
+
+	"SideSpectator"
+	{
+		"ko"		"관전자"
+	}
+
+	"SideUnassigned"
+	{
+		"ko"		"미배정"
+	}
+}

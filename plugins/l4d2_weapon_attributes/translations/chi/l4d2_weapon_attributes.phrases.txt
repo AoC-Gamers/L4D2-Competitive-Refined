@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"chi"		"你无权使用此命令！"
+	}
+
+	"AttributesUsage"
+	{
+		"chi"		"用法: sm_weapon_attributes [武器]"
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{blue}[{default}近战属性：{green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{blue}[{default}武器属性：{green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"chi"		"武器名称无效：{1}。"
+	}
+
+	"Damage"
+	{
+		"chi"		"伤害"
+	}
+
+	"Bullets"
+	{
+		"chi"		"每发弹丸数"
+	}
+
+	"Clip Size"
+	{
+		"chi"		"弹匣容量"
+	}
+
+	"Default Clip"
+	{
+		"chi"		"默认装弹量"
+	}
+
+	"Bucket"
+	{
+		"chi"		"武器栏位"
+	}
+
+	"Tier"
+	{
+		"chi"		"武器等级"
+	}
+
+	"Max player speed"
+	{
+		"chi"		"玩家最大速度"
+	}
+
+	"Spread per shot"
+	{
+		"chi"		"每发扩散"
+	}
+
+	"Max spread"
+	{
+		"chi"		"最大扩散"
+	}
+
+	"Spread decay"
+	{
+		"chi"		"扩散衰减"
+	}
+
+	"Min ducking spread"
+	{
+		"chi"		"蹲姿最小扩散"
+	}
+
+	"Min standing spread"
+	{
+		"chi"		"站姿最小扩散"
+	}
+
+	"Min in air spread"
+	{
+		"chi"		"空中最小扩散"
+	}
+
+	"Max movement spread"
+	{
+		"chi"		"移动最大扩散"
+	}
+
+	"Penetration num layers"
+	{
+		"chi"		"穿透层数"
+	}
+
+	"Penetration power"
+	{
+		"chi"		"穿透力"
+	}
+
+	"Penetration max dist"
+	{
+		"chi"		"最大穿透距离"
+	}
+
+	"Char penetration max dist"
+	{
+		"chi"		"角色最大穿透距离"
+	}
+
+	"Range"
+	{
+		"chi"		"射程"
+	}
+
+	"Range modifier"
+	{
+		"chi"		"射程修正系数"
+	}
+
+	"Cycle time"
+	{
+		"chi"		"射击间隔"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"chi"		"弹丸垂直散布"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"chi"		"弹丸水平散布"
+	}
+
+	"Vertical punch"
+	{
+		"chi"		"垂直后坐力"
+	}
+
+	"Horizontal punch"
+	{
+		"chi"		"水平后坐力"
+	}
+
+	"Gain range"
+	{
+		"chi"		"增益范围"
+	}
+
+	"Reload duration"
+	{
+		"chi"		"换弹时间"
+	}
+
+	"Tank damage multiplier"
+	{
+		"chi"		"对 Tank 伤害倍率"
+	}
+
+	"Reload duration multiplier"
+	{
+		"chi"		"换弹时间倍率"
+	}
+
+	"Damage flags"
+	{
+		"chi"		"伤害标志"
+	}
+
+	"Rumble effect"
+	{
+		"chi"		"震动效果"
+	}
+
+	"Decapitates"
+	{
+		"chi"		"可斩首"
+	}
+
+	"Refire delay"
+	{
+		"chi"		"攻击间隔"
+	}
+
+	"Weapon idle time"
+	{
+		"chi"		"武器闲置时间"
+	}
+
+	"AttrTrue"
+	{
+		"chi"		"是"
+	}
+
+	"AttrFalse"
+	{
+		"chi"		"否"
+	}
+}

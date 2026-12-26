@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"en"		"Scores can only be changed during readyup before the round starts."
+	}
+
+	"SetScoresUsage"
+	{
+		"en"		"Usage: sm_setscores <survivor score> <infected score>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"en"		"Score voting isn't allowed for spectators."
+	}
+
+	"TooFewPlayers"
+	{
+		"en"		"Score vote cannot be started. Not enough players."
+	}
+
+	"VoteUnavailable"
+	{
+		"en"		"Score vote cannot be started now."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"en"		"{default}Scores set to {olive}{1} {default} ({green}Sur{default}) - {olive}{2} {default} ({green}Inf{default}) by {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"en"		"{default}Scores set to {olive}{1} {default} ({green}Sur{default}) - {olive}{2} {default} ({green}Inf{default}) by vote."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"en"		"Change scores to {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"en"		"Changing scores..."
+	}
+}

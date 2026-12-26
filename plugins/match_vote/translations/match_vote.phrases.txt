@@ -88,14 +88,14 @@
     {
        "en"    "This plugin allows users\n{blue}to create a vote{default} to start the {green}1v1{default} mode."
     }
-	"PanelBack"
-	{
-		"es"	"Volver"
-	}
-	"PanelClose"
-	{
-		"es"	"Salir"
-	}
+    "PanelBack"
+    {
+        "en"    "Back"
+    }
+    "PanelClose"
+    {
+        "en"    "Exit"
+    }
     "VIPNotAvailable"
     {
         "en"    "VIP mode is {red}not available{default}."

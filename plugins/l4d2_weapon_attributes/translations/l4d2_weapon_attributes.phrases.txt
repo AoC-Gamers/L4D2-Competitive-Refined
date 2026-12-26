@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"en"		"This command is not available to you!"
+	}
+
+	"AttributesUsage"
+	{
+		"en"		"Syntax: sm_weapon_attributes [weapon]."
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"en"		"{blue}[{default}Melee stats for {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"en"		"{blue}[{default}Weapon stats for {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"en"		"Bad weapon name: {1}."
+	}
+
+	"Damage"
+	{
+		"en"		"Damage"
+	}
+
+	"Bullets"
+	{
+		"en"		"Bullets"
+	}
+
+	"Clip Size"
+	{
+		"en"		"Clip Size"
+	}
+
+	"Default Clip"
+	{
+		"en"		"Default Clip"
+	}
+
+	"Bucket"
+	{
+		"en"		"Bucket"
+	}
+
+	"Tier"
+	{
+		"en"		"Tier"
+	}
+
+	"Max player speed"
+	{
+		"en"		"Max player speed"
+	}
+
+	"Spread per shot"
+	{
+		"en"		"Spread per shot"
+	}
+
+	"Max spread"
+	{
+		"en"		"Max spread"
+	}
+
+	"Spread decay"
+	{
+		"en"		"Spread decay"
+	}
+
+	"Min ducking spread"
+	{
+		"en"		"Min ducking spread"
+	}
+
+	"Min standing spread"
+	{
+		"en"		"Min standing spread"
+	}
+
+	"Min in air spread"
+	{
+		"en"		"Min in air spread"
+	}
+
+	"Max movement spread"
+	{
+		"en"		"Max movement spread"
+	}
+
+	"Penetration num layers"
+	{
+		"en"		"Penetration num layers"
+	}
+
+	"Penetration power"
+	{
+		"en"		"Penetration power"
+	}
+
+	"Penetration max dist"
+	{
+		"en"		"Penetration max dist"
+	}
+
+	"Char penetration max dist"
+	{
+		"en"		"Char penetration max dist"
+	}
+
+	"Range"
+	{
+		"en"		"Range"
+	}
+
+	"Range modifier"
+	{
+		"en"		"Range modifier"
+	}
+
+	"Cycle time"
+	{
+		"en"		"Cycle time"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"en"		"Pellet scatter pitch"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"en"		"Pellet scatter yaw"
+	}
+
+	"Vertical punch"
+	{
+		"en"		"Vertical punch"
+	}
+
+	"Horizontal punch"
+	{
+		"en"		"Horizontal punch"
+	}
+
+	"Gain range"
+	{
+		"en"		"Gain range"
+	}
+
+	"Reload duration"
+	{
+		"en"		"Reload duration"
+	}
+
+	"Tank damage multiplier"
+	{
+		"en"		"Tank damage multiplier"
+	}
+
+	"Reload duration multiplier"
+	{
+		"en"		"Reload duration multiplier"
+	}
+
+	"Damage flags"
+	{
+		"en"		"Damage flags"
+	}
+
+	"Rumble effect"
+	{
+		"en"		"Rumble effect"
+	}
+
+	"Decapitates"
+	{
+		"en"		"Decapitates"
+	}
+
+	"Refire delay"
+	{
+		"en"		"Refire delay"
+	}
+
+	"Weapon idle time"
+	{
+		"en"		"Weapon idle time"
+	}
+
+	"AttrTrue"
+	{
+		"en"		"true"
+	}
+
+	"AttrFalse"
+	{
+		"en"		"false"
+	}
+}

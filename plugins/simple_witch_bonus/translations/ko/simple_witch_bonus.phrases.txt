@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"WitchBonus"
+	{
+		"#format"	"{1:d}"
+		"ko"		"{default}Witch 처치 보상 {olive}{1}{default}점!"
+	}
+}

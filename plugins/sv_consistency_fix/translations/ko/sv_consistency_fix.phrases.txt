@@ -1,0 +1,39 @@
+"Phrases"
+{
+	"WelcomeServer"
+	{
+		"#format"	"{1:s}"
+		"ko"		"/| --> {1}에 오신 것을 환영합니다 <--"
+	}
+
+	"SoundsChecked"
+	{
+		"ko"		"| 사운드 파일 검사가 끝났습니다."
+	}
+
+	"FairPlay"
+	{
+		"ko"		"| 핵 없이 정정당당하게 플레이하세요."
+	}
+
+	"EnjoyStay"
+	{
+		"ko"		"| 즐기든 말든 마음대로 하세요."
+	}
+
+	"CheckEveryone"
+	{
+		"ko"		"모든 플레이어의 파일 일관성 검사를 시작했습니다!"
+	}
+
+	"CheckPlayer"
+	{
+		"#format"	"{1:N},{2:d}"
+		"ko"		"{1}({2}) 님의 파일 일관성 검사 시작"
+	}
+
+	"SoundMServer"
+	{
+		"ko"		"SoundM 보호 서버"
+	}
+}

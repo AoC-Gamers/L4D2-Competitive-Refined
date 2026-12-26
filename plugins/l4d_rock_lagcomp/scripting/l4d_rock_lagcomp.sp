@@ -141,12 +141,13 @@ public Plugin myinfo =
     name = "L4D(2) Tank Rock Lag Compensation",
     author = "Luckylockm,harry,Silvers",
     description = "Provides lag compensation for tank rock entities",
-    version = "1.13",
+    version = "1.13.1",
     url = "https://github.com/LuckyServ/"
 };
 
 public void OnPluginStart()
 {
+	LoadTranslations("l4d_rock_lagcomp.phrases");
     cvarRockPrint = CreateConVar("sm_rock_print", "0", "Toggle printing of rock damage and range values", FCVAR_NONE, true, 0.0, true, 1.0);
     cvarRockHitbox = CreateConVar("sm_rock_hitbox", "1", "Toggle for rock custom hitbox", FCVAR_NONE, true, 0.0, true, 1.0);
     cvarRockTankLagComp = CreateConVar("sm_rock_lagcomp", "1", "Toggle for lag compensation", FCVAR_NONE, true, 0.0, true, 1.0);
@@ -414,7 +415,7 @@ void ApplyDamageOnRock(rockIndex, float eyePos[3], float c[3], Event event, rock
 	new Float:range = GetVectorDistance(eyePos, c);
 	
 	if (ROCK_PRINT) {
-		PrintToChatAll("Weapon: %s | Range: %.2f", weaponName, range);
+		PrintToChatAll("%t", "RockRange", weaponName, range);
 	}
 	
 	if ((!ROCK_HITBOX_ENABLED) || range > RANGE_MAX_ALL || (range < RANGE_MIN_ALL && !IsMelee(weaponName))) {
@@ -473,7 +474,7 @@ void ApplyBulletToRock(rockIndex, rockEntity, float damage, float range)
 	}
 	
 	if (ROCK_PRINT) {
-		PrintToChatAll("Rock health: %d\%", RoundFloat(ROCK_HEALTH - rockDamage));
+		PrintToChatAll("%t", "RockHealth", RoundFloat(ROCK_HEALTH - rockDamage));
 	}
 }
 

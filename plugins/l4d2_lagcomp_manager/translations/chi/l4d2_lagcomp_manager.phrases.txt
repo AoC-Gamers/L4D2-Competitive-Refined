@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"LagCompPrinted"
+	{
+		"#format"	"{1:s}"
+		"chi"		"[{1}] 请在服务器控制台查看延迟补偿数组。"
+	}
+}

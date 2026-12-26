@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1}{default}因使用材质作弊被踢出！"
+	}
+
+	"MathackKick"
+	{
+		"chi"		"你因作弊被踢出。作弊者无处藏身。"
+	}
+
+	"TextureMissing"
+	{
+		"chi"		"你的客户端缺少 mat_texture_list 变量。"
+	}
+
+	"TextureInvalid"
+	{
+		"chi"		"你的客户端没有返回有效的 mat_texture_list 值。"
+	}
+
+	"TextureProtected"
+	{
+		"chi"		"你的客户端禁止查询 mat_texture_list。"
+	}
+}

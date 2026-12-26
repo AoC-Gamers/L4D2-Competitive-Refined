@@ -3,7 +3,7 @@
 
 #define DEBUG_ALL				   0
 
-#define PLUGIN_VERSION			   "3.1.3"
+#define PLUGIN_VERSION			   "3.1.8"
 
 // Using these macros, you can disable unnecessary modules,
 // and they will not be included in the plugin at compile time,
@@ -124,6 +124,7 @@ public void OnLibraryRemoved(const char[] name)
 
 public void OnPluginStart()
 {
+	LoadTranslations("confoglcompmod.phrases");
 	g_bMapProvider = LibraryExists(L4D2LIB_LIBRARY);
 	// Plugin functions
 	Fns_OnModuleStart();		// functions

@@ -17,6 +17,7 @@
 #pragma newdecls required
 
 #include <sourcemod>
+#include <colors>
 #include <left4dhooks>
 #include <builtinvotes>
 
@@ -26,7 +27,7 @@
 
 #define L4D_TEAM_SPECTATE 1
 
-#define PLUGIN_VERSION "1.5.3"
+#define PLUGIN_VERSION "1.5.7"
 
 public Plugin myinfo =
 {
@@ -55,6 +56,7 @@ bool
 //Beginning of our plugin, verifies the game is l4d2 and sets up our convars/command
 public void OnPluginStart()
 {
+	LoadTranslations("l4d2_setscores.phrases");
 	CheckGame();
 
 	minimumPlayersForVote = CreateConVar("setscore_player_limit", "2", "Minimum # of players in game to start the vote");
@@ -76,12 +78,12 @@ Action Command_SetScores(int client, int args)
 {
 	//Only allow during the first ready up of the round
 	if (!inFirstReadyUpOfRound) {
-		ReplyToCommand(client, "Scores can only be changed during readyup before the round starts.");
+		ReplyToCommand(client, "%T", "ReadyOnly", client);
 		return Plugin_Handled;
 	}
 	
 	if (args < 2) {
-		ReplyToCommand(client, "Usage: sm_setscores <survivor score> <infected score>");
+		ReplyToCommand(client, "%T", "SetScoresUsage", client);
 		return Plugin_Handled;
 	}
 	
@@ -120,7 +122,7 @@ void StartScoreVote(const int survScore, const int infectScore, const int initia
 {
 	//Disallow spectator voting
 	if (!IsAdmin && GetClientTeam(initiator) == L4D_TEAM_SPECTATE) {
-		PrintToChat(initiator, "Score voting isn't allowed for spectators.");
+		PrintToChat(initiator, "%t", "SpectatorsDenied");
 		return;
 	}
 
@@ -137,7 +139,7 @@ void StartScoreVote(const int survScore, const int infectScore, const int initia
 
 		//If there aren't enough players for the vote indicate so to the user
 		if (iNumPlayers < minimumPlayersForVote.IntValue) {
-			PrintToChat(initiator, "Score vote cannot be started. Not enough players.");
+			PrintToChat(initiator, "%t", "TooFewPlayers");
 			return;
 		}
 		
@@ -150,7 +152,7 @@ void StartScoreVote(const int survScore, const int infectScore, const int initia
 		
 		//Set the text for the vote, initiating client and handler
 		char sBuffer[64];
-		FormatEx(sBuffer, sizeof(sBuffer), "Change scores to %d - %d?", survivorScore, infectedScore);
+		FormatEx(sBuffer, sizeof(sBuffer), "%T", "ScoreQuestion", LANG_SERVER, survivorScore, infectedScore);
 		SetBuiltinVoteArgument(voteHandler, sBuffer);
 		SetBuiltinVoteInitiator(voteHandler, initiator);
 		SetBuiltinVoteResultCallback(voteHandler, ScoreVoteResultHandler);
@@ -161,7 +163,7 @@ void StartScoreVote(const int survScore, const int infectScore, const int initia
 		return;
 	}
 
-	PrintToChat(initiator, "Score vote cannot be started now.");
+	PrintToChat(initiator, "%t", "VoteUnavailable");
 }
 
 //Actually sets the scores of the teams and print the results to all chat
@@ -182,9 +184,9 @@ void SetScores(const int survScore, const int infectScore, const int iAdminIndex
 	if (iAdminIndex != -1) { //This works well for an index '0' as well, if the initiator is CONSOLE
 		char client_name[32];
 		GetClientName(iAdminIndex, client_name, sizeof(client_name));
-		PrintToChatAll("\x01Scores set to \x05%d \x01 (\x04Sur\x01) - \x05%d \x01 (\x04Inf\x01) by \x03%s\x01.", survScore, infectScore, client_name);
+		CPrintToChatAll("%t", "ScoresByAdmin", survScore, infectScore, client_name);
 	} else {
-		PrintToChatAll("\x01Scores set to \x05%d \x01 (\x04Sur\x01) - \x05%d \x01 (\x04Inf\x01) by vote.", survScore, infectScore);
+		CPrintToChatAll("%t", "ScoresByVote", survScore, infectScore);
 	}
 }
 
@@ -207,7 +209,9 @@ void ScoreVoteResultHandler(Handle vote, int num_votes, int num_clients, const i
 	for (int i = 0; i < num_items; i++) {
 		if (item_info[i][BUILTINVOTEINFO_ITEM_INDEX] == BUILTINVOTES_VOTE_YES) {
 			if (item_info[i][BUILTINVOTEINFO_ITEM_VOTES] > (num_clients / 2)) {
-				DisplayBuiltinVotePass(vote, "Changing scores...");
+				char message[96];
+				FormatEx(message, sizeof(message), "%T", "ScorePass", LANG_SERVER);
+				DisplayBuiltinVotePass(vote, message);
 				SetScores(survivorScore, infectedScore, -1);
 				return;
 			}

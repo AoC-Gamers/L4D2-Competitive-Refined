@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"UncommonBlocked"
+	{
+		"#format"	"{1:s},{2:d}"
+		"en"		"Uncommon class '{1}' blocked. Uncommon infected Flag: {2}."
+	}
+
+	"UncommonUnblocked"
+	{
+		"#format"	"{1:s},{2:d}"
+		"en"		"Uncommon class '{1}' unblocked. Uncommon infected Flag: {2}."
+	}
+}

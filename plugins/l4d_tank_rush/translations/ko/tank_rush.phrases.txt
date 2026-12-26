@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"ko"		"{red}Tank{default} 출현! 거리 점수 집계가 {olive}멈춥니다{default}."
+	}
+
+	"unfreeze"
+	{
+		"ko"		"{red}Tank{default} 사망! 거리 점수 집계를 {olive}재개합니다{default}."
+	}
+
+	"saferoom"
+	{
+		"ko"		"{red}생존자{default}가 안전실에 도착했습니다! 거리 점수 집계를 {olive}재개합니다{default}."
+	}
+}

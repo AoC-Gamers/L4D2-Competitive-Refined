@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"BhopAll"
+	{
+		"chi"		"所有人均可连跳！"
+	}
+
+	"SurvivorsAllowed"
+	{
+		"chi"		"生还者可连跳！"
+	}
+
+	"SurvivorsBlocked"
+	{
+		"chi"		"生还者禁止连跳！"
+	}
+
+	"InfectedAllowed"
+	{
+		"#format"	"{1:s}"
+		"chi"		"[感染者] {1}可连跳！"
+	}
+
+	"InfectedBlocked"
+	{
+		"#format"	"{1:s}"
+		"chi"		"[感染者] {1}禁止连跳！"
+	}
+}

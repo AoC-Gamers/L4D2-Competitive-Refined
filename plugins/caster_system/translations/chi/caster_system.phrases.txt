@@ -5,49 +5,307 @@
 	"KickSpecsAdmin"
 	{
 		"#format"	"{1:N}"
-		"chi"		"[{green}!{default}] {blue}管理员 {default}({olive}{1}{default}) {default}踢出了{blue}所有旁观者"
+		"chi"		"[{green}!{default}] {blue}管理员{default} {olive}{1}{default} 踢出了{blue}旁观者{default}。"
 	}
 
 	"KickSpecsVoteSpec"
 	{
-		"chi"		"[{olive}Cast{default}] {blue}旁观 {default}不可以投票 {green}踢出旁观{default}"
+		"chi"		"[{olive}Cast{default}] {blue}旁观者{default}不能发起{green}踢出旁观者{default}的投票。"
 	}
 
 	"VoteInProgress"
 	{
-		"chi"		"[{olive}Cast{default}] 现在有{olive}投票{green}正在进行{default}"
+		"chi"		"[{olive}Cast{default}] 已有{olive}投票{default}正在{green}进行中{default}。"
 	}
 
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"chi"		"[{olive}Cast{default}] 请等待 {blue}{1}秒 {default}以发起下一轮投票"
+		"chi"		"[{olive}Cast{default}] 请再等 {blue}{1} 秒{default}才能发起投票。"
 	}
 
 	"ForbidAddons"
 	{
-		"chi"		"{blue}[{default}!{blue}] {default}管理员{green}禁止了{default}解说使用 MOD"
+		"chi"		"{blue}[{default}!{blue}] {default}解说员现已{green}禁止{default}使用 MOD。"
 	}
 
 	"AllowAddons"
 	{
-		"chi"		"{blue}[{default}!{blue}] {default}管理员{green}开启了{default}解说使用 MOD"
+		"chi"		"{blue}[{default}!{blue}] {default}解说员现在{green}可以{default}使用 MOD 了。"
 	}
 
 // The following are not allowed to use any color tag
 
 	"KickSpecsVoteTitle"
 	{
-		"chi"		"踢出所有非管理员和解说的旁观？"
+		"chi"		"踢出所有旁观者（管理员和解说员除外）？"
 	}
 
 	"KickSpecsVoteSuccess"
 	{
-		"chi"		"撒尤娜拉"
+		"chi"		"旁观的各位，再见啦！"
 	}
 
 	"KickSpecsReason"
 	{
-		"chi"		"本比赛不允许旁观"
+		"chi"		"本场比赛禁止旁观。"
+	}
+
+	"Prefix"
+	{
+		"chi"		"{blue}[{default}Caster{blue}]{default}"
+	}
+
+	"Use"
+	{
+		"chi"		"用法"
+	}
+
+	"Reconnect"
+	{
+		"chi"		"你将在3秒后重新连接服务器。"
+	}
+
+	"CasterReconnect"
+	{
+		"chi"		"请重新连接，让解说员的 MOD 设置生效。"
+	}
+
+	"CasterPlay"
+	{
+		"chi"		"参赛前请先注销解说员身份。"
+	}
+
+	"UseNoCast"
+	{
+		"chi"		"使用 {green}!uncast{default} 注销解说员身份。"
+	}
+
+	"AuthIdError"
+	{
+		"#format"	"{1:s}"
+		"chi"		"无法获取有效的 Steam AccountID（{1}）。请等待玩家连接完成。"
+	}
+
+	"CasterFound"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{1}已注册为解说员。"
+	}
+
+	"CasterReg"
+	{
+		"#format"	"{1:s}"
+		"chi"		"已将{1}注册为解说员。"
+	}
+
+	"CasterRegFrom"
+	{
+		"#format"	"{1:N}"
+		"chi"		"管理员{1}已将你注册为解说员。"
+	}
+
+	"CasterRegError"
+	{
+		"#format"	"{1:d}"
+		"chi"		"无法将 AccountID {1} 注册为解说员。"
+	}
+
+	"WhitelistFound"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{1}已在解说员白名单中。"
+	}
+
+	"WhitelistReg"
+	{
+		"#format"	"{1:s}"
+		"chi"		"已将{1}加入解说员白名单。"
+	}
+
+	"WhitelistRegFrom"
+	{
+		"#format"	"{1:N}"
+		"chi"		"管理员{1}已将你加入解说员白名单。"
+	}
+
+	"WhitelistRegError"
+	{
+		"#format"	"{1:d}"
+		"chi"		"无法将 AccountID {1} 加入解说员白名单。"
+	}
+
+	"MenuPlayersList"
+	{
+		"chi"		"选择要注册的玩家："
+	}
+
+	"ListPrinted"
+	{
+		"chi"		"列表已输出到你的控制台。"
+	}
+
+	"CasterReset"
+	{
+		"chi"		"已清空当前解说员列表。"
+	}
+
+	"CasterNoFound"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{1}未注册为解说员。"
+	}
+
+	"CasterRemove"
+	{
+		"#format"	"{1:s}"
+		"chi"		"已从解说员列表中移除{1}。"
+	}
+
+	"CasterRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"chi"		"管理员{1}已将你从解说员列表中移除。"
+	}
+
+	"CasterRemoveError"
+	{
+		"#format"	"{1:d}"
+		"chi"		"无法从解说员列表中移除 AccountID {1}。"
+	}
+
+	"WhitelistNoFound"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{1}不在解说员白名单中。"
+	}
+
+	"WhitelistRemove"
+	{
+		"#format"	"{1:s}"
+		"chi"		"已从解说员白名单中移除{1}。"
+	}
+
+	"WhitelistRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"chi"		"管理员{1}已将你从解说员白名单中移除。"
+	}
+
+	"WhitelistRemoveError"
+	{
+		"#format"	"{1:d}"
+		"chi"		"无法从解说员白名单中移除 AccountID {1}。"
+	}
+
+	"MenuCastersList"
+	{
+		"chi"		"选择要移除的解说员："
+	}
+
+	"MenuWhitelistList"
+	{
+		"chi"		"选择要从白名单移除的玩家："
+	}
+
+	"NoTargetsToRemove"
+	{
+		"chi"		"没有可移除的玩家。"
+	}
+
+	"WhitelistReset"
+	{
+		"chi"		"解说员白名单已清空。"
+	}
+
+	"SelfRegNoAdmin"
+	{
+		"chi"		"只有管理员能将其他玩家注册为解说员。"
+	}
+
+	"SelfRegDisabled"
+	{
+		"chi"		"无法自行注册为解说员。"
+	}
+
+	"WhitelistEmpty"
+	{
+		"chi"		"解说员白名单为空，请联系管理员注册。"
+	}
+
+	"SelfRegWhitelistNotFound"
+	{
+		"chi"		"只有白名单内的玩家才能注册为解说员，请联系管理员。"
+	}
+
+	"SelfRegCasterFound"
+	{
+		"chi"		"你已注册过解说员。"
+	}
+
+	"SelfRegSuccess"
+	{
+		"chi"		"你已成功注册为解说员。"
+	}
+
+	"CasterEmpty"
+	{
+		"chi"		"当前没有解说员。"
+	}
+
+	"UnRegCasterNonAdmin"
+	{
+		"chi"		"只有管理员能移除其他解说员。输入 !uncast（不带参数）可自行注销。"
+	}
+
+	"KickSpecsConsole"
+	{
+		"chi"		"服务器已踢出旁观者。"
+	}
+
+	"MenuActive"
+	{
+		"chi"		"当前解说员"
+	}
+
+	"MenuAllowed"
+	{
+		"chi"		"解说员白名单"
+	}
+
+	"MenuRegister"
+	{
+		"chi"		"注册"
+	}
+
+	"MenuAllow"
+	{
+		"chi"		"加入白名单"
+	}
+
+	"MenuList"
+	{
+		"chi"		"查看列表"
+	}
+
+	"MenuRemove"
+	{
+		"chi"		"移除"
+	}
+
+	"MenuClear"
+	{
+		"chi"		"清空列表"
+	}
+
+	"CasterTarget"
+	{
+		"chi"		"<#userid|昵称|SteamID>"
+	}
+
+	"ListCount"
+	{
+		"#format"	"{1:d}"
+		"chi"		"共 {1} 人"
 	}
 }

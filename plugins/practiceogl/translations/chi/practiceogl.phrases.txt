@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"chi"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"chi"		"用法"
+	}
+
+	"ShowItems"
+	{
+		"chi"		"请在控制台查看物品列表"
+	}
+
+	"ItemsInfo"
+	{
+		"chi"		"可用物品如下：\n可省略前缀 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"chi"		"请在控制台查看感染者列表"
+	}
+
+	"InfectedInfo"
+	{
+		"chi"		"可用感染者如下："
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"chi"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"chi"		"你必须在游戏中。"
+	}
+
+	"ClientNotInTeam"
+	{
+		"chi"		"你必须是生还者。"
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"chi"		"你获得了{olive}{1}{default}。"
+	}
+
+	"TargetConsole"
+	{
+		"chi"		"不能将控制台作为目标。"
+	}
+
+	"ConsoleNotInGame"
+	{
+		"chi"		"目标玩家必须在游戏中。"
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"chi"		"目标玩家必须是生还者。"
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"chi"		"控制台向你发放了{olive}{1}{default}。"
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"chi"		"你必须是生还者。"
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"chi"		"你生成了 {olive}{1}{default}。"
+	}
+
+	"GiveItem"
+	{
+		"chi"		"<物品>"
+	}
+
+	"SpawnClass"
+	{
+		"chi"		"<特感>"
+	}
+}

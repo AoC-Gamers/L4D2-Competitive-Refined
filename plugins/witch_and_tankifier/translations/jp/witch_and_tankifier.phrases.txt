@@ -1,0 +1,34 @@
+"Phrases"
+{
+	"CoopSlot"
+	{
+		"#format"	"{1:d},{2:d}"
+		"jp"		"[Tankifier] 協力モードのTank枠 {1}、しきい値 {2}"
+	}
+
+	"NoCoopDecision"
+	{
+		"jp"		"[Tankifier] 協力モードで判定待ちのTankはいません。"
+	}
+
+	"ProfilerUsage"
+	{
+		"jp"		"[SM] 使い方: sm_tank_witch_debug_profiler <回数>"
+	}
+
+	"RulesReloaded"
+	{
+		"jp"		"[Tankifier] 次の進行度調整用にルールを再読み込みしました。"
+	}
+
+	"RulesMissing"
+	{
+		"jp"		"[Tankifier] 対戦用の個別ルールを読み込めませんでした。パスとサーバーログを確認してください。"
+	}
+
+	"CoopRoster"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:d},{9:d}"
+		"jp"		"[Tankifier] 名簿{1}、位置{2}。次は{3}{4}{5}（Tank {6}{7}{8}の後）、しきい値{9}"
+	}
+}

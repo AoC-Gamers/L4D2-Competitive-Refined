@@ -81,7 +81,7 @@ public Plugin myinfo =
 	name		= "Practice Commands",
 	author		= "lechuga",
 	description = "commands for practice support",
-	version		= "2",
+	version		= "2.0.4",
 	url			= "https://github.com/lechuga16/practiceogl_rework"
 }
 
@@ -234,7 +234,7 @@ public Action CMD_Give(int iClient, int iArgs)
 
 	if (StrEqual(sItem, "", false))
 	{
-		CPrintToChat(iClient, "%t %t: sm_give <Item>", "Tag", "Use");
+		CPrintToChat(iClient, "%t %t: sm_give %t", "Tag", "Use", "GiveItem");
 		CPrintToChat(iClient, "%t %t", "Tag", "ShowItems");
 		PrintToConsole(iClient, "%t", "ItemsInfo");
 		for(L4D2WeaponId i = L4D2WeaponId_Pistol; i <= L4D2WeaponId_MAX; i++)
@@ -309,7 +309,7 @@ public Action CMD_ZSpawn(int iClient, int iArgs)
 
 	if (StrEqual(sInfected, "", false))
 	{
-		CPrintToChat(iClient, "%t %t: sm_spawn <Infected>", "Tag", "Use");
+		CPrintToChat(iClient, "%t %t: sm_spawn %t", "Tag", "Use", "SpawnClass");
 		CPrintToChat(iClient, "%t %t", "Tag", "ShowInfected");
 		PrintToConsole(iClient, "%t", "InfectedInfo");
 		for(int i = 0; i < sizeof(L4D2ZombieClassname); i++)

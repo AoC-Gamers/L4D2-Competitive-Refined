@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"LagCompPrinted"
+	{
+		"#format"	"{1:s}"
+		"pt"		"[{1}] Confira a lista de lag compensation no console do servidor."
+	}
+}

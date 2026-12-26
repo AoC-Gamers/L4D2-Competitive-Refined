@@ -2,13 +2,13 @@
 {
     "Unpausing"
     {
-        "es"        "{blue}[{default}AutoPause{blue}] {default}Todos los jugadores han vuelto. {blue}Reanudando la partida{default}."
+        "es"        "{blue}[{default}AutoPause{blue}] {default}Ya volvieron todos. {blue}Reanudando la partida{default}."
     }
 
     "Waiting"
     {
         "#format"   "{1:i},{2:t}"   // 1: remainingCrashers 2: remainingCrashers > 1 ? "players" : "player"
-        "es"        "{blue}[{default}AutoPause{blue}] {default}Esperando a {olive}{1} {default}{2} para reanudar."
+        "es"        "{blue}[{default}AutoPause{blue}] {default}Esperando a {olive}{1} {default}{2} más para reanudar."
     }
 
     "PlayerDisconnected"
@@ -40,11 +40,11 @@
     }
     "PanelWaitingPlayer"
     {
-        "es"	"Reconexión: %s"
+        "es"	"Reconectando: %s"
     }
     "PanelWaitingTeam"
     {
-        "es"	"Esperando equipo: %s"
+        "es"	"Sin equipo: %s"
     }
     "PanelPending"
     {

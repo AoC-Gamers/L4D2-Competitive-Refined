@@ -1,0 +1,107 @@
+"Phrases"
+{
+	"TagTank"
+	{
+		"jp"		"<{olive}Tank{default}>"
+	}
+
+	"TagWitch"
+	{
+		"jp"		"<{olive}Witch{default}>"
+	}
+
+	"TagCurrent"
+	{
+		"jp"		"<{olive}現在地{default}>"
+	}
+
+	"Current"
+	{
+		"jp"		"{green}%d%%{default}"
+	}
+
+	"CurrentUnavailable"
+	{
+		"jp"		"取得不可"
+	}
+
+	"NoWitch"
+	{
+		"jp"		"なし"
+	}
+
+	"TrainTankStatic"
+	{
+		"jp"		"位置固定"
+	}
+
+	"BrideWitchStatic"
+	{
+		"jp"		"位置固定"
+	}
+
+	"WitchValues"
+	{
+		"jp"		"Witch: %s"
+	}
+
+	"TankValues"
+	{
+		"jp"		"Tank: %s"
+	}
+
+	"TankOn"
+	{
+		"jp"		"Tank: %d%%"
+	}
+
+	"WitchOn"
+	{
+		"jp"		"Witch: %d%%"
+	}
+
+	"Disabled"
+	{
+		"jp"		"無効"
+	}
+
+	"StaticSpawn"
+	{
+		"jp"		"固定出現"
+	}
+
+	"None"
+	{
+		"jp"		"なし"
+	}
+
+	"TankDisabled"
+	{
+		"jp"		"Tank: 無効"
+	}
+
+	"TankStatic"
+	{
+		"jp"		"Tank: 固定出現"
+	}
+
+	"TankNone"
+	{
+		"jp"		"Tank: なし"
+	}
+
+	"WitchDisabled"
+	{
+		"jp"		"Witch: 無効"
+	}
+
+	"WitchStatic"
+	{
+		"jp"		"Witch: 固定出現"
+	}
+
+	"WitchNone"
+	{
+		"jp"		"Witch: なし"
+	}
+}

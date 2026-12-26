@@ -6,11 +6,11 @@
 	}
 	"Disabled"
 	{
-		"chi"	"Scavenge模式已禁用"
+		"chi"	"已禁用清道夫模式切换。"
 	}
 	"GameMode"
 	{
-		"chi"	"此命令仅在Scavenge模式下可用"
+		"chi"	"此命令仅限清道夫模式。"
 	}
     "MenuTitle"
     {
@@ -36,7 +36,7 @@
 	}
 	"VoteSpect"
 	{
-		"chi"	"观众不能投票。"
+		"chi"	"旁观者不能参与模式投票。"
 	}
 	"VoteInProgress"
 	{
@@ -52,6 +52,11 @@
 	}
 	"NoAccess"
 	{
-		"chi"	"您没有权限使用此命令"
+		"chi"	"你无权使用此命令。"
 	}
+
+    "VotePassed"
+    {
+        "chi"		"正在切换游戏模式……"
+    }
 }

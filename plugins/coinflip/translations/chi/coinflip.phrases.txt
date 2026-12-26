@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"RollDie"
+	{
+		"#format"	"{1:N},{2:d},{3:d}"
+		"chi"		"{default}[{olive}Coinflip{default}] {lightgreen}{1}{default}掷出了{lightgreen}{2}{default}面骰子！\n结果是{green}{3}{default}！"
+	}
+
+	"FlipDelay"
+	{
+		"#format"	"{1:d}"
+		"chi"		"[Coinflip] 别急，请至少等待{1}秒。"
+	}
+
+	"FlipCoin"
+	{
+		"chi"		"{default}[{olive}Coinflip{default}] {lightgreen}%N{default}抛了枚硬币！\n结果是{green}%t{default}！"
+	}
+
+	"Tails"
+	{
+		"chi"		"反面"
+	}
+
+	"Heads"
+	{
+		"chi"		"正面"
+	}
+}

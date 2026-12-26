@@ -1,0 +1,373 @@
+"Phrases"
+{
+	"on"
+	{
+		"jp"		"{blue}オン{default}"
+	}
+
+	"off"
+	{
+		"jp"		"{red}オフ{default}"
+	}
+
+	"Tag"
+	{
+		"jp"		"[{olive}HUD{default}]"
+	}
+
+	"Notify_SpechudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"jp"		"{1} 観戦HUD: {2}"
+	}
+
+	"Notify_SpechudStateOn"
+	{
+		"jp"		"[{olive}HUD{default}] 観戦HUD: {blue}オン{default}"
+	}
+
+	"Notify_SpechudStateOff"
+	{
+		"jp"		"[{olive}HUD{default}] 観戦HUD: {red}オフ{default}"
+	}
+
+	"Notify_TankhudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"jp"		"{1} Tank HUD: {2}"
+	}
+
+	"Notify_TankhudStateOn"
+	{
+		"jp"		"[{olive}HUD{default}] Tank HUD: {blue}オン{default}"
+	}
+
+	"Notify_TankhudStateOff"
+	{
+		"jp"		"[{olive}HUD{default}] Tank HUD: {red}オフ{default}"
+	}
+
+	"Notify_SpechudUsage"
+	{
+		"jp"		"[{olive}HUD{default}] チャットで {green}!spechud{default} と入力すると{blue}観戦HUD{default}を切り替えられます。"
+	}
+
+	"Notify_TankhudUsage"
+	{
+		"jp"		"[{olive}HUD{default}] チャットで {green}!tankhud{default} と入力すると{red}Tank HUD{default}を切り替えられます。"
+	}
+
+	"Spechud_SurvivorsScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"jp"		"->1. 生存者 [{1}/{2}]"
+	}
+
+	"Spechud_SurvivorsVersusLive"
+	{
+		"#format"	"{1:i}"
+		"jp"		"->1. 生存者 [{1}]"
+	}
+
+	"Spechud_SurvivorsVersus"
+	{
+		"#format"	"{1:i}"
+		"jp"		"->1. 生存者 [{1}]"
+	}
+
+	"Spechud_InfectedScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"jp"		"->2. 感染者 [{1}/{2}]"
+	}
+
+	"Spechud_InfectedVersus"
+	{
+		"#format"	"{1:i}"
+		"jp"		"->2. 感染者 [{1}]"
+	}
+
+	"Spechud_TankHeader"
+	{
+		"jp"		"->3. Tank"
+	}
+
+	"Spechud_GameRoundScavenge"
+	{
+		"#format"	"{1:s},{2:i}"
+		"jp"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_GameRoundVersus"
+	{
+		"#format"	"{1:s},{2:i}"
+		"jp"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_BestOf"
+	{
+		"#format"	"{1:i}"
+		"jp"		"最大{1}戦"
+	}
+
+	"Spechud_NoSI"
+	{
+		"jp"		"現在、特殊感染者はいません。"
+	}
+
+	"Spechud_ServerHeader"
+	{
+		"#format"	"{1:s},{2:i},{3:i},{4:i}"
+		"jp"		"サーバー: {1} [枠 {2}/{3} | {4}T]"
+	}
+
+	"Spechud_AccumulatedTime"
+	{
+		"jp"		"> 累計時間"
+	}
+
+	"Spechud_OpponentDuration"
+	{
+		"jp"		"> 相手の時間"
+	}
+
+	"Spechud_TankHudTitle"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{1} :: Tank HUD"
+	}
+
+	"Spechud_ControlPlayer"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"操作: {1} ({2})"
+	}
+
+	"Spechud_ControlAI"
+	{
+		"#format"	"{1:s}"
+		"jp"		"操作: AI ({1})"
+	}
+
+	"Spechud_HealthDead"
+	{
+		"jp"		"HP: 死亡"
+	}
+
+	"Spechud_HealthValue"
+	{
+		"#format"	"{1:i},{2:i}"
+		"jp"		"HP: {1} ({2}%)"
+	}
+
+	"Spechud_FrustrationValue"
+	{
+		"#format"	"{1:i}"
+		"jp"		"操作ゲージ: {1}%"
+	}
+
+	"Spechud_FrustrationAI"
+	{
+		"jp"		"操作ゲージ: AI"
+	}
+
+	"Spechud_NetworkValue"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"jp"		"回線: {1}ms / lerp {2:.0f}"
+	}
+
+	"Spechud_NetworkValueNoLerp"
+	{
+		"#format"	"{1:i}"
+		"jp"		"回線: {1}ms"
+	}
+
+	"Spechud_NetworkAI"
+	{
+		"jp"		"回線: AI"
+	}
+
+	"Spechud_OnFireValue"
+	{
+		"#format"	"{1:i}"
+		"jp"		"炎上中: {1}秒"
+	}
+
+	"Spechud_SurvivorHanging"
+	{
+		"#format"	"{1:s},{2:i}"
+		"jp"		"{1}: <{2}HP@ぶら下がり>"
+	}
+
+	"Spechud_SurvivorIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s},{5:i}"
+		"jp"		"{1}: <{2}HP@{3}> [{4} {5}]"
+	}
+
+	"Spechud_SurvivorBleeding"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"jp"		"{1}: {2}HP{3} [{4}]"
+	}
+
+	"Spechud_SurvivorBleedingIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"jp"		"{1}: {2}HP (#{3}) [{4}]"
+	}
+
+	"Spechud_InfectedDead"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{1}: 死亡"
+	}
+
+	"Spechud_InfectedDeadSpawn"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{1}: 死亡 ({2})"
+	}
+
+	"Spechud_InfectedGhostHealth"
+	{
+		"#format"	"{1:s},{2:s},{3:i}"
+		"jp"		"{1}: {2} (ゴースト@{3}HP)"
+	}
+
+	"Spechud_InfectedGhost"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{1}: {2} (ゴースト)"
+	}
+
+	"Spechud_CooldownSuffix"
+	{
+		"#format"	"{1:i}"
+		"jp"		"{1}秒"
+	}
+
+	"Spechud_InfectedOnFire"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"jp"		"{1}: {2} ({3}HP) [炎上中]{4}"
+	}
+
+	"Spechud_InfectedAlive"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"jp"		"{1}: {2} ({3}HP){4}"
+	}
+
+	"Spechud_HybridStats"
+	{
+		"#format"	"{1:d},{2:.0f},{3:d},{4:.0f},{5:d},{6:.0f}"
+		"jp"		"> 体力: {1} <{2:.0f}%%> | ダメージ: {3} <{4:.0f}%%> | 鎮痛剤: {5} <{6:.0f}%%>"
+	}
+
+	"Spechud_HybridLegacyStats"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"jp"		"> 体力: {1} <{2:.0f}%%>"
+	}
+
+	"Spechud_BonusValue"
+	{
+		"#format"	"{1:d},{2:.1f}"
+		"jp"		"> ボーナス: {1} <{2:.1f}%%>"
+	}
+
+	"Spechud_DistanceValue"
+	{
+		"#format"	"{1:d}"
+		"jp"		"> 距離: {1}"
+	}
+
+	"Spechud_BossFlowTank"
+	{
+		"#format"	"{1:s}"
+		"jp"		"Tank: {1}"
+	}
+
+	"Spechud_BossFlowWitch"
+	{
+		"#format"	"{1:s}"
+		"jp"		"Witch: {1}"
+	}
+
+	"Spechud_BossFlowCurrent"
+	{
+		"#format"	"{1:i}"
+		"jp"		"現在: {1}%"
+	}
+
+	"Spechud_BossFlowStatic"
+	{
+		"jp"		"固定"
+	}
+
+	"Spechud_BossFlowEvent"
+	{
+		"jp"		"イベント"
+	}
+
+	"Spechud_TankSelection"
+	{
+		"#format"	"{1:s}"
+		"jp"		"Tank: {1}"
+	}
+
+	"Spechud_NextStats"
+	{
+		"#format"	"{1:i},{2:i},{3:i}"
+		"jp"		"> 通常HP: {1} | 一時HP: {2} | 鎮痛剤: {3}"
+	}
+
+	"Spechud_SurvivorDead"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{1}: 死亡"
+	}
+
+	"Spechud_Spawning"
+	{
+		"jp"		"リスポーン中…"
+	}
+
+	"Spechud_TankPassNative"
+	{
+		"jp"		"パスなし"
+	}
+
+	"Spechud_TankPass1"
+	{
+		"jp"		"パス1回"
+	}
+
+	"Spechud_TankPass2"
+	{
+		"jp"		"パス2回"
+	}
+
+	"Spechud_TankPass3"
+	{
+		"jp"		"パス3回"
+	}
+
+	"Spechud_TankPassN"
+	{
+		"#format"	"{1:i}"
+		"jp"		"パス{1}回"
+	}
+
+	"Spechud_Ordinal1"
+	{
+		"jp"		"1回目"
+	}
+
+	"Spechud_Ordinal2"
+	{
+		"jp"		"2回目"
+	}
+}

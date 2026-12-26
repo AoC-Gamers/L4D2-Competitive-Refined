@@ -1,0 +1,54 @@
+"Phrases"
+{
+	"LerpList"
+	{
+		"ko"		"[!] Lerp 설정 목록:"
+	}
+
+	"EmptyList"
+	{
+		"ko"		"목록이 비어 있습니다."
+	}
+
+	"LerpKick"
+	{
+		"#format"	"{1:.01f},{2:.01f}"
+		"ko"		"잘못된 lerp 값(최소: {1}, 최대: {2})"
+	}
+
+	"MovedForLerp"
+	{
+		"#format"	"{1:N},{2:.01f}"
+		"ko"		"{default}<{olive}Lerp{default}> {teamcolor}{1}{default} 님이 lerp 값 {teamcolor}{2}{default} 때문에 관전자로 이동했습니다"
+	}
+
+	"LerpRange"
+	{
+		"#format"	"{1:.01f},{2:.01f}"
+		"ko"		"{default}<{olive}Lerp{default}> 잘못된 lerp 값(최소: {teamcolor}{1}{default}, 최대: {teamcolor}{2}{default})"
+	}
+
+	"KickedForLerp"
+	{
+		"#format"	"{1:N},{2:.01f}"
+		"ko"		"{default}<{olive}Lerp{default}> {teamcolor}{1}{default} 님이 lerp 값 {teamcolor}{2}{default} 때문에 추방되었습니다"
+	}
+
+	"LerpChanges"
+	{
+		"#format"	"{1:N},{2:.01f},{3:.01f},{4:s},{5:d},{6:d}"
+		"ko"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}@ {teamcolor}{2} {default}<== {green}{3} {default}[{4}{5}{default}/{6} {olive}회 변경]"
+	}
+
+	"MovedForChange"
+	{
+		"#format"	"{1:N}"
+		"ko"		"{default}<{olive}Lerp{default}> {teamcolor}{1}{default} 님이 lerp 무단 변경으로 관전자로 이동했습니다!"
+	}
+
+	"RestoreLerp"
+	{
+		"#format"	"{1:.01f}"
+		"ko"		"{default}<{olive}Lerp{default}> 경기 중에는 lerp를 바꿀 수 없습니다! 원래 값으로 되돌리세요: {teamcolor}{1}{default}"
+	}
+}

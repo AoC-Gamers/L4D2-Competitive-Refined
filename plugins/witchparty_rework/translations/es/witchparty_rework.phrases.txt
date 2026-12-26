@@ -6,26 +6,26 @@
     }
     "HealthLimitReached"
     {
-        "es"    "Has alcanzado el límite de salud."
+        "es"    "Ya tienes la vida al máximo."
     }
     "Health"
     {
-        "es"    "Bonus de salud: [{blue}+%d{default}] Permanente y [{blue}+%d{default}] Temporal"
+        "es"    "Bonus de vida: [{blue}+%d{default}] permanente y [{blue}+%d{default}] temporal."
     }
     "Incapacitated"
     {
-        "es"    "Un {red}incapacitado{default} hará reaparecer {red}%d{default} witch"
+        "es"    "{red}¡Cayó un superviviente!{default} Witches que aparecieron: {red}%d{default}."
     }
     "AllWitchesKilled"
     {
-        "es"    "Todas las witch han sido eliminadas."
+        "es"    "¡Eliminadas todas las Witches!"
     }
     "WitchSpawned"
     {
-        "es"    "Una witch ha aparecido."
+        "es"    "¡Apareció una Witch!"
     }
     "TankSpawned"
     {
-        "es"    "Un tank ha aparecido, {red}matando a todas las witch{default}."
+        "es"    "¡Apareció un Tank y {red}mató a todas las Witches{default}!"
     }
 }

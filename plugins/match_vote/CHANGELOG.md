@@ -1,5 +1,21 @@
 # Match Vote changelog
 
+## 1.6.6 — 2026-12-26
+
+- Clarify competitive config votes and Confogl availability. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.
+
+## 1.6.5 — 2026-12-26
+
+- Clarify competitive config votes and VIP availability. Install the updated Spanish phrase file with the plugin.
+
+## 1.6.4 — 2026-12-26
+
+- Complete the Simplified Chinese, Japanese, Korean and Brazilian Portuguese translations. Install the full translations directory with the plugin.
+
+## 1.6.3 — 2026-12-26
+
+- Use English for the Back and Exit labels in the base file. Keep the existing Spanish labels in `translations/es/`.
+
 ## 1.6.2 — 2026-12-26
 
 - Expose `MATCH_VOTE_LIBRARY` for library lookups. Share the public enum definitions with the provider. Document public API parameters in the include.

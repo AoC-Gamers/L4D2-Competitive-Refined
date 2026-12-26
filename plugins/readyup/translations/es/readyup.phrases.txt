@@ -3,76 +3,76 @@
 // The following uses bracket style color tags (see colors.inc)
 	"PanelHide"
 	{
-		"es"		"[{olive}Readyup{default}] El panel esta ahora {red}apagado{default}"
+		"es"		"[{olive}ReadyUp{default}] Panel {red}oculto{default}."
 	}
 	
 	"PanelShow"
 	{
-		"es"		"[{olive}Readyup{default}] El panel esta ahora {blue}encendido{default}"
+		"es"		"[{olive}ReadyUp{default}] Panel {blue}visible{default}."
 	}
 	
 	"ForceStartAdmin"
 	{
 		"#format"	"{1:N}"
-		"es"		"[{green}!{default}] {blue}El inicio del juego {default}es {green}forzado {default}por {blue}Admin {default}({olive}{1}{default})"
+		"es"		"[{green}!{default}] El {blue}admin {olive}{1} {default}forzó el {green}inicio de la ronda{default}."
 	}
 	
 	"VoteInProgress"
 	{
-		"es"		"[{olive}Readyup{default}] Hay {olive}una votacion {green}en progreso{default}."
+		"es"		"[{olive}ReadyUp{default}] Ya hay una {olive}votación {green}en curso{default}."
 	}
 	
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"es"		"[{olive}Readyup{default}] Espera {blue}{1}s {default}para llamar a otra votacion."
+		"es"		"[{olive}ReadyUp{default}] Espera {blue}{1} s {default}para iniciar otra votación."
 	}
 	
 	"Player marked unready"
 	{
 		"#format"	"{1:N}"
-		"es"		"{default}[{green}!{default}] {green}¡Cuenta regresiva cancelada! {default}({teamcolor}{1} {green}marcado como no listo{default})"
+		"es"		"{default}[{green}!{default}] {teamcolor}{1} {default}ya no está listo. {green}Cuenta regresiva cancelada.{default}"
 	}
 	
 	"Player switched team"
 	{
 		"#format"	"{1:N}"
-		"es"		"{default}[{green}!{default}] {green}¡Cuenta regresiva cancelada! {default}({teamcolor}{1} {olive}cambio de equipo{default})"
+		"es"		"{default}[{green}!{default}] {teamcolor}{1} {olive}cambió de equipo{default}. {green}Cuenta regresiva cancelada.{default}"
 	}
 	
 	"Player disconnected"
 	{
 		"#format"	"{1:N}"
-		"es"		"{default}[{green}!{default}] {green}¡Cuenta regresiva cancelada! {default}({teamcolor}{1} {green}desconectado{default})"
+		"es"		"{default}[{green}!{default}] {teamcolor}{1} {default}se desconectó. {green}Cuenta regresiva cancelada.{default}"
 	}
 	
 	"Admin aborted"
 	{
 		"#format"	"{1:N}"
-		"es"		"{default}[{green}!{default}] {green}¡Inicio forzado cancelado! {default}({olive}{1} {green}emitido{default})"
+		"es"		"{default}[{green}!{default}] El admin {olive}{1} {default}canceló el {green}inicio forzado{default}."
 	}
 	
 	
 // The following are not allowed to use any color tag
 	"HintReady"
 	{
-		"es"		"Estas listo.\nEscribe !unready\nPresiona F2 para no estar listo."
+		"es"		"Estás listo.\nPara cancelar, escribe !unready o presiona F2."
 	}
 	
 	"HintUnready"
 	{
-		"es"		"No estas listo.\nEscribe !ready\nPresiona F1 para estar listo."
+		"es"		"Aún no estás listo.\nEscribe !ready o presiona F1 para confirmar."
 	}
 	
 	"LiveCountdownBegin"
 	{
-		"es"		"¡Empezando en vivo!\nEscribe !unready\nPresiona F2 para cancelar"
+		"es"		"¡La ronda está por empezar!\nPara cancelar, escribe !unready o presiona F2."
 	}
 	
 	"LiveCountdown"
 	{
 		"#format"	"{1:d}"
-		"es"		"En vivo en: {1}\nEscribe !unready\nPresiona F2 para cancelar"
+		"es"		"La ronda empieza en {1} s.\nPara cancelar, escribe !unready o presiona F2."
 	}
 	
 	"LiveCountdownCancelled"
@@ -82,27 +82,101 @@
 	
 	"RoundIsLive"
 	{
-		"es"		"¡La ronda esta en vivo!"
+		"es"		"¡Empezó la ronda!"
 	}
 	
 	"InitiateAutoStart"
 	{
-		"es"		"¡El juego comenzara automaticamente!"
+		"es"		"La ronda empezará automáticamente."
 	}
 	
 	"AutoStartCountdown"
 	{
 		"#format"	"{1:d}"
-		"es"		"El juego comienza en: {1}"
+		"es"		"La ronda empieza en {1} s."
 	}
 	
 	"AutoStartWaiting"
 	{
-		"es"		"Esperando a que los jugadores carguen..."
+		"es"		"Esperando a que todos terminen de cargar..."
 	}
 	
 	"AutoStartNotEnoughPlayers"
 	{
-		"es"		"Se requieren mas jugadores..."
+		"es"		"Faltan jugadores..."
+	}
+
+	"ReadySlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:s}"
+		"es"		"▸ Servidor: {1}\n▸ Slots: {2}/{3}\n▸ Config: {4}"
+	}
+
+	"ReadyPlayers"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"es"		"▸ Servidor: {1}\n▸ Jugadores: {2}\n▸ Config: {3}"
+	}
+
+	"ReadyCommands"
+	{
+		"es"		"▸ Comandos:"
+	}
+
+	"ReadySurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"es"		"->{1}. Supervivientes{2}"
+	}
+
+	"ReadyInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"es"		"->{1}. Infectados{2}"
+	}
+
+	"ManySpectators"
+	{
+		"#format"	"{1:d}"
+		"es"		"**Total: {1}**"
+	}
+
+	"ReadyCaster"
+	{
+		"#format"	"{1:d}"
+		"es"		"->{1}. Caster"
+	}
+
+	"ReadyCasters"
+	{
+		"#format"	"{1:d}"
+		"es"		"->{1}. Casters"
+	}
+
+	"ReadySpectator"
+	{
+		"#format"	"{1:d}"
+		"es"		"->{1}. Espectador"
+	}
+
+	"ReadySpectators"
+	{
+		"#format"	"{1:d}"
+		"es"		"->{1}. Espectadores"
+	}
+
+	"BonesawReady"
+	{
+		"es"		"¡BONESAW ESTÁ LISTO!"
+	}
+
+	"ReadyBossHint"
+	{
+		"es"		"->3. !voteboss <Tank> <Witch>"
+	}
+
+	"ReadyScoresHint"
+	{
+		"es"		"->6. !setscores <survs> <infectados>"
 	}
 }

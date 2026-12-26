@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"WaterReduced"
+	{
+		"jp"		"Tank出現中は{olive}水中{default}で移動速度が落ちにくくなります。"
+	}
+
+	"WaterRestored"
+	{
+		"jp"		"{olive}水中の減速{default}が通常に戻りました。"
+	}
+}

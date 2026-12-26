@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ReloadTime"
+	{
+		"#format"	"{1:f}"
+		"ko"		"[Left4DHooks] {1}초 만에 디투어를 다시 불러왔습니다."
+	}
+}

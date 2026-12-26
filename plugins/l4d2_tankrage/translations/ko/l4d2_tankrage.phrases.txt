@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"{red}[{default}Tank 조종 게이지{red}]{default}"
+	}
+
+	"SurvivorsRunBack"
+	{
+		"ko"		"생존자가 {olive}%i{green}%%{default} 후퇴할 때마다 Tank의 조종 게이지가 {olive}%0.1f{green}초{default} 동안 멈춥니다."
+	}
+}

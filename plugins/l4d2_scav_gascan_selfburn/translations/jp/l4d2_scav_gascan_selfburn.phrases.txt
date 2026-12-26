@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"jp"		"範囲外のガソリン缶に{orange}着火{default}しました！"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"jp"		"範囲外のガソリン缶に{orange}着火{default}しました！ [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"jp"		"着火数が上限に達しました。範囲外の缶も{orange}自動では着火しません{default}。"
+	}
+}

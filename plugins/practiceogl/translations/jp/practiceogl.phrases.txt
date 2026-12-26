@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"jp"		"使い方"
+	}
+
+	"ShowItems"
+	{
+		"jp"		"アイテム一覧はコンソールで確認してください"
+	}
+
+	"ItemsInfo"
+	{
+		"jp"		"使用可能なアイテム一覧:\n接頭辞 'weapon_' は省略できます"
+	}
+
+	"ShowInfected"
+	{
+		"jp"		"感染者一覧はコンソールで確認してください"
+	}
+
+	"InfectedInfo"
+	{
+		"jp"		"使用可能な感染者一覧:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"jp"		"HP {blue}+{1}{default}"
+	}
+
+	"ClientNotInGame"
+	{
+		"jp"		"ゲームに参加してください。"
+	}
+
+	"ClientNotInTeam"
+	{
+		"jp"		"生存者チームに参加してください。"
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{olive}{1}{default}を受け取りました。"
+	}
+
+	"TargetConsole"
+	{
+		"jp"		"コンソールは対象にできません。"
+	}
+
+	"ConsoleNotInGame"
+	{
+		"jp"		"対象プレイヤーがゲーム内にいる必要があります。"
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"jp"		"対象が生存者である必要があります。"
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"jp"		"コンソールから{olive}{1}{default}を受け取りました。"
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"jp"		"生存者チームに参加してください。"
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{olive}{1}{default}を出現させました。"
+	}
+
+	"GiveItem"
+	{
+		"jp"		"<アイテム>"
+	}
+
+	"SpawnClass"
+	{
+		"jp"		"<感染者>"
+	}
+}

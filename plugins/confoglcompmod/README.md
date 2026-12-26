@@ -63,7 +63,7 @@ With `confogl_match_restart 1`, set `confogl_match_autoload_kick` in the server 
 
 This setting does not change either timer. The usual three-second restart timer begins after plugin replacement. Admission resumes at map end, on reset or after a safety timeout if the transition fails. Manual, vote and native loads bypass this restriction, as does autoload with restarts disabled.
 
-Install [confoglcompmod.phrases.txt](translations/confoglcompmod.phrases.txt) in `addons/sourcemod/translations/` with the plugin. The rejection and kick share the same localized message.
+Copy the [translation files](translations/) to `addons/sourcemod/translations/` with the plugin. Preserve the language folders. The rejection and kick share the same localized message.
 
 ### Initialize once per configured map
 

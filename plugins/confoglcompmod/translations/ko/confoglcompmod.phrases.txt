@@ -1,0 +1,90 @@
+"Phrases"
+{
+	"ModeLoading"
+	{
+		"ko"		"Confogl이 모드를 불러오는 중입니다. 잠시 후 다시 접속하세요."
+	}
+
+	"MatchLoaded"
+	{
+		"ko"		"{blue}[{default}Confogl{blue}]{default} 경기 모드를 불러왔습니다!"
+	}
+
+	"ChangingMap"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{blue}[{default}Confogl{blue}]{default} 맵 변경 중: {green}{1}{default}"
+	}
+
+	"RestartingMap"
+	{
+		"ko"		"{blue}[{default}Confogl{blue}]{default} 맵을 다시 시작합니다!"
+	}
+
+	"ManagerRequired"
+	{
+		"ko"		"{blue}[{default}Confogl{blue}]{default} 경기 모드를 불러오거나 변경하려면 {olive}plugin_manager.smx{default}가 필요합니다."
+	}
+
+	"MatchUnloaded"
+	{
+		"ko"		"{blue}[{default}Confogl{blue}]{default} 경기 모드를 해제했습니다!"
+	}
+
+	"LoadingProfile"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{blue}[{default}Confogl{blue}]{default} ‘{olive}{1}{default}’ 불러오는 중."
+	}
+
+	"ProfileUsage"
+	{
+		"ko"		"[Confogl] 경기 설정 이름을 입력하세요. 맵 이름은 생략해도 됩니다."
+	}
+
+	"ProfileNotFound"
+	{
+		"#format"	"{1:s}"
+		"ko"		"[Confogl] 경기 설정을 찾을 수 없습니다: {1}"
+	}
+
+	"MapNotFound"
+	{
+		"#format"	"{1:s}"
+		"ko"		"[Confogl] 맵을 찾을 수 없습니다: {1}"
+	}
+
+	"LobbyUnreserved"
+	{
+		"ko"		"[Confogl] 로비 예약을 해제했습니다."
+	}
+
+	"TrackingInactive"
+	{
+		"ko"		"[Confogl] 서버 CVar 추적이 꺼져 있습니다."
+	}
+
+	"TrackedCount"
+	{
+		"#format"	"{1:d}"
+		"ko"		"[Confogl] 서버 강제 CVar(총 {1}개)"
+	}
+
+	"TrackedValues"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"[Confogl] 서버 CVar: {1}, 목표값: {2}, 현재값: {3}"
+	}
+
+	"MoreCVars"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ko"		"[Confogl] 다른 CVar를 보려면 {1} {2} 명령을 사용하세요."
+	}
+
+	"TrackedChanged"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"{blue}[{default}Confogl{blue}]{default} 서버 CVar ‘{green}{1}{default}’ 값이 바뀌었습니다! {blue}{2}{default} → {blue}{3}{default}"
+	}
+}

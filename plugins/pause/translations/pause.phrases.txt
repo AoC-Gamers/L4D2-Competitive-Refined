@@ -198,4 +198,24 @@
 	{
 		"en"	"▸ Resuming in %d s"
 	}
+
+	"SideSurvivors"
+	{
+		"en"		"Survivors"
+	}
+
+	"SideInfected"
+	{
+		"en"		"Infected"
+	}
+
+	"SideSpectator"
+	{
+		"en"		"Spectator"
+	}
+
+	"SideUnassigned"
+	{
+		"en"		"Unassigned"
+	}
 }

@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"{default}[{green}8Ball{default}]"
+	}
+
+	"Usage"
+	{
+		"jp"		"使い方: !8ball <質問>"
+	}
+
+	"Asked"
+	{
+		"jp"		"{teamcolor}%N{default} の質問: {olive}%s{default}"
+	}
+
+	"WithYes"
+	{
+		"jp"		"答えは{olive}イエス{default}！"
+	}
+
+	"WithNo"
+	{
+		"jp"		"答えは{red}ノー{default}！"
+	}
+
+	"Yikes"
+	{
+		"jp"		"うわっ、{red}無理{default}！"
+	}
+
+	"Sure"
+	{
+		"jp"		"えーっと…{olive}いいんじゃない{default}？"
+	}
+
+	"AbsolutelyNot"
+	{
+		"jp"		"はは、{red}絶対に無理{default}！"
+	}
+
+	"Yeah"
+	{
+		"jp"		"やっぱり{olive}そうだね{default}！"
+	}
+}

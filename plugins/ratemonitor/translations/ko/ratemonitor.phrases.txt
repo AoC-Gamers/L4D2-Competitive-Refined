@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"RateChange"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:s}"
+		"ko"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} 님의 레이트 설정 변경: {teamcolor}{2}/{3}/{4}{default} → {teamcolor}{5}/{6}/{7}{default} {olive}{8}{default}"
+	}
+
+	"RateInitial"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d}"
+		"ko"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} 님의 레이트 설정: {teamcolor}{2}/{3}/{4}{default}"
+	}
+
+	"RestoreRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ko"		"{default}<{olive}Rates{default}> 레이트 설정을 복원하세요: {teamcolor}{1}/{2}/{3}{default}"
+	}
+
+	"RestoreKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ko"		"이전 레이트로 되돌리고 숫자만 입력하세요: {1}/{2}/{3}"
+	}
+
+	"RateList"
+	{
+		"ko"		"플레이어 레이트 설정 목록"
+	}
+
+	"InvalidRates"
+	{
+		"ko"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} 님의 잘못된 레이트 설정: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"InvalidChange"
+	{
+		"ko"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} 님이 경기 중 레이트 설정 무단 변경: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateSpectator"
+	{
+		"ko"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} 님이 잘못된 레이트 설정으로 관전자로 이동: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateKick"
+	{
+		"ko"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} 님이 잘못된 레이트 설정으로 추방됨: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateChangeKick"
+	{
+		"ko"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} 님이 레이트 설정 무단 변경으로 추방됨: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"BadDigits"
+	{
+		"ko"		"[cmd/upd 오류]"
+	}
+
+	"LowRates"
+	{
+		"ko"		"[cmd/update/rate 낮음]"
+	}
+
+	"ChangeCount"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ko"		"[{1}/{2}]"
+	}
+
+	"AdjustRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ko"		"{default}<{olive}Rates{default}> {olive}{1}/{2}/{3}{default}보다 높은 값으로 설정하세요"
+	}
+
+	"AdjustRatesDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ko"		"{default}<{olive}Rates{default}> {olive}{1}/{2}/{3}{default}보다 높은 값으로 설정하세요. 숫자 외의 문자는 삭제하세요"
+	}
+
+	"AdjustKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ko"		"{1}/{2}/{3}보다 높은 값으로 설정하세요"
+	}
+
+	"AdjustKickDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ko"		"{1}/{2}/{3}보다 높은 값으로 설정하세요. 숫자 외의 문자는 삭제하세요"
+	}
+}

@@ -76,7 +76,7 @@ public Plugin myinfo =
 	name		= "L4D2 Player Stats",
 	author		= "lechuga",
 	description = "Modern player statistics core for competitive L4D2.",
-	version		= "1.2.2",
+	version		= "1.2.8",
 	url			= "https://github.com/AoC-Gamers/L4D2-Player-Stats"
 };
 

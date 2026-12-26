@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"Camera"
+	{
+		"chi"		"第三人称"
+	}
+}

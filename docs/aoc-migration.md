@@ -53,7 +53,7 @@ When merging local CFGs, check which plugins the profile actually loads. Remove 
 
 ## Survivor progress and Tank selection
 
-[Boss Percents](../plugins/l4d_boss_percent/README.md) 3.4.0 provides `!cur` and `!current`. Remove `current.smx` from custom load lists and install the four Boss Percents translations. Deploy [Tank Control](../plugins/l4d_tank_control_eq/README.md) 0.1.4 with [L4D2Lib](../plugins/l4d2lib/README.md) 3.4.5. Tank Control tracks transfers and consults Boss Percents before announcing a selection. L4D2Lib now provides MapInfo only.
+[Boss Percents](../plugins/l4d_boss_percent/README.md) 3.4.0 provides `!cur` and `!current`. Remove `current.smx` from custom load lists and install all Boss Percents translations. Deploy [Tank Control](../plugins/l4d_tank_control_eq/README.md) 0.1.4 with [L4D2Lib](../plugins/l4d2lib/README.md) 3.4.5. Tank Control tracks transfers and consults Boss Percents before announcing a selection. L4D2Lib now provides MapInfo only.
 
 ## Scoring
 

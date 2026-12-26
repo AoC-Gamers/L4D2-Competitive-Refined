@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"pt"		"Uso"
+	}
+
+	"ShowItems"
+	{
+		"pt"		"Veja a lista de itens no console"
+	}
+
+	"ItemsInfo"
+	{
+		"pt"		"Itens disponíveis:\nVocê pode omitir o prefixo 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"pt"		"Veja a lista de infectados no console"
+	}
+
+	"InfectedInfo"
+	{
+		"pt"		"Infectados disponíveis:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"pt"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"pt"		"Você precisa estar no jogo."
+	}
+
+	"ClientNotInTeam"
+	{
+		"pt"		"Você precisa ser sobrevivente."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"pt"		"Você recebeu {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"pt"		"O console não pode ser alvo."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"pt"		"O jogador precisa estar no jogo."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"pt"		"O jogador precisa ser sobrevivente."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"pt"		"Você recebeu {olive}{1}{default} do console."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"pt"		"Você precisa ser sobrevivente."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"pt"		"Você spawnou {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"pt"		"<item>"
+	}
+
+	"SpawnClass"
+	{
+		"pt"		"<infectado>"
+	}
+}

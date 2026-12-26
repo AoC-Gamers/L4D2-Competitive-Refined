@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"{red}[{default}!{red}]"
+	}
+
+	"Spawned"
+	{
+		"ko"		"{olive}Tank{default}({red}조종: %s{default})가 출현했습니다!"
+	}
+
+	"Spawned2"
+	{
+		"ko"		"{olive}Tank{default}({red}조종: %N{default})가 출현했습니다!"
+	}
+}

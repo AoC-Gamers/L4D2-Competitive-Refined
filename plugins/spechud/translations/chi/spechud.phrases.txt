@@ -18,43 +18,43 @@
 	"Notify_SpechudState"
 	{
 		"#format"	"{1:t},{2:t}"
-		"chi"		"{1} 旁观面板已{2}"
+		"chi"		"{1} 旁观 HUD 已{2}"
 	}
 
 	"Notify_SpechudStateOn"
 	{
-		"chi"		"<{olive}HUD{default}> 旁观面板已 {blue}开启{default}"
+		"chi"		"[{olive}HUD{default}] 旁观 HUD 已{blue}开启{default}"
 	}
 
 	"Notify_SpechudStateOff"
 	{
-		"chi"		"<{olive}HUD{default}> 旁观面板已 {red}关闭{default}"
+		"chi"		"[{olive}HUD{default}] 旁观 HUD 已{red}关闭{default}"
 	}
 
 	"Notify_TankhudState"
 	{
 		"#format"	"{1:t},{2:t}"
-		"chi"		"{1} 坦克面板已{2}"
+		"chi"		"{1} Tank HUD 已{2}"
 	}
 
 	"Notify_TankhudStateOn"
 	{
-		"chi"		"<{olive}HUD{default}> 坦克HUD现在为 {blue}开启{default}"
+		"chi"		"[{olive}HUD{default}] Tank HUD 已{blue}开启{default}"
 	}
 
 	"Notify_TankhudStateOff"
 	{
-		"chi"		"<{olive}HUD{default}> 坦克HUD现在为 {red}关闭{default}"
+		"chi"		"[{olive}HUD{default}] Tank HUD 已{red}关闭{default}"
 	}
 
 	"Notify_SpechudUsage"
 	{
-		"chi"		"<{olive}HUD{default}> 聊天输入 {green}!spechud{default} 切换 {blue}旁观面板开关"
+		"chi"		"[{olive}HUD{default}] 在聊天栏输入 {green}!spechud{default} 开关{blue}旁观 HUD{default}。"
 	}
 
 	"Notify_TankhudUsage"
 	{
-		"chi"		"<{olive}HUD{default}> 聊天输入 {green}!tankhud{default} 切换 {red}Tank 面板开关"
+		"chi"		"[{olive}HUD{default}] 在聊天栏输入 {green}!tankhud{default} 开关 {red}Tank HUD{default}。"
 	}
 
 	"Spechud_SurvivorsScavenge"
@@ -89,7 +89,7 @@
 
 	"Spechud_TankHeader"
 	{
-		"chi"		"->3. 坦克"
+		"chi"		"->3. Tank"
 	}
 
 	"Spechud_GameRoundScavenge"
@@ -112,7 +112,7 @@
 
 	"Spechud_NoSI"
 	{
-		"chi"		"当前没有特殊感染者。"
+		"chi"		"当前没有特感。"
 	}
 
 	"Spechud_ServerHeader"
@@ -134,41 +134,41 @@
 	"Spechud_TankHudTitle"
 	{
 		"#format"	"{1:s}"
-		"chi"		"{1} :: 坦克面板"
+		"chi"		"{1} :: Tank HUD"
 	}
 
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"chi"		"操控: {1} ({2})"
+		"chi"		"操控者: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"chi"		"操控: 电脑 ({1})"
+		"chi"		"操控者: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
 	{
-		"chi"		"生命: 已死亡"
+		"chi"		"HP: 已死亡"
 	}
 
 	"Spechud_HealthValue"
 	{
 		"#format"	"{1:i},{2:i}"
-		"chi"		"生命: {1} / {2}%"
+		"chi"		"HP: {1} ({2}%)"
 	}
 
 	"Spechud_FrustrationValue"
 	{
 		"#format"	"{1:i}"
-		"chi"		"挫败值: {1}%"
+		"chi"		"控制条: {1}%"
 	}
 
 	"Spechud_FrustrationAI"
 	{
-		"chi"		"挫败值: 电脑"
+		"chi"		"控制条: AI"
 	}
 
 	"Spechud_NetworkValue"
@@ -233,13 +233,13 @@
 	"Spechud_InfectedGhostHealth"
 	{
 		"#format"	"{1:s},{2:s},{3:i}"
-		"chi"		"{1}: {2} (灵魂@{3}HP)"
+		"chi"		"{1}: {2} (幽灵@{3}HP)"
 	}
 
 	"Spechud_InfectedGhost"
 	{
 		"#format"	"{1:s},{2:s}"
-		"chi"		"{1}: {2} (灵魂)"
+		"chi"		"{1}: {2} (幽灵)"
 	}
 
 	"Spechud_CooldownSuffix"
@@ -263,13 +263,13 @@
 	"Spechud_HybridStats"
 	{
 		"#format"	"{1:d},{2:.0f},{3:d},{4:.0f},{5:d},{6:.0f}"
-		"chi"		"> 生命: {1} <{2:.0f}%%> | 伤害: {3} <{4:.0f}%%> | 药丸: {5} <{6:.0f}%%>"
+		"chi"		"> 血量: {1} <{2:.0f}%%> | 伤害: {3} <{4:.0f}%%> | 止痛药: {5} <{6:.0f}%%>"
 	}
 
 	"Spechud_HybridLegacyStats"
 	{
 		"#format"	"{1:d},{2:.0f}"
-		"chi"		"> 生命: {1} <{2:.0f}%%>"
+		"chi"		"> 血量: {1} <{2:.0f}%%>"
 	}
 
 	"Spechud_BonusValue"
@@ -287,13 +287,13 @@
 	"Spechud_BossFlowTank"
 	{
 		"#format"	"{1:s}"
-		"chi"		"坦克: {1}"
+		"chi"		"Tank: {1}"
 	}
 
 	"Spechud_BossFlowWitch"
 	{
 		"#format"	"{1:s}"
-		"chi"		"女巫: {1}"
+		"chi"		"Witch: {1}"
 	}
 
 	"Spechud_BossFlowCurrent"
@@ -315,13 +315,13 @@
 	"Spechud_TankSelection"
 	{
 		"#format"	"{1:s}"
-		"chi"		"坦克: {1}"
+		"chi"		"Tank: {1}"
 	}
 
 	"Spechud_NextStats"
 	{
 		"#format"	"{1:i},{2:i},{3:i}"
-		"chi"		"> 实血: {1} | 虚血: {2} | 药丸: {3}"
+		"chi"		"> 实血: {1} | 虚血: {2} | 止痛药: {3}"
 	}
 
 	"Spechud_SurvivorDead"
@@ -332,42 +332,42 @@
 
 	"Spechud_Spawning"
 	{
-		"chi"		"正在重生..."
+		"chi"		"正在重生……"
 	}
 
 	"Spechud_TankPassNative"
 	{
-		"chi"		"初始"
+		"chi"		"未传递"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"chi"		"第1次"
+		"chi"		"第1传"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"chi"		"第2次"
+		"chi"		"第2传"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"chi"		"第3次"
+		"chi"		"第3传"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"chi"		"第{1}次"
+		"chi"		"第{1}传"
 	}
 
 	"Spechud_Ordinal1"
 	{
-		"chi"		"第1"
+		"chi"		"1倒"
 	}
 
 	"Spechud_Ordinal2"
 	{
-		"chi"		"第2"
+		"chi"		"2倒"
 	}
 }

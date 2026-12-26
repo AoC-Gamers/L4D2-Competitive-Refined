@@ -1,10 +1,11 @@
 {
   "name": "SetScores",
-  "version": "1.5.3",
+  "version": "1.5.7",
   "tags": [
     "scoring"
   ],
   "dependencies": [
+    "colors",
     "builtinvotes",
     "left4dhooks",
     "readyup"

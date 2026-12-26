@@ -1,0 +1,128 @@
+"Phrases"
+{
+	"FirstReadyOnly"
+	{
+		"jp"		"{blue}[{green}Zone{blue}]{default} 投票を始められるのはラウンド最初のReadyUp中だけです。"
+	}
+
+	"VoteBusy"
+	{
+		"jp"		"今は投票を開始できません。数秒後にお試しください。"
+	}
+
+	"FullTeams"
+	{
+		"jp"		"{blue}[{green}Zone{blue}]{default}: 両チームが満員である必要があります。"
+	}
+
+	"VoteExpired"
+	{
+		"jp"		"{blue}[{green}Zone{blue}]{default} 投票が可決される前にReadyUpが終了しました。"
+	}
+
+	"WelcomeHunters"
+	{
+		"jp"		"{blue}[{green}Zone{blue}]{default}: {blue}Zone{green}Hunters{default}へようこそ。"
+	}
+
+	"ModeHint"
+	{
+		"jp"		"{blue}[{green}Zone{blue}]{default} チャットで {olive}!mode{default} と入力して武器に投票してください。"
+	}
+
+	"HuntersTitle"
+	{
+		"jp"		"Hunter 対 ???"
+	}
+
+	"WeaponQuestion"
+	{
+		"#format"	"{1:s}"
+		"jp"		"生存者に{1}を配りますか？"
+	}
+
+	"WeaponsSet"
+	{
+		"jp"		"生存者の武器を設定しました！"
+	}
+
+	"MenuPump"
+	{
+		"jp"		"ポンプショットガン"
+	}
+
+	"VotePump"
+	{
+		"jp"		"ポンプショットガン"
+	}
+
+	"MenuChrome"
+	{
+		"jp"		"クロームショットガン"
+	}
+
+	"VoteChrome"
+	{
+		"jp"		"クロームショットガン"
+	}
+
+	"MenuUzi"
+	{
+		"jp"		"Uzi"
+	}
+
+	"VoteUzi"
+	{
+		"jp"		"Uzi"
+	}
+
+	"MenuSilenced"
+	{
+		"jp"		"消音Uzi"
+	}
+
+	"VoteSilenced"
+	{
+		"jp"		"消音Uzi"
+	}
+
+	"MenuScout"
+	{
+		"jp"		"Scout"
+	}
+
+	"VoteScout"
+	{
+		"jp"		"Scout"
+	}
+
+	"MenuAWP"
+	{
+		"jp"		"AWP"
+	}
+
+	"VoteAWP"
+	{
+		"jp"		"AWP"
+	}
+
+	"MenuGrenade"
+	{
+		"jp"		"グレネードランチャー"
+	}
+
+	"VoteGrenade"
+	{
+		"jp"		"グレネードランチャー"
+	}
+
+	"MenuDeagle"
+	{
+		"jp"		"Deagle"
+	}
+
+	"VoteDeagle"
+	{
+		"jp"		"Deagle"
+	}
+}

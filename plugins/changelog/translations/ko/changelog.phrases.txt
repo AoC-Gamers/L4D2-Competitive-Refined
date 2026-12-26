@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ViewChanges"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{blue}[{green}ChangeLog{blue}]{default} 변경 내역 확인: {blue}{1}"
+	}
+}

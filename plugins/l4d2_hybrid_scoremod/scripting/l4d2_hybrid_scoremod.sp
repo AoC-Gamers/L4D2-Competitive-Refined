@@ -291,6 +291,7 @@ float		  g_fExternalTeamBonus[SMPLUS_BONUS_TYPE_COUNT];
 float		  g_fExternalClientBonus[MAXPLAYERS + 1][SMPLUS_BONUS_TYPE_COUNT];
 
 char		  g_sSurvivorState[2][SURVIVOR_STATE_LENGTH];
+char g_sStatePhrase[2][32];
 RuntimeState  g_Runtime;
 LegacyConfigState g_LegacyConfig;
 LegacyRoundState  g_LegacyRound;
@@ -315,7 +316,7 @@ public Plugin myinfo =
 	name		= "L4D2 Scoremod+",
 	author		= "Visor, Sir",
 	description = "The next generation scoring mod",
-	version		= "3.0.2",
+	version		= "3.0.6",
 	url			= "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 };
 

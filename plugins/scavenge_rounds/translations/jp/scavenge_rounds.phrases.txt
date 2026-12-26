@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"jp"		"スカベンジのラウンド数変更は無効です"
+	}
+
+	"IsScavengeMode"
+	{
+		"jp"		"スカベンジ専用コマンドです"
+	}
+
+	"RoundsEquals"
+	{
+		"jp"		"すでに%dラウンドです"
+	}
+
+	"GameMode"
+	{
+		"jp"		"スカベンジ専用コマンドです"
+	}
+
+	"InvalidRounds"
+	{
+		"jp"		"ラウンド数は1、3、5から選んでください"
+	}
+
+	"VoteSpect"
+	{
+		"jp"		"観戦者はラウンド数の投票に参加できません。"
+	}
+
+	"VoteInProgress"
+	{
+		"jp"		"すでに投票中です"
+	}
+
+	"MatchInProgress"
+	{
+		"jp"		"試合中は投票を開始できません"
+	}
+
+	"Question"
+	{
+		"jp"		"%dラウンドに変更しますか？"
+	}
+
+	"VotePassed"
+	{
+		"jp"		"ラウンド数を変更中…"
+	}
+
+	"MatchRestarted"
+	{
+		"jp"		"あと{blue}%d{default}秒で試合を最初からやり直します。"
+	}
+}

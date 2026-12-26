@@ -8,6 +8,7 @@
  */
  
 #include <sourcemod>
+#include <colors>
 #include <sdktools>
 
 new result_int;
@@ -21,12 +22,13 @@ public Plugin:myinfo =
 	name = "Teamflip",
 	author = "purpletreefactory, epilimic",
 	description = "coinflip, but for teams!",
-	version = "1.0.1.0.1.0",
+	version = "1.0.1.0.1.4",
 	url = "http://www.sourcemod.net/"
 }
  
 public OnPluginStart()
 {
+	LoadTranslations("teamflip.phrases");
 	delay_time = CreateConVar("teamflip_delay","-1", "Time delay in seconds between allowed teamflips. Set at -1 if no delay at all is desired.");
 
 	RegConsoleCmd("sm_teamflip", Command_teamflip);
@@ -43,15 +45,15 @@ Action:Command_teamflip(client, args)
 		GetClientName(client, client_name, sizeof(client_name)); // Gets the client_name of the person using the command
 		
 		if(result_int == 0)
-			PrintToChatAll("\x01[\x05Teamflip\x01] \x03%s\x01 flipped a team and is on the \x03Survivor \x01team!", client_name); // Here {green} is actually yellow
+			CPrintToChatAll("%t", "SurvivorTeam", client_name); // Here {green} is actually yellow
 		else
-			PrintToChatAll("\x01[\x05Teamflip\x01] \x03%s\x01 flipped a team and is on the \x03Infected \x01team!", client_name);
+			CPrintToChatAll("%t", "InfectedTeam", client_name);
 		
 		previous_timeC = current_timeC; // Update the previous time
 	}
 	else
 	{
-		PrintToConsole(client, "[Teamflip] Whoa there buddy, slow down. Wait at least %d seconds.", GetConVarInt(delay_time));
+		PrintToConsole(client, "%T", "TeamDelay", client, GetConVarInt(delay_time));
 	}
 	
 	return Plugin_Handled;

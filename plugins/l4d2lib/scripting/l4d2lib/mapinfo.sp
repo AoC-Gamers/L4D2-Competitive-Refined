@@ -134,7 +134,7 @@ static bool MI_SelectForEdit(int client)
 {
 	if (g_hMIData == null || !g_Runtime.mapStarted)
 	{
-		ReplyToCommand(client, "[MI] MapInfo is unavailable.");
+		ReplyToCommand(client, "%T", "MapInfoUnavailable", client);
 		return false;
 	}
 	char map[PLATFORM_MAX_PATH];
@@ -148,8 +148,8 @@ static void MI_Save(int client)
 	g_hMIData.Rewind();
 	bool saved = g_hMIData.ExportToFile(g_sDataPath);
 	MI_KV_UpdateMapInfo();
-	if (saved) ReplyToCommand(client, "[MI] Updated %s.", g_sDataPath);
-	else ReplyToCommand(client, "[MI] Could not write %s.", g_sDataPath);
+	if (saved) ReplyToCommand(client, "%T", "MapInfoSaved", client, g_sDataPath);
+	else ReplyToCommand(client, "%T", "MapInfoWriteError", client, g_sDataPath);
 }
 
 Action MI_KV_CmdSave(int iClient, int iArgs)
@@ -165,7 +165,7 @@ Action MI_KV_CmdSave(int iClient, int iArgs)
 Action MI_KV_CmdSaveLoc(int iClient, int iArgs)
 {
 	if (!iClient) {
-		ReplyToCommand(iClient, "This command saves your current position, so it can only be used in-game.");
+		ReplyToCommand(iClient, "%T", "PositionInGame", iClient);
 		return Plugin_Handled;
 	}
 
@@ -177,7 +177,7 @@ Action MI_KV_CmdSaveLoc(int iClient, int iArgs)
 
 	if (!g_iIsInEditMode[iClient]) {
 		if (!iArgs) {
-			ReplyToCommand(iClient, "Move to the location of the medkits, then enter the point type (start_point or end_point)");
+			ReplyToCommand(iClient, "%T", "PointLocation", iClient);
 			return Plugin_Handled;
 		}
 
@@ -186,12 +186,12 @@ Action MI_KV_CmdSaveLoc(int iClient, int iArgs)
 
 		if (strcmp(sBuffer, "start_point", true) == 0) {
 			g_iIsInEditMode[iClient] = 1;
-			ReplyToCommand(iClient, "Move a few feet from the medkits and enter this command again to set the start_dist for this point");
+			ReplyToCommand(iClient, "%T", "StartDistance", iClient);
 		} else if (strcmp(sBuffer, "end_point", true) == 0) {
 			g_iIsInEditMode[iClient] = 2;
-			ReplyToCommand(iClient, "Move to the farthest point in the saferoom and enter this command again to set the end_dist for this point");
+			ReplyToCommand(iClient, "%T", "EndDistance", iClient);
 		} else {
-			ReplyToCommand(iClient, "Please enter the location type: start_point, end_point");
+			ReplyToCommand(iClient, "%T", "PointType", iClient);
 			return Plugin_Handled;
 		}
 
@@ -209,7 +209,7 @@ Action MI_KV_CmdSaveLoc(int iClient, int iArgs)
 		if (!MI_SelectForEdit(iClient)) return Plugin_Handled;
 		KvSetFloat(g_hMIData, "start_dist", fDistance);
 
-		ReplyToCommand(iClient, "Move to the farthest point in the saferoom and enter this command again to set start_extra_dist for this point");
+		ReplyToCommand(iClient, "%T", "ExtraDistance", iClient);
 
 	} else if (g_iIsInEditMode[iClient] == 2) {
 		g_iIsInEditMode[iClient] = 0;

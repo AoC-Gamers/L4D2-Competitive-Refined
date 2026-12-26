@@ -1,0 +1,31 @@
+"Phrases"
+{
+	"RoundExtra"
+	{
+		"#format"	"{1:i}"
+		"chi"		"第{olive}{1}{default}回合额外奖励"
+	}
+
+	"CurrentExtra"
+	{
+		"chi"		"当前额外奖励"
+	}
+
+	"DefibPenalty"
+	{
+		"#format"	"{1:d}"
+		"chi"		" (- {green}{1}{default} 除颤器罚分)"
+	}
+
+	"ExtraSet"
+	{
+		"#format"	"{1:i}"
+		"chi"		"额外奖励已设为：{green}{1}{default}"
+	}
+
+	"ExtraChange"
+	{
+		"#format"	"{1:s},{2:i}"
+		"chi"		"额外奖励变化：{1}{green}{2}{default}"
+	}
+}

@@ -1,0 +1,112 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"[{olive}CVar 추적{default}]"
+	}
+
+	"ForbiddenValue"
+	{
+		"ko"		"{olive}%N{default} 님이 {green}%s{default} = %s 설정으로 추방되었습니다(%t)."
+	}
+
+	"UnavailableConVar"
+	{
+		"ko"		"{olive}%N{default} 님의 클라이언트가 {green}%s{default} 값을 반환하지 않아 추방했습니다."
+	}
+
+	"KickForbiddenValue"
+	{
+		"ko"		"잘못된 설정 %s = %s"
+	}
+
+	"ExpectedValue"
+	{
+		"ko"		"필요한 값 %s"
+	}
+
+	"AllowedRange"
+	{
+		"ko"		"허용 범위 %s ~ %s"
+	}
+
+	"MinimumValue"
+	{
+		"ko"		"최솟값 %s"
+	}
+
+	"MaximumValue"
+	{
+		"ko"		"최댓값 %s"
+	}
+
+	"KickMissing"
+	{
+		"ko"		"클라이언트에 없는 ConVar: %s"
+	}
+
+	"KickProtected"
+	{
+		"ko"		"클라이언트에서 보호 중인 ConVar: %s"
+	}
+
+	"KickNotConVar"
+	{
+		"ko"		"클라이언트에서 %s 항목을 ConVar가 아닌 명령으로 인식했습니다"
+	}
+
+	"RuleSummary"
+	{
+		"ko"		"규칙 %d개, 추적 %t. 자세한 내용은 콘솔을 확인하세요."
+	}
+
+	"Enabled"
+	{
+		"ko"		"활성화"
+	}
+
+	"Disabled"
+	{
+		"ko"		"비활성화"
+	}
+
+	"RuleDetails"
+	{
+		"ko"		"%s%s 조치: %s"
+	}
+
+	"AddUsage"
+	{
+		"ko"		"사용법: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+	}
+
+	"RemoveUsage"
+	{
+		"ko"		"사용법: sm_cvar_tracking_remove <cvar>"
+	}
+
+	"RuleExists"
+	{
+		"ko"		"%s 항목이 이미 있습니다."
+	}
+
+	"InvalidRule"
+	{
+		"ko"		"%s의 범위 또는 조치가 잘못되었습니다."
+	}
+
+	"RuleAdded"
+	{
+		"ko"		"%s 규칙을 추가했습니다. 플러그인을 다시 불러오면 사라집니다."
+	}
+
+	"RuleMissing"
+	{
+		"ko"		"%s 규칙이 없습니다."
+	}
+
+	"RuleRemoved"
+	{
+		"ko"		"%s 규칙을 삭제했습니다. 플러그인을 다시 불러오면 복원됩니다."
+	}
+}

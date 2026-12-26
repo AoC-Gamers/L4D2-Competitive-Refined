@@ -1,5 +1,21 @@
 # Pause plugin changelog
 
+## 6.12.11 — 2026-12-26
+
+- Distinguish the pause initiator, team readiness and the countdown to resume play. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.
+
+## 6.12.10 — 2026-12-26
+
+- Clarify who paused the match, who is ready and when play resumes. Restore the color tags in the panel notices. Install the updated Spanish phrase file with the plugin.
+
+## 6.12.9 — 2026-12-26
+
+- Complete the Simplified Chinese, Simplified Chinese, Spanish, Japanese, Korean and Brazilian Portuguese translations. Install the full translations directory with the plugin. Use the localized team argument in Chinese pause notices.
+
+## 6.12.8 — 2026-12-26
+
+- Localize pause panels, initiator labels and team names for each viewer. Use the infected message when the infected team withdraws its ready status. Install the base and Spanish phrase files with the plugin.
+
 ## 6.12.7 — 2026-12-26
 
 - Define `PAUSE_LIBRARY_ONLY` before including `pause.inc` to import only `PAUSE_LIBRARY`. SourcePawn 1.12 reads the header once, so consumers that need the full API must omit this flag on the first include. Document public API parameters in the include.

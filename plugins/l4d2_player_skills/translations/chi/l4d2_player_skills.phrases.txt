@@ -1,0 +1,1479 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"chi"		"[{olive}技巧{default}]"
+	}
+
+	"Tag1"
+	{
+		"chi"		"[{olive}★{default}]"
+	}
+
+	"SkillsSummaryHeader"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{olive}{1}{default} 本图技巧统计："
+	}
+
+	"SkillsSummaryEmpty"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{olive}{1}{default} 在本图还没有技巧记录。"
+	}
+
+	"SkillsComparableTableUnavailable"
+	{
+		"chi"		"该队暂无可供比较的技巧数据。"
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"chi"		"信息已发送至你的控制台。"
+	}
+
+	"SkillsStatsUsage"
+	{
+		"chi"		"用法: sm_skills_stats <surv|infect|all>"
+	}
+
+	"SkillsLabelSkeet"
+	{
+		"chi"		"空爆"
+	}
+
+	"SkillsLabelSkeetMelee"
+	{
+		"chi"		"近战空爆"
+	}
+
+	"SkillsLabelDeadstop"
+	{
+		"chi"		"推停 Hunter"
+	}
+
+	"SkillsLabelPop"
+	{
+		"chi"		"秒爆"
+	}
+
+	"SkillsLabelLevel"
+	{
+		"chi"		"斩牛"
+	}
+
+	"SkillsLabelCrown"
+	{
+		"chi"		"秒 Witch"
+	}
+
+	"SkillsLabelTongueCut"
+	{
+		"chi"		"断舌"
+	}
+
+	"SkillsLabelSelfClear"
+	{
+		"chi"		"自救"
+	}
+
+	"SkillsLabelInstaKill"
+	{
+		"chi"		"秒杀"
+	}
+
+	"SkillsLabelDeathSetup"
+	{
+		"chi"		"致死助攻"
+	}
+
+	"SkillsLabelPinClear"
+	{
+		"chi"		"解控"
+	}
+
+	"SkillsLabelBHop"
+	{
+		"chi"		"连跳"
+	}
+
+	"SkillsLabelHunterHighPounce"
+	{
+		"chi"		"Hunter 高扑"
+	}
+
+	"SkillsLabelJockeyHighLeap"
+	{
+		"chi"		"Jockey 高跳"
+	}
+
+	"SkillsLabelVomit"
+	{
+		"chi"		"呕吐"
+	}
+
+	"SkillsLabelCarAlarm"
+	{
+		"chi"		"汽车警报"
+	}
+
+	"SkillsLabelRockSkeet"
+	{
+		"chi"		"空爆飞石"
+	}
+
+	"SkillsLabelBowl"
+	{
+		"chi"		"撞飞"
+	}
+
+	"SkillsLabelJumpStop"
+	{
+		"chi"		"推停 Jockey"
+	}
+
+	"SkillsLabelJockeySkeetMelee"
+	{
+		"chi"		"近战空爆 Jockey"
+	}
+
+	"SkillsLabelJockeySkeet"
+	{
+		"chi"		"空爆 Jockey"
+	}
+
+	"ShoveAttempt"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue}试图推开{olive}{2}{blue}。"
+	}
+
+	"SkeetSingleShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"chi"		"{olive}{1}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}{3}/{4}{blue})，助攻：{olive}{5}{blue}。"
+	}
+
+	"SkeetMultiShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"chi"		"{olive}{1}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}{3}/{4}{blue})，助攻：{olive}{5}{blue}。"
+	}
+
+	"SkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"chi"		"{olive}{1}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}{3}/{4}{blue})。"
+	}
+
+	"SkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"chi"		"{olive}{1}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}{3}/{4}{blue})。"
+	}
+
+	"SkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue} {green}近战空爆{blue}了 {olive}{2}{blue}。"
+	}
+
+	"SkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue} {green}近战空爆{blue}了 {olive}{2}{blue} ({green}完美{blue})。"
+	}
+
+	"SkeetMeleeStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"{olive}{1}{blue} {green}近战空爆{blue}了 {olive}{2}{blue} ({green}{3}{blue})。"
+	}
+
+	"SkeetMeleeStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"chi"		"{olive}{1}{blue} {green}近战空爆{blue}了 {olive}{2}{blue} ({green}{3}{blue})，助攻：{olive}{4}{blue}。"
+	}
+
+	"HunterSkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"chi"		"{olive}{1}{blue} 用 {green}{3}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}{4}{blue})。"
+	}
+
+	"HunterSkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"chi"		"{olive}{1}{blue} 用 {green}{3}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}完美{blue})。"
+	}
+
+	"HunterSkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"chi"		"{olive}{1}{blue} 用 {green}{3}{blue} {green}爆头空爆{blue}了 {olive}{2}{blue} ({green}{4}{blue})。"
+	}
+
+	"HunterSkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"chi"		"{olive}{1}{blue} 用 {green}{3}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}{4}{blue})，助攻：{olive}{5}{blue}。"
+	}
+
+	"HunterSkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"chi"		"{olive}{1}{blue} 用 {green}{3}{blue} {green}爆头空爆{blue}了 {olive}{2}{blue} ({green}{4}{blue})，助攻：{olive}{5}{blue}。"
+	}
+
+	"PerfectSkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}完美{blue})。"
+	}
+
+	"PerfectSkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}完美{blue})。"
+	}
+
+	"HunterDeadstop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue} 推停了 {olive}{2}{blue} 的{green}飞扑{blue}。"
+	}
+
+	"HunterHighPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"chi"		"{olive}{1}{red} {green}高扑{red}命中 {olive}{2}{red}（伤害 {green}{3}{red}，高度 {green}{4}{red}）。"
+	}
+
+	"HunterIncapPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"chi"		"{olive}{1}{red} 想{green}高扑{red} {olive}{2}{red}，但对方已倒地（伤害 {green}{3}{red}，高度 {green}{4}{red}）。"
+	}
+
+	"JockeyHighLeap"
+	{
+		"#format"	"{1:s},{2:s},{3:.0f}"
+		"chi"		"{olive}{1}{red} 从高处{green}骑上{red}了 {olive}{2}{red}（高度 {green}{3}{red}）。"
+	}
+
+	"SmokerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{red} 让 {olive}{2}{red} 挂边了。"
+	}
+
+	"JockeyLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{red} 让 {olive}{2}{red} 挂边了。"
+	}
+
+	"JockeyJumpStop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue} 推停了 {olive}{2}{blue} 的{green}飞跳{blue}。"
+	}
+
+	"JockeySkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue} {green}近战空爆{blue}了 {olive}{2}{blue}。"
+	}
+
+	"JockeySkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue} {green}近战空爆{blue}了 {olive}{2}{blue} ({green}完美{blue})。"
+	}
+
+	"JockeySkeet"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"{olive}{1}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}{3}{blue})。"
+	}
+
+	"JockeySkeetPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}完美{blue})。"
+	}
+
+	"JockeySkeetAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"chi"		"{olive}{1}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}{3}{blue})，助攻：{olive}{4}{blue}。"
+	}
+
+	"JockeySkeetHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"{olive}{1}{blue} {green}爆头空爆{blue}了 {olive}{2}{blue} ({green}{3}{blue})。"
+	}
+
+	"JockeySkeetHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"chi"		"{olive}{1}{blue} {green}爆头空爆{blue}了 {olive}{2}{blue} ({green}{3}{blue})，助攻：{olive}{4}{blue}。"
+	}
+
+	"JockeySkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"chi"		"{olive}{1}{blue} 用 {green}{3}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}{4}{blue})。"
+	}
+
+	"JockeySkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"chi"		"{olive}{1}{blue} 用 {green}{3}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}完美{blue})。"
+	}
+
+	"JockeySkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"chi"		"{olive}{1}{blue} 用 {green}{3}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}{4}{blue})，助攻：{olive}{5}{blue}。"
+	}
+
+	"JockeySkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"chi"		"{olive}{1}{blue} 用 {green}{3}{blue} {green}爆头空爆{blue}了 {olive}{2}{blue} ({green}{4}{blue})。"
+	}
+
+	"JockeySkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"chi"		"{olive}{1}{blue} 用 {green}{3}{blue} {green}爆头空爆{blue}了 {olive}{2}{blue} ({green}{4}{blue})，助攻：{olive}{5}{blue}。"
+	}
+
+	"SpecialPinClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"{olive}{1}{blue} 打断了 {olive}{2}{blue} 的控制，{green}救下{blue}了 {olive}{3}{blue}。"
+	}
+
+	"SpecialPinClearShove"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"{olive}{1}{blue}{green}推开{blue}{olive}{2}{blue}，救下{olive}{3}{blue}。"
+	}
+
+	"SpecialPinClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"chi"		"{olive}{1}{blue}击杀{olive}{2}{blue}（{green}{3}{blue}），救下{olive}{4}{blue}。"
+	}
+
+	"SpecialPinClearKillHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"chi"		"{olive}{1}{blue}{green}爆头{blue}击杀{olive}{2}{blue}（{green}{3}{blue}），救下{olive}{4}{blue}。"
+	}
+
+	"SmokerSpecialPinClearShot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"{olive}{1}{blue}{green}射断{blue}{olive}{2}{blue}的舌头，救下{olive}{3}{blue}。"
+	}
+
+	"SmokerSpecialPinClearCut"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"{olive}{1}{blue}{green}切断{blue}{olive}{2}{blue}的舌头，救下{olive}{3}{blue}。"
+	}
+
+	"SmokerTongueCut"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue}{green}切断{blue}了{olive}{2}{blue}的舌头。"
+	}
+
+	"SmokerTongueCutShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue}{green}射断{blue}了{olive}{2}{blue}的舌头。"
+	}
+
+	"SmokerTongueCutWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"chi"		"{olive}{1}{blue}用{olive}{3}{blue}{green}切断{blue}了{olive}{2}{blue}的舌头。"
+	}
+
+	"SmokerSelfClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"chi"		"{olive}{1}{blue}从{olive}{2}{blue}手中{green}自救{blue}成功（{green}{3}/{4}{blue}）。"
+	}
+
+	"SmokerSelfClearKillAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"chi"		"{olive}{1}{blue}从{olive}{2}{blue}手中{green}自救{blue}成功（{green}{3}/{4}{blue}），助攻：{olive}{5}{blue}。"
+	}
+
+	"SmokerSelfClearHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"chi"		"{olive}{1}{blue}{green}爆头自救{blue}，摆脱{olive}{2}{blue}（{green}{3}/{4}{blue}）。"
+	}
+
+	"SmokerSelfClearHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"chi"		"{olive}{1}{blue}{green}爆头自救{blue}，摆脱{olive}{2}{blue}（{green}{3}/{4}{blue}），助攻：{olive}{5}{blue}。"
+	}
+
+	"SmokerSelfClearShove"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue}推开{olive}{2}{blue}{green}自救{blue}成功。"
+	}
+
+	"SmokerSelfClearShoveAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"{olive}{1}{blue}推开{olive}{2}{blue}{green}自救{blue}成功，助攻：{olive}{3}{blue}。"
+	}
+
+	"BoomerPopBot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue} 仅用 {green}{2}{blue} 秒就秒掉了 {olive}Boomer (AI){blue}。"
+	}
+
+	"BoomerPopBotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"{olive}{1}{blue} 仅用 {green}{2}{blue} 秒就秒掉了 {olive}Boomer (AI){blue}，助攻：{olive}{3}{blue}。"
+	}
+
+	"BoomerPopBotHeadshot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue} 仅用 {green}{2}{blue} 秒就{green}爆头{blue}秒掉了 {olive}Boomer (AI){blue}。"
+	}
+
+	"BoomerPopBotHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"{olive}{1}{blue} 仅用 {green}{2}{blue} 秒就{green}爆头{blue}秒掉了 {olive}Boomer (AI){blue}，助攻：{olive}{3}{blue}。"
+	}
+
+	"BoomerPopPlayer"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"{olive}{1}{blue} 仅用 {green}{3}{blue} 秒就秒掉了 {olive}{2}{blue}。"
+	}
+
+	"BoomerPopPlayerAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"chi"		"{olive}{1}{blue} 仅用 {green}{3}{blue} 秒就秒掉了 {olive}{2}{blue}，助攻：{olive}{4}{blue}。"
+	}
+
+	"BoomerPopPlayerHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"{olive}{1}{blue} 仅用 {green}{3}{blue} 秒就{green}爆头{blue}秒掉了 {olive}{2}{blue}。"
+	}
+
+	"BoomerPopPlayerHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"chi"		"{olive}{1}{blue} 仅用 {green}{3}{blue} 秒就{green}爆头{blue}秒掉了 {olive}{2}{blue}，助攻：{olive}{4}{blue}。"
+	}
+
+	"BoomerVomitLandedSingle"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{olive}{1}{red}吐中了{green}{2}{red}名生还者。"
+	}
+
+	"BoomerVomitLandedMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{olive}{1}{red}吐中了{green}{2}{red}名生还者。"
+	}
+
+	"ChargerLevel"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue} {green}斩牛{blue}成功，砍翻了 {olive}{2}{blue}。"
+	}
+
+	"ChargerLevelClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"{olive}{1}{blue} {green}斩牛{blue}成功，砍翻了 {olive}{2}{blue}，救下{olive}{3}{blue}。"
+	}
+
+	"ChargerLevelAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"{olive}{1}{blue} {green}斩牛{blue}成功，砍翻了 {olive}{2}{blue}，助攻：{olive}{3}{blue}。"
+	}
+
+	"ChargerLevelAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"chi"		"{olive}{1}{blue} {green}斩牛{blue}成功，砍翻了 {olive}{2}{blue}，救下{olive}{3}{blue}，助攻：{olive}{4}{blue}。"
+	}
+
+	"ChargerLevelStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"{olive}{1}{blue} {green}斩牛{blue}成功，砍翻了 {olive}{2}{blue} ({green}{3}{blue})。"
+	}
+
+	"ChargerLevelStatClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"chi"		"{olive}{1}{blue} {green}斩牛{blue}成功，砍翻了 {olive}{2}{blue} ({green}{3}{blue})，救下{olive}{4}{blue}。"
+	}
+
+	"ChargerLevelStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"chi"		"{olive}{1}{blue} {green}斩牛{blue}成功，砍翻了 {olive}{2}{blue} ({green}{3}{blue})，助攻：{olive}{4}{blue}。"
+	}
+
+	"ChargerLevelStatAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
+		"chi"		"{olive}{1}{blue} {green}斩牛{blue}成功，砍翻了 {olive}{2}{blue} ({green}{3}{blue})，救下{olive}{4}{blue}，助攻：{olive}{5}{blue}。"
+	}
+
+	"ChargerLevelPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue} {green}斩牛{blue}成功，砍翻了 {olive}{2}{blue} ({green}完美{blue})。"
+	}
+
+	"ChargerLevelPerfectClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"{olive}{1}{blue} {green}斩牛{blue}成功，砍翻了 {olive}{2}{blue}，救下{olive}{3}{blue} ({green}完美{blue})。"
+	}
+
+	"ChargerBowl"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{olive}{1}{blue}{green}撞飞{blue}了{green}{2}{blue}。"
+	}
+
+	"ChargerBowlPair"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"{olive}{1}{blue}{green}撞飞{blue}了{olive}{2}{blue}和{olive}{3}{blue}。"
+	}
+
+	"ChargerBowlTeam"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{olive}{1}{blue}{green}撞飞{blue}了{green}全队{blue}。"
+	}
+
+	"ChargerClawSummary"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"chi"		"{olive}{1}{blue}爪击命中{green}{2}{blue}次：{olive}{3}{blue}。"
+	}
+
+	"SkillAssistSuffix"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{blue}，助攻：{olive}{1}{blue}"
+	}
+
+	"ChargerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{red} 让 {olive}{2}{red} 挂边了。"
+	}
+
+	"ChargerDeathSetupIncap"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{red}击倒了{olive}{2}{red}。"
+	}
+
+	"TankLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{red} 让 {olive}{2}{red} 挂边了。"
+	}
+
+	"CarAlarmTriggered"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{olive}{1}{blue}触发了{green}汽车警报{blue}。"
+	}
+
+	"CarAlarmHit"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{olive}{1}{blue} 触发了{green}汽车警报{blue}（击打）。"
+	}
+
+	"CarAlarmHitAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue} 触发了{green}汽车警报{blue}（击打，起因：{olive}{2}{blue}）。"
+	}
+
+	"CarAlarmHitIndirect"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{olive}{1}{blue} 间接触发了{green}汽车警报{blue}（击打）。"
+	}
+
+	"CarAlarmHitForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue} 间接触发了{green}汽车警报{blue}（击打，起因：{olive}{2}{blue}）。"
+	}
+
+	"CarAlarmTouched"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{olive}{1}{blue} 触发了{green}汽车警报{blue}（碰触）。"
+	}
+
+	"CarAlarmTouchedAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue} 触发了{green}汽车警报{blue}（碰触，起因：{olive}{2}{blue}）。"
+	}
+
+	"CarAlarmTouchedIndirect"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{olive}{1}{blue} 间接触发了{green}汽车警报{blue}（碰触）。"
+	}
+
+	"CarAlarmTouchedForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue} 间接触发了{green}汽车警报{blue}（碰触，起因：{olive}{2}{blue}）。"
+	}
+
+	"CarAlarmExplosion"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{olive}{1}{blue} 触发了{green}汽车警报{blue}（爆炸）。"
+	}
+
+	"CarAlarmExplosionAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue} 触发了{green}汽车警报{blue}（爆炸，起因：{olive}{2}{blue}）。"
+	}
+
+	"CarAlarmExplosionIndirect"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{olive}{1}{blue} 间接触发了{green}汽车警报{blue}（爆炸）。"
+	}
+
+	"CarAlarmExplosionForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue} 间接触发了{green}汽车警报{blue}（爆炸，起因：{olive}{2}{blue}）。"
+	}
+
+	"CarAlarmBoomer"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{olive}{1}{blue}因Boomer的影响触发了{green}汽车警报{blue}。"
+	}
+
+	"CarAlarmBoomerAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue}因{olive}{2}{blue}的影响触发了{green}汽车警报{blue}。"
+	}
+
+	"BunnyHopStreakSingle"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"chi"		"{olive}{1}{blue} {green}连跳{blue} {green}{2}{blue} 次，最高速度 {green}{3}{blue}。"
+	}
+
+	"BunnyHopStreakMulti"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"chi"		"{olive}{1}{blue} {green}连跳{blue} {green}{2}{blue} 次，最高速度 {green}{3}{blue}。"
+	}
+
+	"WitchCrown"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{blue}{green}秒杀{blue}了 {olive}Witch{blue}（{green}{2}{blue}）。"
+	}
+
+	"WitchCrownPerfect"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{olive}{1}{blue}{green}秒杀{blue}了 {olive}Witch{blue}（{green}完美{blue}）。"
+	}
+
+	"WitchCrownAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"{olive}{1}{blue}{green}秒杀{blue}了 {olive}Witch{blue}（{green}{2}{blue}），助攻：{olive}{3}{blue}。"
+	}
+
+	"TankRockSkeet"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{olive}{1}{blue} {green}空爆{blue}了 Tank 的石头！"
+	}
+
+	"TankRockSkeetMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{olive}{1}{blue} {green}空爆{blue}了 Tank 的石头 {green}[x{2}]{blue}！"
+	}
+
+	"TankRockHit"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{olive}{1}{red}被 Tank 的石头砸中。"
+	}
+
+	"TankRockHitMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{olive}{1}{red} 被 Tank 的石头砸中 {green}{2}{red} 次。"
+	}
+
+	"SpecialInfectedKillLead"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"{olive}{1}{blue}被{olive}{2}{blue}击杀（{green}{3}{blue}）"
+	}
+
+	"SpecialInfectedKillLeadHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"{olive}{1}{blue}被{olive}{2}{blue}{green}爆头{blue}击杀（{green}{3}{blue}）"
+	}
+
+	"SpecialInfectedKillAssistHead"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{blue}，助攻：{olive}{1}{blue}（{green}{2}{blue}）"
+	}
+
+	"SpecialInfectedKillAssistTail"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{blue}, {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"BossTankHealthRemaining"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{blue}Tank {default}({olive}{1}{default}) 剩余 HP：{green}{2}{default}。"
+	}
+
+	"BossTankHealthRemainingTime"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"chi"		"{blue}Tank {default}({olive}{1}{default}) 剩余 HP：{green}{2}{default} {blue}[{green}{3}{blue}]{default}:"
+	}
+
+	"BossTankHealthRemainingTimeRocks"
+	{
+		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
+		"chi"		"{blue}Tank {default}({olive}{1}{default}) 剩余 HP：{green}{2}{default} {blue}[{green}{3}{blue}] [{blue}投石 {green}{4}/{5}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitle"
+	{
+		"#format"	"{1:s}"
+		"chi"		"对 {blue}Tank {default}({olive}{1}{default}) 造成的{blue}伤害{default}:"
+	}
+
+	"BossTankDamageTitleTime"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"对 {blue}Tank {default}({olive}{1}{default}) 造成的{blue}伤害{default} {blue}[{green}{2}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitleTimeRocks"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"chi"		"对 {blue}Tank {default}({olive}{1}{default}) 造成的{blue}伤害{default} {blue}[{green}{2}{blue}] [{blue}投石 {green}{3}/{4}{blue}]{default}:"
+	}
+
+	"BossWitchHealthRemaining"
+	{
+		"#format"	"{1:d}"
+		"chi"		"{blue}Witch 剩余 HP：{green}{1}{blue}。"
+	}
+
+	"BossWitchHealthRemainingIncap"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"{red}Witch 击倒了{olive}{1}{red}，剩余 HP：{green}{2}{red}。"
+	}
+
+	"BossWitchDamageTitle"
+	{
+		"chi"		"{blue}对 Witch 造成的伤害："
+	}
+
+	"BossDamageEntry"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"chi"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3}"
+	}
+
+	"BossDamageEntryRockSkeet"
+	{
+		"#format"	"{1:d},{2:d},{3:s},{4:d}"
+		"chi"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {blue}[{green}空爆飞石 {4}{blue}]"
+	}
+
+	"BossDamageEntryCrown"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"chi"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {green}(秒 Witch){default}"
+	}
+
+	"BossWitchDamageCombined"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"chi"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {green}{3}"
+	}
+
+	"BossWitchDamageCombinedName"
+	{
+		"chi"		"其他生还者"
+	}
+
+	"WitchKilledByTank"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{blue}Tank {default}({olive}{1}{default}) 击杀了{olive}Witch{blue}。"
+	}
+
+	"WitchKilledByWorld"
+	{
+		"chi"		"{olive}Witch {blue}死于地图伤害。"
+	}
+
+	"SurvivorSkills"
+	{
+		"chi"		"技巧 -- 生还者"
+	}
+
+	"InfectedSkills"
+	{
+		"chi"		"技巧 -- 感染者"
+	}
+
+	"SkillsModeContext"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"模式：{1} | 范围：{2}"
+	}
+
+	"SkillsMode"
+	{
+		"#format"	"{1:s}"
+		"chi"		"模式：{1}"
+	}
+
+	"SkillsMetric"
+	{
+		"chi"		"指标"
+	}
+
+	"SkillsAI"
+	{
+		"chi"		"电脑"
+	}
+
+	"MetricSkeets"
+	{
+		"chi"		"空爆"
+	}
+
+	"MetricSkeetPerfect"
+	{
+		"chi"		"完美空爆"
+	}
+
+	"MetricSkeetMelees"
+	{
+		"chi"		"近战空爆"
+	}
+
+	"MetricDeadstops"
+	{
+		"chi"		"推停 Hunter"
+	}
+
+	"MetricJockeyJumpStops"
+	{
+		"chi"		"推停 Jockey"
+	}
+
+	"MetricJockeySkeetMelees"
+	{
+		"chi"		"近战空爆 Jockey"
+	}
+
+	"MetricJockeySkeets"
+	{
+		"chi"		"空爆 Jockey"
+	}
+
+	"MetricTongueCuts"
+	{
+		"chi"		"断舌"
+	}
+
+	"MetricSmokerClears"
+	{
+		"chi"		"断舌救人"
+	}
+
+	"MetricSpecialClears"
+	{
+		"chi"		"解控救人"
+	}
+
+	"MetricBoomerPops"
+	{
+		"chi"		"秒胖"
+	}
+
+	"MetricChargerLevels"
+	{
+		"chi"		"斩牛"
+	}
+
+	"MetricLevelPerfect"
+	{
+		"chi"		"完美斩牛"
+	}
+
+	"MetricWitchCrowns"
+	{
+		"chi"		"秒 Witch"
+	}
+
+	"MetricTankRockSkeets"
+	{
+		"chi"		"空爆飞石"
+	}
+
+	"MetricBunnyHopStreaks"
+	{
+		"chi"		"连跳"
+	}
+
+	"MetricCarAlarms"
+	{
+		"chi"		"汽车警报"
+	}
+
+	"MetricSpecialInfectedKills"
+	{
+		"chi"		"击杀特感"
+	}
+
+	"MetricHunterPounces"
+	{
+		"chi"		"Hunter 飞扑"
+	}
+
+	"MetricHunterPounceBest"
+	{
+		"chi"		"最佳飞扑"
+	}
+
+	"MetricJockeyPounces"
+	{
+		"chi"		"Jockey 骑乘"
+	}
+
+	"MetricJockeyPounceBest"
+	{
+		"chi"		"最佳骑乘"
+	}
+
+	"MetricJockeyLedgeHangs"
+	{
+		"chi"		"Jockey 挂边"
+	}
+
+	"MetricSmokerLedgeHangs"
+	{
+		"chi"		"Smoker 挂边"
+	}
+
+	"MetricBoomerVomit"
+	{
+		"chi"		"呕吐"
+	}
+
+	"MetricBoomerVomitTargets"
+	{
+		"chi"		"吐中人数"
+	}
+
+	"MetricBoomerVomitPerfect"
+	{
+		"chi"		"吐中全队"
+	}
+
+	"MetricBoomerVomitBest"
+	{
+		"chi"		"单次最多吐中"
+	}
+
+	"MetricChargerInstaKills"
+	{
+		"chi"		"Charger 秒杀"
+	}
+
+	"MetricChargerDeathSetups"
+	{
+		"chi"		"Charger 致死助攻"
+	}
+
+	"MetricChargerLedgeHangs"
+	{
+		"chi"		"Charger 挂边"
+	}
+
+	"MetricChargerBowls"
+	{
+		"chi"		"撞飞"
+	}
+
+	"MetricChargerBowlTargets"
+	{
+		"chi"		"撞飞人数"
+	}
+
+	"MetricChargerBowlBest"
+	{
+		"chi"		"单次最多撞飞"
+	}
+
+	"MetricTankRockHits"
+	{
+		"chi"		"投石命中"
+	}
+
+	"MetricTankLedgeHangs"
+	{
+		"chi"		"Tank 挂边"
+	}
+
+	"GroupBosses"
+	{
+		"chi"		"[首领]"
+	}
+
+	"GroupMisc"
+	{
+		"chi"		"[其他]"
+	}
+
+	"WeaponNone"
+	{
+		"chi"		"无"
+	}
+
+	"WeaponPistol"
+	{
+		"chi"		"手枪"
+	}
+
+	"WeaponUzi"
+	{
+		"chi"		"Uzi"
+	}
+
+	"WeaponPump"
+	{
+		"chi"		"木喷"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"chi"		"连喷"
+	}
+
+	"WeaponM16"
+	{
+		"chi"		"M-16"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"chi"		"猎枪"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"chi"		"消音 SMG"
+	}
+
+	"WeaponChrome"
+	{
+		"chi"		"铁喷"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"chi"		"SCAR"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"chi"		"军用狙击步枪"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"chi"		"SPAS"
+	}
+
+	"WeaponFirstAidKit"
+	{
+		"chi"		"急救包"
+	}
+
+	"WeaponMolotov"
+	{
+		"chi"		"燃烧瓶"
+	}
+
+	"WeaponPipeBomb"
+	{
+		"chi"		"土制炸弹"
+	}
+
+	"WeaponPills"
+	{
+		"chi"		"止痛药"
+	}
+
+	"WeaponGascan"
+	{
+		"chi"		"汽油桶"
+	}
+
+	"WeaponPropaneTank"
+	{
+		"chi"		"丙烷罐"
+	}
+
+	"WeaponOxygenTank"
+	{
+		"chi"		"氧气瓶"
+	}
+
+	"WeaponMelee"
+	{
+		"chi"		"近战"
+	}
+
+	"WeaponChainsaw"
+	{
+		"chi"		"电锯"
+	}
+
+	"WeaponGrenadeLauncher"
+	{
+		"chi"		"榴弹发射器"
+	}
+
+	"WeaponAmmoPack"
+	{
+		"chi"		"弹药包"
+	}
+
+	"WeaponAdrenaline"
+	{
+		"chi"		"肾上腺素"
+	}
+
+	"WeaponDefibrillator"
+	{
+		"chi"		"除颤器"
+	}
+
+	"WeaponBileBomb"
+	{
+		"chi"		"胆汁瓶"
+	}
+
+	"WeaponAK47"
+	{
+		"chi"		"AK-47"
+	}
+
+	"WeaponGnome"
+	{
+		"chi"		"花园侏儒"
+	}
+
+	"WeaponColaBottles"
+	{
+		"chi"		"可乐瓶"
+	}
+
+	"WeaponFireworks"
+	{
+		"chi"		"烟花"
+	}
+
+	"WeaponIncendiaryAmmoPack"
+	{
+		"chi"		"燃烧弹包"
+	}
+
+	"WeaponExplosiveAmmoPack"
+	{
+		"chi"		"高爆弹包"
+	}
+
+	"WeaponMagnum"
+	{
+		"chi"		"马格南"
+	}
+
+	"WeaponMP5"
+	{
+		"chi"		"MP5"
+	}
+
+	"WeaponSG552"
+	{
+		"chi"		"SG552"
+	}
+
+	"WeaponAWP"
+	{
+		"chi"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"chi"		"Scout"
+	}
+
+	"WeaponM60"
+	{
+		"chi"		"M60"
+	}
+
+	"WeaponTankClaw"
+	{
+		"chi"		"Tank 铁拳"
+	}
+
+	"WeaponHunterClaw"
+	{
+		"chi"		"Hunter 爪击"
+	}
+
+	"WeaponChargerClaw"
+	{
+		"chi"		"Charger 爪击"
+	}
+
+	"WeaponBoomerClaw"
+	{
+		"chi"		"Boomer 爪击"
+	}
+
+	"WeaponSmokerClaw"
+	{
+		"chi"		"Smoker 爪击"
+	}
+
+	"WeaponSpitterClaw"
+	{
+		"chi"		"Spitter 爪击"
+	}
+
+	"WeaponJockeyClaw"
+	{
+		"chi"		"Jockey 爪击"
+	}
+
+	"WeaponMachinegun"
+	{
+		"chi"		"机枪"
+	}
+
+	"WeaponVomit"
+	{
+		"chi"		"呕吐"
+	}
+
+	"WeaponSplat"
+	{
+		"chi"		"撞击"
+	}
+
+	"WeaponPounce"
+	{
+		"chi"		"飞扑"
+	}
+
+	"WeaponLounge"
+	{
+		"chi"		"冲撞"
+	}
+
+	"WeaponPull"
+	{
+		"chi"		"拖拽"
+	}
+
+	"WeaponChoke"
+	{
+		"chi"		"勒颈"
+	}
+
+	"WeaponRock"
+	{
+		"chi"		"石块"
+	}
+
+	"WeaponPhysics"
+	{
+		"chi"		"物理伤害"
+	}
+
+	"WeaponAmmo"
+	{
+		"chi"		"弹药"
+	}
+
+	"WeaponUpgradeItem"
+	{
+		"chi"		"升级道具"
+	}
+
+	"WeaponUnknown"
+	{
+		"chi"		"武器"
+	}
+
+	"SkillsInGame"
+	{
+		"#format"	"{1:s}"
+		"chi"		"请在游戏内使用 {1}。"
+	}
+
+	"SkillsDisabled"
+	{
+		"chi"		"{red}插件已禁用。{default}"
+	}
+
+	"SkillsOthers"
+	{
+		"chi"		"其他人"
+	}
+
+	"SkillsDisconnected"
+	{
+		"chi"		"已断开连接"
+	}
+
+	"SkillsMultiple"
+	{
+		"chi"		"多名玩家"
+	}
+
+	"SkillsCustom"
+	{
+		"chi"		"自定义队伍"
+	}
+
+	"ChargerImpact"
+	{
+		"chi"		"撞击"
+	}
+
+	"ChargerSlam"
+	{
+		"chi"		"砸地"
+	}
+
+	"ChargerFall"
+	{
+		"chi"		"坠落"
+	}
+
+	"ChargerHeight"
+	{
+		"#format"	"{1:.0f}"
+		"chi"		"高度：{1}"
+	}
+
+	"ChargerInstant"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"{olive}{1} {green}秒杀{red}了 {olive}{2}{3}{red}。"
+	}
+
+	"ChargerInstantAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"chi"		"{olive}{1} {red}在 {olive}{4} {red}的协助下{green}秒杀{red}了 {olive}{2}{3}{red}。"
+	}
+
+	"ModeNameUnknown"
+	{
+		"chi"		"未知"
+	}
+
+	"ModeNameVersus"
+	{
+		"chi"		"对抗"
+	}
+
+	"ModeNameSurvival"
+	{
+		"chi"		"生存"
+	}
+
+	"ModeNameCoop"
+	{
+		"chi"		"合作"
+	}
+
+	"ModeNameScavenge"
+	{
+		"chi"		"清道夫"
+	}
+
+	"Tag2"
+	{
+		"chi"		"[{olive}★★{default}]"
+	}
+
+	"Tag3"
+	{
+		"chi"		"[{olive}★★★{default}]"
+	}
+}

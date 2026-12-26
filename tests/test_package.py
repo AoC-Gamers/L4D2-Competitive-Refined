@@ -18,6 +18,9 @@ from scripts.package import base, clean_base, publication, runtime
 from scripts.package.artifact import GAME, check_runtime, permissions, source_notices
 
 
+TRANSLATION_LANGUAGES = ("chi", "es", "jp", "ko", "pt")
+
+
 class PackageTests(unittest.TestCase):
     def test_layout(self):
         self.assertEqual(str(GAME), "competitive")
@@ -235,6 +238,104 @@ class PublicationTests(unittest.TestCase):
                     root = item.root / folder
                     actual = {p.relative_to(root).as_posix() for p in root.rglob("*") if p.is_file()}
                     self.assertEqual(set(item.spec.get(folder, [])), actual, str(root))
+
+    def test_translation_languages(self):
+        for item in components().values():
+            files = item.spec.get("translations", [])
+            bases = [name for name in files if "/" not in name]
+            expected = bases + [f"{lang}/{name}" for lang in TRANSLATION_LANGUAGES for name in bases]
+            with self.subTest(component=item.root):
+                self.assertCountEqual(files, expected)
+            for name in files:
+                path = item.root / "translations" / name
+                with self.subTest(path=path):
+                    self.assertIn(path.name, files)
+                    language = "en" if name == path.name else path.parent.name
+                    if language == "en":
+                        self.assertEqual(name, path.name)
+                    else:
+                        self.assertEqual(name, f"{language}/{path.name}")
+                    source = path.read_text(encoding="utf-8-sig")
+                    codes = re.findall(r'^[ \t]*"([^"#\n]+)"[ \t]+"', source, re.M)
+                    self.assertEqual(set(codes), {language})
+
+    def test_player_message_formats(self):
+        # BuiltinVotes displays its second argument verbatim, including untranslated keys.
+        literal_vote = re.compile(r'\bDisplayBuiltinVotePass2?\s*\([^,()]+,\s*"[^"]+"')
+        # Check format strings that already use translations but still embed prose or argument names.
+        translated = re.compile(r'"((?:\\.|[^"\\\n])*?%[tT](?:\\.|[^"\\\n])*)"')
+        prose = re.compile(r"\b[A-Za-z]{2,}\s+[A-Za-z]{2,}\b|<[a-zA-Z][a-zA-Z0-9_]*>")
+        for item in components().values():
+            if item.kind != "plugins":
+                continue
+            for path in (item.root / "scripting").rglob("*"):
+                if path.suffix not in (".sp", ".inc"):
+                    continue
+                source = path.read_text(encoding="utf-8-sig")
+                source = re.sub(r'"(?:\\.|[^"\\])*"|//[^\n]*|/\*.*?\*/',
+                                lambda m: m[0] if m[0].startswith('"') else " ", source, flags=re.S)
+                with self.subTest(path=path):
+                    self.assertNotRegex(source, literal_vote)
+                    for fmt in translated.findall(source):
+                        self.assertNotRegex(fmt, prose)
+
+    def test_translation_arguments(self):
+        colors = Path("libraries/colors/include/colors.inc").read_text(encoding="utf-8-sig")
+        color_tags = set(re.findall(r'"(\{[a-z]+\})"', colors))
+
+        def signatures(path, language):
+            source = path.read_text(encoding="utf-8-sig")
+            tokens = iter(t for t in re.findall(r'//[^\n]*|"(?:\\.|[^"\\])*"|[{}]', source)
+                          if not t.startswith("//"))
+            self.assertEqual(next(tokens), '"Phrases"')
+            self.assertEqual(next(tokens), "{")
+            result = {}
+            for key in tokens:
+                if key == "}":
+                    self.assertIsNone(next(tokens, None))
+                    self.assertTrue(result)
+                    return result
+                self.assertNotIn(key, result)
+                self.assertEqual(next(tokens), "{")
+                fields = {}
+                for field in tokens:
+                    if field == "}":
+                        break
+                    self.assertNotIn(field, fields)
+                    fields[field] = next(tokens)
+                text = fields[f'"{language}"']
+                self.assertTrue(text[1:-1].strip(), key)
+                tags = set(re.findall(r"\{[^\d{}][^{}]*\}", text))
+                self.assertFalse(tags - color_tags, f"{key}: unknown color tags {tags - color_tags}")
+                fmt = fields.get('"#format"', "")
+                declared = re.findall(r"\{(\d+):", fmt)
+                used = re.findall(r"\{(\d+)(?::[^}]+)?\}", text)
+                self.assertCountEqual(declared, used, key)
+                indexed = sorted(re.findall(r"\{\d+(?::[^}]+)?\}", text))
+                raw = re.findall(r"%(?:%|[.0-9]*[a-zA-Z])", text)
+                if path.name == "pause.phrases.txt" and key == '"PanelDate"':
+                    # FormatTime accepts locale-specific ordering and 12/24-hour clocks.
+                    self.assertIn(sorted(raw), [sorted("%Y %m %d %H %M".split()),
+                                                sorted("%Y %m %d %I %M %p".split())])
+                    raw = []
+                commands = sorted(re.findall(r"(?:sm_|!)[a-zA-Z0-9_]+", text))
+                result[key] = fmt, indexed, raw, commands
+            self.fail(f"Missing closing brace in {path}")
+
+        for item in components().values():
+            for name in item.spec.get("translations", []):
+                if "/" in name:
+                    continue
+                path = item.root / "translations" / name
+                with self.subTest(path=path):
+                    english = signatures(path, "en")
+                    for language in TRANSLATION_LANGUAGES:
+                        translated = path.parent / language / name
+                        with self.subTest(language=language):
+                            localized = signatures(translated, language)
+                            self.assertEqual(english.keys(), localized.keys())
+                            for key in english:
+                                self.assertEqual(english[key], localized[key], key)
 
     def test_plugin_api_owners(self):
         headers = {}

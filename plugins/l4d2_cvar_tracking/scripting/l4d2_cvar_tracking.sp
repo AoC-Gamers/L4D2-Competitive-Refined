@@ -12,7 +12,7 @@ public Plugin myinfo =
     name = "L4D2 CVar Tracking",
     author = "Confogl Team, A1m`, AoC-Gamers",
     description = "Check client ConVars against server-wide KeyValues rules",
-    version = "1.1.1",
+    version = "1.1.5",
     url = "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 };
 

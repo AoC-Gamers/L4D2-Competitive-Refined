@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"jp"		"{red}Tank{default}出現！距離スコアの加算を{olive}停止{default}します。"
+	}
+
+	"unfreeze"
+	{
+		"jp"		"{red}Tank{default}死亡！距離スコアの加算を{olive}再開{default}します。"
+	}
+
+	"saferoom"
+	{
+		"jp"		"{red}生存者{default}がセーフルームに到着！距離スコアの加算を{olive}再開{default}します。"
+	}
+}

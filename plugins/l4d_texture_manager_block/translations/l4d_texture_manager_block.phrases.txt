@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"en"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}has been kicked for using mathack!"
+	}
+
+	"MathackKick"
+	{
+		"en"		"You have been kicked for using hacks. No rest for the wicked."
+	}
+
+	"TextureMissing"
+	{
+		"en"		"Your client does not have the mat_texture_list variable."
+	}
+
+	"TextureInvalid"
+	{
+		"en"		"Your client did not return a valid value for mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"en"		"Your client protects mat_texture_list from queries."
+	}
+}

@@ -6,14 +6,14 @@
 	}
 	"NoCommonRemaining"
 	{
-		"chi"		"{red}没有{default}普通感染者了！"
+		"chi"		"小僵尸已{red}清光{default}！"
 	}
 	"CommonRemaining"
 	{
-		"chi"		"{red}%i {default}个普通感染者剩余.."
+		"chi"		"还剩 {red}%i{default} 只小僵尸……"
 	}
 	"FiniteEventStarted"
 	{
-		"chi"		"一场{blue}有限尸潮{default}开始了！本轮共有{olive}%i{default}个普通感染者！是冲还是等，你来决定！"
+		"chi"		"{blue}尸潮{default}来了！这波共 {olive}%i{default} 只小僵尸，冲过去还是等清完？"
 	}
 }

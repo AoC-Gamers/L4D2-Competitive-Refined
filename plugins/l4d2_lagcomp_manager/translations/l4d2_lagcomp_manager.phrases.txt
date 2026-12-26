@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"LagCompPrinted"
+	{
+		"#format"	"{1:s}"
+		"en"		"[{1}] The lagcomp array should have been printed to the server console!"
+	}
+}

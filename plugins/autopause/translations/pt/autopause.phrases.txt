@@ -48,6 +48,6 @@
     }
     "PanelPending"
     {
-        "pt"	"Jogadores pendentes: %d"
+        "pt"	"Faltam: %d"
     }
 }

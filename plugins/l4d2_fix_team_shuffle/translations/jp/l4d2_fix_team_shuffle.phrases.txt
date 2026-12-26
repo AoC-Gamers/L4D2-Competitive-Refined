@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"[{olive}!{default}]"
+	}
+
+	"WrongTeamDuringOrganization"
+	{
+		"jp"		"チーム{green}編成中{default}です。観戦席でお待ちください。"
+	}
+
+	"TeamsOrganizationFinished"
+	{
+		"jp"		"チームの{green}編成時間{default}が終了しました。"
+	}
+
+	"WaitingForSurvivorsList"
+	{
+		"jp"		"不足している{blue}生存者{default}: {blue}%s{default}。"
+	}
+
+	"WaitingForInfectedList"
+	{
+		"jp"		"不足している{red}感染者{default}: {red}%s{default}。"
+	}
+
+	"MissingSurvivorsAfterOrganization"
+	{
+		"jp"		"編成後も不足している{blue}生存者{default}: {blue}%s{default}。"
+	}
+
+	"MissingInfectedAfterOrganization"
+	{
+		"jp"		"編成後も不足している{red}感染者{default}: {red}%s{default}。"
+	}
+}

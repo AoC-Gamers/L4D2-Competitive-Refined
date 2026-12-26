@@ -58,7 +58,7 @@ public Plugin myinfo =
 	name		= "Checkpoint Rage Control",
 	author		= "ProdigySim, Visor",
 	description = "Enable tank to lose rage while survivors are in saferoom",
-	version		= "0.3.2",
+	version		= "0.3.5",
 	url			= "https://github.com/Attano/L4D2-Competitive-Framework"
 
 }

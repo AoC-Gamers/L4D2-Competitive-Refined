@@ -1,0 +1,20 @@
+"Phrases"
+{
+	"JockeyVictim"
+	{
+		"#format"	"{1:N}"
+		"pt"		"{green}★★{default} Você tomou um {blue}skeet{default} de {olive}{1}{default}!"
+	}
+
+	"JockeyAttacker"
+	{
+		"#format"	"{1:N}"
+		"pt"		"{green}★★{default} Você fez um {blue}skeet{default} no Jockey de {olive}{1}{default}!"
+	}
+
+	"JockeyWitness"
+	{
+		"#format"	"{1:N},{2:N}"
+		"pt"		"{green}★★{default} {olive}{2}{default} fez um {blue}skeet{default} no Jockey de {olive}{1}{default}!"
+	}
+}

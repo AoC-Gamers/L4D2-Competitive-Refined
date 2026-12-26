@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"pt"		"O galão saiu da área e {orange}pegou fogo{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"pt"		"O galão saiu da área e {orange}pegou fogo{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"pt"		"Limite atingido! Galões fora da área {orange}não vão mais pegar fogo automaticamente{default}."
+	}
+}

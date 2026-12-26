@@ -1,0 +1,90 @@
+"Phrases"
+{
+    "ModeLoading"
+    {
+        "es"    "Confogl está cargando el modo de juego. Vuelve a conectarte en unos segundos."
+    }
+
+    "MatchLoaded"
+    {
+        "es"        "{blue}[{default}Confogl{blue}]{default} ¡Modo competitivo cargado!"
+    }
+
+    "ChangingMap"
+    {
+        "#format"   "{1:s}"
+        "es"        "{blue}[{default}Confogl{blue}]{default} ¡Cambiando a {green}{1}{default}!"
+    }
+
+    "RestartingMap"
+    {
+        "es"        "{blue}[{default}Confogl{blue}]{default} ¡Reiniciando el mapa!"
+    }
+
+    "ManagerRequired"
+    {
+        "es"        "{blue}[{default}Confogl{blue}]{default} Se necesita {olive}plugin_manager.smx{default} para cargar o cambiar el modo competitivo."
+    }
+
+    "MatchUnloaded"
+    {
+        "es"        "{blue}[{default}Confogl{blue}]{default} Modo competitivo desactivado."
+    }
+
+    "LoadingProfile"
+    {
+        "#format"   "{1:s}"
+        "es"        "{blue}[{default}Confogl{blue}]{default} Cargando '{olive}{1}{default}'."
+    }
+
+    "ProfileUsage"
+    {
+        "es"        "[Confogl] Indica una configuración y, si quieres, un mapa."
+    }
+
+    "ProfileNotFound"
+    {
+        "#format"   "{1:s}"
+        "es"        "[Confogl] No se encontró la configuración {1}."
+    }
+
+    "MapNotFound"
+    {
+        "#format"   "{1:s}"
+        "es"        "[Confogl] No se encontró el mapa {1}."
+    }
+
+    "LobbyUnreserved"
+    {
+        "es"        "[Confogl] Se eliminó la reserva del lobby."
+    }
+
+    "TrackingInactive"
+    {
+        "es"        "[Confogl] El seguimiento de las ConVars del servidor está desactivado."
+    }
+
+    "TrackedCount"
+    {
+        "#format"   "{1:d}"
+        "es"        "[Confogl] ConVars que impone el servidor: {1} en total"
+    }
+
+    "TrackedValues"
+    {
+        "#format"   "{1:s},{2:s},{3:s}"
+        "es"        "[Confogl] ConVar: {1} | Valor esperado: {2} | Valor actual: {3}"
+    }
+
+    "MoreCVars"
+    {
+        "#format"   "{1:s},{2:d}"
+        "es"        "[Confogl] Para ver más ConVars, usa {1} {2}"
+    }
+
+    "TrackedChanged"
+    {
+        "#format"   "{1:s},{2:s},{3:s}"
+        "es"        "{blue}[{default}Confogl{blue}]{default} La ConVar '{green}{1}{default}' cambió de '{blue}{2}{default}' a '{blue}{3}{default}'."
+    }
+}

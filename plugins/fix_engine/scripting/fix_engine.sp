@@ -1,4 +1,4 @@
-#define PLUGIN_VERSION "1.3"
+#define PLUGIN_VERSION "1.3.4"
 
 #pragma semicolon 1
 #pragma newdecls required
@@ -50,6 +50,7 @@ int
 
 public void OnPluginStart()
 {
+	LoadTranslations("fix_engine.phrases");
 	ConVar hCvarDecayRate = FindConVar("pain_pills_decay_rate");
 
 	CreateConVar("engine_fix_version", PLUGIN_VERSION, "Engine Fix plugin version", FCVAR_REPLICATED|FCVAR_NOTIFY);
@@ -463,13 +464,13 @@ void WarningsMsg(int client, int msg)
 	switch (msg){
 
 		case 1:
-			PrintToChatAll("%N (%s) attempted to use a ladder speed glitch.", client, STEAM_ID);
+			PrintToChatAll("%t", "LadderSpeed", client, STEAM_ID);
 		case 2:
-			PrintToChatAll("%N (%s) is suspected of using a no fall damage bug.", client, STEAM_ID);
+			PrintToChatAll("%t", "FallDamage", client, STEAM_ID);
 		case 3:
-			PrintToChatAll("%N (%s) attempted to use a health boost glitch.", client, STEAM_ID);
+			PrintToChatAll("%t", "HealthBoost", client, STEAM_ID);
 		case 4:
-			PrintToChatAll("%N (%s) attempted to use a ladder reload glitch.", client, STEAM_ID);
+			PrintToChatAll("%t", "LadderReload", client, STEAM_ID);
 	}
 }
 

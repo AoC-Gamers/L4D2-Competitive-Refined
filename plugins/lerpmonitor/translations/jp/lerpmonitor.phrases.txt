@@ -1,0 +1,54 @@
+"Phrases"
+{
+	"LerpList"
+	{
+		"jp"		"[!] Lerp設定一覧:"
+	}
+
+	"EmptyList"
+	{
+		"jp"		"リストは空です。"
+	}
+
+	"LerpKick"
+	{
+		"#format"	"{1:.01f},{2:.01f}"
+		"jp"		"Lerp値が無効です（最小: {1}、最大: {2}）"
+	}
+
+	"MovedForLerp"
+	{
+		"#format"	"{1:N},{2:.01f}"
+		"jp"		"{default}<{olive}Lerp{default}> {teamcolor}{1}{default}はlerp値が{teamcolor}{2}{default}のため観戦者になりました"
+	}
+
+	"LerpRange"
+	{
+		"#format"	"{1:.01f},{2:.01f}"
+		"jp"		"{default}<{olive}Lerp{default}> Lerp値が無効です（最小: {teamcolor}{1}{default}、最大: {teamcolor}{2}{default}）"
+	}
+
+	"KickedForLerp"
+	{
+		"#format"	"{1:N},{2:.01f}"
+		"jp"		"{default}<{olive}Lerp{default}> {teamcolor}{1}{default}はlerp値が{teamcolor}{2}{default}のためキックされました"
+	}
+
+	"LerpChanges"
+	{
+		"#format"	"{1:N},{2:.01f},{3:.01f},{4:s},{5:d},{6:d}"
+		"jp"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}@ {teamcolor}{2} {default}<== {green}{3} {default}[{4}{5}{default}/{6} {olive}回変更]"
+	}
+
+	"MovedForChange"
+	{
+		"#format"	"{1:N}"
+		"jp"		"{default}<{olive}Lerp{default}> {teamcolor}{1}{default}はlerpの不正変更により観戦者になりました！"
+	}
+
+	"RestoreLerp"
+	{
+		"#format"	"{1:.01f}"
+		"jp"		"{default}<{olive}Lerp{default}> 試合中のlerp変更は禁止です！{teamcolor}{1}{default}に戻してください"
+	}
+}

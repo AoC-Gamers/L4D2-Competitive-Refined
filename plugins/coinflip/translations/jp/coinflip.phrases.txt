@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"RollDie"
+	{
+		"#format"	"{1:N},{2:d},{3:d}"
+		"jp"		"{default}[{olive}Coinflip{default}] {lightgreen}{1}{default}が{lightgreen}{2}{default}面ダイスを振りました！\n結果は{green}{3}{default}！"
+	}
+
+	"FlipDelay"
+	{
+		"#format"	"{1:d}"
+		"jp"		"[Coinflip] 慌てずに、あと{1}秒以上待ってください。"
+	}
+
+	"FlipCoin"
+	{
+		"jp"		"{default}[{olive}Coinflip{default}] {lightgreen}%N{default}がコインを投げました！\n結果は{green}%t{default}！"
+	}
+
+	"Tails"
+	{
+		"jp"		"裏"
+	}
+
+	"Heads"
+	{
+		"jp"		"表"
+	}
+}

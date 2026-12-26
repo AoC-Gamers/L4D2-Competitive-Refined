@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"RollDie"
+	{
+		"#format"	"{1:N},{2:d},{3:d}"
+		"ko"		"{default}[{olive}Coinflip{default}] {lightgreen}{1}{default} 님이 {lightgreen}{2}{default}면 주사위를 굴렸습니다!\n결과는 {green}{3}{default}!"
+	}
+
+	"FlipDelay"
+	{
+		"#format"	"{1:d}"
+		"ko"		"[Coinflip] 진정하세요. 최소 {1}초는 기다려 주세요."
+	}
+
+	"FlipCoin"
+	{
+		"ko"		"{default}[{olive}Coinflip{default}] {lightgreen}%N{default} 님이 동전을 던졌습니다!\n결과는 {green}%t{default}!"
+	}
+
+	"Tails"
+	{
+		"ko"		"뒷면"
+	}
+
+	"Heads"
+	{
+		"ko"		"앞면"
+	}
+}

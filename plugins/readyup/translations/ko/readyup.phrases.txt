@@ -3,81 +3,81 @@
 // The following uses bracket style color tags (see colors.inc)
 	"PanelHide"
 	{
-		"ko"		"[{olive}Readyup{default}] 패널이 {red}꺼짐{default}"
+		"ko"		"[{olive}ReadyUp{default}] 패널을 {red}껐습니다{default}."
 	}
 	
 	"PanelShow"
 	{
-		"ko"		"[{olive}Readyup{default}] 패널이 {blue}켜짐{default}"
+		"ko"		"[{olive}ReadyUp{default}] 패널을 {blue}켰습니다{default}."
 	}
 	
 	"ForceStartAdmin"
 	{
 		"#format"	"{1:N}"
-		"ko"		"[{green}!{default}] {blue}관리자 {default}({olive}{1}{default})에 의해 {blue}게임이 {green}강제시작 {default}되었습니다."
+		"ko"		"[{green}!{default}] {blue}관리자{default} {olive}{1}{default} 님이 라운드를 {green}강제로 시작{default}했습니다."
 	}
 	
 	"VoteInProgress"
 	{
-		"ko"		"[{olive}Readyup{default}] {olive}투표가 {green}진행중{default} 입니다."
+		"ko"		"[{olive}ReadyUp{default}] 이미 {olive}투표{default}가 {green}진행 중{default}입니다."
 	}
 	
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"ko"		"[{olive}Readyup{default}]{blue}{1}초 {default}후 투표를 시작할 수 있습니다."
+		"ko"		"[{olive}ReadyUp{default}] {blue}{1}초{default} 후에 다시 투표를 시작할 수 있습니다."
 	}
 
 	"Player marked unready"
 	{
 		"#format"	"{1:N}"
-		"ko"		"{default}[{green}!{default}] {green}카운트다운 취소됨! {default}({teamcolor}{1} {green}이 준비되지않음{default})"
+		"ko"		"{default}[{green}!{default}] {green}카운트다운 취소{default}! {teamcolor}{1}{default} 님이 준비를 취소했습니다."
 	}
 	
 	"Player switched team"
 	{
 		"#format"	"{1:N}"
-		"ko"		"{default}[{green}!{default}] {green}카운트다운 취소됨! {default}({teamcolor}{1} {olive}의 팀이 바뀜{default})"
+		"ko"		"{default}[{green}!{default}] {green}카운트다운 취소{default}! {teamcolor}{1}{default} 님이 {olive}팀을 바꿨습니다{default}."
 	}
 	
 	"Player disconnected"
 	{
 		"#format"	"{1:N}"
-		"ko"		"{default}[{green}!{default}] {green}카운트다운 취소됨! {default}({teamcolor}{1} {green}의 연결이 종료됨{default})"
+		"ko"		"{default}[{green}!{default}] {green}카운트다운 취소{default}! {teamcolor}{1}{default} 님이 접속을 종료했습니다."
 	}
 	
 	"Admin aborted"
 	{
 		"#format"	"{1:N}"
-		"ko"		"{default}[{green}!{default}] {green}강제시작 알림! {default}({olive}{1} {green}이 승인함{default})"
+		"ko"		"{default}[{green}!{default}] {olive}{1}{default} 님이 라운드 {green}강제 시작{default}을 취소했습니다!"
 	}
 	
 	
 // The following are not allowed to use any color tag
 	"HintReady"
 	{
-		"ko"		"당신은 준비되었습니다.\n!unready 를 입력 / F2 를 눌러 준비해제할 수 있습니다."
+		"ko"		"준비 완료\n!unready 또는 F2로 준비 취소"
 	}
 	
 	"HintUnready"
 	{
-		"ko"		"당신은 준비되지않았습니다.\n!ready 를 입력 / F1 를 눌러 준비할 수 있습니다."
+		"ko"		"준비 대기 중\n!ready 또는 F1로 준비 완료"
 	}
 	
 	"LiveCountdownBegin"
 	{
-		"ko"		"시작 중!\n!unready 를 입력 / F2 를 눌러 취소할 수 있습니다."
+		"ko"		"곧 라운드가 시작됩니다!\n!unready 또는 F2로 취소"
 	}
 	
 	"LiveCountdown"
 	{
 		"#format"	"{1:d}"
-		"ko"		"{1} 초 후 시작\n!unready 를 입력 / F2 를 눌러 취소할 수 있습니다."
+		"ko"		"{1}초 후 라운드 시작\n!unready 또는 F2로 취소"
 	}
 	
 	"LiveCountdownCancelled"
 	{
-		"ko"		"카운트다운 취소됨!"
+		"ko"		"카운트다운 취소!"
 	}
 	
 	"RoundIsLive"
@@ -87,17 +87,96 @@
 	
 	"InitiateAutoStart"
 	{
-		"ko"		"자동으로 게임이 시작됩니다!"
+		"ko"		"라운드가 자동으로 시작됩니다!"
 	}
 	
 	"AutoStartCountdown"
 	{
 		"#format"	"{1:d}"
-		"ko"		"{1} 초 후 게임시작"
+		"ko"		"{1}초 후 라운드 시작"
 	}
 	
 	"AutoStartWaiting"
 	{
-		"ko"		"로드 중인 플레이어를 기다립니다."
+		"ko"		"모든 플레이어의 로딩이 끝날 때까지 기다리는 중…"
+	}
+
+	"AutoStartNotEnoughPlayers"
+	{
+		"ko"		"플레이어가 부족합니다…"
+	}
+
+	"ReadySlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:s}"
+		"ko"		"▸ 서버: {1}\n▸ 슬롯: {2}/{3}\n▸ 설정: {4}"
+	}
+
+	"ReadyPlayers"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ko"		"▸ 서버: {1}\n▸ 인원: {2}\n▸ 설정: {3}"
+	}
+
+	"ReadyCommands"
+	{
+		"ko"		"▸ 명령:"
+	}
+
+	"ReadySurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"ko"		"->{1}. 생존자{2}"
+	}
+
+	"ReadyInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"ko"		"->{1}. 감염자{2}"
+	}
+
+	"ManySpectators"
+	{
+		"#format"	"{1:d}"
+		"ko"		"**다수** ({1})"
+	}
+
+	"ReadyCaster"
+	{
+		"#format"	"{1:d}"
+		"ko"		"->{1}. 캐스터"
+	}
+
+	"ReadyCasters"
+	{
+		"#format"	"{1:d}"
+		"ko"		"->{1}. 캐스터"
+	}
+
+	"ReadySpectator"
+	{
+		"#format"	"{1:d}"
+		"ko"		"->{1}. 관전자"
+	}
+
+	"ReadySpectators"
+	{
+		"#format"	"{1:d}"
+		"ko"		"->{1}. 관전자"
+	}
+
+	"BonesawReady"
+	{
+		"ko"		"BONESAW 준비 완료!"
+	}
+
+	"ReadyBossHint"
+	{
+		"ko"		"->3. !voteboss <탱크> <위치>"
+	}
+
+	"ReadyScoresHint"
+	{
+		"ko"		"->6. !setscores <생존자> <감염자>"
 	}
 }

@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"CallVoteDurationPermanent"
+	{
+		"chi"		"永久"
+	}
+
+	"CallVoteDurationMinutes"
+	{
+		"#format"	"{1:d}"
+		"chi"		"{1}分钟"
+	}
+
+	"CallVoteDurationHours"
+	{
+		"#format"	"{1:d}"
+		"chi"		"{1}小时"
+	}
+
+	"CallVoteDurationHoursMinutes"
+	{
+		"#format"	"{1:d},{2:d}"
+		"chi"		"{1}小时{2}分钟"
+	}
+
+	"CallVoteDurationDays"
+	{
+		"#format"	"{1:d}"
+		"chi"		"{1}天"
+	}
+
+	"CallVoteDurationDaysHours"
+	{
+		"#format"	"{1:d},{2:d}"
+		"chi"		"{1}天{2}小时"
+	}
+}

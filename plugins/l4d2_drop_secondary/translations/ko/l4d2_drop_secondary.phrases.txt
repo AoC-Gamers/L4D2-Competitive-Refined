@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"ko"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}오류{default} - 보조 무기의 근접 무기 스크립트를 확인하지 못했습니다. {olive}플러그인 제작자{default}에게 알려 주세요."
+	}
+}

@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"BhopAll"
+	{
+		"en"		"Bunnyhop is allowed for everyone!"
+	}
+
+	"SurvivorsAllowed"
+	{
+		"en"		"Bunnyhop is allowed for survivors!"
+	}
+
+	"SurvivorsBlocked"
+	{
+		"en"		"Bunnyhop is blocked for survivors!"
+	}
+
+	"InfectedAllowed"
+	{
+		"#format"	"{1:s}"
+		"en"		"[Infected] Bunnyhop is allowed for {1} zombie class!"
+	}
+
+	"InfectedBlocked"
+	{
+		"#format"	"{1:s}"
+		"en"		"[Infected] Bunnyhop is blocked for {1} zombie class!"
+	}
+}

@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"[{olive}WitchParty{default}]"
+	}
+
+	"HealthLimitReached"
+	{
+		"jp"		"HPはすでに最大です。"
+	}
+
+	"Health"
+	{
+		"jp"		"HPボーナス: 通常HP [{blue}+%d{default}]、一時HP [{blue}+%d{default}]"
+	}
+
+	"Incapacitated"
+	{
+		"jp"		"生存者が1人{red}ダウン{default}するたびにWitchが{red}%d{default}体再出現します。"
+	}
+
+	"AllWitchesKilled"
+	{
+		"jp"		"すべてのWitchが倒されました。"
+	}
+
+	"WitchSpawned"
+	{
+		"jp"		"Witchが出現しました。"
+	}
+
+	"TankSpawned"
+	{
+		"jp"		"Tankの出現と同時に{red}すべてのWitchが死亡{default}しました。"
+	}
+}

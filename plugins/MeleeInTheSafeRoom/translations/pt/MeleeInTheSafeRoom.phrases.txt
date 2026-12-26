@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"MeleeCount"
+	{
+		"#format"	"{1:d}"
+		"pt"		"[MITSR] Tipos de melee disponíveis: {1}"
+	}
+}

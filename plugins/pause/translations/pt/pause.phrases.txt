@@ -6,11 +6,11 @@
 	}
 	"ClientFullyLoaded"
 	{
-		"pt"	"{olive}%N {default}terminou de carregar"
+		"pt"	"{olive}%N {default}terminou de carregar o mapa"
 	}
 	"PauseCommand"
 	{
-		"pt"	"{olive}%N {blue}Pausou{default}."
+		"pt"	"{olive}%N{default} {blue}pausou a partida{default}."
 	}
 	// PauseDelay_Timer
 	"PauseAction"
@@ -19,7 +19,7 @@
 	}
 	"PauseDelay"
 	{
-		"pt"	"{blue}Pausando em{default}: {olive}%d"
+		"pt"	"{blue}Pausa em {olive}%d{default} s"
 	}
 	// ForcePause_Cmd
 	"ServerPaused"
@@ -28,80 +28,80 @@
 	}
 	"ForcePause"
 	{
-		"pt"	"{default}Uma {green}pausa forçada {default}foi emitida pelo {blue}Administrador {default}({olive}%N{default})"
+		"pt"	"O {blue}admin{default} {olive}%N{default} {green}forçou uma pausa{default}."
 	}
 	// Unpause_Cmd
 	"UnpauseSurvivors"
 	{
-		"pt"	"{olive}%N %s{default}marcou {blue}%s {default}como prontos."
+		"pt"	"{olive}%N%s{default} confirmou que os {blue}%s{default} estão prontos."
 	}
 	"UnpauseInfected"
 	{
-		"pt"	"{olive}%N %s{default}marcou {red}%s {default}como prontos."
+		"pt"	"{olive}%N%s{default} confirmou que os {red}%s{default} estão prontos."
 	}
 	"UnpauseInitiator"
 	{
-		"pt"	"{olive}%N {default}marcou o {green}Iniciador {default}como pronto."
+		"pt"	"{olive}%N{default} ({green}quem pediu a pausa{default}) está pronto para voltar."
 	}
 	"UnpauseAdminConfirm"
 	{
-		"pt"	"{default}Os {olive}times {default}estão prontos. Aguarde o {blue}Administrador {green}confirmar{default}."
+		"pt"	"{olive}Os dois times{default} estão prontos. Falta o {blue}admin{default} {green}confirmar{default}."
 	}
 	// Unready_Cmd
 	"UnreadySurvivors"
 	{
-		"pt"	"{olive}%N %s{default}marcou {blue}%s {default}como não prontos."
+		"pt"	"{olive}%N%s{default} retirou a confirmação dos {blue}%s{default}."
 	}
 	"UnreadyInfected"
 	{
-		"pt"	"{olive}%N %s{default}marcou {red}%s {default}como não prontos."
+		"pt"	"{olive}%N%s{default} retirou a confirmação dos {red}%s{default}."
 	}
 	"UnreadyInitiator"
 	{
-		"pt"	"{olive}%N {default}marcou o {green}Iniciador {default}como não pronto."
+		"pt"	"{olive}%N{default} ({green}quem pediu a pausa{default}) retirou a confirmação."
 	}
 	// void AsInitiator()
 	"AsInitiator"
 	{
-		"pt"		"{default}como {green}Iniciador "
+		"pt"		" {default}({green}pediu a pausa{default})"
 	}
 	// ForceUnpause_Cmd
 	"ServerResume"
 	{
-		"pt"	"{default}O servidor ordenou que a partida fosse {green}retomada{default}."
+		"pt"	"{default}O servidor autorizou a {green}retomada da partida{default}."
 	}
 	"ForceUnpause"
 	{
-		"pt"	"{olive}%N {default}ordenou que a partida fosse {green}retomada{default}."
+		"pt"	"{olive}%N{default} autorizou a {green}retomada da partida{default}."
 	}
 	// AddPauseCount
 	"PauseLimit"
 	{
-		"pt"	"Você atingiu o seu limite de pausas."
+		"pt"	"Você já usou todas as suas pausas."
 	}
 	// AttemptPause
 	"PauseDeferred"
 	{
-		"pt"	"{red}A pausa foi adiada porque há um jogador sendo levantado!"
+		"pt"	"{red}Pausa adiada! Um sobrevivente está levantando um colega."
 	}
 	// Pause
 	"PausePreventSpawn"
 	{
-		"pt"	"{default}O seu {red}Spawn {default}foi impedido por causa da pausa"
+		"pt"	"{default}Você não pode {red}spawnar{default} durante a pausa."
 	}
 	// Show_Cmd
 	"PanelShow"
 	{
-		"pt"	"{default}O painel agora está {blue}ligado{default}."
+		"pt"	"Painel de pausa {blue}visível{default}."
 	}
 	"PanelHide"
 	{
-		"pt"	"{default}O painel agora está {red}desligado{default}."
+		"pt"	"Painel de pausa {red}oculto{default}."
 	}
 	// UpdatePanel
 	"PanelSlots"
 	{
-		"pt"	"▸ Servidor: %s\n▸ Vagas: %d/%d"
+		"pt"	"▸ Servidor: %s\n▸ Slots: %d/%d"
 	}
 	"PanelDate"
 	{
@@ -109,11 +109,11 @@
 	}
 	"PanelTitle"
 	{
-		"pt"	"▸ Status de Prontos"
+		"pt"	"▸ Status dos times"
 	}
 	"RequireAdmin"
 	{
-		"pt"	"->0. Requer Administrador para despausar"
+		"pt"	"->0. Só um admin pode retomar a partida"
 	}
 	"SurvivorUnPaused"
 	{
@@ -133,11 +133,11 @@
 	}
 	"InitiatorUnPaused"
 	{
-		"pt"	"->0. Iniciador: [√]"
+		"pt"	"->0. Quem pausou: [√]"
 	}
 	"InitiatorPaused"
 	{
-		"pt"	"->0. Iniciador: [X]"
+		"pt"	"->0. Quem pausou: [X]"
 	}
 	"PanelServerPause"
 	{
@@ -145,11 +145,11 @@
 	}
 	"ForcePauseAdmin"
 	{
-		"pt"	"▸ Pausa Forçada -> %s (Admin)"
+		"pt"	"▸ Pausa forçada -> %s (Admin)"
 	}
 	"InitiatorPause"
 	{
-		"pt"	"▸ Iniciador -> %s (%s)"
+		"pt"	"▸ Quem pausou -> %s (%s)"
 	}
 	"DurationPause"
 	{
@@ -158,15 +158,15 @@
 	// InitiateLiveCountdown
 	"CountdownCancelNotify"
 	{
-		"pt"		"{default}Digite {olive}!unready {default}para cancelar"
+		"pt"		"Digite {olive}!unready{default} para cancelar a retomada"
 	}
 	"GameisLive"
 	{
-		"pt"		"O jogo está valendo!"
+		"pt"		"Partida retomada!"
 	}
 	"CountdownReadyDelay"
 	{
-		"pt"		"{blue}Começa em{default}: {olive}%d{default}..."
+		"pt"		"{blue}A partida volta em {olive}%d{default} s..."
 	}
 	// CancelFullReady
 	"CountdownCancelled"
@@ -176,15 +176,15 @@
 	// Callvote_Callback
 	"CallvoteNoSpec"
 	{
-		"pt"		"Você não pode iniciar votações como espectador."
+		"pt"		"Espectadores não podem iniciar votações."
 	}
 	"CallvoteNoExploit"
 	{
-		"pt"		"Você acabou de trocar de time, não pode votar por alguns segundos."
+		"pt"		"Você acabou de trocar de time. Aguarde alguns segundos para votar."
 	}
 	"CallvoteCannotTargetAdmin"
 	{
-		"pt"		"Você não pode expulsar Adminstradores."
+		"pt"		"Você não pode expulsar um admin."
 	}
 	"PanelPlayers"
 	{
@@ -192,10 +192,30 @@
 	}
 	"PanelConfig"
 	{
-		"pt"	"▸ Configuração: %s"
+		"pt"	"▸ Config: %s"
 	}
 	"PanelResuming"
 	{
 		"pt"	"▸ Retomando em %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"pt"		"Sobreviventes"
+	}
+
+	"SideInfected"
+	{
+		"pt"		"Infectados"
+	}
+
+	"SideSpectator"
+	{
+		"pt"		"Espectador"
+	}
+
+	"SideUnassigned"
+	{
+		"pt"		"Sem equipe"
 	}
 }

@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"LastLife"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{blue}[{default}!{blue}]{default} {olive}{1}{default}已进入黑白状态。"
+	}
+
+	"LastLifeHint"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"chi"		"{1} ({2}{3}{4})已进入黑白状态。"
+	}
+}

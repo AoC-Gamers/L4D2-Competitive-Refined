@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"SetSpeedUsage"
+	{
+		"chi"		"用法: sm_set_specspeed_multi # (默认: 1.0)"
+	}
+
+	"IncrementUsage"
+	{
+		"chi"		"用法: sm_set_specspeed_increment # (默认: 0.1)"
+	}
+
+	"VerticalUsage"
+	{
+		"chi"		"用法: sm_set_vertical_increment # (默认: 450.0)"
+	}
+}

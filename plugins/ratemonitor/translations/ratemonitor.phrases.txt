@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"RateChange"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:s}"
+		"en"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default}'s netsettings changed from {teamcolor}{2}/{3}/{4} {default}to {teamcolor}{5}/{6}/{7} {olive}{8}"
+	}
+
+	"RateInitial"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d}"
+		"en"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default}'s netsettings set to {teamcolor}{2}/{3}/{4}"
+	}
+
+	"RestoreRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"en"		"{default}<{olive}Rates{default}> Change your netsettings back to: {teamcolor}{1}/{2}/{3}"
+	}
+
+	"RestoreKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"en"		"Change your rates to previous values and remove non-digits: {1}/{2}/{3}"
+	}
+
+	"RateList"
+	{
+		"en"		"List of player netsettings"
+	}
+
+	"InvalidRates"
+	{
+		"en"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}'s netsettings set to illegal values: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"InvalidChange"
+	{
+		"en"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} illegally changed netsettings midgame: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateSpectator"
+	{
+		"en"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}was moved to spectators for illegal netsettings: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateKick"
+	{
+		"en"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}was kicked for illegal netsettings: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateChangeKick"
+	{
+		"en"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}was kicked due to illegal netsettings change: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"BadDigits"
+	{
+		"en"		"[bad cmd/upd]"
+	}
+
+	"LowRates"
+	{
+		"en"		"[low cmd/update/rate]"
+	}
+
+	"ChangeCount"
+	{
+		"#format"	"{1:d},{2:d}"
+		"en"		"[{1}/{2}]"
+	}
+
+	"AdjustRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"en"		"{default}<{olive}Rates{default}> Please adjust your rates to values higher than {olive}{1}/{2}/{3}"
+	}
+
+	"AdjustRatesDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"en"		"{default}<{olive}Rates{default}> Please adjust your rates to values higher than {olive}{1}/{2}/{3} and remove any non-digital characters"
+	}
+
+	"AdjustKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"en"		"Please use rates higher than {1}/{2}/{3}"
+	}
+
+	"AdjustKickDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"en"		"Please use rates higher than {1}/{2}/{3} and remove any non-digits"
+	}
+}

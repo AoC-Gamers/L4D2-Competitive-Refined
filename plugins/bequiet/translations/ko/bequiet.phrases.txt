@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"SurvivorSay"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ko"		"{default}(생존자) {blue}{1}{default} : {2}"
+	}
+
+	"InfectedSay"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ko"		"{default}(감염자) {red}{1}{default} : {2}"
+	}
+}

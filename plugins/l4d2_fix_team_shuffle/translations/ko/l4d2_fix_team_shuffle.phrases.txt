@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"[{olive}!{default}]"
+	}
+
+	"WrongTeamDuringOrganization"
+	{
+		"ko"		"팀 {green}편성 중{default}입니다. 관전 상태로 기다리세요."
+	}
+
+	"TeamsOrganizationFinished"
+	{
+		"ko"		"팀 {green}편성 시간{default}이 끝났습니다."
+	}
+
+	"WaitingForSurvivorsList"
+	{
+		"ko"		"부족한 {blue}생존자{default}: {blue}%s{default}."
+	}
+
+	"WaitingForInfectedList"
+	{
+		"ko"		"부족한 {red}감염자{default}: {red}%s{default}."
+	}
+
+	"MissingSurvivorsAfterOrganization"
+	{
+		"ko"		"편성 후 부족한 {blue}생존자{default}: {blue}%s{default}."
+	}
+
+	"MissingInfectedAfterOrganization"
+	{
+		"ko"		"편성 후 부족한 {red}감염자{default}: {red}%s{default}."
+	}
+}

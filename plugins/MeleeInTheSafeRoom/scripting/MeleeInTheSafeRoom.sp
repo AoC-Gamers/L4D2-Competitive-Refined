@@ -7,7 +7,7 @@
 #include <confogl>
 #define REQUIRE_PLUGIN
 
-#define PLUGIN_VERSION "3.1.1"
+#define PLUGIN_VERSION "3.1.5"
 
 #define TEAM_SURVIVOR 2
 
@@ -146,6 +146,7 @@ public void OnLibraryRemoved(const char[] name)
 
 public void OnPluginStart()
 {
+	LoadTranslations("MeleeInTheSafeRoom.phrases");
 	if (GetEngineVersion() != Engine_Left4Dead2) {
 		SetFailState("Melee In The Saferoom is only supported on Left 4 Dead 2.");
 	}
@@ -277,7 +278,7 @@ Action Command_SMMelee(int client, int args)
 		GetMeleeClasses();
 	}
 
-	ReplyToCommand(client, "[MITSR] %d melee classes available:", g_iMeleeClassCount);
+	ReplyToCommand(client, "%T", "MeleeCount", client, g_iMeleeClassCount);
 	for (int i = 0; i < g_iMeleeClassCount; i++) {
 		ReplyToCommand(client, "%d : %s", i, g_sMeleeClass[i]);
 	}

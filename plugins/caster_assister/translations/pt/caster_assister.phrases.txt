@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"SetSpeedUsage"
+	{
+		"pt"		"Uso: sm_set_specspeed_multi # (padrão: 1.0)"
+	}
+
+	"IncrementUsage"
+	{
+		"pt"		"Uso: sm_set_specspeed_increment # (padrão: 0.1)"
+	}
+
+	"VerticalUsage"
+	{
+		"pt"		"Uso: sm_set_vertical_increment # (padrão: 450.0)"
+	}
+}

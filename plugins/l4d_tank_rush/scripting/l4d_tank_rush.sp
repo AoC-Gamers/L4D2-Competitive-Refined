@@ -27,7 +27,7 @@ public Plugin myinfo =
 {
 	name        = "L4D2 No Tank Rush",
 	author      = "Jahze, vintik, devilesk, Sir",
-	version     = "1.1.4",
+	version     = "1.1.7",
 	description = "Stops distance points accumulating whilst the tank is alive, with the option of unfreezing distance on reaching the Saferoom"
 };
 

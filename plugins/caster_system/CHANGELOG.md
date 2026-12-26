@@ -1,5 +1,21 @@
 # L4D2 Caster System changelog
 
+## 2.0.6 — 2026-12-26
+
+- Localize the admin menu, player selection hints and console lists. Install the updated translations with the plugin.
+
+## 2.0.5 — 2026-12-26
+
+- Clarify caster registration and spectator votes. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.
+
+## 2.0.4 — 2026-12-26
+
+- Distinguish the active caster list from the list of authorized casters. Install the updated Spanish phrase file with the plugin.
+
+## 2.0.3 — 2026-12-26
+
+- Complete the Simplified Chinese, Japanese, Korean and Brazilian Portuguese translations. Install the full translations directory with the plugin.
+
 ## 2.0.2 — 2026-12-26
 
 - Use `CASTER_SYSTEM_LIBRARY` in the public include for presence checks and the shared plugin declaration. The registered name remains `caster_system`.

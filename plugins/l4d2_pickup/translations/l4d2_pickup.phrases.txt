@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"en"		"{blue}[{default}ItemSwitch{blue}] {default}Switch to Melee on pick-up: {blue}OFF"
+	}
+
+	"SwitchOn"
+	{
+		"en"		"{blue}[{default}ItemSwitch{blue}] {default}Switch to Melee on pick-up: {blue}ON"
+	}
+}

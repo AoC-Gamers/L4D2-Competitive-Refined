@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"<{olive}ラッシュ{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"jp"		"通常感染者は{red}全滅{default}しました！"
+	}
+
+	"CommonRemaining"
+	{
+		"jp"		"通常感染者は残り{red}%i{default}体…"
+	}
+
+	"FiniteEventStarted"
+	{
+		"jp"		"{blue}ラッシュ{default}開始！通常感染者は全部で{olive}%i{default}体。駆け抜ける？ それともやり過ごす？"
+	}
+}

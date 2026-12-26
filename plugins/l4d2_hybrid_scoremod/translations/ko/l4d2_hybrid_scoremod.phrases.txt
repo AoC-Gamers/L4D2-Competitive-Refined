@@ -1,0 +1,124 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"[{olive}보너스{default}]"
+	}
+
+	"RoundBonusSummary"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.1f},{5:s}"
+		"ko"		"{teamcolor}라운드 #{green}{1}{teamcolor}: {green}{2}{teamcolor}/{green}{3}{default} ({olive}{4:.1f}%%{default}) {olive}[ {5}{olive} ]{default}"
+	}
+
+	"RoundBonusSummaryCustom"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.1f},{5:s},{6:s}"
+		"ko"		"{teamcolor}라운드 #{green}{1}{teamcolor}: {green}{2}{teamcolor}/{green}{3}{default} ({olive}{4:.1f}%%{default}) {olive}[ {5}{olive} | 사용자 지정 {olive}{6}{olive} ]{default}"
+	}
+
+	"RoundBonusFull"
+	{
+		"#format"	"{1:d},{2:d},{3:.1f},{4:d},{5:.1f},{6:d},{7:.1f},{8:d},{9:.1f}"
+		"ko"		"{teamcolor}라운드 #{green}{1}{teamcolor}: {green}{2}{default} ({olive}{3:.1f}%%{default}) {teamcolor}[ 체력 {green}{4}{default} ({olive}{5:.1f}%%{default}) {teamcolor}| 피해 {green}{6}{default} ({olive}{7:.1f}%%{default}) {teamcolor}| 진통제 {green}{8}{default} ({olive}{9:.1f}%%{default}) ]{default}"
+	}
+
+	"RoundBonusFullCustom"
+	{
+		"#format"	"{1:d},{2:d},{3:.1f},{4:d},{5:.1f},{6:d},{7:.1f},{8:d},{9:.1f},{10:s},{11:s}"
+		"ko"		"{teamcolor}라운드 #{green}{1}{teamcolor}: {green}{2}{default} ({olive}{3:.1f}%%{default}) {teamcolor}[ 체력 {green}{4}{default} ({olive}{5:.1f}%%{default}) {teamcolor}| 피해 {green}{6}{default} ({olive}{7:.1f}%%{default}) {teamcolor}| 진통제 {green}{8}{default} ({olive}{9:.1f}%%{default}) {teamcolor}| 사용자 지정 {olive}{10}{default} ({olive}{11}{default}){teamcolor} ]{default}"
+	}
+
+	"RoundBonusLite"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.1f}"
+		"ko"		"{teamcolor}라운드 #{green}{1}{teamcolor}: {green}{2}{teamcolor}/{green}{3}{default} ({olive}{4:.1f}%%{default})"
+	}
+
+	"RoundBonusLiteCustom"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.1f},{5:s}"
+		"ko"		"{teamcolor}라운드 #{green}{1}{teamcolor}: {green}{2}{teamcolor}/{green}{3}{default} ({olive}{4:.1f}%%{default}) {teamcolor}[ 사용자 지정 {olive}{5}{teamcolor} ]{default}"
+	}
+
+	"RoundBonusSimplePrevious"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.1f}"
+		"ko"		"{teamcolor}라운드 #{green}{1}{teamcolor}: {green}{2}{teamcolor}/{green}{3}{default} ({olive}{4:.1f}%%{default})"
+	}
+
+	"RoundBonusSimple"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.1f},{5:.0f},{6:.0f},{7:.0f}"
+		"ko"		"{teamcolor}라운드 #{green}{1}{teamcolor}: {green}{2}{teamcolor}/{green}{3}{default} ({olive}{4:.1f}%%{default}) {teamcolor}[ 체력 {olive}{5:.0f}%%{teamcolor} | 피해 {olive}{6:.0f}%%{teamcolor} | 진통제 {olive}{7:.0f}%%{teamcolor} ]{default}"
+	}
+
+	"RoundBonusSimpleCustom"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.1f},{5:.0f},{6:.0f},{7:.0f},{8:s}"
+		"ko"		"{teamcolor}라운드 #{green}{1}{teamcolor}: {green}{2}{teamcolor}/{green}{3}{default} ({olive}{4:.1f}%%{default}) {teamcolor}[ 체력 {olive}{5:.0f}%%{teamcolor} | 피해 {olive}{6:.0f}%%{teamcolor} | 진통제 {olive}{7:.0f}%%{teamcolor} | 사용자 지정 {olive}{8}{teamcolor} ]{default}"
+	}
+
+	"MapInfoTitle"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ko"		"맵 정보 :: {green}{1}v{2}{default}"
+	}
+
+	"MapInfoDistance"
+	{
+		"#format"	"{1:d}"
+		"ko"		"거리: {green}{1}{default}"
+	}
+
+	"MapInfoTotalBonus"
+	{
+		"#format"	"{1:d}"
+		"ko"		"총 보너스: {green}{1}{default} <{olive}100.0%%{default}>"
+	}
+
+	"MapInfoHealthBonus"
+	{
+		"#format"	"{1:d},{2:.1f}"
+		"ko"		"체력 보너스: {green}{1}{default} <{olive}{2:.1f}%%{default}>"
+	}
+
+	"MapInfoDamageBonus"
+	{
+		"#format"	"{1:d},{2:.1f}"
+		"ko"		"피해 보너스: {green}{1}{default} <{olive}{2:.1f}%%{default}>"
+	}
+
+	"MapInfoPillsBonus"
+	{
+		"#format"	"{1:d},{2:d},{3:.1f}"
+		"ko"		"진통제 보너스: {green}{1}{default} (최대 {green}{2}{default}) <{olive}{3:.1f}%%{default}>"
+	}
+
+	"MapInfoTiebreaker"
+	{
+		"#format"	"{1:d}"
+		"ko"		"동점 판정: {green}{1}{default}"
+	}
+
+	"TiebreakerScores"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ko"		"{olive}동점 판정{default}: 팀 {green}#1{default} - {green}{1}{default}, 팀 {green}#2{default} - {green}{2}{default}"
+	}
+
+	"TiebreakerEqual"
+	{
+		"ko"		"두 팀의 성적이 같아 이번 라운드는 무승부입니다."
+	}
+
+	"TeamWiped"
+	{
+		"ko"		"{olive}전멸{default}"
+	}
+
+	"BonusDepleted"
+	{
+		"ko"		"{olive}보너스 소진{default}"
+	}
+}

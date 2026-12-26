@@ -26,7 +26,7 @@
 public Plugin myinfo = {
 	name = "Tank and Witch ifier!",
 	author = "CanadaRox, Sir, devilesk, Derpduck, Forgetest, AoC-Gamers",
-	version = "2.5.0",
+	version = "2.5.4",
 	description = "Controls Versus boss flow and preselects Coop threat rosters and Tank checks",
 	url = "https://github.com/devilesk/rl4d2l-plugins"
 };
@@ -126,6 +126,7 @@ public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max
 }
 
 public void OnPluginStart() {
+	LoadTranslations("witch_and_tankifier.phrases");
 	RegisterVersusConfig();
 	g_hCvarDebug = CreateConVar("sm_tank_witch_debug", "0", "Tank and Witch ifier debug mode", FCVAR_DONTRECORD, true, 0.0, true, 1.0);
 	g_hCvarTankCanSpawn = CreateConVar("sm_tank_can_spawn", "1", "Tank and Witch ifier enables tanks to spawn", FCVAR_NOTIFY, true, 0.0, true, 1.0);
@@ -925,9 +926,9 @@ Action Info_Cmd(int client, int args) {
 	{
 		int slot;
 		if (HasCoopDecision(slot))
-			ReplyToCommand(client, "[Tankifier] Coop Tank slot %d, threshold %d", slot, g_Coop.limit);
+			ReplyToCommand(client, "%T", "CoopSlot", client, slot, g_Coop.limit);
 		else
-			ReplyToCommand(client, "[Tankifier] No pending Coop Tank decision");
+			ReplyToCommand(client, "%T", "NoCoopDecision", client);
 		PrintCoopRoster(client);
 		return Plugin_Handled;
 	}
@@ -951,7 +952,7 @@ Action Profiler_Cmd(int client, int args) {
 		return Plugin_Handled;
 
 	if (args != 1) {
-		ReplyToCommand(client, "[SM] Usage: sm_tank_witch_debug_profiler <times>");
+		ReplyToCommand(client, "%T", "ProfilerUsage", client);
 		return Plugin_Handled;
 	}
 	char buffer[32];

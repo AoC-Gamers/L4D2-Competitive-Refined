@@ -1,5 +1,17 @@
 # WitchParty Rework changelog
 
+## 2.4.5 — 2026-12-26
+
+- Clarify messages about Witch spawns, health rewards and bonus limits. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.
+
+## 2.4.4 — 2026-12-26
+
+- Revise the Spanish wording for Witch spawns, health rewards and bonus limits. Install the updated Spanish phrase file with the plugin.
+
+## 2.4.3 — 2026-12-26
+
+- Complete the Simplified Chinese, Japanese, Korean and Brazilian Portuguese translations. Install the full translations directory with the plugin.
+
 ## 2.4.2 — 2026-12-26
 
 - Use Player Skills as the sole source of Witch crown events. Remove the archived Skill Detect include, presence checks and fallback callbacks. Custom profiles need Player Skills for crown rewards.

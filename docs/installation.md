@@ -14,7 +14,9 @@ Install the VDF and binary from the same ZIP together. Tickrate Enabler, L4DTool
 
 ## Install or update
 
-CVar Tracking runs automatically on every server, including Vanilla. Review `addons/sourcemod/data/cvar_tracking.txt` before starting the server. Missing or protected client ConVars cause a kick. Use `sm_cvar_tracking_enable 0` to disable checks. Install Confogl 3.1.0, its [autoload messages](../plugins/confoglcompmod/translations/confoglcompmod.phrases.txt) and updated mode CFGs together. Back up any custom `cfg/cvar_tracking.cfg`, migrate its bounds to KeyValues and remove old client tracking commands from private profiles.
+Copy the entire `competitive/addons/sourcemod/translations/` tree, including language folders. The base files contain English messages only. If you maintain custom translations, move each language to its own folder under the same filename before merging updates.
+
+CVar Tracking runs automatically on every server, including Vanilla. Review `addons/sourcemod/data/cvar_tracking.txt` before starting the server. Missing or protected client ConVars cause a kick. Use `sm_cvar_tracking_enable 0` to disable checks. Install Confogl, its [autoload messages](../plugins/confoglcompmod/translations/) and updated mode CFGs together. Back up any custom `cfg/cvar_tracking.cfg`, migrate its bounds to KeyValues and remove old client tracking commands from private profiles.
 
 Review the historical plugin list in the source repository (`docs/plugins.md`) before updating custom profiles. Copying a ZIP over an existing installation leaves old binaries in place. Remove obsolete loads and copies, especially standalone Current and the legacy and Zone scoring plugins.
 

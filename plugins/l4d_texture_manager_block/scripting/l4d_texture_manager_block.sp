@@ -2,18 +2,20 @@
 #pragma newdecls required
 
 #include <sourcemod>
+#include <colors>
 
 public Plugin myinfo =
 {
 	name = "Mathack Block",
 	author = "Sir, Visor",
 	description = "Kicks out clients who are potentially attempting to enable mathack",
-	version = "1.1",
+	version = "1.1.5",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
 public void OnPluginStart()
 {
+	LoadTranslations("l4d_texture_manager_block.phrases");
 	float fRand = GetRandomFloat(2.5, 3.5);
 	CreateTimer(fRand, CheckClients, _, TIMER_REPEAT);
 }
@@ -56,18 +58,18 @@ void ClientQueryCallback(QueryCookie cookie, int client, ConVarQueryResult resul
 				
 				BuildPath(Path_SM, path, 256, "logs/mathack_cheaters.txt");
 				LogToFile(path, ".:[Name: %s | STEAMID: %s | IP: %s]:.", t_name, t_steamid, t_ip);
-				PrintToChatAll("\x04[\x01Mathack Detector\x04] \x03%s \x01has been kicked for using mathack!", t_name);
-				KickClient(client, "You have been kicked for using hacks. No rest for the wicked.");
+				CPrintToChatAll("%t", "MathackNotice", t_name);
+				KickClient(client, "%T", "MathackKick", client);
 			}
 		}
 		case ConVarQuery_NotFound: {
-			KickClient(client, "ConVarQuery_NotFound");
+			KickClient(client, "%T", "TextureMissing", client);
 		}
 		case ConVarQuery_NotValid: {
-			KickClient(client, "ConVarQuery_NotValid");
+			KickClient(client, "%T", "TextureInvalid", client);
 		}
 		case ConVarQuery_Protected: {
-			KickClient(client, "ConVarQuery_Protected");
+			KickClient(client, "%T", "TextureProtected", client);
 		}
 	}
 }

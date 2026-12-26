@@ -37,7 +37,7 @@ public Plugin myinfo =
 	name = "LerpMonitor++",
 	author = "ProdigySim, Die Teetasse, vintik, A1m`",
 	description = "Keep track of players' lerp settings",
-	version = "2.4.3",
+	version = "2.4.7",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
@@ -55,6 +55,7 @@ public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max
 
 public void OnPluginStart()
 {
+	LoadTranslations("lerpmonitor.phrases");
 	cVarAllowedLerpChanges = CreateConVar("sm_allowed_lerp_changes", "4", "Allowed number of lerp changes for a half", _, true, 0.0, true, 20.0);
 	cVarLerpChangeSpec = CreateConVar("sm_lerp_change_spec", "1", "Move to spectators on exceeding lerp changes count?", _, true, 0.0, true, 1.0);
 	cVarBadLerpAction = CreateConVar("sm_bad_lerp_action", "1", "What to do with a player if he is out of allowed lerp range? 1 - move to spectators, 0 - kick from server", _, true, 0.0, true, 1.0);
@@ -199,7 +200,7 @@ Action Lerps_Cmd(int client, int args)
 {
 	int iCount = 0;
 	if (ArrLerpsValue.Size > 0) {
-		ReplyToCommand(client, "[!] Lerp setting list:");
+		ReplyToCommand(client, "%T", "LerpList", client);
 
 		float fLerpValue;
 		char sSteamID[STEAMID_SIZE];
@@ -216,7 +217,7 @@ Action Lerps_Cmd(int client, int args)
 	}
 
 	if (iCount == 0) {
-		ReplyToCommand(client, "There is nothing here!");
+		ReplyToCommand(client, "%T", "EmptyList", client);
 	}
 
 	return Plugin_Handled;
@@ -264,19 +265,19 @@ void ProcessPlayerLerp(int client, bool load = false, bool team = false)
 					if (cVarBadLerpAction.IntValue == 1) {
 						ChangeClientTeam(client, L4D_TEAM_SPECTATE); 
 					} else {
-						KickClient(client, "Illegal lerp value (min: %.01f, max: %.01f)", cVarMinLerp.FloatValue * 1000, cVarMaxLerp.FloatValue * 1000);
+						KickClient(client, "%T", "LerpKick", client, cVarMinLerp.FloatValue * 1000, cVarMaxLerp.FloatValue * 1000);
 					}
 					return;
 				}
 			}
 
 			if (cVarBadLerpAction.IntValue == 1) {
-				CPrintToChatAllEx(client, "{default}<{olive}Lerp{default}> {teamcolor}%N {default}was moved to spectators for lerp {teamcolor}%.01f", client, newLerpTime * 1000);
-				CPrintToChatEx(client, client, "{default}<{olive}Lerp{default}> Illegal lerp value (min: {teamcolor}%.01f{default}, max: {teamcolor}%.01f{default})", cVarMinLerp.FloatValue * 1000, cVarMaxLerp.FloatValue * 1000);
+				CPrintToChatAllEx(client, "%t", "MovedForLerp", client, newLerpTime * 1000);
+				CPrintToChatEx(client, client, "%t", "LerpRange", cVarMinLerp.FloatValue * 1000, cVarMaxLerp.FloatValue * 1000);
 				ChangeClientTeam(client, L4D_TEAM_SPECTATE);
 			} else {
-				CPrintToChatAllEx(client, "{default}<{olive}Lerp{default}> {teamcolor}%N {default}was kicked for lerp {teamcolor}%.01f", client, newLerpTime * 1000);
-				KickClient(client, "Illegal lerp value (min: %.01f, max: %.01f)", cVarMinLerp.FloatValue * 1000, cVarMaxLerp.FloatValue * 1000);
+				CPrintToChatAllEx(client, "%t", "KickedForLerp", client, newLerpTime * 1000);
+				KickClient(client, "%T", "LerpKick", client, cVarMinLerp.FloatValue * 1000, cVarMaxLerp.FloatValue * 1000);
 			}
 		}
 
@@ -309,12 +310,12 @@ void ProcessPlayerLerp(int client, bool load = false, bool team = false)
 		count++;
 
 		int max = cVarAllowedLerpChanges.IntValue;
-		CPrintToChatAllEx(client, "{default}<{olive}Lerp{default}> {teamcolor}%N {default}@ {teamcolor}%.01f {default}<== {green}%.01f {default}[%s%d{default}/%d {olive}changes]", client, newLerpTime * 1000, currentLerpTime * 1000, ((count > max) ? "{teamcolor} ": ""), count, max);
+		CPrintToChatAllEx(client, "%t", "LerpChanges", client, newLerpTime * 1000, currentLerpTime * 1000, ((count > max) ? "{teamcolor} ": ""), count, max);
 
 		if (cVarLerpChangeSpec.BoolValue && (count > max)) {
-			CPrintToChatAllEx(client, "{default}<{olive}Lerp{default}> {teamcolor}%N {default}was moved to spectators (illegal lerp change)!", client);
+			CPrintToChatAllEx(client, "%t", "MovedForChange", client);
 			ChangeClientTeam(client, L4D_TEAM_SPECTATE);
-			CPrintToChatEx(client, client, "{default}<{olive}Lerp{default}> Illegal change of Lerp midgame! Change it back to {teamcolor}%.01f", currentLerpTime * 1000);
+			CPrintToChatEx(client, client, "%t", "RestoreLerp", currentLerpTime * 1000);
 			// no lerp update
 			return;
 		}

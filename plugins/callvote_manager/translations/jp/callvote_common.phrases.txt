@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"CallVoteDurationPermanent"
+	{
+		"jp"		"無期限"
+	}
+
+	"CallVoteDurationMinutes"
+	{
+		"#format"	"{1:d}"
+		"jp"		"{1}分"
+	}
+
+	"CallVoteDurationHours"
+	{
+		"#format"	"{1:d}"
+		"jp"		"{1}時間"
+	}
+
+	"CallVoteDurationHoursMinutes"
+	{
+		"#format"	"{1:d},{2:d}"
+		"jp"		"{1}時間{2}分"
+	}
+
+	"CallVoteDurationDays"
+	{
+		"#format"	"{1:d}"
+		"jp"		"{1}日"
+	}
+
+	"CallVoteDurationDaysHours"
+	{
+		"#format"	"{1:d},{2:d}"
+		"jp"		"{1}日{2}時間"
+	}
+}

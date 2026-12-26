@@ -3,6 +3,8 @@
 
 #include <sourcemod>
 
+#define DEFAULT_SERVER_MESSAGE "a SoundM Protected Server"
+
 bool
 	g_bIsEventHook = false;
 
@@ -15,12 +17,13 @@ public Plugin myinfo =
 	name = "sv_consistency fixes",
 	author = "step, Sir, A1m`",
 	description = "Fixes multiple sv_consistency issues.",
-	version = "1.4.3",
+	version = "1.4.8",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework/"
 };
 
 public void OnPluginStart()
 {
+	LoadTranslations("sv_consistency_fix.phrases");
 	if (!FileExists("whitelist.cfg")) {
 		SetFailState("Couldn't find whitelist.cfg");
 	}
@@ -34,7 +37,7 @@ public void OnPluginStart()
 	
 	g_hCvarServerWelcomeMessage = CreateConVar( \
 		"svctyfix_welcome_message", \
-		"a SoundM Protected Server", \
+		DEFAULT_SERVER_MESSAGE, \
 		"Message to show to Players in console" \
 	);
 	
@@ -94,17 +97,20 @@ Action PrintWhitelist(Handle hTimer, any iUserId)
 	if (iClient > 0) {
 		char sMessage[128];
 		GetConVarString(g_hCvarServerWelcomeMessage, sMessage, sizeof(sMessage));
+		if (StrEqual(sMessage, DEFAULT_SERVER_MESSAGE)) {
+			FormatEx(sMessage, sizeof(sMessage), "%T", "SoundMServer", iClient);
+		}
 
 		PrintToConsole(iClient, " ");
 		PrintToConsole(iClient, " ");
 		PrintToConsole(iClient, "// -------------------------------- \\");
-		PrintToConsole(iClient, "/| --> Welcome to %s <--", sMessage);
+		PrintToConsole(iClient, "%T", "WelcomeServer", iClient, sMessage);
 		PrintToConsole(iClient, "|");
-		PrintToConsole(iClient, "| Your Sound Files have been checked.");
-		PrintToConsole(iClient, "| Don't be a filthy Cheater.");
-		PrintToConsole(iClient, "| Enjoy your Stay, or don't.");
+		PrintToConsole(iClient, "%T", "SoundsChecked", iClient);
+		PrintToConsole(iClient, "%T", "FairPlay", iClient);
+		PrintToConsole(iClient, "%T", "EnjoyStay", iClient);
 		PrintToConsole(iClient, "|");
-		PrintToConsole(iClient, "/| --> Welcome to %s <--", sMessage);
+		PrintToConsole(iClient, "%T", "WelcomeServer", iClient, sMessage);
 		PrintToConsole(iClient, "// -------------------------------- \\");
 		PrintToConsole(iClient, " ");
 		PrintToConsole(iClient, " ");
@@ -124,7 +130,7 @@ Action Cmd_ConsistencyCheck(int iClient, int iArgs)
 			ClientCommand(i, "cl_consistencycheck");
 		}
 		
-		ReplyToCommand(iClient, "Started checking the consistency of files for all players!");
+		ReplyToCommand(iClient, "%T", "CheckEveryone", iClient);
 		return Plugin_Handled;
 	}
 
@@ -139,7 +145,7 @@ Action Cmd_ConsistencyCheck(int iClient, int iArgs)
 	
 	ClientCommand(iTarget, "cl_consistencycheck");
 
-	ReplyToCommand(iClient, "Started checking the consistency of files for the player %N (%d)", iTarget, iTarget);
+	ReplyToCommand(iClient, "%T", "CheckPlayer", iClient, iTarget, iTarget);
 	
 	return Plugin_Handled;
 }

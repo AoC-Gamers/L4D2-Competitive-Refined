@@ -1,5 +1,21 @@
 # Tank and Witch ifier! changelog
 
+## 2.5.4 — 2026-12-26
+
+- Clarify messages about Tank spawn thresholds and Coop rules. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.
+
+## 2.5.3 — 2026-12-26
+
+- Revise the Spanish wording for Tank spawn thresholds and Coop rules. Install the updated Spanish phrase file with the plugin.
+
+## 2.5.2 — 2026-12-26
+
+- Complete the Simplified Chinese, Japanese, Korean and Brazilian Portuguese translations. Install the full translations directory with the plugin.
+
+## 2.5.1 — 2026-12-26
+
+- Provide English and Spanish messages about Tank spawn thresholds and Coop rules. Install the base and Spanish phrase files with the plugin.
+
 ## 2.5.0 — 2026-12-24
 
 - Read static Tank and Witch flags from each competitive profile’s `mapinfo.txt` alongside standalone Versus rules. The `static_tank_map` and `static_witch_map` commands remain available to custom profiles. Use the bundled L4D2Lib 3.4.5 for cross-map queries.

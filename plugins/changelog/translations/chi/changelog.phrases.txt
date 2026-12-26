@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ViewChanges"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{blue}[{green}ChangeLog{blue}]{default} 更新日志见 {blue}{1}"
+	}
+}

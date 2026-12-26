@@ -171,14 +171,14 @@ static Action ListServerCvars(int client, int args, bool differences)
 {
 	if (!IsPluginEnabled()) return Plugin_Handled;
 	if (!bTrackingStarted) {
-		ReplyToCommand(client, "[Confogl] Server CVar tracking is inactive.");
+		ReplyToCommand(client, "%T", "TrackingInactive", client);
 		return Plugin_Handled;
 	}
 
 	int count = CvarSettingsArray.Length;
 	int offset = args ? GetCmdArgInt(1) : 0;
 	if (offset < 0 || offset > count) return Plugin_Handled;
-	if (!differences) ReplyToCommand(client, "[Confogl] Enforced Server CVars (Total %d)", count);
+	if (!differences) ReplyToCommand(client, "%T", "TrackedCount", client, count);
 
 	char value[CVS_CVAR_MAXLEN + 1], name[CVS_CVAR_MAXLEN];
 	CVSEntry entry;
@@ -189,11 +189,11 @@ static Action ListServerCvars(int client, int args, bool differences)
 		if (differences && StrEqual(entry.CVSE_newval, value)) continue;
 
 		entry.CVSE_cvar.GetName(name, sizeof(name));
-		ReplyToCommand(client, "[Confogl] Server CVar: %s, Desired Value: %s, Current Value: %s", name, entry.CVSE_newval, value);
+		ReplyToCommand(client, "%T", "TrackedValues", client, name, entry.CVSE_newval, value);
 		shown++;
 	}
 	if (offset < count) {
-		ReplyToCommand(client, "[Confogl] To see more CVars, use %s %d",
+		ReplyToCommand(client, "%T", "MoreCVars", client,
 			differences ? "confogl_cvardiff" : "confogl_cvarsettings", offset);
 	}
 	return Plugin_Handled;
@@ -327,6 +327,6 @@ static void CVS_ConVarChange(ConVar hConVar, const char[] sOldValue, const char[
 		hConVar.GetName(sName, sizeof(sName));
 
 		PrintToServer("[Confogl] Tracked Server CVar '%s' changed from '%s' to '%s' !!!", sName, sOldValue, sNewValue);
-		CPrintToChatAll("{blue}[{default}Confogl{blue}]{default} Tracked Server CVar '{green}%s{default}' changed from '{blue}%s{default}' to '{blue}%s{default}' !!!", sName, sOldValue, sNewValue);
+		CPrintToChatAll("%t", "TrackedChanged", sName, sOldValue, sNewValue);
 	}
 }

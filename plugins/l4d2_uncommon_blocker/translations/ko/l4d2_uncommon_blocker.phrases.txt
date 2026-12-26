@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"UncommonBlocked"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ko"		"희귀 감염자 ‘{1}’ 차단. 플래그: {2}."
+	}
+
+	"UncommonUnblocked"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ko"		"희귀 감염자 ‘{1}’ 차단 해제. 플래그: {2}."
+	}
+}

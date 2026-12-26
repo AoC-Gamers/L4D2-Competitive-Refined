@@ -1,5 +1,17 @@
 # L4D2 Auto-pause changelog
 
+## 2.6.5 — 2026-12-26
+
+- Clarify messages about the number of missing players and when play resumes. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.
+
+## 2.6.4 — 2026-12-26
+
+- Revise the Spanish wording for the number of missing players and when play resumes. Install the updated Spanish phrase file with the plugin.
+
+## 2.6.3 — 2026-12-26
+
+- Complete the Japanese and Korean translations. Install the full translations directory with the plugin.
+
 ## 2.6.2 — 2026-12-26
 
 - Expose `AUTOPAUSE_LIBRARY` for library lookups. Document public API parameters in the include.

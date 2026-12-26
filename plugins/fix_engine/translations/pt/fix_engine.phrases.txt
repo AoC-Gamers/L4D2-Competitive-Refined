@@ -1,0 +1,26 @@
+"Phrases"
+{
+	"LadderSpeed"
+	{
+		"#format"	"{1:N},{2:s}"
+		"pt"		"{1} ({2}) tentou usar o bug de aceleração na escada."
+	}
+
+	"FallDamage"
+	{
+		"#format"	"{1:N},{2:s}"
+		"pt"		"Há suspeita de que {1} ({2}) tenha usado um bug para evitar dano de queda."
+	}
+
+	"HealthBoost"
+	{
+		"#format"	"{1:N},{2:s}"
+		"pt"		"{1} ({2}) tentou usar um bug para ganhar vida."
+	}
+
+	"LadderReload"
+	{
+		"#format"	"{1:N},{2:s}"
+		"pt"		"{1} ({2}) tentou usar o bug de recarga na escada."
+	}
+}

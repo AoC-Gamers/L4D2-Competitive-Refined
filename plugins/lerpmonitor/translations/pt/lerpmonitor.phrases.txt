@@ -1,0 +1,54 @@
+"Phrases"
+{
+	"LerpList"
+	{
+		"pt"		"[!] Lista de valores de lerp:"
+	}
+
+	"EmptyList"
+	{
+		"pt"		"A lista está vazia!"
+	}
+
+	"LerpKick"
+	{
+		"#format"	"{1:.01f},{2:.01f}"
+		"pt"		"Lerp inválido (mín: {1}, máx: {2})"
+	}
+
+	"MovedForLerp"
+	{
+		"#format"	"{1:N},{2:.01f}"
+		"pt"		"{default}<{olive}Lerp{default}> {teamcolor}{1}{default} passou a espectador por usar lerp {teamcolor}{2}{default}"
+	}
+
+	"LerpRange"
+	{
+		"#format"	"{1:.01f},{2:.01f}"
+		"pt"		"{default}<{olive}Lerp{default}> Lerp inválido (mín: {teamcolor}{1}{default}, máx: {teamcolor}{2}{default})"
+	}
+
+	"KickedForLerp"
+	{
+		"#format"	"{1:N},{2:.01f}"
+		"pt"		"{default}<{olive}Lerp{default}> {teamcolor}{1}{default} foi expulso por usar lerp {teamcolor}{2}{default}"
+	}
+
+	"LerpChanges"
+	{
+		"#format"	"{1:N},{2:.01f},{3:.01f},{4:s},{5:d},{6:d}"
+		"pt"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}@ {teamcolor}{2} {default}<== {green}{3} {default}[{4}{5}{default}/{6} {olive}alterações]"
+	}
+
+	"MovedForChange"
+	{
+		"#format"	"{1:N}"
+		"pt"		"{default}<{olive}Lerp{default}> {teamcolor}{1}{default} passou a espectador por alteração ilegal do lerp!"
+	}
+
+	"RestoreLerp"
+	{
+		"#format"	"{1:.01f}"
+		"pt"		"{default}<{olive}Lerp{default}> Não mude o lerp durante a partida! Volte para {teamcolor}{1}{default}"
+	}
+}

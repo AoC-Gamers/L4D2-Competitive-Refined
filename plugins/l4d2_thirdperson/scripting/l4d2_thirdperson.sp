@@ -18,7 +18,7 @@
 
 
 
-#define PLUGIN_VERSION 		"1.8"
+#define PLUGIN_VERSION 		"1.8.1"
 
 /*======================================================================================
 	Plugin Info:
@@ -71,7 +71,7 @@
 #include <sdkhooks>
 
 #define CVAR_FLAGS			FCVAR_NOTIFY
-#define CHAT_TAG			"\x04[\x05Thirdperson\x04] \x01"
+#define CHAT_TAG			"\x04[\x05%t\x04] \x01"
 
 #define SEQUENCE_NI			667	// Nick
 #define SEQUENCE_RO			674	// Rochelle, Adawong
@@ -114,6 +114,7 @@ public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max
 
 public void OnPluginStart()
 {
+	LoadTranslations("l4d2_thirdperson.phrases");
 	LoadTranslations("common.phrases");
 
 	g_hCvarAllow =		CreateConVar(	"l4d2_third_allow",		"1",			"0=Plugin off, 1=Plugin on.", CVAR_FLAGS );
@@ -453,7 +454,7 @@ public Action CmdTP_Off(int client, int args)
 	if( g_bCvarAllow && client && IsPlayerAlive(client) )
 	{
 		SetEntPropFloat(client, Prop_Send, "m_TimeForceExternalView", 0.0);
-		PrintToChat(client, "%s%t", CHAT_TAG, "Off");
+		PrintToChat(client, CHAT_TAG ... "%t", "Camera", "Off");
 	}
 	return Plugin_Handled;
 }
@@ -463,7 +464,7 @@ public Action CmdTP_On(int client, int args)
 	if( g_bCvarAllow && client && IsPlayerAlive(client) )
 	{
 		SetEntPropFloat(client, Prop_Send, "m_TimeForceExternalView", 99999.3);
-		PrintToChat(client, "%s%t", CHAT_TAG, "On");
+		PrintToChat(client, CHAT_TAG ... "%t", "Camera", "On");
 	}
 	return Plugin_Handled;
 }
@@ -478,14 +479,14 @@ public Action CmdThird(int client, int args)
 		{
 			g_bThirdView[client] = true;
 			SetEntPropFloat(client, Prop_Send, "m_TimeForceExternalView", 99999.3);
-			PrintToChat(client, "%s%t", CHAT_TAG, "On");
+			PrintToChat(client, CHAT_TAG ... "%t", "Camera", "On");
 		}
 		// Goto first
 		else
 		{
 			g_bThirdView[client] = false;
 			SetEntPropFloat(client, Prop_Send, "m_TimeForceExternalView", 0.0);
-			PrintToChat(client, "%s%t", CHAT_TAG, "Off");
+			PrintToChat(client, CHAT_TAG ... "%t", "Camera", "Off");
 		}
 	}
 

@@ -2,7 +2,7 @@
 {
 	"Title"
 	{
-		"pt"	"{blue}[{default}Seletor de Pedra do Tank{blue}]"
+		"pt"	"{blue}[{default}Arremessos do Tank{blue}]"
 	}
 	"Reload"
 	{

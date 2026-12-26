@@ -6,10 +6,10 @@
 	}
 	"Spawned"
 	{
-		"chi"	"{olive}Tank {default}({red}控制人: %s{default}) 已经生成!"
+		"chi"	"{olive}Tank{default} 出场！操控者：{red}%s{default}"
 	}
 	"Spawned2"
 	{
-		"chi"	"{olive}Tank {default}({red}控制人: %N{default}) 已经生成!"
+		"chi"	"{olive}Tank{default} 出场！操控者：{red}%N{default}"
 	}
 }

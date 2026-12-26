@@ -1,0 +1,24 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"[{olive}1v1{default}]"
+	}
+
+	"HealthRemaining"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"ko"		"{red}{1}{default}({green}{2}{default}) 남은 HP: {olive}{3}{default}!"
+	}
+
+	"HealthRemainingAI"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ko"		"{blue}[{default}BOT{blue}]{default} {green}{1}{default} 남은 HP: {olive}{2}{default}!"
+	}
+
+	"UMad"
+	{
+		"ko"		"그렇게 화낼 필요는 없잖아요…"
+	}
+}

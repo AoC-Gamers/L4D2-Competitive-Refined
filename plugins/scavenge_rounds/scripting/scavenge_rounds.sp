@@ -48,7 +48,7 @@ public Plugin myinfo =
 	name		= "Scavenge Rounds",
 	author		= "lechuga",
 	description = "Allows you to adjust the number of rounds",
-	version		= "1.0.3",
+	version		= "1.0.7",
 	url			= "https://github.com/lechuga16/scavogl_rework"
 };
 
@@ -166,8 +166,8 @@ bool StartRoundVote(int iClient, int iRounds)
 		iPlayers[iNumPlayers++] = i;
 	}
 
-	char sBuffer[64];
-	Format(sBuffer, sizeof(sBuffer), "%t", "Question", iRounds);
+	char sBuffer[128];
+	FormatEx(sBuffer, sizeof(sBuffer), "%T", "Question", LANG_SERVER, iRounds);
 	g_iVoteRounds = iRounds;
 
 	g_hVote		  = CreateBuiltinVote(VoteActionHandler, BuiltinVoteType_Custom_YesNo, BuiltinVoteAction_Cancel | BuiltinVoteAction_VoteEnd | BuiltinVoteAction_End);
@@ -204,7 +204,9 @@ public void MatchVoteResultHandler(Handle vote, int num_votes, int num_clients, 
 		{
 			if (item_info[i][BUILTINVOTEINFO_ITEM_VOTES] > (num_votes / 2))
 			{
-				DisplayBuiltinVotePass2(vote, "VotePassed");
+				char message[128];
+				FormatEx(message, sizeof(message), "%T", "VotePassed", LANG_SERVER);
+				DisplayBuiltinVotePass(vote, message);
 				char value[12];
 				IntToString(g_iVoteRounds, value, sizeof(value));
 				PM_OverrideConVar(g_OriginalRounds, g_cvarRounds, value);

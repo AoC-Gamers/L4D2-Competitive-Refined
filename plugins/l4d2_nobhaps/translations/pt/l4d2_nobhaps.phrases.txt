@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"BhopAll"
+	{
+		"pt"		"Bhop liberado para todos!"
+	}
+
+	"SurvivorsAllowed"
+	{
+		"pt"		"Bhop liberado para sobreviventes!"
+	}
+
+	"SurvivorsBlocked"
+	{
+		"pt"		"Bhop bloqueado para sobreviventes!"
+	}
+
+	"InfectedAllowed"
+	{
+		"#format"	"{1:s}"
+		"pt"		"[Infectados] Bhop liberado para {1}!"
+	}
+
+	"InfectedBlocked"
+	{
+		"#format"	"{1:s}"
+		"pt"		"[Infectados] Bhop bloqueado para {1}!"
+	}
+}

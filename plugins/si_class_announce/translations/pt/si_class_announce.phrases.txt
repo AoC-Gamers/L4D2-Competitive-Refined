@@ -2,7 +2,7 @@
 {
 	"SI"
 	{
-		"pt"		"IE: "
+		"pt"		"SI: "
 	}
 	"SpecialInfected"
 	{

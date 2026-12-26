@@ -2,26 +2,26 @@
 {
 	"Tag"
 	{
-		"chi"		"<{olive}尸潮事件{default}>"
+		"chi"		"<{olive}尸潮{default}>"
 	}
 	"TankPlay"
 	{
-		"chi"		"尸潮因Tank生成而已被{blue}暂停{default}! 继续推进{blue}%0.1f%%{default}将会重启尸潮."
+		"chi"		"Tank 出场，尸潮{blue}暂停{default}！再推进 {blue}%0.1f%%{default}，尸潮就会恢复。"
 	}
 	"UntilHordeStarts"
 	{
-		"chi"		"剩余{blue}%0.1f%%{default}进度重启尸潮..."
+		"chi"		"再推进 {blue}%0.1f%%{default} 就会恢复尸潮……"
 	}
 	"HordeResumed"
 	{
-		"chi"		"尸潮已在 {green}%i%%{default} 的{green}强度{default}下被{blue}重启{default}, 继续推进将会提升尸潮强度."
+		"chi"		"尸潮已{blue}恢复{default}，当前强度 {green}%i%%{default}。继续推进会增强尸潮。"
 	}
 	"HordeStrength"
 	{
-		"chi"		"当前尸潮强度为 {green}%i%%{default} ..."
+		"chi"		"当前尸潮强度：{green}%i%%{default}"
 	}
 	"HordeVeryStrength"
 	{
-		"chi"		"生还者已推进太远, 尸潮强度已重新回到{green}100%%{default}!"
+		"chi"		"{red}生还者推进过远{default}，尸潮强度已恢复到 {green}100%%{default}！"
 	}
 }

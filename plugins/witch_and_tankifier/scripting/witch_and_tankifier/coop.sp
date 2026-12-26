@@ -185,7 +185,7 @@ void PrintCoopRoster(int client)
 	int plan = g_Coop.plans[g_Coop.head];
 	int limit = ResolveRoster(plan, COOP_GAP, next);
 	ResolveRoster(plan, L4D2_ZOMBIE_CLASS_TANK, afterTank);
-	ReplyToCommand(client, "[Tankifier] Roster %d, index %d. Next %d%d%d (after Tank %d%d%d), threshold %d",
+	ReplyToCommand(client, "%T", "CoopRoster", client,
 		g_Coop.order, index, next[0], next[1], next[2], afterTank[0], afterTank[1], afterTank[2], limit);
 }
 

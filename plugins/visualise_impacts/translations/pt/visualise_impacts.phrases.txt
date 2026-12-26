@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"pt"		"[Nota] Use `r_removedecals` no cliente para limpar marcas antigas."
+	}
+}

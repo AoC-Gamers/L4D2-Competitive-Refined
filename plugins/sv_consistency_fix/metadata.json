@@ -1,6 +1,6 @@
 {
   "name": "sv_consistency fixes",
-  "version": "1.4.3",
+  "version": "1.4.8",
   "tags": [
     "fix",
     "server"

@@ -2,7 +2,7 @@
 
 **Obsolete in Refined.** The repository retains the source for historical reference. The default build and server ZIP exclude this plugin and its resources.
 
-Use [Boss Percents](../l4d_boss_percent/README.md). Version 3.4.0 handles both `!cur` and `!current`. Remove the separate Current load and install the four Boss Percents translations.
+Use [Boss Percents](../l4d_boss_percent/README.md). Version 3.4.0 handles both `!cur` and `!current`. Remove the separate Current load and install all Boss Percents translations.
 
 [Changelog](CHANGELOG.md)
 

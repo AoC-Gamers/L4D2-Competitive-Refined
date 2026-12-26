@@ -1,5 +1,29 @@
 # Changelog
 
+## 1.2.8 — 2026-12-26
+
+- Use the console viewer’s language for round duration and MVP damage.
+
+## 1.2.7 — 2026-12-26
+
+- Clarify SI and CI kills, FF, chip skeets and weapon names in round and duel reports. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.
+
+## 1.2.6 — 2026-12-26
+
+- Align Spanish stat labels with Player Skills, shorten command help and clarify SI, CI, FF, chip and wipe reports. Install the updated Spanish phrase file with the plugin.
+
+## 1.2.5 — 2026-12-26
+
+- Complete the Simplified Chinese, Japanese, Korean and Brazilian Portuguese translations. Translate remaining English labels in the Spanish catalog. Install the full translations directory with the plugin.
+
+## 1.2.4 — 2026-12-26
+
+- Translate weapon names in the accuracy report for the viewer. Remove unused format arguments from the pipe bomb total. Install the base and Spanish phrase files with the plugin.
+
+## 1.2.3 — 2026-12-26
+
+- Move Spanish messages and the available Chinese and Portuguese messages to `translations/es/`, `translations/chi/` and `translations/pt/`. Install these folders with the English base file.
+
 ## 1.2.2 — 2026-12-26
 
 - Credit effective survivor damage from finalized Player Skills Tank sessions once across combat, boss detail, team totals and the optional 1v1 Tank score. Keep local damage tracking when Skills is absent or disabled.

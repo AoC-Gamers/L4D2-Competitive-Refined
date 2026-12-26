@@ -1,0 +1,20 @@
+"Phrases"
+{
+	"SurvivorTeam"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{default}[{olive}Teamflip{default}] 추첨 결과 {lightgreen}{1}{default} 님은 {lightgreen}생존자{default} 팀입니다!"
+	}
+
+	"InfectedTeam"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{default}[{olive}Teamflip{default}] 추첨 결과 {lightgreen}{1}{default} 님은 {lightgreen}감염자{default} 팀입니다!"
+	}
+
+	"TeamDelay"
+	{
+		"#format"	"{1:d}"
+		"ko"		"[Teamflip] 진정하세요. 최소 {1}초는 기다려 주세요."
+	}
+}

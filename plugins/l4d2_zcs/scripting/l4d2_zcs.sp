@@ -41,7 +41,7 @@
 #define PLUGIN_NAME		"Zombie Character Select"
 #define PLUGIN_AUTHOR		"XBetaAlpha"
 #define PLUGIN_DESC		"Allows infected team players to change their class in ghost mode. (Versus Only)"
-#define PLUGIN_VERSION		"0.9.7"
+#define PLUGIN_VERSION		"0.9.11"
 #define PLUGIN_URL		"https://forums.alliedmods.net/showthread.php?t=121461"
 #define PLUGIN_FILENAME		"l4d2_zcs"
 
@@ -69,13 +69,6 @@
 #define PLAYER_HUD_DELAY	1
 #define PLAYER_KEY_DELAY	2.5
 #define PLAYER_LOCK_DELAY	2.5
-#define PLAYER_NOTIFY_KEY	"\x04Press the %s key as ghost to change zombie class."
-#define PLAYER_LIMITS_UP	"\x04Limits reached. Select current class or wait. (%d/%d)"
-#define PLAYER_COOLDOWN_WAIT	"\x04Waiting for %s class to become available. (%d/%d)"
-#define PLAYER_CLASSES_UP_ALLOW	"\x04No more classes available. Last class allowed."
-#define PLAYER_CLASSES_UP_DENY	"\x04No more classes available. Select current class or wait."
-#define PLAYER_NOTIFY_LOCK	"\x04Class selection will lock in %.0fs."
-#define PLAYER_SWITCH_LOCK	"\x04Class selection now locked. (%.0fs up)"
 
 #define CVAR_DIRECTOR_ALLOW_IB	"director_allow_infected_bots"
 #define CVAR_Z_VS_SMOKER_LIMIT	"z_versus_smoker_limit"
@@ -215,6 +208,7 @@ public APLRes AskPluginLoad2(Handle hPlugin, bool isAfterMapLoaded, char[] error
 
 public void OnPluginStart()
 {
+	LoadTranslations("l4d2_zcs.phrases");
 	Sub_HookGameData(PLUGIN_FILENAME);
 
 	CreateConVar("zcs_version", PLUGIN_VERSION, "Zombie Character Select version.", FCVAR_SPONLY|FCVAR_REPLICATED|FCVAR_NOTIFY);
@@ -617,7 +611,7 @@ public Action Timer_NotifyKey(Handle hTimer, any Client)
 	if (IsClientInGame(Client) && !IsFakeClient(Client) && GetClientTeam(Client) == TEAM_INFECTED)
 	{
 		if (g_bNotifyKey && !g_bUserFlagsCheck[Client])
-			PrintToChat(Client, PLAYER_NOTIFY_KEY, PLAYER_KEYS(g_iSelectKey));
+			PrintToChat(Client, "\x04%t", "NotifyKey", PLAYER_KEYS(g_iSelectKey));
 	}
 
         return Plugin_Continue;
@@ -628,7 +622,7 @@ public Action Timer_NotifyLock(Handle hTimer, any Client)
 	if (IsClientInGame(Client) && !IsFakeClient(Client) && GetClientTeam(Client) == TEAM_INFECTED)
 	{
 		if (g_bNotifyLock && !g_bUserFlagsCheck[Client])
-			PrintToChat(Client, PLAYER_NOTIFY_LOCK, g_fLockDelay);
+			PrintToChat(Client, "\x04%t", "NotifyLock", g_fLockDelay);
 	}
 
 	return Plugin_Continue;
@@ -734,7 +728,7 @@ public Action Timer_SwitchLock(Handle hTimer, any Client)
 		if (Sub_IsPlayerGhost(Client))
 		{
 			if (g_bNotifyLock)
-				PrintToChat(Client, PLAYER_SWITCH_LOCK, g_fLockDelay);
+				PrintToChat(Client, "\x04%t", "SwitchLock", g_fLockDelay);
 
 			g_bSwitchLock[Client] = true;
 		}
@@ -1096,13 +1090,13 @@ public void Sub_DetermineClass(any Client, any ZClass)
 				if (ZTotal < g_iZVLimits[ZC_TOTAL])
 				{
 					if (g_bNotifyClass)
-						PrintToChat(Client, PLAYER_COOLDOWN_WAIT, TEAM_CLASS(g_iLastClass[Client]), ZTotal, g_iZVLimits[ZC_TOTAL]);
+						PrintToChat(Client, "\x04%t", "CooldownWait", TEAM_CLASS(g_iLastClass[Client]), ZTotal, g_iZVLimits[ZC_TOTAL]);
 				}
 
 				else
 				{
 					if (g_bNotifyClass)
-						PrintToChat(Client, PLAYER_LIMITS_UP, ZTotal, g_iZVLimits[ZC_TOTAL]);
+						PrintToChat(Client, "\x04%t", "LimitsUp", ZTotal, g_iZVLimits[ZC_TOTAL]);
 				}
 
 				Sub_DebugPrint("[+] S_DC: (%N) Player limits are up. (%d/%d)", Client, ZTotal, g_iZVLimits[ZC_TOTAL]);
@@ -1139,7 +1133,7 @@ public void Sub_DetermineClass(any Client, any ZClass)
 	if (ZClass == g_iNextClass[Client])
 	{
 		if (g_bNotifyClass)
-			PrintToChat(Client, PLAYER_CLASSES_UP_DENY);
+			PrintToChat(Client, "\x04%t", "ClassesUpDeny");
 
 		Sub_DebugPrint("[+] S_DC: (%N) Zombie Class %s is the only class available at this time.", Client, TEAM_CLASS(ZClass));
 
@@ -1179,7 +1173,7 @@ public int Sub_CheckLastClass(any Client, any ZClass)
 			if (g_bAllowLastOnLimit)
 			{
 				if (g_bNotifyClass)
-					PrintToChat(Client, PLAYER_CLASSES_UP_ALLOW);
+					PrintToChat(Client, "\x04%t", "ClassesUpAllow");
 
 				Sub_DebugPrint("[+] S_CLC: (%N) Player classes are up. Last class: %s allowed.", Client, TEAM_CLASS(g_iLastClass[Client]));
 				g_iSLastClass[Client] = g_iLastClass[Client];
@@ -1191,7 +1185,7 @@ public int Sub_CheckLastClass(any Client, any ZClass)
 			else
 			{
 				if (g_bNotifyClass)
-					PrintToChat(Client, PLAYER_CLASSES_UP_DENY);
+					PrintToChat(Client, "\x04%t", "ClassesUpDeny");
 
 				Sub_DebugPrint("[+] S_CLC: (%N) Player classes are up. No more classes allowed.", Client);
 
@@ -1251,34 +1245,32 @@ public void Hud_ShowLimits()
 	if (!g_bShowHudPanel || !g_bEnable)
 		return;
 
-	Handle hPanel = CreatePanel();
-	char sPanelBuff[1024];
-	char sCooldownSymbol[8] = "";
-
-	Format(sPanelBuff, sizeof(sPanelBuff), "Infected Limits");
-	DrawPanelText(hPanel, sPanelBuff);
-	DrawPanelText(hPanel, " ");
-
+	char rows[ZC_CHARGER + 1][64];
 	for (int i = ZC_SMOKER; i <= ZC_CHARGER; i++)
 	{
-		sCooldownSymbol = g_iHudCooldown[i] == 1 ? "(C)" : "   ";
-		Format(sPanelBuff, sizeof(sPanelBuff), "->%d. (%d/%d) %s %s", i, Sub_CountInfectedClass(i, false), g_iZVLimits[i], TEAM_CLASS(i), sCooldownSymbol);
-		DrawPanelText(hPanel, sPanelBuff);
+		FormatEx(rows[i], sizeof(rows[]), "->%d. (%d/%d) %s %s", i, Sub_CountInfectedClass(i, false),
+			g_iZVLimits[i], TEAM_CLASS(i), g_iHudCooldown[i] == 1 ? "(C)" : "   ");
 	}
 
-	for (int i = 1; i <= MaxClients; i++)
+	for (int client = 1; client <= MaxClients; client++)
 	{
-		if (IsClientInGame(i) && !IsFakeClient(i) && IsClientAuthorized(i))
-		{
-			if (GetClientTeam(i) == TEAM_INFECTED && Sub_IsPlayerGhost(i))
-			{
-				if ((GetClientMenu(i) == MenuSource_RawPanel) || (GetClientMenu(i) == MenuSource_None))
-					SendPanelToClient(hPanel, i, Hud_LimitsPanel, PLAYER_HUD_DELAY);
-			}
-		}
-	}
+		if (!IsClientInGame(client) || IsFakeClient(client) || !IsClientAuthorized(client)
+			|| GetClientTeam(client) != TEAM_INFECTED || !Sub_IsPlayerGhost(client))
+			continue;
+		MenuSource source = GetClientMenu(client);
+		if (source != MenuSource_RawPanel && source != MenuSource_None)
+			continue;
 
-	CloseHandle(hPanel);
+		Panel panel = new Panel();
+		char title[64];
+		FormatEx(title, sizeof(title), "%T", "InfectedLimits", client);
+		panel.DrawText(title);
+		panel.DrawText(" ");
+		for (int i = ZC_SMOKER; i <= ZC_CHARGER; i++)
+			panel.DrawText(rows[i]);
+		panel.Send(client, Hud_LimitsPanel, PLAYER_HUD_DELAY);
+		delete panel;
+	}
 }
 
 public int Hud_LimitsPanel(Handle hMenu, MenuAction action, int param1, int param2)

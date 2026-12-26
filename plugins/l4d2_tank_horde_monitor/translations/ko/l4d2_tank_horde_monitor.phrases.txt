@@ -1,0 +1,32 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"<{olive}호드{default}>"
+	}
+
+	"TankPlay"
+	{
+		"ko"		"Tank 출현으로 호드가 {blue}멈췄습니다{default}! {blue}%0.1f%%{default} 더 전진하면 다시 시작됩니다."
+	}
+
+	"UntilHordeStarts"
+	{
+		"ko"		"{blue}%0.1f%%{default} 더 전진하면 호드가 다시 시작됩니다."
+	}
+
+	"HordeResumed"
+	{
+		"ko"		"호드가 {green}%i%%{default} 규모로 {blue}다시 시작됐습니다{default}. 전진할수록 규모가 커집니다."
+	}
+
+	"HordeStrength"
+	{
+		"ko"		"현재 호드 규모: {green}%i%%{default}"
+	}
+
+	"HordeVeryStrength"
+	{
+		"ko"		"{red}생존자가 너무 멀리 전진했습니다{default}! 호드 규모가 {green}100%%{default}로 돌아왔습니다!"
+	}
+}

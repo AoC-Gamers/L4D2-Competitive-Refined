@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"ko"		"이 맵에서는 보스 스폰 위치 투표를 할 수 없습니다."
+	}
+
+	"Available"
+	{
+		"ko"		"준비 단계(ReadyUp)에서만 보스 스폰 위치를 투표로 정할 수 있습니다."
+	}
+
+	"FirstRound"
+	{
+		"ko"		"맵의 첫 라운드에서만 보스 투표를 할 수 있습니다."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"ko"		"관전자는 보스 투표를 할 수 없습니다."
+	}
+
+	"CannotBeCalled"
+	{
+		"ko"		"지금은 보스 투표를 시작할 수 없습니다…"
+	}
+
+	"Usage"
+	{
+		"ko"		"사용법: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"ko"		"{blue}0{default}은 {olive}스폰 끄기{default}, {blue}-1{default}은 {olive}기존 설정 유지{default}입니다."
+	}
+
+	"Invalid"
+	{
+		"ko"		"스폰 지점으로 지정한 진행률이 {olive}잘못되었습니다{default}."
+	}
+
+	"TankStatic"
+	{
+		"ko"		"이 맵에서는 Tank 스폰 위치가 고정되어 있어 바꿀 수 없습니다."
+	}
+
+	"WitchStatic"
+	{
+		"ko"		"이 맵에서는 Witch 스폰 위치가 고정되어 있어 바꿀 수 없습니다."
+	}
+
+	"TankBanned"
+	{
+		"ko"		"이 지점에서는 Tank 스폰이 {blue}금지{default}되어 있습니다."
+	}
+
+	"WitchBanned"
+	{
+		"ko"		"이 지점에서는 Witch 스폰이 {blue}금지{default}되어 있습니다."
+	}
+
+	"SetBosses"
+	{
+		"ko"		"스폰 위치 변경: Tank %s, Witch %s?"
+	}
+
+	"SetTank"
+	{
+		"ko"		"Tank %s, Witch 스폰 끄기?"
+	}
+
+	"SetOnlyTank"
+	{
+		"ko"		"Tank 스폰 위치를 %s로 변경할까요?"
+	}
+
+	"SetWitch"
+	{
+		"ko"		"Tank 스폰 끄기, Witch %s?"
+	}
+
+	"SetOnlyWitch"
+	{
+		"ko"		"Witch 스폰 위치를 %s로 변경할까요?"
+	}
+
+	"SetBossesDisabled"
+	{
+		"ko"		"Tank와 Witch 스폰을 끌까요?"
+	}
+
+	"SetTankDisabled"
+	{
+		"ko"		"Tank 스폰을 끌까요?"
+	}
+
+	"SetWitchDisabled"
+	{
+		"ko"		"Witch 스폰을 끌까요?"
+	}
+
+	"OnlyReadyUp"
+	{
+		"ko"		"준비 단계(ReadyUp)에서만 스폰 위치를 설정할 수 있습니다."
+	}
+
+	"SettingBoss"
+	{
+		"ko"		"보스 출현 지점 설정 중…"
+	}
+
+	"SettingTank"
+	{
+		"ko"		"Tank 출현 지점 설정 중…"
+	}
+
+	"SettingWitch"
+	{
+		"ko"		"Witch 출현 지점 설정 중…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"ko"		"보스 출현 비활성화 중…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"ko"		"이 맵에서는 사용할 수 없습니다."
+	}
+
+	"TankSpawnStatic"
+	{
+		"ko"		"이 맵에서는 Tank 스폰 위치가 고정되어 있어 바꿀 수 없습니다."
+	}
+
+	"PercentageInvalid"
+	{
+		"ko"		"스폰 지점으로 지정한 진행률이 {blue}잘못되었습니다{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"ko"		"이 지점에서는 스폰이 {blue}금지{default}되어 있습니다."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"ko"		"관리자 {blue}{2}{default} 님이 Tank 스폰 위치를 {olive}{1}%{default}로 설정했습니다."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"ko"		"이 맵에서는 Witch 스폰 위치가 고정되어 있어 바꿀 수 없습니다."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"ko"		"관리자 {blue}{2}{default} 님이 Witch 스폰 위치를 {olive}{1}%{default}로 설정했습니다."
+	}
+
+	"VoteInGame"
+	{
+		"ko"		"[Boss Vote] 게임 내 플레이어만 사용할 수 있습니다."
+	}
+}

@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"es"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}ERROR {default}- No se pudo identificar el script de tu melee. Avísale al {olive}autor del plugin{default}."
+	}
+}

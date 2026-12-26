@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"[{olive}WitchParty{default}]"
+	}
+
+	"HealthLimitReached"
+	{
+		"ko"		"이미 HP가 가득 찼습니다."
+	}
+
+	"Health"
+	{
+		"ko"		"HP 보너스: 기본 HP [{blue}+%d{default}], 임시 HP [{blue}+%d{default}]"
+	}
+
+	"Incapacitated"
+	{
+		"ko"		"생존자가 한 명씩 {red}쓰러질{default} 때마다 Witch가 {red}%d{default}마리씩 다시 나타납니다."
+	}
+
+	"AllWitchesKilled"
+	{
+		"ko"		"모든 Witch를 처치했습니다."
+	}
+
+	"WitchSpawned"
+	{
+		"ko"		"Witch가 출현했습니다."
+	}
+
+	"TankSpawned"
+	{
+		"ko"		"Tank가 나타나면서 {red}모든 Witch가 사망{default}했습니다."
+	}
+}

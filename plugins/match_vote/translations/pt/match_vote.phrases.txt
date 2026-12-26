@@ -6,7 +6,7 @@
     }
     "Disabled"
     {
-        "pt"    "{default}O plugin está {red}Desativado{default}"
+        "pt"    "O plugin está {red}desativado{default}."
     }
     "NoConsole"
     {
@@ -18,7 +18,7 @@
     }
     "CedaGame"
     {
-        "pt"    "{default}Não é permitido usar este comando em uma {red}partida cedapug{default}"
+        "pt"    "Este comando não está disponível em {red}partidas de CedaPug{default}."
     }
     "Title_Match"
     {
@@ -30,7 +30,7 @@
     }
     "ConfigNotFound"
     {
-        "pt"    "Nenhuma config foi encontrada para este modo."
+        "pt"    "Nenhuma config disponível para este modo."
     }
     "NoSpec"
     {
@@ -38,46 +38,71 @@
     }
     "MatchLoaded"
     {
-        "pt"    "O modo de partida já está carregado!"
+        "pt"    "Já há um modo competitivo carregado!"
     }
     "NotEnoughPlayers"
     {
-        "pt"    "{default}A votação não pode ser iniciada. {red}Jogadores insuficientes{default} ({red}%d{default}/{green}%d{default})."
+        "pt"    "{red}Faltam jogadores{default} para iniciar a votação ({red}%d{default}/{green}%d{default})."
     }
     "Title_LoadConfig"
     {
-        "pt"    "Carregar a config '%s' do confogl?"
+        "pt"    "Carregar a config '%s' do Confogl?"
     }
     "VoteInProgress"
     {
-        "pt"    "{red}Votação em andamento{default}, aguarde {green}%d{default} segundos."
+        "pt"    "{red}Votação em andamento{default}. Aguarde {green}%d s{default}."
     }
     "VotePass_Loading"
     {
-        "pt"    "Carregando o modo de partida..."
+        "pt"    "Carregando o modo competitivo..."
     }
     "MatchNotLoaded"
     {
-        "pt"    "{red}Nenhum modo de partida{default} carregado."
+        "pt"    "{red}Nenhum modo competitivo{default} carregado."
     }
     "PlayersConnecting"
     {
-        "pt"    "A votação não pode ser iniciada. Há jogadores conectando."
+        "pt"    "Espere todos se conectarem para iniciar a votação."
     }
     "Title_OffConfogl"
     {
-        "pt"    "Desligar o Confogl?"
+        "pt"    "Desativar o Confogl?"
     }
     "VotePass_Unloading"
     {
-        "pt"    "Descarregando o Confogl..."
+        "pt"    "Desativando o Confogl..."
     }
     "Title_ChangeConfogl"
     {
-        "pt"    "Mudar a config do confogl para '%s'?"
+        "pt"    "Mudar a config do Confogl para '%s'?"
     }
     "VotePass_Changed"
     {
         "pt"    "Modo de partida alterado..."
     }
+
+	"VIPOnly"
+	{
+		"pt"		"O modo {green}1v1{default} é exclusivo para {blue}VIPs{default}."
+	}
+
+	"MatchVoteDesc"
+	{
+		"pt"		"Você pode {blue}iniciar uma votação{default}\npara jogar {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"pt"		"Voltar"
+	}
+
+	"PanelClose"
+	{
+		"pt"		"Sair"
+	}
+
+	"VIPNotAvailable"
+	{
+		"pt"		"Modo VIP {red}indisponível{default}."
+	}
 }

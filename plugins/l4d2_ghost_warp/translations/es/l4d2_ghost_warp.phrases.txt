@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"es"		"{1} Este comando solo se puede usar dentro del juego."
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"es"		"{1} Este comando está {green}desactivado{default}."
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"es"		"{1} Espera {green}{2}{default} s más para usar este comando."
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"es"		"{1} No se encontraron {green}supervivientes{default}."
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"es"		"{1} Uso: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"es"		"{1} Uso: {green}{2}{default} <nombre del superviviente>"
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"es"		"{1} {green}No se encontró{default} al {green}superviviente{default} indicado."
+	}
+
+	"InvalidIndex"
+	{
+		"es"		"El número de superviviente {green}no es válido{default}."
+	}
+
+	"InvalidName"
+	{
+		"es"		"El nombre del superviviente es {green}incorrecto{default}."
+	}
+
+	"RandomWarp"
+	{
+		"es"		"Te teletransportaste a un superviviente {green}al azar{default}."
+	}
+}

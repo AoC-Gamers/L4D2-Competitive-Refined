@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"LastLife"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{blue}[{default}!{blue}]{default} {olive}{1}{default} 님이 흑백 상태입니다."
+	}
+
+	"LastLifeHint"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"ko"		"{1} ({2}{3}{4}) 님이 흑백 상태입니다."
+	}
+}

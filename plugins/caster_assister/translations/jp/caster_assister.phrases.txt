@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"SetSpeedUsage"
+	{
+		"jp"		"使い方: sm_set_specspeed_multi # (既定値: 1.0)"
+	}
+
+	"IncrementUsage"
+	{
+		"jp"		"使い方: sm_set_specspeed_increment # (既定値: 0.1)"
+	}
+
+	"VerticalUsage"
+	{
+		"jp"		"使い方: sm_set_vertical_increment # (既定値: 450.0)"
+	}
+}

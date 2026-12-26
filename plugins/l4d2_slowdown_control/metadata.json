@@ -1,10 +1,11 @@
 {
   "name": "L4D2 Slowdown Control",
-  "version": "2.7.1",
+  "version": "2.7.5",
   "tags": [
     "gameplay"
   ],
   "dependencies": [
+    "colors",
     "l4d2util",
     "left4dhooks"
   ],

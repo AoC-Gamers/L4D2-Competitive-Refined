@@ -6,14 +6,14 @@
 	}
 	"freeze"
 	{
-		"pt"		"{default}O {red}Tank {default}nasceu. {olive}Congelando {default}os pontos de distância!"
+		"pt"		"O {red}Tank{default} spawnou! Pontos de distância {olive}congelados{default}."
 	}
 	"unfreeze"
 	{
-		"pt"		"{default}O {red}Tank {default}morreu. {olive}Descongelando {default}os pontos de distância!"
+		"pt"		"O {red}Tank{default} morreu! A distância {olive}voltou a valer pontos{default}."
 	}
 	"saferoom"
 	{
-		"pt"		"{default}Os {red}Sobreviventes {default}chegaram à sala segura. {olive}Descongelando {default}os pontos de distância!"
+		"pt"		"Os {red}sobreviventes{default} chegaram à saferoom! A distância {olive}voltou a valer pontos{default}."
 	}
 }

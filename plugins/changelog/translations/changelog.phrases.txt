@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ViewChanges"
+	{
+		"#format"	"{1:s}"
+		"en"		"{blue}[{green}ChangeLog{blue}]{default} You can view the change log @ {blue}{1}"
+	}
+}

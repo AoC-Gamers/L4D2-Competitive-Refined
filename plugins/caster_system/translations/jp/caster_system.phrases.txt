@@ -5,33 +5,33 @@
 	"KickSpecsAdmin"
 	{
 		"#format"	"{1:N}"
-		"jp"		"[{green}!{default}] {blue}観戦者{default}は {blue}管理者{default}({olive}{1}{default}) にキックされました。"
+		"jp"		"[{green}!{default}] {blue}管理者{default}の{olive}{1}{default}が{blue}観戦者{default}をキックしました。"
 	}
 
 	"KickSpecsVoteSpec"
 	{
-		"jp"		"[{olive}Cast{default}] {blue}観戦者{default}は {green}kicking specs{default} に投票することは出来ません。"
+		"jp"		"[{olive}Cast{default}] {blue}観戦者{default}は{green}観戦者のキック投票{default}を開始できません。"
 	}
 
 	"VoteInProgress"
 	{
-		"jp"		"[{olive}Cast{default}] {olive}投票{green}行われています。{default}"
+		"jp"		"[{olive}Cast{default}] すでに{olive}投票{default}が{green}進行中{default}です。"
 	}
 
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"jp"		"[{olive}Cast{default}] 他の投票が行われており、残り {blue}{1}秒 {default}で投票が行えます。"
+		"jp"		"[{olive}Cast{default}] 次の投票はあと{blue}{1}秒{default}で開始できます。"
 	}
 
 	"ForbidAddons"
 	{
-		"jp"		"{blue}[{default}!{blue}] {default}キャスターはアドオンの使用が {green}禁止{default} されました。"
+		"jp"		"{blue}[{default}!{blue}] {default}キャスターのアドオン使用が{green}禁止{default}されました。"
 	}
 
 	"AllowAddons"
 	{
-		"jp"		"{blue}[{default}!{blue}] {default}キャスターはアドオンの使用が {green}許可{default} されました。"
+		"jp"		"{blue}[{default}!{blue}] {default}キャスターのアドオン使用が{green}許可{default}されました。"
 	}
 
 // The following are not allowed to use any color tag
@@ -43,11 +43,269 @@
 
 	"KickSpecsVoteSuccess"
 	{
-		"jp"		"観戦者全員をキックします..."
+		"jp"		"観戦者の皆さん、またね！"
 	}
 
 	"KickSpecsReason"
 	{
 		"jp"		"観戦はお断りです！"
+	}
+
+	"Prefix"
+	{
+		"jp"		"{blue}[{default}Caster{blue}]{default}"
+	}
+
+	"Use"
+	{
+		"jp"		"使い方"
+	}
+
+	"Reconnect"
+	{
+		"jp"		"3秒後にサーバーに再接続します。"
+	}
+
+	"CasterReconnect"
+	{
+		"jp"		"キャスター用アドオンの設定を反映するには再接続してください。"
+	}
+
+	"CasterPlay"
+	{
+		"jp"		"参加する前にキャスター登録を解除してください。"
+	}
+
+	"UseNoCast"
+	{
+		"jp"		"{green}!uncast{default} でキャスター登録を解除できます。"
+	}
+
+	"AuthIdError"
+	{
+		"#format"	"{1:s}"
+		"jp"		"有効な Steam AccountID を取得できません（{1}）。接続完了までお待ちください。"
+	}
+
+	"CasterFound"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{1}はすでにキャスターです。"
+	}
+
+	"CasterReg"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{1}をキャスターに登録しました。"
+	}
+
+	"CasterRegFrom"
+	{
+		"#format"	"{1:N}"
+		"jp"		"管理者{1}があなたをキャスターに登録しました。"
+	}
+
+	"CasterRegError"
+	{
+		"#format"	"{1:d}"
+		"jp"		"AccountID {1} をキャスターに登録できませんでした。"
+	}
+
+	"WhitelistFound"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{1}はすでにキャスターの許可リストに入っています。"
+	}
+
+	"WhitelistReg"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{1}をキャスターの許可リストに追加しました。"
+	}
+
+	"WhitelistRegFrom"
+	{
+		"#format"	"{1:N}"
+		"jp"		"管理者{1}があなたをキャスターの許可リストに追加しました。"
+	}
+
+	"WhitelistRegError"
+	{
+		"#format"	"{1:d}"
+		"jp"		"AccountID {1} をキャスターの許可リストに追加できませんでした。"
+	}
+
+	"MenuPlayersList"
+	{
+		"jp"		"登録するプレイヤーを選択:"
+	}
+
+	"ListPrinted"
+	{
+		"jp"		"コンソールにリストを出力しました。"
+	}
+
+	"CasterReset"
+	{
+		"jp"		"現在のキャスター一覧をクリアしました。"
+	}
+
+	"CasterNoFound"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{1}はキャスターに登録されていません。"
+	}
+
+	"CasterRemove"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{1}をキャスターリストから削除しました。"
+	}
+
+	"CasterRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"jp"		"管理者{1}があなたをキャスターリストから削除しました。"
+	}
+
+	"CasterRemoveError"
+	{
+		"#format"	"{1:d}"
+		"jp"		"AccountID {1} をキャスターリストから削除できませんでした。"
+	}
+
+	"WhitelistNoFound"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{1}はキャスターの許可リストに入っていません。"
+	}
+
+	"WhitelistRemove"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{1}をキャスターの許可リストから削除しました。"
+	}
+
+	"WhitelistRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"jp"		"管理者{1}があなたをキャスターの許可リストから削除しました。"
+	}
+
+	"WhitelistRemoveError"
+	{
+		"#format"	"{1:d}"
+		"jp"		"AccountID {1} をキャスターの許可リストから削除できませんでした。"
+	}
+
+	"MenuCastersList"
+	{
+		"jp"		"削除するキャスターを選択:"
+	}
+
+	"MenuWhitelistList"
+	{
+		"jp"		"許可リストから削除するプレイヤーを選択:"
+	}
+
+	"NoTargetsToRemove"
+	{
+		"jp"		"削除できるプレイヤーがいません。"
+	}
+
+	"WhitelistReset"
+	{
+		"jp"		"キャスターの許可リストを消去しました。"
+	}
+
+	"SelfRegNoAdmin"
+	{
+		"jp"		"他のプレイヤーをキャスターに登録できるのは管理者だけです。"
+	}
+
+	"SelfRegDisabled"
+	{
+		"jp"		"自分ではキャスター登録できません。"
+	}
+
+	"WhitelistEmpty"
+	{
+		"jp"		"キャスターの許可リストが空です。登録は管理者にご連絡ください。"
+	}
+
+	"SelfRegWhitelistNotFound"
+	{
+		"jp"		"登録できるのはキャスターの許可リストに載っている人だけです。管理者にご連絡ください。"
+	}
+
+	"SelfRegCasterFound"
+	{
+		"jp"		"すでにキャスターとして登録済みです。"
+	}
+
+	"SelfRegSuccess"
+	{
+		"jp"		"キャスターとして登録しました。"
+	}
+
+	"CasterEmpty"
+	{
+		"jp"		"現在、キャスターはいません。"
+	}
+
+	"UnRegCasterNonAdmin"
+	{
+		"jp"		"他のキャスターの登録を解除できるのは管理者だけです。自分の登録を解除するには !uncast だけを入力してください。"
+	}
+
+	"KickSpecsConsole"
+	{
+		"jp"		"観戦者はサーバーからキックされました。"
+	}
+
+	"MenuActive"
+	{
+		"jp"		"現在のキャスター"
+	}
+
+	"MenuAllowed"
+	{
+		"jp"		"キャスター許可リスト"
+	}
+
+	"MenuRegister"
+	{
+		"jp"		"登録"
+	}
+
+	"MenuAllow"
+	{
+		"jp"		"リストに追加"
+	}
+
+	"MenuList"
+	{
+		"jp"		"一覧を表示"
+	}
+
+	"MenuRemove"
+	{
+		"jp"		"削除"
+	}
+
+	"MenuClear"
+	{
+		"jp"		"リストを空にする"
+	}
+
+	"CasterTarget"
+	{
+		"jp"		"<#userid|名前|SteamID>"
+	}
+
+	"ListCount"
+	{
+		"#format"	"{1:d}"
+		"jp"		"合計: {1}人"
 	}
 }

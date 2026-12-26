@@ -14,26 +14,26 @@
 	}
 	"WithYes"
 	{
-		"chi"		"我将选择 {olive}是{default}!"
+		"chi"		"我选「{olive}是{default}」！"
 	}
 	"WithNo"
 	{
-		"chi"		"我将选择 {red}不是{default}!"
+		"chi"		"我选「{red}否{default}」！"
 	}
 	"Yikes"
 	{
-		"chi"		"哎呀. {red}不行{default}!"
+		"chi"		"哎呀，{red}不行{default}！"
 	}
 	"Sure"
 	{
-		"chi"		"嗯嗯嗯... {olive}当然了{default}?"
+		"chi"		"嗯……{olive}应该行吧{default}？"
 	}
 	"AbsolutelyNot"
 	{
-		"chi"		"笑死 ，{red}当然不{default}!"
+		"chi"		"哈哈，{red}想都别想{default}！"
 	}
 	"Yeah"
 	{
-		"chi"		"你想知道吗? {olive}当然是啊{default}!"
+		"chi"		"还用问？{olive}当然啦{default}！"
 	}
 }

@@ -238,7 +238,7 @@ public Plugin myinfo =
 	name		= "L4D2 - Fix team shuffle",
 	author		= "Altair Sossai, lechuga",
 	description = "Fix teams shuffling during map switching",
-	version		= "1.1.4",
+	version		= "1.1.8",
 	url			= "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 };
 

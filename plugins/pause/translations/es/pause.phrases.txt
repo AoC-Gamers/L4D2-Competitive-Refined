@@ -6,11 +6,11 @@
 	}
 	"ClientFullyLoaded"
 	{
-		"es"	"{olive}%N {default}ha cargado totalmente"
+		"es"	"{olive}%N {default}terminó de cargar."
 	}
 	"PauseCommand"
 	{
-		"es"	"{olive}%N {default}a {blue} Pausado{default}."
+		"es"	"{olive}%N {default}pausó la {blue}partida{default}."
 	}
 	// PauseDelay_Timer
 	"PauseAction"
@@ -19,7 +19,7 @@
 	}
 	"PauseDelay"
 	{
-		"es"	"{blue}Pausa en{default}: {olive}%d"
+		"es"	"{blue}Pausa en {olive}%d{default} s."
 	}
 	// ForcePause_Cmd
 	"ServerPaused"
@@ -28,112 +28,112 @@
 	}
 	"ForcePause"
 	{
-		"es"	"Una pausa forzada {green}es emitida por {blue}Admin {default}({olive}%N{default})"
+		"es"	"El {blue}admin {olive}%N {default}forzó una {green}pausa{default}."
 	}
 	// Unpause_Cmd
 	"UnpauseSurvivors"
 	{
-		"es"	"{olive}%N %s{default}a marcado como {blue}%s {default}listo."
+		"es"	"{olive}%N%s{default} confirmó que los {blue}%s{default} ya están listos."
 	}
 	"UnpauseInfected"
 	{
-		"es"	"{olive}%N %s{default}a marcado como {red}%s {default}listo."
+		"es"	"{olive}%N%s{default} confirmó que los {red}%s{default} ya están listos."
 	}
 	"UnpauseInitiator"
 	{
-		"es"	"{olive}%N {default}a marcado como {green}Initiator {default}listo."
+		"es"	"{olive}%N{default}, quien {green}pidió la pausa{default}, ya está listo."
 	}
 	"UnpauseAdminConfirm"
 	{
-		"es"	"{olive}Los equipos {default}están listos. Espere a que {blue}Administrador {default} {green}confirme{default}."
+		"es"	"{olive}Ambos equipos{default} están listos. Falta que un {blue}admin{default} {green}confirme{default}."
 	}
 	// Unready_Cmd
 	"UnreadySurvivors"
 	{
-		"es"	"{olive}%N %s{default}marcado {blue}%s {default}no listo."
+		"es"	"{olive}%N%s{default} avisó que los {blue}%s{default} aún no están listos."
 	}
 	"UnreadyInfected"
 	{
-		"es"	"{olive}%N %s{default}marcado {red}%s {default}no listo."
+		"es"	"{olive}%N%s{default} avisó que los {red}%s{default} aún no están listos."
 	}
 	"UnreadyInitiator"
 	{
-		"es"	"{olive}%N {default}marcó {green}Iniciador {default}no listo."
+		"es"	"{olive}%N{default}, quien {green}pidió la pausa{default}, ya no está listo."
 	}
 	// void AsInitiator()
 	"AsInitiator"
 	{
-		"es"	"{default}como {green}Iniciador "
+		"es"	" {default}({green}pidió la pausa{default})"
 	}
 	// ForceUnpause_Cmd
 	"ServerResume"
 	{
-		"es"	"{default}El servidor ha ordenado {green}reanudar la partida{default}."
+		"es"	"{default}El servidor ordenó {green}reanudar la partida{default}."
 	}
 	"ForceUnpause"
 	{
-		"es"	"{olive}%N {default}ha ordenado {green}reanudar la partida{default}."
+		"es"	"{olive}%N {default}ordenó {green}reanudar la partida{default}."
 	}
 	// AddPauseCount
 	"PauseLimit"
 	{
-		"es"	"Has alcanzado tu límite de pausa."
+		"es"	"Ya usaste todas tus pausas."
 	}
 	// AttemptPause
 	"PauseDeferred"
 	{
-		"es"	"{red}La pausa se ha retrasado debido a que un sobreviviente se está levantando."
+		"es"	"{red}La partida se pausará cuando terminen de levantar al superviviente.{default}"
 	}
 	// Pause
 	"PausePreventSpawn"
 	{
-		"es"	"{default}Tu {red}reaparición {default}ha sido impedido debido a la Pausa"
+		"es"	"{default}No puedes {red}aparecer{default} mientras la partida esté en pausa."
 	}
 	// Show_Cmd
 	"PanelShow"
 	{
-		"es"	"El panel ahora está {azul} activado {default}."
+		"es"	"Panel {blue}visible{default}."
 	}
 	"PanelHide"
 	{
-		"es"	"El panel ahora está {rojo}desactivado{predeterminado}."
+		"es"	"Panel {red}oculto{default}."
 	}
 	// UpdatePanel
 	"PanelSlots"
 	{
-		"es"	"▸ Servidor: %s\n▸ Espacios: %d/%d"
+		"es"	"▸ Servidor: %s\n▸ Slots: %d/%d"
 	}
 	"PanelTitle"
 	{
-		"es"	"▸ Estado"
+		"es"	"▸ Estado de los equipos"
 	}
 	"RequireAdmin"
 	{
-		"es"	"->0. Requerir que el administrador reanude la pausa"
+		"es"	"->0. Solo un admin puede reanudar"
 	}
 	"SurvivorUnPaused"
 	{
-		"es"	"->1. Sobrevivientes: [√]"
+		"es"	"->1. Supervivientes: [√]"
 	}
 	"SurvivorPaused"
 	{
-		"es"	"->1. Sobrevivientes: [X]"
+		"es"	"->1. Supervivientes: [X]"
 	}
 	"InfectedUnPaused"
 	{
-		"es"	"->2. Infectado: [√]"
+		"es"	"->2. Infectados: [√]"
 	}
 	"InfectedPaused"
 	{
-		"es"	"->2. Infectado: [X]"
+		"es"	"->2. Infectados: [X]"
 	}
 	"InitiatorUnPaused"
 	{
-		"es"	"->0. Infectado: [√]"
+		"es"	"->0. Quien pidió la pausa: [√]"
 	}
 	"InitiatorPaused"
 	{
-		"es"	"->0. Iniciador: [X]"
+		"es"	"->0. Quien pidió la pausa: [X]"
 	}
 	"PanelServerPause"
 	{
@@ -141,11 +141,11 @@
 	}
 	"ForcePauseAdmin"
 	{
-		"es"	"▸ Forzar la pausa -> %s (Admin)"
+		"es"	"▸ Pausa forzada por %s (admin)"
 	}
 	"InitiatorPause"
 	{
-		"es"	"▸ Iniciador -> %s (%s)"
+		"es"	"▸ Pausa de %s (%s)"
 	}
 	"DurationPause"
 	{
@@ -154,33 +154,33 @@
 	// InitiateLiveCountdown
 	"CountdownCancelNotify"
 	{
-		"es"		"Escriba {olive}!unready {default}para cancelar"
+		"es"		"Escribe {olive}!unready {default}para cancelar la cuenta regresiva."
 	}
 	"GameisLive"
 	{
-		"es"		"El juego está en vivo!"
+		"es"		"¡Se reanudó la partida!"
 	}
 	"CountdownReadyDelay"
 	{
-		"es"		"{blue}En vivo en{default}: {olive}%d{default}..."
+		"es"		"{blue}Se reanuda en {olive}%d{default} s..."
 	}
 	// CancelFullReady
 	"CountdownCancelled"
 	{
-		"es"		"{olive}%N {default}canceló la cuenta regresiva!"
+		"es"		"¡{olive}%N {default}canceló la cuenta regresiva!"
 	}
 	// Callvote_Callback
 	"CallvoteNoSpec"
 	{
-		"es"		"No puedes convocar votaciones como espectador."
+		"es"		"Los espectadores no pueden iniciar votaciones."
 	}
 	"CallvoteNoExploit"
 	{
-		"es"		"Acabas de cambiar de equipo, no puedes votar durante unos segundos."
+		"es"		"Acabas de cambiar de equipo. Espera unos segundos para votar."
 	}
 	"CallvoteCannotTargetAdmin"
 	{
-		"es"		"No se puede expulsar a los administradores."
+		"es"		"No puedes expulsar a un admin."
 	}
 	"PanelPlayers"
 	{
@@ -188,10 +188,35 @@
 	}
 	"PanelConfig"
 	{
-		"es"	"▸ Configuración: %s"
+		"es"	"▸ Config: %s"
 	}
 	"PanelResuming"
 	{
 		"es"	"▸ Se reanuda en %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"es"		"Supervivientes"
+	}
+
+	"SideInfected"
+	{
+		"es"		"Infectados"
+	}
+
+	"SideSpectator"
+	{
+		"es"		"Espectador"
+	}
+
+	"SideUnassigned"
+	{
+		"es"		"Sin equipo"
+	}
+
+	"PanelDate"
+	{
+		"es"		"▸ %d/%m/%Y - %H:%M"
 	}
 }

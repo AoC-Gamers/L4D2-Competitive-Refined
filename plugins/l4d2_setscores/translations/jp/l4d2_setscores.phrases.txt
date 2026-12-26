@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"jp"		"スコアを変更できるのは準備中（ReadyUp）だけです。"
+	}
+
+	"SetScoresUsage"
+	{
+		"jp"		"使い方: sm_setscores <生存者得点> <感染者得点>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"jp"		"観戦者はスコア投票に参加できません。"
+	}
+
+	"TooFewPlayers"
+	{
+		"jp"		"人数不足でスコア投票を開始できません。"
+	}
+
+	"VoteUnavailable"
+	{
+		"jp"		"今はスコア投票を開始できません。"
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"jp"		"{default}{lightgreen}{3}{default}がスコアを{olive}{1}{default}（{green}生存者{default}）- {olive}{2}{default}（{green}感染者{default}）に設定。"
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"jp"		"{default}投票でスコアを{olive}{1}{default}（{green}生存者{default}）- {olive}{2}{default}（{green}感染者{default}）に設定。"
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"jp"		"スコアを{1} - {2}に変更しますか？"
+	}
+
+	"ScorePass"
+	{
+		"jp"		"スコアを変更中…"
+	}
+}

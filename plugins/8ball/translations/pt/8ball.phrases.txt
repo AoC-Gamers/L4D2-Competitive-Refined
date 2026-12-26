@@ -14,26 +14,26 @@
 	}
 	"WithYes"
 	{
-		"pt"		"{default}Vou de {olive}Sim{default}!"
+		"pt"		"Meu voto é {olive}sim{default}!"
 	}
 	"WithNo"
 	{
-		"pt"		"{default}Vou de {red}Não{default}!"
+		"pt"		"Meu voto é {red}não{default}!"
 	}
 	"Yikes"
 	{
-		"pt"		"{default}Eita. {red}Não{default}!"
+		"pt"		"Ih, {red}nem pensar{default}!"
 	}
 	"Sure"
 	{
-		"pt"		"{default}Ãhhhhh... {olive}Claro{default}?"
+		"pt"		"Humm... {olive}Acho que sim{default}?"
 	}
 	"AbsolutelyNot"
 	{
-		"pt"		"{default}KKKK {red}De jeito nenhum{default}!"
+		"pt"		"KKKK, {red}nem a pau{default}!"
 	}
 	"Yeah"
 	{
-		"pt"		"{default}Quer saber? {olive}Sim{default}!"
+		"pt"		"Quer saber? {olive}Claro que sim{default}!"
 	}
 }

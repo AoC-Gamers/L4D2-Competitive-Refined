@@ -6,20 +6,20 @@
 	}
 	"NotConsoleVote"
 	{
-		"pt"		"[Slots] Você precisa estar no jogo."
+		"pt"		"[Slots] Use este comando dentro do jogo."
 	}
 	"LimitSlotsAbove"
 	{
-		"pt"		"{default}Você não pode limitar as vagas acima de {olive}%i{default} neste servidor."
+		"pt"		"Este servidor aceita no máximo {olive}%i{default} slots."
 	}
 	"LimitedSlotsTo"
 	{
 		"#format"   "{1:s},{2:i}" // 1:sName 2:Int
-		"pt"		"{olive}{1}{default} limitou as vagas para {blue}{2}{default}"
+		"pt"		"{olive}{1}{default} definiu o limite em {blue}{2}{default} slots."
 	}
 	"RequiredPlayers"
 	{
-		"pt"		"Você não pode limitar as vagas abaixo do número de jogadores necessários."
+		"pt"		"O número de slots não pode ser menor que o mínimo de jogadores do modo."
 	}
 	"SlotsUsage"
 	{
@@ -27,11 +27,11 @@
 	}
 	"Spectators"
 	{
-		"pt"		"Espectadores não podem votar."
+		"pt"		"Espectadores não podem votar na mudança de slots."
 	}
 	"LimitSlots"
 	{
-		"pt"		"Limitar as vagas para '%s'?"
+		"pt"		"Definir o limite em %s slots?"
 	}
 	"CannotBeStarted"
 	{
@@ -39,6 +39,6 @@
 	}
 	"LimitingSlots"
 	{
-		"pt"		"Limitando as vagas..."
+		"pt"		"Alterando o número de slots..."
 	}
 }

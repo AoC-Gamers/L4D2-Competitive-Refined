@@ -40,7 +40,11 @@ The compiler reads the extension’s include file to check the interface. At run
 - **Extensions and libraries** expose public files in `include/`. A library such as [Colors](../libraries/colors/README.md) becomes part of its consumer at compile time. Native libraries such as [CDetour](../libraries/sm_detours/README.md) keep their shared implementation and headers in `src/`.
 - **Native components** keep the original source tree and build files under `src/`. For Metamod plugins and VSPs, install the binary under `addons/<component>/bin/`. The VDF at the component root points to that path without the platform suffix. VSP descriptors install in `addons/` and Metamod descriptors in `addons/metamod/`. VDFs inside `src/` belong to the upstream build.
 - **Component scripts** live under `<type>/<id>/scripts/`. Only [explicit overrides](overrides.md) run. Keep upstream build files in the source tree.
-- **SourceMod resources** retain their relative paths under `configs/`, `gamedata/`, `translations/` or `data/`. For example, keep Spanish translations under `translations/es/`. Store server CFG files intended for `cfg/sourcemod/` separately in `cfg/`.
+- **SourceMod resources** retain their relative paths under `configs/`, `gamedata/`, `translations/` or `data/`. Store server CFG files intended for `cfg/sourcemod/` separately in `cfg/`.
+
+Keep only English messages in `translations/<name>.phrases.txt`. For each other language, use the same filename under `translations/<language-code>/`, for example `translations/es/` for Spanish. Keep phrase keys and `#format` declarations consistent with the English file. Provide every English key in Simplified Chinese (`chi`), Spanish (`es`), Japanese (`jp`), Korean (`ko`) and Brazilian Portuguese (`pt`). List every file in the [package map](../scripts/package/package-map.json).
+
+Load the base filename with `LoadTranslations` in the owning plugin. Translate player messages for each recipient and keep identifiers, log messages and diagnostics in English. Use the server language for shared BuiltinVotes text. When an argument is a phrase key, use `t` in its `#format` entry and provide the nested phrase in the same file.
 
 Keep [shared settings](../cfg/README.md) in `cfg/`. Group [competitive profiles](../cfgogl/) by family under `cfgogl/<family>/<id>/`. Each family has one [metadata file and changelog](metadata.md#competitive-profile-families) for upstream updates. Packaging installs the profile in `cfg/cfgogl/<id>/` on the server. Component-local `cfg/` resources still target `cfg/sourcemod/`.
 

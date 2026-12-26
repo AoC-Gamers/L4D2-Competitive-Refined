@@ -2,10 +2,10 @@
 {
 	"SI"
 	{
-        "es"        "IE: "
+        "es"        "SI: "
 	}
 	"SpecialInfected"
 	{
-        "es"        "Infectados Especiales: "
+        "es"        "Infectados especiales: "
 	}
 }

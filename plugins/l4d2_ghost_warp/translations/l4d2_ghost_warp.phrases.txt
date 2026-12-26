@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"en"		"{1} This command is not available for the server!"
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"en"		"{1} This command is {green}disabled{default} now."
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"en"		"{1} You can't use this command that often, wait another {green}{2}{default} sec."
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"en"		"{1} No {green}survivors{default} found!"
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"en"		"{1} Usage: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"en"		"{1} Usage: {green}{2}{default} <survivor name> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"en"		"{1} The {green}survivor{default} you specified was {green}not found{default}!"
+	}
+
+	"InvalidIndex"
+	{
+		"en"		"You entered an {green}invalid{default} survivor index!"
+	}
+
+	"InvalidName"
+	{
+		"en"		"You entered the {green}wrong{default} survivor name!"
+	}
+
+	"RandomWarp"
+	{
+		"en"		"Teleport to a {green}random{default} survivor!"
+	}
+}

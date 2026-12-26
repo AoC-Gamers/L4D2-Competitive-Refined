@@ -1,0 +1,128 @@
+"Phrases"
+{
+	"FirstReadyOnly"
+	{
+		"ko"		"{blue}[{green}Zone{blue}]{default} 라운드의 첫 ReadyUp 단계에서만 투표를 시작할 수 있습니다."
+	}
+
+	"VoteBusy"
+	{
+		"ko"		"지금은 투표를 시작할 수 없습니다. 잠시 후 다시 시도하세요."
+	}
+
+	"FullTeams"
+	{
+		"ko"		"{blue}[{green}Zone{blue}]{default}: 양 팀 모두 정원이 차야 합니다."
+	}
+
+	"VoteExpired"
+	{
+		"ko"		"{blue}[{green}Zone{blue}]{default} 투표가 통과되기 전에 ReadyUp이 끝났습니다."
+	}
+
+	"WelcomeHunters"
+	{
+		"ko"		"{blue}[{green}Zone{blue}]{default}: {blue}Zone{green}Hunters{default}에 오신 것을 환영합니다."
+	}
+
+	"ModeHint"
+	{
+		"ko"		"{blue}[{green}Zone{blue}]{default} 채팅에 {olive}!mode{default} 명령을 입력해 무기에 투표하세요."
+	}
+
+	"HuntersTitle"
+	{
+		"ko"		"Hunter 대 ???"
+	}
+
+	"WeaponQuestion"
+	{
+		"#format"	"{1:s}"
+		"ko"		"생존자에게 {1} 지급?"
+	}
+
+	"WeaponsSet"
+	{
+		"ko"		"생존자 무기가 설정되었습니다!"
+	}
+
+	"MenuPump"
+	{
+		"ko"		"펌프 샷건"
+	}
+
+	"VotePump"
+	{
+		"ko"		"펌프 샷건"
+	}
+
+	"MenuChrome"
+	{
+		"ko"		"크롬 샷건"
+	}
+
+	"VoteChrome"
+	{
+		"ko"		"크롬 샷건"
+	}
+
+	"MenuUzi"
+	{
+		"ko"		"Uzi"
+	}
+
+	"VoteUzi"
+	{
+		"ko"		"Uzi"
+	}
+
+	"MenuSilenced"
+	{
+		"ko"		"소음기 장착 Uzi"
+	}
+
+	"VoteSilenced"
+	{
+		"ko"		"소음기 장착 Uzi"
+	}
+
+	"MenuScout"
+	{
+		"ko"		"Scout"
+	}
+
+	"VoteScout"
+	{
+		"ko"		"Scout"
+	}
+
+	"MenuAWP"
+	{
+		"ko"		"AWP"
+	}
+
+	"VoteAWP"
+	{
+		"ko"		"AWP"
+	}
+
+	"MenuGrenade"
+	{
+		"ko"		"유탄 발사기"
+	}
+
+	"VoteGrenade"
+	{
+		"ko"		"유탄 발사기"
+	}
+
+	"MenuDeagle"
+	{
+		"ko"		"Deagle"
+	}
+
+	"VoteDeagle"
+	{
+		"ko"		"Deagle"
+	}
+}

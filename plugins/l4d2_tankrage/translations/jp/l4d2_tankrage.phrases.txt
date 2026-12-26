@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"{red}[{default}Tankの操作ゲージ{red}]{default}"
+	}
+
+	"SurvivorsRunBack"
+	{
+		"jp"		"生存者が{olive}%i{green}%%{default}戻るたびに、Tankの操作ゲージが{olive}%0.1f{green}秒間{default}止まります。"
+	}
+}

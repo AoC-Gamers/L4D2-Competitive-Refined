@@ -83,7 +83,7 @@ public Plugin myinfo =
 	name		= "WirchParty Rework",
 	author		= "Lechuga",
 	description = "Essential features for witchparty",
-	version		= "2.4.2",
+	version		= "2.4.5",
 	url			= "https://github.com/AoC-Gamers/WitchParty-Rework"
 }
 

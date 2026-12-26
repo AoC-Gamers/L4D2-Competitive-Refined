@@ -438,7 +438,7 @@ bool Announce_RenderAccuracyPanel(int client = 0)
 			char detailLabel[24];
 			char valueA[32], valueB[32], valueC[32], valueD[32];
 			bool clampToShots = Stats_GetWeaponFamilyFromDetail(detail) == PlayerStatsWeaponFamily_Shotgun;
-			Stats_GetWeaponDetailName(detail, detailLabel, sizeof(detailLabel));
+			Stats_GetWeaponDetailName(client, detail, detailLabel, sizeof(detailLabel));
 			Announce_FormatAccuracyCell(valueA, sizeof(valueA),
 				g_Round.players[survivorSlots[0]].accuracyDetails.hits[detail],
 				g_Round.players[survivorSlots[0]].accuracyDetails.shots[detail],
@@ -1370,12 +1370,12 @@ bool Announce_RenderRoundConsolePanel(int client = 0)
 		ciMvp = -1;
 	}
 
-	Announce_FormatRoundDurationLine(line, sizeof(line));
+	Announce_FormatRoundDurationLine(line, sizeof(line), Announce_GetPhraseTarget(client));
 	ConsolePanel_AddFooterLine(panel, line);
 
 	if (Stats_IsValidRoundSlot(siMvp))
 	{
-		Announce_FormatMvPDamageConsoleLine(line, sizeof(line), siMvp);
+		Announce_FormatMvPDamageConsoleLine(line, sizeof(line), siMvp, Announce_GetPhraseTarget(client));
 		ConsolePanel_AddFooterLine(panel, line);
 	}
 
@@ -2074,7 +2074,7 @@ void Announce_FormatPanelTitle(char[] buffer, int maxlen, int client = LANG_SERV
 	Format(buffer, maxlen, "%T", "PanelTitleRound", client, titleName, g_Round.meta.id);
 }
 
-void Announce_FormatRoundDurationLine(char[] buffer, int maxlen)
+void Announce_FormatRoundDurationLine(char[] buffer, int maxlen, int phraseTarget = LANG_SERVER)
 {
 	int durationSeconds = 0;
 
@@ -2092,7 +2092,7 @@ void Announce_FormatRoundDurationLine(char[] buffer, int maxlen)
 	int seconds = durationSeconds % 60;
 	char duration[16];
 	Format(duration, sizeof(duration), "%dm %02ds", minutes, seconds);
-	Format(buffer, maxlen, "%T", "PanelRoundDuration", LANG_SERVER, duration);
+	Format(buffer, maxlen, "%T", "PanelRoundDuration", phraseTarget, duration);
 }
 
 int Announce_GetDisplayAccuracyHits(int hits, int shots, bool clampToShots = false)
@@ -2128,12 +2128,12 @@ void Announce_FormatMvPDamageLine(char[] buffer, int maxlen, int slot, int phras
 	Format(buffer, maxlen, "%s.", buffer);
 }
 
-void Announce_FormatMvPDamageConsoleLine(char[] buffer, int maxlen, int slot)
+void Announce_FormatMvPDamageConsoleLine(char[] buffer, int maxlen, int slot, int phraseTarget = LANG_SERVER)
 {
 	int siDamage = Queries_GetPlayerSiDamage(slot);
 	int siPercent = Announce_GetPercent(siDamage, Queries_GetTotalSurvivorSiDamage());
 
-	Format(buffer, maxlen, "%T", "PanelMVPDamageBase", LANG_SERVER,
+	Format(buffer, maxlen, "%T", "PanelMVPDamageBase", phraseTarget,
 		g_Round.players[slot].player.name,
 		siDamage,
 		siPercent);

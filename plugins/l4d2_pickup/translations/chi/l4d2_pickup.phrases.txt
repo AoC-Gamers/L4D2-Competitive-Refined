@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"chi"		"{blue}[{default}ItemSwitch{blue}] {default}拾取后切换至近战武器: {blue}关闭"
+	}
+
+	"SwitchOn"
+	{
+		"chi"		"{blue}[{default}ItemSwitch{blue}] {default}拾取后切换至近战武器: {blue}开启"
+	}
+}

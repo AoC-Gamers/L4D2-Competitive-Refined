@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"WitchBonus"
+	{
+		"#format"	"{1:d}"
+		"jp"		"{default}Witch撃破で{olive}{1}{default}ポイント獲得！"
+	}
+}

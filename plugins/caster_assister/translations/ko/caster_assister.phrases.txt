@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"SetSpeedUsage"
+	{
+		"ko"		"사용법: sm_set_specspeed_multi # (기본값: 1.0)"
+	}
+
+	"IncrementUsage"
+	{
+		"ko"		"사용법: sm_set_specspeed_increment # (기본값: 0.1)"
+	}
+
+	"VerticalUsage"
+	{
+		"ko"		"사용법: sm_set_vertical_increment # (기본값: 450.0)"
+	}
+}

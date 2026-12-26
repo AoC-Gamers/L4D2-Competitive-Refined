@@ -3,8 +3,88 @@
     "ModeLoading"
     {
         "en"    "Confogl is loading the game mode. Please reconnect in a few seconds."
-        "es"    "Confogl está cargando el modo de juego. Vuelve a conectarte en unos segundos."
-        "pt"    "O Confogl está carregando o modo de jogo. Tente se conectar novamente em alguns segundos."
-        "chi"   "Confogl 正在加载游戏模式。请稍后重新连接。"
+    }
+
+    "MatchLoaded"
+    {
+        "en"        "{blue}[{default}Confogl{blue}]{default} Match mode loaded!"
+    }
+
+    "ChangingMap"
+    {
+        "#format"   "{1:s}"
+        "en"        "{blue}[{default}Confogl{blue}]{default} Changing map to {green}{1}{default}!"
+    }
+
+    "RestartingMap"
+    {
+        "en"        "{blue}[{default}Confogl{blue}]{default} Restarting map!"
+    }
+
+    "ManagerRequired"
+    {
+        "en"        "{blue}[{default}Confogl{blue}]{default} {olive}plugin_manager.smx{default} is required to load or change match modes."
+    }
+
+    "MatchUnloaded"
+    {
+        "en"        "{blue}[{default}Confogl{blue}]{default} Match mode unloaded!"
+    }
+
+    "LoadingProfile"
+    {
+        "#format"   "{1:s}"
+        "en"        "{blue}[{default}Confogl{blue}]{default} Loading '{olive}{1}{default}'."
+    }
+
+    "ProfileUsage"
+    {
+        "en"        "[Confogl] Specify a config and an optional map."
+    }
+
+    "ProfileNotFound"
+    {
+        "#format"   "{1:s}"
+        "en"        "[Confogl] Config {1} not found!"
+    }
+
+    "MapNotFound"
+    {
+        "#format"   "{1:s}"
+        "en"        "[Confogl] Map {1} not found!"
+    }
+
+    "LobbyUnreserved"
+    {
+        "en"        "[Confogl] Removed lobby reservation."
+    }
+
+    "TrackingInactive"
+    {
+        "en"        "[Confogl] Server CVar tracking is inactive."
+    }
+
+    "TrackedCount"
+    {
+        "#format"   "{1:d}"
+        "en"        "[Confogl] Enforced Server CVars (Total {1})"
+    }
+
+    "TrackedValues"
+    {
+        "#format"   "{1:s},{2:s},{3:s}"
+        "en"        "[Confogl] Server CVar: {1}, Desired Value: {2}, Current Value: {3}"
+    }
+
+    "MoreCVars"
+    {
+        "#format"   "{1:s},{2:d}"
+        "en"        "[Confogl] To see more CVars, use {1} {2}"
+    }
+
+    "TrackedChanged"
+    {
+        "#format"   "{1:s},{2:s},{3:s}"
+        "en"        "{blue}[{default}Confogl{blue}]{default} Tracked Server CVar '{green}{1}{default}' changed from '{blue}{2}{default}' to '{blue}{3}{default}' !!!"
     }
 }

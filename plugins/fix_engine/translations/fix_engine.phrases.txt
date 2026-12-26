@@ -1,0 +1,26 @@
+"Phrases"
+{
+	"LadderSpeed"
+	{
+		"#format"	"{1:N},{2:s}"
+		"en"		"{1} ({2}) attempted to use a ladder speed glitch."
+	}
+
+	"FallDamage"
+	{
+		"#format"	"{1:N},{2:s}"
+		"en"		"{1} ({2}) is suspected of using a no fall damage bug."
+	}
+
+	"HealthBoost"
+	{
+		"#format"	"{1:N},{2:s}"
+		"en"		"{1} ({2}) attempted to use a health boost glitch."
+	}
+
+	"LadderReload"
+	{
+		"#format"	"{1:N},{2:s}"
+		"en"		"{1} ({2}) attempted to use a ladder reload glitch."
+	}
+}

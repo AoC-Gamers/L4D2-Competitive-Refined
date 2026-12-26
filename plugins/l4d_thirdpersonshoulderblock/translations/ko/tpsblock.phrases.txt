@@ -1,0 +1,27 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"[{green}!{default}]"
+	}
+
+	"Cvar_Invalid"
+	{
+		"ko"		"{olive}c_thirdpersonshoulder{default} 명령이 잘못되었거나 보호되어 있습니다."
+	}
+
+	"Cvar_Value1"
+	{
+		"ko"		"플레이하려면 콘솔에 {olive}c_thirdpersonshoulder 0{default} 을 입력하세요."
+	}
+
+	"Cvar_Invalid_Nocolor"
+	{
+		"ko"		"c_thirdpersonshoulder 명령이 잘못되었거나 보호되어 있습니다."
+	}
+
+	"Cvar_Value1_Nocolor"
+	{
+		"ko"		"플레이하려면 콘솔에 c_thirdpersonshoulder 0 을 입력하세요."
+	}
+}

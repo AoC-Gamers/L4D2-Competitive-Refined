@@ -8,40 +8,40 @@
 	"PrintRoundTime"
 	{
 		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
-		"es"		"Ronda {orange}{1}{default} ({blue}1ra mitad{default}): {orange}{2} latas {default}en {orange}{3}{default}:{orange}{4}"
+		"es"		"Ronda {orange}{1}{default} ({blue}primera mitad{default}): {orange}{2} bidones {default}en {orange}{3}{default}:{orange}{4}"
 	}
 
 	"PrintRoundTimeInHalf"
 	{
 		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
-		"es"		"Ronda {orange}{1}{default} ({red}2da mitad{default}): {orange}{2} latas {default}en {orange}{3}{default}:{orange}{4}"
+		"es"		"Ronda {orange}{1}{default} ({red}segunda mitad{default}): {orange}{2} bidones {default}en {orange}{3}{default}:{orange}{4}"
 	}
 
 	"PrintRoundEndTime"
 	{
 		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
-		"es"		"Ronda {orange}{1}{default} ({blue}1ra mitad{default}): {orange}{2} latas {default}en {orange}{3}{default}:{orange}{4}"
+		"es"		"Ronda {orange}{1}{default} ({blue}primera mitad{default}): {orange}{2} bidones {default}en {orange}{3}{default}:{orange}{4}"
 	}
 
 	"PrintRoundEndTimeInHalf"
 	{
 		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
-		"es"		"Ronda {orange}{1}{default} ({red}2da mitad{default}): {orange}{2} latas {default}en {orange}{3}{default}:{orange}{4}"
+		"es"		"Ronda {orange}{1}{default} ({red}segunda mitad{default}): {orange}{2} bidones {default}en {orange}{3}{default}:{orange}{4}"
 	}
 
 	"RoundEndEarly_Type1"
 	{
-		"es"		"Ronda Terminada: {blue}Supervivientes{default} alcanzaron la puntuación de sus {orange}oponentes{default} con menos tiempo."
+		"es"		"Fin de la ronda. Los {blue}supervivientes{default} igualaron el marcador del {orange}equipo rival{default} en menos tiempo."
 	}
 
 	"RoundEndEarly_Type2"
 	{
 
-		"es"		"Ronda Terminada: {blue}Supervivientes{default} no lograron alcanzar la puntuación de sus {orange}oponentes{default} en el mismo tiempo."
+		"es"		"Fin de la ronda. Los {blue}supervivientes{default} no igualaron el marcador del {orange}equipo rival{default} a tiempo."
 	}
 
 	"RoundEndEarly_Type3"
 	{
-		"es"		"Ronda Terminada: {blue}Supervivientes{default} sobrevivieron más tiempo, o los {red}Infectados{default} no anotaron en la última ronda."
+		"es"		"Fin de la ronda. Los {blue}supervivientes{default} aguantaron más tiempo o los {red}infectados{default} no puntuaron en la ronda anterior."
 	}
 }

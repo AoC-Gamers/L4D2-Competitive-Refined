@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"MapTransition"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}[MT]{default} 正在切换地图：{blue}{1}{default} → {blue}{2}{default}"
+	}
+}

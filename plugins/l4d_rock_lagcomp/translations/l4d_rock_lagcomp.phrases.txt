@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"RockRange"
+	{
+		"#format"	"{1:s},{2:.2f}"
+		"en"		"Weapon: {1} | Range: {2}"
+	}
+
+	"RockHealth"
+	{
+		"#format"	"{1:d}"
+		"en"		"Rock HP: {1}%%"
+	}
+}

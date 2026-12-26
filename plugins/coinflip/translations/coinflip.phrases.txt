@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"RollDie"
+	{
+		"#format"	"{1:N},{2:d},{3:d}"
+		"en"		"{default}[{olive}Coinflip{default}] {lightgreen}{1}{default} rolled a {lightgreen}{2} {default}sided die!\nIt's {green}{3}{default}!"
+	}
+
+	"FlipDelay"
+	{
+		"#format"	"{1:d}"
+		"en"		"[Coinflip] Whoa there buddy, slow down. Wait at least {1} seconds."
+	}
+
+	"FlipCoin"
+	{
+		"en"		"{default}[{olive}Coinflip{default}] {lightgreen}%N{default} flipped a coin!\nIt's {green}%t{default}!"
+	}
+
+	"Tails"
+	{
+		"en"		"Tails"
+	}
+
+	"Heads"
+	{
+		"en"		"Heads"
+	}
+}

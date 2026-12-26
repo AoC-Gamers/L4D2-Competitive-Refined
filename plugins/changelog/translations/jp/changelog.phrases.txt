@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ViewChanges"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{blue}[{green}ChangeLog{blue}]{default} 更新履歴はこちら: {blue}{1}"
+	}
+}

@@ -1,5 +1,21 @@
 # L4D2Lib changelog
 
+## 3.4.9 — 2026-12-26
+
+- Clarify messages about MapInfo commands, saved positions and distance readings. Install the updated Brazilian Portuguese phrase file with the plugin.
+
+## 3.4.8 — 2026-12-26
+
+- Revise the Spanish wording for MapInfo commands, saved positions and distance readings. Install the updated Spanish phrase file with the plugin.
+
+## 3.4.7 — 2026-12-26
+
+- Complete the Simplified Chinese, Japanese, Korean and Brazilian Portuguese translations. Install the full translations directory with the plugin.
+
+## 3.4.6 — 2026-12-26
+
+- Provide English and Spanish messages about MapInfo commands, saved positions and distance readings. Install the base and Spanish phrase files with the plugin.
+
 ## 3.4.5 — 2026-12-26
 
 - Remove the Tank module, its mode checks and the `L4D2_OnTankFirstSpawn`, `L4D2_OnTankPassControl` and `L4D2_OnTankDeath` forwards. MapInfo remains available in every mode.

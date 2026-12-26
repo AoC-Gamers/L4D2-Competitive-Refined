@@ -2,10 +2,10 @@
 {
 	"Tag"
 	{
-		"chi"		"{red}[{default}Tank控制权{red}]{default}"
+		"chi"		"{red}[{default}Tank 控制条{red}]{default}"
 	}
 	"SurvivorsRunBack"
 	{
-		"chi"		"生还者每回退{olive}%i{green}%%{default}路程，Tank控制权将冻结{olive}%0.1f{green}秒{default}。"
+		"chi"		"生还者每后退 {olive}%i{green}%%{default}，Tank 的控制条就会冻结 {olive}%0.1f{green} 秒{default}。"
 	}
 }

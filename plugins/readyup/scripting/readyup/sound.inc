@@ -139,7 +139,7 @@ void DoSecrets(int client)
 		
 		blockSecretSpam[client] = CreateTimer(5.0, SecretSpamDelay, client);
 	}
-	PrintCenterTextAll("\x42\x4f\x4e\x45\x53\x41\x57\x20\x49\x53\x20\x52\x45\x41\x44\x59\x21");
+	PrintCenterTextAll("%t", "BonesawReady");
 }
 
 static Action SecretSpamDelay(Handle timer, int client)

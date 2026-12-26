@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"MeleeCount"
+	{
+		"#format"	"{1:d}"
+		"ko"		"[MITSR] 사용 가능한 근접 무기 {1}종:"
+	}
+}

@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"ko"		"준비 단계(ReadyUp)에서만 점수를 변경할 수 있습니다."
+	}
+
+	"SetScoresUsage"
+	{
+		"ko"		"사용법: sm_setscores <생존자 점수> <감염자 점수>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"ko"		"관전자는 점수 투표에 참여할 수 없습니다."
+	}
+
+	"TooFewPlayers"
+	{
+		"ko"		"인원이 부족해 점수 투표를 시작할 수 없습니다."
+	}
+
+	"VoteUnavailable"
+	{
+		"ko"		"지금은 점수 투표를 시작할 수 없습니다."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"ko"		"{default}{lightgreen}{3}{default} 님이 점수를 {olive}{1}{default}({green}생존자{default}) - {olive}{2}{default}({green}감염자{default})로 설정했습니다."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ko"		"{default}투표로 점수를 {olive}{1}{default}({green}생존자{default}) - {olive}{2}{default}({green}감염자{default})로 설정했습니다."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ko"		"다음 점수로 변경할까요? {1} - {2}"
+	}
+
+	"ScorePass"
+	{
+		"ko"		"점수 변경 중…"
+	}
+}

@@ -283,54 +283,54 @@ int Announce_MapInfectedTableFamily(L4D2SkillType type)
 	return -1;
 }
 
-void Announce_GetSurvivorTableFamilyName(int family, char[] buffer, int maxlen)
+void Announce_GetSurvivorTableFamilyName(int client, int family, char[] buffer, int maxlen)
 {
 	switch (family)
 	{
-		case 0: strcopy(buffer, maxlen, "Skeets");
-		case 1: strcopy(buffer, maxlen, "SkeetPerfect");
-		case 2: strcopy(buffer, maxlen, "SkeetMelees");
-		case 3: strcopy(buffer, maxlen, "Deadstops");
-		case 4: strcopy(buffer, maxlen, "JockeyJumpStops");
-		case 5: strcopy(buffer, maxlen, "JockeySkeetMelees");
-		case 6: strcopy(buffer, maxlen, "JockeySkeets");
-		case 7: strcopy(buffer, maxlen, "TongueCuts");
-		case 8: strcopy(buffer, maxlen, "SmokerClears");
-		case 9: strcopy(buffer, maxlen, "SpecialClears");
-		case 10: strcopy(buffer, maxlen, "BoomerPops");
-		case 11: strcopy(buffer, maxlen, "ChargerLevels");
-		case 12: strcopy(buffer, maxlen, "LevelPerfect");
-		case 13: strcopy(buffer, maxlen, "WitchCrowns");
-		case 14: strcopy(buffer, maxlen, "TankRockSkeets");
-		case 15: strcopy(buffer, maxlen, "BunnyHopStreaks");
-		case 16: strcopy(buffer, maxlen, "CarAlarms");
-		case 17: strcopy(buffer, maxlen, "SpecialInfectedKills");
+		case 0: FormatEx(buffer, maxlen, "%T", "MetricSkeets", client);
+		case 1: FormatEx(buffer, maxlen, "%T", "MetricSkeetPerfect", client);
+		case 2: FormatEx(buffer, maxlen, "%T", "MetricSkeetMelees", client);
+		case 3: FormatEx(buffer, maxlen, "%T", "MetricDeadstops", client);
+		case 4: FormatEx(buffer, maxlen, "%T", "MetricJockeyJumpStops", client);
+		case 5: FormatEx(buffer, maxlen, "%T", "MetricJockeySkeetMelees", client);
+		case 6: FormatEx(buffer, maxlen, "%T", "MetricJockeySkeets", client);
+		case 7: FormatEx(buffer, maxlen, "%T", "MetricTongueCuts", client);
+		case 8: FormatEx(buffer, maxlen, "%T", "MetricSmokerClears", client);
+		case 9: FormatEx(buffer, maxlen, "%T", "MetricSpecialClears", client);
+		case 10: FormatEx(buffer, maxlen, "%T", "MetricBoomerPops", client);
+		case 11: FormatEx(buffer, maxlen, "%T", "MetricChargerLevels", client);
+		case 12: FormatEx(buffer, maxlen, "%T", "MetricLevelPerfect", client);
+		case 13: FormatEx(buffer, maxlen, "%T", "MetricWitchCrowns", client);
+		case 14: FormatEx(buffer, maxlen, "%T", "MetricTankRockSkeets", client);
+		case 15: FormatEx(buffer, maxlen, "%T", "MetricBunnyHopStreaks", client);
+		case 16: FormatEx(buffer, maxlen, "%T", "MetricCarAlarms", client);
+		case 17: FormatEx(buffer, maxlen, "%T", "MetricSpecialInfectedKills", client);
 		default: buffer[0] = '\0';
 	}
 }
 
-void Announce_GetInfectedTableFamilyName(int family, char[] buffer, int maxlen)
+void Announce_GetInfectedTableFamilyName(int client, int family, char[] buffer, int maxlen)
 {
 	switch (family)
 	{
-		case 0: strcopy(buffer, maxlen, "HunterPounces");
-		case 1: strcopy(buffer, maxlen, "HunterPounceBest");
-		case 2: strcopy(buffer, maxlen, "JockeyPounces");
-		case 3: strcopy(buffer, maxlen, "JockeyPounceBest");
-		case 4: strcopy(buffer, maxlen, "JockeyLedgeHangs");
-		case 5: strcopy(buffer, maxlen, "SmokerLedgeHangs");
-		case 6: strcopy(buffer, maxlen, "BoomerVomit");
-		case 7: strcopy(buffer, maxlen, "BoomerVomitTargets");
-		case 8: strcopy(buffer, maxlen, "BoomerVomitPerfect");
-		case 9: strcopy(buffer, maxlen, "BoomerVomitBest");
-		case 10: strcopy(buffer, maxlen, "ChargerInstaKills");
-		case 11: strcopy(buffer, maxlen, "ChargerDeathSetups");
-		case 12: strcopy(buffer, maxlen, "ChargerLedgeHangs");
-		case 13: strcopy(buffer, maxlen, "ChargerBowls");
-		case 14: strcopy(buffer, maxlen, "ChargerBowlTargets");
-		case 15: strcopy(buffer, maxlen, "ChargerBowlBest");
-		case 16: strcopy(buffer, maxlen, "TankRockHits");
-		case 17: strcopy(buffer, maxlen, "TankLedgeHangs");
+		case 0: FormatEx(buffer, maxlen, "%T", "MetricHunterPounces", client);
+		case 1: FormatEx(buffer, maxlen, "%T", "MetricHunterPounceBest", client);
+		case 2: FormatEx(buffer, maxlen, "%T", "MetricJockeyPounces", client);
+		case 3: FormatEx(buffer, maxlen, "%T", "MetricJockeyPounceBest", client);
+		case 4: FormatEx(buffer, maxlen, "%T", "MetricJockeyLedgeHangs", client);
+		case 5: FormatEx(buffer, maxlen, "%T", "MetricSmokerLedgeHangs", client);
+		case 6: FormatEx(buffer, maxlen, "%T", "MetricBoomerVomit", client);
+		case 7: FormatEx(buffer, maxlen, "%T", "MetricBoomerVomitTargets", client);
+		case 8: FormatEx(buffer, maxlen, "%T", "MetricBoomerVomitPerfect", client);
+		case 9: FormatEx(buffer, maxlen, "%T", "MetricBoomerVomitBest", client);
+		case 10: FormatEx(buffer, maxlen, "%T", "MetricChargerInstaKills", client);
+		case 11: FormatEx(buffer, maxlen, "%T", "MetricChargerDeathSetups", client);
+		case 12: FormatEx(buffer, maxlen, "%T", "MetricChargerLedgeHangs", client);
+		case 13: FormatEx(buffer, maxlen, "%T", "MetricChargerBowls", client);
+		case 14: FormatEx(buffer, maxlen, "%T", "MetricChargerBowlTargets", client);
+		case 15: FormatEx(buffer, maxlen, "%T", "MetricChargerBowlBest", client);
+		case 16: FormatEx(buffer, maxlen, "%T", "MetricTankRockHits", client);
+		case 17: FormatEx(buffer, maxlen, "%T", "MetricTankLedgeHangs", client);
 		default: buffer[0] = '\0';
 	}
 }
@@ -680,7 +680,7 @@ int Announce_CollectSortedHumanSkillClients(L4DTeam team, int[] clients, int max
 	return count;
 }
 
-void Announce_GetSurvivorTableGroupName(int group, char[] buffer, int maxlen)
+void Announce_GetSurvivorTableGroupName(int client, int group, char[] buffer, int maxlen)
 {
 	switch (group)
 	{
@@ -689,8 +689,8 @@ void Announce_GetSurvivorTableGroupName(int group, char[] buffer, int maxlen)
 		case 2: strcopy(buffer, maxlen, "[Smoker]");
 		case 3: strcopy(buffer, maxlen, "[Boomer]");
 		case 4: strcopy(buffer, maxlen, "[Charger]");
-		case 5: strcopy(buffer, maxlen, "[Bosses]");
-		case 6: strcopy(buffer, maxlen, "[Misc]");
+		case 5: FormatEx(buffer, maxlen, "%T", "GroupBosses", client);
+		case 6: FormatEx(buffer, maxlen, "%T", "GroupMisc", client);
 		default: buffer[0] = '\0';
 	}
 }

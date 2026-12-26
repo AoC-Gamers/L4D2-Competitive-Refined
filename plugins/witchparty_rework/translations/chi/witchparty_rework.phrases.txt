@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"chi"		"[{olive}WitchParty{default}]"
+	}
+
+	"HealthLimitReached"
+	{
+		"chi"		"血量已满。"
+	}
+
+	"Health"
+	{
+		"chi"		"血量奖励：实血 [{blue}+%d{default}]，虚血 [{blue}+%d{default}]"
+	}
+
+	"Incapacitated"
+	{
+		"chi"		"每有一名生还者{red}倒地{default}，就会重新刷出 {red}%d{default} 只 Witch。"
+	}
+
+	"AllWitchesKilled"
+	{
+		"chi"		"所有 Witch 已被击杀。"
+	}
+
+	"WitchSpawned"
+	{
+		"chi"		"一只 Witch 出现了。"
+	}
+
+	"TankSpawned"
+	{
+		"chi"		"Tank 出场，{red}所有 Witch 已死亡{default}。"
+	}
+}

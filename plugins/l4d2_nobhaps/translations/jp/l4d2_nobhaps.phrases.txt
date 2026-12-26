@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"BhopAll"
+	{
+		"jp"		"全員バニホOKです！"
+	}
+
+	"SurvivorsAllowed"
+	{
+		"jp"		"生存者はバニホOKです！"
+	}
+
+	"SurvivorsBlocked"
+	{
+		"jp"		"生存者はバニホ禁止です！"
+	}
+
+	"InfectedAllowed"
+	{
+		"#format"	"{1:s}"
+		"jp"		"[感染者] {1}はバニホOKです！"
+	}
+
+	"InfectedBlocked"
+	{
+		"#format"	"{1:s}"
+		"jp"		"[感染者] {1}はバニホ禁止です！"
+	}
+}

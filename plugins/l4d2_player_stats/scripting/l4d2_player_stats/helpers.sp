@@ -219,36 +219,36 @@ stock PlayerStatsWeaponFamily Stats_GetWeaponFamilyFromDetail(PlayerStatsWeaponD
 	return PlayerStatsWeaponFamily_None;
 }
 
-stock void Stats_GetWeaponDetailName(PlayerStatsWeaponDetailType detail, char[] buffer, int maxlen)
+stock void Stats_GetWeaponDetailName(int client, PlayerStatsWeaponDetailType detail, char[] buffer, int maxlen)
 {
-	static const char g_PlayerStatsWeaponDetailNames[PlayerStatsWeaponDetail_Count][] =
+	static const char weaponPhrases[PlayerStatsWeaponDetail_Count][] =
 	{
-		"Unknown",
-		"Pump",
-		"Auto Shotgun",
-		"Chrome",
-		"SPAS Shotgun",
-		"Uzi",
-		"Silenced SMG",
-		"MP5",
-		"M-16",
-		"AK-47",
-		"Desert Rifle",
-		"SG552",
-		"M60",
-		"Hunting Rifle",
-		"Military Sniper",
-		"AWP",
-		"Scout",
-		"Pistol",
-		"Magnum"
+		"WeaponUnknown",
+		"WeaponPump",
+		"WeaponAutoShotgun",
+		"WeaponChrome",
+		"WeaponSPASShotgun",
+		"WeaponUzi",
+		"WeaponSilencedSMG",
+		"WeaponMP5",
+		"WeaponM16",
+		"WeaponAK47",
+		"WeaponDesertRifle",
+		"WeaponSG552",
+		"WeaponM60",
+		"WeaponHuntingRifle",
+		"WeaponMilitarySniper",
+		"WeaponAWP",
+		"WeaponScout",
+		"WeaponPistol",
+		"WeaponMagnum"
 	};
 
 	if (detail >= PlayerStatsWeaponDetail_None && detail < PlayerStatsWeaponDetail_Count)
 	{
-		strcopy(buffer, maxlen, g_PlayerStatsWeaponDetailNames[detail]);
+		FormatEx(buffer, maxlen, "%T", weaponPhrases[detail], client);
 		return;
 	}
 
-	strcopy(buffer, maxlen, "Unknown");
+	FormatEx(buffer, maxlen, "%T", "WeaponUnknown", client);
 }

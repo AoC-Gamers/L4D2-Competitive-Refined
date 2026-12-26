@@ -6,39 +6,39 @@
 	}
 	"NotConsoleVote"
 	{
-		"chi"		"[Slots] 必须在游戏中才能使用slots命令."
+		"chi"		"[Slots] 请在游戏内使用此命令。"
 	}
 	"LimitSlotsAbove"
 	{
-		"chi"		"你不能在这个服务器上将位置设置超过 {olive}%i{default} 人."
+		"chi"		"本服最多允许 {olive}%i{default} 人。"
 	}
 	"LimitedSlotsTo"
 	{
 		"#format"   "{1:s},{2:i}" // 1:sName 2:Int
-		"chi"		"{olive}{1}{default} 将位置设置为 {blue}{2}{default}"
+		"chi"		"{olive}{1}{default} 将人数上限设为 {blue}{2}{default} 人。"
 	}
 	"RequiredPlayers"
 	{
-		"chi"		"你不能将最小位置设置小于该模式需要的人数."
+		"chi"		"人数上限不能低于当前模式所需的玩家数。"
 	}
 	"SlotsUsage"
 	{
-		"chi"		"用法: {olive}!slots{default} <{olive}想要设置的位置数量{default}> {blue}|{default} 例子: {olive}!slots 8{default}"
+		"chi"		"用法：{olive}!slots{default} <{olive}人数上限{default}> {blue}|{default} 示例：{olive}!slots 8{default}"
 	}
 	"Spectators"
 	{
-		"chi"		"旁观者不允许使用位置命令."
+		"chi"		"旁观者不能参与人数上限投票。"
 	}
 	"LimitSlots"
 	{
-		"chi"		"位置被限制到 '%s'?"
+		"chi"		"将人数上限设为 %s 人？"
 	}
 	"CannotBeStarted"
 	{
-		"chi"		"暂时不能进行投票."
+		"chi"		"暂时无法发起投票。"
 	}
 	"LimitingSlots"
 	{
-		"chi"		"设置服务器位置中..."
+		"chi"		"正在修改人数上限……"
 	}
 }

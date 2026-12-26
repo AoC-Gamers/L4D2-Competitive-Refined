@@ -27,7 +27,7 @@ public Plugin myinfo =
 	name = "Hyper-V HUD Manager",
 	author = "Visor, Forgetest",
 	description = "Provides different HUDs for spectators",
-	version = "3.10.3",
+	version = "3.10.6",
 	url = "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 };
 

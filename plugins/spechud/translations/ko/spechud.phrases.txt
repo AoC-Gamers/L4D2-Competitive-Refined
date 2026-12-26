@@ -1,0 +1,373 @@
+"Phrases"
+{
+	"on"
+	{
+		"ko"		"{blue}켜짐{default}"
+	}
+
+	"off"
+	{
+		"ko"		"{red}꺼짐{default}"
+	}
+
+	"Tag"
+	{
+		"ko"		"[{olive}HUD{default}]"
+	}
+
+	"Notify_SpechudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"ko"		"{1} 관전 HUD: {2}"
+	}
+
+	"Notify_SpechudStateOn"
+	{
+		"ko"		"[{olive}HUD{default}] 관전 HUD: {blue}켜짐{default}"
+	}
+
+	"Notify_SpechudStateOff"
+	{
+		"ko"		"[{olive}HUD{default}] 관전 HUD: {red}꺼짐{default}"
+	}
+
+	"Notify_TankhudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"ko"		"{1} Tank HUD: {2}"
+	}
+
+	"Notify_TankhudStateOn"
+	{
+		"ko"		"[{olive}HUD{default}] Tank HUD: {blue}켜짐{default}"
+	}
+
+	"Notify_TankhudStateOff"
+	{
+		"ko"		"[{olive}HUD{default}] Tank HUD: {red}꺼짐{default}"
+	}
+
+	"Notify_SpechudUsage"
+	{
+		"ko"		"[{olive}HUD{default}] 채팅에 {green}!spechud{default} 명령을 입력하면 {blue}관전 HUD{default}를 켜거나 끌 수 있습니다."
+	}
+
+	"Notify_TankhudUsage"
+	{
+		"ko"		"[{olive}HUD{default}] 채팅에 {green}!tankhud{default} 명령을 입력하면 {red}Tank HUD{default}를 켜거나 끌 수 있습니다."
+	}
+
+	"Spechud_SurvivorsScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ko"		"->1. 생존자 [{1}/{2}]"
+	}
+
+	"Spechud_SurvivorsVersusLive"
+	{
+		"#format"	"{1:i}"
+		"ko"		"->1. 생존자 [{1}]"
+	}
+
+	"Spechud_SurvivorsVersus"
+	{
+		"#format"	"{1:i}"
+		"ko"		"->1. 생존자 [{1}]"
+	}
+
+	"Spechud_InfectedScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ko"		"->2. 감염자 [{1}/{2}]"
+	}
+
+	"Spechud_InfectedVersus"
+	{
+		"#format"	"{1:i}"
+		"ko"		"->2. 감염자 [{1}]"
+	}
+
+	"Spechud_TankHeader"
+	{
+		"ko"		"->3. Tank"
+	}
+
+	"Spechud_GameRoundScavenge"
+	{
+		"#format"	"{1:s},{2:i}"
+		"ko"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_GameRoundVersus"
+	{
+		"#format"	"{1:s},{2:i}"
+		"ko"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_BestOf"
+	{
+		"#format"	"{1:i}"
+		"ko"		"최대 {1}전"
+	}
+
+	"Spechud_NoSI"
+	{
+		"ko"		"현재 특수 감염자가 없습니다."
+	}
+
+	"Spechud_ServerHeader"
+	{
+		"#format"	"{1:s},{2:i},{3:i},{4:i}"
+		"ko"		"서버: {1} [슬롯 {2}/{3} | {4}T]"
+	}
+
+	"Spechud_AccumulatedTime"
+	{
+		"ko"		"> 누적 시간"
+	}
+
+	"Spechud_OpponentDuration"
+	{
+		"ko"		"> 상대 기록"
+	}
+
+	"Spechud_TankHudTitle"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{1} :: Tank HUD"
+	}
+
+	"Spechud_ControlPlayer"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"조종: {1} ({2})"
+	}
+
+	"Spechud_ControlAI"
+	{
+		"#format"	"{1:s}"
+		"ko"		"조종: AI ({1})"
+	}
+
+	"Spechud_HealthDead"
+	{
+		"ko"		"HP: 사망"
+	}
+
+	"Spechud_HealthValue"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ko"		"HP: {1} ({2}%)"
+	}
+
+	"Spechud_FrustrationValue"
+	{
+		"#format"	"{1:i}"
+		"ko"		"조종 게이지: {1}%"
+	}
+
+	"Spechud_FrustrationAI"
+	{
+		"ko"		"조종 게이지: AI"
+	}
+
+	"Spechud_NetworkValue"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"ko"		"네트워크: {1}ms / lerp {2:.0f}"
+	}
+
+	"Spechud_NetworkValueNoLerp"
+	{
+		"#format"	"{1:i}"
+		"ko"		"네트워크: {1}ms"
+	}
+
+	"Spechud_NetworkAI"
+	{
+		"ko"		"네트워크: AI"
+	}
+
+	"Spechud_OnFireValue"
+	{
+		"#format"	"{1:i}"
+		"ko"		"화상: {1}초"
+	}
+
+	"Spechud_SurvivorHanging"
+	{
+		"#format"	"{1:s},{2:i}"
+		"ko"		"{1}: <{2}HP@매달림>"
+	}
+
+	"Spechud_SurvivorIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s},{5:i}"
+		"ko"		"{1}: <{2}HP@{3}> [{4} {5}]"
+	}
+
+	"Spechud_SurvivorBleeding"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"ko"		"{1}: {2}HP{3} [{4}]"
+	}
+
+	"Spechud_SurvivorBleedingIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"ko"		"{1}: {2}HP (#{3}) [{4}]"
+	}
+
+	"Spechud_InfectedDead"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{1}: 사망"
+	}
+
+	"Spechud_InfectedDeadSpawn"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{1}: 사망 ({2})"
+	}
+
+	"Spechud_InfectedGhostHealth"
+	{
+		"#format"	"{1:s},{2:s},{3:i}"
+		"ko"		"{1}: {2} (유령@{3}HP)"
+	}
+
+	"Spechud_InfectedGhost"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{1}: {2} (유령)"
+	}
+
+	"Spechud_CooldownSuffix"
+	{
+		"#format"	"{1:i}"
+		"ko"		"{1}초"
+	}
+
+	"Spechud_InfectedOnFire"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"ko"		"{1}: {2} ({3}HP) [화상]{4}"
+	}
+
+	"Spechud_InfectedAlive"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"ko"		"{1}: {2} ({3}HP){4}"
+	}
+
+	"Spechud_HybridStats"
+	{
+		"#format"	"{1:d},{2:.0f},{3:d},{4:.0f},{5:d},{6:.0f}"
+		"ko"		"> 체력: {1} <{2:.0f}%%> | 피해: {3} <{4:.0f}%%> | 진통제: {5} <{6:.0f}%%>"
+	}
+
+	"Spechud_HybridLegacyStats"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"ko"		"> 체력: {1} <{2:.0f}%%>"
+	}
+
+	"Spechud_BonusValue"
+	{
+		"#format"	"{1:d},{2:.1f}"
+		"ko"		"> 보너스: {1} <{2:.1f}%%>"
+	}
+
+	"Spechud_DistanceValue"
+	{
+		"#format"	"{1:d}"
+		"ko"		"> 거리: {1}"
+	}
+
+	"Spechud_BossFlowTank"
+	{
+		"#format"	"{1:s}"
+		"ko"		"Tank: {1}"
+	}
+
+	"Spechud_BossFlowWitch"
+	{
+		"#format"	"{1:s}"
+		"ko"		"Witch: {1}"
+	}
+
+	"Spechud_BossFlowCurrent"
+	{
+		"#format"	"{1:i}"
+		"ko"		"현재: {1}%"
+	}
+
+	"Spechud_BossFlowStatic"
+	{
+		"ko"		"고정"
+	}
+
+	"Spechud_BossFlowEvent"
+	{
+		"ko"		"이벤트"
+	}
+
+	"Spechud_TankSelection"
+	{
+		"#format"	"{1:s}"
+		"ko"		"Tank: {1}"
+	}
+
+	"Spechud_NextStats"
+	{
+		"#format"	"{1:i},{2:i},{3:i}"
+		"ko"		"> 기본 HP: {1} | 임시 HP: {2} | 진통제: {3}"
+	}
+
+	"Spechud_SurvivorDead"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{1}: 사망"
+	}
+
+	"Spechud_Spawning"
+	{
+		"ko"		"리스폰 중…"
+	}
+
+	"Spechud_TankPassNative"
+	{
+		"ko"		"패스 없음"
+	}
+
+	"Spechud_TankPass1"
+	{
+		"ko"		"패스 1회"
+	}
+
+	"Spechud_TankPass2"
+	{
+		"ko"		"패스 2회"
+	}
+
+	"Spechud_TankPass3"
+	{
+		"ko"		"패스 3회"
+	}
+
+	"Spechud_TankPassN"
+	{
+		"#format"	"{1:i}"
+		"ko"		"패스 {1}회"
+	}
+
+	"Spechud_Ordinal1"
+	{
+		"ko"		"1회"
+	}
+
+	"Spechud_Ordinal2"
+	{
+		"ko"		"2회"
+	}
+}

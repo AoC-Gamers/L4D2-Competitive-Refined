@@ -1,6 +1,6 @@
 # L4D2 Survivor Progress changelog
 
-**Obsolete in Refined.** The server ZIP excludes this plugin. Use [Boss Percents](../l4d_boss_percent/README.md). Version 3.4.0 handles both `!cur` and `!current`. Remove the separate Current load and install the four Boss Percents translations.
+**Obsolete in Refined.** The server ZIP excludes this plugin. Use [Boss Percents](../l4d_boss_percent/README.md). Version 3.4.0 handles both `!cur` and `!current`. Remove the separate Current load and install the full [Boss Percents translations directory](../l4d_boss_percent/translations/).
 
 ## 2.0.8 — 2026-12-23
 

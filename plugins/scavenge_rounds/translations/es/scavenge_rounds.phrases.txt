@@ -6,48 +6,48 @@
 	}
 	"Disabled"
 	{
-		"es"	"Scavenge Rounds está desactivado"
+		"es"	"El cambio de rondas de Scavenge está desactivado."
 	}
 	"IsScavengeMode"
 	{
-		"es"	"Este comando solo está disponible en el modo Busqueda"
+		"es"	"Este comando solo funciona en Scavenge."
 	}
 	"RoundsEquals"
 	{
-		"es"	"El número de rondas ya es %d"
+		"es"	"La cantidad de rondas ya está fijada en %d."
 	}
 	"GameMode"
 	{
-		"es"	"Este comando solo está disponible en el modo Busqueda"
+		"es"	"Este comando solo funciona en Scavenge."
 	
 	}
 	"InvalidRounds"
 	{
-		"es"	"Número de rondas inválido, debe ser 1, 3 o 5"
+		"es"	"La cantidad de rondas debe ser 1, 3 o 5."
 	}
 	"VoteSpect"
 	{
-		"es"	"La votación de rondas no está permitida para los espectadores."
+		"es"	"Los espectadores no pueden votar para cambiar la cantidad de rondas."
 	}
 	"VoteInProgress"
 	{
-		"es"	"Ya hay una votación en curso"
+		"es"	"Ya hay una votación en curso."
 	
 	}
 	"MatchInProgress"
 	{
-		"es"	"No puedes iniciar una votación mientras el partido está en curso"
+		"es"	"No puedes iniciar una votación con la partida en curso."
 	}
 	"Question"
 	{
-		"es"	"¿Cambiar el número de rondas a %d?"
+		"es"	"¿Cambiar la cantidad de rondas a %d?"
 	}
 	"VotePassed"
 	{
-		"es"	"Cambiando el número de rondas ..."
+		"es"	"Cambiando la cantidad de rondas..."
 	}
 	"MatchRestarted"
 	{
-		"es"	"El partido se reinicia en {blue}%d{default}"
+		"es"	"La partida se reinicia en {blue}%d{default} s."
 	}
 }

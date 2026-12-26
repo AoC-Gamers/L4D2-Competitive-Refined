@@ -32,7 +32,7 @@ public Plugin myinfo =
 	name        = "Block Trolls",
 	description = "Prevents calling votes while others are loading",
 	author      = "ProdigySim, CanadaRox, darkid",
-	version     = "2.0.1.6",
+	version     = "2.0.1.9",
 	url         = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 

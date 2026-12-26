@@ -36,4 +36,14 @@
     {
         "en"    "{teamcolor}%N{default} could not be switched because the target team was full or has no bot to take over."
     }
+
+    "SwapTargets"
+    {
+        "en"		"<player1> <player2> ... <playerN>"
+    }
+
+    "SwapTeam"
+    {
+        "en"		"<team number>"
+    }
 }

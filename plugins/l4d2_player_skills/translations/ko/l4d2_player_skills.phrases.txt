@@ -1,0 +1,1479 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"[{olive}스킬{default}]"
+	}
+
+	"Tag1"
+	{
+		"ko"		"[{olive}★{default}]"
+	}
+
+	"SkillsSummaryHeader"
+	{
+		"#format"	"{1:s}"
+		"ko"		"이번 맵에서 {olive}{1}{default} 님이 기록한 스킬:"
+	}
+
+	"SkillsSummaryEmpty"
+	{
+		"#format"	"{1:s}"
+		"ko"		"이번 맵에서 {olive}{1}{default} 님이 기록한 스킬이 없습니다."
+	}
+
+	"SkillsComparableTableUnavailable"
+	{
+		"ko"		"이 팀은 스킬을 비교할 데이터가 없습니다."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"ko"		"콘솔에 정보를 전송했습니다."
+	}
+
+	"SkillsStatsUsage"
+	{
+		"ko"		"사용법: sm_skills_stats <surv|infect|all>"
+	}
+
+	"SkillsLabelSkeet"
+	{
+		"ko"		"Skeet"
+	}
+
+	"SkillsLabelSkeetMelee"
+	{
+		"ko"		"Melee skeet"
+	}
+
+	"SkillsLabelDeadstop"
+	{
+		"ko"		"Deadstop"
+	}
+
+	"SkillsLabelPop"
+	{
+		"ko"		"Pop"
+	}
+
+	"SkillsLabelLevel"
+	{
+		"ko"		"Level"
+	}
+
+	"SkillsLabelCrown"
+	{
+		"ko"		"Crown"
+	}
+
+	"SkillsLabelTongueCut"
+	{
+		"ko"		"혀 절단"
+	}
+
+	"SkillsLabelSelfClear"
+	{
+		"ko"		"Self-clear"
+	}
+
+	"SkillsLabelInstaKill"
+	{
+		"ko"		"Insta-kill"
+	}
+
+	"SkillsLabelDeathSetup"
+	{
+		"ko"		"Death setup"
+	}
+
+	"SkillsLabelPinClear"
+	{
+		"ko"		"Clear"
+	}
+
+	"SkillsLabelBHop"
+	{
+		"ko"		"버니합"
+	}
+
+	"SkillsLabelHunterHighPounce"
+	{
+		"ko"		"High pounce"
+	}
+
+	"SkillsLabelJockeyHighLeap"
+	{
+		"ko"		"High leap"
+	}
+
+	"SkillsLabelVomit"
+	{
+		"ko"		"구토"
+	}
+
+	"SkillsLabelCarAlarm"
+	{
+		"ko"		"차량 경보"
+	}
+
+	"SkillsLabelRockSkeet"
+	{
+		"ko"		"Rock skeet"
+	}
+
+	"SkillsLabelBowl"
+	{
+		"ko"		"Bowl"
+	}
+
+	"SkillsLabelJumpStop"
+	{
+		"ko"		"Jumpstop"
+	}
+
+	"SkillsLabelJockeySkeetMelee"
+	{
+		"ko"		"Jockey Melee skeet"
+	}
+
+	"SkillsLabelJockeySkeet"
+	{
+		"ko"		"Jockey Skeet"
+	}
+
+	"ShoveAttempt"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 밀치려 했습니다."
+	}
+
+	"SkeetSingleShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Skeet{blue} 성공 ({green}{3}/{4}{blue}) (도움: {olive}{5}{blue})."
+	}
+
+	"SkeetMultiShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Skeet{blue} 성공 ({green}{3}/{4}{blue}) (도움: {olive}{5}{blue})."
+	}
+
+	"SkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Skeet{blue} 성공 ({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Skeet{blue} 성공 ({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Melee skeet{blue} 성공."
+	}
+
+	"SkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Melee skeet{blue} 성공 ({green}Perfect{blue})."
+	}
+
+	"SkeetMeleeStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Melee skeet{blue} 성공 ({green}{3}{blue})."
+	}
+
+	"SkeetMeleeStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Melee skeet{blue} 성공 ({green}{3}{blue}) (도움: {olive}{4}{blue})."
+	}
+
+	"HunterSkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"ko"		"{olive}{1}{blue} 님이 [ {green}{3}{blue} ] {olive}{2}{blue} 님을 상대로 {green}Skeet{blue} 성공 ({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"ko"		"{olive}{1}{blue} 님이 [ {green}{3}{blue} ] {olive}{2}{blue} 님을 상대로 {green}Skeet{blue} 성공 ({green}Perfect{blue})."
+	}
+
+	"HunterSkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"ko"		"{olive}{1}{blue} 님이 [ {green}{3}{blue} ] {olive}{2}{blue} 님을 상대로 {green}HS skeet{blue} 성공 ({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"ko"		"{olive}{1}{blue} 님이 [ {green}{3}{blue} ] {olive}{2}{blue} 님을 상대로 {green}Skeet{blue} 성공 ({green}{4}{blue}) (도움: {olive}{5}{blue})."
+	}
+
+	"HunterSkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"ko"		"{olive}{1}{blue} 님이 [ {green}{3}{blue} ] {olive}{2}{blue} 님을 상대로 {green}HS skeet{blue} 성공 ({green}{4}{blue}) (도움: {olive}{5}{blue})."
+	}
+
+	"PerfectSkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Skeet{blue} 성공 ({green}Perfect{blue})."
+	}
+
+	"PerfectSkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Skeet{blue} 성공 ({green}Perfect{blue})."
+	}
+
+	"HunterDeadstop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Deadstop{blue} 성공."
+	}
+
+	"HunterHighPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"ko"		"{olive}{1}{red} 님이 {olive}{2}{red} 님에게 {green}High pounce{red} 성공 (피해 {green}{3}{red}, 높이 {green}{4}{red})."
+	}
+
+	"HunterIncapPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"ko"		"{olive}{1}{red} 님이 {olive}{2}{red} 님에게 {green}High pounce{red} 시도, 대상은 이미 쓰러짐 (피해 {green}{3}{red}, 높이 {green}{4}{red})."
+	}
+
+	"JockeyHighLeap"
+	{
+		"#format"	"{1:s},{2:s},{3:.0f}"
+		"ko"		"{olive}{1}{red} 님이 {olive}{2}{red} 님에게 {green}High leap{red} 성공 (높이 {green}{3}{red})."
+	}
+
+	"SmokerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{red} 님이 {olive}{2}{red} 님을 난간에 매달리게 했습니다."
+	}
+
+	"JockeyLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{red} 님이 {olive}{2}{red} 님을 난간에 매달리게 했습니다."
+	}
+
+	"JockeyJumpStop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Jumpstop{blue} 성공."
+	}
+
+	"JockeySkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Melee skeet{blue} 성공."
+	}
+
+	"JockeySkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Melee skeet{blue} 성공 ({green}Perfect{blue})."
+	}
+
+	"JockeySkeet"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Skeet{blue} 성공 ({green}{3}{blue})."
+	}
+
+	"JockeySkeetPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Skeet{blue} 성공 ({green}Perfect{blue})."
+	}
+
+	"JockeySkeetAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Skeet{blue} 성공 ({green}{3}{blue}) (도움: {olive}{4}{blue})."
+	}
+
+	"JockeySkeetHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}HS skeet{blue} 성공 ({green}{3}{blue})."
+	}
+
+	"JockeySkeetHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}HS skeet{blue} 성공 ({green}{3}{blue}) (도움: {olive}{4}{blue})."
+	}
+
+	"JockeySkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"ko"		"{olive}{1}{blue} 님이 [ {green}{3}{blue} ] {olive}{2}{blue} 님을 상대로 {green}Skeet{blue} 성공 ({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"ko"		"{olive}{1}{blue} 님이 [ {green}{3}{blue} ] {olive}{2}{blue} 님을 상대로 {green}Skeet{blue} 성공 ({green}Perfect{blue})."
+	}
+
+	"JockeySkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"ko"		"{olive}{1}{blue} 님이 [ {green}{3}{blue} ] {olive}{2}{blue} 님을 상대로 {green}Skeet{blue} 성공 ({green}{4}{blue}) (도움: {olive}{5}{blue})."
+	}
+
+	"JockeySkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"ko"		"{olive}{1}{blue} 님이 [ {green}{3}{blue} ] {olive}{2}{blue} 님을 상대로 {green}HS skeet{blue} 성공 ({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"ko"		"{olive}{1}{blue} 님이 [ {green}{3}{blue} ] {olive}{2}{blue} 님을 상대로 {green}HS skeet{blue} 성공 ({green}{4}{blue}) (도움: {olive}{5}{blue})."
+	}
+
+	"SpecialPinClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님에게 붙잡힌 {olive}{3}{blue} 님을 {green}구출{blue}했습니다."
+	}
+
+	"SpecialPinClearShove"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 {green}밀쳐{blue} {olive}{3}{blue} 님 구출."
+	}
+
+	"SpecialPinClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 처치해({green}{3}{blue}) {olive}{4}{blue} 님 구출."
+	}
+
+	"SpecialPinClearKillHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 {green}헤드샷{blue}으로 처치해({green}{3}{blue}) {olive}{4}{blue} 님 구출."
+	}
+
+	"SmokerSpecialPinClearShot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님의 혀를 {green}쏴서{blue} {olive}{3}{blue} 님 구출."
+	}
+
+	"SmokerSpecialPinClearCut"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님의 혀를 {green}잘라{blue} {olive}{3}{blue} 님 구출."
+	}
+
+	"SmokerTongueCut"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님의 {green}혀 절단{blue}."
+	}
+
+	"SmokerTongueCutShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 총으로 {olive}{2}{blue} 님의 {green}혀 절단{blue}."
+	}
+
+	"SmokerTongueCutWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{3}{blue} 무기로 {olive}{2}{blue} 님의 {green}혀 절단{blue}."
+	}
+
+	"SmokerSelfClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님에게서 {green}셀프 클리어{blue} ({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearKillAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님에게서 {green}셀프 클리어{blue} ({green}{3}/{4}{blue}) (도움: {olive}{5}{blue})."
+	}
+
+	"SmokerSelfClearHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님에게서 {green}헤드샷으로 셀프 클리어{blue} ({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님에게서 {green}헤드샷으로 셀프 클리어{blue} ({green}{3}/{4}{blue}) (도움: {olive}{5}{blue})."
+	}
+
+	"SmokerSelfClearShove"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 밀쳐 {green}셀프 클리어{blue}."
+	}
+
+	"SmokerSelfClearShoveAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 밀쳐 {green}셀프 클리어{blue} (도움: {olive}{3}{blue})."
+	}
+
+	"BoomerPopBot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}Boomer (AI){blue} 상대로 {green}{2}{blue}초 만에 {green}Pop{blue} 성공!"
+	}
+
+	"BoomerPopBotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}Boomer (AI){blue} 상대로 {green}{2}{blue}초 만에 {green}Pop{blue} 성공 (도움: {olive}{3}{blue})!"
+	}
+
+	"BoomerPopBotHeadshot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}Boomer (AI){blue} 상대로 {green}{2}{blue}초 만에 {green}HS Pop{blue} 성공!"
+	}
+
+	"BoomerPopBotHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}Boomer (AI){blue} 상대로 {green}{2}{blue}초 만에 {green}HS Pop{blue} 성공 (도움: {olive}{3}{blue})!"
+	}
+
+	"BoomerPopPlayer"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 상대로 {green}{3}{blue}초 만에 {green}Pop{blue} 성공!"
+	}
+
+	"BoomerPopPlayerAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 상대로 {green}{3}{blue}초 만에 {green}Pop{blue} 성공 (도움: {olive}{4}{blue})!"
+	}
+
+	"BoomerPopPlayerHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 상대로 {green}{3}{blue}초 만에 {green}HS Pop{blue} 성공!"
+	}
+
+	"BoomerPopPlayerHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 상대로 {green}{3}{blue}초 만에 {green}HS Pop{blue} 성공 (도움: {olive}{4}{blue})!"
+	}
+
+	"BoomerVomitLandedSingle"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ko"		"{olive}{1}{red} 님이 생존자 {green}{2}{red}명에게 구토했습니다."
+	}
+
+	"BoomerVomitLandedMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ko"		"{olive}{1}{red} 님이 생존자 {green}{2}{red}명에게 구토했습니다."
+	}
+
+	"ChargerLevel"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Level{blue} 성공."
+	}
+
+	"ChargerLevelClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Level{blue} 성공, {olive}{3}{blue} 님 구출."
+	}
+
+	"ChargerLevelAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Level{blue} 성공 (도움: {olive}{3}{blue})."
+	}
+
+	"ChargerLevelAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Level{blue} 성공, {olive}{3}{blue} 님 구출 (도움: {olive}{4}{blue})."
+	}
+
+	"ChargerLevelStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Level{blue} 성공 ({green}{3}{blue})."
+	}
+
+	"ChargerLevelStatClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Level{blue} 성공 ({green}{3}{blue}), {olive}{4}{blue} 님 구출."
+	}
+
+	"ChargerLevelStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Level{blue} 성공 ({green}{3}{blue}) (도움: {olive}{4}{blue})."
+	}
+
+	"ChargerLevelStatAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Level{blue} 성공 ({green}{3}{blue}), {olive}{4}{blue} 님 구출 (도움: {olive}{5}{blue})."
+	}
+
+	"ChargerLevelPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Level{blue} 성공 ({green}Perfect{blue})."
+	}
+
+	"ChargerLevelPerfectClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님을 상대로 {green}Level{blue} 성공, {olive}{3}{blue} 님 구출 ({green}Perfect{blue})."
+	}
+
+	"ChargerBowl"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ko"		"{olive}{1}{blue} 님이 Bowl로 {green}{2}{blue} 님을 {green}날려 버렸습니다{blue}."
+	}
+
+	"ChargerBowlPair"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"{olive}{1}{blue} 님이 Bowl로 {olive}{2}{blue} 님과 {olive}{3}{blue} 님을 {green}날려 버렸습니다{blue}."
+	}
+
+	"ChargerBowlTeam"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{olive}{1}{blue} 님이 Bowl로 {green}상대 팀 전원{blue}을 {green}날려 버렸습니다{blue}."
+	}
+
+	"ChargerClawSummary"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ko"		"{olive}{1}{blue} 님의 할퀴기 {green}{2}{blue}회 적중: {olive}{3}{blue}."
+	}
+
+	"SkillAssistSuffix"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{blue}, 도움: {olive}{1}{blue}"
+	}
+
+	"ChargerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{red} 님이 {olive}{2}{red} 님을 난간에 매달리게 했습니다."
+	}
+
+	"ChargerDeathSetupIncap"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{red} 님이 {olive}{2}{red} 님을 쓰러뜨렸습니다."
+	}
+
+	"TankLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{red} 님이 {olive}{2}{red} 님을 난간에 매달리게 했습니다."
+	}
+
+	"CarAlarmTriggered"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{olive}{1}{blue} 님이 {green}차량 경보{blue}를 울렸습니다."
+	}
+
+	"CarAlarmHit"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{olive}{1}{blue} 님이 {green}차량 경보{blue}를 울렸습니다 (타격)."
+	}
+
+	"CarAlarmHitAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 {green}차량 경보{blue}를 울렸습니다 (타격, 원인: {olive}{2}{blue})."
+	}
+
+	"CarAlarmHitIndirect"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{olive}{1}{blue} 님이 간접적으로 {green}차량 경보{blue}를 울렸습니다 (타격)."
+	}
+
+	"CarAlarmHitForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 간접적으로 {green}차량 경보{blue}를 울렸습니다 (타격, 원인: {olive}{2}{blue})."
+	}
+
+	"CarAlarmTouched"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{olive}{1}{blue} 님이 {green}차량 경보{blue}를 울렸습니다 (접촉)."
+	}
+
+	"CarAlarmTouchedAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 {green}차량 경보{blue}를 울렸습니다 (접촉, 원인: {olive}{2}{blue})."
+	}
+
+	"CarAlarmTouchedIndirect"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{olive}{1}{blue} 님이 간접적으로 {green}차량 경보{blue}를 울렸습니다 (접촉)."
+	}
+
+	"CarAlarmTouchedForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 간접적으로 {green}차량 경보{blue}를 울렸습니다 (접촉, 원인: {olive}{2}{blue})."
+	}
+
+	"CarAlarmExplosion"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{olive}{1}{blue} 님이 {green}차량 경보{blue}를 울렸습니다 (폭발)."
+	}
+
+	"CarAlarmExplosionAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 {green}차량 경보{blue}를 울렸습니다 (폭발, 원인: {olive}{2}{blue})."
+	}
+
+	"CarAlarmExplosionIndirect"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{olive}{1}{blue} 님이 간접적으로 {green}차량 경보{blue}를 울렸습니다 (폭발)."
+	}
+
+	"CarAlarmExplosionForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 간접적으로 {green}차량 경보{blue}를 울렸습니다 (폭발, 원인: {olive}{2}{blue})."
+	}
+
+	"CarAlarmBoomer"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{olive}{1}{blue} 님이 Boomer 때문에 {green}차량 경보{blue}를 울렸습니다."
+	}
+
+	"CarAlarmBoomerAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 때문에 {green}차량 경보{blue}를 울렸습니다."
+	}
+
+	"BunnyHopStreakSingle"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ko"		"{olive}{1}{blue} 님이 {green}버니합{blue} {green}{2}{blue}회 성공! 최고 속도: {green}{3}{blue}"
+	}
+
+	"BunnyHopStreakMulti"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ko"		"{olive}{1}{blue} 님이 {green}버니합{blue} {green}{2}{blue}회 연속 성공! 최고 속도: {green}{3}{blue}"
+	}
+
+	"WitchCrown"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}Witch{blue} 상대로 {green}Crown{blue} 성공 ({green}{2}{blue})."
+	}
+
+	"WitchCrownPerfect"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}Witch{blue} 상대로 {green}Crown{blue} 성공 ({green}Perfect{blue})."
+	}
+
+	"WitchCrownAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}Witch{blue} 상대로 {green}Crown{blue} 성공 ({green}{2}{blue}) (도움: {olive}{3}{blue})."
+	}
+
+	"TankRockSkeet"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{olive}{1}{blue} 님이 {green}Rock skeet{blue}에 성공했습니다!"
+	}
+
+	"TankRockSkeetMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ko"		"{olive}{1}{blue} 님이 {green}Rock skeet{blue} {green}{2}{blue}회 성공!"
+	}
+
+	"TankRockHit"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{olive}{1}{red} 님이 Tank의 바위에 맞았습니다."
+	}
+
+	"TankRockHitMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ko"		"{olive}{1}{red} 님이 Tank의 바위에 {green}{2}{red}번 맞았습니다."
+	}
+
+	"SpecialInfectedKillLead"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님에게 사망 ({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillLeadHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"{olive}{1}{blue} 님이 {olive}{2}{blue} 님의 {green}헤드샷{blue}으로 사망 ({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillAssistHead"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{blue}, 도움: {olive}{1}{blue} ({green}{2}{blue})"
+	}
+
+	"SpecialInfectedKillAssistTail"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{blue}, {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"BossTankHealthRemaining"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ko"		"{blue}Tank {default}({olive}{1}{default}) 남은 HP: {green}{2}{default}."
+	}
+
+	"BossTankHealthRemainingTime"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ko"		"{blue}Tank {default}({olive}{1}{default}) 남은 HP: {green}{2}{default} {blue}[{green}{3}{blue}]{default}:"
+	}
+
+	"BossTankHealthRemainingTimeRocks"
+	{
+		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
+		"ko"		"{blue}Tank {default}({olive}{1}{default}) 남은 HP: {green}{2}{default} {blue}[{green}{3}{blue}] [{blue}바위 {green}{4}/{5}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitle"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{blue}Tank {default}({olive}{1}{default})에게 준 {blue}피해{default}:"
+	}
+
+	"BossTankDamageTitleTime"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{blue}Tank {default}({olive}{1}{default})에게 준 {blue}피해{default} {blue}[{green}{2}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitleTimeRocks"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"ko"		"{blue}Tank {default}({olive}{1}{default})에게 준 {blue}피해{default} {blue}[{green}{2}{blue}] [{blue}바위 {green}{3}/{4}{blue}]{default}:"
+	}
+
+	"BossWitchHealthRemaining"
+	{
+		"#format"	"{1:d}"
+		"ko"		"{blue}Witch 남은 HP: {green}{1}{blue}."
+	}
+
+	"BossWitchHealthRemainingIncap"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ko"		"{red}Witch가 {olive}{1}{red} 님을 쓰러뜨렸습니다. 남은 HP: {green}{2}{red}."
+	}
+
+	"BossWitchDamageTitle"
+	{
+		"ko"		"{blue}Witch에게 준 피해:"
+	}
+
+	"BossDamageEntry"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"ko"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3}"
+	}
+
+	"BossDamageEntryRockSkeet"
+	{
+		"#format"	"{1:d},{2:d},{3:s},{4:d}"
+		"ko"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {blue}[{green}Rock skeet {4}{blue}]"
+	}
+
+	"BossDamageEntryCrown"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"ko"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {green}(Crown){default}"
+	}
+
+	"BossWitchDamageCombined"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"ko"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {green}{3}"
+	}
+
+	"BossWitchDamageCombinedName"
+	{
+		"ko"		"다른 생존자"
+	}
+
+	"WitchKilledByTank"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{blue}Tank {default}({olive}{1}{default})이 {olive}Witch{blue}를 처치했습니다."
+	}
+
+	"WitchKilledByWorld"
+	{
+		"ko"		"{olive}Witch{blue}가 맵 피해로 사망했습니다."
+	}
+
+	"SurvivorSkills"
+	{
+		"ko"		"스킬 -- 생존자"
+	}
+
+	"InfectedSkills"
+	{
+		"ko"		"스킬 -- 감염자"
+	}
+
+	"SkillsModeContext"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"모드: {1} | 범위: {2}"
+	}
+
+	"SkillsMode"
+	{
+		"#format"	"{1:s}"
+		"ko"		"모드: {1}"
+	}
+
+	"SkillsMetric"
+	{
+		"ko"		"항목"
+	}
+
+	"SkillsAI"
+	{
+		"ko"		"AI"
+	}
+
+	"MetricSkeets"
+	{
+		"ko"		"Skeet"
+	}
+
+	"MetricSkeetPerfect"
+	{
+		"ko"		"Perfect skeet"
+	}
+
+	"MetricSkeetMelees"
+	{
+		"ko"		"Melee skeet"
+	}
+
+	"MetricDeadstops"
+	{
+		"ko"		"Deadstop"
+	}
+
+	"MetricJockeyJumpStops"
+	{
+		"ko"		"Jumpstop"
+	}
+
+	"MetricJockeySkeetMelees"
+	{
+		"ko"		"Jockey Melee skeet"
+	}
+
+	"MetricJockeySkeets"
+	{
+		"ko"		"Jockey Skeet"
+	}
+
+	"MetricTongueCuts"
+	{
+		"ko"		"혀 절단"
+	}
+
+	"MetricSmokerClears"
+	{
+		"ko"		"Smoker에게서 구출"
+	}
+
+	"MetricSpecialClears"
+	{
+		"ko"		"특수 감염자에게서 구출"
+	}
+
+	"MetricBoomerPops"
+	{
+		"ko"		"Boomer Pop"
+	}
+
+	"MetricChargerLevels"
+	{
+		"ko"		"Level"
+	}
+
+	"MetricLevelPerfect"
+	{
+		"ko"		"Perfect level"
+	}
+
+	"MetricWitchCrowns"
+	{
+		"ko"		"Crown"
+	}
+
+	"MetricTankRockSkeets"
+	{
+		"ko"		"Rock skeet"
+	}
+
+	"MetricBunnyHopStreaks"
+	{
+		"ko"		"버니합"
+	}
+
+	"MetricCarAlarms"
+	{
+		"ko"		"차량 경보"
+	}
+
+	"MetricSpecialInfectedKills"
+	{
+		"ko"		"특수 감염자 처치"
+	}
+
+	"MetricHunterPounces"
+	{
+		"ko"		"Pounce"
+	}
+
+	"MetricHunterPounceBest"
+	{
+		"ko"		"최고 Pounce"
+	}
+
+	"MetricJockeyPounces"
+	{
+		"ko"		"Leap"
+	}
+
+	"MetricJockeyPounceBest"
+	{
+		"ko"		"최고 Leap"
+	}
+
+	"MetricJockeyLedgeHangs"
+	{
+		"ko"		"Jockey 매달기"
+	}
+
+	"MetricSmokerLedgeHangs"
+	{
+		"ko"		"Smoker 매달기"
+	}
+
+	"MetricBoomerVomit"
+	{
+		"ko"		"구토"
+	}
+
+	"MetricBoomerVomitTargets"
+	{
+		"ko"		"구토 적중 수"
+	}
+
+	"MetricBoomerVomitPerfect"
+	{
+		"ko"		"구토 전원 적중"
+	}
+
+	"MetricBoomerVomitBest"
+	{
+		"ko"		"한 번에 맞힌 최대 인원"
+	}
+
+	"MetricChargerInstaKills"
+	{
+		"ko"		"Charger 즉사 공격"
+	}
+
+	"MetricChargerDeathSetups"
+	{
+		"ko"		"Death setup"
+	}
+
+	"MetricChargerLedgeHangs"
+	{
+		"ko"		"Charger 매달기"
+	}
+
+	"MetricChargerBowls"
+	{
+		"ko"		"Bowl"
+	}
+
+	"MetricChargerBowlTargets"
+	{
+		"ko"		"Bowl 적중 인원"
+	}
+
+	"MetricChargerBowlBest"
+	{
+		"ko"		"최고 Bowl"
+	}
+
+	"MetricTankRockHits"
+	{
+		"ko"		"바위 적중"
+	}
+
+	"MetricTankLedgeHangs"
+	{
+		"ko"		"Tank 매달기"
+	}
+
+	"GroupBosses"
+	{
+		"ko"		"[보스]"
+	}
+
+	"GroupMisc"
+	{
+		"ko"		"[기타]"
+	}
+
+	"WeaponNone"
+	{
+		"ko"		"없음"
+	}
+
+	"WeaponPistol"
+	{
+		"ko"		"권총"
+	}
+
+	"WeaponUzi"
+	{
+		"ko"		"Uzi"
+	}
+
+	"WeaponPump"
+	{
+		"ko"		"펌프 샷건"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"ko"		"자동 샷건"
+	}
+
+	"WeaponM16"
+	{
+		"ko"		"M-16"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"ko"		"사냥용 소총"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"ko"		"소음기 장착 SMG"
+	}
+
+	"WeaponChrome"
+	{
+		"ko"		"크롬 샷건"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"ko"		"SCAR"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"ko"		"군용 저격소총"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"ko"		"SPAS"
+	}
+
+	"WeaponFirstAidKit"
+	{
+		"ko"		"구급상자"
+	}
+
+	"WeaponMolotov"
+	{
+		"ko"		"화염병"
+	}
+
+	"WeaponPipeBomb"
+	{
+		"ko"		"파이프 폭탄"
+	}
+
+	"WeaponPills"
+	{
+		"ko"		"진통제"
+	}
+
+	"WeaponGascan"
+	{
+		"ko"		"기름통"
+	}
+
+	"WeaponPropaneTank"
+	{
+		"ko"		"프로판 탱크"
+	}
+
+	"WeaponOxygenTank"
+	{
+		"ko"		"산소통"
+	}
+
+	"WeaponMelee"
+	{
+		"ko"		"근접 무기"
+	}
+
+	"WeaponChainsaw"
+	{
+		"ko"		"전기톱"
+	}
+
+	"WeaponGrenadeLauncher"
+	{
+		"ko"		"유탄 발사기"
+	}
+
+	"WeaponAmmoPack"
+	{
+		"ko"		"탄약 팩"
+	}
+
+	"WeaponAdrenaline"
+	{
+		"ko"		"아드레날린"
+	}
+
+	"WeaponDefibrillator"
+	{
+		"ko"		"제세동기"
+	}
+
+	"WeaponBileBomb"
+	{
+		"ko"		"담즙 폭탄"
+	}
+
+	"WeaponAK47"
+	{
+		"ko"		"AK-47"
+	}
+
+	"WeaponGnome"
+	{
+		"ko"		"정원 요정"
+	}
+
+	"WeaponColaBottles"
+	{
+		"ko"		"콜라병"
+	}
+
+	"WeaponFireworks"
+	{
+		"ko"		"폭죽"
+	}
+
+	"WeaponIncendiaryAmmoPack"
+	{
+		"ko"		"소이탄 팩"
+	}
+
+	"WeaponExplosiveAmmoPack"
+	{
+		"ko"		"폭발탄 팩"
+	}
+
+	"WeaponMagnum"
+	{
+		"ko"		"매그넘"
+	}
+
+	"WeaponMP5"
+	{
+		"ko"		"MP5"
+	}
+
+	"WeaponSG552"
+	{
+		"ko"		"SG552"
+	}
+
+	"WeaponAWP"
+	{
+		"ko"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"ko"		"Scout"
+	}
+
+	"WeaponM60"
+	{
+		"ko"		"M60"
+	}
+
+	"WeaponTankClaw"
+	{
+		"ko"		"Tank 주먹"
+	}
+
+	"WeaponHunterClaw"
+	{
+		"ko"		"Hunter 발톱"
+	}
+
+	"WeaponChargerClaw"
+	{
+		"ko"		"Charger 발톱"
+	}
+
+	"WeaponBoomerClaw"
+	{
+		"ko"		"Boomer 발톱"
+	}
+
+	"WeaponSmokerClaw"
+	{
+		"ko"		"Smoker 발톱"
+	}
+
+	"WeaponSpitterClaw"
+	{
+		"ko"		"Spitter 발톱"
+	}
+
+	"WeaponJockeyClaw"
+	{
+		"ko"		"Jockey 발톱"
+	}
+
+	"WeaponMachinegun"
+	{
+		"ko"		"기관총"
+	}
+
+	"WeaponVomit"
+	{
+		"ko"		"구토"
+	}
+
+	"WeaponSplat"
+	{
+		"ko"		"충돌"
+	}
+
+	"WeaponPounce"
+	{
+		"ko"		"덮치기"
+	}
+
+	"WeaponLounge"
+	{
+		"ko"		"돌진"
+	}
+
+	"WeaponPull"
+	{
+		"ko"		"끌기"
+	}
+
+	"WeaponChoke"
+	{
+		"ko"		"조르기"
+	}
+
+	"WeaponRock"
+	{
+		"ko"		"바위"
+	}
+
+	"WeaponPhysics"
+	{
+		"ko"		"물리 피해"
+	}
+
+	"WeaponAmmo"
+	{
+		"ko"		"탄약"
+	}
+
+	"WeaponUpgradeItem"
+	{
+		"ko"		"강화 아이템"
+	}
+
+	"WeaponUnknown"
+	{
+		"ko"		"무기"
+	}
+
+	"SkillsInGame"
+	{
+		"#format"	"{1:s}"
+		"ko"		"게임 내에서 {1} 명령어를 사용하세요."
+	}
+
+	"SkillsDisabled"
+	{
+		"ko"		"{red}플러그인이 비활성화되어 있습니다.{default}"
+	}
+
+	"SkillsOthers"
+	{
+		"ko"		"기타"
+	}
+
+	"SkillsDisconnected"
+	{
+		"ko"		"연결 끊김"
+	}
+
+	"SkillsMultiple"
+	{
+		"ko"		"여러 플레이어"
+	}
+
+	"SkillsCustom"
+	{
+		"ko"		"사용자 지정 팀"
+	}
+
+	"ChargerImpact"
+	{
+		"ko"		"충돌"
+	}
+
+	"ChargerSlam"
+	{
+		"ko"		"내리찍기"
+	}
+
+	"ChargerFall"
+	{
+		"ko"		"낙하"
+	}
+
+	"ChargerHeight"
+	{
+		"#format"	"{1:.0f}"
+		"ko"		"높이: {1}"
+	}
+
+	"ChargerInstant"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ko"		"{olive}{1}{red} 님이 {olive}{2}{red} 님을 {green}즉사{red}시켰습니다{3}{red}."
+	}
+
+	"ChargerInstantAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"ko"		"{olive}{1}{red} 님이 {olive}{4}{red} 님의 도움으로 {olive}{2}{red} 님을 {green}즉사{red}시켰습니다{3}{red}."
+	}
+
+	"ModeNameUnknown"
+	{
+		"ko"		"알 수 없음"
+	}
+
+	"ModeNameVersus"
+	{
+		"ko"		"대전"
+	}
+
+	"ModeNameSurvival"
+	{
+		"ko"		"생존"
+	}
+
+	"ModeNameCoop"
+	{
+		"ko"		"협동"
+	}
+
+	"ModeNameScavenge"
+	{
+		"ko"		"스캐빈지"
+	}
+
+	"Tag2"
+	{
+		"ko"		"[{olive}★★{default}]"
+	}
+
+	"Tag3"
+	{
+		"ko"		"[{olive}★★★{default}]"
+	}
+}

@@ -1,0 +1,34 @@
+"Phrases"
+{
+	"CoopSlot"
+	{
+		"#format"	"{1:d},{2:d}"
+		"es"		"[Tankifier] Tank en Coop: posición {1}, umbral {2}"
+	}
+
+	"NoCoopDecision"
+	{
+		"es"		"[Tankifier] No hay decisiones pendientes sobre el Tank en Coop."
+	}
+
+	"ProfilerUsage"
+	{
+		"es"		"[SM] Uso: sm_tank_witch_debug_profiler <repeticiones>"
+	}
+
+	"RulesReloaded"
+	{
+		"es"		"[Tankifier] Se recargaron las reglas para el próximo ajuste de progreso."
+	}
+
+	"RulesMissing"
+	{
+		"es"		"[Tankifier] No se cargaron las reglas para Versus sin Confogl. Revisa la ruta y el log del servidor."
+	}
+
+	"CoopRoster"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:d},{9:d}"
+		"es"		"[Tankifier] Grupo {1}, índice {2}. Siguiente {3}{4}{5} (tras el Tank {6}{7}{8}), umbral {9}"
+	}
+}

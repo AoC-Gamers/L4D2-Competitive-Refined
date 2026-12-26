@@ -1,0 +1,26 @@
+"Phrases"
+{
+	"LadderSpeed"
+	{
+		"#format"	"{1:N},{2:s}"
+		"chi"		"{1} ({2}) 试图利用爬梯加速漏洞。"
+	}
+
+	"FallDamage"
+	{
+		"#format"	"{1:N},{2:s}"
+		"chi"		"{1} ({2}) 涉嫌利用免摔伤漏洞。"
+	}
+
+	"HealthBoost"
+	{
+		"#format"	"{1:N},{2:s}"
+		"chi"		"{1} ({2}) 试图利用回血漏洞。"
+	}
+
+	"LadderReload"
+	{
+		"#format"	"{1:N},{2:s}"
+		"chi"		"{1} ({2}) 试图利用爬梯换弹漏洞。"
+	}
+}

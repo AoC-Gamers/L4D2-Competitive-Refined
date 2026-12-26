@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"LastLife"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{blue}[{default}!{blue}]{default} {olive}{1}{default}は白黒状態です。"
+	}
+
+	"LastLifeHint"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"jp"		"{1} ({2}{3}{4})は白黒状態です。"
+	}
+}

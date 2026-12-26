@@ -60,7 +60,7 @@ public Plugin myinfo =
 	name		= "Match Vote",
 	author		= "vintik, Sir, StarterX4",
 	description = "!match !rmatch !chmatch - Change Hostname and Slots while you're at it!",
-	version		= "1.6.2",
+	version		= "1.6.6",
 	url			= "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 };
 

@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"{blue}[{default}슬롯{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"ko"		"[슬롯] 게임에 접속해야 합니다."
+	}
+
+	"LimitSlotsAbove"
+	{
+		"ko"		"이 서버의 최대 슬롯 수는 {olive}%i{default}개입니다."
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"ko"		"{olive}{1}{default} 님이 슬롯 수를 {blue}{2}{default}개로 변경했습니다."
+	}
+
+	"RequiredPlayers"
+	{
+		"ko"		"이 모드에 필요한 인원보다 적은 슬롯을 설정할 수 없습니다."
+	}
+
+	"SlotsUsage"
+	{
+		"ko"		"사용법: {olive}!slots{default} <{olive}숫자{default}> {blue}|{default} 예: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"ko"		"관전자는 슬롯 수 변경 투표에 참여할 수 없습니다."
+	}
+
+	"LimitSlots"
+	{
+		"ko"		"슬롯 수를 %s개로 바꿀까요?"
+	}
+
+	"CannotBeStarted"
+	{
+		"ko"		"지금은 투표를 시작할 수 없습니다."
+	}
+
+	"LimitingSlots"
+	{
+		"ko"		"슬롯 수 변경 중…"
+	}
+}

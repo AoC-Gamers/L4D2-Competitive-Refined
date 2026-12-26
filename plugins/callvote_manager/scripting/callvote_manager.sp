@@ -12,7 +12,7 @@
 #include <builtinvotes>
 #define REQUIRE_EXTENSIONS
 
-#define PLUGIN_VERSION "2.2.22"
+#define PLUGIN_VERSION "2.2.27"
 #define CALLVOTE_BUILTINVOTES_LIBRARY "builtinvotes"
 
 ConVar
@@ -107,8 +107,6 @@ public Plugin myinfo =
 
 public void OnPluginStart()
 {
-	g_loc = new Localizer();
-
 	static const char translations[][] = { "callvote_manager.phrases", "callvote_common.phrases" };
 	char path[PLATFORM_MAX_PATH];
 	for (int i = 0; i < sizeof(translations); i++)
@@ -120,6 +118,7 @@ public void OnPluginStart()
 		LoadTranslations(translations[i]);
 	}
 
+	g_loc = new Localizer();
 	g_cvarEnable = CreateConVar("sm_cvm_enable", "1", "Enable callvote_manager default policy and UX", FCVAR_NOTIFY, true, 0.0, true, 1.0);
 	ConVar logMode = CreateConVar("sm_cv_log_mode", "0", "CallVote suite log mode. 0=off, 1=normal, 2=debug.", FCVAR_NONE, true, 0.0, true, 2.0);
 	ConVar debugMask = CreateConVar("sm_cvm_debug_mask", "0", "Debug mask for callvote_manager. Core=1 Localization=128 All=129.", FCVAR_NONE, true, 0.0, true, 129.0);

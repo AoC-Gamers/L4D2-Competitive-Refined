@@ -3,81 +3,81 @@
 // The following uses bracket style color tags (see colors.inc)
 	"PanelHide"
 	{
-		"jp"		"[{olive}Readyup{default}] パネルを{red}オフ{default}にします。"
+		"jp"		"[{olive}ReadyUp{default}] パネルを{red}非表示{default}にしました。"
 	}
 	
 	"PanelShow"
 	{
-		"jp"		"[{olive}Readyup{default}] パネルを{blue}オン{default}にします。"
+		"jp"		"[{olive}ReadyUp{default}] パネルを{blue}表示{default}しました。"
 	}
 	
 	"ForceStartAdmin"
 	{
 		"#format"	"{1:N}"
-		"jp"		"[{green}!{default}] {blue}管理者{default}({olive}{1}{default}) が{green}強制的{default}に{blue}ラウンド{default}をスタートしました。"
+		"jp"		"[{green}!{default}] {blue}管理者{default}の{olive}{1}{default}がラウンドを{green}強制開始{default}しました。"
 	}
 	
 	"VoteInProgress"
 	{
-		"jp"		"[{olive}Readyup{default}] {olive}投票{green}行われています。{default}"
+		"jp"		"[{olive}ReadyUp{default}] すでに{olive}投票{default}が{green}進行中{default}です。"
 	}
 	
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"jp"		"[{olive}Readyup{default}] 他の投票が行われており、残り {blue}{1}秒 {default}で投票が行えます。"
+		"jp"		"[{olive}ReadyUp{default}] 次の投票はあと{blue}{1}秒{default}で開始できます。"
 	}
 
 	"Player marked unready"
 	{
 		"#format"	"{1:N}"
-		"jp"		"{default}[{green}!{default}] {green}カウントダウンがキャンセルされました！ {default}({teamcolor}{1} {green}が準備を解除しました{default})"
+		"jp"		"{default}[{green}!{default}] {green}カウントダウン中止{default}！{teamcolor}{1}{default}が準備を解除しました。"
 	}
 	
 	"Player switched team"
 	{
 		"#format"	"{1:N}"
-		"jp"		"{default}[{green}!{default}] {green}カウントダウンがキャンセルされました！ {default}({teamcolor}{1} {olive}がチームを移動しました{default})"
+		"jp"		"{default}[{green}!{default}] {green}カウントダウン中止{default}！{teamcolor}{1}{default}が{olive}チームを移動しました{default}。"
 	}
 	
 	"Player disconnected"
 	{
 		"#format"	"{1:N}"
-		"jp"		"{default}[{green}!{default}] {green}カウントダウンがキャンセルされました！ {default}({teamcolor}{1} {green}がサーバーから退室しました{default})"
+		"jp"		"{default}[{green}!{default}] {green}カウントダウン中止{default}！{teamcolor}{1}{default}が切断しました。"
 	}
 	
 	"Admin aborted"
 	{
 		"#format"	"{1:N}"
-		"jp"		"{default}[{green}!{default}] {green}ラウンドの強制スタートがストップされました！ {default}({olive}{1} {green}がストップさせました{default})"
+		"jp"		"{default}[{green}!{default}] {olive}{1}{default}がラウンドの{green}強制開始{default}を取り消しました！"
 	}
 	
 	
 // The following are not allowed to use any color tag
 	"HintReady"
 	{
-		"jp"		"準備解除の場合は\n !unready と入力 / F2 キーを押下"
+		"jp"		"準備完了\n!unready または F2 で準備を解除"
 	}
 	
 	"HintUnready"
 	{
-		"jp"		"準備完了の場合は\n !ready と入力 / F1 キーを押下"
+		"jp"		"準備未完了\n!ready または F1 で準備完了"
 	}
 	
 	"LiveCountdownBegin"
 	{
-		"jp"		"ラウンドを開始します！\n !unready と入力 / F2 キーを押下するとキャンセル"
+		"jp"		"まもなくラウンド開始！\n!unready または F2 で中止"
 	}
 	
 	"LiveCountdown"
 	{
 		"#format"	"{1:d}"
-		"jp"		"ラウンド開始まで: {1}\n !unready と入力 / F2 キーを押下するとキャンセル"
+		"jp"		"ラウンド開始まであと{1}秒\n!unready または F2 で中止"
 	}
 	
 	"LiveCountdownCancelled"
 	{
-		"jp"		"カウントダウンがキャンセルされました！"
+		"jp"		"カウントダウン中止！"
 	}
 	
 	"RoundIsLive"
@@ -87,17 +87,96 @@
 	
 	"InitiateAutoStart"
 	{
-		"jp"		"ゲームが自動的に開始されます！"
+		"jp"		"ラウンドは自動で始まります！"
 	}
 	
 	"AutoStartCountdown"
 	{
 		"#format"	"{1:d}"
-		"jp"		"ゲーム開始まで: {1}"
+		"jp"		"ラウンド開始まであと{1}秒"
 	}
 	
 	"AutoStartWaiting"
 	{
-		"jp"		"プレイヤーのローディング完了を待っています..."
+		"jp"		"全員のロード完了を待っています…"
+	}
+
+	"AutoStartNotEnoughPlayers"
+	{
+		"jp"		"人数が足りません…"
+	}
+
+	"ReadySlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:s}"
+		"jp"		"▸ サーバー: {1}\n▸ 枠: {2}/{3}\n▸ 設定: {4}"
+	}
+
+	"ReadyPlayers"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"jp"		"▸ サーバー: {1}\n▸ 人数: {2}\n▸ 設定: {3}"
+	}
+
+	"ReadyCommands"
+	{
+		"jp"		"▸ コマンド:"
+	}
+
+	"ReadySurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"jp"		"->{1}. 生存者{2}"
+	}
+
+	"ReadyInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"jp"		"->{1}. 感染者{2}"
+	}
+
+	"ManySpectators"
+	{
+		"#format"	"{1:d}"
+		"jp"		"**多数** ({1})"
+	}
+
+	"ReadyCaster"
+	{
+		"#format"	"{1:d}"
+		"jp"		"->{1}. キャスター"
+	}
+
+	"ReadyCasters"
+	{
+		"#format"	"{1:d}"
+		"jp"		"->{1}. キャスター"
+	}
+
+	"ReadySpectator"
+	{
+		"#format"	"{1:d}"
+		"jp"		"->{1}. 観戦者"
+	}
+
+	"ReadySpectators"
+	{
+		"#format"	"{1:d}"
+		"jp"		"->{1}. 観戦者"
+	}
+
+	"BonesawReady"
+	{
+		"jp"		"BONESAW、準備完了！"
+	}
+
+	"ReadyBossHint"
+	{
+		"jp"		"->3. !voteboss <タンク> <ウィッチ>"
+	}
+
+	"ReadyScoresHint"
+	{
+		"jp"		"->6. !setscores <生存者> <感染者>"
 	}
 }

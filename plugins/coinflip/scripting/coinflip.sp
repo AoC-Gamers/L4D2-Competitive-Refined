@@ -13,6 +13,7 @@
 #pragma newdecls required
 
 #include <sourcemod>
+#include <colors>
 
 #define DEFAULT_SIDES 20
 
@@ -27,12 +28,13 @@ public Plugin myinfo =
 	name = "Coinflip",
 	author = "purpletreefactory, epilimic",
 	description = "purpletreefactory's version of coinflip",
-	version = "1.1.0",
+	version = "1.1.3",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
 public void OnPluginStart()
 {
+	LoadTranslations("coinflip.phrases");
 	g_cvDelay = CreateConVar("coinflip_delay", "-1", "Time delay in seconds between allowed coinflips. Set at -1 if no delay at all is desired.");
 
 	RegConsoleCmd("sm_coinflip", Cmd_Coinflip);
@@ -47,7 +49,7 @@ Action Cmd_Coinflip(int client, int args)
 	if (!client || !IsClientInGame(client) || IsOnCooldown(client, g_iLastFlip))
 		return Plugin_Handled;
 
-	PrintToChatAll("\x01[\x05Coinflip\x01] \x03%N\x01 flipped a coin!\nIt's \x04%s\x01!", client, (GetURandomInt() & 1) ? "Tails" : "Heads");
+	CPrintToChatAll("%t", "FlipCoin", client, (GetURandomInt() & 1) ? "Tails" : "Heads");
 	return Plugin_Handled;
 }
 
@@ -61,7 +63,7 @@ Action Cmd_Roll(int client, int args)
 	if (sides < 1)
 		sides = DEFAULT_SIDES;
 
-	PrintToChatAll("\x01[\x05Coinflip\x01] \x03%N\x01 rolled a \x03%d \x01sided die!\nIt's \x04%d\x01!", client, sides, GetRandomInt(1, sides));
+	CPrintToChatAll("%t", "RollDie", client, sides, GetRandomInt(1, sides));
 	return Plugin_Handled;
 }
 
@@ -74,6 +76,6 @@ bool IsOnCooldown(int client, int &last)
 		return false;
 	}
 
-	PrintToChat(client, "[Coinflip] Whoa there buddy, slow down. Wait at least %d seconds.", g_cvDelay.IntValue);
+	PrintToChat(client, "%t", "FlipDelay", g_cvDelay.IntValue);
 	return true;
 }

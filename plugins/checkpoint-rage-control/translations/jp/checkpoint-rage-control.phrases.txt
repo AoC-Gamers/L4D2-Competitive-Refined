@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"jp"		"生存者が{olive}セーフルーム{default}にいても、{red}Tank{default}の操作ゲージは{green}減り続けます{default}。"
+	}
+
+	"KeepFrustration"
+	{
+		"jp"		"生存者が{olive}セーフルーム{default}にいる間、{red}Tank{default}の操作ゲージは{green}減りません{default}。"
+	}
+}

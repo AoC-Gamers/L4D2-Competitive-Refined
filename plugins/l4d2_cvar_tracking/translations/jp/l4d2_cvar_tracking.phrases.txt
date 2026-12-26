@@ -1,0 +1,112 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"[{olive}CVar監視{default}]"
+	}
+
+	"ForbiddenValue"
+	{
+		"jp"		"{olive}%N{default}をキックしました。設定: {green}%s{default} = %s（%t）。"
+	}
+
+	"UnavailableConVar"
+	{
+		"jp"		"{olive}%N{default}をキックしました。クライアントが{green}%s{default}の値を返しませんでした。"
+	}
+
+	"KickForbiddenValue"
+	{
+		"jp"		"無効な設定 %s = %s"
+	}
+
+	"ExpectedValue"
+	{
+		"jp"		"期待値 %s"
+	}
+
+	"AllowedRange"
+	{
+		"jp"		"許容範囲 %s ～ %s"
+	}
+
+	"MinimumValue"
+	{
+		"jp"		"最小 %s"
+	}
+
+	"MaximumValue"
+	{
+		"jp"		"最大 %s"
+	}
+
+	"KickMissing"
+	{
+		"jp"		"クライアントに ConVar %s がありません"
+	}
+
+	"KickProtected"
+	{
+		"jp"		"クライアントで ConVar %s が保護されています"
+	}
+
+	"KickNotConVar"
+	{
+		"jp"		"クライアントが %s を ConVar ではなくコマンドとして報告しました"
+	}
+
+	"RuleSummary"
+	{
+		"jp"		"ルール%d件、監視%t。詳細はコンソールで確認できます。"
+	}
+
+	"Enabled"
+	{
+		"jp"		"有効"
+	}
+
+	"Disabled"
+	{
+		"jp"		"無効"
+	}
+
+	"RuleDetails"
+	{
+		"jp"		"%s%s 処理: %s"
+	}
+
+	"AddUsage"
+	{
+		"jp"		"使い方: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+	}
+
+	"RemoveUsage"
+	{
+		"jp"		"使い方: sm_cvar_tracking_remove <cvar>"
+	}
+
+	"RuleExists"
+	{
+		"jp"		"%s はすでに存在します。"
+	}
+
+	"InvalidRule"
+	{
+		"jp"		"%s の範囲または処理が無効です。"
+	}
+
+	"RuleAdded"
+	{
+		"jp"		"%s のルールを追加しました。プラグインの再読み込みで解除されます。"
+	}
+
+	"RuleMissing"
+	{
+		"jp"		"%s のルールはありません。"
+	}
+
+	"RuleRemoved"
+	{
+		"jp"		"%s のルールを削除しました。プラグインの再読み込みで元に戻ります。"
+	}
+}

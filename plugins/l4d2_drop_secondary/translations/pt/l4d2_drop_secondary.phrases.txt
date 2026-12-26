@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"pt"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}ERRO{default} - Falha ao identificar o script da melee no slot secundário. Avise o {olive}autor do plugin{default}."
+	}
+}

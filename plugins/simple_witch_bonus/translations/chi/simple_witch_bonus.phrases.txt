@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"WitchBonus"
+	{
+		"#format"	"{1:d}"
+		"chi"		"{default}击杀 Witch 获得{olive}{1}{default}分！"
+	}
+}

@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"<{olive}호드{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"ko"		"남은 일반 감염자가 {red}없습니다{default}!"
+	}
+
+	"CommonRemaining"
+	{
+		"ko"		"남은 일반 감염자: {red}%i{default}마리…"
+	}
+
+	"FiniteEventStarted"
+	{
+		"ko"		"{blue}호드{default} 시작! 일반 감염자는 총 {olive}%i{default}마리입니다. 뚫고 갈까요, 끝날 때까지 기다릴까요?"
+	}
+}

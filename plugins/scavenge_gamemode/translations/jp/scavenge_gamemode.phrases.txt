@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"jp"		"スカベンジのモード変更は無効です"
+	}
+
+	"GameMode"
+	{
+		"jp"		"スカベンジ専用コマンドです"
+	}
+
+	"MenuTitle"
+	{
+		"jp"		"モード選択:"
+	}
+
+	"ModeNoSupported"
+	{
+		"jp"		"現在のモードは非対応です"
+	}
+
+	"Error_InvalidMode"
+	{
+		"jp"		"エラー: 無効なモード"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"jp"		"モードを{blue}{1}{default}に変更しました"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"jp"		"モードを{1}に変更しますか？"
+	}
+
+	"VoteSpect"
+	{
+		"jp"		"観戦者はモード変更の投票に参加できません。"
+	}
+
+	"VoteInProgress"
+	{
+		"jp"		"すでに投票中です"
+	}
+
+	"MatchInProgress"
+	{
+		"jp"		"試合中は投票を開始できません"
+	}
+
+	"Usage"
+	{
+		"jp"		"使い方:"
+	}
+
+	"NoAccess"
+	{
+		"jp"		"このコマンドを使う権限がありません"
+	}
+
+	"VotePassed"
+	{
+		"jp"		"ゲームモードを変更中…"
+	}
+}

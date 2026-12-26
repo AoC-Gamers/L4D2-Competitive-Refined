@@ -1,5 +1,21 @@
 # Scavenge GameMode changelog
 
+## 1.2.9 — 2026-12-26
+
+- Translate the mode menu for its viewer and resolve the shared vote result before display. Install the updated translations with the plugin.
+
+## 1.2.8 — 2026-12-26
+
+- Clarify messages about Scavenge mode selection and voting restrictions. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.
+
+## 1.2.7 — 2026-12-26
+
+- Revise the Spanish wording for Scavenge mode selection and voting restrictions. Install the updated Spanish phrase file with the plugin.
+
+## 1.2.6 — 2026-12-26
+
+- Complete the Japanese, Korean and Brazilian Portuguese translations. Install the full translations directory with the plugin.
+
 ## 1.2.5 — 2026-12-26
 
 - Use `CONFOGL_LIBRARY` and `READYUP_LIBRARY` for both the initial availability check and subsequent library load and unload callbacks.

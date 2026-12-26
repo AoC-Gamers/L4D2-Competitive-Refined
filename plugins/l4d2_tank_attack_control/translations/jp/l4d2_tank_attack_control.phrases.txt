@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Title"
+	{
+		"jp"		"{blue}[{default}Tankの投石方法{blue}]"
+	}
+
+	"Reload"
+	{
+		"jp"		"{olive}リロード{default}/{olive}!overhand{default} = {blue}両手上投げ{default}"
+	}
+
+	"Use"
+	{
+		"jp"		"{olive}使用{default}/{olive}!underhand{default} = {blue}下投げ{default}"
+	}
+
+	"M2"
+	{
+		"jp"		"{olive}M2{default}/{olive}!overonehand{default} = {blue}片手上投げ{default}"
+	}
+}

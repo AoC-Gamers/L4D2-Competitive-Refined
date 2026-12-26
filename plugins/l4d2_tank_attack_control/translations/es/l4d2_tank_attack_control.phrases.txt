@@ -2,18 +2,18 @@
 {
 	"Title"
 	{
-        "es"	"{blue}[{default}Selector de Roca del Tank{blue}]{default}"
+        "es"	"{blue}[{default}Lanzamientos de roca del Tank{blue}]{default}"
 	}
 	"Reload"
 	{
-        "es"	"{olive}(R)Recarga{default} = {blue}2 Manos por encima de la cabeza{default}"
+        "es"	"{olive}Recargar (R){default}/{olive}!overhand{default} = {blue}Por arriba con ambas manos{default}"
 	}
 	"Use"
 	{
-        "es"	"{olive}(E)Usar{default} = {blue}Lateral{default}"
+        "es"	"{olive}Usar (E){default}/{olive}!underhand{default} = {blue}Por abajo{default}"
 	}
 	"M2"
 	{
-        "es"	"{olive}M2{default} = {blue}1 Mano por encima de la cabeza{default}"
+        "es"	"{olive}M2{default}/{olive}!overonehand{default} = {blue}Por arriba con una mano{default}"
 	}
 }

@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"jp"		"[注] クライアントで `r_removedecals` を使うと古いデカールを消せます。"
+	}
+}

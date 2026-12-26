@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"ko"		"사용법"
+	}
+
+	"ShowItems"
+	{
+		"ko"		"콘솔에서 아이템 목록을 확인하세요"
+	}
+
+	"ItemsInfo"
+	{
+		"ko"		"사용 가능한 아이템 목록:\n'weapon_' 접두사는 생략할 수 있습니다"
+	}
+
+	"ShowInfected"
+	{
+		"ko"		"콘솔에서 감염자 목록을 확인하세요"
+	}
+
+	"InfectedInfo"
+	{
+		"ko"		"사용 가능한 감염자 목록:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"ko"		"HP {blue}+{1}{default}"
+	}
+
+	"ClientNotInGame"
+	{
+		"ko"		"게임에 접속해야 합니다."
+	}
+
+	"ClientNotInTeam"
+	{
+		"ko"		"생존자 팀이어야 합니다."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{olive}{1}{default} 아이템을 받았습니다."
+	}
+
+	"TargetConsole"
+	{
+		"ko"		"콘솔은 대상으로 지정할 수 없습니다."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"ko"		"대상 플레이어가 게임에 있어야 합니다."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"ko"		"대상 플레이어가 생존자여야 합니다."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"ko"		"콘솔에서 {olive}{1}{default} 아이템을 받았습니다."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"ko"		"생존자 팀이어야 합니다."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"ko"		"생성 완료: {olive}{1}{default}"
+	}
+
+	"GiveItem"
+	{
+		"ko"		"<아이템>"
+	}
+
+	"SpawnClass"
+	{
+		"ko"		"<감염자>"
+	}
+}

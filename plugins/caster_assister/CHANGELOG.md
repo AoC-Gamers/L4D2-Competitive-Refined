@@ -1,5 +1,13 @@
 # Caster Assister changelog
 
+## 2.3.5 — 2026-12-26
+
+- Complete the Simplified Chinese, Japanese, Korean and Brazilian Portuguese translations. Install the full translations directory with the plugin.
+
+## 2.3.4 — 2026-12-26
+
+- Provide English and Spanish messages about spectator speed command usage. Install the base and Spanish phrase files with the plugin.
+
 ## 2.3.3 — 2026-12-26
 
 - Use `CASTER_SYSTEM_LIBRARY` for both the initial availability check and subsequent library load and unload callbacks.

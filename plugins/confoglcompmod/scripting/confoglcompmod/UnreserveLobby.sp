@@ -30,7 +30,7 @@ void UL_OnClientPutInServer()
 static Action UL_KillLobbyRes(int client, int args)
 {
 	L4D_LobbyUnreserve();
-	ReplyToCommand(client, "[Confogl] Removed lobby reservation.");
+	ReplyToCommand(client, "%T", "LobbyUnreserved", client);
 
 	return Plugin_Handled;
 }

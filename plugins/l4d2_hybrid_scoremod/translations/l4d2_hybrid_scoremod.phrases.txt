@@ -111,4 +111,14 @@
     {
         "en"        "Teams performed equally. A clear round winner could not be determined."
     }
+
+    "TeamWiped"
+    {
+        "en"        "{olive}wiped out{default}"
+    }
+
+    "BonusDepleted"
+    {
+        "en"        "{olive}bonus depleted{default}"
+    }
 }

@@ -26,11 +26,11 @@
 	}
 	"TrainTankStatic"
 	{
-		"es"	"Estático"
+		"es"	"Spawn fijo"
 	}
 	"BrideWitchStatic"
 	{
-		"es"	"Estática"
+		"es"	"Spawn fijo"
 	}
 	"WitchValues"
 	{
@@ -50,11 +50,11 @@
 	}
 	"Disabled"
 	{
-		"es"	"Deshabilitado"
+		"es"	"Desactivado"
 	}
 	"StaticSpawn"
 	{
-		"es"	"Reaparición estática"
+		"es"	"Spawn fijo"
 	}
 	"None"
 	{
@@ -62,26 +62,26 @@
 	}
 	"TankDisabled"
 	{
-		"es"	"Tank: Deshabilitado"
+		"es"	"Tank: desactivado"
 	}
 	"TankStatic"
 	{
-		"es"	"Tank: Estático"
+		"es"	"Tank: spawn fijo"
 	}
 	"TankNone"
 	{
-		"es"	"Tank: Ninguno"
+		"es"	"Sin Tank"
 	}
 	"WitchDisabled"
 	{
-		"es"	"Witch: Deshabilitada"
+		"es"	"Witch: desactivada"
 	}
 	"WitchStatic"
 	{
-		"es"	"Witch: Estática"
+		"es"	"Witch: spawn fijo"
 	}
 	"WitchNone"
 	{
-		"es"	"Witch: Ninguno"
+		"es"	"Sin Witch"
 	}
 }

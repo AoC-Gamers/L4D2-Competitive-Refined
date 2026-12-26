@@ -137,15 +137,6 @@ void WitchKilledEvent(Event event, const char[] name, bool dontBroadcast)
 		g_VersusWitches.Kill(ref);
 }
 
-void RegisterEncounterNatives()
-{
-	CreateNative("L4D2_GetSurvivorProgress", Native_SurvivorProgress);
-	CreateNative("L4D2_GetBossCount", Native_BossCount);
-	CreateNative("L4D2_GetBossEncounter", Native_BossEncounter);
-	CreateNative("L4D2_GetNextBoss", Native_NextBoss);
-	CreateNative("L4D2_GetBossPredictionStatus", Native_PredictionStatus);
-}
-
 bool ValidBoss(BossType type)
 {
 	return type == Boss_Tank || type == Boss_Witch;
@@ -380,9 +371,9 @@ void BuildVersusReport(BossReport report)
 {
 	EnsureEncounters();
 	report.dynamic = true;
-	if (g_bCvarTankPercent && !g_bTankDisabled)
+	if (report.showTank && !g_bTankDisabled)
 		FormatVersusLine(Boss_Tank, report.tankLine, sizeof(report.tankLine));
-	if (g_bCvarWitchPercent && !g_bWitchDisabled)
+	if (report.showWitch && !g_bWitchDisabled)
 		FormatVersusLine(Boss_Witch, report.witchLine, sizeof(report.witchLine));
 }
 
@@ -402,13 +393,6 @@ void StopEncounterWatch()
 	delete g_EncounterWatch;
 	g_EncountersQueued = false;
 	g_EncountersDirty = true;
-}
-
-void ResetEncounters()
-{
-	g_RefreshObserved = false;
-	g_CoopTanks.count = g_CoopWitches.count = 0;
-	g_VersusTanks.count = g_VersusWitches.count = 0;
 }
 
 void InvalidateEncounters()

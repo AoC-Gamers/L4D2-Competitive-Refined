@@ -18,7 +18,7 @@
 
 
 
-#define PLUGIN_VERSION		"1.174"
+#define PLUGIN_VERSION		"1.174.2"
 #define PLUGIN_VERLONG		1174
 
 #define DEBUG				0
@@ -571,6 +571,7 @@ public void Updater_OnPluginUpdated()
 // ====================================================================================================
 public void OnPluginStart()
 {
+	LoadTranslations("left4dhooks.phrases");
 	// Get server OS
 	char sPath[PLATFORM_MAX_PATH];
 	BuildPath(Path_SM, sPath, sizeof(sPath), "gamedata/%s.txt", g_bLeft4Dead2 ? GAMEDATA_2 : GAMEDATA_1);
@@ -1598,7 +1599,7 @@ Action CmdReload(int client, int args)
 {
 	float timing = GetEngineTime();
 	OnMapStart();
-	ReplyToCommand(client, "[Left4DHooks: Detours reloaded in %f seconds.", GetEngineTime() - timing);
+	ReplyToCommand(client, "%T", "ReloadTime", client, GetEngineTime() - timing);
 	return Plugin_Handled;
 }
 

@@ -1,0 +1,52 @@
+"Phrases"
+{
+	"TagRage"
+	{
+		"jp"		"{red}<{default}Tankの操作ゲージ{red}>"
+	}
+
+	"Refilled"
+	{
+		"jp"		"{green}%N{default}の{olive}操作ゲージ{default}が{red}全回復{default}"
+	}
+
+	"RefilledBot"
+	{
+		"jp"		"{olive}操作ゲージ{default}が{red}全回復{default}"
+	}
+
+	"TagSelection"
+	{
+		"jp"		"{red}<{default}Tank選択{red}>"
+	}
+
+	"YouBecomeTank"
+	{
+		"jp"		"{green}あなた{default}が{red}Tank{default}になります！"
+	}
+
+	"BecomeTank"
+	{
+		"jp"		"{olive}%N{default}が{red}Tank{default}になります！"
+	}
+
+	"TagControl"
+	{
+		"jp"		"{green}[{olive}Tank操作{green}]"
+	}
+
+	"InvalidTarget"
+	{
+		"jp"		"{default}対象が無効です。Tankを渡せません"
+	}
+
+	"NoInfected"
+	{
+		"jp"		"{olive}%N{default}は感染者ではないためTankを渡せません"
+	}
+
+	"HintText"
+	{
+		"jp"		"{olive}操作ゲージ{default}が{red}全回復{default}"
+	}
+}

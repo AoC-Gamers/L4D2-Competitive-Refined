@@ -6,29 +6,29 @@
 	}
 	"Disabled"
 	{
-		"es"		"Scavenge GameMode está desactivado"
+		"es"		"El cambio de modo de Scavenge está desactivado."
 	}
 	"GameMode"
 	{
-		"es"		"Este comando solo está disponible en el modo Busqueda"
+		"es"		"Este comando solo funciona en Scavenge."
 	
 	}
     "MenuTitle"
     {
-        "es"    	"Selecciona el modo:"
+        "es"    	"Elige el modo:"
     }
 	"ModeNoSupported"
 	{
-		"es"		"Modo de juego actual no soportado"
+		"es"		"El modo actual no es compatible."
 	}
 	"Error_InvalidMode"
 	{
-		"es"		"Error: Modo inválido"
+		"es"		"El modo elegido no es válido."
 	}
 	"ChangeMode"
 	{
 		"#format"	"{1:s}"
-		"es"		"Modo cambiado a: {blue}{1}{default}"
+		"es"		"Se cambió el modo a {blue}{1}{default}."
 	}
 	"Question"
 	{
@@ -37,16 +37,16 @@
 	}
 	"VoteSpect"
 	{
-		"es"		"La votación de rondas no está permitida para los espectadores."
+		"es"		"Los espectadores no pueden votar para cambiar el modo."
 	}
 	"VoteInProgress"
 	{
-		"es"		"Ya hay una votación en curso"
+		"es"		"Ya hay una votación en curso."
 	
 	}
 	"MatchInProgress"
 	{
-		"es"		"No puedes iniciar una votación mientras el partido está en curso"
+		"es"		"No puedes iniciar una votación con la partida en curso."
 	}
 	"Usage"
 	{
@@ -54,6 +54,11 @@
 	}
 	"NoAccess"
 	{
-		"es"		"No tienes acceso a este comando"
+		"es"		"No tienes acceso a este comando."
 	}
+
+    "VotePassed"
+    {
+        "es"		"Cambiando el modo de juego…"
+    }
 }

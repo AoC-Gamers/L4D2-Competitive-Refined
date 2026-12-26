@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"RockRange"
+	{
+		"#format"	"{1:s},{2:.2f}"
+		"es"		"Arma: {1} | Distancia: {2}"
+	}
+
+	"RockHealth"
+	{
+		"#format"	"{1:d}"
+		"es"		"HP de la roca: {1}%%"
+	}
+}

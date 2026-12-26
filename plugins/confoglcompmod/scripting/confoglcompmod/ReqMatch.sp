@@ -74,7 +74,6 @@ void RM_OnModuleStart()
 	RM_hConfigFile_Off	   = CreateConVarEx("match_execcfg_off", "confogl_off.cfg", "Execute this config file upon match mode ends.");
 
 	RM_maxDefer = CreateConVarEx("match_max_deferral", "600", "Maximum extra seconds plugins may defer an empty server unload", _, true, 0.0, true, 3600.0);
-	LoadTranslations("confoglcompmod.phrases");
 	HookEvent("player_connect_full", RM_PlayerConnectFull, EventHookMode_Post);
 	RegServerCmd("confogl_match_configured", RM_ProfileExecuted);
 	AddCommandListener(RM_OnPluginUnload, "pm_unload_plugins");
@@ -434,7 +433,7 @@ static void RM_Match_Load(bool automatic = false)
 
 	RM_state = LGO_Match_Configuring;
 	IsPluginEnabled(true, true);
-	CPrintToChatAll("{blue}[{default}Confogl{blue}]{default} Match mode loaded!");
+	CPrintToChatAll("%t", "MatchLoaded");
 
 	char map[PLATFORM_MAX_PATH];
 	RM_hChangeMap.GetString(map, sizeof(map));
@@ -442,11 +441,11 @@ static void RM_Match_Load(bool automatic = false)
 	if (RM_hDoRestart.BoolValue)
 	{
 		if (map[0])
-			CPrintToChatAll("{blue}[{default}Confogl{blue}]{default} Changing map to {green}%s{default}!", map);
+			CPrintToChatAll("%t", "ChangingMap", map);
 		else
 		{
 			GetCurrentMap(map, sizeof(map));
-			CPrintToChatAll("{blue}[{default}Confogl{blue}]{default} Restarting map!");
+			CPrintToChatAll("%t", "RestartingMap");
 		}
 		RM_state = LGO_Match_Restarting;
 		if (automatic) RM_CloseAutoLoadJoins();
@@ -482,7 +481,7 @@ static bool RM_HasPluginManager(int client)
 
 	if (client > 0 && IsClientInGame(client))
 	{
-		CPrintToChat(client, "{blue}[{default}Confogl{blue}]{default} {olive}plugin_manager.smx{default} is required to load or change match modes.");
+		CPrintToChat(client, "%t", "ManagerRequired");
 	}
 	else {
 		PrintToServer("[Confogl] plugin_manager.smx is required to load or change match modes.");
@@ -512,7 +511,7 @@ static void RM_Match_Unload(LGO_UnloadReason reason)
 	Call_StartForward(RM_unloadedEx);
 	Call_PushCell(reason);
 	Call_Finish();
-	CPrintToChatAll("{blue}[{default}Confogl{blue}]{default} Match mode unloaded!");
+	CPrintToChatAll("%t", "MatchUnloaded");
 
 	// The off CFG resets the outgoing rules before requesting the plugin transition.
 	char config[128];
@@ -605,7 +604,7 @@ static MatchRequestResult RM_Request(const char[] config, const char[] map, bool
 	if (change) RM_Match_Unload(LGO_Unload_Change);
 	else
 	{
-		if (!automatic) CPrintToChatAll("{blue}[{default}Confogl{blue}]{default} Loading '{olive}%s{default}'.", config);
+		if (!automatic) CPrintToChatAll("%t", "LoadingProfile", config);
 		RM_Match_Load(automatic);
 	}
 	return MatchRequest_Accepted;
@@ -615,7 +614,7 @@ static Action RM_Cmd_Request(int client, int args, bool change)
 {
 	if (args < 1 || args > 2)
 	{
-		ReplyToCommand(client, "[Confogl] Specify a config and an optional map.");
+		ReplyToCommand(client, "%T", "ProfileUsage", client);
 		return Plugin_Handled;
 	}
 	char config[129], map[PLATFORM_MAX_PATH + 1];
@@ -623,8 +622,8 @@ static Action RM_Cmd_Request(int client, int args, bool change)
 	if (args == 2) GetCmdArg(2, map, sizeof(map));
 	switch (RM_Request(config, map, change, client))
 	{
-		case MatchRequest_BadProfile: ReplyToCommand(client, "[Confogl] Config %s not found!", config);
-		case MatchRequest_BadMap: ReplyToCommand(client, "[Confogl] Map %s not found!", map);
+		case MatchRequest_BadProfile: ReplyToCommand(client, "%T", "ProfileNotFound", client, config);
+		case MatchRequest_BadMap: ReplyToCommand(client, "%T", "MapNotFound", client, map);
 	}
 	return Plugin_Handled;
 }

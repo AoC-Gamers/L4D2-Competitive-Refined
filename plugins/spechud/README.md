@@ -12,7 +12,7 @@ Required providers declared by the SMX include `left4dhooks.smx`, `sdkhooks.ext`
 
 Optional providers declared by the SMX include `l4d2_hybrid_scoremod.smx`, `l4d_boss_percent.smx`, `l4d_tank_control_eq.smx`, `pause.smx`, `readyup.smx`, `witch_and_tankifier.smx`.
 
-The [SpecHUD catalog](translations/spechud.phrases.txt) contains English phrases. The `es`, `pt` and `chi` directories provide Spanish, Brazilian Portuguese and Simplified Chinese translations. Keep the same keys and format arguments in all four files.
+The [SpecHUD catalog](translations/spechud.phrases.txt) contains English phrases. The `chi`, `es`, `jp`, `ko` and `pt` directories provide Simplified Chinese, Spanish, Japanese, Korean and Brazilian Portuguese translations. Keep the same keys and format arguments in all six files.
 
 The bonus panel reads snapshots from [Scoremod+](../l4d2_hybrid_scoremod/README.md) in all three scoring modes.
 

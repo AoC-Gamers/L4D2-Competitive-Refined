@@ -23,6 +23,7 @@
 #pragma newdecls required
 
 #include <sourcemod>
+#include <colors>
 #include <sdktools>
 #include <left4dhooks>
 #include <l4d2util_stocks>
@@ -31,6 +32,32 @@
 #define TEAM_SURVIVORS 2
 #define TEAM_INFECTED 3
 #define Z_TANK 8
+#define WATER_SCAN_BATCH 96
+
+enum WaterState
+{
+	WaterUnknown,
+	WaterWaitingForNav,
+	WaterScanning,
+	WaterDry,
+	WaterPresent
+}
+
+enum struct MapWater
+{
+	WaterState state;
+	int generation;
+	ArrayList areas;
+	ArrayList dryAreas[101];
+	int cursor;
+	float maxFlow;
+	bool validFlow;
+	bool wet[101];
+	bool pendingNotice;
+	bool announced;
+}
+
+MapWater g_Water;
 
 ConVar
 	hCvarSdPistolMod,
@@ -76,13 +103,14 @@ public Plugin myinfo =
 {
 	name = "L4D2 Slowdown Control",
 	author = "Visor, Sir, darkid, Forgetest, A1m`, Derpduck",
-	version = "2.7.1",
+	version = "2.7.5",
 	description = "Manages the water/gunfire slowdown for both teams",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
 public void OnPluginStart()
 {
+	LoadTranslations("l4d2_slowdown_control.phrases");
 	hCvarSdGunfireSi = CreateConVar("l4d2_slowdown_gunfire_si", "0.0", "Maximum slowdown from gunfire for SI (-1: native slowdown; 0.0: No slowdown, 0.01-1.0: 1%%-100%% slowdown)", _, true, -1.0, true, 1.0);
 	hCvarSdGunfireTank = CreateConVar("l4d2_slowdown_gunfire_tank", "0.2", "Maximum slowdown from gunfire for the Tank (-1: native slowdown; 0.0: No slowdown, 0.01-1.0: 1%%-100%% slowdown)", _, true, -1.0, true, 1.0);
 	hCvarSdInwaterTank = CreateConVar("l4d2_slowdown_water_tank", "-1", "Maximum tank speed in the water (-1: ignore setting; 0: default; 210: default Tank Speed)", _, true, -1.0);
@@ -125,6 +153,290 @@ public void OnPluginStart()
 public void OnConfigsExecuted()
 {
 	CvarsToType();
+	BeginWaterScan();
+}
+
+public void L4D_OnLeft4DHooks_OnMapStart()
+{
+	if (g_Water.state == WaterWaitingForNav)
+		BeginWaterScan();
+}
+
+public void OnMapEnd()
+{
+	ResetMapWater();
+}
+
+public void OnPluginPauseChange(bool paused)
+{
+	if (paused)
+		ResetMapWater();
+	else if (L4D_HasMapStarted())
+	{
+		CvarsToType();
+		BeginWaterScan();
+	}
+}
+
+void BeginWaterScan()
+{
+	if (g_Water.state != WaterUnknown && g_Water.state != WaterWaitingForNav)
+		return;
+	if (!L4D_HasMapStarted())
+	{
+		g_Water.state = WaterWaitingForNav;
+		return;
+	}
+
+	g_Water.state = WaterScanning;
+	// A late load or resume can miss tank_spawn. Restore movement without replaying the notice.
+	if (!tankInPlay)
+		tankInPlay = FindTankClient() != 0;
+	RequestFrame(ScanMapWater, g_Water.generation);
+}
+
+void ResetMapWater()
+{
+	// NAV addresses belong to one level, including when the same map reloads.
+	g_Water.generation++;
+	delete g_Water.areas;
+	g_Water.cursor = 0;
+	g_Water.validFlow = false;
+	g_Water.state = WaterUnknown;
+	for (int i; i <= 100; i++)
+	{
+		delete g_Water.dryAreas[i];
+		g_Water.wet[i] = false;
+	}
+	g_Water.pendingNotice = false;
+	g_Water.announced = false;
+	tankInPlay = false;
+}
+
+bool AreaHasWater(Address area)
+{
+	float center[3];
+	L4D_GetNavAreaCenter(area, center);
+	center[2] += 4.0;
+	if (TR_GetPointContents(center) & CONTENTS_WATER)
+		return true;
+
+	// Large areas can straddle a shoreline. Follow the floor on sloped NAV.
+	float size[3];
+	L4D_GetNavAreaSize(area, size);
+	if (size[0] < 100.0 && size[1] < 100.0)
+		return false;
+
+	float point[3];
+	for (int corner; corner < 4; corner++)
+	{
+		point[0] = center[0] + size[0] * ((corner & 1) ? 0.4 : -0.4);
+		point[1] = center[1] + size[1] * ((corner & 2) ? 0.4 : -0.4);
+		point[2] = L4D_NavArea_GetZ(area, point) + 4.0;
+		if (TR_GetPointContents(point) & CONTENTS_WATER)
+			return true;
+	}
+	return false;
+}
+
+void ScanMapWater(int generation)
+{
+	if (generation != g_Water.generation || g_Water.state != WaterScanning)
+		return;
+
+	if (!L4D_HasMapStarted())
+	{
+		ResetMapWater();
+		return;
+	}
+
+	if (g_Water.areas == null)
+	{
+		g_Water.maxFlow = L4D2Direct_GetMapMaxFlowDistance();
+		if (!(g_Water.maxFlow > 0.0))
+		{
+			g_Water.state = WaterUnknown;
+			return;
+		}
+		g_Water.areas = new ArrayList();
+		L4D_GetAllNavAreas(g_Water.areas);
+	}
+
+	int count = g_Water.areas.Length;
+	int end = g_Water.cursor + WATER_SCAN_BATCH;
+	for (; g_Water.cursor < count && g_Water.cursor < end; g_Water.cursor++)
+	{
+		Address area = g_Water.areas.Get(g_Water.cursor);
+		if (area == Address_Null)
+			continue;
+		float flow = L4D2Direct_GetTerrorNavAreaFlow(area);
+		if (!(flow >= 0.0 && flow <= g_Water.maxFlow))
+			continue;
+
+		g_Water.validFlow = true;
+		int percent = RoundToNearest(100.0 * flow / g_Water.maxFlow);
+		if (g_Water.wet[percent])
+			continue;
+		if (AreaHasWater(area))
+		{
+			g_Water.wet[percent] = true;
+			delete g_Water.dryAreas[percent];
+			continue;
+		}
+
+		if (g_Water.dryAreas[percent] == null)
+			g_Water.dryAreas[percent] = new ArrayList();
+		g_Water.dryAreas[percent].Push(area);
+	}
+	if (g_Water.cursor < count)
+	{
+		RequestFrame(ScanMapWater, generation);
+		return;
+	}
+
+	delete g_Water.areas;
+	g_Water.cursor = 0;
+
+	// Freeze the first pass boundaries so a new hit cannot extend the search.
+	bool refine;
+	for (int i; i <= 100; i++)
+	{
+		if (g_Water.dryAreas[i] == null)
+			continue;
+		if ((i > 0 && g_Water.wet[i - 1]) || (i < 100 && g_Water.wet[i + 1]))
+			refine = true;
+		else
+			delete g_Water.dryAreas[i];
+	}
+	if (refine)
+		RequestFrame(ScanWaterEdges, generation);
+	else
+		FinishWaterScan();
+}
+
+bool AreaHasWaterAtEdge(Address area)
+{
+	float origin[3], size[3], point[3];
+	L4D_GetNavAreaPos(area, origin);
+	L4D_GetNavAreaSize(area, size);
+
+	// Probe the corners near the shoreline, then a 5 x 5 grid on the NAV floor.
+	for (int i; i < 29; i++)
+	{
+		if (i < 4)
+		{
+			point[0] = origin[0] + size[0] * ((i & 1) ? 0.97 : 0.03);
+			point[1] = origin[1] + size[1] * ((i & 2) ? 0.97 : 0.03);
+		}
+		else
+		{
+			point[0] = origin[0] + size[0] * (float((i - 4) % 5) + 0.5) / 5.0;
+			point[1] = origin[1] + size[1] * (float((i - 4) / 5) + 0.5) / 5.0;
+		}
+		point[2] = L4D_NavArea_GetZ(area, point) + 4.0;
+		if (TR_GetPointContents(point) & CONTENTS_WATER)
+			return true;
+	}
+	return false;
+}
+
+void ScanWaterEdges(int generation)
+{
+	if (generation != g_Water.generation || g_Water.state != WaterScanning)
+		return;
+	if (!L4D_HasMapStarted())
+	{
+		ResetMapWater();
+		return;
+	}
+
+	int remaining = WATER_SCAN_BATCH;
+	for (; g_Water.cursor <= 100; g_Water.cursor++)
+	{
+		int percent = g_Water.cursor;
+		ArrayList areas = g_Water.dryAreas[percent];
+		if (areas == null)
+			continue;
+
+		while (areas.Length > 0)
+		{
+			if (!remaining)
+			{
+				RequestFrame(ScanWaterEdges, generation);
+				return;
+			}
+			remaining--;
+			int last = areas.Length - 1;
+			if (AreaHasWaterAtEdge(areas.Get(last)))
+			{
+				g_Water.wet[percent] = true;
+				break;
+			}
+			areas.Erase(last);
+		}
+		delete g_Water.dryAreas[percent];
+	}
+	g_Water.cursor = 0;
+	FinishWaterScan();
+}
+
+void FinishWaterScan()
+{
+	// Missing NAV data must not disable the original movement rules.
+	g_Water.state = g_Water.validFlow ? WaterDry : WaterUnknown;
+	for (int i; i <= 100; i++)
+	{
+		if (g_Water.wet[i])
+		{
+			g_Water.state = WaterPresent;
+			break;
+		}
+	}
+	if (g_Water.state == WaterDry)
+		tankInPlay = false;
+	else if (g_Water.pendingNotice && tankInPlay && FindTankClient())
+		AnnounceWater();
+	g_Water.pendingNotice = false;
+}
+
+void AnnounceWater()
+{
+	if (g_Water.state != WaterPresent || g_Water.announced || fSurvWaterSpeedDuringTank <= 0.0)
+		return;
+
+	// Keep complete ranges on each line, including with multibyte translations.
+	char ranges[96], span[16];
+	int length;
+	for (int i; i <= 100; i++)
+	{
+		if (!g_Water.wet[i])
+			continue;
+		int start = i;
+		while (i < 100 && g_Water.wet[i + 1])
+			i++;
+		int bytes;
+		if (start == i)
+			bytes = FormatEx(span, sizeof(span), "%d%%", start);
+		else
+			bytes = FormatEx(span, sizeof(span), "%d%%-%d%%", start, i);
+
+		if (length + 2 + bytes >= sizeof(ranges))
+		{
+			PrintWaterRanges(ranges);
+			length = 0;
+		}
+		length += FormatEx(ranges[length], sizeof(ranges) - length, "%s%s", length ? ", " : "", span);
+	}
+	PrintWaterRanges(ranges);
+}
+
+void PrintWaterRanges(const char[] ranges)
+{
+	if (!g_Water.announced)
+		CPrintToChatAll("%t {green}[%s]{default}", "WaterReduced", ranges);
+	else
+		CPrintToChatAll("{green}[%s]{default}", ranges);
+	g_Water.announced = true;
 }
 
 void OnConVarChanged(ConVar convar, const char[] oldValue, const char[] newValue)
@@ -143,31 +455,37 @@ void CvarsToType()
 	fJockeyMinMountedSpeed = hCvarJockeyMinMoundedSpeed.FloatValue;
 }
 
-void TankSpawn(Event event, const char[] name, bool dontBroadcast) 
+void TankSpawn(Event event, const char[] name, bool dontBroadcast)
 {
-	if (!tankInPlay) {
-		tankInPlay = true;
-		if (fSurvWaterSpeedDuringTank > 0.0) {
-			PrintToChatAll("\x05Water Slowdown\x01 has been reduced while Tank is in play.");
-		}
-	}
+	if (g_Water.state == WaterDry || tankInPlay)
+		return;
+
+	tankInPlay = true;
+	if (g_Water.state == WaterPresent)
+		AnnounceWater();
+	else
+		g_Water.pendingNotice = true;
 }
 
 void TankDeath(Event event, const char[] name, bool dontBroadcast)
 {
+	if (!tankInPlay)
+		return;
+
 	int client = GetClientOfUserId(GetEventInt(event, "userid"));
 	if (client > 0 && IsInfected(client) && IsTank(client)) {
-		CreateTimer(0.1, Timer_CheckTank);
+		CreateTimer(0.1, Timer_CheckTank, _, TIMER_FLAG_NO_MAPCHANGE);
 	}
 }
 
 Action Timer_CheckTank(Handle timer)
 {
-	int tankclient = FindTankClient();
-	if (!tankclient || !IsPlayerAlive(tankclient)) {
+	if (tankInPlay && !FindTankClient()) {
 		tankInPlay = false;
-		if (fSurvWaterSpeedDuringTank > 0.0) {
-			PrintToChatAll("\x05Water Slowdown\x01 has been restored to normal.");
+		g_Water.pendingNotice = false;
+		if (g_Water.announced) {
+			g_Water.announced = false;
+			CPrintToChatAll("%t", "WaterRestored");
 		}
 	}
 
@@ -177,6 +495,8 @@ Action Timer_CheckTank(Handle timer)
 void RoundStart(Event event, const char[] name, bool dontBroadcast)
 {
 	tankInPlay = false;
+	g_Water.pendingNotice = false;
+	g_Water.announced = false;
 	HookCrouchTriggers();
 }
 
@@ -251,7 +571,7 @@ void PlayerHurt(Event event, const char[] name, bool dontBroadcast)
 **/
 public Action L4D_OnGetRunTopSpeed(int client, float &retVal)
 {
-	if (!IsClientInGame(client)) { 
+	if (g_Water.state == WaterDry || !IsClientInGame(client)) {
 		return Plugin_Continue;
 	}
 	

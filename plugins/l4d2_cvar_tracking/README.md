@@ -2,7 +2,7 @@
 
 SourceMod loads `anticheat/l4d2_cvar_tracking.smx` automatically. The plugin checks human clients whenever enabled, including outside matches and on Vanilla. It needs [Colors](../../libraries/colors/README.md) at compile time. It has no runtime dependency on Confogl.
 
-Install the plugin and [cvar_tracking.txt](data/cvar_tracking.txt) together under `addons/sourcemod/plugins/anticheat/` and `addons/sourcemod/data/`, respectively. Copy the [translations](translations/l4d2_cvar_tracking.phrases.txt) into `addons/sourcemod/translations/`. Update Confogl to 3.1.0 and remove client tracking commands from old profiles first. Keep the plugin protected across Plugin Manager transitions.
+Install the plugin and [cvar_tracking.txt](data/cvar_tracking.txt) together under `addons/sourcemod/plugins/anticheat/` and `addons/sourcemod/data/`, respectively. Copy the [translations](translations/), including the language folders, into `addons/sourcemod/translations/`. Update Confogl to 3.1.0 and remove client tracking commands from old profiles first. Keep the plugin protected across Plugin Manager transitions.
 
 ## Administration
 

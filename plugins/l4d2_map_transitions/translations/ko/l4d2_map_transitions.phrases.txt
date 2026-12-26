@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"MapTransition"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ko"		"{olive}[MT]{default} 맵 전환 시작: {blue}{1}{default} → {blue}{2}{default}"
+	}
+}

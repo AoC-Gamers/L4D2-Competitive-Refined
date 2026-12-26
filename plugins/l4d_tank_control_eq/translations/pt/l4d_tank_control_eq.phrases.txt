@@ -2,15 +2,15 @@
 {
 	"TagRage"
 	{
-		"pt"		"{red}<{default}Fúria do Tank{red}>"
+		"pt"		"{red}<{default}Controle do Tank{red}>"
 	}
 	"Refilled"
 	{
-		"pt"		"{olive}Medidor de Fúria {red}recarregado {default}({green}%N{default})"
+		"pt"		"{olive}Barra de controle{default} de {green}%N{default} {red}cheia{default}"
 	}
 	"RefilledBot"
 	{
-		"pt"		"{olive}Medidor de Fúria {red}recarregado"
+		"pt"		"{olive}Barra de controle {red}cheia{default}"
 	}
 
     "TagSelection"
@@ -32,15 +32,15 @@
 	}
    "InvalidTarget"
 	{
-		"pt"		"{default}Alvo inválido. Não foi possível dar o Tank"
+		"pt"		"{default}Alvo inválido. Não foi possível passar o Tank."
 	}
    "NoInfected"
 	{
-		"pt"		"{olive}%N {default}não está no time dos infectados. Não foi possível dar o Tank"
+		"pt"		"{olive}%N{default} não está no time dos infectados. Não dá para passar o Tank."
 	}
 
     "HintText"
 	{
-		"pt"		"Medidor de Fúria recarregado"
+		"pt"		"{olive}Barra de controle {red}cheia{default}"
 	}
 }

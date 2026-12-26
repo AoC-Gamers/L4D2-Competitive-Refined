@@ -1,0 +1,43 @@
+"Phrases"
+{
+	"HoldoutStart"
+	{
+		"#format"	"{1:i},{2:i}"
+		"pt"		"{default}Defesa iniciada! Segurem por {olive}{2} s{default} para ganhar {green}{1}{default} de bônus."
+	}
+
+	"HoldoutTotal"
+	{
+		"#format"	"{1:i},{2:i}"
+		"pt"		"{default}Bônus de defesa: {green}{1}{default} de {olive}{2}{default}."
+	}
+
+	"NoHoldout"
+	{
+		"pt"		"sem evento de defesa nesta rodada."
+	}
+
+	"HoldoutRunning"
+	{
+		"#format"	"{1:i},{2:i},{3:i},{4:i}"
+		"pt"		"{green}{1}{default} de {olive}{2}{default} [{green}{3}{default}/{olive}{4}{default} s]."
+	}
+
+	"HoldoutOver"
+	{
+		"#format"	"{1:i},{2:i}"
+		"pt"		"{green}{1}{default} de {olive}{2}{default} [evento encerrado]."
+	}
+
+	"HoldoutPending"
+	{
+		"#format"	"{1:i},{2:i}"
+		"pt"		"{green}{1}{default} de {olive}{2}{default} [ainda não começou]."
+	}
+
+	"HoldoutStatus"
+	{
+		"#format"	"{1:s}"
+		"pt"		"Bônus de defesa: {1}"
+	}
+}

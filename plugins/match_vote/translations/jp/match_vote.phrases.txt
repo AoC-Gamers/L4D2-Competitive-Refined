@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"jp"		"プラグインは{red}無効{default}です"
+	}
+
+	"NoConsole"
+	{
+		"jp"		"コンソールからは使用できません。"
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"jp"		"Confoglは{red}使用できません{default}。"
+	}
+
+	"CedaGame"
+	{
+		"jp"		"{red}cedapugの試合{default}では使えません"
+	}
+
+	"Title_Match"
+	{
+		"jp"		"試合モードを選択:"
+	}
+
+	"Title_Config"
+	{
+		"jp"		"%sの種類を選択:"
+	}
+
+	"ConfigNotFound"
+	{
+		"jp"		"このモードのconfigが見つかりません。"
+	}
+
+	"NoSpec"
+	{
+		"jp"		"観戦者は投票を開始できません。"
+	}
+
+	"MatchLoaded"
+	{
+		"jp"		"試合モードは読み込み済みです！"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"jp"		"{red}人数不足{default}（{red}%d{default}/{green}%d{default}）のため投票を開始できません。"
+	}
+
+	"Title_LoadConfig"
+	{
+		"jp"		"Confoglのconfig「%s」を読み込みますか？"
+	}
+
+	"VoteInProgress"
+	{
+		"jp"		"{red}投票中{default}です。{green}%d{default}秒お待ちください。"
+	}
+
+	"VotePass_Loading"
+	{
+		"jp"		"試合モードを読み込み中…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"jp"		"{red}試合モード{default}は未設定です。"
+	}
+
+	"PlayersConnecting"
+	{
+		"jp"		"接続中のプレイヤーがいるため投票を開始できません。"
+	}
+
+	"Title_OffConfogl"
+	{
+		"jp"		"Confoglを無効にしますか？"
+	}
+
+	"VotePass_Unloading"
+	{
+		"jp"		"Confoglを解除中…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"jp"		"Confoglのconfigを「%s」に変更しますか？"
+	}
+
+	"VotePass_Changed"
+	{
+		"jp"		"試合モードを変更しました…"
+	}
+
+	"VIPOnly"
+	{
+		"jp"		"{green}1v1{default}モードは{blue}VIP{default}専用です。"
+	}
+
+	"MatchVoteDesc"
+	{
+		"jp"		"{green}1v1{default}モードに切り替えるための\n{blue}投票を開始{default}できます。"
+	}
+
+	"PanelBack"
+	{
+		"jp"		"戻る"
+	}
+
+	"PanelClose"
+	{
+		"jp"		"終了"
+	}
+
+	"VIPNotAvailable"
+	{
+		"jp"		"VIPモードは{red}利用できません{default}。"
+	}
+}

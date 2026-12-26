@@ -1,5 +1,25 @@
 # Confogl changelog
 
+## 3.1.8 — 2026-12-26
+
+- Clarify messages about match loading, map changes and reconnect instructions. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.
+
+## 3.1.7 — 2026-12-26
+
+- Revise the Spanish wording for match loading, map changes and reconnect instructions. Install the updated Spanish phrase file with the plugin.
+
+## 3.1.6 — 2026-12-26
+
+- Complete the Simplified Chinese, Japanese, Korean and Brazilian Portuguese translations. Install the full translations directory with the plugin.
+
+## 3.1.5 — 2026-12-26
+
+- Localize match transitions, lobby and CVar command replies. Install the base and Spanish phrase files with the plugin.
+
+## 3.1.4 — 2026-12-26
+
+- Move Spanish, Chinese and Portuguese messages to `translations/es/`, `translations/chi/` and `translations/pt/`. Install the language folders with the English base file.
+
 ## 3.1.3 — 2026-12-26
 
 - Define `CONFOGL_LIBRARY_ONLY` before including `confogl.inc` to import only `CONFOGL_LIBRARY`. SourcePawn 1.12 reads the header once, so consumers that need the full API must omit this flag on the first include.

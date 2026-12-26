@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"chi"		"只能在准备阶段（ReadyUp）修改比分。"
+	}
+
+	"SetScoresUsage"
+	{
+		"chi"		"用法: sm_setscores <生还者分数> <感染者分数>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"chi"		"旁观者不能参与修改比分的投票。"
+	}
+
+	"TooFewPlayers"
+	{
+		"chi"		"人数不足，无法发起修改比分的投票。"
+	}
+
+	"VoteUnavailable"
+	{
+		"chi"		"暂时无法发起修改比分的投票。"
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"chi"		"{default}{lightgreen}{3}{default}将比分设为{olive}{1}{default}（{green}生还者{default}）- {olive}{2}{default}（{green}感染者{default}）。"
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"chi"		"{default}经投票，比分改为{olive}{1}{default}（{green}生还者{default}）- {olive}{2}{default}（{green}感染者{default}）。"
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"chi"		"将比分改为{1} - {2}？"
+	}
+
+	"ScorePass"
+	{
+		"chi"		"正在修改比分…"
+	}
+}

@@ -1,0 +1,26 @@
+"Phrases"
+{
+	"LadderSpeed"
+	{
+		"#format"	"{1:N},{2:s}"
+		"es"		"{1} ({2}) intentó usar un bug para subir más rápido por una escalera."
+	}
+
+	"FallDamage"
+	{
+		"#format"	"{1:N},{2:s}"
+		"es"		"Se sospecha que {1} ({2}) usó un bug para evitar el daño por caída."
+	}
+
+	"HealthBoost"
+	{
+		"#format"	"{1:N},{2:s}"
+		"es"		"{1} ({2}) intentó usar un bug para ganar vida."
+	}
+
+	"LadderReload"
+	{
+		"#format"	"{1:N},{2:s}"
+		"es"		"{1} ({2}) intentó usar un bug para recargar en una escalera."
+	}
+}

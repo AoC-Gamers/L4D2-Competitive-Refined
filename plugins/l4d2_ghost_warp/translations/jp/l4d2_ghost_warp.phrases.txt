@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{1} このコマンドはゲーム内でのみ使えます！"
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{1} 現在このコマンドは{green}無効{default}です。"
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"jp"		"{1} 連続使用できません。あと{green}{2}{default}秒お待ちください。"
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{1} {green}生存者{default}が見つかりません！"
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"jp"		"{1} 使い方: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{1} 使い方: {green}{2}{default} <生存者名> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{1} 指定した{green}生存者{default}が{green}見つかりません{default}！"
+	}
+
+	"InvalidIndex"
+	{
+		"jp"		"生存者番号が{green}無効{default}です！"
+	}
+
+	"InvalidName"
+	{
+		"jp"		"生存者名が{green}違います{default}！"
+	}
+
+	"RandomWarp"
+	{
+		"jp"		"{green}ランダム{default}な生存者へテレポート！"
+	}
+}

@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"chi"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}错误{default} - 无法确定副武器的近战脚本，请报告给{olive}插件作者{default}。"
+	}
+}

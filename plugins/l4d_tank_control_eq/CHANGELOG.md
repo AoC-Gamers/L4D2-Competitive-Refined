@@ -1,5 +1,17 @@
 # L4D2 Tank Control changelog
 
+## 0.1.7 — 2026-12-26
+
+- Clarify Tank transfers and control meter notices. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.
+
+## 0.1.6 — 2026-12-26
+
+- Clarify Tank assignment, passes and control meter notices. Install the updated Spanish phrase file with the plugin.
+
+## 0.1.5 — 2026-12-26
+
+- Complete the Japanese and Korean translations. Translate remaining English labels in the Spanish catalog. Install the full translations directory with the plugin.
+
 ## 0.1.4 — 2026-12-26
 
 - When [Boss Percents](../l4d_boss_percent/README.md) is installed, use version 3.4.0 to check the scheduled Tank before announcing a selection. Wait for pending predictions and include static Tanks. Suppressing a message leaves the selection queue intact.

@@ -10,30 +10,30 @@
 	}
 	"Asked"
 	{
-		"es"		"{teamcolor}%N{default} Preguntó: {olive}%s{default}"
+		"es"		"{teamcolor}%N{default} preguntó: {olive}%s{default}"
 	}
 	"WithYes"
 	{
-		"es"		"Voy con un {olive}Sí{default}!"
+		"es"		"¡Yo digo que {olive}sí{default}!"
 	}
 	"WithNo"
 	{
-		"es"		"Voy con un {red}No{default}!"
+		"es"		"¡Yo digo que {red}no{default}!"
 	}
 	"Yikes"
 	{
-		"es"		"Uff. {red}No{default}!"
+		"es"		"Uf... ¡{red}No{default}!"
 	}
 	"Sure"
 	{
-		"es"		"Uhhhhh... {olive}Por Supuesto{default}?"
+		"es"		"Mmm... ¿{olive}Por qué no{default}?"
 	}
 	"AbsolutelyNot"
 	{
-		"es"		"LOL {red}Absolutamente No{default}!"
+		"es"		"Jajaja, ¡{red}ni de broma{default}!"
 	}
 	"Yeah"
 	{
-		"es"		"¿Sabes que? {olive}Sí{default}!"
+		"es"		"¿Sabes qué? ¡{olive}Sí{default}!"
 	}
 }

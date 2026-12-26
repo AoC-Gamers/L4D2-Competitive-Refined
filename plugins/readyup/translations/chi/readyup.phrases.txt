@@ -3,106 +3,180 @@
 // The following uses bracket style color tags (see colors.inc)
 	"PanelHide"
 	{
-		"chi"		"[{olive}Readyup{default}] 准备面板已 {red}关闭{default}"
+		"chi"		"[{olive}ReadyUp{default}] 准备面板已{red}隐藏{default}。"
 	}
 	
 	"PanelShow"
 	{
-		"chi"		"[{olive}Readyup{default}] 准备面板已 {blue}开启{default}"
+		"chi"		"[{olive}ReadyUp{default}] 准备面板已{blue}显示{default}。"
 	}
 	
 	"ForceStartAdmin"
 	{
 		"#format"	"{1:N}"
-		"chi"		"[{green}!{default}] {blue}管理员 {default}({olive}{1}{default}) {green}强制{default}了{blue}游戏开始"
+		"chi"		"[{green}!{default}] {blue}管理员{default} {olive}{1}{default} {green}强制开始{default}了本回合。"
 	}
 	
 	"VoteInProgress"
 	{
-		"chi"		"[{olive}Readyup{default}] 现在有{olive}投票{green}正在进行{default}"
+		"chi"		"[{olive}ReadyUp{default}] 已有{olive}投票{default}正在{green}进行中{default}。"
 	}
 	
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"chi"		"[{olive}Readyup{default}] 请等待 {blue}{1}秒 {default}以发起下一轮投票"
+		"chi"		"[{olive}ReadyUp{default}] 请再等 {blue}{1} 秒{default}才能发起投票。"
 	}
 	
 	"Player marked unready"
 	{
 		"#format"	"{1:N}"
-		"chi"		"{default}[{green}!{default}] {green}倒数中止！ {default}({teamcolor}{1} {green}取消了准备{default})"
+		"chi"		"{default}[{green}!{default}] {green}倒计时已取消{default}！{teamcolor}{1}{default} 取消了准备。"
 	}
 	
 	"Player switched team"
 	{
 		"#format"	"{1:N}"
-		"chi"		"{default}[{green}!{default}] {green}倒数中止！ {default}({teamcolor}{1} {olive}切换了阵营{default})"
+		"chi"		"{default}[{green}!{default}] {green}倒计时已取消{default}！{teamcolor}{1}{default} {olive}换了队{default}。"
 	}
 	
 	"Player disconnected"
 	{
 		"#format"	"{1:N}"
-		"chi"		"{default}[{green}!{default}] {green}倒数中止！ {default}({teamcolor}{1} {green}离开了游戏{default})"
+		"chi"		"{default}[{green}!{default}] {green}倒计时已取消{default}！{teamcolor}{1}{default} 离开了游戏。"
 	}
 	
 	"Admin aborted"
 	{
 		"#format"	"{1:N}"
-		"chi"		"{default}[{green}!{default}] {green}叫停强制开始！ {default}({green}由 {olive}{1} {green}发起{default})"
+		"chi"		"{default}[{green}!{default}] {olive}{1}{default} 取消了{green}强制开始{default}！"
 	}
 	
 	
 // The following are not allowed to use any color tag
 	"HintReady"
 	{
-		"chi"		"你已经准备了\n输入 !unready / 按 F2 取消准备"
+		"chi"		"已准备\n输入 !unready 或按 F2 取消准备"
 	}
 	
 	"HintUnready"
 	{
-		"chi"		"你还没有准备\n输入 !ready / 按 F1 确认准备"
+		"chi"		"尚未准备\n输入 !ready 或按 F1 准备"
 	}
 	
 	"LiveCountdownBegin"
 	{
-		"chi"		"比赛即将开始！\n输入 !unready / 按 F2 中断倒数"
+		"chi"		"回合即将开始！\n输入 !unready 或按 F2 取消倒计时"
 	}
 	
 	"LiveCountdown"
 	{
 		"#format"	"{1:d}"
-		"chi"		"请各就各位：{1} \n输入 !unready / 按 F2 中断倒数"
+		"chi"		"{1} 秒后开始！\n输入 !unready 或按 F2 取消倒计时"
 	}
 	
 	"LiveCountdownCancelled"
 	{
-		"chi"		"倒数中止！"
+		"chi"		"倒计时已取消！"
 	}
 	
 	"RoundIsLive"
 	{
-		"chi"		"比赛开始！"
+		"chi"		"回合开始！"
 	}	
 	
 	"InitiateAutoStart"
 	{
-		"chi"		"游戏将会自动开始！"
+		"chi"		"回合将自动开始！"
 	}
 	
 	"AutoStartCountdown"
 	{
 		"#format"	"{1:d}"
-		"chi"		"游戏开始于：{1}"
+		"chi"		"{1} 秒后开始！"
 	}
 	
 	"AutoStartWaiting"
 	{
-		"chi"		"等待玩家加入..."
+		"chi"		"等待所有玩家加载完毕……"
 	}
 	
 	"AutoStartNotEnoughPlayers"
 	{
-		"chi"		"玩家数量不足..."
+		"chi"		"等待更多玩家加入……"
+	}
+
+	"ReadySlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:s}"
+		"chi"		"▸ 服务器：{1}\n▸ 人数：{2}/{3}\n▸ 配置：{4}"
+	}
+
+	"ReadyPlayers"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"chi"		"▸ 服务器：{1}\n▸ 玩家：{2}\n▸ 配置：{3}"
+	}
+
+	"ReadyCommands"
+	{
+		"chi"		"▸ 命令："
+	}
+
+	"ReadySurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"chi"		"->{1}. 生还者{2}"
+	}
+
+	"ReadyInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"chi"		"->{1}. 感染者{2}"
+	}
+
+	"ManySpectators"
+	{
+		"#format"	"{1:d}"
+		"chi"		"**多人** ({1})"
+	}
+
+	"ReadyCaster"
+	{
+		"#format"	"{1:d}"
+		"chi"		"->{1}. 解说员"
+	}
+
+	"ReadyCasters"
+	{
+		"#format"	"{1:d}"
+		"chi"		"->{1}. 解说员"
+	}
+
+	"ReadySpectator"
+	{
+		"#format"	"{1:d}"
+		"chi"		"->{1}. 旁观者"
+	}
+
+	"ReadySpectators"
+	{
+		"#format"	"{1:d}"
+		"chi"		"->{1}. 旁观者"
+	}
+
+	"BonesawReady"
+	{
+		"chi"		"BONESAW 准备好了！"
+	}
+
+	"ReadyBossHint"
+	{
+		"chi"		"->3. !voteboss <坦克> <女巫>"
+	}
+
+	"ReadyScoresHint"
+	{
+		"chi"		"->6. !setscores <生还者> <感染者>"
 	}
 }

@@ -2,7 +2,7 @@
 
 Tracks combat, accuracy, support and round MVP/LVP. Use `!mvp`, `!stats_rank`, `!stats_acc` or `!stats_help`. Integrates with Player Skills, ReadyUp and Boss Percent when available.
 
-Build with `make deps-smx` and `make build-smx`. The ZIP installs `optional/l4d2_player_stats.smx` under `competitive/addons/sourcemod/plugins/` and the matching translation file. Follow the [profile load order](../../cfg/README.md#player-skills-and-stats) in each mode’s `shared_plugins.cfg`. Consumers use [<l4d2_player_stats>](scripting/include/l4d2_player_stats.inc).
+Build with `make deps-smx` and `make build-smx`. The ZIP installs `optional/l4d2_player_stats.smx` under `competitive/addons/sourcemod/plugins/` and the matching [translation files](translations/) under `competitive/addons/sourcemod/translations/`. Follow the [profile load order](../../cfg/README.md#player-skills-and-stats) in each mode’s `shared_plugins.cfg`. Consumers use [<l4d2_player_stats>](scripting/include/l4d2_player_stats.inc).
 
 ## Tank sessions
 

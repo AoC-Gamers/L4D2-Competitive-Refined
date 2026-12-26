@@ -6,6 +6,6 @@
 	}
 	"Full"
 	{
-		"pt"		"{default}Este grupo de armas atingiu o máximo de {green}%d{default}!"
+		"pt"		"Limite atingido: {green}%d{default} armas deste grupo!"
 	}
 }

@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"[{green}!{default}]"
+	}
+
+	"VotingNotEnabled"
+	{
+		"ko"		"라운드 시작 후 {olive}40초{default}가 지나야 투표할 수 있습니다."
+	}
+
+	"NotConsoleVote"
+	{
+		"ko"		"[!] 게임에 접속해야 투표할 수 있습니다."
+	}
+
+	"NotSpectatorVote"
+	{
+		"ko"		"{olive}관전자{default}는 투표할 수 없습니다."
+	}
+}

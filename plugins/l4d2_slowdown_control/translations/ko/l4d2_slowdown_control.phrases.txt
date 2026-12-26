@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"WaterReduced"
+	{
+		"ko"		"Tank가 살아 있는 동안에는 {olive}물속{default}에서 이동 속도가 덜 줄어듭니다."
+	}
+
+	"WaterRestored"
+	{
+		"ko"		"{olive}물속 감속{default} 효과가 원래대로 돌아왔습니다."
+	}
+}

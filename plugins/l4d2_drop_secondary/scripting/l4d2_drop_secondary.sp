@@ -31,12 +31,13 @@ public Plugin myinfo =
 {
 	name = "L4D2 Drop Secondary",
 	author = "Sir, ProjectSky (Initial Plugin by Jahze & Visor)",
-	version = "1.1",
+	version = "1.1.4",
 	description = "Testing Purposes"
 }
 
 public void OnPluginStart() 
 {
+	LoadTranslations("l4d2_drop_secondary.phrases");
 	HookEvent("round_start", Event_RoundStart, EventHookMode_PostNoCopy);
 	HookEvent("player_use", Event_OnPlayerUse, EventHookMode_Post);
 	HookEvent("player_death", Event_OnPlayerDeath, EventHookMode_Pre);
@@ -179,7 +180,7 @@ void SpawnSecondary(int client)
 	{
 		if (StrEqual(sMeleeScript[client], MELEE_NONE))
 		{
-			CPrintToChat(client, "{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}ERROR {default}- Something went wrong determining the melee script for your secondary weapon, report this issue to the {olive}Plugin Author{default}.");
+			CPrintToChat(client, "%t", "MeleeScriptError");
 			return;
 		}
 

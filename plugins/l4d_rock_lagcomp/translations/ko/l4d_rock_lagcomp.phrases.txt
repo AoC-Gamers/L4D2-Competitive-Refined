@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"RockRange"
+	{
+		"#format"	"{1:s},{2:.2f}"
+		"ko"		"무기: {1} | 거리: {2}"
+	}
+
+	"RockHealth"
+	{
+		"#format"	"{1:d}"
+		"ko"		"바위 남은 HP: {1}%%"
+	}
+}

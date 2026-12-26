@@ -1,0 +1,39 @@
+"Phrases"
+{
+	"WelcomeServer"
+	{
+		"#format"	"{1:s}"
+		"chi"		"/| --> 欢迎来到{1} <--"
+	}
+
+	"SoundsChecked"
+	{
+		"chi"		"| 你的音频文件已检查完毕。"
+	}
+
+	"FairPlay"
+	{
+		"chi"		"| 公平游戏，别开挂。"
+	}
+
+	"EnjoyStay"
+	{
+		"chi"		"| 玩得开心，随你便。"
+	}
+
+	"CheckEveryone"
+	{
+		"chi"		"开始检查所有玩家的文件一致性！"
+	}
+
+	"CheckPlayer"
+	{
+		"#format"	"{1:N},{2:d}"
+		"chi"		"开始检查玩家{1}（{2}）的文件一致性"
+	}
+
+	"SoundMServer"
+	{
+		"chi"		"受 SoundM 保护的服务器"
+	}
+}

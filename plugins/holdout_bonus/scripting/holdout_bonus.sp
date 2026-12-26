@@ -13,6 +13,7 @@
 #pragma newdecls required
 
 #include <sourcemod>
+#include <colors>
 #include <sdktools>
 #include <sdkhooks>
 #include <left4dhooks>
@@ -97,7 +98,7 @@ public Plugin myinfo =
 	name = "Holdout Bonus",
 	author = "Tabun",
 	description = "Gives bonus for (partially) surviving holdout/camping events. (Requires penalty_bonus.)",
-	version = "0.1.4",
+	version = "0.1.8",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
@@ -113,6 +114,7 @@ public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max
 
 public void OnPluginStart()
 {
+	LoadTranslations("holdout_bonus.phrases");
 	// events
 	HookEvent("round_start", Event_RoundStart, EventHookMode_PostNoCopy);
 	HookEvent("player_death", Event_PlayerDeath, EventHookMode_Post);
@@ -388,7 +390,7 @@ void HoldOutStarts(const char[] output, int caller, int activator, float delay)
 	// report
 	int iReport = GetConVarInt(g_hCvarReportMode);
 	if (iReport > 2 && iReport != REPORT_ONLYEVENT) {
-		PrintToChatAll("\x01Holdout event starts... (\x04%i\x01 bonus over \x05%i\x01 seconds)", g_iPointsBonus, g_iHoldoutTime);
+		CPrintToChatAll("%t", "HoldoutStart", g_iPointsBonus, g_iHoldoutTime);
 	}
 
 	Call_StartForward(g_hForwardStart);
@@ -572,22 +574,23 @@ Action Cmd_DisplayBonus(int client, int args)
 
 	// build message: current / round's bonus
 	if (!g_bHoldoutThisRound) {
-		strcopy(sMsg, sizeof(sMsg), "no holdout event this round.");
+		FormatEx(sMsg, sizeof(sMsg), "%T", "NoHoldout", client);
 	} else {
 		if (g_bHoldoutActive) {
-			FormatEx(sMsg, sizeof(sMsg), "\x04%i\x01 out of \x05%i\x01 [\x04%i\x01/\x05%i\x01 sec].", CalculateHoldOutBonus(), g_iPointsBonus, g_iProgress, g_iHoldoutTime);
+			FormatEx(sMsg, sizeof(sMsg), "%T", "HoldoutRunning", client, CalculateHoldOutBonus(), g_iPointsBonus, g_iProgress, g_iHoldoutTime);
 		} else if (g_iActualBonus) {
-			FormatEx(sMsg, sizeof(sMsg), "\x04%i\x01 out of \x05%i\x01 [event over].", g_iActualBonus, g_iPointsBonus);
+			FormatEx(sMsg, sizeof(sMsg), "%T", "HoldoutOver", client, g_iActualBonus, g_iPointsBonus);
 		} else {
-			FormatEx(sMsg, sizeof(sMsg), "\x04%i\x01 out of \x05%i\x01 [not started yet].", g_iActualBonus, g_iPointsBonus);
+			FormatEx(sMsg, sizeof(sMsg), "%T", "HoldoutPending", client, g_iActualBonus, g_iPointsBonus);
 		}
 	}
 
 	// display message
 	if (IS_VALID_INGAME(client)) {
-		PrintToChat(client, "\x01Holdout Bonus: %s", sMsg);
+		CPrintToChat(client, "%t", "HoldoutStatus", sMsg);
 	} else {
-		PrintToServer("\x01Holdout Bonus: %s", sMsg);
+		CRemoveTags(sMsg, sizeof(sMsg));
+		PrintToServer("%T", "HoldoutStatus", LANG_SERVER, sMsg);
 	}
 
 	return Plugin_Handled;
@@ -596,7 +599,7 @@ Action Cmd_DisplayBonus(int client, int args)
 void DisplayBonusToAll()
 {
 	if (g_iActualBonus) {
-		PrintToChatAll("\x01Holdout Bonus: \x04%i\x01 out of \x05%i\x01.", g_iActualBonus, g_iPointsBonus);
+		CPrintToChatAll("%t", "HoldoutTotal", g_iActualBonus, g_iPointsBonus);
 	}
 }
 

@@ -25,7 +25,7 @@ public Plugin myinfo =
 	name = "L4D2Lib",
 	author = "Confogl Team",
 	description = "Map data and saferoom queries for L4D2 plugins",
-	version = "3.4.5",
+	version = "3.4.9",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
@@ -38,6 +38,7 @@ public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int errMax)
 
 public void OnPluginStart()
 {
+	LoadTranslations("l4d2lib.phrases");
 	MapInfo_Init();
 	HookEvent("player_disconnect", PlayerDisconnect_Event, EventHookMode_Post);
 }

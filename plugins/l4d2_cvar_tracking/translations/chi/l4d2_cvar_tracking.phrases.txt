@@ -1,0 +1,91 @@
+"Phrases"
+{
+    "Tag"
+    {
+        "chi"   "[{olive}CVar 监控{default}]"
+    }
+    "ForbiddenValue"
+    {
+        "chi"   "{olive}%N{default} 因使用 {green}%s{default} = %s（%t）而被踢出。"
+    }
+    "UnavailableConVar"
+    {
+        "chi"   "{olive}%N{default} 因客户端未返回 {green}%s{default} 的值而被踢出。"
+    }
+    "KickForbiddenValue"
+    {
+        "chi"   "不允许的设置 %s = %s"
+    }
+    "ExpectedValue"
+    {
+        "chi"   "应为 %s"
+    }
+    "AllowedRange"
+    {
+        "chi"   "允许范围为 %s 至 %s"
+    }
+    "MinimumValue"
+    {
+        "chi"   "最小值为 %s"
+    }
+    "MaximumValue"
+    {
+        "chi"   "最大值为 %s"
+    }
+    "KickMissing"
+    {
+        "chi"   "你的客户端缺少控制台变量 %s"
+    }
+    "KickProtected"
+    {
+        "chi"   "你的客户端上的控制台变量 %s 受保护"
+    }
+    "KickNotConVar"
+    {
+        "chi"   "你的客户端将 %s 识别为控制台命令而非变量"
+    }
+    "RuleSummary"
+    {
+        "chi"   "共 %d 条规则，监控%t。详情见控制台。"
+    }
+    "Enabled"
+    {
+        "chi"   "已启用"
+    }
+    "Disabled"
+    {
+        "chi"   "已禁用"
+    }
+    "RuleDetails"
+    {
+        "chi"   "%s%s 处理方式：%s"
+    }
+    "AddUsage"
+    {
+        "chi"   "用法：sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+    }
+    "RemoveUsage"
+    {
+        "chi"   "用法：sm_cvar_tracking_remove <cvar>"
+    }
+    "RuleExists"
+    {
+        "chi"   "%s 的规则已存在。"
+    }
+    "InvalidRule"
+    {
+        "chi"   "%s 的范围或操作无效。"
+    }
+    "RuleAdded"
+    {
+        "chi"   "已添加 %s，重新加载插件后失效。"
+    }
+    "RuleMissing"
+    {
+        "chi"   "没有为 %s 设置规则。"
+    }
+    "RuleRemoved"
+    {
+        "chi"   "已移除 %s，重新加载插件后恢复。"
+    }
+}

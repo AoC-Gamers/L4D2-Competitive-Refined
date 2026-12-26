@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"ko"		"이 명령을 사용할 권한이 없습니다!"
+	}
+
+	"AttributesUsage"
+	{
+		"ko"		"사용법: sm_weapon_attributes [무기]"
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{blue}[{default}근접 무기 능력치: {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"ko"		"{blue}[{default}무기 능력치: {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"ko"		"잘못된 무기 이름: {1}."
+	}
+
+	"Damage"
+	{
+		"ko"		"피해"
+	}
+
+	"Bullets"
+	{
+		"ko"		"한 발당 투사체 수"
+	}
+
+	"Clip Size"
+	{
+		"ko"		"탄창 용량"
+	}
+
+	"Default Clip"
+	{
+		"ko"		"기본 장탄 수"
+	}
+
+	"Bucket"
+	{
+		"ko"		"무기 슬롯"
+	}
+
+	"Tier"
+	{
+		"ko"		"티어"
+	}
+
+	"Max player speed"
+	{
+		"ko"		"최대 이동 속도"
+	}
+
+	"Spread per shot"
+	{
+		"ko"		"발사당 탄 퍼짐"
+	}
+
+	"Max spread"
+	{
+		"ko"		"최대 탄 퍼짐"
+	}
+
+	"Spread decay"
+	{
+		"ko"		"탄 퍼짐 감소"
+	}
+
+	"Min ducking spread"
+	{
+		"ko"		"웅크릴 때 최소 탄 퍼짐"
+	}
+
+	"Min standing spread"
+	{
+		"ko"		"서 있을 때 최소 탄 퍼짐"
+	}
+
+	"Min in air spread"
+	{
+		"ko"		"공중 최소 탄 퍼짐"
+	}
+
+	"Max movement spread"
+	{
+		"ko"		"이동 시 최대 탄 퍼짐"
+	}
+
+	"Penetration num layers"
+	{
+		"ko"		"관통 층수"
+	}
+
+	"Penetration power"
+	{
+		"ko"		"관통력"
+	}
+
+	"Penetration max dist"
+	{
+		"ko"		"최대 관통 거리"
+	}
+
+	"Char penetration max dist"
+	{
+		"ko"		"캐릭터 최대 관통 거리"
+	}
+
+	"Range"
+	{
+		"ko"		"사거리"
+	}
+
+	"Range modifier"
+	{
+		"ko"		"사거리 보정"
+	}
+
+	"Cycle time"
+	{
+		"ko"		"발사 간격"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"ko"		"산탄 수직 분산"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"ko"		"산탄 수평 분산"
+	}
+
+	"Vertical punch"
+	{
+		"ko"		"수직 반동"
+	}
+
+	"Horizontal punch"
+	{
+		"ko"		"수평 반동"
+	}
+
+	"Gain range"
+	{
+		"ko"		"증폭 범위"
+	}
+
+	"Reload duration"
+	{
+		"ko"		"재장전 시간"
+	}
+
+	"Tank damage multiplier"
+	{
+		"ko"		"Tank 피해 배율"
+	}
+
+	"Reload duration multiplier"
+	{
+		"ko"		"재장전 시간 배율"
+	}
+
+	"Damage flags"
+	{
+		"ko"		"피해 플래그"
+	}
+
+	"Rumble effect"
+	{
+		"ko"		"진동 효과"
+	}
+
+	"Decapitates"
+	{
+		"ko"		"참수 가능"
+	}
+
+	"Refire delay"
+	{
+		"ko"		"다음 공격까지의 시간"
+	}
+
+	"Weapon idle time"
+	{
+		"ko"		"무기 대기 시간"
+	}
+
+	"AttrTrue"
+	{
+		"ko"		"예"
+	}
+
+	"AttrFalse"
+	{
+		"ko"		"아니요"
+	}
+}

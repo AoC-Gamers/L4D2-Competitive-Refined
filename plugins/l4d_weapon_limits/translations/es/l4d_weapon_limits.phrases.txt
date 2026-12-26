@@ -2,10 +2,10 @@
 {
 	"Tag"
 	{
-		"es"		"{default}[{olive}Weapon Limits{default}]"
+		"es"		"{default}[{olive}Límites de armas{default}]"
 	}
 	"Full"
 	{
-		"es"		"Este grupo de armas ha alcanzado su limite maximo de {green}%d{default}!"
+		"es"		"¡Ya se alcanzó el límite de {green}%d{default} armas de este grupo!"
 	}
 }

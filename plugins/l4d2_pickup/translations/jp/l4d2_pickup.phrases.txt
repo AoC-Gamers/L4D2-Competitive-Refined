@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"jp"		"{blue}[{default}ItemSwitch{blue}] {default}取得時に近接武器へ切替: {blue}オフ"
+	}
+
+	"SwitchOn"
+	{
+		"jp"		"{blue}[{default}ItemSwitch{blue}] {default}取得時に近接武器へ切替: {blue}オン"
+	}
+}

@@ -100,12 +100,13 @@ public Plugin myinfo =
 	name = "Uncommon Infected Blocker",
 	author = "Tabun, A1m`",
 	description = "Blocks uncommon infected from ruining your day.",
-	version = "2.3.1",
+	version = "2.3.4",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
 public void OnPluginStart()
 {
+	LoadTranslations("l4d2_uncommon_blocker.phrases");
 	g_hPluginEnabled = CreateConVar("sm_uncinfblock_enabled", "1", "Enable uncommon blocker plugin?", _, true, 0.0, true, 1.0 );
 
 	// 1 + 2 + 4 + 8 + 16 + 32 + 64 = 127 - Block all
@@ -123,7 +124,7 @@ public void OnPluginStart()
 Action Cmd_UncInfBlock_Check(int iClient, int iArgs)
 {
 	for (int i = 0; i < UNCOMMON_INFECTED_AMOUNT; i++) {
-		ReplyToCommand(iClient, "Uncommon class '%s' %s. Uncommon infected Flag: %d.", sUncommon[i], (IsUncommonInfectedBlocked(i)) ? "blocked" : "unblocked", (1 << i));
+		ReplyToCommand(iClient, "%T", IsUncommonInfectedBlocked(i) ? "UncommonBlocked" : "UncommonUnblocked", iClient, sUncommon[i], (1 << i));
 	}
 
 	return Plugin_Handled;

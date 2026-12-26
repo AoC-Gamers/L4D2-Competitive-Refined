@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"jp"		"{blue}使い方{default}"
+	}
+
+	"NoSnoop"
+	{
+		"jp"		"Tankの位置を{red}のぞき見{default}しないでください！"
+	}
+
+	"BecomeSpectator"
+	{
+		"jp"		"{teamcolor}%N{default}が観戦者になりました！"
+	}
+
+	"WhileCapped"
+	{
+		"jp"		"拘束中は{red}観戦に切り替えられません{default}！"
+	}
+
+	"FixBot"
+	{
+		"jp"		"{teamcolor}%N{default}がボット数を調整中です"
+	}
+
+	"FixBotConsole"
+	{
+		"jp"		"コンソールが{red}ボット数を調整中{default}です"
+	}
+
+	"ValidTeams"
+	{
+		"jp"		"有効なチーム: %d = 観戦者、%d = 生存者、%d = 感染者"
+	}
+
+	"CouldNotSwitched"
+	{
+		"jp"		"{teamcolor}%N{default}の移動に失敗。移動先が満員か、交代できるボットがいません。"
+	}
+
+	"SwapTargets"
+	{
+		"jp"		"<プレイヤー1> <プレイヤー2> ... <プレイヤーN>"
+	}
+
+	"SwapTeam"
+	{
+		"jp"		"<チーム番号>"
+	}
+}

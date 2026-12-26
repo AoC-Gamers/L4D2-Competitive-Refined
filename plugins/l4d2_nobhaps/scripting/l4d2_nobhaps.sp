@@ -39,12 +39,13 @@ public Plugin myinfo =
 	name = "Simple Anti-Bunnyhop",
 	author = "CanadaRox, ProdigySim, blodia, CircleSquared, robex, A1m`",
 	description = "Stops bunnyhops by restricting speed when a player lands on the ground to their MaxSpeed",
-	version = "0.5.1",
+	version = "0.5.5",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
 public void OnPluginStart()
 {
+	LoadTranslations("l4d2_nobhaps.phrases");
 #if NEW_METHOD_GET_MAX_SPEED
 	LoadSDK();
 #endif
@@ -123,18 +124,18 @@ void Cvars_Changed(ConVar hConVar, const char[] sOldValue, const char[] sNewValu
 Action Cmd_CheckBhop(int iClient, int iArgs)
 {
 	if (!g_bCvarEnable) {
-		ReplyToCommand(iClient, "Bunnyhop is allowed for everyone!");
+		ReplyToCommand(iClient, "%T", "BhopAll", iClient);
 		return Plugin_Handled;
 	}
 
-	ReplyToCommand(iClient, "Bunnyhop is %s for survivors!", (g_bCvarSurvivorExcept) ? "allowed" : "blocked");
+	ReplyToCommand(iClient, "%T", g_bCvarSurvivorExcept ? "SurvivorsAllowed" : "SurvivorsBlocked", iClient);
 
 	for (int i = view_as<int>(L4D2Infected_Smoker); i <= view_as<int>(L4D2Infected_Tank); i++) {
 		if (i == view_as<int>(L4D2Infected_Witch)) {
 			continue;
 		}
 
-		ReplyToCommand(iClient, "[Infected] Bunnyhop is %s for %s zombie class!", (IsAllowBhopZClass(i)) ? "allowed" : "blocked", L4D2_InfectedNames[i]);
+		ReplyToCommand(iClient, "%T", IsAllowBhopZClass(i) ? "InfectedAllowed" : "InfectedBlocked", iClient, L4D2_InfectedNames[i]);
 	}
 
 	return Plugin_Handled;

@@ -2,6 +2,7 @@
 #pragma newdecls required
 
 #include <sourcemod>
+#include <colors>
 #include <sdkhooks>
 #include <sdktools>
 #include <left4dhooks>
@@ -43,12 +44,13 @@ public Plugin myinfo =
 	name = "Infected Warp",
 	author = "Confogl Team, CanadaRox, A1m`",
 	description = "Allows infected to warp to survivors",
-	version = "2.4.2",
+	version = "2.4.6",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
 public void OnPluginStart()
 {
+	LoadTranslations("l4d2_ghost_warp.phrases");
 	InitTrie();
 
 	g_hCvarGhostWarpFlag = CreateConVar( \
@@ -103,12 +105,12 @@ void Event_RoundStart(Event hEvent, const char[] sEventName, bool bDontBroadcast
 Action Cmd_WarpToSurvivor(int iClient, int iArgs)
 {
 	if (iClient == 0) {
-		ReplyToCommand(iClient, "%s This command is not available for the server!", PLUGIN_TAG);
+		ReplyToCommand(iClient, "%T", "ServerUnavailable", iClient, PLUGIN_TAG);
 		return Plugin_Handled;
 	}
 
 	if (!(g_hCvarGhostWarpFlag.IntValue & eAllowCommand)) {
-		PrintToChat(iClient, "%s This command is \x04disabled\x01 now.", PLUGIN_TAG_COLOR);
+		CPrintToChat(iClient, "%t", "WarpDisabled", PLUGIN_TAG_COLOR);
 		return Plugin_Handled;
 	}
 
@@ -121,13 +123,13 @@ Action Cmd_WarpToSurvivor(int iClient, int iArgs)
 	}
 
 	if (g_fGhostWarpDelay[iClient] >= GetGameTime()) {
-		PrintToChat(iClient, "%s You can't use this command that often, wait another \x04%.01f\x01 sec.", PLUGIN_TAG_COLOR, g_fGhostWarpDelay[iClient] - GetGameTime());
+		CPrintToChat(iClient, "%t", "WarpDelay", PLUGIN_TAG_COLOR, g_fGhostWarpDelay[iClient] - GetGameTime());
 		return Plugin_Handled;
 	}
 
 	if (iArgs < 1) {
 		if (!WarpToRandomSurvivor(iClient, g_iLastTargetSurvivor[iClient])) {
-			PrintToChat(iClient, "%s No \x04survivors\x01 found!", PLUGIN_TAG_COLOR);
+			CPrintToChat(iClient, "%t", "NoSurvivors", PLUGIN_TAG_COLOR);
 		}
 
 		return Plugin_Handled;
@@ -143,7 +145,7 @@ Action Cmd_WarpToSurvivor(int iClient, int iArgs)
 			int iSurvivorIndex = GetSurvivorOfFlowRank(iSurvivorFlowRank);
 
 			if (iSurvivorIndex == 0) {
-				PrintToChat(iClient, "%s No \x04survivors\x01 found!", PLUGIN_TAG_COLOR);
+				CPrintToChat(iClient, "%t", "NoSurvivors", PLUGIN_TAG_COLOR);
 
 				return Plugin_Handled;
 			}
@@ -158,8 +160,8 @@ Action Cmd_WarpToSurvivor(int iClient, int iArgs)
 		char sCmdName[18];
 		GetCmdArg(0, sCmdName, sizeof(sCmdName));
 
-		PrintToChat(iClient, "%s You entered an \x04invalid\x01 survivor index!%s", PLUGIN_TAG_COLOR, (!bWarp) ? "" : " Teleport to a \x04random\x01 survivor!");
-		PrintToChat(iClient, "%s Usage: \x04%s\x01 <1 - %d>", PLUGIN_TAG_COLOR, sCmdName, g_hCvarSurvivorLimit.IntValue);
+		CPrintToChat(iClient, bWarp ? "%s %t %t" : "%s %t", PLUGIN_TAG_COLOR, "InvalidIndex", "RandomWarp");
+		CPrintToChat(iClient, "%t", "IndexUsage", PLUGIN_TAG_COLOR, sCmdName, g_hCvarSurvivorLimit.IntValue);
 
 		return Plugin_Handled;
 	}
@@ -173,8 +175,8 @@ Action Cmd_WarpToSurvivor(int iClient, int iArgs)
 		char sCmdName[18];
 		GetCmdArg(0, sCmdName, sizeof(sCmdName));
 
-		PrintToChat(iClient, "%s You entered the \x04wrong\x01 survivor name!%s", PLUGIN_TAG_COLOR, (!bWarp) ? "" : " Teleport to a \x04random\x01 survivor!");
-		PrintToChat(iClient, "%s Usage: \x04%s\x01 <survivor name> ", PLUGIN_TAG_COLOR, sCmdName);
+		CPrintToChat(iClient, bWarp ? "%s %t %t" : "%s %t", PLUGIN_TAG_COLOR, "InvalidName", "RandomWarp");
+		CPrintToChat(iClient, "%t", "NameUsage", PLUGIN_TAG_COLOR, sCmdName);
 
 		return Plugin_Handled;
 	}
@@ -183,12 +185,12 @@ Action Cmd_WarpToSurvivor(int iClient, int iArgs)
 	int iSurvivorIndex = GetGenderOfSurvivor(iGender, iSurvivorCount);
 
 	if (iSurvivorCount == 0) {
-		PrintToChat(iClient, "%s No \x04survivors\x01 found!", PLUGIN_TAG_COLOR);
+		CPrintToChat(iClient, "%t", "NoSurvivors", PLUGIN_TAG_COLOR);
 		return Plugin_Handled;
 	}
 
 	if (iSurvivorIndex == 0) {
-		PrintToChat(iClient, "%s The \x04survivor\x01 you specified was \x04not found\x01!", PLUGIN_TAG_COLOR);
+		CPrintToChat(iClient, "%t", "SurvivorNotFound", PLUGIN_TAG_COLOR);
 		return Plugin_Handled;
 	}
 

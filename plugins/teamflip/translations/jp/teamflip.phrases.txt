@@ -1,0 +1,20 @@
+"Phrases"
+{
+	"SurvivorTeam"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{default}[{olive}Teamflip{default}] 抽選で{lightgreen}{1}{default}は{lightgreen}生存者{default}チームになりました！"
+	}
+
+	"InfectedTeam"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{default}[{olive}Teamflip{default}] 抽選で{lightgreen}{1}{default}は{lightgreen}感染者{default}チームになりました！"
+	}
+
+	"TeamDelay"
+	{
+		"#format"	"{1:d}"
+		"jp"		"[Teamflip] 慌てずに、あと{1}秒以上待ってください。"
+	}
+}

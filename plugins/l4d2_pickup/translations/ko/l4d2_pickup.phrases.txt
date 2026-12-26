@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"ko"		"{blue}[{default}ItemSwitch{blue}] {default}획득 시 근접 무기로 전환: {blue}끔"
+	}
+
+	"SwitchOn"
+	{
+		"ko"		"{blue}[{default}ItemSwitch{blue}] {default}획득 시 근접 무기로 전환: {blue}켬"
+	}
+}

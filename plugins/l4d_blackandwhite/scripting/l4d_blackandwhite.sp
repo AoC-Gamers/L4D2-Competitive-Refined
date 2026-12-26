@@ -1,7 +1,7 @@
 #include <sourcemod>
 #include <colors>
 #pragma semicolon 1
-#define PLUGIN_VERSION "1.31.1"
+#define PLUGIN_VERSION "1.31.3"
 
 #define ZOEY 0
 #define LOUIS 1
@@ -32,6 +32,7 @@ new bool:status[8];
 
 public OnPluginStart()
 {
+	LoadTranslations("l4d_blackandwhite.phrases");
 	//create version convar
 	CreateConVar("l4d_blackandwhite_version", PLUGIN_VERSION, "Version of L4D Black and White Notifier", FCVAR_REPLICATED|FCVAR_NOTIFY);
 	
@@ -129,8 +130,8 @@ void EventReviveSuccess(Handle:event, const String:name[], bool:dontBroadcast)
 		//print to all
 		else if(bandw_notice == 2) 
 		{
-			if(bandw_type == 1) PrintHintTextToAll("%s (\x04%s\x01) is black and white.", targetName, charName);
-			else CPrintToChatAll("{blue}[{default}!{blue}]{default} {olive}%s{default} is black and white.", targetName);
+			if(bandw_type == 1) PrintHintTextToAll("%t", "LastLifeHint", targetName, "\x04", charName, "\x01");
+			else CPrintToChatAll("%t", "LastLife", targetName);
 		}
 		//print to infected
 		else if(bandw_notice == 3)
@@ -139,8 +140,8 @@ void EventReviveSuccess(Handle:event, const String:name[], bool:dontBroadcast)
 			{
 				if(!IsClientInGame(x) || GetClientTeam(x) == GetClientTeam(target) || x == target || IsFakeClient(x))
 					continue;
-				if(bandw_type == 1) PrintHintText(x, "%s (\x04%s\x01) is black and white.", targetName, charName);
-				else CPrintToChat(x, "{blue}[{default}!{blue}]{default} {olive}%s{default} is black and white.", targetName);
+				if(bandw_type == 1) PrintHintText(x, "%t", "LastLifeHint", targetName, "\x04", charName, "\x01");
+				else CPrintToChat(x, "%t", "LastLife", targetName);
 			}
 		}
 		//print to survivors
@@ -151,8 +152,8 @@ void EventReviveSuccess(Handle:event, const String:name[], bool:dontBroadcast)
 				if(!IsClientInGame(x) || GetClientTeam(x) != GetClientTeam(target) || x == target || IsFakeClient(x)) 
 					continue;
 					
-				if(bandw_type == 1) PrintHintText(x, "%s (\x04%s\x01) is black and white.", targetName, charName);
-				else CPrintToChat(x, "{blue}[{default}!{blue}]{default} {olive}%s{default} is black and white.", targetName);
+				if(bandw_type == 1) PrintHintText(x, "%t", "LastLifeHint", targetName, "\x04", charName, "\x01");
+				else CPrintToChat(x, "%t", "LastLife", targetName);
 			}
 		}	
 	}

@@ -6,10 +6,10 @@
 	}
 	"LoseFrustration"
 	{
-		"pt"	"{default}O {red}Tank{default} {green}continuará perdendo{default} frustração enquanto os sobreviventes estiverem na {olive}saferoom{default}."
+		"pt"	"A barra de controle do {red}Tank{default} {green}continua caindo{default} com os sobreviventes na {olive}saferoom{default}."
 	}
 	"KeepFrustration"
 	{
-		"pt"	"{default}O {red}Tank{default} {green}não perderá{default} frustração enquanto os sobreviventes estiverem na {olive}saferoom{default}."
+		"pt"	"A barra de controle do {red}Tank{default} {green}não cai{default} enquanto os sobreviventes estiverem na {olive}saferoom{default}."
 	}
 }

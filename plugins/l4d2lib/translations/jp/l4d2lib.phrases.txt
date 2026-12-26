@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"jp"		"[MI] MapInfoは使用できません。"
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"jp"		"[MI] {1}を更新しました。"
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"jp"		"[MI] {1}に書き込めませんでした。"
+	}
+
+	"PositionInGame"
+	{
+		"jp"		"現在位置を保存するため、ゲーム内でのみ使用できます。"
+	}
+
+	"PointLocation"
+	{
+		"jp"		"救急キットの位置で地点の種類（start_point または end_point）を入力"
+	}
+
+	"StartDistance"
+	{
+		"jp"		"救急キットから数歩離れ、再度入力してこの地点の start_dist を設定"
+	}
+
+	"EndDistance"
+	{
+		"jp"		"セーフルームの最も遠い場所で再度入力し、この地点の end_dist を設定"
+	}
+
+	"PointType"
+	{
+		"jp"		"地点の種類を入力: start_point、end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"jp"		"セーフルームの最も遠い場所で再度入力し、この地点の start_extra_dist を設定"
+	}
+}

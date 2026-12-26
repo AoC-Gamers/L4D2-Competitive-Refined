@@ -2,18 +2,18 @@
 {
 	"Tag"
 	{
-		"es"		"<{olive}Horde{default}>"
+		"es"		"<{olive}Horda{default}>"
 	}
 	"NoCommonRemaining"
 	{
-		"es"		 "{red}No {default}quedan infectados comunes!"
+		"es"		 "¡{red}No quedan{default} comunes!"
 	}
 	"CommonRemaining"
 	{
-		"es"		"{red}%i {default}infectados comunes restantes.."
+		"es"		"Comunes restantes: {red}%i{default}."
 	}
 	"FiniteEventStarted"
 	{
-		"es"		"Un {blue}evento finito{default} de {olive}%i{default} infectados comunes ha comenzado!, avanza o espera, la elección es tuya!"
+		"es"		"¡Empezó una {blue}horda limitada{default} de {olive}%i{default} comunes! Puedes avanzar o esperar a que termine."
 	}
 }

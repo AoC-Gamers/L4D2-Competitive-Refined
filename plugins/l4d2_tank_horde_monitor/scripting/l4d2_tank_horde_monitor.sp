@@ -43,7 +43,7 @@ public Plugin myinfo =
 	name = "L4D2 Tank Horde Monitor",
 	author = "Derpduck, Visor (l4d2_horde_equaliser)",
 	description = "Monitors and changes state of infinite hordes during tanks",
-	version = "1.3.1",
+	version = "1.3.4",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 

@@ -13,7 +13,7 @@ public Plugin myinfo =
     name = "BeQuiet",
     author = "Sir",
     description = "Please be Quiet!",
-    version = "1.33.8",
+    version = "1.33.10",
     url = "https://github.com/SirPlease/SirCoding"
 }
 

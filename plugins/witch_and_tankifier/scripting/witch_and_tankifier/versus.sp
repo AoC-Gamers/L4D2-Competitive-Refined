@@ -218,10 +218,10 @@ Action ReloadConfigCommand(int client, int args)
 	{
 		CancelPendingForce();
 		g_Runtime.needsFlowSync = true;
-		ReplyToCommand(client, "[Tankifier] Rules reloaded for the next flow adjustment.");
+		ReplyToCommand(client, "%T", "RulesReloaded", client);
 	}
 	else
-		ReplyToCommand(client, "[Tankifier] No standalone Versus rules loaded. Check the path and server log.");
+		ReplyToCommand(client, "%T", "RulesMissing", client);
 	return Plugin_Handled;
 }
 

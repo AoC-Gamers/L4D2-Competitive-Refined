@@ -3,6 +3,6 @@
 	"WarnExploiting"
 	{
 		"#format"	"{1:N}"
-		"pt"		"{red}[{default}Exploit{red}] {olive}{1} {default}tentou pular o tempo de morte."
+		"pt"		"{red}[{default}Exploit{red}] {olive}{1}{default} tentou pular a contagem após a morte."
 	}
 }

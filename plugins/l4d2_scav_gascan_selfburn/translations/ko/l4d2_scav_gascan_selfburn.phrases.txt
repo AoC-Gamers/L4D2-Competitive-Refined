@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"ko"		"범위를 벗어난 기름통에 {orange}불을 붙였습니다{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ko"		"범위를 벗어난 기름통에 {orange}불을 붙였습니다{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"ko"		"기름통 자동 점화 한도에 도달했습니다. 이제 범위를 벗어나도 {orange}불이 붙지 않습니다{default}."
+	}
+}

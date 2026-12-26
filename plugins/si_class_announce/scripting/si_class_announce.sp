@@ -7,7 +7,7 @@
 #pragma semicolon 1
 #pragma newdecls required
 
-#define PLUGIN_VERSION "1.0.6"
+#define PLUGIN_VERSION "1.0.10"
 
 public Plugin myinfo =
 {
@@ -195,19 +195,12 @@ bool ProcessSIString(char[] msg, int maxlength, bool footer = false)
 		return false;
 	}
 
-	char translate[32];
+	msg[0] = '\0';
+	if (footer)
+	{
+		FormatEx(msg, maxlength, "%T", "SI", LANG_SERVER);
+	}
 
-	if(footer)
-	{
-		FormatEx(translate, sizeof(translate), "%T", "SI", LANG_SERVER);
-		strcopy(msg, maxlength, translate);
-	}
-	else
-	{
-		FormatEx(translate, sizeof(translate), "%T", "SpecialInfected", LANG_SERVER);
-		strcopy(msg, maxlength, translate);
-	}
-	
 	int printFlags = g_hCvarPrint.IntValue;
 	bool useColor = !footer && (printFlags & CHAT_FLAG);
 	
@@ -240,8 +233,8 @@ void AnnounceSIClasses(const char[] Message)
 	for (int i = 1; i <= MaxClients; i++) {
 		if (!IsClientInGame(i) || GetClientTeam(i) == TEAM_INFECTED || (IsFakeClient(i) && !IsClientSourceTV(i))) { continue; }
 
-		if (printFlags & CHAT_FLAG) CPrintToChat(i, Message);
-		if (printFlags & HINT_FLAG) PrintHintText(i, temp);
+		if (printFlags & CHAT_FLAG) CPrintToChat(i, "%t%s", "SpecialInfected", Message);
+		if (printFlags & HINT_FLAG) PrintHintText(i, "%t%s", "SpecialInfected", temp);
 	}
 }
 

@@ -23,6 +23,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/left4dhooks": {
+    "translations": ["left4dhooks.phrases.txt", "chi/left4dhooks.phrases.txt", "es/left4dhooks.phrases.txt", "jp/left4dhooks.phrases.txt", "ko/left4dhooks.phrases.txt", "pt/left4dhooks.phrases.txt"],
     "gamedata": ["left4dhooks.l4d2.txt", "lux_library.txt"],
     "data": ["left4dhooks.l4d2.cfg"],
     "cfg": ["left4dhooks.cfg"],
@@ -33,7 +34,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/confoglcompmod": {
-    "translations": ["confoglcompmod.phrases.txt"],
+    "translations": ["confoglcompmod.phrases.txt", "chi/confoglcompmod.phrases.txt", "es/confoglcompmod.phrases.txt", "jp/confoglcompmod.phrases.txt", "ko/confoglcompmod.phrases.txt", "pt/confoglcompmod.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "libraries/steamidtools": {
@@ -99,14 +100,15 @@
     "licenses": ["LICENSE", "licenses/SirPlease-GPLv3.txt"]
   },
   "plugins/1v1": {
-    "translations": ["1v1.phrases.txt", "chi/1v1.phrases.txt", "es/1v1.phrases.txt", "pt/1v1.phrases.txt"],
+    "translations": ["1v1.phrases.txt", "chi/1v1.phrases.txt", "es/1v1.phrases.txt", "jp/1v1.phrases.txt", "ko/1v1.phrases.txt", "pt/1v1.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/8ball": {
-    "translations": ["8ball.phrases.txt", "chi/8ball.phrases.txt", "es/8ball.phrases.txt", "pt/8ball.phrases.txt"],
+    "translations": ["8ball.phrases.txt", "chi/8ball.phrases.txt", "es/8ball.phrases.txt", "jp/8ball.phrases.txt", "ko/8ball.phrases.txt", "pt/8ball.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/MeleeInTheSafeRoom": {
+    "translations": ["MeleeInTheSafeRoom.phrases.txt", "chi/MeleeInTheSafeRoom.phrases.txt", "es/MeleeInTheSafeRoom.phrases.txt", "jp/MeleeInTheSafeRoom.phrases.txt", "ko/MeleeInTheSafeRoom.phrases.txt", "pt/MeleeInTheSafeRoom.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/TickrateFixes": {
@@ -119,22 +121,22 @@
     "licenses": ["LICENSE"]
   },
   "plugins/annoyance_exploit_fixes": {
-    "translations": ["annoyance_exploit_fixes.phrases.txt", "chi/annoyance_exploit_fixes.phrases.txt", "es/annoyance_exploit_fixes.phrases.txt", "pt/annoyance_exploit_fixes.phrases.txt"],
+    "translations": ["annoyance_exploit_fixes.phrases.txt", "chi/annoyance_exploit_fixes.phrases.txt", "es/annoyance_exploit_fixes.phrases.txt", "jp/annoyance_exploit_fixes.phrases.txt", "ko/annoyance_exploit_fixes.phrases.txt", "pt/annoyance_exploit_fixes.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/autopause": {
-    "translations": ["autopause.phrases.txt", "chi/autopause.phrases.txt", "es/autopause.phrases.txt", "pt/autopause.phrases.txt"],
+    "translations": ["autopause.phrases.txt", "chi/autopause.phrases.txt", "es/autopause.phrases.txt", "jp/autopause.phrases.txt", "ko/autopause.phrases.txt", "pt/autopause.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/bequiet": {
-    "translations": ["bequiet.phrases.txt", "chi/bequiet.phrases.txt", "pt/bequiet.phrases.txt"],
+    "translations": ["bequiet.phrases.txt", "chi/bequiet.phrases.txt", "es/bequiet.phrases.txt", "jp/bequiet.phrases.txt", "ko/bequiet.phrases.txt", "pt/bequiet.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/blockheatseekingchargers": {
     "licenses": ["LICENSE"]
   },
   "plugins/blocktrolls": {
-    "translations": ["blocktrolls.phrases.txt", "chi/blocktrolls.phrases.txt", "es/blocktrolls.phrases.txt", "pt/blocktrolls.phrases.txt"],
+    "translations": ["blocktrolls.phrases.txt", "chi/blocktrolls.phrases.txt", "es/blocktrolls.phrases.txt", "jp/blocktrolls.phrases.txt", "ko/blocktrolls.phrases.txt", "pt/blocktrolls.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/boomer_horde_equalizer": {
@@ -148,6 +150,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/caster_assister": {
+    "translations": ["caster_assister.phrases.txt", "chi/caster_assister.phrases.txt", "es/caster_assister.phrases.txt", "jp/caster_assister.phrases.txt", "ko/caster_assister.phrases.txt", "pt/caster_assister.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/callvote_core": {
@@ -155,7 +158,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/callvote_manager": {
-    "translations": ["callvote_common.phrases.txt", "callvote_manager.phrases.txt"],
+    "translations": ["callvote_common.phrases.txt", "callvote_manager.phrases.txt", "chi/callvote_common.phrases.txt", "chi/callvote_manager.phrases.txt", "es/callvote_common.phrases.txt", "es/callvote_manager.phrases.txt", "jp/callvote_common.phrases.txt", "jp/callvote_manager.phrases.txt", "ko/callvote_common.phrases.txt", "ko/callvote_manager.phrases.txt", "pt/callvote_common.phrases.txt", "pt/callvote_manager.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/caster_system": {
@@ -166,6 +169,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/changelog": {
+    "translations": ["changelog.phrases.txt", "chi/changelog.phrases.txt", "es/changelog.phrases.txt", "jp/changelog.phrases.txt", "ko/changelog.phrases.txt", "pt/changelog.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/charger_incap_damage": {
@@ -173,13 +177,14 @@
   },
   "plugins/checkpoint-rage-control": {
     "gamedata": ["checkpoint-rage-control.txt"],
-    "translations": ["checkpoint-rage-control.phrases.txt", "chi/checkpoint-rage-control.phrases.txt", "es/checkpoint-rage-control.phrases.txt", "pt/checkpoint-rage-control.phrases.txt"],
+    "translations": ["checkpoint-rage-control.phrases.txt", "chi/checkpoint-rage-control.phrases.txt", "es/checkpoint-rage-control.phrases.txt", "jp/checkpoint-rage-control.phrases.txt", "ko/checkpoint-rage-control.phrases.txt", "pt/checkpoint-rage-control.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/christmas_surprise": {
     "licenses": ["LICENSE"]
   },
   "plugins/coinflip": {
+    "translations": ["coinflip.phrases.txt", "chi/coinflip.phrases.txt", "es/coinflip.phrases.txt", "jp/coinflip.phrases.txt", "ko/coinflip.phrases.txt", "pt/coinflip.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/despawn_health": {
@@ -199,6 +204,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/fix_engine": {
+    "translations": ["fix_engine.phrases.txt", "chi/fix_engine.phrases.txt", "es/fix_engine.phrases.txt", "jp/fix_engine.phrases.txt", "ko/fix_engine.phrases.txt", "pt/fix_engine.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/fix_fastmelee": {
@@ -215,6 +221,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/holdout_bonus": {
+    "translations": ["holdout_bonus.phrases.txt", "chi/holdout_bonus.phrases.txt", "es/holdout_bonus.phrases.txt", "jp/holdout_bonus.phrases.txt", "ko/holdout_bonus.phrases.txt", "pt/holdout_bonus.phrases.txt"],
     "configs": ["holdoutmapinfo.txt"],
     "licenses": ["LICENSE"]
   },
@@ -226,6 +233,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_antibaiter": {
+    "translations": ["l4d2_antibaiter.phrases.txt", "chi/l4d2_antibaiter.phrases.txt", "es/l4d2_antibaiter.phrases.txt", "jp/l4d2_antibaiter.phrases.txt", "ko/l4d2_antibaiter.phrases.txt", "pt/l4d2_antibaiter.phrases.txt"],
     "gamedata": ["l4d2_cdirector.txt"],
     "licenses": ["LICENSE"]
   },
@@ -278,6 +286,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_drop_secondary": {
+    "translations": ["l4d2_drop_secondary.phrases.txt", "chi/l4d2_drop_secondary.phrases.txt", "es/l4d2_drop_secondary.phrases.txt", "jp/l4d2_drop_secondary.phrases.txt", "ko/l4d2_drop_secondary.phrases.txt", "pt/l4d2_drop_secondary.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_ellis_hunter_bandaid_fix": {
@@ -307,7 +316,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_fix_team_shuffle": {
-    "translations": ["l4d2_fix_team_shuffle.phrases.txt"],
+    "translations": ["l4d2_fix_team_shuffle.phrases.txt", "chi/l4d2_fix_team_shuffle.phrases.txt", "es/l4d2_fix_team_shuffle.phrases.txt", "jp/l4d2_fix_team_shuffle.phrases.txt", "ko/l4d2_fix_team_shuffle.phrases.txt", "pt/l4d2_fix_team_shuffle.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_fullupdate_fix": {
@@ -322,6 +331,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_ghost_warp": {
+    "translations": ["l4d2_ghost_warp.phrases.txt", "chi/l4d2_ghost_warp.phrases.txt", "es/l4d2_ghost_warp.phrases.txt", "jp/l4d2_ghost_warp.phrases.txt", "ko/l4d2_ghost_warp.phrases.txt", "pt/l4d2_ghost_warp.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_godframes_control_merge": {
@@ -340,14 +350,14 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_horde_equaliser": {
-    "translations": ["chi/l4d2_horde_equaliser.phrases.txt", "es/l4d2_horde_equaliser.phrases.txt", "l4d2_horde_equaliser.phrases.txt", "pt/l4d2_horde_equaliser.phrases.txt"],
+    "translations": ["l4d2_horde_equaliser.phrases.txt", "chi/l4d2_horde_equaliser.phrases.txt", "es/l4d2_horde_equaliser.phrases.txt", "jp/l4d2_horde_equaliser.phrases.txt", "ko/l4d2_horde_equaliser.phrases.txt", "pt/l4d2_horde_equaliser.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_hunter_no_deadstops": {
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_hybrid_scoremod": {
-    "translations": ["es/l4d2_hybrid_scoremod.phrases.txt", "l4d2_hybrid_scoremod.phrases.txt"],
+    "translations": ["l4d2_hybrid_scoremod.phrases.txt", "chi/l4d2_hybrid_scoremod.phrases.txt", "es/l4d2_hybrid_scoremod.phrases.txt", "jp/l4d2_hybrid_scoremod.phrases.txt", "ko/l4d2_hybrid_scoremod.phrases.txt", "pt/l4d2_hybrid_scoremod.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_incap_fire_fix": {
@@ -360,6 +370,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_jockey_skeet": {
+    "translations": ["l4d2_jockey_skeet.phrases.txt", "chi/l4d2_jockey_skeet.phrases.txt", "es/l4d2_jockey_skeet.phrases.txt", "jp/l4d2_jockey_skeet.phrases.txt", "ko/l4d2_jockey_skeet.phrases.txt", "pt/l4d2_jockey_skeet.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_jockeyed_ladder_fix": {
@@ -373,6 +384,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_lagcomp_manager": {
+    "translations": ["l4d2_lagcomp_manager.phrases.txt", "chi/l4d2_lagcomp_manager.phrases.txt", "es/l4d2_lagcomp_manager.phrases.txt", "jp/l4d2_lagcomp_manager.phrases.txt", "ko/l4d2_lagcomp_manager.phrases.txt", "pt/l4d2_lagcomp_manager.phrases.txt"],
     "gamedata": ["l4d2_lagcomp_manager.txt"],
     "licenses": ["LICENSE"]
   },
@@ -386,6 +398,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_map_transitions": {
+    "translations": ["l4d2_map_transitions.phrases.txt", "chi/l4d2_map_transitions.phrases.txt", "es/l4d2_map_transitions.phrases.txt", "jp/l4d2_map_transitions.phrases.txt", "ko/l4d2_map_transitions.phrases.txt", "pt/l4d2_map_transitions.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_melee_damage_control": {
@@ -411,11 +424,12 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_nobhaps": {
+    "translations": ["l4d2_nobhaps.phrases.txt", "chi/l4d2_nobhaps.phrases.txt", "es/l4d2_nobhaps.phrases.txt", "jp/l4d2_nobhaps.phrases.txt", "ko/l4d2_nobhaps.phrases.txt", "pt/l4d2_nobhaps.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_cvar_tracking": {
     "data": ["cvar_tracking.txt"],
-    "translations": ["l4d2_cvar_tracking.phrases.txt"],
+    "translations": ["l4d2_cvar_tracking.phrases.txt", "chi/l4d2_cvar_tracking.phrases.txt", "es/l4d2_cvar_tracking.phrases.txt", "jp/l4d2_cvar_tracking.phrases.txt", "ko/l4d2_cvar_tracking.phrases.txt", "pt/l4d2_cvar_tracking.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_noghostcheat": {
@@ -436,9 +450,11 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_penalty_bonus": {
+    "translations": ["l4d2_penalty_bonus.phrases.txt", "chi/l4d2_penalty_bonus.phrases.txt", "es/l4d2_penalty_bonus.phrases.txt", "jp/l4d2_penalty_bonus.phrases.txt", "ko/l4d2_penalty_bonus.phrases.txt", "pt/l4d2_penalty_bonus.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_pickup": {
+    "translations": ["l4d2_pickup.phrases.txt", "chi/l4d2_pickup.phrases.txt", "es/l4d2_pickup.phrases.txt", "jp/l4d2_pickup.phrases.txt", "ko/l4d2_pickup.phrases.txt", "pt/l4d2_pickup.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_pistol_delay": {
@@ -446,11 +462,11 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_player_skills": {
-    "translations": ["l4d2_player_skills.phrases.txt"],
+    "translations": ["l4d2_player_skills.phrases.txt", "chi/l4d2_player_skills.phrases.txt", "es/l4d2_player_skills.phrases.txt", "jp/l4d2_player_skills.phrases.txt", "ko/l4d2_player_skills.phrases.txt", "pt/l4d2_player_skills.phrases.txt"],
     "licenses": ["LICENSE", "NOTICES.md"]
   },
   "plugins/l4d2_player_stats": {
-    "translations": ["l4d2_player_stats.phrases.txt"],
+    "translations": ["l4d2_player_stats.phrases.txt", "chi/l4d2_player_stats.phrases.txt", "es/l4d2_player_stats.phrases.txt", "jp/l4d2_player_stats.phrases.txt", "ko/l4d2_player_stats.phrases.txt", "pt/l4d2_player_stats.phrases.txt"],
     "licenses": ["LICENSE", "NOTICES.md"]
   },
   "plugins/l4d2_profitless_ai_tank": {
@@ -475,7 +491,7 @@
   },
   "plugins/l4d2_scav_gascan_selfburn": {
     "data": ["l4d2_scav_gascan_selfburn.cfg"],
-    "translations": ["chi/l4d2_scav_gascan_selfburn.phrases.txt", "es/l4d2_scav_gascan_selfburn.phrases.txt", "l4d2_scav_gascan_selfburn.phrases.txt"],
+    "translations": ["l4d2_scav_gascan_selfburn.phrases.txt", "chi/l4d2_scav_gascan_selfburn.phrases.txt", "es/l4d2_scav_gascan_selfburn.phrases.txt", "jp/l4d2_scav_gascan_selfburn.phrases.txt", "ko/l4d2_scav_gascan_selfburn.phrases.txt", "pt/l4d2_scav_gascan_selfburn.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_script_cmd_swap": {
@@ -486,6 +502,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_setscores": {
+    "translations": ["l4d2_setscores.phrases.txt", "chi/l4d2_setscores.phrases.txt", "es/l4d2_setscores.phrases.txt", "jp/l4d2_setscores.phrases.txt", "ko/l4d2_setscores.phrases.txt", "pt/l4d2_setscores.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_sg552_zoom_fix": {
@@ -504,6 +521,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_slowdown_control": {
+    "translations": ["l4d2_slowdown_control.phrases.txt", "chi/l4d2_slowdown_control.phrases.txt", "es/l4d2_slowdown_control.phrases.txt", "jp/l4d2_slowdown_control.phrases.txt", "ko/l4d2_slowdown_control.phrases.txt", "pt/l4d2_slowdown_control.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_smoker_drag_damage_interval": {
@@ -537,11 +555,11 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_tank_announce": {
-    "translations": ["chi/l4d2_tank_announce.phrases.txt", "es/l4d2_tank_announce.phrases.txt", "l4d2_tank_announce.phrases.txt", "pt/l4d2_tank_announce.phrases.txt"],
+    "translations": ["l4d2_tank_announce.phrases.txt", "chi/l4d2_tank_announce.phrases.txt", "es/l4d2_tank_announce.phrases.txt", "jp/l4d2_tank_announce.phrases.txt", "ko/l4d2_tank_announce.phrases.txt", "pt/l4d2_tank_announce.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_tank_attack_control": {
-    "translations": ["chi/l4d2_tank_attack_control.phrases.txt", "es/l4d2_tank_attack_control.phrases.txt", "l4d2_tank_attack_control.phrases.txt", "pt/l4d2_tank_attack_control.phrases.txt"],
+    "translations": ["l4d2_tank_attack_control.phrases.txt", "chi/l4d2_tank_attack_control.phrases.txt", "es/l4d2_tank_attack_control.phrases.txt", "jp/l4d2_tank_attack_control.phrases.txt", "ko/l4d2_tank_attack_control.phrases.txt", "pt/l4d2_tank_attack_control.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_tank_charger_m2_fix": {
@@ -554,7 +572,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_tank_horde_monitor": {
-    "translations": ["chi/l4d2_tank_horde_monitor.phrases.txt", "es/l4d2_tank_horde_monitor.phrases.txt", "l4d2_tank_horde_monitor.phrases.txt", "pt/l4d2_tank_horde_monitor.phrases.txt"],
+    "translations": ["l4d2_tank_horde_monitor.phrases.txt", "chi/l4d2_tank_horde_monitor.phrases.txt", "es/l4d2_tank_horde_monitor.phrases.txt", "jp/l4d2_tank_horde_monitor.phrases.txt", "ko/l4d2_tank_horde_monitor.phrases.txt", "pt/l4d2_tank_horde_monitor.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_tank_melee_fury": {
@@ -567,10 +585,11 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_tankrage": {
-    "translations": ["chi/l4d2_tankrage.phrases.txt", "es/l4d2_tankrage.phrases.txt", "l4d2_tankrage.phrases.txt", "pt/l4d2_tankrage.phrases.txt"],
+    "translations": ["l4d2_tankrage.phrases.txt", "chi/l4d2_tankrage.phrases.txt", "es/l4d2_tankrage.phrases.txt", "jp/l4d2_tankrage.phrases.txt", "ko/l4d2_tankrage.phrases.txt", "pt/l4d2_tankrage.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_thirdperson": {
+    "translations": ["l4d2_thirdperson.phrases.txt", "chi/l4d2_thirdperson.phrases.txt", "es/l4d2_thirdperson.phrases.txt", "jp/l4d2_thirdperson.phrases.txt", "ko/l4d2_thirdperson.phrases.txt", "pt/l4d2_thirdperson.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_tongue_timer": {
@@ -581,6 +600,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_uncommon_blocker": {
+    "translations": ["l4d2_uncommon_blocker.phrases.txt", "chi/l4d2_uncommon_blocker.phrases.txt", "es/l4d2_uncommon_blocker.phrases.txt", "jp/l4d2_uncommon_blocker.phrases.txt", "ko/l4d2_uncommon_blocker.phrases.txt", "pt/l4d2_uncommon_blocker.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_uniform_spit": {
@@ -601,6 +621,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_weapon_attributes": {
+    "translations": ["l4d2_weapon_attributes.phrases.txt", "chi/l4d2_weapon_attributes.phrases.txt", "es/l4d2_weapon_attributes.phrases.txt", "jp/l4d2_weapon_attributes.phrases.txt", "ko/l4d2_weapon_attributes.phrases.txt", "pt/l4d2_weapon_attributes.phrases.txt"],
     "gamedata": ["l4d2_weapon_attributes.txt"],
     "licenses": ["LICENSE"]
   },
@@ -611,14 +632,17 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_zcs": {
+    "translations": ["l4d2_zcs.phrases.txt", "chi/l4d2_zcs.phrases.txt", "es/l4d2_zcs.phrases.txt", "jp/l4d2_zcs.phrases.txt", "ko/l4d2_zcs.phrases.txt", "pt/l4d2_zcs.phrases.txt"],
     "gamedata": ["l4d2_zcs.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2lib": {
+    "translations": ["l4d2lib.phrases.txt", "chi/l4d2lib.phrases.txt", "es/l4d2lib.phrases.txt", "jp/l4d2lib.phrases.txt", "ko/l4d2lib.phrases.txt", "pt/l4d2lib.phrases.txt"],
     "configs": ["l4d2lib/mapinfo.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_InfiniteReserveAmmo": {
+    "translations": ["l4d_InfiniteReserveAmmo.phrases.txt", "chi/l4d_InfiniteReserveAmmo.phrases.txt", "es/l4d_InfiniteReserveAmmo.phrases.txt", "jp/l4d_InfiniteReserveAmmo.phrases.txt", "ko/l4d_InfiniteReserveAmmo.phrases.txt", "pt/l4d_InfiniteReserveAmmo.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_backjump_fix": {
@@ -628,14 +652,15 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_blackandwhite": {
+    "translations": ["l4d_blackandwhite.phrases.txt", "chi/l4d_blackandwhite.phrases.txt", "es/l4d_blackandwhite.phrases.txt", "jp/l4d_blackandwhite.phrases.txt", "ko/l4d_blackandwhite.phrases.txt", "pt/l4d_blackandwhite.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_boss_percent": {
-    "translations": ["chi/l4d_boss_percent.phrases.txt", "es/l4d_boss_percent.phrases.txt", "l4d_boss_percent.phrases.txt", "pt/l4d_boss_percent.phrases.txt"],
+    "translations": ["l4d_boss_percent.phrases.txt", "chi/l4d_boss_percent.phrases.txt", "es/l4d_boss_percent.phrases.txt", "jp/l4d_boss_percent.phrases.txt", "ko/l4d_boss_percent.phrases.txt", "pt/l4d_boss_percent.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_boss_vote": {
-    "translations": ["chi/l4d_boss_vote.phrases.txt", "es/l4d_boss_vote.phrases.txt", "l4d_boss_vote.phrases.txt", "pt/l4d_boss_vote.phrases.txt"],
+    "translations": ["l4d_boss_vote.phrases.txt", "chi/l4d_boss_vote.phrases.txt", "es/l4d_boss_vote.phrases.txt", "jp/l4d_boss_vote.phrases.txt", "ko/l4d_boss_vote.phrases.txt", "pt/l4d_boss_vote.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_ci_ffblock": {
@@ -722,6 +747,7 @@
   },
   "plugins/l4d_rock_lagcomp": {
     "gamedata": ["rock_lagcomp.txt"],
+    "translations": ["l4d_rock_lagcomp.phrases.txt", "chi/l4d_rock_lagcomp.phrases.txt", "es/l4d_rock_lagcomp.phrases.txt", "jp/l4d_rock_lagcomp.phrases.txt", "ko/l4d_rock_lagcomp.phrases.txt", "pt/l4d_rock_lagcomp.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_skip_intro": {
@@ -732,24 +758,25 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_tank_control_eq": {
-    "translations": ["chi/l4d_tank_control_eq.phrases.txt", "es/l4d_tank_control_eq.phrases.txt", "l4d_tank_control_eq.phrases.txt", "pt/l4d_tank_control_eq.phrases.txt"],
+    "translations": ["l4d_tank_control_eq.phrases.txt", "chi/l4d_tank_control_eq.phrases.txt", "es/l4d_tank_control_eq.phrases.txt", "jp/l4d_tank_control_eq.phrases.txt", "ko/l4d_tank_control_eq.phrases.txt", "pt/l4d_tank_control_eq.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_tank_painfade": {
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_tank_rush": {
-    "translations": ["chi/tank_rush.phrases.txt", "es/tank_rush.phrases.txt", "pt/tank_rush.phrases.txt", "tank_rush.phrases.txt"],
+    "translations": ["tank_rush.phrases.txt", "chi/tank_rush.phrases.txt", "es/tank_rush.phrases.txt", "jp/tank_rush.phrases.txt", "ko/tank_rush.phrases.txt", "pt/tank_rush.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_tankpunchstuckfix": {
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_texture_manager_block": {
+    "translations": ["l4d_texture_manager_block.phrases.txt", "chi/l4d_texture_manager_block.phrases.txt", "es/l4d_texture_manager_block.phrases.txt", "jp/l4d_texture_manager_block.phrases.txt", "ko/l4d_texture_manager_block.phrases.txt", "pt/l4d_texture_manager_block.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_thirdpersonshoulderblock": {
-    "translations": ["chi/tpsblock.phrases.txt", "es/tpsblock.phrases.txt", "pt/tpsblock.phrases.txt", "tpsblock.phrases.txt"],
+    "translations": ["tpsblock.phrases.txt", "chi/tpsblock.phrases.txt", "es/tpsblock.phrases.txt", "jp/tpsblock.phrases.txt", "ko/tpsblock.phrases.txt", "pt/tpsblock.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_tongue_bend_fix": {
@@ -768,17 +795,18 @@
   },
   "plugins/l4d_weapon_limits": {
     "gamedata": ["l4d_wlimits.txt"],
-    "translations": ["chi/l4d_weapon_limits.phrases.txt", "es/l4d_weapon_limits.phrases.txt", "l4d_weapon_limits.phrases.txt", "pt/l4d_weapon_limits.phrases.txt"],
+    "translations": ["l4d_weapon_limits.phrases.txt", "chi/l4d_weapon_limits.phrases.txt", "es/l4d_weapon_limits.phrases.txt", "jp/l4d_weapon_limits.phrases.txt", "ko/l4d_weapon_limits.phrases.txt", "pt/l4d_weapon_limits.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4dhots": {
     "licenses": ["LICENSE"]
   },
   "plugins/lerpmonitor": {
+    "translations": ["lerpmonitor.phrases.txt", "chi/lerpmonitor.phrases.txt", "es/lerpmonitor.phrases.txt", "jp/lerpmonitor.phrases.txt", "ko/lerpmonitor.phrases.txt", "pt/lerpmonitor.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/match_vote": {
-    "translations": ["chi/match_vote.phrases.txt", "es/match_vote.phrases.txt", "match_vote.phrases.txt", "pt/match_vote.phrases.txt"],
+    "translations": ["match_vote.phrases.txt", "chi/match_vote.phrases.txt", "es/match_vote.phrases.txt", "jp/match_vote.phrases.txt", "ko/match_vote.phrases.txt", "pt/match_vote.phrases.txt"],
     "configs": ["matchmodes.txt"],
     "licenses": ["LICENSE"]
   },
@@ -786,7 +814,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/nodeathcamskip": {
-    "translations": ["chi/nodeathcamskip.phrases.txt", "es/nodeathcamskip.phrases.txt", "nodeathcamskip.phrases.txt", "pt/nodeathcamskip.phrases.txt"],
+    "translations": ["nodeathcamskip.phrases.txt", "chi/nodeathcamskip.phrases.txt", "es/nodeathcamskip.phrases.txt", "jp/nodeathcamskip.phrases.txt", "ko/nodeathcamskip.phrases.txt", "pt/nodeathcamskip.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/nosaferoomkits": {
@@ -799,7 +827,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/pause": {
-    "translations": ["chi/pause.phrases.txt", "es/pause.phrases.txt", "pause.phrases.txt", "pt/pause.phrases.txt"],
+    "translations": ["pause.phrases.txt", "chi/pause.phrases.txt", "es/pause.phrases.txt", "jp/pause.phrases.txt", "ko/pause.phrases.txt", "pt/pause.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/pill_passer": {
@@ -807,25 +835,26 @@
   },
   "plugins/playermanagement": {
     "gamedata": ["l4d2_si_ability.txt"],
-    "translations": ["chi/playermanagement.phrases.txt", "es/playermanagement.phrases.txt", "playermanagement.phrases.txt", "pt/playermanagement.phrases.txt"],
+    "translations": ["playermanagement.phrases.txt", "chi/playermanagement.phrases.txt", "es/playermanagement.phrases.txt", "jp/playermanagement.phrases.txt", "ko/playermanagement.phrases.txt", "pt/playermanagement.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/practiceogl": {
-    "translations": ["es/practiceogl.phrases.txt", "practiceogl.phrases.txt"],
+    "translations": ["practiceogl.phrases.txt", "chi/practiceogl.phrases.txt", "es/practiceogl.phrases.txt", "jp/practiceogl.phrases.txt", "ko/practiceogl.phrases.txt", "pt/practiceogl.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/ratemonitor": {
+    "translations": ["ratemonitor.phrases.txt", "chi/ratemonitor.phrases.txt", "es/ratemonitor.phrases.txt", "jp/ratemonitor.phrases.txt", "ko/ratemonitor.phrases.txt", "pt/ratemonitor.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/readyup": {
-    "translations": ["chi/readyup.phrases.txt", "es/readyup.phrases.txt", "jp/readyup.phrases.txt", "ko/readyup.phrases.txt", "pt/readyup.phrases.txt", "readyup.phrases.txt"],
+    "translations": ["readyup.phrases.txt", "chi/readyup.phrases.txt", "es/readyup.phrases.txt", "jp/readyup.phrases.txt", "ko/readyup.phrases.txt", "pt/readyup.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/rock_stumble_block": {
     "licenses": ["LICENSE"]
   },
   "plugins/scavenge_gamemode": {
-    "translations": ["chi/scavenge_gamemode.phrases.txt", "es/scavenge_gamemode.phrases.txt", "scavenge_gamemode.phrases.txt"],
+    "translations": ["scavenge_gamemode.phrases.txt", "chi/scavenge_gamemode.phrases.txt", "es/scavenge_gamemode.phrases.txt", "jp/scavenge_gamemode.phrases.txt", "ko/scavenge_gamemode.phrases.txt", "pt/scavenge_gamemode.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/scavenge_no_starting_items": {
@@ -833,35 +862,36 @@
     "licenses": ["LICENSE"]
   },
   "plugins/scavenge_quick_end": {
-    "translations": ["chi/scavenge_quick_end.phrases.txt", "es/scavenge_quick_end.phrases.txt", "scavenge_quick_end.phrases.txt"],
+    "translations": ["scavenge_quick_end.phrases.txt", "chi/scavenge_quick_end.phrases.txt", "es/scavenge_quick_end.phrases.txt", "jp/scavenge_quick_end.phrases.txt", "ko/scavenge_quick_end.phrases.txt", "pt/scavenge_quick_end.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/scavenge_readyup_meds": {
     "licenses": ["LICENSE"]
   },
   "plugins/scavenge_rounds": {
-    "translations": ["chi/scavenge_rounds.phrases.txt", "es/scavenge_rounds.phrases.txt", "scavenge_rounds.phrases.txt"],
+    "translations": ["scavenge_rounds.phrases.txt", "chi/scavenge_rounds.phrases.txt", "es/scavenge_rounds.phrases.txt", "jp/scavenge_rounds.phrases.txt", "ko/scavenge_rounds.phrases.txt", "pt/scavenge_rounds.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/si_class_announce": {
-    "translations": ["chi/si_class_announce.phrases.txt", "es/si_class_announce.phrases.txt", "pt/si_class_announce.phrases.txt", "si_class_announce.phrases.txt"],
+    "translations": ["si_class_announce.phrases.txt", "chi/si_class_announce.phrases.txt", "es/si_class_announce.phrases.txt", "jp/si_class_announce.phrases.txt", "ko/si_class_announce.phrases.txt", "pt/si_class_announce.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/si_fire_immunity": {
     "licenses": ["LICENSE"]
   },
   "plugins/simple_witch_bonus": {
+    "translations": ["simple_witch_bonus.phrases.txt", "chi/simple_witch_bonus.phrases.txt", "es/simple_witch_bonus.phrases.txt", "jp/simple_witch_bonus.phrases.txt", "ko/simple_witch_bonus.phrases.txt", "pt/simple_witch_bonus.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/slots_vote": {
-    "translations": ["chi/slots_vote.phrases.txt", "es/slots_vote.phrases.txt", "pt/slots_vote.phrases.txt", "slots_vote.phrases.txt"],
+    "translations": ["slots_vote.phrases.txt", "chi/slots_vote.phrases.txt", "es/slots_vote.phrases.txt", "jp/slots_vote.phrases.txt", "ko/slots_vote.phrases.txt", "pt/slots_vote.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/smart_ai_rock": {
     "licenses": ["LICENSE"]
   },
   "plugins/spechud": {
-    "translations": ["chi/spechud.phrases.txt", "es/spechud.phrases.txt", "pt/spechud.phrases.txt", "spechud.phrases.txt"],
+    "translations": ["spechud.phrases.txt", "chi/spechud.phrases.txt", "es/spechud.phrases.txt", "jp/spechud.phrases.txt", "ko/spechud.phrases.txt", "pt/spechud.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/specrates": {
@@ -874,18 +904,22 @@
     "licenses": ["LICENSE"]
   },
   "plugins/sv_consistency_fix": {
+    "translations": ["sv_consistency_fix.phrases.txt", "chi/sv_consistency_fix.phrases.txt", "es/sv_consistency_fix.phrases.txt", "jp/sv_consistency_fix.phrases.txt", "ko/sv_consistency_fix.phrases.txt", "pt/sv_consistency_fix.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/teamflip": {
+    "translations": ["teamflip.phrases.txt", "chi/teamflip.phrases.txt", "es/teamflip.phrases.txt", "jp/teamflip.phrases.txt", "ko/teamflip.phrases.txt", "pt/teamflip.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/temphealthfix": {
     "licenses": ["LICENSE"]
   },
   "plugins/visualise_impacts": {
+    "translations": ["visualise_impacts.phrases.txt", "chi/visualise_impacts.phrases.txt", "es/visualise_impacts.phrases.txt", "jp/visualise_impacts.phrases.txt", "ko/visualise_impacts.phrases.txt", "pt/visualise_impacts.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/weapon_loadout_vote": {
+    "translations": ["weapon_loadout_vote.phrases.txt", "chi/weapon_loadout_vote.phrases.txt", "es/weapon_loadout_vote.phrases.txt", "jp/weapon_loadout_vote.phrases.txt", "ko/weapon_loadout_vote.phrases.txt", "pt/weapon_loadout_vote.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/weapon_spawn_duplicate_fix": {
@@ -897,6 +931,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/witch_and_tankifier": {
+    "translations": ["witch_and_tankifier.phrases.txt", "chi/witch_and_tankifier.phrases.txt", "es/witch_and_tankifier.phrases.txt", "jp/witch_and_tankifier.phrases.txt", "ko/witch_and_tankifier.phrases.txt", "pt/witch_and_tankifier.phrases.txt"],
     "gamedata": ["witch_and_tankifier.txt"],
     "licenses": ["LICENSE"]
   },
@@ -908,7 +943,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/witchparty_rework": {
-    "translations": ["es/witchparty_rework.phrases.txt", "witchparty_rework.phrases.txt"],
+    "translations": ["witchparty_rework.phrases.txt", "chi/witchparty_rework.phrases.txt", "es/witchparty_rework.phrases.txt", "jp/witchparty_rework.phrases.txt", "ko/witchparty_rework.phrases.txt", "pt/witchparty_rework.phrases.txt"],
     "licenses": ["LICENSE"]
   }
 }

@@ -69,7 +69,7 @@ public Plugin myinfo =
 	name = "L4D2 Pick-up Changes",
 	author = "Sir, A1m`",
 	description = "Alters a few things regarding picking up/giving items and incapped Players.",
-	version = "1.2.3",
+	version = "1.2.7",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework/"
 }
 
@@ -81,6 +81,7 @@ public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max
 
 public void OnPluginStart()
 {
+	LoadTranslations("l4d2_pickup.phrases");
 	hSwitchFlags = CreateConVar("pickup_switch_flags", "3", "Flags for Switching from current item (1:Melee Weapons, 2: Passed Pills)", _, true, 0.0, true, 3.0);
 	hIncapPickupFlags = CreateConVar("pickup_incap_flags", "7", "Flags for Stopping Pick-up progress on Incapped Survivors (1:Spit Damage, 2:TankPunch, 4:TankRock", _, true, 0.0, true, 7.0);
 	
@@ -134,10 +135,10 @@ Action ChangeSecondaryFlags(int client, int args)
 	if (IsValidClient(client)) {
 		if (iSwitchFlags[client] != 3) {
 			iSwitchFlags[client] = 3;
-			CPrintToChat(client, "{blue}[{default}ItemSwitch{blue}] {default}Switch to Melee on pick-up: {blue}OFF");
+			CPrintToChat(client, "%t", "SwitchOff");
 		} else {
 			iSwitchFlags[client] = 2;
-			CPrintToChat(client, "{blue}[{default}ItemSwitch{blue}] {default}Switch to Melee on pick-up: {blue}ON");
+			CPrintToChat(client, "%t", "SwitchOn");
 		}
 	}
 	return Plugin_Handled;

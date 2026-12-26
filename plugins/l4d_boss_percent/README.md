@@ -6,11 +6,11 @@ Build with `make deps-smx` and `make build-smx` from the repository root. The se
 
 ## Commands and settings
 
-`!boss`, `!tank` and `!witch` show the enabled bosses and send one private progress line to the caller. Automatic boss announcements and the ReadyUp footer omit progress.
+`!boss`, `!tank`, `!witch`, `!cur` and `!current` are aliases. Each shows the enabled bosses and sends one private progress line to the caller. Progress remains available during Confogl setup and while the first boss sample is pending. Automatic boss announcements and the ReadyUp footer omit progress.
 
-`!cur` and `!current` show progress alone, even during Confogl setup or while the first boss sample is pending. The [progress calculation](scripting/l4d_boss_percent/l4d2_survivor_progress.sp) follows the leading living survivor, including bots. Backtracking or losing the leader can lower the value. Only Versus adds `versus_boss_buffer`. Progress stays between 0% and 100%. Missing survivor or navigation data, or a missing buffer in Versus, gives an unavailable reply.
+The [progress calculation](scripting/l4d_boss_percent/l4d2_survivor_progress.sp) follows the leading living survivor, including bots. Backtracking or losing the leader can lower the value. Only Versus adds `versus_boss_buffer`. Progress stays between 0% and 100%. Missing survivor or navigation data, or a missing buffer in Versus, gives an unavailable reply.
 
-When upgrading, install all four updated Boss Percents translations with the SMX. The ZIP excludes standalone Current. Remove any separate `current.smx` load from custom profiles so only one plugin handles the commands.
+When upgrading, install the full set of Boss Percents translations with the SMX. The ZIP excludes standalone Current. Remove any separate `current.smx` load from custom profiles so only one plugin handles the commands.
 
 | ConVar | Default | Effect |
 | --- | --- | --- |
@@ -20,7 +20,7 @@ When upgrading, install all four updated Boss Percents translations with the SMX
 
 ## Standalone Versus chat
 
-In normal Versus, `!boss`, `!tank` and `!witch` list encounters in order of increasing percentage. The chat uses the same snapshot as the encounter API. Sorting the display preserves API indexes and keeps separate encounters at the same percentage.
+In normal Versus, all five commands list encounters in order of increasing percentage. The chat uses the same snapshot as the encounter API. Sorting the display preserves API indexes and keeps separate encounters at the same percentage.
 
 - Red marks a pending encounter. The chat library can substitute its fallback color when no infected player can supply red.
 - Green marks an observed spawn. Its location can differ from the scheduled percentage. A confirmed death strikes through the digits only.
@@ -42,11 +42,12 @@ On `c6m1_riverbank`, the `bridewitch` spawner defines the Witch bride's position
 
 ## Coop
 
-In Coop and Realism, `!boss`, `!tank` and `!witch` show one sorted line per enabled boss. For example, a player might see the following lines.
+In Coop and Realism, all five commands show one sorted line per enabled boss. For example, a player might see the following lines.
 
 ```text
 <Tank> [68%, ~82%]
 <Witch> 2̶6̶%, [32%, ~53%], 38%, 46%, 59%
+<Current> 23%
 ```
 
 - Green values show observed positions. The plugin keeps the last ten valid spawn locations per type for the current attempt. A recorded Witch keeps her original percentage even if she moves or dies.
@@ -100,7 +101,7 @@ On resume, Boss Percent checks the map name and the newest SourceMod map history
 
 - The normal sample runs five seconds after both map setup and round start, allowing Tankifier to adjust spawns. A late load or a switch into Versus schedules a sample after one second if round start was missed. A new round replaces that sample with the normal five-second delay. Each half reads its own spawn flags and flow. A boss that already spawned may have lost its pending flag, so a fresh load cannot always recover its percentage.
 - `UpdateBossPercents()` coalesces refresh requests over 0.1 seconds. The scheduled round or mode-switch sample still runs after an early refresh. A live countdown reads pending changes immediately.
-- Pausing Boss Percent cancels its timers. On resume it rereads all three display ConVars and checks the current mode and providers. It recovers a missed Confogl ready signal, preserving the normal round delay. An already configured Versus map gets a fresh sample after one second. A pending announcement still runs once in the same round. In Coop it restarts the NAV search while retaining recorded spawns.
+- Pausing Boss Percent cancels its timers. On resume it checks the current mode and providers. Chat replies and the ReadyUp footer read the current display settings when rendered, including changes made during a pause. The plugin recovers a missed Confogl ready signal, preserving the normal round delay. An already configured Versus map gets a fresh sample after one second. A pending announcement still runs once in the same round. In Coop it restarts the NAV search while retaining recorded spawns.
 - A passive Tankifier rebuild can clear inherited Director percentages for static bosses. `L4D2_OnStaticBossFlowsCleared(tank, witch)` invalidates only those cached percentages and refreshes ReadyUp. The other boss keeps its recorded value even after it spawns.
 - After a standalone force or reset command, Tankifier signals `L4D2_OnBossFlowsForced()`. Boss Percent rereads both flows, including disabled bosses, and updates ReadyUp and subscribers. Ordinary samples still preserve announced percentages when the Director clears a flag after a spawn.
 - If Tankifier finishes an interrupted Versus round adjustment after Boss Percent has sampled the Director, `L4D2_OnBossFlowsResumed()` refreshes both stored values and the existing ReadyUp footer. If the first sample is still pending and no values have been read, the normal timer handles it.

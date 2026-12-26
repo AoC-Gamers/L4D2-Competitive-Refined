@@ -1,0 +1,90 @@
+"Phrases"
+{
+    "ModeLoading"
+    {
+        "chi"   "Confogl 正在加载游戏模式。请稍后重新连接。"
+    }
+
+	"MatchLoaded"
+	{
+		"chi"		"{blue}[{default}Confogl{blue}]{default} 比赛模式已加载！"
+	}
+
+	"ChangingMap"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{blue}[{default}Confogl{blue}]{default} 正在切换地图：{green}{1}{default}！"
+	}
+
+	"RestartingMap"
+	{
+		"chi"		"{blue}[{default}Confogl{blue}]{default} 正在重启地图！"
+	}
+
+	"ManagerRequired"
+	{
+		"chi"		"{blue}[{default}Confogl{blue}]{default} 加载或切换比赛模式需要{olive}plugin_manager.smx{default}。"
+	}
+
+	"MatchUnloaded"
+	{
+		"chi"		"{blue}[{default}Confogl{blue}]{default} 比赛模式已卸载！"
+	}
+
+	"LoadingProfile"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{blue}[{default}Confogl{blue}]{default} 正在加载“{olive}{1}{default}”。"
+	}
+
+	"ProfileUsage"
+	{
+		"chi"		"[Confogl] 请输入比赛配置名，地图名可选。"
+	}
+
+	"ProfileNotFound"
+	{
+		"#format"	"{1:s}"
+		"chi"		"[Confogl] 找不到比赛配置「{1}」！"
+	}
+
+	"MapNotFound"
+	{
+		"#format"	"{1:s}"
+		"chi"		"[Confogl] 找不到地图{1}！"
+	}
+
+	"LobbyUnreserved"
+	{
+		"chi"		"[Confogl] 已取消大厅预留。"
+	}
+
+	"TrackingInactive"
+	{
+		"chi"		"[Confogl] 服务器 CVar 监控未开启。"
+	}
+
+	"TrackedCount"
+	{
+		"#format"	"{1:d}"
+		"chi"		"[Confogl] 服务器强制执行的 CVar（共{1}项）"
+	}
+
+	"TrackedValues"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"[Confogl] 服务器 CVar：{1}，目标值：{2}，当前值：{3}"
+	}
+
+	"MoreCVars"
+	{
+		"#format"	"{1:s},{2:d}"
+		"chi"		"[Confogl] 查看更多 CVar 请使用 {1} {2}"
+	}
+
+	"TrackedChanged"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"{blue}[{default}Confogl{blue}]{default} 监控中的服务器 CVar “{green}{1}{default}”已从“{blue}{2}{default}”变为“{blue}{3}{default}”！"
+	}
+}

@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"pt"		"Rodada {orange}{1}{default} ({blue}1ª metade{default}): {orange}{2}{default} galões em {orange}{3}{default}:{orange}{4}{default}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"pt"		"Rodada {orange}{1}{default} ({red}2ª metade{default}): {orange}{2}{default} galões em {orange}{3}{default}:{orange}{4}{default}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"pt"		"Rodada {orange}{1}{default} ({blue}1ª metade{default}): {orange}{2}{default} galões em {orange}{3}{default}:{orange}{4}{default}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"pt"		"Rodada {orange}{1}{default} ({red}2ª metade{default}): {orange}{2}{default} galões em {orange}{3}{default}:{orange}{4}{default}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"pt"		"Fim da rodada! Os {blue}sobreviventes{default} empataram com os {orange}adversários{default} em menos tempo."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"pt"		"Fim da rodada! Os {blue}sobreviventes{default} não conseguiram empatar dentro do tempo dos {orange}adversários{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"pt"		"Fim da rodada! Os {blue}sobreviventes{default} resistiram mais tempo ou os {red}infectados{default} não pontuaram na rodada anterior."
+	}
+}

@@ -1,0 +1,90 @@
+"Phrases"
+{
+	"ModeLoading"
+	{
+		"jp"		"Confogl がモードを読み込んでいます。数秒後に再接続してください。"
+	}
+
+	"MatchLoaded"
+	{
+		"jp"		"{blue}[{default}Confogl{blue}]{default} 試合モードを読み込みました！"
+	}
+
+	"ChangingMap"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{blue}[{default}Confogl{blue}]{default} マップを{green}{1}{default}に変更します！"
+	}
+
+	"RestartingMap"
+	{
+		"jp"		"{blue}[{default}Confogl{blue}]{default} マップをリスタートします！"
+	}
+
+	"ManagerRequired"
+	{
+		"jp"		"{blue}[{default}Confogl{blue}]{default} 試合モードの読み込み・変更には {olive}plugin_manager.smx{default} が必要です。"
+	}
+
+	"MatchUnloaded"
+	{
+		"jp"		"{blue}[{default}Confogl{blue}]{default} 試合モードを解除しました！"
+	}
+
+	"LoadingProfile"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{blue}[{default}Confogl{blue}]{default} 「{olive}{1}{default}」を読み込み中。"
+	}
+
+	"ProfileUsage"
+	{
+		"jp"		"[Confogl] config 名を入力してください。マップ名は省略できます。"
+	}
+
+	"ProfileNotFound"
+	{
+		"#format"	"{1:s}"
+		"jp"		"[Confogl] config「{1}」が見つかりません！"
+	}
+
+	"MapNotFound"
+	{
+		"#format"	"{1:s}"
+		"jp"		"[Confogl] マップ{1}が見つかりません！"
+	}
+
+	"LobbyUnreserved"
+	{
+		"jp"		"[Confogl] ロビーの予約を解除しました。"
+	}
+
+	"TrackingInactive"
+	{
+		"jp"		"[Confogl] サーバーの CVar 監視は無効です。"
+	}
+
+	"TrackedCount"
+	{
+		"#format"	"{1:d}"
+		"jp"		"[Confogl] サーバーの強制 CVar（計{1}件）"
+	}
+
+	"TrackedValues"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"[Confogl] サーバー CVar: {1}、設定値: {2}、現在値: {3}"
+	}
+
+	"MoreCVars"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"[Confogl] 他の CVar を表示するには {1} {2} を使用してください"
+	}
+
+	"TrackedChanged"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"{blue}[{default}Confogl{blue}]{default} 監視中のサーバー CVar「{green}{1}{default}」が「{blue}{2}{default}」から「{blue}{3}{default}」に変わりました！"
+	}
+}

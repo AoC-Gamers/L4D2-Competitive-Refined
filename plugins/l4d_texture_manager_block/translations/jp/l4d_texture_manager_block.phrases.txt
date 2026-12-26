@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1}{default}をマテリアルチート使用のためキックしました！"
+	}
+
+	"MathackKick"
+	{
+		"jp"		"チートの使用によりキックされました。悪事は見逃しません。"
+	}
+
+	"TextureMissing"
+	{
+		"jp"		"クライアントに mat_texture_list 変数がありません。"
+	}
+
+	"TextureInvalid"
+	{
+		"jp"		"クライアントが mat_texture_list の有効な値を返しませんでした。"
+	}
+
+	"TextureProtected"
+	{
+		"jp"		"クライアントが mat_texture_list への問い合わせをブロックしています。"
+	}
+}

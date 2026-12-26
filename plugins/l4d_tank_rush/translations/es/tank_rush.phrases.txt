@@ -6,14 +6,14 @@
 	}
 	"freeze"
 	{
-		"es"		"{red}El Tank {default}ha aparecido. ¡{olive}Congelando {default}el puntaje!"
+		"es"		"{red}Apareció el Tank.{default} Se {olive}congelan{default} los puntos de distancia."
 	}
 	"unfreeze"
 	{
-		"es"		"{red}El Tank {default}esta muerto. ¡{olive}Descongelando {default}el puntaje!"
+		"es"		"{red}Murió el Tank.{default} Se {olive}reactiva{default} la puntuación por distancia."
 	}
 	"saferoom"
 	{
-		"es"		"{red}Los supervivientes {default}llegaron al refugio. ¡{olive}Descongelando {default}el puntaje!"
+		"es"		"{red}Los supervivientes{default} llegaron al refugio. Se {olive}reactiva{default} la puntuación por distancia."
 	}
 }

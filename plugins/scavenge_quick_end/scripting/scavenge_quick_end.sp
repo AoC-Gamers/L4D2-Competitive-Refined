@@ -37,7 +37,7 @@ public Plugin myinfo =
 	name		= "[L4D2] Scavenge Quick End",
 	author		= "ProdigySim, blueblur",
 	description = "Checks various tiebreaker win conditions mid-round and ends the round as necessary.",
-	version		= "3.1.2",
+	version		= "3.1.5",
 	url			= "https://github.com/blueblur0730/modified-plugins"
 };
 

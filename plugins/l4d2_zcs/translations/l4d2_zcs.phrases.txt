@@ -1,0 +1,66 @@
+"Phrases"
+{
+	"NotifyKey"
+	{
+		"en"		"Press the %t key as ghost to change zombie class."
+	}
+
+	"LimitsUp"
+	{
+		"#format"	"{1:d},{2:d}"
+		"en"		"Limits reached. Select current class or wait. ({1}/{2})"
+	}
+
+	"CooldownWait"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"en"		"Waiting for {1} class to become available. ({2}/{3})"
+	}
+
+	"ClassesUpAllow"
+	{
+		"en"		"No more classes available. Last class allowed."
+	}
+
+	"ClassesUpDeny"
+	{
+		"en"		"No more classes available. Select current class or wait."
+	}
+
+	"NotifyLock"
+	{
+		"#format"	"{1:.0f}"
+		"en"		"Class selection will lock in {1}s."
+	}
+
+	"SwitchLock"
+	{
+		"#format"	"{1:.0f}"
+		"en"		"Class selection now locked. ({1}s up)"
+	}
+
+	"MELEE"
+	{
+		"en"		"MELEE"
+	}
+
+	"RELOAD"
+	{
+		"en"		"RELOAD"
+	}
+
+	"ZOOM"
+	{
+		"en"		"ZOOM"
+	}
+
+	"None"
+	{
+		"en"		"None"
+	}
+
+	"InfectedLimits"
+	{
+		"en"		"Infected Limits"
+	}
+}

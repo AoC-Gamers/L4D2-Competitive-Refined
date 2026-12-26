@@ -55,7 +55,7 @@ public Plugin myinfo = {
 	name		= "L4D2 Caster System",
 	author		= "CanadaRox, Forgetest, lechuga",
 	description = "Standalone caster handler.",
-	version		= "2.0.2",
+	version		= "2.0.6",
 	url			= "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 };
 
@@ -174,9 +174,9 @@ void TopMenuHandler_CasterCategory(TopMenu topmenu, TopMenuAction action, TopMen
 	switch (action)
 	{
 		case TopMenuAction_DisplayTitle:
-			Format(buffer, maxlength, "Caster");
+			FormatEx(buffer, maxlength, "%T", "MenuActive", param);
 		case TopMenuAction_DisplayOption:
-			Format(buffer, maxlength, "Caster");
+			FormatEx(buffer, maxlength, "%T", "MenuActive", param);
 	}
 }
 
@@ -185,50 +185,50 @@ void TopMenuHandler_WhitelistCategory(TopMenu topmenu, TopMenuAction action, Top
 	switch (action)
 	{
 		case TopMenuAction_DisplayTitle:
-			Format(buffer, maxlength, "Whitelist");
+			FormatEx(buffer, maxlength, "%T", "MenuAllowed", param);
 		case TopMenuAction_DisplayOption:
-			Format(buffer, maxlength, "Whitelist");
+			FormatEx(buffer, maxlength, "%T", "MenuAllowed", param);
 	}
 }
 
 void TopMenuHandler_CasterRegister(TopMenu topmenu, TopMenuAction action, TopMenuObject topobj_id, int param, char[] buffer, int maxlength)
 {
-	HandleTopMenuAction(action, param, buffer, maxlength, "Register", view_as<Function>(TopMenuSelect_CasterRegister));
+	HandleTopMenuAction(action, param, buffer, maxlength, "MenuRegister", view_as<Function>(TopMenuSelect_CasterRegister));
 }
 
 void TopMenuHandler_CasterList(TopMenu topmenu, TopMenuAction action, TopMenuObject topobj_id, int param, char[] buffer, int maxlength)
 {
-	HandleTopMenuAction(action, param, buffer, maxlength, "List", view_as<Function>(TopMenuSelect_CasterList));
+	HandleTopMenuAction(action, param, buffer, maxlength, "MenuList", view_as<Function>(TopMenuSelect_CasterList));
 }
 
 void TopMenuHandler_CasterRemove(TopMenu topmenu, TopMenuAction action, TopMenuObject topobj_id, int param, char[] buffer, int maxlength)
 {
-	HandleTopMenuAction(action, param, buffer, maxlength, "Remove", view_as<Function>(TopMenuSelect_CasterRemove));
+	HandleTopMenuAction(action, param, buffer, maxlength, "MenuRemove", view_as<Function>(TopMenuSelect_CasterRemove));
 }
 
 void TopMenuHandler_CasterClear(TopMenu topmenu, TopMenuAction action, TopMenuObject topobj_id, int param, char[] buffer, int maxlength)
 {
-	HandleTopMenuAction(action, param, buffer, maxlength, "Clear", view_as<Function>(TopMenuSelect_CasterClear));
+	HandleTopMenuAction(action, param, buffer, maxlength, "MenuClear", view_as<Function>(TopMenuSelect_CasterClear));
 }
 
 void TopMenuHandler_WhitelistRegister(TopMenu topmenu, TopMenuAction action, TopMenuObject topobj_id, int param, char[] buffer, int maxlength)
 {
-	HandleTopMenuAction(action, param, buffer, maxlength, "Register", view_as<Function>(TopMenuSelect_WhitelistRegister));
+	HandleTopMenuAction(action, param, buffer, maxlength, "MenuAllow", view_as<Function>(TopMenuSelect_WhitelistRegister));
 }
 
 void TopMenuHandler_WhitelistList(TopMenu topmenu, TopMenuAction action, TopMenuObject topobj_id, int param, char[] buffer, int maxlength)
 {
-	HandleTopMenuAction(action, param, buffer, maxlength, "List", view_as<Function>(TopMenuSelect_WhitelistList));
+	HandleTopMenuAction(action, param, buffer, maxlength, "MenuList", view_as<Function>(TopMenuSelect_WhitelistList));
 }
 
 void TopMenuHandler_WhitelistRemove(TopMenu topmenu, TopMenuAction action, TopMenuObject topobj_id, int param, char[] buffer, int maxlength)
 {
-	HandleTopMenuAction(action, param, buffer, maxlength, "Remove", view_as<Function>(TopMenuSelect_WhitelistRemove));
+	HandleTopMenuAction(action, param, buffer, maxlength, "MenuRemove", view_as<Function>(TopMenuSelect_WhitelistRemove));
 }
 
 void TopMenuHandler_WhitelistClear(TopMenu topmenu, TopMenuAction action, TopMenuObject topobj_id, int param, char[] buffer, int maxlength)
 {
-	HandleTopMenuAction(action, param, buffer, maxlength, "Clear", view_as<Function>(TopMenuSelect_WhitelistClear));
+	HandleTopMenuAction(action, param, buffer, maxlength, "MenuClear", view_as<Function>(TopMenuSelect_WhitelistClear));
 }
 
 void HandleTopMenuAction(TopMenuAction action, int client, char[] buffer, int maxlength, const char[] title, Function fnSelect)
@@ -237,7 +237,7 @@ void HandleTopMenuAction(TopMenuAction action, int client, char[] buffer, int ma
 	{
 		case TopMenuAction_DisplayOption:
 		{
-			Format(buffer, maxlength, "%s", title);
+			FormatEx(buffer, maxlength, "%T", title, client);
 		}
 		case TopMenuAction_SelectOption:
 		{
@@ -448,7 +448,7 @@ Action aCasterRegCmd(int iClient, int iArgs)
 {
 	if (iArgs == 0)
 	{
-		CReplyToCommand(iClient, "%t %t: sm_caster <#userid|name|steamid>", "Prefix", "Use");
+		CReplyToCommand(iClient, "%t %t: sm_caster %t", "Prefix", "Use", "CasterTarget");
 		return Plugin_Handled;
 	}
 
@@ -581,7 +581,7 @@ void vRegister(int iClient, int iTarget, int accountId, const char[] szDisplayNa
 void vDisplayRegMenu(int iClient, eTypeList eList)
 {
 	char szTitle[100];
-	Format(szTitle, sizeof(szTitle), "%t", "MenuPlayersList");
+	FormatEx(szTitle, sizeof(szTitle), "%T", "MenuPlayersList", iClient);
 	Menu hMenu = new Menu(iRegMenuHandler);
 	hMenu.SetTitle(szTitle);
 	vListTargets(hMenu, eList);
@@ -698,21 +698,21 @@ Action aListCmd(int iClient, eTypeList type)
 		case kCaster:
 		{
 			StringMapSnapshot hSnapshot = g_smCaster.Snapshot();
-			PrintSnapshotList(iClient, hSnapshot, "/***********[Casters]***********\\", ">* Total Casters: %i");
+			PrintSnapshotList(iClient, hSnapshot, "MenuActive");
 		}
 		case kWhite:
 		{
 			StringMapSnapshot hSnapshot = g_smWhitelist.Snapshot();
-			PrintSnapshotList(iClient, hSnapshot, "/***********[Whitelist]***********\\", ">* Total Whitelist: %i");
+			PrintSnapshotList(iClient, hSnapshot, "MenuAllowed");
 		}
 	}
 
 	return Plugin_Handled;
 }
 
-void PrintSnapshotList(int iClient, StringMapSnapshot hSnapshot, const char[] sHeader, const char[] sTotalLabel)
+void PrintSnapshotList(int iClient, StringMapSnapshot hSnapshot, const char[] sHeader)
 {
-	PrintToConsole(iClient, sHeader);
+	PrintToConsole(iClient, "/***********[%T]***********\\", sHeader, iClient);
 
 	char szAuthID[128];
 	int
@@ -728,7 +728,7 @@ void PrintSnapshotList(int iClient, StringMapSnapshot hSnapshot, const char[] sH
 		else
 			PrintToConsole(iClient, "AuthID: %s [%N]", szAuthID, iTarget);
 	}
-	PrintToConsole(iClient, sTotalLabel, iLen);
+	PrintToConsole(iClient, ">* %T", "ListCount", iClient, iLen);
 
 	delete hSnapshot;
 }
@@ -752,7 +752,7 @@ Action aCasterRemoveCmd(int iClient, int iArgs)
 {
 	if (iArgs == 0)
 	{
-		CReplyToCommand(iClient, "%t %t: sm_caster_rm <#userid|name|steamid>", "Prefix", "Use");
+		CReplyToCommand(iClient, "%t %t: sm_caster_rm %t", "Prefix", "Use", "CasterTarget");
 		return Plugin_Handled;
 	}
 
@@ -1015,7 +1015,7 @@ Action aWhitelistRegCmd(int iClient, int iArgs)
 {
 	if (iArgs == 0)
 	{
-		CReplyToCommand(iClient, "%t %t: sm_caster_wl <#userid|name|steamid>", "Prefix", "Use");
+		CReplyToCommand(iClient, "%t %t: sm_caster_wl %t", "Prefix", "Use", "CasterTarget");
 		return Plugin_Handled;
 	}
 
@@ -1046,7 +1046,7 @@ Action aWhitelistRemoveCmd(int iClient, int iArgs)
 {
 	if (iArgs == 0)
 	{
-		CReplyToCommand(iClient, "%t %t: sm_caster_wl_rm <#userid|name|steamid>", "Prefix", "Use");
+		CReplyToCommand(iClient, "%t %t: sm_caster_wl_rm %t", "Prefix", "Use", "CasterTarget");
 		return Plugin_Handled;
 	}
 

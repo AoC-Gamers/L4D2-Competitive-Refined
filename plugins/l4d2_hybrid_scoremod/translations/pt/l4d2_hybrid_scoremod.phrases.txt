@@ -1,0 +1,124 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt"		"[{olive}Bônus{default}]"
+	}
+
+	"RoundBonusSummary"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.1f},{5:s}"
+		"pt"		"{teamcolor}Rodada #{green}{1}{teamcolor}: {green}{2}{teamcolor}/{green}{3}{default} ({olive}{4:.1f}%%{default}) {olive}[ {5}{olive} ]{default}"
+	}
+
+	"RoundBonusSummaryCustom"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.1f},{5:s},{6:s}"
+		"pt"		"{teamcolor}Rodada #{green}{1}{teamcolor}: {green}{2}{teamcolor}/{green}{3}{default} ({olive}{4:.1f}%%{default}) {olive}[ {5}{olive} | Extra {olive}{6}{olive} ]{default}"
+	}
+
+	"RoundBonusFull"
+	{
+		"#format"	"{1:d},{2:d},{3:.1f},{4:d},{5:.1f},{6:d},{7:.1f},{8:d},{9:.1f}"
+		"pt"		"{teamcolor}Rodada #{green}{1}{teamcolor}: {green}{2}{default} ({olive}{3:.1f}%%{default}) {teamcolor}[ Vida {green}{4}{default} ({olive}{5:.1f}%%{default}) {teamcolor}| Dano {green}{6}{default} ({olive}{7:.1f}%%{default}) {teamcolor}| Pills {green}{8}{default} ({olive}{9:.1f}%%{default}) ]{default}"
+	}
+
+	"RoundBonusFullCustom"
+	{
+		"#format"	"{1:d},{2:d},{3:.1f},{4:d},{5:.1f},{6:d},{7:.1f},{8:d},{9:.1f},{10:s},{11:s}"
+		"pt"		"{teamcolor}Rodada #{green}{1}{teamcolor}: {green}{2}{default} ({olive}{3:.1f}%%{default}) {teamcolor}[ Vida {green}{4}{default} ({olive}{5:.1f}%%{default}) {teamcolor}| Dano {green}{6}{default} ({olive}{7:.1f}%%{default}) {teamcolor}| Pills {green}{8}{default} ({olive}{9:.1f}%%{default}) {teamcolor}| Extra {olive}{10}{default} ({olive}{11}{default}){teamcolor} ]{default}"
+	}
+
+	"RoundBonusLite"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.1f}"
+		"pt"		"{teamcolor}Rodada #{green}{1}{teamcolor}: {green}{2}{teamcolor}/{green}{3}{default} ({olive}{4:.1f}%%{default})"
+	}
+
+	"RoundBonusLiteCustom"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.1f},{5:s}"
+		"pt"		"{teamcolor}Rodada #{green}{1}{teamcolor}: {green}{2}{teamcolor}/{green}{3}{default} ({olive}{4:.1f}%%{default}) {teamcolor}[ Extra {olive}{5}{teamcolor} ]{default}"
+	}
+
+	"RoundBonusSimplePrevious"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.1f}"
+		"pt"		"{teamcolor}Rodada #{green}{1}{teamcolor}: {green}{2}{teamcolor}/{green}{3}{default} ({olive}{4:.1f}%%{default})"
+	}
+
+	"RoundBonusSimple"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.1f},{5:.0f},{6:.0f},{7:.0f}"
+		"pt"		"{teamcolor}Rodada #{green}{1}{teamcolor}: {green}{2}{teamcolor}/{green}{3}{default} ({olive}{4:.1f}%%{default}) {teamcolor}[ Vida {olive}{5:.0f}%%{teamcolor} | Dano {olive}{6:.0f}%%{teamcolor} | Pills {olive}{7:.0f}%%{teamcolor} ]{default}"
+	}
+
+	"RoundBonusSimpleCustom"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.1f},{5:.0f},{6:.0f},{7:.0f},{8:s}"
+		"pt"		"{teamcolor}Rodada #{green}{1}{teamcolor}: {green}{2}{teamcolor}/{green}{3}{default} ({olive}{4:.1f}%%{default}) {teamcolor}[ Vida {olive}{5:.0f}%%{teamcolor} | Dano {olive}{6:.0f}%%{teamcolor} | Pills {olive}{7:.0f}%%{teamcolor} | Extra {olive}{8}{teamcolor} ]{default}"
+	}
+
+	"MapInfoTitle"
+	{
+		"#format"	"{1:d},{2:d}"
+		"pt"		"Mapa :: {green}{1}v{2}{default}"
+	}
+
+	"MapInfoDistance"
+	{
+		"#format"	"{1:d}"
+		"pt"		"Distância: {green}{1}{default}"
+	}
+
+	"MapInfoTotalBonus"
+	{
+		"#format"	"{1:d}"
+		"pt"		"Bônus total: {green}{1}{default} <{olive}100.0%%{default}>"
+	}
+
+	"MapInfoHealthBonus"
+	{
+		"#format"	"{1:d},{2:.1f}"
+		"pt"		"Bônus de vida: {green}{1}{default} <{olive}{2:.1f}%%{default}>"
+	}
+
+	"MapInfoDamageBonus"
+	{
+		"#format"	"{1:d},{2:.1f}"
+		"pt"		"Bônus de dano: {green}{1}{default} <{olive}{2:.1f}%%{default}>"
+	}
+
+	"MapInfoPillsBonus"
+	{
+		"#format"	"{1:d},{2:d},{3:.1f}"
+		"pt"		"Bônus de pills: {green}{1}{default} (máx. {green}{2}{default}) <{olive}{3:.1f}%%{default}>"
+	}
+
+	"MapInfoTiebreaker"
+	{
+		"#format"	"{1:d}"
+		"pt"		"Desempate: {green}{1}{default}"
+	}
+
+	"TiebreakerScores"
+	{
+		"#format"	"{1:d},{2:d}"
+		"pt"		"{olive}DESEMPATE{default}: Equipe {green}#1{default} - {green}{1}{default}, Equipe {green}#2{default} - {green}{2}{default}"
+	}
+
+	"TiebreakerEqual"
+	{
+		"pt"		"Os dois times tiveram o mesmo desempenho. A rodada terminou empatada."
+	}
+
+	"TeamWiped"
+	{
+		"pt"		"{olive}wipe{default}"
+	}
+
+	"BonusDepleted"
+	{
+		"pt"		"{olive}bônus esgotado{default}"
+	}
+}

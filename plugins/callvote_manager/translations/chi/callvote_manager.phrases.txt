@@ -1,0 +1,211 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"chi"		"[{olive}CallVote{default}]"
+	}
+
+	"ValidClientOnly"
+	{
+		"chi"		"请在游戏内发起投票。"
+	}
+
+	"TryAgain"
+	{
+		"#format"	"{1:i}"
+		"chi"		"暂时无法发起投票，请在{1}秒后重试！"
+	}
+
+	"ChangeDifficulty"
+	{
+		"#format"	"{1:N},{2:s}"
+		"chi"		"{green}{1}{default}发起投票{olive}更改难度{default}：{green}{2}{default}"
+	}
+
+	"ChangeMission"
+	{
+		"#format"	"{1:N},{2:s}"
+		"chi"		"{green}{1}{default}发起投票{olive}更改战役{default}：{green}{2}{default}"
+	}
+
+	"ChangeChapter"
+	{
+		"#format"	"{1:N},{2:s}"
+		"chi"		"{green}{1}{default}发起投票{olive}更改章节{default}：{green}{2}{default}"
+	}
+
+	"ChangeAllTalk"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"chi"		"{green}{1}{default}发起投票：{olive}{2}{default}，{green}{3}{default}"
+	}
+
+	"VoteDisabled"
+	{
+		"chi"		"此类投票已{red}禁用{default}。"
+	}
+
+	"SourceTVKick"
+	{
+		"chi"		"不能{red}踢出{default} {olive}SourceTV{default} 机器人"
+	}
+
+	"BotKick"
+	{
+		"chi"		"不能{red}踢出{default}机器人"
+	}
+
+	"KickSelf"
+	{
+		"chi"		"不能{red}踢出{default}自己"
+	}
+
+	"KickDifferentTeam"
+	{
+		"chi"		"只能{red}踢出{default}{olive}同队{default}玩家"
+	}
+
+	"Immunity"
+	{
+		"chi"		"不能{red}踢出{default}该玩家"
+	}
+
+	"ImmunityTarget"
+	{
+		"#format"	"{1:N}"
+		"chi"		"{1}试图{red}踢出{default}你"
+	}
+
+	"SpecVote"
+	{
+		"chi"		"{olive}旁观{default}时不能发起投票"
+	}
+
+	"SameDifficulty"
+	{
+		"chi"		"当前已是该难度"
+	}
+
+	"VoteCastAnon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{olive}{1}{default}：{2}"
+	}
+
+	"VoteCast"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"chi"		"来自{olive}{2}{default}队的{green}{1}{default}：{3}"
+	}
+
+	"InvalidTarget"
+	{
+		"chi"		"踢出投票的目标无效"
+	}
+
+	"VoteNotAllowedInGameMode"
+	{
+		"chi"		"此模式未启用该类投票"
+	}
+
+	"KickVote"
+	{
+		"#format"	"{1:N},{2:N}"
+		"chi"		"{green}{1}{default}发起投票{olive}踢出{default}{green}{2}{default}"
+	}
+
+	"RestartVote"
+	{
+		"#format"	"{1:N},{2:s}"
+		"chi"		"{green}{1}{default}发起投票：{olive}{2}{default}"
+	}
+
+	"LobbyVote"
+	{
+		"#format"	"{1:N}"
+		"chi"		"{green}{1}{default}发起投票{olive}返回大厅{default}"
+	}
+
+	"AllTalkLabel"
+	{
+		"chi"		"切换全员语音"
+	}
+
+	"StateEnabled"
+	{
+		"chi"		"已启用"
+	}
+
+	"StateDisabled"
+	{
+		"chi"		"已禁用"
+	}
+
+	"RestartCampaignLabel"
+	{
+		"chi"		"重新开始战役"
+	}
+
+	"RestartRoundLabel"
+	{
+		"chi"		"重启回合"
+	}
+
+	"RestartChapterLabel"
+	{
+		"chi"		"重启章节"
+	}
+
+	"RestartGameLabel"
+	{
+		"chi"		"重启游戏"
+	}
+
+	"TeamSurvivor"
+	{
+		"chi"		"生还者"
+	}
+
+	"TeamInfected"
+	{
+		"chi"		"感染者"
+	}
+
+	"TeamSpectator"
+	{
+		"chi"		"旁观者"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"chi"		"{1} | 安装模式：{2} | API 版本：{3}"
+	}
+
+	"LocalizerStart"
+	{
+		"chi"		"正在转换语言文件……"
+	}
+
+	"LocalizerWait"
+	{
+		"chi"		"服务器可能会短暂卡顿。"
+	}
+
+	"LocalizerOnce"
+	{
+		"chi"		"此操作只需执行一次。"
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"chi"		"待处理文件数：{1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"chi"		"已解码 [{1}/{2}]：{3}"
+	}
+}

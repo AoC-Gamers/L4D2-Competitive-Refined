@@ -26,11 +26,11 @@
 	}
 	"TrainTankStatic"
 	{
-		"pt"	"Estático"
+		"pt"	"Spawn fixo"
 	}
 	"BrideWitchStatic"
 	{
-		"pt"	"Estática"
+		"pt"	"Spawn fixo"
 	}
 	"WitchValues"
 	{

@@ -1,5 +1,17 @@
 # Hyper-V HUD Manager changelog
 
+## 3.10.6 — 2026-12-26
+
+- Distinguish the Tank controller, pass count and remaining control in the spectator HUD. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.
+
+## 3.10.5 — 2026-12-26
+
+- Shorten spectator HUD labels and distinguish the Tank player, pass count and remaining control. Install the updated Spanish phrase file with the plugin.
+
+## 3.10.4 — 2026-12-26
+
+- Complete the Japanese and Korean translations. Install the full translations directory with the plugin.
+
 ## 3.10.3 — 2026-12-26
 
 - Remove the unused BuiltinVotes include and extension requirement.

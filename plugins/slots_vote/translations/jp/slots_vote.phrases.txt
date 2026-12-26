@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"{blue}[{default}定員{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"jp"		"[定員] ゲームに参加してください。"
+	}
+
+	"LimitSlotsAbove"
+	{
+		"jp"		"このサーバーの定員は最大{olive}%i{default}人です。"
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"jp"		"{olive}{1}{default}が定員を{blue}{2}{default}人に変更しました。"
+	}
+
+	"RequiredPlayers"
+	{
+		"jp"		"必要人数より少ない定員にはできません。"
+	}
+
+	"SlotsUsage"
+	{
+		"jp"		"使い方: {olive}!slots{default} <{olive}人数{default}> {blue}|{default} 例: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"jp"		"観戦者は定員変更の投票に参加できません。"
+	}
+
+	"LimitSlots"
+	{
+		"jp"		"定員を%s人にしますか？"
+	}
+
+	"CannotBeStarted"
+	{
+		"jp"		"今は投票を開始できません。"
+	}
+
+	"LimitingSlots"
+	{
+		"jp"		"定員を変更中…"
+	}
+}

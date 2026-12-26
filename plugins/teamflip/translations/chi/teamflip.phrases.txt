@@ -1,0 +1,20 @@
+"Phrases"
+{
+	"SurvivorTeam"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default}随机分到了{lightgreen}生还者{default}阵营！"
+	}
+
+	"InfectedTeam"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default}随机分到了{lightgreen}感染者{default}阵营！"
+	}
+
+	"TeamDelay"
+	{
+		"#format"	"{1:d}"
+		"chi"		"[Teamflip] 别急，请至少等待{1}秒。"
+	}
+}

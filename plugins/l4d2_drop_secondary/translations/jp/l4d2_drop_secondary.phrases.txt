@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"jp"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}エラー{default} - サブ武器の近接スクリプトを特定できません。{olive}プラグイン作者{default}に報告してください。"
+	}
+}

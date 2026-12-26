@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"ko"		"[참고] 클라이언트에서 `r_removedecals` 명령으로 기존 데칼을 지우세요."
+	}
+}

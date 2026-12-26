@@ -2,6 +2,22 @@
 
 **Documentation update.** Remove instructions for the retired `make test-confogl` scheduler simulation. The polling rules and plugin version are unchanged.
 
+## 1.1.5 — 2026-12-26
+
+- Clarify messages about client ConVar limits and reasons for kicks. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.
+
+## 1.1.4 — 2026-12-26
+
+- Revise the Spanish wording for client ConVar limits and reasons for kicks. Install the updated Spanish phrase file with the plugin.
+
+## 1.1.3 — 2026-12-26
+
+- Complete the Japanese and Korean translations. Localize the tracking prefix in Simplified Chinese, Spanish and Brazilian Portuguese. Install the full translations directory with the plugin.
+
+## 1.1.2 — 2026-12-26
+
+- Move Spanish, Chinese and Portuguese messages to `translations/es/`, `translations/chi/` and `translations/pt/`. Install the language folders with the English base file.
+
 ## 1.1.1 — 2026-12-19
 
 - Silence public kick announcements when `sm_cvar_tracking_show_reason` is `0`. Remove the name-only translation. The default remains `1`.

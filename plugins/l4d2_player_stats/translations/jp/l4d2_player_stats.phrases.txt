@@ -1,0 +1,1063 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"[{olive}統計{default}]"
+	}
+
+	"PinDamageReport"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"jp"		"{red}{1}{default}（{2}）に{green}{3}{default}ダメージを与えました。"
+	}
+
+	"StatsUnavailable"
+	{
+		"jp"		"ラウンドの統計はまだありません。"
+	}
+
+	"CompetitiveCommandOnly"
+	{
+		"jp"		"対戦またはスカベンジでのみ使用できます。"
+	}
+
+	"RoundSnapshotUnavailable"
+	{
+		"jp"		"ラウンドの記録はありません。"
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"jp"		"コンソールに情報を送信しました。"
+	}
+
+	"HelpHeader"
+	{
+		"jp"		"==== L4D2 プレイヤー統計ヘルプ ===="
+	}
+
+	"HelpCoreOnly"
+	{
+		"jp"		"PlayerStats の基本コマンド:"
+	}
+
+	"HelpCommandMVPCurrent"
+	{
+		"jp"		"sm_stats_mvp - 今ラウンドのMVP概要を表示。"
+	}
+
+	"HelpCommandMVPRank"
+	{
+		"jp"		"sm_stats_rank - 自分の現在順位と総合順位表を表示。"
+	}
+
+	"HelpCommandMVPAcc"
+	{
+		"jp"		"sm_stats_acc - 今ラウンドの命中率を表示。"
+	}
+
+	"HelpCommandMVPUtils"
+	{
+		"jp"		"sm_stats_utils - 今ラウンドの投てき物の使用状況を表示。"
+	}
+
+	"HelpCommandMVPItems"
+	{
+		"jp"		"sm_stats_items - 今ラウンドの消耗品使用状況を表示。"
+	}
+
+	"HelpCommandMVPSupport"
+	{
+		"jp"		"sm_stats_support - 今ラウンドの支援統計を表示。"
+	}
+
+	"HelpCommandMVPScavenge"
+	{
+		"jp"		"sm_stats_scavenge - 今ラウンドのスカベンジ固有の統計を表示。"
+	}
+
+	"HelpCommandMVPInfect"
+	{
+		"jp"		"sm_stats_infect - このハーフの感染者の拘束・支援記録を表示。"
+	}
+
+	"HelpCommandMVPTank"
+	{
+		"jp"		"sm_stats_tank - このハーフの各Tankの成績を表示。"
+	}
+
+	"HelpCommandMVPHelp"
+	{
+		"jp"		"sm_stats_help - コンソールにこのヘルプを表示。"
+	}
+
+	"HelpOptionalSeries"
+	{
+		"jp"		"sm_stats_series を使うには追加プラグイン l4d2_player_stats_series が必要です。"
+	}
+
+	"ModeNameUnknown"
+	{
+		"jp"		"不明"
+	}
+
+	"ModeNameCoop"
+	{
+		"jp"		"協力"
+	}
+
+	"ModeNameVersus"
+	{
+		"jp"		"対戦"
+	}
+
+	"ModeNameScavenge"
+	{
+		"jp"		"スカベンジ"
+	}
+
+	"ModeNameSurvival"
+	{
+		"jp"		"サバイバル"
+	}
+
+	"RoundMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"jp"		"{blue}[{olive}SI MVP{blue}] {olive}{1}{blue} 特殊感染者へのダメージ {green}{2}{blue} [{green}{3}%%{blue}]"
+	}
+
+	"RoundMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"jp"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} 通常感染者撃破 {green}{2}{blue} [{green}{3}%%{blue}]"
+	}
+
+	"RoundLVPFF"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"jp"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} 味方へのダメージ {green}{2}{blue} [{green}{3}%%{blue}]"
+	}
+
+	"RoundNoFF"
+	{
+		"jp"		"{blue}[{olive}FF LVP{blue}] {green}味方への攻撃なし。"
+	}
+
+	"RoundMVPInfected"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} 拘束ダメージ {green}{2}{blue}。"
+	}
+
+	"RoundSupportInfected"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"jp"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} 嘔吐 {green}{2}{blue}、酸ダメージ {green}{3}{blue}。"
+	}
+
+	"YourRankDamage"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"jp"		"{blue}[{olive}SI Rank{blue}] #{green}{1}{blue} 合計ダメージ {green}{2}{blue} [{green}{3}%%{blue}]"
+	}
+
+	"YourRankCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"jp"		"{blue}[{olive}CI Rank{blue}] #{green}{1}{blue} 通常感染者撃破 {green}{2}{blue} [{green}{3}%%{blue}]"
+	}
+
+	"YourRankFF"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"jp"		"{blue}[{olive}FF Rank{blue}] #{green}{1}{blue} 味方へのダメージ {green}{2}{blue} [{green}{3}%%{blue}]"
+	}
+
+	"HistoryTitleCampaignMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"jp"		"{1} - キャンペーンのラウンド別概要 -- 挑戦 {2} -- {3}"
+	}
+
+	"HistoryTitleCampaignAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{1} - キャンペーンのラウンド別概要 -- 挑戦 {2} -- 全マップ"
+	}
+
+	"HistoryTitleSeriesMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"jp"		"{1} - シリーズのラウンド別概要 -- シリーズ {2} -- {3}"
+	}
+
+	"HistoryTitleSeriesAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{1} - シリーズのラウンド別概要 -- シリーズ {2} -- 全マップ"
+	}
+
+	"HistoryTitleScavengeMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"jp"		"{1} - スカベンジのハーフ別概要 -- 試合 {2} -- {3}"
+	}
+
+	"HistoryTitleScavengeAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{1} - スカベンジのハーフ別概要 -- 試合 {2} -- 全マップ"
+	}
+
+	"HistoryTitleSurvivalMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"jp"		"{1} - サバイバルの挑戦別概要 -- セット {2} -- {3}"
+	}
+
+	"HistoryTitleSurvivalAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{1} - サバイバルの挑戦別概要 -- セット {2} -- 全マップ"
+	}
+
+	"HistoryTitleSessionMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"jp"		"{1} - ラウンド別概要 -- セッション {2} -- {3}"
+	}
+
+	"HistoryTitleSessionAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{1} - ラウンド別概要 -- セッション {2} -- 全マップ"
+	}
+
+	"HistorySummaryCampaign"
+	{
+		"#format"	"{1:d}"
+		"jp"		"キャンペーン記録: {1}"
+	}
+
+	"HistorySummarySeries"
+	{
+		"#format"	"{1:d}"
+		"jp"		"シリーズのラウンド数: {1}"
+	}
+
+	"HistorySummaryScavenge"
+	{
+		"#format"	"{1:d}"
+		"jp"		"スカベンジのハーフ数: {1}"
+	}
+
+	"HistorySummarySurvival"
+	{
+		"#format"	"{1:d},{2:s}"
+		"jp"		"生存挑戦: {1} | 最長時間: {2}"
+	}
+
+	"HistorySummaryGeneric"
+	{
+		"#format"	"{1:d}"
+		"jp"		"履歴件数: {1}"
+	}
+
+	"HistoryCampaignScore"
+	{
+		"#format"	"{1:d},{2:d}"
+		"jp"		"キャンペーン得点 A/B: {1} / {2}"
+	}
+
+	"PanelTitleAccuracyStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{1} - 命中率 -- ラウンド {2}"
+	}
+
+	"PanelLegendAccuracyHitsShotsPercent"
+	{
+		"jp"		"見方: 命中数/発射数（命中率）"
+	}
+
+	"PanelTitleMolotovStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{1} - 火炎びん統計 -- ラウンド {2}"
+	}
+
+	"PanelTitleBileStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{1} - 胆汁統計 -- ラウンド {2}"
+	}
+
+	"PanelTitlePipeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{1} - パイプ爆弾統計 -- ラウンド {2}"
+	}
+
+	"PanelTitleInfectedGrab"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{1} - 感染者の拘束 -- ラウンド {2}"
+	}
+
+	"PanelTotalsInfectedGrab"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"jp"		"合計: ダメージ {1} | 舌拘束 {2} | 拘束 {3}"
+	}
+
+	"PanelTitleInfectedSupport"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{1} - 感染者の支援 -- ラウンド {2}"
+	}
+
+	"PanelTitleSiKillAssistBreakdown"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{1} - 特殊撃破・アシスト内訳 -- ラウンド {2}"
+	}
+
+	"PanelTitleBossDamageDetail"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{1} - ボスダメージ内訳 -- ラウンド {2}"
+	}
+
+	"PanelTotalsInfectedSupport"
+	{
+		"#format"	"{1:d},{2:d}"
+		"jp"		"合計: 胆汁命中 {1} | 酸ダメージ {2}"
+	}
+
+	"PanelTitleTankStats"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"jp"		"{1} - Tank（{3}体目） -- ラウンド {2}"
+	}
+
+	"PanelTotalsTank"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"jp"		"合計: ダメージ {1} | ダウン {2} | 死亡 {3}"
+	}
+
+	"PanelTitleConsumableStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{1} - 消耗品統計 -- ラウンド {2}"
+	}
+
+	"PanelTitleSupportStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{1} - 支援統計 -- ラウンド {2}"
+	}
+
+	"PanelTitleScavengeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{1} - スカベンジ統計 -- ラウンド {2}"
+	}
+
+	"PanelTitleGlobalRank"
+	{
+		"#format"	"{1:s}"
+		"jp"		"{1} - 総合順位"
+	}
+
+	"PanelGlobalRankPlayer"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"プレイヤー: {1} | ラウンド {2}"
+	}
+
+	"PanelTitleRound"
+	{
+		"#format"	"{1:s},{2:d}"
+		"jp"		"{1} - ラウンド {2}"
+	}
+
+	"PanelTitleRoundTank"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"jp"		"{1} - ラウンド {2} | Tank x{3}"
+	}
+
+	"PanelTitleRoundWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"jp"		"{1} - ラウンド {2} | Witch x{3}"
+	}
+
+	"PanelTitleRoundTankWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:d}"
+		"jp"		"{1} - ラウンド {2} | Tank x{3} | Witch x{4}"
+	}
+
+	"PanelTotalsCombat"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"jp"		"合計: ダメージ {1} | SIキル {2} | CIキル {3} | 誤射 {4}"
+	}
+
+	"PanelTotalsMolotov"
+	{
+		"#format"	"{1:d},{2:d}"
+		"jp"		"合計: 投てき {1} | 着火数 {2}"
+	}
+
+	"PanelTotalsBile"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"jp"		"合計: 投てき {1} | 胆汁付着者 {2} | 胆汁付着Tank {3}"
+	}
+
+	"PanelTotalsPipe"
+	{
+		"#format"	"{1:d}"
+		"jp"		"合計: 投てき {1}"
+	}
+
+	"PanelTotalsConsumables"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"jp"		"合計: 鎮痛剤 {1} | アドレナリン {2} | 救急 {3} | 除細動 {4}"
+	}
+
+	"PanelTotalsSupport"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"jp"		"合計: 治療 {1} | 蘇生 {2} | 救出 {3}"
+	}
+
+	"PanelTotalsScavenge"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"jp"		"合計: 給油 {1} | 落下 {2} | 破壊 {3}"
+	}
+
+	"PanelScavengeGoal"
+	{
+		"#format"	"{1:d}"
+		"jp"		"目標: {1}"
+	}
+
+	"PanelScavengeHalfFirst"
+	{
+		"jp"		"前半"
+	}
+
+	"PanelScavengeHalfSecond"
+	{
+		"jp"		"後半"
+	}
+
+	"PanelScavengeOvertimeYes"
+	{
+		"jp"		"延長: あり"
+	}
+
+	"PanelScavengeOvertimeNo"
+	{
+		"jp"		"延長: なし"
+	}
+
+	"PanelScavengeScoreTiedYes"
+	{
+		"jp"		"同点: はい"
+	}
+
+	"PanelScavengeScoreTiedNo"
+	{
+		"jp"		"同点: いいえ"
+	}
+
+	"PanelSupportHeals"
+	{
+		"jp"		"治療"
+	}
+
+	"PanelSupportRevives"
+	{
+		"jp"		"蘇生"
+	}
+
+	"PanelSupportRescues"
+	{
+		"jp"		"救出"
+	}
+
+	"PanelRoundDuration"
+	{
+		"#format"	"{1:s}"
+		"jp"		"ラウンド時間: {1}"
+	}
+
+	"PanelMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"jp"		"CI MVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelFFLVPNone"
+	{
+		"jp"		"FFなし"
+	}
+
+	"PanelFFLVP"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"jp"		"FF LVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"jp"		"SI MVP: {1} 特殊へのダメージ {2} [{3}%%]"
+	}
+
+	"ColumnRound"
+	{
+		"jp"		"ラウンド"
+	}
+
+	"ColumnRun"
+	{
+		"jp"		"挑戦"
+	}
+
+	"ColumnMap"
+	{
+		"jp"		"マップ"
+	}
+
+	"ColumnTime"
+	{
+		"jp"		"時間"
+	}
+
+	"ColumnSIKills"
+	{
+		"jp"		"SIキル"
+	}
+
+	"ColumnCommon"
+	{
+		"jp"		"CIキル"
+	}
+
+	"ColumnSpecialInfected"
+	{
+		"jp"		"特殊感染者"
+	}
+
+	"ColumnCommonInfected"
+	{
+		"jp"		"通常感染者"
+	}
+
+	"ColumnFriendlyFire"
+	{
+		"jp"		"味方へのダメージ (FF)"
+	}
+
+	"PanelLegendDamageKill"
+	{
+		"jp"		"凡例: ダメージ/撃破"
+	}
+
+	"PanelLegendSiDamageKillBossDamageShots"
+	{
+		"jp"		"凡例: 特殊=ダメージ/撃破、Tank/Witch=ダメージ/発射"
+	}
+
+	"PanelLegendBossDamageHit"
+	{
+		"jp"		"凡例: Tank/Witch=ダメージ/命中"
+	}
+
+	"PanelLegendDamageShots"
+	{
+		"jp"		"凡例: ダメージ/発射"
+	}
+
+	"PanelLegendDamageKillAssistDamage"
+	{
+		"jp"		"凡例: ダメージ/撃破/アシストダメージ"
+	}
+
+	"ColumnDeaths"
+	{
+		"jp"		"死亡"
+	}
+
+	"ColumnIncaps"
+	{
+		"jp"		"ダウン"
+	}
+
+	"ColumnKits"
+	{
+		"jp"		"救急"
+	}
+
+	"ColumnPills"
+	{
+		"jp"		"鎮痛剤"
+	}
+
+	"ColumnRestarts"
+	{
+		"jp"		"再試行"
+	}
+
+	"ColumnPlayer"
+	{
+		"jp"		"プレイヤー"
+	}
+
+	"ColumnAI"
+	{
+		"jp"		"AI"
+	}
+
+	"ColumnMetric"
+	{
+		"jp"		"項目"
+	}
+
+	"ColumnCount"
+	{
+		"jp"		"投てき"
+	}
+
+	"ColumnTotal"
+	{
+		"jp"		"合計"
+	}
+
+	"ColumnPoured"
+	{
+		"jp"		"給油"
+	}
+
+	"ColumnDropped"
+	{
+		"jp"		"落下"
+	}
+
+	"ColumnDestroyed"
+	{
+		"jp"		"破壊"
+	}
+
+	"ColumnIgnited"
+	{
+		"jp"		"着火数"
+	}
+
+	"ColumnSmoker"
+	{
+		"jp"		"Smoker"
+	}
+
+	"ColumnHunter"
+	{
+		"jp"		"Hunter"
+	}
+
+	"ColumnJockey"
+	{
+		"jp"		"Jockey"
+	}
+
+	"ColumnCharger"
+	{
+		"jp"		"Charger"
+	}
+
+	"ColumnTongues"
+	{
+		"jp"		"舌による拘束"
+	}
+
+	"ColumnPounces"
+	{
+		"jp"		"飛びかかり"
+	}
+
+	"ColumnRides"
+	{
+		"jp"		"騎乗"
+	}
+
+	"ColumnBoomerHits"
+	{
+		"jp"		"胆汁命中"
+	}
+
+	"ColumnSpit"
+	{
+		"jp"		"酸"
+	}
+
+	"ColumnShotgun"
+	{
+		"jp"		"ショットガン"
+	}
+
+	"ColumnSmgRifle"
+	{
+		"jp"		"SMG/ライフル"
+	}
+
+	"ColumnSmgGroup"
+	{
+		"jp"		"SMG"
+	}
+
+	"ColumnRifleGroup"
+	{
+		"jp"		"ライフル"
+	}
+
+	"ColumnSniper"
+	{
+		"jp"		"狙撃銃"
+	}
+
+	"ColumnPistol"
+	{
+		"jp"		"ピストル"
+	}
+
+	"ColumnShotgunTotal"
+	{
+		"jp"		"ショットガン計"
+	}
+
+	"ColumnSmgTotal"
+	{
+		"jp"		"SMG計"
+	}
+
+	"ColumnRifleTotal"
+	{
+		"jp"		"ライフル計"
+	}
+
+	"ColumnSniperTotal"
+	{
+		"jp"		"狙撃銃計"
+	}
+
+	"ColumnPistolTotal"
+	{
+		"jp"		"ピストル計"
+	}
+
+	"ColumnMolo"
+	{
+		"jp"		"火炎びん"
+	}
+
+	"ColumnPipe"
+	{
+		"jp"		"パイプ爆弾"
+	}
+
+	"ColumnBile"
+	{
+		"jp"		"胆汁"
+	}
+
+	"ColumnIgn"
+	{
+		"jp"		"着火"
+	}
+
+	"ColumnPlayers"
+	{
+		"jp"		"胆汁付着者"
+	}
+
+	"ColumnTank"
+	{
+		"jp"		"Tank"
+	}
+
+	"ColumnTanksBiled"
+	{
+		"jp"		"胆汁付着Tank"
+	}
+
+	"ColumnAdr"
+	{
+		"jp"		"アドレナリン"
+	}
+
+	"ColumnDefib"
+	{
+		"jp"		"除細動"
+	}
+
+	"ColumnHeals"
+	{
+		"jp"		"治療"
+	}
+
+	"ColumnRev"
+	{
+		"jp"		"蘇生"
+	}
+
+	"ColumnResc"
+	{
+		"jp"		"救出"
+	}
+
+	"ColumnDamage"
+	{
+		"jp"		"ダメージ"
+	}
+
+	"ColumnDamageShort"
+	{
+		"jp"		"ダメージ"
+	}
+
+	"ColumnSI"
+	{
+		"jp"		"SI"
+	}
+
+	"ColumnWitch"
+	{
+		"jp"		"Witch"
+	}
+
+	"ColumnCI"
+	{
+		"jp"		"CI"
+	}
+
+	"ColumnFF"
+	{
+		"jp"		"FF"
+	}
+
+	"ColumnWipe"
+	{
+		"jp"		"全滅"
+	}
+
+	"ColumnPunches"
+	{
+		"jp"		"パンチ"
+	}
+
+	"ColumnRocks"
+	{
+		"jp"		"投石"
+	}
+
+	"ColumnHittables"
+	{
+		"jp"		"飛ばせるオブジェクト"
+	}
+
+	"ColumnSIRank"
+	{
+		"jp"		"SI順位"
+	}
+
+	"ColumnCIRank"
+	{
+		"jp"		"CI順位"
+	}
+
+	"ColumnFFRank"
+	{
+		"jp"		"FF順位"
+	}
+
+	"DuelOnly"
+	{
+		"jp"		"このモードでは1v1レポートは無効です。"
+	}
+
+	"DuelHelp"
+	{
+		"jp"		"!skeets - 1v1のキル、Skeet、Deadstop、命中率を表示。"
+	}
+
+	"DuelTagKills"
+	{
+		"jp"		"{green}キル{default}:"
+	}
+
+	"DuelTagSkeet"
+	{
+		"jp"		"{green}Skeet{default}:"
+	}
+
+	"DuelTagAcc"
+	{
+		"jp"		"{green}命中率{default}:"
+	}
+
+	"DuelDamageKillsCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"jp"		"ダメージ {olive}{1}{default} | キル {olive}{2}{default} | CI {olive}{3}{default}"
+	}
+
+	"DuelDamageKills"
+	{
+		"#format"	"{1:d},{2:d}"
+		"jp"		"ダメージ {olive}{1}{default} | キル {olive}{2}{default}"
+	}
+
+	"DuelKillsCommon"
+	{
+		"#format"	"{1:d},{2:d}"
+		"jp"		"キル {olive}{1}{default} | CI {olive}{2}{default}"
+	}
+
+	"DuelKills"
+	{
+		"#format"	"{1:d}"
+		"jp"		"キル {olive}{1}{default}"
+	}
+
+	"DuelSkeets"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"jp"		"通常Skeet {olive}{1}{default} | Chip skeet {olive}{2}{default} | Deadstop {olive}{3}{default}"
+	}
+
+	"DuelShots"
+	{
+		"#format"	"{1:d}"
+		"jp"		"全射撃 ({blue}{1}%%{default})"
+	}
+
+	"DuelPellets"
+	{
+		"#format"	"{1:d}"
+		"jp"		" | 散弾 ({blue}{1}%%{default})"
+	}
+
+	"DuelMelee"
+	{
+		"#format"	"{1:d}"
+		"jp"		" | 近接 ({blue}{1}%%{default})"
+	}
+
+	"DuelNoShots"
+	{
+		"jp"		"発砲なし"
+	}
+
+	"WeaponUnknown"
+	{
+		"jp"		"不明"
+	}
+
+	"WeaponPump"
+	{
+		"jp"		"ポンプショットガン"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"jp"		"オートショットガン"
+	}
+
+	"WeaponChrome"
+	{
+		"jp"		"クロームショットガン"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"jp"		"SPAS"
+	}
+
+	"WeaponUzi"
+	{
+		"jp"		"Uzi"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"jp"		"消音SMG"
+	}
+
+	"WeaponMP5"
+	{
+		"jp"		"MP5"
+	}
+
+	"WeaponM16"
+	{
+		"jp"		"M-16"
+	}
+
+	"WeaponAK47"
+	{
+		"jp"		"AK-47"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"jp"		"SCAR"
+	}
+
+	"WeaponSG552"
+	{
+		"jp"		"SG552"
+	}
+
+	"WeaponM60"
+	{
+		"jp"		"M60"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"jp"		"ハンティングライフル"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"jp"		"軍用スナイパーライフル"
+	}
+
+	"WeaponAWP"
+	{
+		"jp"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"jp"		"Scout"
+	}
+
+	"WeaponPistol"
+	{
+		"jp"		"ピストル"
+	}
+
+	"WeaponMagnum"
+	{
+		"jp"		"マグナム"
+	}
+}

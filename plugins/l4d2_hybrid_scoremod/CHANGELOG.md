@@ -1,5 +1,21 @@
 # L4D2 Scoremod+ changelog
 
+## 3.0.6 — 2026-12-26
+
+- Align bonus labels with the spectator HUD. Install the updated Simplified Chinese, Brazilian Portuguese and Korean phrase files with the plugin.
+
+## 3.0.5 — 2026-12-26
+
+- Use consistent terminology for wipes, pills and scoring bonuses. Install the updated Spanish phrase file with the plugin.
+
+## 3.0.4 — 2026-12-26
+
+- Complete the Simplified Chinese, Japanese, Korean and Brazilian Portuguese translations. Translate remaining English labels in the Spanish catalog. Install the full translations directory with the plugin.
+
+## 3.0.3 — 2026-12-26
+
+- Translate bonus summaries and survivor status for each recipient. Snapshots use the server language. Install the base and Spanish phrase files with the plugin.
+
 ## 3.0.2 — 2026-12-26
 
 - Expose `L4D2_HYBRID_SCOREMOD_LIBRARY` for library lookups. Share the public enum definitions with the provider.

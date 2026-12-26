@@ -10,7 +10,7 @@
     }
     "NoSnoop"
     {
-        "chi"    "你不应该 {red}窥视{default} Tank！"
+        "chi"    "禁止{red}偷看{default} Tank 的位置！"
     }
     "BecomeSpectator"
     {
@@ -18,7 +18,7 @@
     }
     "WhileCapped"
     {
-        "chi"    "{red}被控时不能切换旁观{default}！"
+        "chi"    "被控时{red}不能切换到旁观{default}！"
     }
     "FixBot"
     {
@@ -26,7 +26,7 @@
     }
     "FixBotConsole"
     {
-        "chi"    "控制台正在尝试 {red}修复 bot 数量{default}"
+        "chi"    "控制台正在尝试{red}调整 bot 数量{default}。"
     }
     "ValidTeams"
     {
@@ -34,6 +34,16 @@
     }
     "CouldNotSwitched"
     {
-        "chi"    "{teamcolor}%N{default} 无法切换，因为目标队伍已满或没有 bot 可接管。"
+        "chi"    "{teamcolor}%N{default} 无法换队。目标队伍已满或没有可接管的 bot。"
+    }
+
+    "SwapTargets"
+    {
+        "chi"		"<玩家1> <玩家2> ... <玩家N>"
+    }
+
+    "SwapTeam"
+    {
+        "chi"		"<队伍编号>"
     }
 }

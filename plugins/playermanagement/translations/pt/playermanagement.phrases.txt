@@ -10,7 +10,7 @@
     }
     "NoSnoop"
     {
-        "pt"    "{default}Você não deve {red}espiar{default} o Tank!"
+        "pt"    "Não vale {red}espiar{default} a posição do Tank!"
     }
     "BecomeSpectator"
     {
@@ -18,7 +18,7 @@
     }
     "WhileCapped"
     {
-        "pt"    "{red}Não é permitido ir para o espectador{default} enquanto estiver capturado!"
+        "pt"    "Você {red}não pode ir para spec{default} enquanto estiver preso por um infectado!"
     }
     "FixBot"
     {
@@ -34,6 +34,16 @@
     }
     "CouldNotSwitched"
     {
-        "pt"    "{teamcolor}%N{default} não pôde ser trocado porque o time de destino está cheio ou não tem um bot para assumir."
+        "pt"    "{teamcolor}%N{default} não pôde trocar de time. O outro time está cheio ou não há bot disponível."
+    }
+
+    "SwapTargets"
+    {
+        "pt"		"<jogador1> <jogador2> ... <jogadorN>"
+    }
+
+    "SwapTeam"
+    {
+        "pt"		"<número do time>"
     }
 }

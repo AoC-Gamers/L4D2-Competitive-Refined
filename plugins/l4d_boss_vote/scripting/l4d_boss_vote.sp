@@ -11,7 +11,7 @@
 #include <l4d2_boss_percents>
 #include <witch_and_tankifier>
 
-#define PLUGIN_VERSION "3.2.10"
+#define PLUGIN_VERSION "3.2.14"
 
 public Plugin myinfo =
 {
@@ -90,7 +90,7 @@ Action VoteBossCmd(int client, int args)
 {
 	if (!client || !IsClientInGame(client))
 	{
-		ReplyToCommand(client, "[Boss Vote] This command can only be used by an in-game player.");
+		ReplyToCommand(client, "%T", "VoteInGame", client);
 		return Plugin_Handled;
 	}
 

@@ -16,7 +16,7 @@ public Plugin myinfo =
 	name		= "Player Management Plugin",
 	author		= "CanadaRox",
 	description = "Player management!  Swap players/teams and spectate!",
-	version		= "7.1.4",
+	version		= "7.1.8",
 	url			= ""
 };
 
@@ -295,7 +295,7 @@ Action Swap_Cmd(int client, int args)
 {
 	if (args < 1)
 	{
-		ReplyToCommand(client, "%t %t: sm_swap <player1> <player2> ... <playerN>", "Tag", "Usage");
+		ReplyToCommand(client, "%t %t: sm_swap %t", "Tag", "Usage", "SwapTargets");
 		return Plugin_Handled;
 	}
 
@@ -336,8 +336,8 @@ Action SwapTo_Cmd(int client, int args)
 {
 	if (args < 2)
 	{
-		ReplyToCommand(client, "%t %t: sm_swapto <teamnum> <player1> <player2> ... <playerN>\n%d = Spectators, %d = Survivors, %d = Infected", "Tag", "Usage", L4D2Team_Spectator, L4D2Team_Survivor, L4D2Team_Infected);
-		ReplyToCommand(client, "%t %t: sm_swapto force <teamnum> <player1> <player2> ... <playerN>\n%d = Spectators, %d = Survivors, %d = Infected", "Tag", "Usage", L4D2Team_Spectator, L4D2Team_Survivor, L4D2Team_Infected);
+		ReplyToCommand(client, "%t %t: sm_swapto %t %t\n%t", "Tag", "Usage", "SwapTeam", "SwapTargets", "ValidTeams", L4D2Team_Spectator, L4D2Team_Survivor, L4D2Team_Infected);
+		ReplyToCommand(client, "%t %t: sm_swapto force %t %t\n%t", "Tag", "Usage", "SwapTeam", "SwapTargets", "ValidTeams", L4D2Team_Spectator, L4D2Team_Survivor, L4D2Team_Infected);
 		return Plugin_Handled;
 	}
 

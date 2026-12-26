@@ -10,23 +10,23 @@
     }
     "NoSnoop"
     {
-        "es"    "No Deberías {red}Espiar{default} al Tanque!"
+        "es"    "{red}No puedes pasar a espectador{default} mientras el Tank esté en juego."
     }
     "BecomeSpectator"
     {
-        "es"    "{teamcolor}%N{default} se ha convertido en espectador!"
+        "es"    "{teamcolor}%N{default} pasó a espectador."
     }
     "WhileCapped"
     {
-        "es"    "{red}No se puede espectar{default} mientras se captura!"
+        "es"    "{red}No puedes pasar a espectador{default} mientras te tenga atrapado un infectado."
     }
     "FixBot"
     {
-        "es"    "{teamcolor}%N{default} está intentando arreglar los contadores de bots"
+        "es"    "{teamcolor}%N{default} está ajustando la cantidad de bots."
     }
     "FixBotConsole"
     {
-        "es"    "La consola está intentando arreglar los {red}contadores de bots{default}"
+        "es"    "La consola está ajustando la {red}cantidad de bots{default}."
     }
     "ValidTeams"
     {
@@ -34,6 +34,16 @@
     }
     "CouldNotSwitched"
     {
-        "es"    "{teamcolor}%N{default} no pudo cambiarse porque el equipo objetivo estaba lleno o no tenía ningún bot para hacerse cargo."
+        "es"    "{teamcolor}%N{default} no pudo cambiar de equipo. El otro equipo está lleno o no tiene bots disponibles."
+    }
+
+    "SwapTargets"
+    {
+        "es"		"<jugador1> <jugador2> ... <jugadorN>"
+    }
+
+    "SwapTeam"
+    {
+        "es"		"<número de equipo>"
     }
 }

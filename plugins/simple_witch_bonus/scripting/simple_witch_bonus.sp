@@ -1,6 +1,7 @@
 #pragma semicolon 1
 
 #include <sourcemod>
+#include <colors>
 #include <sdktools>
 #include <sdkhooks>
 #include <l4d2_penalty_bonus>
@@ -34,7 +35,7 @@ public Plugin:myinfo =
     name = "Simple Witch Kill Bonus",
     author = "Tabun",
     description = "Gives bonus for witches getting killed without doing damage to survivors (uses pbonus).",
-    version = "0.9.3",
+    version = "0.9.6",
     url = "none"
 }
 
@@ -46,6 +47,7 @@ public APLRes:AskPluginLoad2(Handle:myself, bool:late, String:error[], err_max)
 
 public OnPluginStart()
 {
+    LoadTranslations("simple_witch_bonus.phrases");
     HookEvent("witch_spawn", Event_WitchSpawned, EventHookMode_Post);
     HookEvent("witch_killed", Event_WitchKilled, EventHookMode_Post);
 
@@ -135,7 +137,7 @@ stock GiveWitchBonus()
     new iBonus = GetConVarInt(g_hCvarBonus);
     if(GetConVarBool(g_hCvarPrint) == true)
 	{
-        PrintToChatAll("\x01Killing the witch has awarded: \x05%d \x01points!", iBonus);
+        CPrintToChatAll("%t", "WitchBonus", iBonus);
     }
     PBONUS_AddRoundBonus(iBonus, true);
 }

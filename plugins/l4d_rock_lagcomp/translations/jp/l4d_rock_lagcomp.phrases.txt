@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"RockRange"
+	{
+		"#format"	"{1:s},{2:.2f}"
+		"jp"		"武器: {1} | 距離: {2}"
+	}
+
+	"RockHealth"
+	{
+		"#format"	"{1:d}"
+		"jp"		"岩の残りHP: {1}%%"
+	}
+}

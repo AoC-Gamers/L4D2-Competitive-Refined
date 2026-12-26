@@ -1,0 +1,211 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"[{olive}CallVote{default}]"
+	}
+
+	"ValidClientOnly"
+	{
+		"jp"		"ゲーム内から投票を開始してください。"
+	}
+
+	"TryAgain"
+	{
+		"#format"	"{1:i}"
+		"jp"		"今は投票を開始できません。{1}秒後に再試行してください！"
+	}
+
+	"ChangeDifficulty"
+	{
+		"#format"	"{1:N},{2:s}"
+		"jp"		"{green}{1}{default}が{olive}難易度変更{default}の投票を開始: {green}{2}{default}"
+	}
+
+	"ChangeMission"
+	{
+		"#format"	"{1:N},{2:s}"
+		"jp"		"{green}{1}{default}が{olive}キャンペーン変更{default}の投票を開始: {green}{2}{default}"
+	}
+
+	"ChangeChapter"
+	{
+		"#format"	"{1:N},{2:s}"
+		"jp"		"{green}{1}{default}が{olive}チャプター変更{default}の投票を開始: {green}{2}{default}"
+	}
+
+	"ChangeAllTalk"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"jp"		"{green}{1}{default}が{olive}{2}{default}の投票を開始: {green}{3}{default}"
+	}
+
+	"VoteDisabled"
+	{
+		"jp"		"この種類の投票は{red}無効{default}です。"
+	}
+
+	"SourceTVKick"
+	{
+		"jp"		"{olive}SourceTV{default} ボットは{red}キック{default}できません"
+	}
+
+	"BotKick"
+	{
+		"jp"		"ボットは{red}キック{default}できません"
+	}
+
+	"KickSelf"
+	{
+		"jp"		"自分は{red}キック{default}できません"
+	}
+
+	"KickDifferentTeam"
+	{
+		"jp"		"{olive}同じチーム{default}のプレイヤーのみ{red}キック{default}できます"
+	}
+
+	"Immunity"
+	{
+		"jp"		"このプレイヤーは{red}キック{default}できません"
+	}
+
+	"ImmunityTarget"
+	{
+		"#format"	"{1:N}"
+		"jp"		"{1}があなたを{red}キック{default}しようとしました"
+	}
+
+	"SpecVote"
+	{
+		"jp"		"{olive}観戦中{default}は投票を開始できません"
+	}
+
+	"SameDifficulty"
+	{
+		"jp"		"すでにこの難易度です"
+	}
+
+	"VoteCastAnon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"jp"		"{olive}{1}{default}: {2}"
+	}
+
+	"VoteCast"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"jp"		"{olive}{2}{default}チームの{green}{1}{default}: {3}"
+	}
+
+	"InvalidTarget"
+	{
+		"jp"		"キック投票の対象が無効です"
+	}
+
+	"VoteNotAllowedInGameMode"
+	{
+		"jp"		"このモードではこの種類の投票は無効です"
+	}
+
+	"KickVote"
+	{
+		"#format"	"{1:N},{2:N}"
+		"jp"		"{green}{1}{default}が{green}{2}{default}の{olive}キック{default}投票を開始しました"
+	}
+
+	"RestartVote"
+	{
+		"#format"	"{1:N},{2:s}"
+		"jp"		"{green}{1}{default}が投票を開始: {olive}{2}{default}"
+	}
+
+	"LobbyVote"
+	{
+		"#format"	"{1:N}"
+		"jp"		"{green}{1}{default}が{olive}ロビーに戻る{default}投票を開始しました"
+	}
+
+	"AllTalkLabel"
+	{
+		"jp"		"全体ボイスチャットの切り替え"
+	}
+
+	"StateEnabled"
+	{
+		"jp"		"有効"
+	}
+
+	"StateDisabled"
+	{
+		"jp"		"無効"
+	}
+
+	"RestartCampaignLabel"
+	{
+		"jp"		"キャンペーンを最初からやり直す"
+	}
+
+	"RestartRoundLabel"
+	{
+		"jp"		"ラウンドのやり直し"
+	}
+
+	"RestartChapterLabel"
+	{
+		"jp"		"チャプターのやり直し"
+	}
+
+	"RestartGameLabel"
+	{
+		"jp"		"ゲームのやり直し"
+	}
+
+	"TeamSurvivor"
+	{
+		"jp"		"生存者"
+	}
+
+	"TeamInfected"
+	{
+		"jp"		"感染者"
+	}
+
+	"TeamSpectator"
+	{
+		"jp"		"観戦者"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"jp"		"{1} | インストールモード: {2} | API バージョン: {3}"
+	}
+
+	"LocalizerStart"
+	{
+		"jp"		"言語ファイルを変換中…"
+	}
+
+	"LocalizerWait"
+	{
+		"jp"		"サーバーが一時的に停止することがあります。"
+	}
+
+	"LocalizerOnce"
+	{
+		"jp"		"この処理は初回のみです。"
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"jp"		"処理対象のファイル数: {1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"jp"		"デコード完了 [{1}/{2}]: {3}"
+	}
+}

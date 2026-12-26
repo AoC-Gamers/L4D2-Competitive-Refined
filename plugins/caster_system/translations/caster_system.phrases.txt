@@ -259,4 +259,50 @@
 	{
 		"en"		"Spectators were removed by an admin or a successful vote."
 	}
+
+	"MenuActive"
+	{
+		"en"		"Active casters"
+	}
+
+	"MenuAllowed"
+	{
+		"en"		"Authorized casters"
+	}
+
+	"MenuRegister"
+	{
+		"en"		"Register"
+	}
+
+	"MenuAllow"
+	{
+		"en"		"Add to list"
+	}
+
+	"MenuList"
+	{
+		"en"		"Show list"
+	}
+
+	"MenuRemove"
+	{
+		"en"		"Remove"
+	}
+
+	"MenuClear"
+	{
+		"en"		"Clear list"
+	}
+
+	"CasterTarget"
+	{
+		"en"		"<#userid|name|SteamID>"
+	}
+
+	"ListCount"
+	{
+		"#format"	"{1:d}"
+		"en"		"Total: {1}"
+	}
 }

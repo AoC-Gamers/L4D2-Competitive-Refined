@@ -9,7 +9,7 @@ public Plugin myinfo =
 	name        = "8Ball",
 	description = "Simple 8Ball Game Plugin. Works the same as Coinflip / Dice Roll.",
 	author      = "spoon",
-	version     = "1.3.1",
+	version     = "1.3.4",
 	url         = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 

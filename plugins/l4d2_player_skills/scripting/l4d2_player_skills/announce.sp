@@ -71,7 +71,7 @@ bool Announce_IsSmokerTongueReleaseEvent(int eventIndex)
 	return false;
 }
 
-void Announce_BuildChargerInstaKillQualifier(int eventIndex, char[] buffer, int maxlen)
+void Announce_BuildChargerInstaKillQualifier(int eventIndex, int recipient, char[] buffer, int maxlen)
 {
 	buffer[0] = '\0';
 
@@ -85,21 +85,21 @@ void Announce_BuildChargerInstaKillQualifier(int eventIndex, char[] buffer, int 
 
 	if (!g_SkillEvents[eventIndex].wasCarried)
 	{
-		strcopy(parts[partCount++], sizeof(parts[]), "Impacto");
+		FormatEx(parts[partCount++], sizeof(parts[]), "%T", "ChargerImpact", recipient);
 	}
 
 	if (g_SkillEvents[eventIndex].deadlySlam)
 	{
-		strcopy(parts[partCount++], sizeof(parts[]), "Estrellado");
+		FormatEx(parts[partCount++], sizeof(parts[]), "%T", "ChargerSlam", recipient);
 	}
 	else if (g_SkillEvents[eventIndex].fatalFall)
 	{
-		strcopy(parts[partCount++], sizeof(parts[]), "Caida");
+		FormatEx(parts[partCount++], sizeof(parts[]), "%T", "ChargerFall", recipient);
 	}
 
 	if (g_SkillEvents[eventIndex].height > 0.0)
 	{
-		FormatEx(parts[partCount++], sizeof(parts[]), "%.0f Altura", g_SkillEvents[eventIndex].height);
+		FormatEx(parts[partCount++], sizeof(parts[]), "%T", "ChargerHeight", recipient, g_SkillEvents[eventIndex].height);
 	}
 
 	if (partCount <= 0)
@@ -121,24 +121,36 @@ void Announce_BuildChargerInstaKillQualifier(int eventIndex, char[] buffer, int 
 	FormatEx(buffer, maxlen, " {red}({green}%s{red})", joined);
 }
 
-void Announce_PrintRoutedActorLine(int eventIndex, const char[] chatTag, char[] line, bool headshot, int mode)
+void Announce_PrintRoutedActorLine(int recipient, const char[] tag, const char[] line, bool chat)
 {
-	if (Announce_ShouldPrintToChat(mode, headshot))
+	if (chat)
 	{
-		CPrintToChatAll("%s %s", chatTag, line);
+		CPrintToChat(recipient, "%t %s", tag, line);
 		return;
 	}
 
-	int actorClient = Announce_GetActorConsoleClient(eventIndex);
-	if (actorClient <= 0)
-	{
-		return;
-	}
-
-	char plainLine[1024];
-	strcopy(plainLine, sizeof(plainLine), line);
+	char plainLine[1100];
+	FormatEx(plainLine, sizeof(plainLine), "%T %s", "Tag", recipient, line);
 	CRemoveTags(plainLine, sizeof(plainLine));
-	PrintToConsole(actorClient, "[Skill] %s", plainLine);
+	PrintToConsole(recipient, "%s", plainLine);
+}
+
+void Announce_PrintRoutedPhrase(int eventIndex, const char[] tag, int mode, const char[] format, any ...)
+{
+	bool chat = Announce_ShouldPrintToChat(mode, g_SkillEvents[eventIndex].headshot);
+	int actorClient = chat ? 0 : Announce_GetActorConsoleClient(eventIndex);
+	for (int recipient = 1; recipient <= MaxClients; recipient++)
+	{
+		if ((!chat && recipient != actorClient) || !IsClientInGame(recipient) || IsFakeClient(recipient))
+		{
+			continue;
+		}
+
+		char line[512];
+		SetGlobalTransTarget(recipient);
+		VFormat(line, sizeof(line), format, 5);
+		Announce_PrintRoutedActorLine(recipient, tag, line, chat);
+	}
 }
 
 void Announce_ShoveAttempt(int actor, int entity)
@@ -182,9 +194,7 @@ void Announce_ShoveAttempt(int actor, int entity)
 	char actorName[64];
 	GetClientName(actor, actorName, sizeof(actorName));
 
-	char tag[32];
-	FormatEx(tag, sizeof(tag), "%T", "Tag", LANG_SERVER);
-	CPrintToChatAll("%s %t", tag, "ShoveAttempt", actorName, targetName);
+	CPrintToChatAll("%t %t", "Tag", "ShoveAttempt", actorName, targetName);
 }
 
 void Announce_HunterIncapPounce(int hunter, int victim, int damage, float height)
@@ -205,9 +215,7 @@ void Announce_HunterIncapPounce(int hunter, int victim, int damage, float height
 	char victimName[64];
 	GetClientName(victim, victimName, sizeof(victimName));
 
-	char tag[32];
-	FormatEx(tag, sizeof(tag), "%T", "Tag", LANG_SERVER);
-	CPrintToChatAll("%s %t", tag, "HunterIncapPounce", actorName, victimName, damage, height);
+	CPrintToChatAll("%t %t", "Tag", "HunterIncapPounce", actorName, victimName, damage, height);
 }
 
 void Announce_FormatSimpleKillStat(int damage, int count, char[] buffer, int maxlen)
@@ -387,43 +395,50 @@ void Announce_ChargerClawSummary(int charger)
 		}
 	}
 
-	char victimList[256];
-	victimList[0] = '\0';
-	for (int i = 0; i < victimCount; i++)
+	for (int recipient = 1; recipient <= MaxClients; recipient++)
 	{
-		char victimName[64];
-		Detect_GetChargerClawVictimName(charger, victims[i], victimName, sizeof(victimName));
-		if (!Detect_TryResolveChargerClawEntryName(charger, victims[i], victimName, sizeof(victimName)) && victimName[0] == '\0')
+		if (!IsClientInGame(recipient) || IsFakeClient(recipient))
 		{
-			strcopy(victimName, sizeof(victimName), "Desconectado");
+			continue;
 		}
 
-		char segment[96];
-		FormatEx(segment, sizeof(segment), "%s%s (%d/%d)",
-			i == 0 ? "" : ", ",
-			victimName,
-			Detect_GetChargerClawVictimDamage(charger, victims[i]),
-			Detect_GetChargerClawVictimHits(charger, victims[i]));
-		StrCat(victimList, sizeof(victimList), segment);
-	}
+		char victimList[256];
+		victimList[0] = '\0';
+		for (int i = 0; i < victimCount; i++)
+		{
+			char victimName[64];
+			Detect_GetChargerClawVictimName(charger, victims[i], victimName, sizeof(victimName));
+			if (!Detect_TryResolveChargerClawEntryName(charger, victims[i], victimName, sizeof(victimName)) && victimName[0] == '\0')
+			{
+				FormatEx(victimName, sizeof(victimName), "%T", "SkillsDisconnected", recipient);
+			}
 
-	if (otherHits > 0)
-	{
-		char segment[96];
-		FormatEx(segment, sizeof(segment), "%sOtros (%d/%d)",
-			victimCount > 0 ? ", " : "",
-			otherDamage,
-			otherHits);
-		StrCat(victimList, sizeof(victimList), segment);
-	}
+			char segment[96];
+			FormatEx(segment, sizeof(segment), "%s%s (%d/%d)",
+				i == 0 ? "" : ", ",
+				victimName,
+				Detect_GetChargerClawVictimDamage(charger, victims[i]),
+				Detect_GetChargerClawVictimHits(charger, victims[i]));
+			StrCat(victimList, sizeof(victimList), segment);
+		}
 
-	char tag[32];
-	FormatEx(tag, sizeof(tag), "%T", "Tag1", LANG_SERVER);
-	CPrintToChatAll("%s %t", tag,
-		"ChargerClawSummary",
-		actorName,
-		Detect_GetChargerClawTotalHits(charger),
-		victimList);
+		if (otherHits > 0)
+		{
+			char segment[96];
+			FormatEx(segment, sizeof(segment), "%s%T (%d/%d)",
+				victimCount > 0 ? ", " : "",
+				"SkillsOthers", recipient,
+				otherDamage,
+				otherHits);
+			StrCat(victimList, sizeof(victimList), segment);
+		}
+
+		CPrintToChat(recipient, "%t %t", "Tag1",
+			"ChargerClawSummary",
+			actorName,
+			Detect_GetChargerClawTotalHits(charger),
+			victimList);
+	}
 }
 
 void Announce_FormatChargerBowlTargets(int eventIndex, char[] firstName, int firstMaxlen, char[] secondName, int secondMaxlen)
@@ -691,13 +706,6 @@ bool Announce_ShouldAnnounceBoss(int sessionIndex)
 	return false;
 }
 
-void Announce_ReplyCommand(int client, const char[] message, any ...)
-{
-	char buffer[256];
-	VFormat(buffer, sizeof(buffer), message, 3);
-	CReplyToCommand(client, "%s", buffer);
-}
-
 bool Announce_WasCommandInvokedFromChat(int client)
 {
 	return client > 0 && IsValidClient(client) && GetCmdReplySource() == SM_REPLY_TO_CHAT;
@@ -710,7 +718,7 @@ void Announce_NotifyConsoleDelivery(int client)
 		return;
 	}
 
-	Announce_ReplyCommand(client, "%t %t", "Tag", "ConsoleDeliveryNotice");
+	CReplyToCommand(client, "%t %t", "Tag", "ConsoleDeliveryNotice");
 }
 
 // Skill summary helpers.
@@ -734,7 +742,7 @@ void Announce_PrintSkillsSummaryLine(int client, const int counts[L4D2Skill_Size
 
 	if (hasAny)
 	{
-		Announce_ReplyCommand(client, "%t %s", "Tag", line);
+		CReplyToCommand(client, "%t %s", "Tag", line);
 	}
 }
 
@@ -776,27 +784,28 @@ void Announce_RenderSkillsTeamTable(int client, L4DTeam team, int focusClient)
 	ConsolePanel panel;
 	ConsolePanel_Reset(panel);
 	ConsolePanel_SetWidth(panel, 96);
-	ConsolePanel_EnableSafeAscii(panel, true);
+	ConsolePanel_EnableSafeAscii(panel, false);
 
 	char line[192];
-	Format(line, sizeof(line), "Skills -- %s", team == L4DTeam_Survivor ? "Survivors" : "Infected");
+	Format(line, sizeof(line), "%T", team == L4DTeam_Survivor ? "SurvivorSkills" : "InfectedSkills", client);
 	ConsolePanel_AddHeaderLine(panel, line);
 
 	char baseModeName[24];
 	char versusContextName[32];
-	Skills_GetModeBaseName(g_Runtime.baseMode, baseModeName, sizeof(baseModeName));
-	Skills_GetVersusContextName(g_Runtime.versusContext, versusContextName, sizeof(versusContextName));
+	Skills_GetModeBaseName(client, g_Runtime.baseMode, baseModeName, sizeof(baseModeName));
+	Skills_GetVersusContextName(client, g_Runtime.versusContext, versusContextName, sizeof(versusContextName));
 	if (g_Runtime.baseMode == PlayerSkillsGameMode_Versus && g_Runtime.versusContext != PlayerSkillsVersusContext_None)
 	{
-		Format(line, sizeof(line), "Mode: %s | Context: %s", baseModeName, versusContextName);
+		Format(line, sizeof(line), "%T", "SkillsModeContext", client, baseModeName, versusContextName);
 	}
 	else
 	{
-		Format(line, sizeof(line), "Mode: %s", baseModeName);
+		Format(line, sizeof(line), "%T", "SkillsMode", client, baseModeName);
 	}
 	ConsolePanel_AddHeaderLine(panel, line);
 
-	ConsoleTable_AddColumn(panel.table, "Metrica", 18, ConsoleTableAlignment_Left, ConsoleTableCellType_String);
+	FormatEx(line, sizeof(line), "%T", "SkillsMetric", client);
+	ConsoleTable_AddColumn(panel.table, line, 18, ConsoleTableAlignment_Left, ConsoleTableCellType_String);
 
 	int players[MAXPLAYERS + 1];
 	int playerCount = Announce_CollectSortedHumanSkillClients(team, players, sizeof(players));
@@ -821,7 +830,8 @@ void Announce_RenderSkillsTeamTable(int client, L4DTeam team, int focusClient)
 
 	if (hasAiColumn)
 	{
-		ConsoleTable_AddColumn(panel.table, "IA", 11, ConsoleTableAlignment_Right, ConsoleTableCellType_Int);
+		FormatEx(line, sizeof(line), "%T", "SkillsAI", client);
+		ConsoleTable_AddColumn(panel.table, line, 11, ConsoleTableAlignment_Right, ConsoleTableCellType_Int);
 	}
 
 	int lastPrintedGroup = -1;
@@ -848,7 +858,7 @@ void Announce_RenderSkillsTeamTable(int client, L4DTeam team, int focusClient)
 			char groupName[32];
 			if (team == L4DTeam_Survivor)
 			{
-				Announce_GetSurvivorTableGroupName(group, groupName, sizeof(groupName));
+				Announce_GetSurvivorTableGroupName(client, group, groupName, sizeof(groupName));
 			}
 			else
 			{
@@ -871,11 +881,11 @@ void Announce_RenderSkillsTeamTable(int client, L4DTeam team, int focusClient)
 		char metricName[32];
 		if (team == L4DTeam_Survivor)
 		{
-			Announce_GetSurvivorTableFamilyName(family, metricName, sizeof(metricName));
+			Announce_GetSurvivorTableFamilyName(client, family, metricName, sizeof(metricName));
 		}
 		else
 		{
-			Announce_GetInfectedTableFamilyName(family, metricName, sizeof(metricName));
+			Announce_GetInfectedTableFamilyName(client, family, metricName, sizeof(metricName));
 		}
 
 		ConsoleTable_AddStringCell(panel.table, metricName);
@@ -906,37 +916,22 @@ void Announce_GetSkillTag(int eventIndex, char[] buffer, int maxlen)
 	{
 		case 1:
 		{
-			strcopy(buffer, maxlen, "[{olive}★{default}]");
+			strcopy(buffer, maxlen, "Tag1");
 			return;
 		}
 		case 2:
 		{
-			strcopy(buffer, maxlen, "[{olive}★★{default}]");
+			strcopy(buffer, maxlen, "Tag2");
 			return;
 		}
 		case 3:
 		{
-			strcopy(buffer, maxlen, "[{olive}★★★{default}]");
+			strcopy(buffer, maxlen, "Tag3");
 			return;
 		}
 	}
 
-	FormatEx(buffer, maxlen, "%T", "Tag", LANG_SERVER);
-}
-
-void Announce_PrintSimpleKillLine(int eventIndex, const char[] tag, char[] line, bool headshot, int mode, bool finalize = true, bool withTag = true)
-{
-	if (finalize)
-	{
-		StrCat(line, 1024, ".");
-	}
-	if (withTag)
-	{
-		Announce_PrintRoutedActorLine(eventIndex, tag, line, headshot, mode);
-		return;
-	}
-
-	Announce_PrintRoutedActorLine(eventIndex, "", line, headshot, mode);
+	strcopy(buffer, maxlen, "Tag");
 }
 
 void Announce_Skill(int eventId)
@@ -968,12 +963,12 @@ void Announce_Skill(int eventId)
 		case L4D2Skill_HunterSkeet:
 		{
 			char assistList[256];
-			char weaponName[64];
+			char weaponPhrase[64];
 			char actorStat[32];
 			int actorTotalDamage = Announce_GetVisibleActorTotalDamage(eventIndex);
 			int actorTotalShots = g_SkillEvents[eventIndex].shots + g_SkillEvents[eventIndex].actorChipShots;
 			Announce_FormatAssistList(eventIndex, assistList, sizeof(assistList));
-			Skills_GetWeaponDisplayName(g_SkillEvents[eventIndex].actorWeaponId, weaponName, sizeof(weaponName));
+			Skills_GetWeaponPhrase(g_SkillEvents[eventIndex].actorWeaponId, weaponPhrase, sizeof(weaponPhrase));
 			Format(actorStat, sizeof(actorStat), "%d/%d", actorTotalDamage, actorTotalShots);
 
 			if (g_SkillEvents[eventIndex].grenadeLauncher || g_SkillEvents[eventIndex].sniper)
@@ -982,38 +977,36 @@ void Announce_Skill(int eventId)
 				{
 					if (g_SkillEvents[eventIndex].assistsCount > 0)
 					{
-						CPrintToChatAll("%s %t", tag, "HunterSkeetWeaponHeadshotAssist", actorName, victimName, weaponName, actorStat, assistList);
+						CPrintToChatAll("%t %t", tag, "HunterSkeetWeaponHeadshotAssist", actorName, victimName, weaponPhrase, actorStat, assistList);
 					}
 					else
 					{
-						CPrintToChatAll("%s %t", tag, "HunterSkeetWeaponHeadshot", actorName, victimName, weaponName, actorStat);
+						CPrintToChatAll("%t %t", tag, "HunterSkeetWeaponHeadshot", actorName, victimName, weaponPhrase, actorStat);
 					}
 				}
 				else if (g_SkillEvents[eventIndex].perfect)
 				{
-					CPrintToChatAll("%s %t", tag, "HunterSkeetWeaponPerfect", actorName, victimName, weaponName, actorStat);
+					CPrintToChatAll("%t %t", tag, "HunterSkeetWeaponPerfect", actorName, victimName, weaponPhrase);
 				}
 				else if (g_SkillEvents[eventIndex].assistsCount > 0)
 				{
-					CPrintToChatAll("%s %t", tag, "HunterSkeetWeaponAssist", actorName, victimName, weaponName, actorStat, assistList);
+					CPrintToChatAll("%t %t", tag, "HunterSkeetWeaponAssist", actorName, victimName, weaponPhrase, actorStat, assistList);
 				}
 				else
 				{
-					CPrintToChatAll("%s %t", tag, "HunterSkeetWeapon", actorName, victimName, weaponName, actorStat);
+					CPrintToChatAll("%t %t", tag, "HunterSkeetWeapon", actorName, victimName, weaponPhrase, actorStat);
 				}
 			}
 			else if (g_SkillEvents[eventIndex].perfect)
 			{
-				CPrintToChatAll("%s %t", tag,
+				CPrintToChatAll("%t %t", tag,
 					g_SkillEvents[eventIndex].shots == 1 ? "PerfectSkeetSingleShot" : "PerfectSkeetMultiShot",
 					actorName,
-					victimName,
-					g_SkillEvents[eventIndex].damage,
-					g_SkillEvents[eventIndex].shots);
+					victimName);
 			}
 			else if (g_SkillEvents[eventIndex].assistsCount > 0)
 			{
-				CPrintToChatAll("%s %t", tag,
+				CPrintToChatAll("%t %t", tag,
 					g_SkillEvents[eventIndex].shots == 1 ? "SkeetSingleShotAssisted" : "SkeetMultiShotAssisted",
 					actorName,
 					victimName,
@@ -1023,7 +1016,7 @@ void Announce_Skill(int eventId)
 			}
 			else if (g_SkillEvents[eventIndex].shots == 1)
 			{
-				CPrintToChatAll("%s %t", tag, "SkeetSingleShot",
+				CPrintToChatAll("%t %t", tag, "SkeetSingleShot",
 					actorName,
 					victimName,
 					actorTotalDamage,
@@ -1031,7 +1024,7 @@ void Announce_Skill(int eventId)
 			}
 			else
 			{
-				CPrintToChatAll("%s %t", tag, "SkeetMultiShot",
+				CPrintToChatAll("%t %t", tag, "SkeetMultiShot",
 					actorName,
 					victimName,
 					actorTotalDamage,
@@ -1050,14 +1043,14 @@ void Announce_Skill(int eventId)
 
 			if (g_SkillEvents[eventIndex].perfect)
 			{
-				CPrintToChatAll("%s %t", tag,
+				CPrintToChatAll("%t %t", tag,
 					"SkeetMeleePerfect",
 					actorName,
 					victimName);
 			}
 			else if (g_SkillEvents[eventIndex].assistsCount > 0)
 			{
-				CPrintToChatAll("%s %t", tag,
+				CPrintToChatAll("%t %t", tag,
 					"SkeetMeleeStatAssist",
 					actorName,
 					victimName,
@@ -1066,7 +1059,7 @@ void Announce_Skill(int eventId)
 			}
 			else
 			{
-				CPrintToChatAll("%s %t", tag,
+				CPrintToChatAll("%t %t", tag,
 					"SkeetMeleeStat",
 					actorName,
 					victimName,
@@ -1076,14 +1069,14 @@ void Announce_Skill(int eventId)
 
 		case L4D2Skill_HunterDeadstop:
 		{
-			CPrintToChatAll("%s %t", tag, "HunterDeadstop",
+			CPrintToChatAll("%t %t", tag, "HunterDeadstop",
 				actorName,
 				victimName);
 		}
 
 		case L4D2Skill_HunterHighPounce:
 		{
-			CPrintToChatAll("%s %t", tag, "HunterHighPounce",
+			CPrintToChatAll("%t %t", tag, "HunterHighPounce",
 				actorName,
 				victimName,
 				g_SkillEvents[eventIndex].damage,
@@ -1092,7 +1085,7 @@ void Announce_Skill(int eventId)
 
 		case L4D2Skill_JockeyHighLeap:
 		{
-			CPrintToChatAll("%s %t", tag, "JockeyHighLeap",
+			CPrintToChatAll("%t %t", tag, "JockeyHighLeap",
 				actorName,
 				victimName,
 				g_SkillEvents[eventIndex].height);
@@ -1100,21 +1093,21 @@ void Announce_Skill(int eventId)
 
 		case L4D2Skill_SmokerLedgeHang:
 		{
-			CPrintToChatAll("%s %t", tag, "SmokerLedgeHang",
+			CPrintToChatAll("%t %t", tag, "SmokerLedgeHang",
 				actorName,
 				victimName);
 		}
 
 		case L4D2Skill_JockeyLedgeHang:
 		{
-			CPrintToChatAll("%s %t", tag, "JockeyLedgeHang",
+			CPrintToChatAll("%t %t", tag, "JockeyLedgeHang",
 				actorName,
 				victimName);
 		}
 
 		case L4D2Skill_JockeyJumpStop:
 		{
-			CPrintToChatAll("%s %t", tag, "JockeyJumpStop",
+			CPrintToChatAll("%t %t", tag, "JockeyJumpStop",
 				actorName,
 				victimName);
 		}
@@ -1130,14 +1123,14 @@ void Announce_Skill(int eventId)
 
 			if (g_SkillEvents[eventIndex].perfect)
 			{
-				CPrintToChatAll("%s %t", tag,
+				CPrintToChatAll("%t %t", tag,
 					"JockeySkeetMeleePerfect",
 					actorName,
 					victimName);
 			}
 			else if (g_SkillEvents[eventIndex].assistsCount > 0)
 			{
-				CPrintToChatAll("%s %t", tag,
+				CPrintToChatAll("%t %t", tag,
 					"SkeetMeleeStatAssist",
 					actorName,
 					victimName,
@@ -1146,7 +1139,7 @@ void Announce_Skill(int eventId)
 			}
 			else
 			{
-				CPrintToChatAll("%s %t", tag,
+				CPrintToChatAll("%t %t", tag,
 					"SkeetMeleeStat",
 					actorName,
 					victimName,
@@ -1157,13 +1150,13 @@ void Announce_Skill(int eventId)
 		case L4D2Skill_JockeySkeet:
 		{
 			char assistList[256];
-			char weaponName[64];
+			char weaponPhrase[64];
 			char actorStat[64];
 			int actorTotalDamage = Announce_GetVisibleActorTotalDamage(eventIndex);
 			int actorTotalShots = g_SkillEvents[eventIndex].shots + g_SkillEvents[eventIndex].actorChipShots;
 			Announce_FormatAssistList(eventIndex, assistList, sizeof(assistList));
 			Announce_FormatSimpleKillStat(actorTotalDamage, actorTotalShots, actorStat, sizeof(actorStat));
-			Skills_GetWeaponDisplayName(g_SkillEvents[eventIndex].actorWeaponId, weaponName, sizeof(weaponName));
+			Skills_GetWeaponPhrase(g_SkillEvents[eventIndex].actorWeaponId, weaponPhrase, sizeof(weaponPhrase));
 			bool specialWeapon = g_SkillEvents[eventIndex].sniper
 				|| g_SkillEvents[eventIndex].grenadeLauncher
 				|| g_SkillEvents[eventIndex].actorWeaponId == view_as<int>(L4D2WeaponId_PistolMagnum);
@@ -1172,54 +1165,53 @@ void Announce_Skill(int eventId)
 			{
 				if (specialWeapon && g_SkillEvents[eventIndex].assistsCount > 0)
 				{
-					CPrintToChatAll("%s %t", tag, "JockeySkeetWeaponHeadshotAssist", actorName, victimName, weaponName, actorStat, assistList);
+					CPrintToChatAll("%t %t", tag, "JockeySkeetWeaponHeadshotAssist", actorName, victimName, weaponPhrase, actorStat, assistList);
 				}
 				else if (specialWeapon)
 				{
-					CPrintToChatAll("%s %t", tag, "JockeySkeetWeaponHeadshot", actorName, victimName, weaponName, actorStat);
+					CPrintToChatAll("%t %t", tag, "JockeySkeetWeaponHeadshot", actorName, victimName, weaponPhrase, actorStat);
 				}
 				else if (g_SkillEvents[eventIndex].assistsCount > 0)
 				{
-					CPrintToChatAll("%s %t", tag, "JockeySkeetHeadshotAssist", actorName, victimName, actorStat, assistList);
+					CPrintToChatAll("%t %t", tag, "JockeySkeetHeadshotAssist", actorName, victimName, actorStat, assistList);
 				}
 				else
 				{
-					CPrintToChatAll("%s %t", tag, "JockeySkeetHeadshot", actorName, victimName, actorStat);
+					CPrintToChatAll("%t %t", tag, "JockeySkeetHeadshot", actorName, victimName, actorStat);
 				}
 			}
 			else if (g_SkillEvents[eventIndex].perfect)
 			{
 				if (specialWeapon)
 				{
-					CPrintToChatAll("%s %t", tag, "JockeySkeetWeaponPerfect", actorName, victimName, weaponName);
+					CPrintToChatAll("%t %t", tag, "JockeySkeetWeaponPerfect", actorName, victimName, weaponPhrase);
 				}
 				else
 				{
-					CPrintToChatAll("%s %t", tag, "JockeySkeetPerfect", actorName, victimName);
+					CPrintToChatAll("%t %t", tag, "JockeySkeetPerfect", actorName, victimName);
 				}
 			}
 			else if (specialWeapon && g_SkillEvents[eventIndex].assistsCount > 0)
 			{
-				CPrintToChatAll("%s %t", tag, "JockeySkeetWeaponAssist", actorName, victimName, weaponName, actorStat, assistList);
+				CPrintToChatAll("%t %t", tag, "JockeySkeetWeaponAssist", actorName, victimName, weaponPhrase, actorStat, assistList);
 			}
 			else if (specialWeapon)
 			{
-				CPrintToChatAll("%s %t", tag, "JockeySkeetWeapon", actorName, victimName, weaponName, actorStat);
+				CPrintToChatAll("%t %t", tag, "JockeySkeetWeapon", actorName, victimName, weaponPhrase, actorStat);
 			}
 			else if (g_SkillEvents[eventIndex].assistsCount > 0)
 			{
-				CPrintToChatAll("%s %t", tag, "JockeySkeetAssist", actorName, victimName, actorStat, assistList);
+				CPrintToChatAll("%t %t", tag, "JockeySkeetAssist", actorName, victimName, actorStat, assistList);
 			}
 			else
 			{
-				CPrintToChatAll("%s %t", tag, "JockeySkeet", actorName, victimName, actorStat);
+				CPrintToChatAll("%t %t", tag, "JockeySkeet", actorName, victimName, actorStat);
 			}
 		}
 
 		case L4D2Skill_SpecialPinClear:
 		{
 			int printMode = g_cvAnnounceSpecialClearMode != null ? g_cvAnnounceSpecialClearMode.IntValue : SKILLS_PRINT_MODE_CHAT;
-			char line[512];
 
 			if (g_SkillEvents[eventIndex].damage > 0)
 			{
@@ -1232,12 +1224,12 @@ void Announce_Skill(int eventId)
 
 				char actorStat[32];
 				Format(actorStat, sizeof(actorStat), "%d/%d", visibleDamage, g_SkillEvents[eventIndex].shots);
-				FormatEx(line, sizeof(line), "%T", g_SkillEvents[eventIndex].headshot ? "SpecialPinClearKillHeadshot" : "SpecialPinClearKill", LANG_SERVER,
+				Announce_PrintRoutedPhrase(eventIndex, tag, printMode, "%t",
+					g_SkillEvents[eventIndex].headshot ? "SpecialPinClearKillHeadshot" : "SpecialPinClearKill",
 					actorName,
 					victimName,
 					actorStat,
 					pinVictimName);
-				Announce_PrintRoutedActorLine(eventIndex, tag, line, g_SkillEvents[eventIndex].headshot, printMode);
 			}
 			else if (g_SkillEvents[eventIndex].zombieClass == view_as<int>(L4D2ZombieClass_Smoker) && !g_SkillEvents[eventIndex].withShove)
 			{
@@ -1260,55 +1252,55 @@ void Announce_Skill(int eventId)
 					case 2, 3: strcopy(phrase, sizeof(phrase), "SmokerSpecialPinClearCut");
 				}
 
-				FormatEx(line, sizeof(line), "%T", phrase, LANG_SERVER,
+				Announce_PrintRoutedPhrase(eventIndex, tag, printMode, "%t",
+					phrase,
 					actorName,
 					victimName,
 					pinVictimName);
-				Announce_PrintRoutedActorLine(eventIndex, tag, line, g_SkillEvents[eventIndex].headshot, printMode);
 			}
 			else
 			{
-				FormatEx(line, sizeof(line), "%T", g_SkillEvents[eventIndex].withShove ? "SpecialPinClearShove" : "SpecialPinClear", LANG_SERVER,
+				Announce_PrintRoutedPhrase(eventIndex, tag, printMode, "%t",
+					g_SkillEvents[eventIndex].withShove ? "SpecialPinClearShove" : "SpecialPinClear",
 					actorName,
 					victimName,
 					pinVictimName);
-				Announce_PrintRoutedActorLine(eventIndex, tag, line, g_SkillEvents[eventIndex].headshot, printMode);
 			}
 		}
 
 		case L4D2Skill_SmokerTongueCut:
 		{
-			char weaponName[64];
-			Skills_GetWeaponDisplayName(g_SkillEvents[eventIndex].actorWeaponId, weaponName, sizeof(weaponName));
+			char weaponPhrase[64];
+			Skills_GetWeaponPhrase(g_SkillEvents[eventIndex].actorWeaponId, weaponPhrase, sizeof(weaponPhrase));
 
 			if (g_SkillEvents[eventIndex].reason == 1)
 			{
-				CPrintToChatAll("%s %t", tag, "SmokerTongueCutShot",
+				CPrintToChatAll("%t %t", tag, "SmokerTongueCutShot",
 					actorName,
 					victimName);
 			}
 			else if (g_SkillEvents[eventIndex].reason == 2)
 			{
-				CPrintToChatAll("%s %t", tag, "SmokerTongueCut",
+				CPrintToChatAll("%t %t", tag, "SmokerTongueCut",
 					actorName,
 					victimName);
 			}
 			else if (g_SkillEvents[eventIndex].reason == 3)
 			{
-				CPrintToChatAll("%s %t", tag, "SmokerTongueCut",
+				CPrintToChatAll("%t %t", tag, "SmokerTongueCut",
 					actorName,
 					victimName);
 			}
-			else if (g_SkillEvents[eventIndex].actorWeaponId != WEPID_NONE && weaponName[0] != '\0' && strcmp(weaponName, "Weapon") != 0)
+			else if (g_SkillEvents[eventIndex].actorWeaponId != WEPID_NONE && weaponPhrase[0] != '\0' && strcmp(weaponPhrase, "WeaponUnknown") != 0)
 			{
-				CPrintToChatAll("%s %t", tag, "SmokerTongueCutWeapon",
+				CPrintToChatAll("%t %t", tag, "SmokerTongueCutWeapon",
 					actorName,
 					victimName,
-					weaponName);
+					weaponPhrase);
 			}
 			else
 			{
-				CPrintToChatAll("%s %t", tag, "SmokerTongueCut",
+				CPrintToChatAll("%t %t", tag, "SmokerTongueCut",
 					actorName,
 					victimName);
 			}
@@ -1324,7 +1316,6 @@ void Announce_Skill(int eventId)
 					return;
 				}
 
-				char line[512];
 				int visibleDamage = g_SkillEvents[eventIndex].damage;
 				int maxHealth = Skills_GetSpecialMaxHealth(L4D2ZombieClass_Smoker);
 				if (maxHealth > 0 && visibleDamage > maxHealth)
@@ -1332,14 +1323,12 @@ void Announce_Skill(int eventId)
 					visibleDamage = maxHealth;
 				}
 
-				FormatEx(line, sizeof(line), "%T",
+				Announce_PrintRoutedPhrase(eventIndex, tag, printMode, "%t",
 					g_SkillEvents[eventIndex].headshot ? "SmokerSelfClearHeadshot" : "SmokerSelfClearKill",
-					LANG_SERVER,
 					actorName,
 					victimName,
 					visibleDamage,
 					g_SkillEvents[eventIndex].shots);
-				Announce_PrintRoutedActorLine(eventIndex, tag, line, g_SkillEvents[eventIndex].headshot, printMode);
 				return;
 			}
 
@@ -1348,7 +1337,7 @@ void Announce_Skill(int eventId)
 
 			if (g_SkillEvents[eventIndex].withShove)
 			{
-				CPrintToChatAll("%s %t", tag,
+				CPrintToChatAll("%t %t", tag,
 					g_SkillEvents[eventIndex].assistsCount > 0 ? "SmokerSelfClearShoveAssist" : "SmokerSelfClearShove",
 					actorName,
 					victimName,
@@ -1363,7 +1352,7 @@ void Announce_Skill(int eventId)
 					visibleDamage = maxHealth;
 				}
 
-				CPrintToChatAll("%s %t", tag,
+				CPrintToChatAll("%t %t", tag,
 					g_SkillEvents[eventIndex].headshot
 						? (g_SkillEvents[eventIndex].assistsCount > 0 ? "SmokerSelfClearHeadshotAssist" : "SmokerSelfClearHeadshot")
 						: (g_SkillEvents[eventIndex].assistsCount > 0 ? "SmokerSelfClearKillAssist" : "SmokerSelfClearKill"),
@@ -1384,7 +1373,7 @@ void Announce_Skill(int eventId)
 
 			if (g_SkillEvents[eventIndex].victim.bot)
 			{
-				CPrintToChatAll("%s %t", tag,
+				CPrintToChatAll("%t %t", tag,
 					g_SkillEvents[eventIndex].headshot
 						? (g_SkillEvents[eventIndex].assistsCount > 0 ? "BoomerPopBotHeadshotAssist" : "BoomerPopBotHeadshot")
 						: (g_SkillEvents[eventIndex].assistsCount > 0 ? "BoomerPopBotAssist" : "BoomerPopBot"),
@@ -1394,7 +1383,7 @@ void Announce_Skill(int eventId)
 			}
 			else
 			{
-				CPrintToChatAll("%s %t", tag,
+				CPrintToChatAll("%t %t", tag,
 					g_SkillEvents[eventIndex].headshot
 						? (g_SkillEvents[eventIndex].assistsCount > 0 ? "BoomerPopPlayerHeadshotAssist" : "BoomerPopPlayerHeadshot")
 						: (g_SkillEvents[eventIndex].assistsCount > 0 ? "BoomerPopPlayerAssist" : "BoomerPopPlayer"),
@@ -1407,7 +1396,7 @@ void Announce_Skill(int eventId)
 
 		case L4D2Skill_BoomerVomitLanded:
 		{
-			CPrintToChatAll("%s %t", tag,
+			CPrintToChatAll("%t %t", tag,
 				g_SkillEvents[eventIndex].amount == 1 ? "BoomerVomitLandedSingle" : "BoomerVomitLandedMulti",
 				actorName,
 				g_SkillEvents[eventIndex].amount);
@@ -1424,24 +1413,24 @@ void Announce_Skill(int eventId)
 				{
 					if (forced && indirect)
 					{
-						CPrintToChatAll("%s %t", tag, "CarAlarmHitForcedIndirect",
+						CPrintToChatAll("%t %t", tag, "CarAlarmHitForcedIndirect",
 							actorName,
 							victimName);
 					}
 					else if (forced)
 					{
-						CPrintToChatAll("%s %t", tag, "CarAlarmHitAssist",
+						CPrintToChatAll("%t %t", tag, "CarAlarmHitAssist",
 							actorName,
 							victimName);
 					}
 					else if (indirect)
 					{
-						CPrintToChatAll("%s %t", tag, "CarAlarmHitIndirect",
+						CPrintToChatAll("%t %t", tag, "CarAlarmHitIndirect",
 							actorName);
 					}
 					else
 					{
-						CPrintToChatAll("%s %t", tag, "CarAlarmHit",
+						CPrintToChatAll("%t %t", tag, "CarAlarmHit",
 							actorName);
 					}
 				}
@@ -1450,24 +1439,24 @@ void Announce_Skill(int eventId)
 				{
 					if (forced && indirect)
 					{
-						CPrintToChatAll("%s %t", tag, "CarAlarmTouchedForcedIndirect",
+						CPrintToChatAll("%t %t", tag, "CarAlarmTouchedForcedIndirect",
 							actorName,
 							victimName);
 					}
 					else if (forced)
 					{
-						CPrintToChatAll("%s %t", tag, "CarAlarmTouchedAssist",
+						CPrintToChatAll("%t %t", tag, "CarAlarmTouchedAssist",
 							actorName,
 							victimName);
 					}
 					else if (indirect)
 					{
-						CPrintToChatAll("%s %t", tag, "CarAlarmTouchedIndirect",
+						CPrintToChatAll("%t %t", tag, "CarAlarmTouchedIndirect",
 							actorName);
 					}
 					else
 					{
-						CPrintToChatAll("%s %t", tag, "CarAlarmTouched",
+						CPrintToChatAll("%t %t", tag, "CarAlarmTouched",
 							actorName);
 					}
 				}
@@ -1476,24 +1465,24 @@ void Announce_Skill(int eventId)
 				{
 					if (forced && indirect)
 					{
-						CPrintToChatAll("%s %t", tag, "CarAlarmExplosionForcedIndirect",
+						CPrintToChatAll("%t %t", tag, "CarAlarmExplosionForcedIndirect",
 							actorName,
 							victimName);
 					}
 					else if (forced)
 					{
-						CPrintToChatAll("%s %t", tag, "CarAlarmExplosionAssist",
+						CPrintToChatAll("%t %t", tag, "CarAlarmExplosionAssist",
 							actorName,
 							victimName);
 					}
 					else if (indirect)
 					{
-						CPrintToChatAll("%s %t", tag, "CarAlarmExplosionIndirect",
+						CPrintToChatAll("%t %t", tag, "CarAlarmExplosionIndirect",
 							actorName);
 					}
 					else
 					{
-						CPrintToChatAll("%s %t", tag, "CarAlarmExplosion",
+						CPrintToChatAll("%t %t", tag, "CarAlarmExplosion",
 							actorName);
 					}
 				}
@@ -1502,20 +1491,20 @@ void Announce_Skill(int eventId)
 				{
 					if (g_SkillEvents[eventIndex].victim.userid > 0)
 					{
-						CPrintToChatAll("%s %t", tag, "CarAlarmBoomerAssist",
+						CPrintToChatAll("%t %t", tag, "CarAlarmBoomerAssist",
 							actorName,
 							victimName);
 					}
 					else
 					{
-						CPrintToChatAll("%s %t", tag, "CarAlarmBoomer",
+						CPrintToChatAll("%t %t", tag, "CarAlarmBoomer",
 							actorName);
 					}
 				}
 
 				default:
 				{
-					CPrintToChatAll("%s %t", tag, "CarAlarmTriggered",
+					CPrintToChatAll("%t %t", tag, "CarAlarmTriggered",
 						actorName);
 				}
 			}
@@ -1525,7 +1514,7 @@ void Announce_Skill(int eventId)
 		{
 			char velocityText[16];
 			FormatEx(velocityText, sizeof(velocityText), "%.1f", g_SkillEvents[eventIndex].maxVelocity);
-			CPrintToChatAll("%s %t", tag,
+			CPrintToChatAll("%t %t", tag,
 				g_SkillEvents[eventIndex].streak == 1 ? "BunnyHopStreakSingle" : "BunnyHopStreakMulti",
 				actorName,
 				g_SkillEvents[eventIndex].streak,
@@ -1548,28 +1537,28 @@ void Announce_Skill(int eventId)
 
 			if (g_SkillEvents[eventIndex].perfect)
 			{
-				CPrintToChatAll("%s %t", tag, freedVictim ? "ChargerLevelPerfectClear" : "ChargerLevelPerfect", actorName, victimName, pinVictimName);
+				CPrintToChatAll("%t %t", tag, freedVictim ? "ChargerLevelPerfectClear" : "ChargerLevelPerfect", actorName, victimName, pinVictimName);
 			}
 			else if (g_SkillEvents[eventIndex].assistsCount > 0)
 			{
 				if (freedVictim)
 				{
-					CPrintToChatAll("%s %t", tag, "ChargerLevelStatAssistClear", actorName, victimName, actorStat, pinVictimName, assistList);
+					CPrintToChatAll("%t %t", tag, "ChargerLevelStatAssistClear", actorName, victimName, actorStat, pinVictimName, assistList);
 				}
 				else
 				{
-					CPrintToChatAll("%s %t", tag, "ChargerLevelStatAssist", actorName, victimName, actorStat, assistList);
+					CPrintToChatAll("%t %t", tag, "ChargerLevelStatAssist", actorName, victimName, actorStat, assistList);
 				}
 			}
 			else
 			{
 				if (freedVictim)
 				{
-					CPrintToChatAll("%s %t", tag, "ChargerLevelStatClear", actorName, victimName, actorStat, pinVictimName);
+					CPrintToChatAll("%t %t", tag, "ChargerLevelStatClear", actorName, victimName, actorStat, pinVictimName);
 				}
 				else
 				{
-					CPrintToChatAll("%s %t", tag, "ChargerLevelStat", actorName, victimName, actorStat);
+					CPrintToChatAll("%t %t", tag, "ChargerLevelStat", actorName, victimName, actorStat);
 				}
 			}
 		}
@@ -1578,7 +1567,7 @@ void Announce_Skill(int eventId)
 		{
 			if (g_SkillEvents[eventIndex].amount >= 3)
 			{
-				CPrintToChatAll("%s %t", tag,
+				CPrintToChatAll("%t %t", tag,
 					"ChargerBowlTeam",
 					actorName);
 			}
@@ -1588,7 +1577,7 @@ void Announce_Skill(int eventId)
 				char secondTarget[64];
 				Announce_FormatChargerBowlTargets(eventIndex, firstTarget, sizeof(firstTarget), secondTarget, sizeof(secondTarget));
 
-				CPrintToChatAll("%s %t", tag,
+				CPrintToChatAll("%t %t", tag,
 					"ChargerBowlPair",
 					actorName,
 					firstTarget,
@@ -1598,33 +1587,31 @@ void Announce_Skill(int eventId)
 
 		case L4D2Skill_ChargerInstaKill:
 		{
-			char qualifier[192];
-			char line[512];
 			char infectedAssisterName[96];
-			Announce_BuildChargerInstaKillQualifier(eventIndex, qualifier, sizeof(qualifier));
 			Announce_FormatInfectedAssisterName(eventIndex, infectedAssisterName, sizeof(infectedAssisterName));
-
-			FormatEx(line, sizeof(line),
-				"{olive}%s {red}hizo un {green}InstaKill {red}a {olive}%s%s",
-				actorName,
-				victimName,
-				qualifier);
-
-			if (g_SkillEvents[eventIndex].assistsCount > 0 && infectedAssisterName[0] != '\0')
+			for (int recipient = 1; recipient <= MaxClients; recipient++)
 			{
-				Format(line, sizeof(line), "%s{red}, asistido por {olive}%s{red}.", line, infectedAssisterName);
-			}
-			else
-			{
-				StrCat(line, sizeof(line), "{red}.");
-			}
+				if (!IsClientInGame(recipient) || IsFakeClient(recipient))
+				{
+					continue;
+				}
 
-			CPrintToChatAll("%s %s", tag, line);
+				char qualifier[256];
+				Announce_BuildChargerInstaKillQualifier(eventIndex, recipient, qualifier, sizeof(qualifier));
+				if (g_SkillEvents[eventIndex].assistsCount > 0 && infectedAssisterName[0] != '\0')
+				{
+					CPrintToChat(recipient, "%t %t", tag, "ChargerInstantAssist", actorName, victimName, qualifier, infectedAssisterName);
+				}
+				else
+				{
+					CPrintToChat(recipient, "%t %t", tag, "ChargerInstant", actorName, victimName, qualifier);
+				}
+			}
 		}
 
 		case L4D2Skill_ChargerDeathSetup:
 		{
-			CPrintToChatAll("%s %t", tag,
+			CPrintToChatAll("%t %t", tag,
 				"ChargerDeathSetupIncap",
 				actorName,
 				victimName);
@@ -1632,7 +1619,7 @@ void Announce_Skill(int eventId)
 
 		case L4D2Skill_ChargerLedgeHang:
 		{
-			CPrintToChatAll("%s %t", tag,
+			CPrintToChatAll("%t %t", tag,
 				"ChargerLedgeHang",
 				actorName,
 				victimName);
@@ -1665,19 +1652,19 @@ void Announce_Skill(int eventId)
 
 			if (g_SkillEvents[eventIndex].perfect)
 			{
-				CPrintToChatAll("%s %t", tag, "WitchCrownPerfect",
+				CPrintToChatAll("%t %t", tag, "WitchCrownPerfect",
 					actorName);
 			}
 			else if (g_SkillEvents[eventIndex].assistsCount > 0)
 			{
-				CPrintToChatAll("%s %t", tag, "WitchCrownAssist",
+				CPrintToChatAll("%t %t", tag, "WitchCrownAssist",
 					actorName,
 					crownStat,
 					assistList);
 			}
 			else
 			{
-				CPrintToChatAll("%s %t", tag, "WitchCrown",
+				CPrintToChatAll("%t %t", tag, "WitchCrown",
 					actorName,
 					crownStat);
 			}
@@ -1688,39 +1675,37 @@ void Announce_Skill(int eventId)
 			int rockSkeetCount = Announce_CountSkillTypeForClient(g_SkillEvents[eventIndex].actor.ResolveClient(), L4D2Skill_TankRockSkeet);
 			if (rockSkeetCount > 1)
 			{
-				CPrintToChatAll("%s %t", tag, "TankRockSkeetMulti", actorName, rockSkeetCount);
+				CPrintToChatAll("%t %t", tag, "TankRockSkeetMulti", actorName, rockSkeetCount);
 			}
 			else
 			{
-				CPrintToChatAll("%s %t", tag, "TankRockSkeet", actorName);
+				CPrintToChatAll("%t %t", tag, "TankRockSkeet", actorName);
 			}
 		}
 
 		case L4D2Skill_TankRockHit:
 		{
-			char line[192];
 			int rockHitCount = Announce_CountSkillTypeForVictimClient(g_SkillEvents[eventIndex].victim.ResolveClient(), L4D2Skill_TankRockHit);
 			if (rockHitCount > 1)
 			{
-				FormatEx(line, sizeof(line), "%T", "TankRockHitMulti", LANG_SERVER, victimName, rockHitCount);
+				CPrintToChatAll("%t %t", tag, "TankRockHitMulti", victimName, rockHitCount);
 			}
 			else
 			{
-				FormatEx(line, sizeof(line), "%T", "TankRockHit", LANG_SERVER, victimName);
+				CPrintToChatAll("%t %t", tag, "TankRockHit", victimName);
 			}
-			CPrintToChatAll("%s %s", tag, line);
 		}
 
 		case L4D2Skill_TankLedgeHang:
 		{
-			CPrintToChatAll("%s %t", tag, "TankLedgeHang",
+			CPrintToChatAll("%t %t", tag, "TankLedgeHang",
 				actorName,
 				victimName);
 		}
 
 		case L4D2Skill_SmokerKill, L4D2Skill_BoomerKill, L4D2Skill_HunterKill, L4D2Skill_SpitterKill, L4D2Skill_JockeyKill, L4D2Skill_ChargerKill:
 		{
-			FormatEx(tag, sizeof(tag), "%T", "Tag1", LANG_SERVER);
+			strcopy(tag, sizeof(tag), "Tag1");
 			int printMode = g_cvAnnounceKillMode != null ? g_cvAnnounceKillMode.IntValue : SKILLS_PRINT_MODE_CHAT;
 			char line[1024];
 			char actorStat[64];
@@ -1730,33 +1715,44 @@ void Announce_Skill(int eventId)
 				actorStat,
 				sizeof(actorStat));
 
-			FormatEx(line, sizeof(line), "%T",
-				g_SkillEvents[eventIndex].headshot ? "SpecialInfectedKillLeadHeadshot" : "SpecialInfectedKillLead",
-				LANG_SERVER,
-				victimName,
-				actorName,
-				actorStat);
-
-			for (int assistIndex = 0; assistIndex < g_SkillEvents[eventIndex].assistsCount && assistIndex < L4D2_SKILLS_MAX_EVENT_ASSISTS; assistIndex++)
+			bool chat = Announce_ShouldPrintToChat(printMode, g_SkillEvents[eventIndex].headshot);
+			int actorClient = chat ? 0 : Announce_GetActorConsoleClient(eventIndex);
+			for (int recipient = 1; recipient <= MaxClients; recipient++)
 			{
-				char assistSegment[256];
-				char assistStat[64];
-				Announce_FormatSimpleKillStat(
-					g_SkillEvents[eventIndex].assistDamage[assistIndex],
-					g_SkillEvents[eventIndex].assistShots[assistIndex],
-					assistStat,
-					sizeof(assistStat));
+				if ((!chat && recipient != actorClient) || !IsClientInGame(recipient) || IsFakeClient(recipient))
+				{
+					continue;
+				}
 
-				FormatEx(assistSegment, sizeof(assistSegment), "%T",
-					assistIndex == 0 ? "SpecialInfectedKillAssistHead" : "SpecialInfectedKillAssistTail",
-					LANG_SERVER,
-					g_SkillEvents[eventIndex].assists[assistIndex].name,
-					assistStat);
+				FormatEx(line, sizeof(line), "%T",
+					g_SkillEvents[eventIndex].headshot ? "SpecialInfectedKillLeadHeadshot" : "SpecialInfectedKillLead",
+					recipient,
+					victimName,
+					actorName,
+					actorStat);
 
-				StrCat(line, sizeof(line), assistSegment);
+				for (int assistIndex = 0; assistIndex < g_SkillEvents[eventIndex].assistsCount && assistIndex < L4D2_SKILLS_MAX_EVENT_ASSISTS; assistIndex++)
+				{
+					char assistSegment[256];
+					char assistStat[64];
+					Announce_FormatSimpleKillStat(
+						g_SkillEvents[eventIndex].assistDamage[assistIndex],
+						g_SkillEvents[eventIndex].assistShots[assistIndex],
+						assistStat,
+						sizeof(assistStat));
+
+					FormatEx(assistSegment, sizeof(assistSegment), "%T",
+						assistIndex == 0 ? "SpecialInfectedKillAssistHead" : "SpecialInfectedKillAssistTail",
+						recipient,
+						g_SkillEvents[eventIndex].assists[assistIndex].name,
+						assistStat);
+
+					StrCat(line, sizeof(line), assistSegment);
+				}
+
+				StrCat(line, sizeof(line), ".");
+				Announce_PrintRoutedActorLine(recipient, tag, line, chat);
 			}
-
-			Announce_PrintSimpleKillLine(eventIndex, tag, line, g_SkillEvents[eventIndex].headshot, printMode, true, true);
 		}
 	}
 
@@ -1837,7 +1833,7 @@ void Announce_GetTankRockTotals(int sessionIndex, int &rocksThrown, int &rocksHi
 	}
 }
 
-static void Announce_GetTankControlName(int sessionIndex, int controlIndex, char[] buffer, int maxlen)
+static void Announce_GetTankControlName(int recipient, int sessionIndex, int controlIndex, char[] buffer, int maxlen)
 {
 	if (sessionIndex < 0
 		|| sessionIndex >= L4D2_SKILLS_MAX_BOSSES
@@ -1845,13 +1841,13 @@ static void Announce_GetTankControlName(int sessionIndex, int controlIndex, char
 		|| controlIndex >= L4D2_SKILLS_MAX_TANK_CONTROLS
 		|| !g_BossSessions[sessionIndex].tank.controls[controlIndex].active)
 	{
-		strcopy(buffer, maxlen, "AI");
+		FormatEx(buffer, maxlen, "%T", "SkillsAI", recipient);
 		return;
 	}
 
 	if (g_BossSessions[sessionIndex].tank.controls[controlIndex].player.bot)
 	{
-		strcopy(buffer, maxlen, "IA");
+		FormatEx(buffer, maxlen, "%T", "SkillsAI", recipient);
 		return;
 	}
 
@@ -1861,7 +1857,7 @@ static void Announce_GetTankControlName(int sessionIndex, int controlIndex, char
 		return;
 	}
 
-	strcopy(buffer, maxlen, "Unknown");
+	FormatEx(buffer, maxlen, "%T", "ModeNameUnknown", recipient);
 }
 
 static void Announce_PrintTankControlHeader(int sessionIndex, int controlIndex, bool tankAlive)
@@ -1876,48 +1872,56 @@ static void Announce_PrintTankControlHeader(int sessionIndex, int controlIndex, 
 		return;
 	}
 
-	char bossName[64];
-	Announce_GetTankControlName(sessionIndex, controlIndex, bossName, sizeof(bossName));
-	char aliveTime[32];
-	FormatEx(aliveTime, sizeof(aliveTime), "%.1fs", g_BossSessions[sessionIndex].tank.controls[controlIndex].controlTime);
-	int rocksThrown = g_BossSessions[sessionIndex].tank.controls[controlIndex].rocksThrown;
-	int rocksHit = g_BossSessions[sessionIndex].tank.controls[controlIndex].rocksHit;
-	bool hasRockSection = rocksThrown > 0;
+	for (int recipient = 1; recipient <= MaxClients; recipient++)
+	{
+		if (!IsClientInGame(recipient) || IsFakeClient(recipient))
+		{
+			continue;
+		}
 
-	if (tankAlive)
-	{
-		if (hasRockSection)
+		char bossName[64];
+		Announce_GetTankControlName(recipient, sessionIndex, controlIndex, bossName, sizeof(bossName));
+		char aliveTime[32];
+		FormatEx(aliveTime, sizeof(aliveTime), "%.1fs", g_BossSessions[sessionIndex].tank.controls[controlIndex].controlTime);
+		int rocksThrown = g_BossSessions[sessionIndex].tank.controls[controlIndex].rocksThrown;
+		int rocksHit = g_BossSessions[sessionIndex].tank.controls[controlIndex].rocksHit;
+		bool hasRockSection = rocksThrown > 0;
+
+		if (tankAlive)
 		{
-			CPrintToChatAll("%t %t", "Tag1", "BossTankHealthRemainingTimeRocks",
-				bossName,
-				g_BossSessions[sessionIndex].tank.controls[controlIndex].remainingHealth,
-				aliveTime,
-				rocksHit,
-				rocksThrown);
+			if (hasRockSection)
+			{
+				CPrintToChat(recipient, "%t %t", "Tag1", "BossTankHealthRemainingTimeRocks",
+					bossName,
+					g_BossSessions[sessionIndex].tank.controls[controlIndex].remainingHealth,
+					aliveTime,
+					rocksHit,
+					rocksThrown);
+			}
+			else
+			{
+				CPrintToChat(recipient, "%t %t", "Tag1", "BossTankHealthRemainingTime",
+					bossName,
+					g_BossSessions[sessionIndex].tank.controls[controlIndex].remainingHealth,
+					aliveTime);
+			}
 		}
 		else
 		{
-			CPrintToChatAll("%t %t", "Tag1", "BossTankHealthRemainingTime",
-				bossName,
-				g_BossSessions[sessionIndex].tank.controls[controlIndex].remainingHealth,
-				aliveTime);
-		}
-	}
-	else
-	{
-		if (hasRockSection)
-		{
-			CPrintToChatAll("%t %t", "Tag1", "BossTankDamageTitleTimeRocks",
-				bossName,
-				aliveTime,
-				rocksHit,
-				rocksThrown);
-		}
-		else
-		{
-			CPrintToChatAll("%t %t", "Tag1", "BossTankDamageTitleTime",
-				bossName,
-				aliveTime);
+			if (hasRockSection)
+			{
+				CPrintToChat(recipient, "%t %t", "Tag1", "BossTankDamageTitleTimeRocks",
+					bossName,
+					aliveTime,
+					rocksHit,
+					rocksThrown);
+			}
+			else
+			{
+				CPrintToChat(recipient, "%t %t", "Tag1", "BossTankDamageTitleTime",
+					bossName,
+					aliveTime);
+			}
 		}
 	}
 }
@@ -1945,50 +1949,58 @@ void Announce_TankDamage(int sessionIndex, bool tankAlive)
 	{
 		if (finalControlIndex == -1)
 		{
-			char bossName[64];
-			Announce_GetBossName(sessionIndex, bossName, sizeof(bossName));
-			char aliveTime[32];
-			float endTime = g_BossSessions[sessionIndex].closedAt > 0.0 ? g_BossSessions[sessionIndex].closedAt : GetGameTime();
-			FormatEx(aliveTime, sizeof(aliveTime), "%.1fs", endTime - g_BossSessions[sessionIndex].startedAt);
-			int rocksThrown = 0;
-			int rocksHit = 0;
-			Announce_GetTankRockTotals(sessionIndex, rocksThrown, rocksHit);
-			bool hasRockSection = rocksThrown > 0;
+			for (int recipient = 1; recipient <= MaxClients; recipient++)
+			{
+				if (!IsClientInGame(recipient) || IsFakeClient(recipient))
+				{
+					continue;
+				}
 
-			if (tankAlive)
-			{
-				if (hasRockSection)
+				char bossName[64];
+				Announce_GetBossName(recipient, sessionIndex, bossName, sizeof(bossName));
+				char aliveTime[32];
+				float endTime = g_BossSessions[sessionIndex].closedAt > 0.0 ? g_BossSessions[sessionIndex].closedAt : GetGameTime();
+				FormatEx(aliveTime, sizeof(aliveTime), "%.1fs", endTime - g_BossSessions[sessionIndex].startedAt);
+				int rocksThrown = 0;
+				int rocksHit = 0;
+				Announce_GetTankRockTotals(sessionIndex, rocksThrown, rocksHit);
+				bool hasRockSection = rocksThrown > 0;
+
+				if (tankAlive)
 				{
-					CPrintToChatAll("%t %t", "Tag1", "BossTankHealthRemainingTimeRocks",
-						bossName,
-						g_BossSessions[sessionIndex].lastHealth,
-						aliveTime,
-						rocksHit,
-						rocksThrown);
+					if (hasRockSection)
+					{
+						CPrintToChat(recipient, "%t %t", "Tag1", "BossTankHealthRemainingTimeRocks",
+							bossName,
+							g_BossSessions[sessionIndex].lastHealth,
+							aliveTime,
+							rocksHit,
+							rocksThrown);
+					}
+					else
+					{
+						CPrintToChat(recipient, "%t %t", "Tag1", "BossTankHealthRemainingTime",
+							bossName,
+							g_BossSessions[sessionIndex].lastHealth,
+							aliveTime);
+					}
 				}
 				else
 				{
-					CPrintToChatAll("%t %t", "Tag1", "BossTankHealthRemainingTime",
-						bossName,
-						g_BossSessions[sessionIndex].lastHealth,
-						aliveTime);
-				}
-			}
-			else
-			{
-				if (hasRockSection)
-				{
-					CPrintToChatAll("%t %t", "Tag1", "BossTankDamageTitleTimeRocks",
-						bossName,
-						aliveTime,
-						rocksHit,
-						rocksThrown);
-				}
-				else
-				{
-					CPrintToChatAll("%t %t", "Tag1", "BossTankDamageTitleTime",
-						bossName,
-						aliveTime);
+					if (hasRockSection)
+					{
+						CPrintToChat(recipient, "%t %t", "Tag1", "BossTankDamageTitleTimeRocks",
+							bossName,
+							aliveTime,
+							rocksHit,
+							rocksThrown);
+					}
+					else
+					{
+						CPrintToChat(recipient, "%t %t", "Tag1", "BossTankDamageTitleTime",
+							bossName,
+							aliveTime);
+					}
 				}
 			}
 		}
@@ -2107,7 +2119,17 @@ void Announce_TankDamage(int sessionIndex, bool tankAlive)
 			}
 		}
 
-		CPrintToChatAll("%t", "BossDamageEntry", otherDamage, percent, "Other");
+		for (int recipient = 1; recipient <= MaxClients; recipient++)
+		{
+			if (!IsClientInGame(recipient) || IsFakeClient(recipient))
+			{
+				continue;
+			}
+
+			char others[64];
+			FormatEx(others, sizeof(others), "%T", "SkillsOthers", recipient);
+			CPrintToChat(recipient, "%t", "BossDamageEntry", otherDamage, percent, others);
+		}
 	}
 
 	g_BossSessions[sessionIndex].printed = true;
@@ -2179,7 +2201,6 @@ void Announce_WitchDamage(int sessionIndex, bool witchAlive, const char[] tagPhr
 	int restDamage = 0;
 	int restPercent = 0;
 	int maxEntries = 4;
-	char combinedName[64];
 
 	if (g_cvWitchPrintMaxEntries != null)
 	{
@@ -2189,8 +2210,6 @@ void Announce_WitchDamage(int sessionIndex, bool witchAlive, const char[] tagPhr
 			maxEntries = 1;
 		}
 	}
-
-	Format(combinedName, sizeof(combinedName), "%T", "BossWitchDamageCombinedName", LANG_SERVER);
 
 	for (int i = 0; i < survivorCount; i++)
 	{
@@ -2229,10 +2248,20 @@ void Announce_WitchDamage(int sessionIndex, bool witchAlive, const char[] tagPhr
 
 	if (restDamage > 0 && Announce_HasMask(g_cvAnnounceWitch, view_as<int>(PlayerSkillsAnnounceBoss_Damage)))
 	{
-		CPrintToChatAll("%t", "BossWitchDamageCombined",
-			restDamage,
-			restPercent,
-			combinedName);
+		for (int recipient = 1; recipient <= MaxClients; recipient++)
+		{
+			if (!IsClientInGame(recipient) || IsFakeClient(recipient))
+			{
+				continue;
+			}
+
+			char combinedName[64];
+			FormatEx(combinedName, sizeof(combinedName), "%T", "BossWitchDamageCombinedName", recipient);
+			CPrintToChat(recipient, "%t", "BossWitchDamageCombined",
+				restDamage,
+				restPercent,
+				combinedName);
+		}
 	}
 
 	g_BossSessions[sessionIndex].printed = true;
@@ -2340,7 +2369,7 @@ bool Announce_IsWitchCrownerEntry(int sessionIndex, int entry)
 		&& g_BossDamage[sessionIndex][entry].player.userid == g_BossSessions[sessionIndex].witch.crowner.userid;
 }
 
-void Announce_GetBossName(int sessionIndex, char[] buffer, int maxlen)
+void Announce_GetBossName(int recipient, int sessionIndex, char[] buffer, int maxlen)
 {
 	if (g_BossSessions[sessionIndex].type == L4D2Boss_Tank)
 	{
@@ -2375,11 +2404,11 @@ void Announce_GetBossName(int sessionIndex, char[] buffer, int maxlen)
 
 		if (tankControllers > 1 || hasOverflow)
 		{
-			strcopy(buffer, maxlen, "Multiple");
+			FormatEx(buffer, maxlen, "%T", "SkillsMultiple", recipient);
 			return;
 		}
 
-		strcopy(buffer, maxlen, "AI");
+		FormatEx(buffer, maxlen, "%T", "SkillsAI", recipient);
 		return;
 	}
 
@@ -2398,7 +2427,7 @@ void Announce_GetBossName(int sessionIndex, char[] buffer, int maxlen)
 
 		default:
 		{
-			strcopy(buffer, maxlen, "Unknown");
+			FormatEx(buffer, maxlen, "%T", "ModeNameUnknown", recipient);
 		}
 	}
 }

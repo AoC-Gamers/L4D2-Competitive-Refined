@@ -1,0 +1,66 @@
+"Phrases"
+{
+	"NotifyKey"
+	{
+		"es"		"En modo fantasma, presiona %t para cambiar de clase."
+	}
+
+	"LimitsUp"
+	{
+		"#format"	"{1:d},{2:d}"
+		"es"		"Límite alcanzado. Conserva tu clase o espera. ({1}/{2})"
+	}
+
+	"CooldownWait"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"es"		"Esperando a que se libere la clase {1}. ({2}/{3})"
+	}
+
+	"ClassesUpAllow"
+	{
+		"es"		"No hay otras clases disponibles. Puedes repetir la última."
+	}
+
+	"ClassesUpDeny"
+	{
+		"es"		"No hay otras clases disponibles. Conserva tu clase o espera."
+	}
+
+	"NotifyLock"
+	{
+		"#format"	"{1:.0f}"
+		"es"		"Tienes {1} s para elegir tu clase."
+	}
+
+	"SwitchLock"
+	{
+		"#format"	"{1:.0f}"
+		"es"		"Se acabó el tiempo para elegir clase ({1} s)."
+	}
+
+	"MELEE"
+	{
+		"es"		"EMPUJAR"
+	}
+
+	"RELOAD"
+	{
+		"es"		"RECARGAR"
+	}
+
+	"ZOOM"
+	{
+		"es"		"ZOOM"
+	}
+
+	"None"
+	{
+		"es"		"ninguna"
+	}
+
+	"InfectedLimits"
+	{
+		"es"		"Límites de infectados"
+	}
+}

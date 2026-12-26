@@ -100,7 +100,7 @@ public Plugin myinfo =
 	name		= "Scavenge GameMode",
 	author		= "lechuga",
 	description = "Manages cvar related to the game mode and allows changing it",
-	version		= "1.2.5",
+	version		= "1.2.9",
 	url			= "https://github.com/AoC-Gamers/scavogl_rework"
 };
 
@@ -305,7 +305,7 @@ void ModeMenu(int iClient)
 	}
 
 	Menu hMenu = new Menu(MenuHandler, MENU_ACTIONS_ALL);
-	hMenu.SetTitle("%t", "MenuTitle");
+	hMenu.SetTitle("%T", "MenuTitle", iClient);
 	Mode mode = view_as<Mode>(teamSize);
 	if (g_bHunters)
 		hMenu.AddItem(sScavName[mode], sScavName[mode]);
@@ -380,8 +380,8 @@ bool CreateVote(int iClient, GameMode gm)
 		iPlayers[iNumPlayers++] = i;
 	}
 
-	char sBuffer[64];
-	Format(sBuffer, sizeof(sBuffer), "%t", "Question", gm.name);
+	char sBuffer[128];
+	FormatEx(sBuffer, sizeof(sBuffer), "%T", "Question", LANG_SERVER, gm.name);
 	g_gmVote = gm;
 
 	g_hVote	 = CreateBuiltinVote(VoteActionHandler, BuiltinVoteType_Custom_YesNo, BuiltinVoteAction_Cancel | BuiltinVoteAction_VoteEnd | BuiltinVoteAction_End);
@@ -427,7 +427,9 @@ public void MatchVoteResultHandler(Handle vote, int num_votes, int num_clients, 
 			if (item_info[i][BUILTINVOTEINFO_ITEM_VOTES] > (num_votes / 2))
 			{
 				PrintDebug("Vote passed, game mode changed to %s", g_gmVote.name);
-				DisplayBuiltinVotePass2(vote, "VotePassed");
+				char message[128];
+				FormatEx(message, sizeof(message), "%T", "VotePassed", LANG_SERVER);
+				DisplayBuiltinVotePass(vote, message);
 
 				ChangeGameMode(g_gmVote.mode, g_gmVote.ishunter);
 

@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"[{green}!{default}]"
+	}
+
+	"VotingNotEnabled"
+	{
+		"jp"		"ラウンド開始から{olive}40秒{default}経つまで投票できません。"
+	}
+
+	"NotConsoleVote"
+	{
+		"jp"		"[!] 投票するにはゲームに参加してください。"
+	}
+
+	"NotSpectatorVote"
+	{
+		"jp"		"{olive}観戦者{default}は投票できません。"
+	}
+}

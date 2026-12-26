@@ -6,11 +6,11 @@
 	}
 	"Disabled"
 	{
-		"chi"	"Scavenge Rounds 已禁用"
+		"chi"	"已禁用清道夫回合数调整。"
 	}
 	"IsScavengeMode"
 	{
-		"chi"	"此命令仅在Scavenge模式下可用"
+		"chi"	"此命令仅限清道夫模式。"
 	}
 	"RoundsEquals"
 	{
@@ -18,7 +18,7 @@
 	}
 	"GameMode"
 	{
-		"chi"	"此命令仅在Scavenge模式下可用"
+		"chi"	"此命令仅限清道夫模式。"
 	}
 	"InvalidRounds"
 	{
@@ -26,7 +26,7 @@
 	}
 	"VoteSpect"
 	{
-		"chi"	"观众不能投票"
+		"chi"	"旁观者不能参与回合数投票。"
 	}
 	"VoteInProgress"
 	{
@@ -47,6 +47,6 @@
 	}
 	"MatchRestarted"
 	{
-		"chi"	"比赛在{blue}%d{default}秒后重新开始"
+		"chi"	"比赛将在 {blue}%d{default} 秒后重新开始。"
 	}
 }

@@ -2,45 +2,45 @@
 {
 	"TagRage"
 	{
-		"es"		"{red}<{default}Tank Rage{red}>"
+		"es"		"{red}<{default}Control del Tank{red}>"
 	}
 	"Refilled"
 	{
-		"es"		"{default}({green}%N{default}) {olive}Medidor de Control {red}Recargado"
+		"es"		"{green}%N{default} recuperó {olive}toda la barra de control{default}."
 	}
 	"RefilledBot"
 	{
-		"es"		"{olive}Medidor de Control {red}Recargado"
+		"es"		"{olive}Barra de control {red}restablecida{default}."
 	}
 
     "TagSelection"
 	{
-		"es"		"{red}<{default}Tank Selection{red}>"
+		"es"		"{red}<{default}Selección del Tank{red}>"
 	}
     "YouBecomeTank"
 	{
-		"es"		"{green}Tu {default}serás el {red}Tank{default}!"
+		"es"		"¡{green}Te toca {default}jugar de {red}Tank{default}!"
 	}
    "BecomeTank"
 	{
-		"es"		"{olive}%N {default}será el {red}Tank!"
+		"es"		"¡{olive}%N {default}será el {red}Tank{default}!"
 	}
 
     "TagControl"
 	{
-		"es"		"{green}[{olive}Tank Control{green}]"
+		"es"		"{green}[{olive}Control del Tank{green}]"
 	}
    "InvalidTarget"
 	{
-		"es"		"{default}Objetivo inválido. No se puede dar tanque"
+		"es"		"{default}No puedes pasarle el Tank a ese jugador."
 	}
    "NoInfected"
 	{
-		"es"		"{olive}%N {default}no está en el equipo infectado. No se puede dar tanque"
+		"es"		"{olive}%N {default}no está en infectados. No puedes pasarle el Tank."
 	}
 
     "HintText"
 	{
-		"es"		 "Medidor de Control Recargado"
+		"es"		 "Barra de control restablecida"
 	}
 }

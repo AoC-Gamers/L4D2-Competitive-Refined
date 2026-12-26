@@ -39,7 +39,7 @@ public Plugin myinfo =
     name = "Pause plugin",
     author = "CanadaRox, Sir, Forgetest, A1m`",
     description = "Adds pause functionality without breaking pauses, also prevents SI from spawning because of the Pause.",
-    version = "6.12.7",
+    version = "6.12.11",
     url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
@@ -335,17 +335,8 @@ Action Unpause_Cmd(int client, int args)
         int initiator = GetClientOfUserId(initiatorId);
         if (!teamReady[clientTeam])
         {
-            switch (clientTeam)
-            {
-                case L4D2Team_Survivor:
-                {
-                    CPrintToChatAll("%t %t", "Tag", "UnpauseSurvivors", client, (initiatorReady && client == initiator) ? AsInitiator() : "", L4D2_TeamName[clientTeam]);
-                }
-                case L4D2Team_Infected:
-                {
-                    CPrintToChatAll("%t %t", "Tag", "UnpauseInfected", client, (initiatorReady && client == initiator) ? AsInitiator() : "", L4D2_TeamName[clientTeam]);					
-                }
-            }
+            AnnouncePauseTeam(client, clientTeam, initiatorReady && client == initiator,
+                clientTeam == L4D2Team_Survivor ? "UnpauseSurvivors" : "UnpauseInfected");
         }
         if (initiatorReadyCvar.BoolValue)
         {
@@ -388,17 +379,8 @@ Action Unready_Cmd(int client, int args)
         int clientTeam = GetClientTeam(client);
         if (teamReady[clientTeam])
         {
-            switch (clientTeam)
-            {
-                case L4D2Team_Survivor:
-                {
-                    CPrintToChatAll("%t %t", "Tag", "UnreadySurvivors", client, (initiatorReady && client == initiator) ? AsInitiator() : "", L4D2_TeamName[clientTeam]);
-                }
-                case L4D2Team_Infected:
-                {
-                    CPrintToChatAll("%t %t", "Tag", "UnreadySurvivors", client, (initiatorReady && client == initiator) ? AsInitiator() : "", L4D2_TeamName[clientTeam]);
-                }
-            }
+            AnnouncePauseTeam(client, clientTeam, initiatorReady && client == initiator,
+                clientTeam == L4D2Team_Survivor ? "UnreadySurvivors" : "UnreadyInfected");
         }
         if (initiatorReadyCvar.BoolValue)
         {
@@ -661,9 +643,41 @@ int DummyHandler(Menu menu, MenuAction action, int param1, int param2) { return 
 
 void UpdatePanel()
 {
+    int languages = GetLanguageCount();
+    Panel[] panels = new Panel[languages];
+    bool builtinVote = BuiltinVote_IsVoteInProgress();
+    int voteTeam = Game_IsVoteInProgress() ? Game_GetVoteTeam() : 0;
+    for (int client = 1; client <= MaxClients; client++)
+    {
+        if (!IsClientInGame(client) || IsFakeClient(client) || hiddenPanel[client])
+            continue;
+        if (builtinVote && IsClientInBuiltinVotePool(client))
+            continue;
+        if (!CanDisplayPanel(GetClientMenu(client), voteTeam, GetClientTeam(client)))
+            continue;
+
+        int language = GetClientLanguage(client);
+        if (panels[language] == null)
+            panels[language] = BuildPausePanel(client);
+        panels[language].Send(client, DummyHandler, 1);
+    }
+
+    for (int i = 0; i < languages; i++)
+        delete panels[i];
+}
+
+void DrawPausePhrase(Panel panel, int client, const char[] phrase)
+{
+    char line[128];
+    FormatEx(line, sizeof(line), "%T", phrase, client);
+    panel.DrawText(line);
+}
+
+Panel BuildPausePanel(int client)
+{
     Panel menuPanel = new Panel();
     char info[512];
-    DrawPauseHeader(menuPanel);
+    DrawPauseHeader(menuPanel, client);
 
     // passing NULL_STRING will use the rules defined in sm_datetime_format
     FormatTime(info, sizeof(info), NULL_STRING);
@@ -674,66 +688,44 @@ void UpdatePanel()
 
     if (!ownedPauseId)
     {
-        FormatEx(info, sizeof(info), "%T", "PanelTitle", LANG_SERVER);
+        FormatEx(info, sizeof(info), "%T", "PanelTitle", client);
         menuPanel.DrawText(info);
     }
 
-    if (adminPause && initiatorId > 0)
-    {
-        char buffer[32];
-        FormatEx(buffer, sizeof(buffer), "%T", "RequireAdmin", LANG_SERVER);
-        menuPanel.DrawText(buffer);
-        menuPanel.DrawText(teamReady[L4D2Team_Survivor] ? SurvivorUnPaused() : SurvivorPaused() );
-        menuPanel.DrawText(teamReady[L4D2Team_Infected] ? InfectedUnPaused() : InfectedPaused() );
-    }
-    else if (ownedPauseId)
+    if (ownedPauseId && !(adminPause && initiatorId > 0))
     {
         menuPanel.DrawText(pauseReason);
         if (pauseDetails[0])
             menuPanel.DrawText(pauseDetails);
     }
-    else if (initiatorReadyCvar.BoolValue)
-    {
-        menuPanel.DrawText(initiatorReady ? InitiatorUnPaused() : InitiatorPaused() );
-        menuPanel.DrawText(teamReady[L4D2Team_Survivor] ?  SurvivorUnPaused() : SurvivorPaused() );
-        menuPanel.DrawText(teamReady[L4D2Team_Infected] ? InfectedUnPaused() : InfectedPaused() );
-    } 
     else
     {
-        menuPanel.DrawText(teamReady[L4D2Team_Survivor] ? SurvivorUnPaused() : SurvivorPaused());
-        menuPanel.DrawText(teamReady[L4D2Team_Infected] ? InfectedUnPaused() : InfectedPaused() );
+        if (adminPause && initiatorId > 0)
+            DrawPausePhrase(menuPanel, client, "RequireAdmin");
+        else if (initiatorReadyCvar.BoolValue)
+            DrawPausePhrase(menuPanel, client, initiatorReady ? "InitiatorUnPaused" : "InitiatorPaused");
+
+        DrawPausePhrase(menuPanel, client, teamReady[L4D2Team_Survivor] ? "SurvivorUnPaused" : "SurvivorPaused");
+        DrawPausePhrase(menuPanel, client, teamReady[L4D2Team_Infected] ? "InfectedUnPaused" : "InfectedPaused");
     }
 
     menuPanel.DrawText(" ");
-	
+
     if (!ownedPauseId)
-        DrawPauseInitiator(menuPanel);
+        DrawPauseInitiator(menuPanel, client);
 
     if (readyCountdownTimer != null)
     {
-        FormatEx(info, sizeof(info), "%T", "PanelResuming", LANG_SERVER, unpauseDelay + 1);
+        FormatEx(info, sizeof(info), "%T", "PanelResuming", client, unpauseDelay + 1);
         menuPanel.DrawText(info);
     }
     else if (!panelHasCountdown)
     {
         int duration = RoundToNearest(GetEngineTime() - pauseTime);
-        FormatEx(info, sizeof(info), "%T", "DurationPause", LANG_SERVER, duration / 60, duration % 60);
+        FormatEx(info, sizeof(info), "%T", "DurationPause", client, duration / 60, duration % 60);
         menuPanel.DrawText(info);
     }
-	
-    bool builtinVote = BuiltinVote_IsVoteInProgress();
-    int voteTeam = Game_IsVoteInProgress() ? Game_GetVoteTeam() : 0;
-    for (int client = 1; client <= MaxClients; client++)
-    {
-        if (!IsClientInGame(client) || IsFakeClient(client) || hiddenPanel[client])
-            continue;
-        if (builtinVote && IsClientInBuiltinVotePool(client))
-            continue;
-        if (CanDisplayPanel(GetClientMenu(client), voteTeam, GetClientTeam(client)))
-            menuPanel.Send(client, DummyHandler, 1);
-    }
-
-    delete menuPanel;
+    return menuPanel;
 }
 
 // ======================================
@@ -933,7 +925,9 @@ stock void PrintToTeam(int author, int team, const char[] buffer)
     {
         if (IsClientInGame(client) && GetClientTeam(client) == team)
         {
-            CPrintToChatEx(client, author, "(%s) {teamcolor}%N{default} :  %s", L4D2_TeamName[GetClientTeam(author)], author, buffer);
+            char side[64];
+            GetPauseTeamLabel(client, team, side, sizeof(side));
+            CPrintToChatEx(client, author, "(%s) {teamcolor}%N{default} :  %s", side, author, buffer);
         }
     }
 }
@@ -991,51 +985,28 @@ stock void SetClientButtons(int client, int buttons)
     }
 }
 
-stock char[] AsInitiator()
+void GetPauseTeamLabel(int target, int team, char[] label, int size)
 {
-    char buffer[64];
-    FormatEx(buffer, sizeof(buffer), "%T", "AsInitiator", LANG_SERVER);
-    return buffer;
+    switch (team)
+    {
+        case L4D2Team_Survivor: FormatEx(label, size, "%T", "SideSurvivors", target);
+        case L4D2Team_Infected: FormatEx(label, size, "%T", "SideInfected", target);
+        case L4D2Team_Spectator: FormatEx(label, size, "%T", "SideSpectator", target);
+        default: FormatEx(label, size, "%T", "SideUnassigned", target);
+    }
 }
 
-stock char[] SurvivorUnPaused()
+void AnnouncePauseTeam(int client, int team, bool asInitiator, const char[] phrase)
 {
-    char buffer[64];
-    FormatEx(buffer, sizeof(buffer), "%T", "SurvivorUnPaused", LANG_SERVER);
-    return buffer;
-}
+    for (int target = 1; target <= MaxClients; target++)
+    {
+        if (!IsClientInGame(target) || (IsFakeClient(target) && !IsClientSourceTV(target)))
+            continue;
 
-stock char[] SurvivorPaused()
-{
-    char buffer[64];
-    FormatEx(buffer, sizeof(buffer), "%T", "SurvivorPaused", LANG_SERVER);
-    return buffer;
-}
-
-stock char[] InfectedUnPaused()
-{
-    char buffer[64];
-    FormatEx(buffer, sizeof(buffer), "%T", "InfectedUnPaused", LANG_SERVER);
-    return buffer;
-}
-
-stock char[] InfectedPaused()
-{
-    char buffer[64];
-    FormatEx(buffer, sizeof(buffer), "%T", "InfectedPaused", LANG_SERVER);
-    return buffer;
-}
-
-stock char[] InitiatorUnPaused()
-{
-    char buffer[64];
-    FormatEx(buffer, sizeof(buffer), "%T", "InitiatorUnPaused", LANG_SERVER);
-    return buffer;
-}
-
-stock char[] InitiatorPaused()
-{
-    char buffer[64];
-    FormatEx(buffer, sizeof(buffer), "%T", "InitiatorPaused", LANG_SERVER);
-    return buffer;
+        char side[64], role[96];
+        GetPauseTeamLabel(target, team, side, sizeof(side));
+        if (asInitiator)
+            FormatEx(role, sizeof(role), "%T", "AsInitiator", target);
+        CPrintToChat(target, "%t %t", "Tag", phrase, client, role, side);
+    }
 }

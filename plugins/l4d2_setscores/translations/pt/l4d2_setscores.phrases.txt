@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"pt"		"Só dá para alterar o placar durante o ReadyUp."
+	}
+
+	"SetScoresUsage"
+	{
+		"pt"		"Uso: sm_setscores <pontos dos sobreviventes> <pontos dos infectados>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"pt"		"Espectadores não podem votar para mudar o placar."
+	}
+
+	"TooFewPlayers"
+	{
+		"pt"		"Faltam jogadores para votar na mudança do placar."
+	}
+
+	"VoteUnavailable"
+	{
+		"pt"		"Não é possível iniciar uma votação para mudar o placar agora."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"pt"		"{default}{lightgreen}{3}{default} definiu o placar: {olive}{1}{default} ({green}Sobrev.{default}) - {olive}{2}{default} ({green}Inf.{default})."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"pt"		"{default}Placar por votação: {olive}{1}{default} ({green}Sobrev.{default}) - {olive}{2}{default} ({green}Inf.{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"pt"		"Mudar o placar para {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"pt"		"Alterando o placar..."
+	}
+}

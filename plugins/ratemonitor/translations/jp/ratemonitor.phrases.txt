@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"RateChange"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:s}"
+		"jp"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default}のレート設定が{teamcolor}{2}/{3}/{4}{default}から{teamcolor}{5}/{6}/{7}{default}に変更 {olive}{8}{default}"
+	}
+
+	"RateInitial"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d}"
+		"jp"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default}のレート設定を{teamcolor}{2}/{3}/{4}{default}に変更"
+	}
+
+	"RestoreRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"jp"		"{default}<{olive}Rates{default}> レート設定を戻してください: {teamcolor}{1}/{2}/{3}{default}"
+	}
+
+	"RestoreKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"jp"		"以前のレートに戻し、数字以外を削除してください: {1}/{2}/{3}"
+	}
+
+	"RateList"
+	{
+		"jp"		"プレイヤー別レート設定"
+	}
+
+	"InvalidRates"
+	{
+		"jp"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}のレート設定が不正です: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"InvalidChange"
+	{
+		"jp"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}が試合中にレート設定を不正変更: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateSpectator"
+	{
+		"jp"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}は不正なレート設定で観戦席へ移動: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateKick"
+	{
+		"jp"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}を不正なレート設定でキック: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateChangeKick"
+	{
+		"jp"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}をレート設定の不正変更でキック: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"BadDigits"
+	{
+		"jp"		"[cmd/upd 不正]"
+	}
+
+	"LowRates"
+	{
+		"jp"		"[cmd/update/rate 低すぎ]"
+	}
+
+	"ChangeCount"
+	{
+		"#format"	"{1:d},{2:d}"
+		"jp"		"[{1}/{2}]"
+	}
+
+	"AdjustRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"jp"		"{default}<{olive}Rates{default}> レートを{olive}{1}/{2}/{3}{default}より高くしてください"
+	}
+
+	"AdjustRatesDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"jp"		"{default}<{olive}Rates{default}> レートを{olive}{1}/{2}/{3}{default}より高くしてください。数字以外は削除してください"
+	}
+
+	"AdjustKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"jp"		"レートを{1}/{2}/{3}より高くしてください"
+	}
+
+	"AdjustKickDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"jp"		"レートを{1}/{2}/{3}より高くしてください。数字以外は削除してください"
+	}
+}

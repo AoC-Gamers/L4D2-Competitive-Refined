@@ -31,7 +31,7 @@ out what's going on :D Kinda makes my other plugins look bad huh :/
 #include <readyup>
 #include <witch_and_tankifier>
 
-#define PLUGIN_VERSION "3.4.0"
+#define PLUGIN_VERSION "3.4.3"
 
 public Plugin myinfo =
 {
@@ -77,7 +77,11 @@ public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max
 	CreateNative("RefreshBossPercentReadyUp", Native_RefreshReadyUp);       // Used for other plugins to refresh the boss percents on the ready up
 	CreateNative("IsDarkCarniRemix", Native_IsDarkCarniRemix);              // Used for other plugins to check if the current map is Dark Carnival: Remix (It tends to break things when it comes to bosses)
 
-	RegisterEncounterNatives();
+	CreateNative("L4D2_GetSurvivorProgress", Native_SurvivorProgress);
+	CreateNative("L4D2_GetBossCount", Native_BossCount);
+	CreateNative("L4D2_GetBossEncounter", Native_BossEncounter);
+	CreateNative("L4D2_GetNextBoss", Native_NextBoss);
+	CreateNative("L4D2_GetBossPredictionStatus", Native_PredictionStatus);
 
 	g_hBossPercentsUpdated = new GlobalForward("L4D2_OnBossPercentsUpdated", ET_Ignore, Param_Cell, Param_Cell);
 	g_PredictionChanged = new GlobalForward("L4D2_OnBossPredictionChanged", ET_Ignore, Param_Cell);
@@ -91,11 +95,6 @@ public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max
 ConVar g_hCvarGlobalPercent;    // Determines if Percents will be displayed to entire team when boss percentage command is used
 ConVar g_hCvarTankPercent;      // Determines if Tank Percents will be displayed on ready-up and when boss percentage command is used
 ConVar g_hCvarWitchPercent;     // Determines if Witch Percents will be displayed on ready-up and when boss percentage command is used
-
-// ConVar Storages
-bool g_bCvarGlobalPercent;
-bool g_bCvarTankPercent;
-bool g_bCvarWitchPercent;
 
 Handle g_hPercentTimer;
 Handle g_hRefreshTimer;
@@ -125,31 +124,6 @@ bool IsSupportedMode(int mode)
 	return mode == GAMEMODE_COOP || mode == GAMEMODE_VERSUS;
 }
 
-void RegisterProgressCommands()
-{
-	g_cvBossBuffer = FindConVar("versus_boss_buffer");
-	RegConsoleCmd("sm_cur", CurrentCmd);
-	RegConsoleCmd("sm_current", CurrentCmd);
-}
-
-Action CurrentCmd(int client, int args)
-{
-	// Progress is independent of the Confogl handoff and the first boss sample.
-	if (client && IsSupportedMode(L4D_GetGameModeType()) && IsClientInGame(client))
-		PrintCurrent(client);
-
-	return Plugin_Handled;
-}
-
-void PrintCurrent(int client)
-{
-	int percent = GetSurvivorProgressPercent(g_cvBossBuffer);
-	if (percent < 0)
-		CPrintToChat(client, "%t %t", "TagCurrent", "CurrentUnavailable");
-	else
-		CPrintToChat(client, "%t %t", "TagCurrent", "Current", percent);
-}
-
 #include "l4d_boss_percent/static_spawns.sp"
 #include "l4d_boss_percent/coop.sp"
 #include "l4d_boss_percent/encounters.sp"
@@ -159,21 +133,20 @@ public void OnPluginStart()
 	LoadTranslations("l4d_boss_percent.phrases");
 
 	// ConVars
+	g_cvBossBuffer = FindConVar("versus_boss_buffer");
 	g_hCvarGlobalPercent = CreateConVar("l4d_global_percent", "0", "Display boss percentages to entire team when using commands");    // Sets if Percents will be displayed to entire team when boss percentage command is used
 	g_hCvarTankPercent   = CreateConVar("l4d_tank_percent", "1", "Display Tank flow percentage in chat");                             // Sets if Tank Percents will be displayed on ready-up and when boss percentage command is used
 	g_hCvarWitchPercent  = CreateConVar("l4d_witch_percent", "1", "Display Witch flow percentage in chat");                           // Sets if Witch Percents will be displayed on ready-up and when boss percentage command is used
 
-	g_hCvarGlobalPercent.AddChangeHook(OnConVarChanged);
-	g_hCvarTankPercent.AddChangeHook(OnConVarChanged);
-	g_hCvarWitchPercent.AddChangeHook(OnConVarChanged);
-
-	GetCvars();
+	g_hCvarTankPercent.AddChangeHook(OnBossVisibilityChanged);
+	g_hCvarWitchPercent.AddChangeHook(OnBossVisibilityChanged);
 
 	// Commands
-	RegisterProgressCommands();
-	RegConsoleCmd("sm_boss", BossCmd);     // Used to see percentages of both bosses
-	RegConsoleCmd("sm_tank", BossCmd);     // Used to see percentages of both bosses
-	RegConsoleCmd("sm_witch", BossCmd);    // Used to see percentages of both bosses
+	RegConsoleCmd("sm_boss", BossCmd);
+	RegConsoleCmd("sm_tank", BossCmd);
+	RegConsoleCmd("sm_witch", BossCmd);
+	RegConsoleCmd("sm_cur", BossCmd);
+	RegConsoleCmd("sm_current", BossCmd);
 
 	// Hooks/Events
 	HookEvent("nav_blocked", NavBlocked, EventHookMode_PostNoCopy);
@@ -186,21 +159,10 @@ public void OnPluginStart()
 	HookEvent("player_say", DKRWorkaround, EventHookMode_Post);                           // Called when a message is sent in chat. Used to grab the Dark Carnival: Remix boss percentages.
 }
 
-void OnConVarChanged(ConVar convar, const char[] oldValue, const char[] newValue)
+void OnBossVisibilityChanged(ConVar convar, const char[] oldValue, const char[] newValue)
 {
-	GetCvars();
 	UpdateReadyUpFooter();
 }
-
-void GetCvars()
-{
-	g_bCvarGlobalPercent = g_hCvarGlobalPercent.BoolValue;
-	g_bCvarTankPercent   = g_hCvarTankPercent.BoolValue;
-	g_bCvarWitchPercent  = g_hCvarWitchPercent.BoolValue;
-}
-
-// Natives
-
 
 // Allows other plugins to update boss percentages
 int Native_UpdateBossPercents(Handle plugin, int numParams)
@@ -314,7 +276,6 @@ public void OnPluginPauseChange(bool pause)
 	}
 
 	RefreshProviders();
-	GetCvars();
 	if (!L4D_HasMapStarted())
 	{
 		ResetBossMap(false);
@@ -405,7 +366,11 @@ void CacheCurrentMap(bool resuming)
 	g_Runtime.previousMapStart = previousStart;
 	g_Runtime.awaitingConfigs = true;
 	strcopy(g_sCurrentMap, sizeof(g_sCurrentMap), map);
-	g_bIsRemix = IsDKR();
+	g_bIsRemix = StrEqual(map, "dkr_m1_motel")
+		|| StrEqual(map, "dkr_m2_carnival")
+		|| StrEqual(map, "dkr_m3_tunneloflove")
+		|| StrEqual(map, "dkr_m4_ferris")
+		|| StrEqual(map, "dkr_m5_stadium");
 }
 
 public void OnConfigsExecuted()
@@ -496,10 +461,13 @@ void CancelBossTimers()
 void ResetRound(bool notify = true)
 {
 	g_Runtime.refreshPending = false;
-	ResetEncounters();
+	g_RefreshObserved = false;
+	g_CoopTanks.count = g_CoopWitches.count = 0;
+	g_VersusTanks.count = g_VersusWitches.count = 0;
 	g_Train.Reset();
 	g_Bride.Reset();
-	ResetCoopAttempt();
+	ResetActivation();
+	delete g_ThreatAreaIds;
 	CancelBossTimers();
 	g_iReadyUpFooterIndex = -1;
 	g_Runtime.announcePending = false;
@@ -568,15 +536,6 @@ void AnnounceBosses()
 	PrintBossPercents();
 }
 
-bool IsDKR()
-{
-	return StrEqual(g_sCurrentMap, "dkr_m1_motel")
-		|| StrEqual(g_sCurrentMap, "dkr_m2_carnival")
-		|| StrEqual(g_sCurrentMap, "dkr_m3_tunneloflove")
-		|| StrEqual(g_sCurrentMap, "dkr_m4_ferris")
-		|| StrEqual(g_sCurrentMap, "dkr_m5_stadium");
-}
-
 // Finds a percentage from a string
 int GetPercentageFromText(const char[] text)
 {
@@ -605,28 +564,22 @@ void DKRWorkaround(Event event, const char[] name, bool dontBroadcast)
 
 	char text[128];
 	event.GetString("text", text, sizeof(text));
-	// Map scripts can speak before the profile finishes loading.
-	if (StoreRemixMessage(text))
-		RefreshBossPercents();
-}
 
-// Ignore malformed or unrelated script messages without losing a previous value.
-bool StoreRemixMessage(const char[] text)
-{
 	bool tank = StrContains(text, "The Tank", false) != -1;
 	bool witch = StrContains(text, "The Witch", false) != -1;
 	if (tank == witch)
-		return false;
+		return;
 
 	int percent = GetPercentageFromText(text);
 	if (percent < 0)
-		return false;
+		return;
 
+	// Map scripts can speak before the profile finishes loading.
 	if (tank)
 		g_iRemixTank = percent;
 	else
 		g_iRemixWitch = percent;
-	return true;
+	RefreshBossPercents();
 }
 
 void ScheduleBossUpdate(float delay)
@@ -752,11 +705,13 @@ Action Timer_UpdateReadyUpFooter(Handle timer)
 		char p_sTankString[40];
 		char p_sWitchString[40];
 		char p_sNewFooter[65];
+		bool showTank = g_hCvarTankPercent.BoolValue && g_iTankPercent >= 0;
+		bool showWitch = g_hCvarWitchPercent.BoolValue && g_iWitchPercent >= 0;
 		bool p_bStaticTank = !g_bIsRemix && g_Runtime.hasWitchAndTankifier && IsStaticTankMap();
 		bool p_bStaticWitch = !g_bIsRemix && g_Runtime.hasWitchAndTankifier && IsStaticWitchMap();
 
 		// Format our Tank String
-		if (g_bCvarTankPercent && ReadVersusTrain())
+		if (showTank && ReadVersusTrain())
 		{
 			char values[48];
 			FormatVersusStatic(values, sizeof(values), LANG_SERVER, false);
@@ -780,7 +735,7 @@ Action Timer_UpdateReadyUpFooter(Handle timer)
 		}
 
 		// Format our Witch String
-		if (g_bCvarWitchPercent && ReadVersusBride())
+		if (showWitch && ReadVersusBride())
 		{
 			char values[48];
 			FormatVersusStatic(values, sizeof(values), LANG_SERVER, true);
@@ -804,8 +759,6 @@ Action Timer_UpdateReadyUpFooter(Handle timer)
 		}
 
 		// Combine our Tank and Witch strings together
-		bool showTank = g_bCvarTankPercent && g_iTankPercent >= 0;
-		bool showWitch = g_bCvarWitchPercent && g_iWitchPercent >= 0;
 		if (showTank && showWitch)
 		{
 			FormatEx(p_sNewFooter, sizeof(p_sNewFooter), "%s, %s", p_sTankString, p_sWitchString);
@@ -837,8 +790,10 @@ Action Timer_UpdateReadyUpFooter(Handle timer)
 
 Action BossCmd(int client, int args)
 {
-	// Show our boss percents
-	if (g_Runtime.mapReady && client && IsClientInGame(client))
+	if (!client || !IsClientInGame(client) || !IsSupportedMode(L4D_GetGameModeType()))
+		return Plugin_Handled;
+
+	if (g_Runtime.mapReady)
 	{
 		// A player may ask before the scheduled round sample. Keep that sample
 		// pending so an early query does not skip Tankifier's adjustment.
@@ -846,8 +801,14 @@ Action BossCmd(int client, int args)
 			RefreshBossPercents();
 
 		PrintBossPercents(client);
-		PrintCurrent(client);
 	}
+
+	// Progress is available even while Confogl or the first boss sample is pending.
+	int percent = GetSurvivorProgressPercent(g_cvBossBuffer);
+	if (percent < 0)
+		CPrintToChat(client, "%t %t", "TagCurrent", "CurrentUnavailable");
+	else
+		CPrintToChat(client, "%t %t", "TagCurrent", "Current", percent);
 
 	return Plugin_Handled;
 }
@@ -888,10 +849,12 @@ void ProcessBossString()
 
 void PrintBossPercents(int client = 0)
 {
-	if (!g_bCvarTankPercent && !g_bCvarWitchPercent)
+	BossReport report;
+	report.showTank = g_hCvarTankPercent.BoolValue;
+	report.showWitch = g_hCvarWitchPercent.BoolValue;
+	if (!report.showTank && !report.showWitch)
 		return;
 
-	BossReport report;
 	if (g_Runtime.coop)
 	{
 		if (!client)
@@ -912,7 +875,7 @@ void PrintBossPercents(int client = 0)
 			ProcessBossString();
 	}
 
-	int team = client && g_bCvarGlobalPercent ? GetClientTeam(client) : 0;
+	int team = client && g_hCvarGlobalPercent.BoolValue ? GetClientTeam(client) : 0;
 	if (client && team <= 1)
 	{
 		PrintBossReply(client, report);
@@ -933,14 +896,14 @@ void PrintBossReply(int client, BossReport report)
 {
 	if (report.dynamic)
 	{
-		if (g_bCvarTankPercent)
+		if (report.showTank)
 			PrintBossLine(client, "TagTank", report.tankLine, g_bTankDisabled, "None");
-		if (g_bCvarWitchPercent)
+		if (report.showWitch)
 			PrintBossLine(client, "TagWitch", report.witchLine, g_bWitchDisabled, "NoWitch");
 		return;
 	}
 
-	if (g_bCvarTankPercent && g_iTankPercent >= 0)
+	if (report.showTank && g_iTankPercent >= 0)
 	{
 		if (ReadVersusTrain())
 		{
@@ -953,7 +916,7 @@ void PrintBossReply(int client, BossReport report)
 		else
 			CPrintToChat(client, "%t {red}%t", "TagTank", g_sTankString);
 	}
-	if (g_bCvarWitchPercent && g_iWitchPercent >= 0)
+	if (report.showWitch && g_iWitchPercent >= 0)
 	{
 		if (ReadVersusBride())
 		{

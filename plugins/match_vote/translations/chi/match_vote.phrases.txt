@@ -6,19 +6,19 @@
 	}
 	"Disabled"
 	{
-		"chi"		"插件 {red}已禁用{default}"
+		"chi"		"插件{red}已禁用{default}。"
 	}
 	"NoConsole"
 	{
-		"chi"		"这个命令不能通过控制台使用."
+		"chi"		"无法从控制台使用此命令。"
 	}
 	"ConfoglNotAvailable"
 	{
-		"chi"		"比赛配置 {red}不存在{default}."
+		"chi"		"Confogl {red}不可用{default}。"
 	}
 	"CedaGame"
 	{
-		"chi"		"在 {red}cedapug 比赛中{default}不允许使用这个命令"
+		"chi"		"{red}CedaPug 比赛{default}中不能使用此命令。"
 	}
 	"Title_Match"
 	{
@@ -26,58 +26,83 @@
 	}
 	"Title_Config"
 	{
-		"chi"		"选择 %s 模式:"
+		"chi"		"选择 %s 类型："
 	}
 	"ConfigNotFound"
 	{
-		"chi"		"没有找到这个比赛模式."
+		"chi"		"找不到此模式的比赛配置。"
 	}
 	"NoSpec"
 	{
-		"chi"		"旁观者不可以发起投票."
+		"chi"		"旁观者不能发起投票。"
 	}
 	"MatchLoaded"
 	{
-		"chi"		"已经载入了一个比赛模式!"
+		"chi"		"已加载比赛模式！"
 	}
 	"NotEnoughPlayers"
 	{
-		"chi"		"投票无法开启. {red}没有足够玩家{default} ({red}%d{default}/{green}%d{default})."
+		"chi"		"{red}人数不足{default}（{red}%d{default}/{green}%d{default}），无法发起投票。"
 	}
 	"Title_LoadConfig"
 	{
-		"chi"		"载入 '%s' 配置?"
+		"chi"		"加载 Confogl 配置「%s」？"
 	}
 	"VoteInProgress"
 	{
-		"chi"		"{red}投票正在进行中{default}, 请等待 {green}%d{default} 秒."
+		"chi"		"已有{red}投票正在进行{default}，请再等 {green}%d{default} 秒。"
 	}
 	"VotePass_Loading"
 	{
-		"chi"		"比赛配置加载中..."
+		"chi"		"正在加载比赛模式……"
 	}
 	"MatchNotLoaded"
 	{
-		"chi"		"{red}没有比赛配置{default} 已加载."
+		"chi"		"还没有加载{red}比赛模式{default}。"
 	}
 	"PlayersConnecting"
 	{
-		"chi"		"投票无法开始. 有玩家正在连接."
+		"chi"		"还有玩家正在连接，请稍后再发起投票。"
 	}
 	"Title_OffConfogl"
 	{
-		"chi"		"关闭比赛配置?"
+		"chi"		"关闭 Confogl？"
 	}
 	"VotePass_Unloading"
 	{
-		"chi"		"卸载比赛配置中..."
+		"chi"		"正在关闭 Confogl……"
 	}
 	"Title_ChangeConfogl"
 	{
-		"chi"		"将比赛配置更改为 '%s'模式?"
+		"chi"		"将 Confogl 配置切换为「%s」？"
 	}
 	"VotePass_Changed"
 	{
-		"chi"		"Matchmode Changed..."
+		"chi"		"比赛模式已更改…"
+	}
+
+	"VIPOnly"
+	{
+		"chi"		"{green}1v1{default} 模式仅限 {blue}VIP{default} 玩家。"
+	}
+
+	"MatchVoteDesc"
+	{
+		"chi"		"你可以{blue}发起投票{default}\n开启 {green}1v1{default} 模式。"
+	}
+
+	"PanelBack"
+	{
+		"chi"		"返回"
+	}
+
+	"PanelClose"
+	{
+		"chi"		"退出"
+	}
+
+	"VIPNotAvailable"
+	{
+		"chi"		"VIP 模式{red}不可用{default}。"
 	}
 }

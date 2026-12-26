@@ -1,0 +1,13 @@
+# Death Cam Skip Fix changelog
+
+## 2.2.3 — 2026-12-26
+
+- Clarify messages about attempts to skip the death timer. Install the updated Simplified Chinese and Brazilian Portuguese phrase files with the plugin.
+
+## 2.2.2 — 2026-12-26
+
+- Revise the Spanish wording for attempts to skip the death timer. Install the updated Spanish phrase file with the plugin.
+
+## 2.2.1 — 2026-12-26
+
+- Complete the Japanese and Korean translations. Install the full translations directory with the plugin.

@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Title"
+	{
+		"ko"		"{blue}[{default}Tank 바위 던지기{blue}]"
+	}
+
+	"Reload"
+	{
+		"ko"		"{olive}재장전{default}/{olive}!overhand{default} = {blue}양손으로 위에서 던지기{default}"
+	}
+
+	"Use"
+	{
+		"ko"		"{olive}사용{default}/{olive}!underhand{default} = {blue}아래에서 던지기{default}"
+	}
+
+	"M2"
+	{
+		"ko"		"{olive}M2{default}/{olive}!overonehand{default} = {blue}한 손으로 위에서 던지기{default}"
+	}
+}

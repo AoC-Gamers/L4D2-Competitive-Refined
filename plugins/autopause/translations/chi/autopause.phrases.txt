@@ -8,7 +8,7 @@
     "Waiting"
     {
         "#format"       "{1:i},{2:t}"   // 1: remainingCrashers 2: remainingCrashers > 1 ? "players" : "player"
-        "chi"           "{blue}[{default}自动暂停{blue}] {default}还需等待 {olive}{1} {default}名{2}归队。"
+        "chi"           "{blue}[{default}自动暂停{blue}]{default} 还差 {olive}{1}{default} 名{2}归队。"
     }
 
     "PlayerDisconnected"
@@ -32,7 +32,7 @@
     }
     "PanelSurvivors"
     {
-        "chi"	"幸存者"
+        "chi"	"生还者"
     }
     "PanelTrigger"
     {
@@ -48,6 +48,6 @@
     }
     "PanelPending"
     {
-        "chi"	"等待玩家数: %d"
+        "chi"	"还差 %d 人"
     }
 }

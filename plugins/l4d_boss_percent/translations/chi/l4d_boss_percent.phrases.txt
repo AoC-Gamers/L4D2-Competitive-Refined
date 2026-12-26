@@ -14,7 +14,7 @@
 	}
 	"Current"
 	{
-		"chi"	"当前进度: {green}%d%%{default}"
+		"chi"	"{green}%d%%{default}"
 	}
 	"CurrentUnavailable"
 	{
@@ -26,11 +26,11 @@
 	}
 	"TrainTankStatic"
 	{
-		"chi"	"固定位置"
+		"chi"	"固定刷新点"
 	}
 	"BrideWitchStatic"
 	{
-		"chi"	"固定位置"
+		"chi"	"固定刷新点"
 	}
 	"WitchValues"
 	{
@@ -54,7 +54,7 @@
 	}
 	"StaticSpawn"
 	{
-		"chi"	"固定位置"
+		"chi"	"固定刷新点"
 	}
 	"None"
 	{
@@ -66,7 +66,7 @@
 	}
 	"TankStatic"
 	{
-		"chi"	"Tank: 固定位置"
+		"chi"	"Tank: 固定刷新点"
 	}
 	"TankNone"
 	{
@@ -78,7 +78,7 @@
 	}
 	"WitchStatic"
 	{
-		"chi"	"Witch: 固定位置"
+		"chi"	"Witch: 固定刷新点"
 	}
 	"WitchNone"
 	{

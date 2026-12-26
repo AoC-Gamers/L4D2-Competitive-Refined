@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"CallVoteDurationPermanent"
+	{
+		"ko"		"영구"
+	}
+
+	"CallVoteDurationMinutes"
+	{
+		"#format"	"{1:d}"
+		"ko"		"{1}분"
+	}
+
+	"CallVoteDurationHours"
+	{
+		"#format"	"{1:d}"
+		"ko"		"{1}시간"
+	}
+
+	"CallVoteDurationHoursMinutes"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ko"		"{1}시간 {2}분"
+	}
+
+	"CallVoteDurationDays"
+	{
+		"#format"	"{1:d}"
+		"ko"		"{1}일"
+	}
+
+	"CallVoteDurationDaysHours"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ko"		"{1}일 {2}시간"
+	}
+}

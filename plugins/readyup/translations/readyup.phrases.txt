@@ -105,4 +105,78 @@
 	{
 		"en"		"More players are required..."
 	}
+
+	"ReadySlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:s}"
+		"en"		"▸ Server: {1} \n▸ Slots: {2}/{3}\n▸ Config: {4}"
+	}
+
+	"ReadyPlayers"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"en"		"▸ Server: {1} \n▸ Players: {2}\n▸ Config: {3}"
+	}
+
+	"ReadyCommands"
+	{
+		"en"		"▸ Commands:"
+	}
+
+	"ReadySurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"en"		"->{1}. Survivors{2}"
+	}
+
+	"ReadyInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"en"		"->{1}. Infected{2}"
+	}
+
+	"ManySpectators"
+	{
+		"#format"	"{1:d}"
+		"en"		"**Many** ({1})"
+	}
+
+	"ReadyCaster"
+	{
+		"#format"	"{1:d}"
+		"en"		"->{1}. Caster"
+	}
+
+	"ReadyCasters"
+	{
+		"#format"	"{1:d}"
+		"en"		"->{1}. Casters"
+	}
+
+	"ReadySpectator"
+	{
+		"#format"	"{1:d}"
+		"en"		"->{1}. Spectator"
+	}
+
+	"ReadySpectators"
+	{
+		"#format"	"{1:d}"
+		"en"		"->{1}. Spectators"
+	}
+
+	"BonesawReady"
+	{
+		"en"		"BONESAW IS READY!"
+	}
+
+	"ReadyBossHint"
+	{
+		"en"		"->3. !voteboss <Tank> <Witch>"
+	}
+
+	"ReadyScoresHint"
+	{
+		"en"		"->6. !setscores <survs> <inf>"
+	}
 }

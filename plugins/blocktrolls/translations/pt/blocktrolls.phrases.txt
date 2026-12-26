@@ -6,7 +6,7 @@
 	}
 	"VotingNotEnabled"
 	{
-		"pt"	"{default}A votação só é liberada após {olive}40s{default} da rodada."
+		"pt"	"Só dá para votar {olive}40 s{default} após o início da rodada."
 	}
 	"NotConsoleVote"
 	{

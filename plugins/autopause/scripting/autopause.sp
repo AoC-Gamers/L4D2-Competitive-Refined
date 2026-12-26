@@ -41,7 +41,7 @@ public Plugin myinfo =
     name = "L4D2 Auto-pause",
     author = "Darkid, Griffin, StarterX4, Forgetest, J.",
     description = "When a player disconnects due to crash, automatically pause the game. When they rejoin, give them a correct spawn timer.",
-    version = "2.6.2",
+    version = "2.6.5",
     url = "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 }
 

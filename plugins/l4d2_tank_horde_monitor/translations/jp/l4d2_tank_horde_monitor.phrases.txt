@@ -1,0 +1,32 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"jp"		"<{olive}ラッシュ{default}>"
+	}
+
+	"TankPlay"
+	{
+		"jp"		"Tank出現でラッシュが{blue}一時停止{default}！あと{blue}%0.1f%%{default}進むと再開します。"
+	}
+
+	"UntilHordeStarts"
+	{
+		"jp"		"ラッシュ再開まであと{blue}%0.1f%%{default}…"
+	}
+
+	"HordeResumed"
+	{
+		"jp"		"ラッシュが{green}%i%%{default}の規模で{blue}再開{default}。進むほど敵が増えます。"
+	}
+
+	"HordeStrength"
+	{
+		"jp"		"ラッシュの規模: {green}%i%%{default}"
+	}
+
+	"HordeVeryStrength"
+	{
+		"jp"		"{red}生存者が進みすぎました{default}！ラッシュの規模が{green}100%%{default}に戻りました！"
+	}
+}

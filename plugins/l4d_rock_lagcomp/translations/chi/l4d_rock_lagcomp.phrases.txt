@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"RockRange"
+	{
+		"#format"	"{1:s},{2:.2f}"
+		"chi"		"武器：{1} | 距离：{2}"
+	}
+
+	"RockHealth"
+	{
+		"#format"	"{1:d}"
+		"chi"		"石头剩余血量：{1}%%"
+	}
+}

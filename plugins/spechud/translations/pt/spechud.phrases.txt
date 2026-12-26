@@ -18,49 +18,49 @@
 	"Notify_SpechudState"
 	{
 		"#format"	"{1:t},{2:t}"
-		"pt"		"{1} O HUD de espectador agora está {2}"
+		"pt"		"{1} HUD de espectador: {2}"
 	}
 
 	"Notify_SpechudStateOn"
 	{
-		"pt"		"[{olive}HUD{default}] O HUD de espectador agora está {blue}ligado{default}"
+		"pt"		"[{olive}HUD{default}] HUD de espectador: {blue}ligado{default}"
 	}
 
 	"Notify_SpechudStateOff"
 	{
-		"pt"		"[{olive}HUD{default}] O HUD de espectador agora está {red}desligado{default}"
+		"pt"		"[{olive}HUD{default}] HUD de espectador: {red}desligado{default}"
 	}
 
 	"Notify_TankhudState"
 	{
 		"#format"	"{1:t},{2:t}"
-		"pt"		"{1} O HUD do Tank agora está {2}"
+		"pt"		"{1} HUD do Tank: {2}"
 	}
 
 	"Notify_TankhudStateOn"
 	{
-		"pt"		"[{olive}HUD{default}] O HUD do Tank agora está {blue}ligado{default}"
+		"pt"		"[{olive}HUD{default}] HUD do Tank: {blue}ligado{default}"
 	}
 
 	"Notify_TankhudStateOff"
 	{
-		"pt"		"[{olive}HUD{default}] O HUD do Tank agora está {red}desligado{default}"
+		"pt"		"[{olive}HUD{default}] HUD do Tank: {red}desligado{default}"
 	}
 
 	"Notify_SpechudUsage"
 	{
-		"pt"		"{default}<{olive}HUD{default}> Digite {green}!spechud{default} no chat para alternar o {blue}HUD de Espectador"
+		"pt"		"[{olive}HUD{default}] Use {green}!spechud{default} no chat para ativar ou desativar o {blue}HUD de espectador{default}."
 	}
 
 	"Notify_TankhudUsage"
 	{
-		"pt"		"{default}<{olive}HUD{default}> Digite {green}!tankhud{default} no chat para alternar o {red}HUD do Tank"
+		"pt"		"[{olive}HUD{default}] Use {green}!tankhud{default} no chat para ativar ou desativar o {red}HUD do Tank{default}."
 	}
 
 	"Spechud_SurvivorsScavenge"
 	{
 		"#format"	"{1:i},{2:i}"
-		"pt"		"->1. Sobreviventes [{1} de {2}]"
+		"pt"		"->1. Sobreviventes [{1}/{2}]"
 	}
 
 	"Spechud_SurvivorsVersusLive"
@@ -78,7 +78,7 @@
 	"Spechud_InfectedScavenge"
 	{
 		"#format"	"{1:i},{2:i}"
-		"pt"		"->2. Infectados [{1} de {2}]"
+		"pt"		"->2. Infectados [{1}/{2}]"
 	}
 
 	"Spechud_InfectedVersus"
@@ -112,13 +112,13 @@
 
 	"Spechud_NoSI"
 	{
-		"pt"		"Nenhum infectado especial no momento."
+		"pt"		"Nenhum SI em jogo."
 	}
 
 	"Spechud_ServerHeader"
 	{
 		"#format"	"{1:s},{2:i},{3:i},{4:i}"
-		"pt"		"Servidor: {1} [Vagas {2}/{3} | {4}T]"
+		"pt"		"Servidor: {1} [Slots {2}/{3} | {4}T]"
 	}
 
 	"Spechud_AccumulatedTime"
@@ -140,35 +140,35 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"pt"		"Controle: {1} ({2})"
+		"pt"		"Jogador: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"pt"		"Controle: IA ({1})"
+		"pt"		"Jogador: IA ({1})"
 	}
 
 	"Spechud_HealthDead"
 	{
-		"pt"		"Vida: morto"
+		"pt"		"HP: morto"
 	}
 
 	"Spechud_HealthValue"
 	{
 		"#format"	"{1:i},{2:i}"
-		"pt"		"Vida: {1} / {2}%"
+		"pt"		"HP: {1} ({2}%)"
 	}
 
 	"Spechud_FrustrationValue"
 	{
 		"#format"	"{1:i}"
-		"pt"		"Frustr.: {1}%"
+		"pt"		"Controle: {1}%"
 	}
 
 	"Spechud_FrustrationAI"
 	{
-		"pt"		"Frustr.: IA"
+		"pt"		"Controle: IA"
 	}
 
 	"Spechud_NetworkValue"
@@ -263,7 +263,7 @@
 	"Spechud_HybridStats"
 	{
 		"#format"	"{1:d},{2:.0f},{3:d},{4:.0f},{5:d},{6:.0f}"
-		"pt"		"> Vida: {1} <{2:.0f}%%> | Dano: {3} <{4:.0f}%%> | Pílulas: {5} <{6:.0f}%%>"
+		"pt"		"> Vida: {1} <{2:.0f}%%> | Dano: {3} <{4:.0f}%%> | Pills: {5} <{6:.0f}%%>"
 	}
 
 	"Spechud_HybridLegacyStats"
@@ -321,7 +321,7 @@
 	"Spechud_NextStats"
 	{
 		"#format"	"{1:i},{2:i},{3:i}"
-		"pt"		"> Permanente: {1} | Temporária: {2} | Pílulas: {3}"
+		"pt"		"> HP fixo: {1} | Temp.: {2} | Pills: {3}"
 	}
 
 	"Spechud_SurvivorDead"
@@ -332,33 +332,33 @@
 
 	"Spechud_Spawning"
 	{
-		"pt"		"Renascendo..."
+		"pt"		"Respawn em curso..."
 	}
 
 	"Spechud_TankPassNative"
 	{
-		"pt"		"inicial"
+		"pt"		"sem passe"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"pt"		"1ª"
+		"pt"		"1º passe"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"pt"		"2ª"
+		"pt"		"2º passe"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"pt"		"3ª"
+		"pt"		"3º passe"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"pt"		"{1}ª"
+		"pt"		"{1}º passe"
 	}
 
 	"Spechud_Ordinal1"

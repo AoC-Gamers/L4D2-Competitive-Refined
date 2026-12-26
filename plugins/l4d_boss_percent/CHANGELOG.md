@@ -1,5 +1,20 @@
 # [L4D2] Boss Percents/Vote Boss Hybrid changelog
 
+## 3.4.3 — 2026-12-26
+
+- Clarify fixed spawn positions and map progress. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.
+
+## 3.4.2 — 2026-12-26
+
+- Distinguish fixed, disabled and absent Tank and Witch spawns. Install the updated Spanish phrase file with the plugin.
+
+## 3.4.1 — 2026-12-26
+
+- Make `!cur` and `!current` aliases of `!boss`. All five commands show enabled bosses and private survivor progress. During setup they can show progress before boss data is ready.
+- Register commands and natives directly in their startup callbacks. Reset encounter state in `ResetRound()` and handle Dark Carnival Remix messages in the chat event.
+- Read display ConVars when preparing chat replies and the ReadyUp footer. Changing team visibility only affects chat.
+- Complete the Japanese and Korean translations. Install the full translations directory with the plugin.
+
 ## 3.4.0 — 2026-12-23
 
 - Expose `L4D2_BOSS_PERCENTS_LIBRARY` and use the public library names to track Confogl, ReadyUp and Tankifier.

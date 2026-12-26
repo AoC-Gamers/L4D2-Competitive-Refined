@@ -881,7 +881,7 @@ void Loc_ShowConsumer(int client)
 {
 	char name[64];
 	GetPluginFilename(INVALID_HANDLE, name, sizeof(name));
-	ReplyToCommand(client, "%s | Install mode: %s | API Version: %s", name, Loc_InstallMode_ToString(), LOCALIZER_VERSION);
+	ReplyToCommand(client, "%t", "LocalizerInfo", name, Loc_InstallMode_ToString(), LOCALIZER_VERSION);
 }
 
 void Loc_StopWaiting()
@@ -953,9 +953,9 @@ void Loc_StartProcessing()
 	if( !Loc_ReadIndexFile())
 	{
 		g_bLcProfiler = true;
-		PrintToChatAll(">>> [Localizer] Beginning transformation of language files...");
-		PrintToChatAll(">>> [Localizer] It may freeze the server. Don't panic!");
-		PrintToChatAll(">>> [Localizer] This is one-time procedure.");
+		PrintToChatAll(">>> [Localizer] %t", "LocalizerStart");
+		PrintToChatAll(">>> [Localizer] %t", "LocalizerWait");
+		PrintToChatAll(">>> [Localizer] %t", "LocalizerOnce");
 		PrintToServer(">>> [Localizer] Beginning transformation of language files...");
 		PrintToServer(">>> [Localizer] It may freeze the server. Don't panic!");
 		PrintToServer(">>> [Localizer] This is one-time procedure.");
@@ -1192,7 +1192,7 @@ void Loc_GetPhraseFiles(char[] search)
 	{
 		if( g_bLcProfiler )
 		{
-			PrintToChatAll(">>> [Localizer] Start processing of %i files...", iCount);
+			PrintToChatAll(">>> [Localizer] %t", "LocalizerFiles", iCount);
 			PrintToServer(">>> [Localizer] Start processing of %i files...", iCount);
 			PrintToServer(">>> [Localizer] Installation mode: %s", Loc_InstallMode_ToString());
 		}
@@ -1265,7 +1265,7 @@ void Loc_StackProcessingDecode(LC_OP_FLAG flags)
 			if( max_size < iFileSize ) max_size = iFileSize;
 			total_time += g_hLcProf.Time;
 			++ iCount;
-			PrintToChatAll(">>> [Localizer] Decoded file [%i/%i]: %s", iCount, g_iTotalFilesToProcess, sFile);
+			PrintToChatAll(">>> [Localizer] %t", "LocalizerDecoded", iCount, g_iTotalFilesToProcess, sFile);
 			PrintToServer(">>> [Localizer] Decoded file [%i/%i]: %s", iCount, g_iTotalFilesToProcess, sFile);
 		}
 	}

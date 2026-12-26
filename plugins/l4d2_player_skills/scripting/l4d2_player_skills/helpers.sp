@@ -133,27 +133,27 @@ stock int Skills_ContextualizeTankHealth(int baseHealth)
 	return expectedHealth;
 }
 
-static const char g_L4D2WeaponDisplayNames[WEPID_SIZE][] =
+static const char g_WeaponPhrases[WEPID_SIZE][] =
 {
-	"None", "Pistol", "Uzi",
-	"Pump", "Auto Shotgun", "M-16",
-	"Hunting Rifle", "Silenced SMG", "Chrome",
-	"Desert Rifle", "Military Sniper", "SPAS Shotgun",
-	"First Aid Kit", "Molotov", "Pipe Bomb",
-	"Pills", "Gascan", "Propane Tank",
-	"Oxygen Tank", "Melee", "Chainsaw",
-	"Grenade Launcher", "Ammo Pack", "Adrenaline",
-	"Defibrillator", "Bile Bomb", "AK-47",
-	"Gnome", "Cola Bottles", "Fireworks",
-	"Incendiary Ammo Pack", "Explosive Ammo Pack", "Magnum",
-	"MP5", "SG552", "AWP",
-	"Scout", "M60", "Tank Claw",
-	"Hunter Claw", "Charger Claw", "Boomer Claw",
-	"Smoker Claw", "Spitter Claw", "Jockey Claw",
-	"Machinegun", "Vomit", "Splat",
-	"Pounce", "Lounge", "Pull",
-	"Choke", "Rock", "Physics",
-	"Ammo", "Upgrade Item"
+	"WeaponNone", "WeaponPistol", "WeaponUzi",
+	"WeaponPump", "WeaponAutoShotgun", "WeaponM16",
+	"WeaponHuntingRifle", "WeaponSilencedSMG", "WeaponChrome",
+	"WeaponDesertRifle", "WeaponMilitarySniper", "WeaponSPASShotgun",
+	"WeaponFirstAidKit", "WeaponMolotov", "WeaponPipeBomb",
+	"WeaponPills", "WeaponGascan", "WeaponPropaneTank",
+	"WeaponOxygenTank", "WeaponMelee", "WeaponChainsaw",
+	"WeaponGrenadeLauncher", "WeaponAmmoPack", "WeaponAdrenaline",
+	"WeaponDefibrillator", "WeaponBileBomb", "WeaponAK47",
+	"WeaponGnome", "WeaponColaBottles", "WeaponFireworks",
+	"WeaponIncendiaryAmmoPack", "WeaponExplosiveAmmoPack", "WeaponMagnum",
+	"WeaponMP5", "WeaponSG552", "WeaponAWP",
+	"WeaponScout", "WeaponM60", "WeaponTankClaw",
+	"WeaponHunterClaw", "WeaponChargerClaw", "WeaponBoomerClaw",
+	"WeaponSmokerClaw", "WeaponSpitterClaw", "WeaponJockeyClaw",
+	"WeaponMachinegun", "WeaponVomit", "WeaponSplat",
+	"WeaponPounce", "WeaponLounge", "WeaponPull",
+	"WeaponChoke", "WeaponRock", "WeaponPhysics",
+	"WeaponAmmo", "WeaponUpgradeItem"
 };
 
 /**
@@ -771,60 +771,60 @@ stock PlayerSkillsVersusContextType Skills_ClassifyVersusContext(int survivorLim
 	return PlayerSkillsVersusContext_CustomTeamVersus;
 }
 
-stock void Skills_GetModeBaseName(PlayerSkillsGameMode baseMode, char[] buffer, int maxlen)
+stock void Skills_GetModeBaseName(int client, PlayerSkillsGameMode baseMode, char[] buffer, int maxlen)
 {
 	switch (baseMode)
 	{
 		case PlayerSkillsGameMode_Coop:
 		{
-			strcopy(buffer, maxlen, "Coop");
+			FormatEx(buffer, maxlen, "%T", "ModeNameCoop", client);
 		}
 		case PlayerSkillsGameMode_Versus:
 		{
-			strcopy(buffer, maxlen, "Versus");
+			FormatEx(buffer, maxlen, "%T", "ModeNameVersus", client);
 		}
 		case PlayerSkillsGameMode_Survival:
 		{
-			strcopy(buffer, maxlen, "Survival");
+			FormatEx(buffer, maxlen, "%T", "ModeNameSurvival", client);
 		}
 		case PlayerSkillsGameMode_Scavenge:
 		{
-			strcopy(buffer, maxlen, "Scavenge");
+			FormatEx(buffer, maxlen, "%T", "ModeNameScavenge", client);
 		}
 		default:
 		{
-			strcopy(buffer, maxlen, "Unknown");
+			FormatEx(buffer, maxlen, "%T", "ModeNameUnknown", client);
 		}
 	}
 }
 
-stock void Skills_GetVersusContextName(PlayerSkillsVersusContextType context, char[] buffer, int maxlen)
+stock void Skills_GetVersusContextName(int client, PlayerSkillsVersusContextType context, char[] buffer, int maxlen)
 {
 	switch (context)
 	{
 		case PlayerSkillsVersusContext_Versus1v1:
 		{
-			strcopy(buffer, maxlen, "Versus1v1");
+			strcopy(buffer, maxlen, "1v1");
 		}
 		case PlayerSkillsVersusContext_Versus2v2:
 		{
-			strcopy(buffer, maxlen, "Versus2v2");
+			strcopy(buffer, maxlen, "2v2");
 		}
 		case PlayerSkillsVersusContext_Versus3v3:
 		{
-			strcopy(buffer, maxlen, "Versus3v3");
+			strcopy(buffer, maxlen, "3v3");
 		}
 		case PlayerSkillsVersusContext_Versus4v4:
 		{
-			strcopy(buffer, maxlen, "Versus4v4");
+			strcopy(buffer, maxlen, "4v4");
 		}
 		case PlayerSkillsVersusContext_CustomTeamVersus:
 		{
-			strcopy(buffer, maxlen, "CustomTeamVersus");
+			FormatEx(buffer, maxlen, "%T", "SkillsCustom", client);
 		}
 		default:
 		{
-			strcopy(buffer, maxlen, "None");
+			strcopy(buffer, maxlen, "-");
 		}
 	}
 }
@@ -908,15 +908,15 @@ stock void Skills_GetSkillTypeName(L4D2SkillType type, char[] buffer, int maxlen
 	}
 }
 
-stock void Skills_GetWeaponDisplayName(int weaponId, char[] buffer, int maxlen)
+stock void Skills_GetWeaponPhrase(int weaponId, char[] buffer, int maxlen)
 {
 	if (IsValidWeaponId(weaponId))
 	{
-		strcopy(buffer, maxlen, g_L4D2WeaponDisplayNames[weaponId]);
+		strcopy(buffer, maxlen, g_WeaponPhrases[weaponId]);
 	}
 	else
 	{
-		strcopy(buffer, maxlen, "Weapon");
+		strcopy(buffer, maxlen, "WeaponUnknown");
 	}
 }
 

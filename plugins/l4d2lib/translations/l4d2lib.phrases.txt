@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"en"		"[MI] MapInfo is unavailable."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"en"		"[MI] Updated {1}."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"en"		"[MI] Could not write {1}."
+	}
+
+	"PositionInGame"
+	{
+		"en"		"This command saves your current position, so it can only be used in-game."
+	}
+
+	"PointLocation"
+	{
+		"en"		"Move to the location of the medkits, then enter the point type (start_point or end_point)"
+	}
+
+	"StartDistance"
+	{
+		"en"		"Move a few feet from the medkits and enter this command again to set the start_dist for this point"
+	}
+
+	"EndDistance"
+	{
+		"en"		"Move to the farthest point in the saferoom and enter this command again to set the end_dist for this point"
+	}
+
+	"PointType"
+	{
+		"en"		"Please enter the location type: start_point, end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"en"		"Move to the farthest point in the saferoom and enter this command again to set start_extra_dist for this point"
+	}
+}

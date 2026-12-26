@@ -68,4 +68,14 @@
 		"#format"	"{1:s}"
 		"en"		"You have spawned a {olive}{1}{default}."
 	}
+
+	"GiveItem"
+	{
+		"en"		"<item>"
+	}
+
+	"SpawnClass"
+	{
+		"en"		"<infected>"
+	}
 }

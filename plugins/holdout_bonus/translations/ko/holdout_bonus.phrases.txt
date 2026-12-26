@@ -1,0 +1,43 @@
+"Phrases"
+{
+	"HoldoutStart"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ko"		"{default}방어 시작! {olive}{2}초{default} 동안 버티면 보너스 {green}{1}{default}점을 받습니다."
+	}
+
+	"HoldoutTotal"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ko"		"{default}방어 보너스: {green}{1}{default} / {olive}{2}{default}."
+	}
+
+	"NoHoldout"
+	{
+		"ko"		"이번 라운드에는 방어 이벤트가 없습니다."
+	}
+
+	"HoldoutRunning"
+	{
+		"#format"	"{1:i},{2:i},{3:i},{4:i}"
+		"ko"		"{green}{1}{default} / {olive}{2}{default} [{green}{3}{default}/{olive}{4}{default}초]."
+	}
+
+	"HoldoutOver"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ko"		"{green}{1}{default} / {olive}{2}{default} [종료]."
+	}
+
+	"HoldoutPending"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ko"		"{green}{1}{default} / {olive}{2}{default} [시작 전]."
+	}
+
+	"HoldoutStatus"
+	{
+		"#format"	"{1:s}"
+		"ko"		"방어 보너스: {1}"
+	}
+}

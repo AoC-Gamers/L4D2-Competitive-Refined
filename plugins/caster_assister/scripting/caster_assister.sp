@@ -16,7 +16,7 @@ public Plugin myinfo =
 	name = "Caster Assister",
 	author = "CanadaRox, Sir, Forgetest",
 	description = "Allows spectators to control their own specspeed and move vertically",
-	version = "2.3.3",
+	version = "2.3.5",
 	url = "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 };
 
@@ -26,6 +26,7 @@ float g_fVerticalIncrement[MAXPLAYERS + 1] = { 450.0, ... };
 
 public void OnPluginStart()
 {
+	LoadTranslations("caster_assister.phrases");
 	RegConsoleCmd("sm_set_specspeed_multi", SetSpecspeed_Cmd);
 	RegConsoleCmd("sm_set_specspeed_increment", SetSpecspeedIncrement_Cmd);
 	RegConsoleCmd("sm_increase_specspeed", IncreaseSpecspeed_Cmd);
@@ -94,7 +95,7 @@ Action SetSpecspeed_Cmd(int client, int args)
 
 	if (args != 1)
 	{
-		ReplyToCommand(client, "Usage: sm_set_specspeed_multi # (default: 1.0)");
+		ReplyToCommand(client, "%T", "SetSpeedUsage", client);
 		return Plugin_Handled;
 	}
 
@@ -122,7 +123,7 @@ Action SetSpecspeedIncrement_Cmd(int client, int args)
 
 	if (args != 1)
 	{
-		ReplyToCommand(client, "Usage: sm_set_specspeed_increment # (default: 0.1)");
+		ReplyToCommand(client, "%T", "IncrementUsage", client);
 		return Plugin_Handled;
 	}
 
@@ -182,7 +183,7 @@ Action SetVerticalIncrement_Cmd(int client, int args)
 
 	if (args != 1)
 	{
-		ReplyToCommand(client, "Usage: sm_set_vertical_increment # (default: 450.0)");
+		ReplyToCommand(client, "%T", "VerticalUsage", client);
 		return Plugin_Handled;
 	}
 

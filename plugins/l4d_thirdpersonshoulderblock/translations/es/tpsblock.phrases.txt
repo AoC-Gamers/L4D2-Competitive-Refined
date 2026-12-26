@@ -6,18 +6,18 @@
 	}
 	"Cvar_Invalid"
 	{
-		"es"		"El comando {olive}c_thirdpersonshoulder{default} es inválido o esta protegido."
+		"es"		"El comando {olive}c_thirdpersonshoulder{default} no es válido o está protegido."
 	}
 	"Cvar_Value1"
 	{
-		"es"		"Para poder jugar ingrese {olive}c_thirdpersonshoulder 0{default} en su consola."
+		"es"		"Para jugar, escribe {olive}c_thirdpersonshoulder 0{default} en la consola."
 	}
 	"Cvar_Invalid_Nocolor"
 	{
-		"es"		"El comando c_thirdpersonshoulder es inválido o esta protegido."
+		"es"		"El comando c_thirdpersonshoulder no es válido o está protegido."
 	}
 	"Cvar_Value1_Nocolor"
 	{
-		"es"		"Para poder jugar ingrese c_thirdpersonshoulder 0 en su consola."
+		"es"		"Para jugar, escribe c_thirdpersonshoulder 0 en la consola."
 	}
 }

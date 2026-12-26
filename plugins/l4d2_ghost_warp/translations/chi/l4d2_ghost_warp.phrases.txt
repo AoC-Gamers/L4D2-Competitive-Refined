@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{1} 请在游戏内使用此命令！"
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{1} 此命令已{green}禁用{default}。"
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"chi"		"{1} 操作太频繁，请再等{green}{2}{default}秒。"
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{1} 找不到{green}生还者{default}！"
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"chi"		"{1} 用法: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"chi"		"{1} 用法: {green}{2}{default} <生还者名称> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"chi"		"{1} {green}找不到{default}指定的{green}生还者{default}！"
+	}
+
+	"InvalidIndex"
+	{
+		"chi"		"输入的生还者编号{green}无效{default}！"
+	}
+
+	"InvalidName"
+	{
+		"chi"		"输入的生还者名称{green}错误{default}！"
+	}
+
+	"RandomWarp"
+	{
+		"chi"		"传送到{green}随机{default}生还者身边！"
+	}
+}

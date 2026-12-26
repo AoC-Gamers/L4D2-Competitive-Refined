@@ -6,22 +6,22 @@
 	}
 	"TankPlay"
 	{
-		"pt"		"{default}A horda foi {blue}pausada{default} porque há um Tank em jogo! Avançar {blue}%0.1f%%{default} iniciará a horda."
+		"pt"		"O Tank spawnou e a horda foi {blue}pausada{default}! Se avançarem mais {blue}%0.1f%%{default}, ela volta."
 	}
 	"UntilHordeStarts"
 	{
-		"pt"		"{default}Faltam {blue}%0.1f%%{default} para a horda começar..."
+		"pt"		"Mais {blue}%0.1f%%{default} de avanço e a horda volta..."
 	}
 	"HordeResumed"
 	{
-		"pt"		"{default}A horda foi {blue}retomada{default} com {green}%i%% de força{default}, avançar aumentará a horda."
+		"pt"		"A horda {blue}voltou{default} com {green}%i%%{default} da força. Quanto mais avançarem, mais forte ela fica."
 	}
 	"HordeStrength"
 	{
-		"pt"		"{default}A horda está com {green}%i%% de força{default}..."
+		"pt"		"Força da horda: {green}%i%%{default}"
 	}
 	"HordeVeryStrength"
 	{
-		"pt"		"{red}Os sobreviventes avançaram demais{default}, a horda está com {green}100%% de força{default}!"
+		"pt"		"{red}Os sobreviventes avançaram demais{default}! A horda voltou a {green}100%%{default} da força."
 	}
 }

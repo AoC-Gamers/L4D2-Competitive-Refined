@@ -6,10 +6,10 @@
 	}
 	"Spawned"
 	{
-		"pt"	"{olive}Tank {default}({red}Controle: %s{default}) spawnou!"
+		"pt"	"O {olive}Tank{default} spawnou! No controle: {red}%s{default}"
 	}
 	"Spawned2"
 	{
-		"pt"	"{olive}Tank {default}({red}Controle: %N{default}) spawnou!"
+		"pt"	"O {olive}Tank{default} spawnou! No controle: {red}%N{default}"
 	}
 }

@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ReloadTime"
+	{
+		"#format"	"{1:f}"
+		"jp"		"[Left4DHooks] デトアを{1}秒で再読み込みしました。"
+	}
+}

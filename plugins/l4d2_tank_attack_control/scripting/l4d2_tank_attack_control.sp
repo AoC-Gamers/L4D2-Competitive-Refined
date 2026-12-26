@@ -28,7 +28,7 @@ public Plugin myinfo =
 	name = "Tank Attack Control", 
 	author = "vintik, CanadaRox, Jacob, Visor, Forgetest",
 	description = "",
-	version = "0.8",
+	version = "0.8.3",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 }
 

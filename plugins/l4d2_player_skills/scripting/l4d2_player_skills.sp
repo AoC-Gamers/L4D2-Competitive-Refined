@@ -30,7 +30,7 @@ public Plugin myinfo =
 	name		= "L4D2 Player Skills",
 	author		= "lechuga",
 	description = "Skill detection, boss damage tracking and public API for competitive L4D2.",
-	version		= "1.2.3",
+	version		= "1.2.9",
 	url			= "https://github.com/AoC-Gamers/L4D2-Player-Skills"
 };
 
@@ -945,13 +945,13 @@ Action Command_Skills(int client, int args)
 {
 	if (client <= 0 || !IsValidClient(client))
 	{
-		Announce_ReplyCommand(client, "%t sm_skills is in-game only.", "Tag");
+		CReplyToCommand(client, "%t %t", "Tag", "SkillsInGame", "sm_skills");
 		return Plugin_Handled;
 	}
 
 	if (!Skills_IsEnabled())
 	{
-		Announce_ReplyCommand(client, "%t {red}Plugin disabled.{default}", "Tag");
+		CReplyToCommand(client, "%t %t", "Tag", "SkillsDisabled");
 		return Plugin_Handled;
 	}
 
@@ -1011,11 +1011,11 @@ Action Command_Skills(int client, int args)
 
 		if (total <= 0)
 		{
-			Announce_ReplyCommand(client, "%t %t", "Tag", "SkillsSummaryEmpty", targetName);
+			CReplyToCommand(client, "%t %t", "Tag", "SkillsSummaryEmpty", targetName);
 		}
 		else
 		{
-			Announce_ReplyCommand(client, "%t %t", "Tag", "SkillsSummaryHeader", targetName);
+			CReplyToCommand(client, "%t %t", "Tag", "SkillsSummaryHeader", targetName);
 
 			Announce_PrintSkillsSummaryLine(client, counts,
 				L4D2Skill_HunterSkeet, "SkillsLabelSkeet",
@@ -1096,7 +1096,7 @@ Action Command_Skills(int client, int args)
 
 	if (!showSurvivor && !showInfected)
 	{
-		Announce_ReplyCommand(client, "%t %t", "Tag", "SkillsComparableTableUnavailable");
+		CReplyToCommand(client, "%t %t", "Tag", "SkillsComparableTableUnavailable");
 		return Plugin_Handled;
 	}
 
@@ -1116,13 +1116,13 @@ Action Command_SkillsStats(int client, int args)
 {
 	if (client <= 0 || !IsValidClient(client))
 	{
-		Announce_ReplyCommand(client, "%t sm_skills_stats is in-game only.", "Tag");
+		CReplyToCommand(client, "%t %t", "Tag", "SkillsInGame", "sm_skills_stats");
 		return Plugin_Handled;
 	}
 
 	if (!Skills_IsEnabled())
 	{
-		Announce_ReplyCommand(client, "%t {red}Plugin disabled.{default}", "Tag");
+		CReplyToCommand(client, "%t %t", "Tag", "SkillsDisabled");
 		return Plugin_Handled;
 	}
 
@@ -1149,7 +1149,7 @@ Action Command_SkillsStats(int client, int args)
 		}
 		else
 		{
-			Announce_ReplyCommand(client, "%t %t", "Tag", "SkillsStatsUsage");
+			CReplyToCommand(client, "%t %t", "Tag", "SkillsStatsUsage");
 			return Plugin_Handled;
 		}
 	}
@@ -1173,7 +1173,7 @@ Action Command_SkillsStats(int client, int args)
 
 	if (!showSurvivor && !showInfected)
 	{
-		Announce_ReplyCommand(client, "%t %t", "Tag", "SkillsComparableTableUnavailable");
+		CReplyToCommand(client, "%t %t", "Tag", "SkillsComparableTableUnavailable");
 		return Plugin_Handled;
 	}
 

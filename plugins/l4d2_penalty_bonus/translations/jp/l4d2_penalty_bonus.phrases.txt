@@ -1,0 +1,31 @@
+"Phrases"
+{
+	"RoundExtra"
+	{
+		"#format"	"{1:i}"
+		"jp"		"ラウンド{olive}{1}{default}の追加ボーナス"
+	}
+
+	"CurrentExtra"
+	{
+		"jp"		"現在の追加ボーナス"
+	}
+
+	"DefibPenalty"
+	{
+		"#format"	"{1:d}"
+		"jp"		" (- {green}{1}{default} 除細動器ペナルティ)"
+	}
+
+	"ExtraSet"
+	{
+		"#format"	"{1:i}"
+		"jp"		"追加ボーナスを設定: {green}{1}{default}"
+	}
+
+	"ExtraChange"
+	{
+		"#format"	"{1:s},{2:i}"
+		"jp"		"追加ボーナスの変動: {1}{green}{2}{default}"
+	}
+}

@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"ko"		"스캐빈지 모드 변경이 비활성화되어 있습니다"
+	}
+
+	"GameMode"
+	{
+		"ko"		"스캐빈지에서만 사용할 수 있습니다"
+	}
+
+	"MenuTitle"
+	{
+		"ko"		"모드 선택:"
+	}
+
+	"ModeNoSupported"
+	{
+		"ko"		"현재 모드를 지원하지 않습니다"
+	}
+
+	"Error_InvalidMode"
+	{
+		"ko"		"오류: 잘못된 모드"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"ko"		"모드 변경 완료: {blue}{1}{default}"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"ko"		"다음 모드로 변경할까요? {1}"
+	}
+
+	"VoteSpect"
+	{
+		"ko"		"관전자는 모드 변경 투표에 참여할 수 없습니다."
+	}
+
+	"VoteInProgress"
+	{
+		"ko"		"이미 투표가 진행 중입니다"
+	}
+
+	"MatchInProgress"
+	{
+		"ko"		"경기 중에는 투표를 시작할 수 없습니다"
+	}
+
+	"Usage"
+	{
+		"ko"		"사용법:"
+	}
+
+	"NoAccess"
+	{
+		"ko"		"이 명령을 사용할 권한이 없습니다"
+	}
+
+	"VotePassed"
+	{
+		"ko"		"게임 모드 변경 중…"
+	}
+}

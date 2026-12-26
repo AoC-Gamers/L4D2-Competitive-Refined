@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"en"		"[Note] Use command `r_removedecals` for client to clean old decals."
+	}
+}

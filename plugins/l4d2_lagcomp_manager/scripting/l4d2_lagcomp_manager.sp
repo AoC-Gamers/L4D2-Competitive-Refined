@@ -42,7 +42,7 @@ public Plugin myinfo =
 	name = "L4D2 Lag Compensation Manager",
 	author = "ProdigySim, A1m`, Forgetest",
 	description = "Provides lag compensation for entities in left 4 dead 2 (required enable sv_unlag).",
-	version = "1.3.1",
+	version = "1.3.5",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
@@ -120,6 +120,7 @@ any Ntv_RemoveAdditionalEntity(Handle plugin, int numParams)
 
 public void OnPluginStart()
 {
+	LoadTranslations("l4d2_lagcomp_manager.phrases");
 	Handle hGameConf = LoadGameConfigFile(GAMEDATA);
 	if (!hGameConf) {
 		SetFailState("Gamedata '%s.txt' missing or corrupt.", GAMEDATA);
@@ -351,7 +352,7 @@ bool IsFindEntity(int iEntity)
  */
 Action Cmd_ShowLagCompList(int client, int args)
 {
-	ReplyToCommand(client, "[%s] The lagcomp array should have been printed to the server console!", GAMEDATA);
+	ReplyToCommand(client, "%T", "LagCompPrinted", client, GAMEDATA);
 	LagComp_ShowAllEntities();
 	return Plugin_Handled;
 }

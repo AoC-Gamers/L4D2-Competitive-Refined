@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"ReloadM60"
+	{
+		"es"		"Puedes volver a recoger tu M60 y recargarla."
+	}
+}

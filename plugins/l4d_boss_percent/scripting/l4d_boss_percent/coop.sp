@@ -112,6 +112,8 @@ int GetLivingWitchPercent(int witch, float maxFlow)
 enum struct BossReport
 {
 	bool dynamic;
+	bool showTank;
+	bool showWitch;
 	int tank;
 	int witch;
 	int tankActivation;
@@ -166,12 +168,6 @@ void InitializeCoop()
 			g_Runtime.coopLayoutVerified = MatchesDirectorLayout("bin/server.dll", 0x265527, 0x26552E, 0x26554B);
 	}
 	StartActivation();
-}
-
-void ResetCoopAttempt()
-{
-	ResetActivation();
-	delete g_ThreatAreaIds;
 }
 
 // Collect already added recorded spawns. Only a Witch without a valid
@@ -501,8 +497,8 @@ void BuildCoopReport(BossReport report)
 	report.tankLine[0] = '\0';
 	report.witchLine[0] = '\0';
 
-	bool showWitch = g_bCvarWitchPercent && !g_bWitchDisabled;
-	bool showTank = g_bCvarTankPercent && !g_bTankDisabled;
+	bool showWitch = report.showWitch && !g_bWitchDisabled;
+	bool showTank = report.showTank && !g_bTankDisabled;
 	if (!showWitch && !showTank)
 		return;
 

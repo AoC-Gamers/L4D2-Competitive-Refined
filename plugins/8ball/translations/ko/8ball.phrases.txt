@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ko"		"{default}[{green}8Ball{default}]"
+	}
+
+	"Usage"
+	{
+		"ko"		"사용법: !8ball <질문>"
+	}
+
+	"Asked"
+	{
+		"ko"		"{teamcolor}%N{default} 님의 질문: {olive}%s{default}"
+	}
+
+	"WithYes"
+	{
+		"ko"		"난 {olive}찬성{default}!"
+	}
+
+	"WithNo"
+	{
+		"ko"		"난 {red}반대{default}!"
+	}
+
+	"Yikes"
+	{
+		"ko"		"헉, {red}안 돼{default}!"
+	}
+
+	"Sure"
+	{
+		"ko"		"음… {olive}그래도 되겠지{default}?"
+	}
+
+	"AbsolutelyNot"
+	{
+		"ko"		"ㅋㅋ {red}절대 안 돼{default}!"
+	}
+
+	"Yeah"
+	{
+		"ko"		"생각해 보니 {olive}맞아{default}!"
+	}
+}

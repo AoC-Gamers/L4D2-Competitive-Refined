@@ -6,14 +6,14 @@
 	}
 	"NoCommonRemaining"
 	{
-		"pt"		"{red}Nenhum {default}comum restante!"
+		"pt"		"{red}Acabaram{default} os infectados comuns!"
 	}
 	"CommonRemaining"
 	{
-		"pt"		"{red}%i {default}comuns restantes.."
+		"pt"		"Comuns restantes: {red}%i{default}…"
 	}
 	"FiniteEventStarted"
 	{
-		"pt"		"{default}Um {blue}evento finito{default} de {olive}%i{default} comuns começou! Corra ou espere passar, a escolha é sua!"
+		"pt"		"Começou a {blue}horda{default}! São {olive}%i{default} comuns. Vão rushar ou esperar passar?"
 	}
 }

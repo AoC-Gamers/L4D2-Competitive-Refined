@@ -1,0 +1,107 @@
+"Phrases"
+{
+	"TagTank"
+	{
+		"ko"		"<{olive}Tank{default}>"
+	}
+
+	"TagWitch"
+	{
+		"ko"		"<{olive}Witch{default}>"
+	}
+
+	"TagCurrent"
+	{
+		"ko"		"<{olive}현재 위치{default}>"
+	}
+
+	"Current"
+	{
+		"ko"		"{green}%d%%{default}"
+	}
+
+	"CurrentUnavailable"
+	{
+		"ko"		"확인 불가"
+	}
+
+	"NoWitch"
+	{
+		"ko"		"없음"
+	}
+
+	"TrainTankStatic"
+	{
+		"ko"		"위치 고정"
+	}
+
+	"BrideWitchStatic"
+	{
+		"ko"		"위치 고정"
+	}
+
+	"WitchValues"
+	{
+		"ko"		"Witch: %s"
+	}
+
+	"TankValues"
+	{
+		"ko"		"Tank: %s"
+	}
+
+	"TankOn"
+	{
+		"ko"		"Tank: %d%%"
+	}
+
+	"WitchOn"
+	{
+		"ko"		"Witch: %d%%"
+	}
+
+	"Disabled"
+	{
+		"ko"		"비활성화"
+	}
+
+	"StaticSpawn"
+	{
+		"ko"		"고정 출현"
+	}
+
+	"None"
+	{
+		"ko"		"없음"
+	}
+
+	"TankDisabled"
+	{
+		"ko"		"Tank: 비활성화"
+	}
+
+	"TankStatic"
+	{
+		"ko"		"Tank: 고정 출현"
+	}
+
+	"TankNone"
+	{
+		"ko"		"Tank: 없음"
+	}
+
+	"WitchDisabled"
+	{
+		"ko"		"Witch: 비활성화"
+	}
+
+	"WitchStatic"
+	{
+		"ko"		"Witch: 고정 출현"
+	}
+
+	"WitchNone"
+	{
+		"ko"		"Witch: 없음"
+	}
+}
