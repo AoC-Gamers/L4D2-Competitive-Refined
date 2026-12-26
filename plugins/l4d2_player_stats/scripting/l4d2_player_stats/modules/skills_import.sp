@@ -359,42 +359,70 @@ StatsSkillsImportResult SkillsImport_ApplyBossEvent(const StatsSkillsBossEventOb
 	return result;
 }
 
+static int SkillsImport_FindSurvivor(const StatsSkillsBossDamageEntry entry, bool includeDisconnected)
+{
+	int client = entry.userid > 0 ? GetClientOfUserId(entry.userid) : 0;
+	if (IsValidSurvivor(client))
+	{
+		return Stats_EnsurePlayerRoundSlot(client);
+	}
+
+	if (includeDisconnected && entry.accountId > 0)
+	{
+		for (int i = 0; i < L4D2_PLAYER_STATS_MAX_SLOTS; i++)
+		{
+			if (Stats_IsValidRoundSlot(i) && g_Round.players[i].team == PlayerStatsTeam_Survivor
+				&& g_Round.players[i].player.accountId == entry.accountId)
+			{
+				return i;
+			}
+		}
+	}
+	return -1;
+}
+
 StatsSkillsImportResult SkillsImport_ApplyBossSession(const StatsSkillsBossSessionObservation observation)
 {
 	StatsSkillsImportResult result;
 	result.Reset();
 
-	if (observation.entryCount < 0 || observation.entryCount > L4D2_PLAYER_STATS_MAX_SKILLS_BOSS_ENTRIES)
+	if (observation.entryCount < 0 || observation.entryCount > L4D2_PLAYER_STATS_MAX_SKILLS_BOSS_ENTRIES
+		|| observation.controllerCount < 0 || observation.controllerCount > L4D2_PLAYER_STATS_MAX_TANK_CONTROLLERS)
 	{
 		result.reason = PlayerStatsSkillsReject_InvalidRecord;
 		return result;
 	}
 
+	if (observation.type == L4D2Boss_Tank)
+	{
+		Detect_ImportTankSession(observation);
+	}
 	for (int i = 0; i < observation.entryCount; i++)
 	{
-		int userid = observation.entries[i].userid;
-		int client = userid > 0 ? GetClientOfUserId(userid) : 0;
-		if (!IsValidSurvivor(client))
+		int damage = observation.entries[i].damage;
+		int shots = observation.entries[i].shots;
+		int index = SkillsImport_FindSurvivor(observation.entries[i], observation.type == L4D2Boss_Tank);
+		if (observation.type == L4D2Boss_Tank && damage > 0)
+		{
+			// A disconnected survivor still contributed to the team total.
+			Combat_CreditTankDamage(index, damage);
+		}
+		if (index == -1 && observation.type != L4D2Boss_Tank)
 		{
 			continue;
 		}
 
-		int index = Stats_EnsurePlayerRoundSlot(client);
+		result.entryCount++;
+		result.totalDamage += damage;
+		result.totalShots += shots;
 		if (index == -1)
 		{
 			continue;
 		}
-
-		int damage = observation.entries[i].damage;
-		int shots = observation.entries[i].shots;
-		result.entryCount++;
-		result.totalDamage += damage;
-		result.totalShots += shots;
 		switch (observation.type)
 		{
 			case L4D2Boss_Tank:
 			{
-				g_Round.players[index].bossDetail.tankDamage += damage;
 				g_Round.players[index].bossDetail.tankShots += shots;
 			}
 			case L4D2Boss_Witch:

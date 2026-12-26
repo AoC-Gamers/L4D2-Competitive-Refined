@@ -76,7 +76,7 @@ public Plugin myinfo =
 	name		= "L4D2 Player Stats",
 	author		= "lechuga",
 	description = "Modern player statistics core for competitive L4D2.",
-	version		= "1.2.1",
+	version		= "1.2.2",
 	url			= "https://github.com/AoC-Gamers/L4D2-Player-Stats"
 };
 
@@ -567,6 +567,11 @@ public void Event_PlayerHurt(Event event, const char[] name, bool dontBroadcast)
 
 public void Event_PlayerDeath(Event event, const char[] name, bool dontBroadcast)
 {
+	if (event.GetBool("abort"))
+	{
+		return;
+	}
+
 	StatsTraceContext traceContext;
 	traceContext = Trace_BeginSignal();
 	StatsPlayerDeathObservation observation;
@@ -727,6 +732,11 @@ public void Event_ScavengeGascanDestroyed(Event event, const char[] name, bool d
 	StatsTraceContext traceContext;
 	traceContext = Trace_BeginSignal();
 	Input_ScavengeGascanDestroyed(event, traceContext);
+}
+
+public void L4D_OnReplaceTank(int tank, int newtank)
+{
+	Detect_ExpectTankReplacement(tank, newtank);
 }
 
 public void Event_TankSpawn(Event event, const char[] name, bool dontBroadcast)

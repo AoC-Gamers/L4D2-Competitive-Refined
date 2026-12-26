@@ -6,35 +6,11 @@
 void Detect_OnClientDisconnect(int client)
 {
 	Damage_AdvanceTankVictimLife(client, GetClientUserId(client), "client_disconnect");
-	if (!Stats_IsCompetitiveMode() || client <= 0 || client >= L4D2_PLAYER_STATS_MAX_PLAYERS)
+	int index = Detect_FindActiveTankSessionIndex(client);
+	if (index != -1 && g_Round.tankSessions[index].currentControllerClient == client)
 	{
-		return;
+		Detect_CloseTankControl(index);
 	}
-
-	int sessionIndex = Detect_FindActiveTankSessionIndex();
-	if (sessionIndex == -1)
-	{
-		return;
-	}
-
-	if (g_Round.tankSessions[sessionIndex].currentControllerClient != client)
-	{
-		return;
-	}
-
-	if (!IsFakeClient(client))
-	{
-		GetClientName(client, g_Round.tankSessions[sessionIndex].lastHumanName, sizeof(g_Round.tankSessions[sessionIndex].lastHumanName));
-	}
-
-	int controllerIndex = Detect_EnsureTankControllerIndex(sessionIndex, client);
-	if (controllerIndex != -1 && g_Round.tankSessions[sessionIndex].controllers[controllerIndex].startedAt > 0.0 && g_Round.tankSessions[sessionIndex].controllers[controllerIndex].endedAt <= 0.0)
-	{
-		g_Round.tankSessions[sessionIndex].controllers[controllerIndex].endedAt = GetGameTime();
-	}
-
-	g_Round.tankSessions[sessionIndex].currentControllerClient = 0;
-	g_Round.tankSessions[sessionIndex].endedAsBot = true;
 }
 
 void Detect_FinalizeActiveTankSessions()
@@ -50,166 +26,169 @@ void Detect_FinalizeActiveTankSessions()
 	}
 }
 
-int Detect_FindActiveTankSessionIndex()
+int Detect_FindActiveTankSessionIndex(int client)
 {
+	if (!IsValidClient(client))
+	{
+		return -1;
+	}
+
+	int userid = GetClientUserId(client);
 	for (int i = g_Round.tankSessionCount - 1; i >= 0; i--)
 	{
-		if (g_Round.tankSessions[i].active)
+		if (g_Round.tankSessions[i].active && (g_Round.tankSessions[i].currentControllerClient == client
+			|| g_Round.tankSessions[i].replacementUserid == userid))
 		{
 			return i;
 		}
 	}
-
 	return -1;
 }
 
-int Detect_StartTankSession(int client)
+int Detect_AllocateTankSession()
 {
-	int sessionIndex = Detect_FindActiveTankSessionIndex();
-	if (sessionIndex != -1)
-	{
-		return sessionIndex;
-	}
-
 	if (g_Round.tankSessionCount >= L4D2_PLAYER_STATS_MAX_TANK_SESSIONS)
 	{
 		return -1;
 	}
 
-	sessionIndex = g_Round.tankSessionCount++;
-	g_Round.tankSessions[sessionIndex].Reset();
-	g_Round.tankSessions[sessionIndex].active = true;
-	g_Round.tankSessions[sessionIndex].sessionId = sessionIndex + 1;
-	g_Round.tankSessions[sessionIndex].startedAt = GetGameTime();
-	Detect_SyncTankController(sessionIndex, client);
-	return sessionIndex;
+	int index = g_Round.tankSessionCount++;
+	g_Round.tankSessions[index].Reset();
+	g_Round.tankSessions[index].active = true;
+	g_Round.tankSessions[index].sessionId = index + 1;
+	g_Round.tankSessions[index].startedAt = GetGameTime();
+	return index;
 }
 
-void Detect_EndTankSession(int sessionIndex)
+int Detect_StartTankSession(int client)
 {
-	if (sessionIndex < 0 || sessionIndex >= g_Round.tankSessionCount || !g_Round.tankSessions[sessionIndex].active)
-	{
-		return;
-	}
-	Damage_InvalidateTankOperationsForSession(sessionIndex, "session_closed");
-
-	if (g_Round.tankSessions[sessionIndex].endedAt <= 0.0)
-	{
-		g_Round.tankSessions[sessionIndex].endedAt = GetGameTime();
-	}
-
-	int controllerIndex = Detect_FindTankControllerIndex(sessionIndex, g_Round.tankSessions[sessionIndex].currentControllerClient);
-	if (controllerIndex != -1 && g_Round.tankSessions[sessionIndex].controllers[controllerIndex].endedAt <= 0.0)
-	{
-		g_Round.tankSessions[sessionIndex].controllers[controllerIndex].endedAt = g_Round.tankSessions[sessionIndex].endedAt;
-	}
-
-	g_Round.tankSessions[sessionIndex].active = false;
-	g_Round.tankSessions[sessionIndex].currentControllerClient = 0;
-}
-
-int Detect_FindTankControllerIndex(int sessionIndex, int client)
-{
-	if (sessionIndex < 0 || sessionIndex >= g_Round.tankSessionCount || client <= 0)
+	if (!IsValidTank(client))
 	{
 		return -1;
 	}
 
-	char name[MAX_NAME_LENGTH];
-	if (IsValidClient(client))
+	int index = Detect_FindActiveTankSessionIndex(client);
+	if (index == -1)
 	{
-		GetClientName(client, name, sizeof(name));
+		// A disconnect can leave the session without a controller until tank_spawn.
+		for (int i = g_Round.tankSessionCount - 1; i >= 0; i--)
+		{
+			int previous = g_Round.tankSessions[i].currentControllerClient;
+			if (g_Round.tankSessions[i].active && g_Round.tankSessions[i].replacementUserid == 0
+				&& (!IsValidTank(previous) || !IsPlayerAlive(previous)))
+			{
+				index = i;
+				break;
+			}
+		}
 	}
-	else
+	if (index == -1)
 	{
-		name[0] = '\0';
+		index = Detect_AllocateTankSession();
 	}
+	if (index != -1)
+	{
+		Detect_SyncTankController(index, client);
+	}
+	return index;
+}
 
-	for (int i = 0; i < g_Round.tankSessions[sessionIndex].controllerCount; i++)
+// Left 4 DHooks reports the intended receiver before the engine changes classes.
+// A direct pass can skip tank_spawn. Confirm it after the replacement returns.
+void Detect_ExpectTankReplacement(int previous, int receiver)
+{
+	if (!Stats_IsRoundLive() || !Stats_IsTrackingEnabled() || !IsValidClient(receiver) || previous == receiver)
 	{
-		if (!g_Round.tankSessions[sessionIndex].controllers[i].active)
+		return;
+	}
+	int index = Detect_FindActiveTankSessionIndex(previous);
+	if (index == -1 || g_Round.tankSessions[index].currentControllerClient != previous)
+	{
+		return;
+	}
+	int userid = GetClientUserId(receiver);
+	if (g_Round.tankSessions[index].replacementUserid == userid)
+	{
+		return;
+	}
+	g_Round.tankSessions[index].replacementUserid = userid;
+	RequestFrame(Detect_ConfirmTankReplacement, userid);
+}
+
+void Detect_ConfirmTankReplacement(int userid)
+{
+	if (!Stats_IsRoundLive() || !Stats_IsTrackingEnabled())
+	{
+		return;
+	}
+	int receiver = GetClientOfUserId(userid);
+	for (int i = 0; i < g_Round.tankSessionCount; i++)
+	{
+		if (!g_Round.tankSessions[i].active || g_Round.tankSessions[i].replacementUserid != userid)
 		{
 			continue;
 		}
-
-		if (name[0] != '\0' && StrEqual(g_Round.tankSessions[sessionIndex].controllers[i].name, name, false))
+		g_Round.tankSessions[i].replacementUserid = 0;
+		if (IsValidTank(receiver) && IsPlayerAlive(receiver))
 		{
-			return i;
+			Detect_SyncTankController(i, receiver);
 		}
 	}
-
-	return -1;
 }
 
-int Detect_EnsureTankControllerIndex(int sessionIndex, int client)
+void Detect_EndTankSession(int index)
 {
-	int controllerIndex = Detect_FindTankControllerIndex(sessionIndex, client);
-	if (controllerIndex != -1)
+	if (index < 0 || index >= g_Round.tankSessionCount || !g_Round.tankSessions[index].active)
 	{
-		return controllerIndex;
+		return;
 	}
-
-	if (g_Round.tankSessions[sessionIndex].controllerCount >= L4D2_PLAYER_STATS_MAX_TANK_CONTROLLERS)
-	{
-		return -1;
-	}
-
-	controllerIndex = g_Round.tankSessions[sessionIndex].controllerCount++;
-	g_Round.tankSessions[sessionIndex].controllers[controllerIndex].Reset();
-	g_Round.tankSessions[sessionIndex].controllers[controllerIndex].active = true;
-	g_Round.tankSessions[sessionIndex].controllers[controllerIndex].startedAt = GetGameTime();
-	g_Round.tankSessions[sessionIndex].controllers[controllerIndex].bot = !IsValidClient(client) || IsFakeClient(client);
-	Detect_GetTankControllerName(client, g_Round.tankSessions[sessionIndex].lastHumanName, g_Round.tankSessions[sessionIndex].controllers[controllerIndex].name, sizeof(g_Round.tankSessions[sessionIndex].controllers[controllerIndex].name));
-	return controllerIndex;
+	Damage_InvalidateTankOperationsForSession(index, "session_closed");
+	g_Round.tankSessions[index].endedAt = GetGameTime();
+	Detect_CloseTankControl(index);
+	g_Round.tankSessions[index].active = false;
+	g_Round.tankSessions[index].skillsGeneration = Combat_HasTankDamageProvider() ? g_iPlayerSkillsGeneration + 1 : 0;
+	g_Round.tankSessions[index].replacementUserid = 0;
 }
 
-void Detect_GetTankControllerName(int client, const char[] lastHumanName, char[] buffer, int maxlen)
+void Detect_CloseTankControl(int index)
 {
-	if (IsValidClient(client))
+	int last = g_Round.tankSessions[index].controllerCount - 1;
+	if (last >= 0 && g_Round.tankSessions[index].controllers[last].endedAt <= 0.0)
 	{
-		GetClientName(client, buffer, maxlen);
-		return;
+		g_Round.tankSessions[index].controllers[last].endedAt = GetGameTime();
 	}
-
-	if (lastHumanName[0] != '\0')
-	{
-		strcopy(buffer, maxlen, lastHumanName);
-		return;
-	}
-
-	strcopy(buffer, maxlen, "Tank");
+	g_Round.tankSessions[index].currentControllerClient = 0;
 }
 
-void Detect_SyncTankController(int sessionIndex, int client)
+void Detect_SyncTankController(int index, int client)
 {
-	if (sessionIndex < 0 || sessionIndex >= g_Round.tankSessionCount)
+	int previous = g_Round.tankSessions[index].currentControllerClient;
+	int count = g_Round.tankSessions[index].controllerCount;
+	if (previous == client && count > 0)
 	{
 		return;
 	}
-
-	if (g_Round.tankSessions[sessionIndex].currentControllerClient == client && client > 0)
+	if (previous > 0)
 	{
-		return;
+		Damage_InvalidateTankOperationsForClient(previous, "controller_changed");
+		Detect_CloseTankControl(index);
 	}
 
-	int previousControllerIndex = Detect_FindTankControllerIndex(sessionIndex, g_Round.tankSessions[sessionIndex].currentControllerClient);
-	int previousControllerClient = g_Round.tankSessions[sessionIndex].currentControllerClient;
-	if (previousControllerClient > 0)
+	// Preserve separate turns for A -> B -> A. Fold overflow into the last turn.
+	int entry = L4D2Util_GetMin(count, L4D2_PLAYER_STATS_MAX_TANK_CONTROLLERS - 1);
+	if (entry == count)
 	{
-		Damage_InvalidateTankOperationsForClient(previousControllerClient, "controller_changed");
+		g_Round.tankSessions[index].controllerCount++;
 	}
-	if (previousControllerIndex != -1 && g_Round.tankSessions[sessionIndex].controllers[previousControllerIndex].endedAt <= 0.0)
-	{
-		g_Round.tankSessions[sessionIndex].controllers[previousControllerIndex].endedAt = GetGameTime();
-	}
-
-	if (IsValidClient(client) && !IsFakeClient(client))
-	{
-		GetClientName(client, g_Round.tankSessions[sessionIndex].lastHumanName, sizeof(g_Round.tankSessions[sessionIndex].lastHumanName));
-	}
-
-	g_Round.tankSessions[sessionIndex].currentControllerClient = client;
-	Detect_EnsureTankControllerIndex(sessionIndex, client);
+	g_Round.tankSessions[index].currentControllerClient = client;
+	g_Round.tankSessions[index].replacementUserid = 0;
+	g_Round.tankSessions[index].controllers[entry].active = true;
+	g_Round.tankSessions[index].controllers[entry].userid = GetClientUserId(client);
+	g_Round.tankSessions[index].controllers[entry].accountId = GetSteamAccountID(client);
+	g_Round.tankSessions[index].controllers[entry].bot = IsFakeClient(client);
+	g_Round.tankSessions[index].controllers[entry].startedAt = GetGameTime();
+	g_Round.tankSessions[index].controllers[entry].endedAt = 0.0;
+	GetClientName(client, g_Round.tankSessions[index].controllers[entry].name, MAX_NAME_LENGTH);
 }
 
 void Detect_RecordTankAttackCounts(int sessionIndex, int controllerIndex, const char[] weapon)
@@ -246,8 +225,7 @@ void Detect_RecordTankHurt(const StatsPlayerHurtObservation observation, StatsTr
 		return;
 	}
 
-	Detect_SyncTankController(sessionIndex, attacker);
-	int controllerIndex = Detect_EnsureTankControllerIndex(sessionIndex, attacker);
+	int controllerIndex = g_Round.tankSessions[sessionIndex].controllerCount - 1;
 	if (controllerIndex == -1)
 	{
 		return;
@@ -307,8 +285,7 @@ void Detect_RecordTankIncap(int attacker, int victim, int attackerUserid, int vi
 		return;
 	}
 
-	Detect_SyncTankController(sessionIndex, attacker);
-	int controllerIndex = Detect_EnsureTankControllerIndex(sessionIndex, attacker);
+	int controllerIndex = g_Round.tankSessions[sessionIndex].controllerCount - 1;
 	if (controllerIndex == -1)
 	{
 		return;
@@ -364,18 +341,13 @@ bool Detect_IsSurvivorTeamWiped()
 
 void Detect_RecordTankSurvivorDeath(int attacker, int victim, int attackerUserid, int victimUserid, const char[] weapon, StatsTraceContext traceContext)
 {
-	int sessionIndex = Detect_FindActiveTankSessionIndex();
-	if (sessionIndex == -1)
-	{
-		sessionIndex = Detect_StartTankSession(attacker);
-	}
+	int sessionIndex = Detect_StartTankSession(attacker);
 	if (sessionIndex == -1)
 	{
 		return;
 	}
 
-	Detect_SyncTankController(sessionIndex, attacker);
-	int controllerIndex = Detect_EnsureTankControllerIndex(sessionIndex, attacker);
+	int controllerIndex = g_Round.tankSessions[sessionIndex].controllerCount - 1;
 	if (controllerIndex == -1)
 	{
 		return;
@@ -416,16 +388,153 @@ void Detect_RecordTankSurvivorDeath(int attacker, int victim, int attackerUserid
 
 void Detect_OnTankKilled(int victim)
 {
-	int sessionIndex = Detect_FindActiveTankSessionIndex();
-	if (sessionIndex == -1)
+	int index = Detect_FindActiveTankSessionIndex(victim);
+	if (index != -1 && g_Round.tankSessions[index].currentControllerClient == victim)
+	{
+		Detect_EndTankSession(index);
+	}
+}
+
+// Skills publishes its ID only at finalization. Match the controller history
+// first, since the same player can control several Tanks in one half.
+static int Detect_FindImportedTank(const StatsSkillsBossSessionObservation observation)
+{
+	int candidate = -1;
+	int best = 0;
+	int unmatched = 0;
+	int last = -1;
+	for (int i = 0; i < g_Round.tankSessionCount; i++)
+	{
+		if (g_Round.tankSessions[i].skillsSessionId != 0
+			|| (!g_Round.tankSessions[i].active && g_Round.tankSessions[i].skillsGeneration != g_iPlayerSkillsGeneration + 1))
+		{
+			continue;
+		}
+		unmatched++;
+		last = i;
+		int matches = 0;
+		for (int j = 0; j < observation.controllerCount; j++)
+		{
+			for (int k = 0; k < g_Round.tankSessions[i].controllerCount; k++)
+			{
+				if (Detect_SameTankController(observation.controllers[j], g_Round.tankSessions[i].controllers[k]))
+				{
+					matches++;
+					break;
+				}
+			}
+		}
+		if (matches > best)
+		{
+			candidate = i;
+			best = matches;
+		}
+	}
+	// The only local turn may be an initial bot removed by Skills.
+	return candidate == -1 && unmatched == 1 ? last : candidate;
+}
+
+static bool Detect_SameTankController(const PlayerStatsTankControllerData a, const PlayerStatsTankControllerData b)
+{
+	if (a.bot != b.bot)
+	{
+		return false;
+	}
+	if (a.bot && (a.userid == 0 || b.userid == 0))
+	{
+		return true;
+	}
+	if (!a.bot && a.accountId > 0 && b.accountId > 0)
+	{
+		return a.accountId == b.accountId;
+	}
+	return a.userid > 0 && a.userid == b.userid;
+}
+
+void Detect_ImportTankSession(const StatsSkillsBossSessionObservation observation)
+{
+	int index = Detect_FindImportedTank(observation);
+	if (index == -1)
+	{
+		index = Detect_AllocateTankSession();
+	}
+	if (index == -1)
 	{
 		return;
 	}
 
-	if (!IsFakeClient(victim))
+	Detect_EndTankSession(index);
+	g_Round.tankSessions[index].skillsSessionId = observation.sessionId;
+	g_Round.tankSessions[index].endReason = observation.endReason;
+	if (observation.endReason == L4D2TankSessionEnd_SurvivorsWiped)
 	{
-		GetClientName(victim, g_Round.tankSessions[sessionIndex].lastHumanName, sizeof(g_Round.tankSessions[sessionIndex].lastHumanName));
+		g_Round.tankSessions[index].wipe = true;
+	}
+	if (observation.controllerCount == 0)
+	{
+		return;
 	}
 
-	Detect_EndTankSession(sessionIndex);
+	// Skills normalizes short bot handoffs. Keep local offensive counters on
+	// the corresponding turn, including two human turns merged around a bot.
+	PlayerStatsTankControllerData controls[L4D2_PLAYER_STATS_MAX_TANK_CONTROLLERS];
+	int count = observation.controllerCount;
+	g_Round.tankSessions[index].rocks = 0;
+	for (int i = 0; i < count; i++)
+	{
+		controls[i] = observation.controllers[i];
+		g_Round.tankSessions[index].rocks += controls[i].rocks;
+	}
+
+	int next = 0;
+	for (int i = 0; i < g_Round.tankSessions[index].controllerCount; i++)
+	{
+		PlayerStatsTankControllerData local;
+		local = g_Round.tankSessions[index].controllers[i];
+		int target = -1;
+		// Consecutive human turns can be merged around a trivial bot.
+		// Keep a later A in A -> B -> A available for the last handoff.
+		if (next > 0 && !local.bot && Detect_SameTankController(local, controls[next - 1]))
+		{
+			target = next - 1;
+		}
+		for (int j = next; target == -1 && j < observation.controllerCount; j++)
+		{
+			if (Detect_SameTankController(local, controls[j]))
+			{
+				target = j;
+				next = j + 1;
+				break;
+			}
+		}
+		if (target == -1 && controls[observation.controllerCount - 1].overflow)
+		{
+			target = observation.controllerCount - 1;
+		}
+		if (target == -1)
+		{
+			// Retain activity even if the provider omitted a transient bot.
+			if (count < sizeof(controls) && (local.damage || local.incaps || local.deaths || local.punches || local.hittables))
+			{
+				controls[count++] = local;
+			}
+			continue;
+		}
+		controls[target].damage += local.damage;
+		controls[target].incaps += local.incaps;
+		controls[target].deaths += local.deaths;
+		controls[target].wipe = controls[target].wipe || local.wipe;
+		controls[target].punches += local.punches;
+		controls[target].hittables += local.hittables;
+	}
+
+	if (observation.endReason == L4D2TankSessionEnd_SurvivorsWiped)
+	{
+		controls[observation.controllerCount - 1].wipe = true;
+	}
+	g_Round.tankSessions[index].controllerCount = count;
+	for (int i = 0; i < count; i++)
+	{
+		g_Round.tankSessions[index].controllers[i] = controls[i];
+	}
 }

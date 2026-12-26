@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.2 — 2026-12-26
+
+- Credit effective survivor damage from finalized Player Skills Tank sessions once across combat, boss detail, team totals and the optional 1v1 Tank score. Keep local damage tracking when Skills is absent or disabled.
+- Count Tank encounters by session. Follow player and bot handoffs, ignore aborted deaths and close the session on a real death regardless of the killer.
+- Match local offensive stats to the control history from Skills. Show up to eight turns in `!stats_tank`, including control time and rock hits per throw.
+- Accept Tank sessions finalized by Skills during the round-end notification before printing the half summary. Reject callbacks outside that round and map.
+
 ## 1.2.1 — 2026-12-26
 
 - Read the game mode directly from the required Left 4 DHooks provider. Keep the existing trace flags and optional ReadyUp checks when refreshing a round.

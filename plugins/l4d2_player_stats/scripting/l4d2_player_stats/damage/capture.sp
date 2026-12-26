@@ -392,9 +392,8 @@ StatsSdkDamageCaptureResult Damage_CaptureLegacyTankTerminal(const StatsSdkDamag
 			attackerUserid);
 		return captureResult;
 	}
-	Detect_SyncTankController(sessionIndex, attacker);
 
-	int controllerIndex = Detect_EnsureTankControllerIndex(sessionIndex, attacker);
+	int controllerIndex = g_Round.tankSessions[sessionIndex].controllerCount - 1;
 	if (controllerIndex == -1)
 	{
 		captureResult.status = StatsSdkDamageCapture_ControllerCapacity;

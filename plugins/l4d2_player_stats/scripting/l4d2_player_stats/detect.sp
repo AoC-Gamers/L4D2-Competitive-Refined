@@ -105,14 +105,12 @@ void Detect_ProcessPlayerDeath(const StatsPlayerDeathObservation observation, St
 
 	if (IsValidInfected(victim))
 	{
+		if (IsValidTank(victim))
+		{
+			Detect_OnTankKilled(victim);
+		}
 		if (!IsValidSurvivor(attacker))
 		{
-			if (IsValidTank(victim))
-			{
-				Detect_OnTankKilled(victim);
-				Trace_EventResult(traceContext, "player_death", "tank_kill_routed");
-				return;
-			}
 			Trace_EventResult(traceContext, "player_death", "infected_death_without_survivor_attacker");
 			return;
 		}

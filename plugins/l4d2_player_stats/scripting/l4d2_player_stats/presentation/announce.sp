@@ -769,7 +769,7 @@ bool Announce_HasTankStats()
 {
 	for (int i = 0; i < g_Round.tankSessionCount; i++)
 	{
-		if (g_Round.tankSessions[i].sessionId > 0)
+		if (g_Round.tankSessions[i].controllerCount > 0)
 		{
 			return true;
 		}
@@ -1000,13 +1000,6 @@ bool Announce_RenderInfectedPanels(int client = 0)
 	return rendered;
 }
 
-void Announce_GetMetricTimeCell(char[] buffer, int maxlen, float startedAt, float endedAt)
-{
-	float finish = endedAt > 0.0 ? endedAt : GetGameTime();
-	int duration = startedAt > 0.0 && finish > startedAt ? RoundToFloor(finish - startedAt) : 0;
-	Format(buffer, maxlen, "%dm %02ds", duration / 60, duration % 60);
-}
-
 void Announce_GetDisplayColumnName(char[] buffer, int maxlen, const char[] name, int visibleWidth)
 {
 	strcopy(buffer, maxlen, name);
@@ -1092,100 +1085,86 @@ bool Announce_RenderTankPanels(int client = 0)
 		}
 
 		int controllerCount = g_Round.tankSessions[sessionIndex].controllerCount;
-		if (controllerCount <= 0)
+		for (int first = 0; first < controllerCount; first += 4)
 		{
-			continue;
+			Announce_RenderTankPage(client, phraseTarget, sessionIndex, first, L4D2Util_GetMin(4, controllerCount - first));
+			rendered = true;
 		}
-
-		ConsolePanel panel;
-		ConsolePanel_Reset(panel);
-		ConsolePanel_SetWidth(panel, 100);
-		ConsolePanel_EnableSafeAscii(panel, false);
-
-		char line[128];
-		char titleName[64];
-		Announce_GetTitleName(titleName, sizeof(titleName), GAMEMODE_UNKNOWN, phraseTarget);
-		Format(line, sizeof(line), "%T", "PanelTitleTankStats", phraseTarget, titleName, g_Round.meta.id, g_Round.tankSessions[sessionIndex].sessionId);
-		ConsolePanel_AddHeaderLine(panel, line);
-		Format(line, sizeof(line), "%T", "PanelTotalsTank", phraseTarget,
-			g_Round.tankSessions[sessionIndex].totalDamage,
-			g_Round.tankSessions[sessionIndex].incaps,
-			g_Round.tankSessions[sessionIndex].deaths);
-		ConsolePanel_AddHeaderLine(panel, line);
-
-		char controllerNames[L4D2_PLAYER_STATS_MAX_TANK_CONTROLLERS][MAX_NAME_LENGTH];
-		for (int i = 0; i < controllerCount; i++)
-		{
-			strcopy(controllerNames[i], sizeof(controllerNames[]), g_Round.tankSessions[sessionIndex].controllers[i].name);
-		}
-
-		Announce_AddNamedMetricStringColumns(panel, phraseTarget, controllerNames, controllerCount);
-
-		char timeA[16], timeB[16], timeC[16], timeD[16];
-		timeA[0] = '\0'; timeB[0] = '\0'; timeC[0] = '\0'; timeD[0] = '\0';
-		if (controllerCount > 0) Announce_GetMetricTimeCell(timeA, sizeof(timeA), g_Round.tankSessions[sessionIndex].controllers[0].startedAt, g_Round.tankSessions[sessionIndex].controllers[0].endedAt);
-		if (controllerCount > 1) Announce_GetMetricTimeCell(timeB, sizeof(timeB), g_Round.tankSessions[sessionIndex].controllers[1].startedAt, g_Round.tankSessions[sessionIndex].controllers[1].endedAt);
-		if (controllerCount > 2) Announce_GetMetricTimeCell(timeC, sizeof(timeC), g_Round.tankSessions[sessionIndex].controllers[2].startedAt, g_Round.tankSessions[sessionIndex].controllers[2].endedAt);
-		if (controllerCount > 3) Announce_GetMetricTimeCell(timeD, sizeof(timeD), g_Round.tankSessions[sessionIndex].controllers[3].startedAt, g_Round.tankSessions[sessionIndex].controllers[3].endedAt);
-
-		char timeLabel[16], dmgLabel[16], incapLabel[16], deathLabel[16], wipeLabel[16], punchLabel[16], rockLabel[16], hitLabel[16];
-		Format(timeLabel, sizeof(timeLabel), "%T", "ColumnTime", phraseTarget);
-		Format(dmgLabel, sizeof(dmgLabel), "%T", "ColumnDamageShort", phraseTarget);
-		Format(incapLabel, sizeof(incapLabel), "%T", "ColumnIncaps", phraseTarget);
-		Format(deathLabel, sizeof(deathLabel), "%T", "ColumnDeaths", phraseTarget);
-		Format(wipeLabel, sizeof(wipeLabel), "%T", "ColumnWipe", phraseTarget);
-		Format(punchLabel, sizeof(punchLabel), "%T", "ColumnPunches", phraseTarget);
-		Format(rockLabel, sizeof(rockLabel), "%T", "ColumnRocks", phraseTarget);
-		Format(hitLabel, sizeof(hitLabel), "%T", "ColumnHittables", phraseTarget);
-		Announce_FormatMetricUnitLabel(dmgLabel, sizeof(dmgLabel), dmgLabel, "dmg", false);
-		Announce_FormatMetricUnitLabel(incapLabel, sizeof(incapLabel), incapLabel, "#");
-		Announce_FormatMetricUnitLabel(deathLabel, sizeof(deathLabel), deathLabel, "#");
-		Announce_FormatMetricUnitLabel(punchLabel, sizeof(punchLabel), punchLabel, "#");
-		Announce_FormatMetricUnitLabel(rockLabel, sizeof(rockLabel), rockLabel, "#");
-		Announce_FormatMetricUnitLabel(hitLabel, sizeof(hitLabel), hitLabel, "#");
-
-		Announce_AddMetricStringRow(panel, timeLabel, controllerCount, timeA, timeB, timeC, timeD);
-		Announce_AddMetricRow(panel, dmgLabel, controllerCount,
-			g_Round.tankSessions[sessionIndex].controllers[0].damage,
-			controllerCount > 1 ? g_Round.tankSessions[sessionIndex].controllers[1].damage : 0,
-			controllerCount > 2 ? g_Round.tankSessions[sessionIndex].controllers[2].damage : 0,
-			controllerCount > 3 ? g_Round.tankSessions[sessionIndex].controllers[3].damage : 0);
-		Announce_AddMetricRow(panel, incapLabel, controllerCount,
-			g_Round.tankSessions[sessionIndex].controllers[0].incaps,
-			controllerCount > 1 ? g_Round.tankSessions[sessionIndex].controllers[1].incaps : 0,
-			controllerCount > 2 ? g_Round.tankSessions[sessionIndex].controllers[2].incaps : 0,
-			controllerCount > 3 ? g_Round.tankSessions[sessionIndex].controllers[3].incaps : 0);
-		Announce_AddMetricRow(panel, deathLabel, controllerCount,
-			g_Round.tankSessions[sessionIndex].controllers[0].deaths,
-			controllerCount > 1 ? g_Round.tankSessions[sessionIndex].controllers[1].deaths : 0,
-			controllerCount > 2 ? g_Round.tankSessions[sessionIndex].controllers[2].deaths : 0,
-			controllerCount > 3 ? g_Round.tankSessions[sessionIndex].controllers[3].deaths : 0);
-		Announce_AddMetricRow(panel, wipeLabel, controllerCount,
-			g_Round.tankSessions[sessionIndex].controllers[0].wipe ? 1 : 0,
-			controllerCount > 1 ? (g_Round.tankSessions[sessionIndex].controllers[1].wipe ? 1 : 0) : 0,
-			controllerCount > 2 ? (g_Round.tankSessions[sessionIndex].controllers[2].wipe ? 1 : 0) : 0,
-			controllerCount > 3 ? (g_Round.tankSessions[sessionIndex].controllers[3].wipe ? 1 : 0) : 0);
-		Announce_AddMetricRow(panel, punchLabel, controllerCount,
-			g_Round.tankSessions[sessionIndex].controllers[0].punches,
-			controllerCount > 1 ? g_Round.tankSessions[sessionIndex].controllers[1].punches : 0,
-			controllerCount > 2 ? g_Round.tankSessions[sessionIndex].controllers[2].punches : 0,
-			controllerCount > 3 ? g_Round.tankSessions[sessionIndex].controllers[3].punches : 0);
-		Announce_AddMetricRow(panel, rockLabel, controllerCount,
-			g_Round.tankSessions[sessionIndex].controllers[0].rocks,
-			controllerCount > 1 ? g_Round.tankSessions[sessionIndex].controllers[1].rocks : 0,
-			controllerCount > 2 ? g_Round.tankSessions[sessionIndex].controllers[2].rocks : 0,
-			controllerCount > 3 ? g_Round.tankSessions[sessionIndex].controllers[3].rocks : 0);
-		Announce_AddMetricRow(panel, hitLabel, controllerCount,
-			g_Round.tankSessions[sessionIndex].controllers[0].hittables,
-			controllerCount > 1 ? g_Round.tankSessions[sessionIndex].controllers[1].hittables : 0,
-			controllerCount > 2 ? g_Round.tankSessions[sessionIndex].controllers[2].hittables : 0,
-			controllerCount > 3 ? g_Round.tankSessions[sessionIndex].controllers[3].hittables : 0);
-
-		ConsolePanel_RenderToClient(panel, client);
-		rendered = true;
 	}
 
 	return rendered;
+}
+
+static void Announce_RenderTankPage(int client, int phraseTarget, int sessionIndex, int first, int controllerCount)
+{
+	ConsolePanel panel;
+	ConsolePanel_Reset(panel);
+	ConsolePanel_SetWidth(panel, 100);
+	ConsolePanel_EnableSafeAscii(panel, false);
+
+	char line[128];
+	char titleName[64];
+	Announce_GetTitleName(titleName, sizeof(titleName), GAMEMODE_UNKNOWN, phraseTarget);
+	int sessionId = g_Round.tankSessions[sessionIndex].skillsSessionId;
+	if (sessionId <= 0)
+	{
+		sessionId = g_Round.tankSessions[sessionIndex].sessionId;
+	}
+	Format(line, sizeof(line), "%T", "PanelTitleTankStats", phraseTarget, titleName, g_Round.meta.id, sessionId);
+	ConsolePanel_AddHeaderLine(panel, line);
+	Format(line, sizeof(line), "%T", "PanelTotalsTank", phraseTarget,
+		g_Round.tankSessions[sessionIndex].totalDamage,
+		g_Round.tankSessions[sessionIndex].incaps,
+		g_Round.tankSessions[sessionIndex].deaths);
+	ConsolePanel_AddHeaderLine(panel, line);
+
+	PlayerStatsTankControllerData turns[4];
+	char controllerNames[4][MAX_NAME_LENGTH], times[4][16], rocks[4][16];
+	for (int i = 0; i < controllerCount; i++)
+	{
+		turns[i] = g_Round.tankSessions[sessionIndex].controllers[first + i];
+		strcopy(controllerNames[i], sizeof(controllerNames[]), turns[i].name);
+		int duration;
+		if (turns[i].startedAt > 0.0)
+		{
+			float finish = turns[i].endedAt > 0.0 ? turns[i].endedAt : GetGameTime();
+			duration = RoundToFloor(finish - turns[i].startedAt);
+			IntToString(turns[i].rocks, rocks[i], sizeof(rocks[]));
+		}
+		else
+		{
+			duration = RoundToFloor(turns[i].controlTime);
+			Format(rocks[i], sizeof(rocks[]), "%d/%d", turns[i].rocks, turns[i].rocksThrown);
+		}
+		Format(times[i], sizeof(times[]), "%dm %02ds", duration / 60, duration % 60);
+	}
+	Announce_AddNamedMetricStringColumns(panel, phraseTarget, controllerNames, controllerCount);
+
+	char timeLabel[16], dmgLabel[16], incapLabel[16], deathLabel[16], wipeLabel[16], punchLabel[16], rockLabel[16], hitLabel[16];
+	Format(timeLabel, sizeof(timeLabel), "%T", "ColumnTime", phraseTarget);
+	Format(dmgLabel, sizeof(dmgLabel), "%T", "ColumnDamageShort", phraseTarget);
+	Format(incapLabel, sizeof(incapLabel), "%T", "ColumnIncaps", phraseTarget);
+	Format(deathLabel, sizeof(deathLabel), "%T", "ColumnDeaths", phraseTarget);
+	Format(wipeLabel, sizeof(wipeLabel), "%T", "ColumnWipe", phraseTarget);
+	Format(punchLabel, sizeof(punchLabel), "%T", "ColumnPunches", phraseTarget);
+	Format(rockLabel, sizeof(rockLabel), "%T", "ColumnRocks", phraseTarget);
+	Format(hitLabel, sizeof(hitLabel), "%T", "ColumnHittables", phraseTarget);
+	Announce_FormatMetricUnitLabel(dmgLabel, sizeof(dmgLabel), dmgLabel, "dmg", false);
+	Announce_FormatMetricUnitLabel(incapLabel, sizeof(incapLabel), incapLabel, "#");
+	Announce_FormatMetricUnitLabel(deathLabel, sizeof(deathLabel), deathLabel, "#");
+	Announce_FormatMetricUnitLabel(punchLabel, sizeof(punchLabel), punchLabel, "#");
+	Announce_FormatMetricUnitLabel(rockLabel, sizeof(rockLabel), rockLabel, "#");
+	Announce_FormatMetricUnitLabel(hitLabel, sizeof(hitLabel), hitLabel, "#");
+
+	Announce_AddMetricStringRow(panel, timeLabel, controllerCount, times[0], times[1], times[2], times[3]);
+	Announce_AddMetricRow(panel, dmgLabel, controllerCount, turns[0].damage, turns[1].damage, turns[2].damage, turns[3].damage);
+	Announce_AddMetricRow(panel, incapLabel, controllerCount, turns[0].incaps, turns[1].incaps, turns[2].incaps, turns[3].incaps);
+	Announce_AddMetricRow(panel, deathLabel, controllerCount, turns[0].deaths, turns[1].deaths, turns[2].deaths, turns[3].deaths);
+	Announce_AddMetricRow(panel, wipeLabel, controllerCount, turns[0].wipe ? 1 : 0, turns[1].wipe ? 1 : 0, turns[2].wipe ? 1 : 0, turns[3].wipe ? 1 : 0);
+	Announce_AddMetricRow(panel, punchLabel, controllerCount, turns[0].punches, turns[1].punches, turns[2].punches, turns[3].punches);
+	Announce_AddMetricStringRow(panel, rockLabel, controllerCount, rocks[0], rocks[1], rocks[2], rocks[3]);
+	Announce_AddMetricRow(panel, hitLabel, controllerCount, turns[0].hittables, turns[1].hittables, turns[2].hittables, turns[3].hittables);
+	ConsolePanel_RenderToClient(panel, client);
 }
 
 bool Announce_RenderRoundConsolePanel(int client = 0)
@@ -2007,6 +1986,11 @@ void Announce_PrintMessage(int client, const char[] message, bool withTag = true
 
 bool Announce_ShouldShowTankDamage()
 {
+	if (g_Round.tankSessionCount > 0 || g_Round.totals.survivorTotalTankDamage > 0)
+	{
+		return true;
+	}
+
 	if (!g_Round.meta.hasBosses)
 	{
 		return false;
@@ -2054,7 +2038,7 @@ int Announce_GetPhraseTarget(int client = 0)
 
 int Announce_GetEncounteredTankCount()
 {
-	return g_Round.tankVictimCount;
+	return g_Round.tankSessionCount;
 }
 
 int Announce_GetEncounteredWitchCount()
@@ -2297,6 +2281,7 @@ int Announce_GetPercent(int part, int whole)
 bool Announce_HasCombatStats()
 {
 	return Queries_GetTotalSurvivorDamage() > 0
+		|| g_Round.totals.survivorTotalTankDamage > 0
 		|| Queries_GetTotalSurvivorSpecialKills() > 0
 		|| g_Round.totals.survivorTotalCommonKills > 0
 		|| g_Round.totals.survivorTotalFF > 0;

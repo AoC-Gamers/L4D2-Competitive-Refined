@@ -262,6 +262,41 @@ StatsSkillsImportResult Input_PlayerSkillsBossEventDetected(int eventId, L4D2Api
 	return SkillsImport_ApplyBossEvent(observation);
 }
 
+void Input_ReadTankSession(Handle kv, StatsSkillsBossSessionObservation observation)
+{
+	observation.endReason = L4D2TankSessionEnd_None;
+	if (KvJumpToKey(kv, "tank_session", false))
+	{
+		observation.endReason = view_as<L4D2TankSessionEndReason>(KvGetNum(kv, "end_reason"));
+		KvGoBack(kv);
+	}
+	if (!KvJumpToKey(kv, "tank_control", false))
+	{
+		return;
+	}
+
+	if (KvGotoFirstSubKey(kv))
+	{
+		do
+		{
+			int i = observation.controllerCount++;
+			observation.controllers[i].Reset();
+			observation.controllers[i].active = true;
+			observation.controllers[i].userid = KvGetNum(kv, "userid");
+			observation.controllers[i].accountId = KvGetNum(kv, "accountid");
+			observation.controllers[i].overflow = KvGetNum(kv, "overflow") != 0;
+			observation.controllers[i].bot = KvGetNum(kv, "bot") != 0;
+			KvGetString(kv, "name", observation.controllers[i].name, MAX_NAME_LENGTH, "Tank");
+			observation.controllers[i].controlTime = KvGetFloat(kv, "control_time");
+			observation.controllers[i].rocksThrown = KvGetNum(kv, "rocks_thrown");
+			observation.controllers[i].rocks = KvGetNum(kv, "rocks_hit");
+		}
+		while (observation.controllerCount < L4D2_PLAYER_STATS_MAX_TANK_CONTROLLERS && KvGotoNextKey(kv));
+		KvGoBack(kv);
+	}
+	KvGoBack(kv);
+}
+
 StatsSkillsImportResult Input_PlayerSkillsBossSessionFinalized(int sessionId, L4D2BossType type)
 {
 	StatsSkillsImportResult result;
@@ -322,6 +357,11 @@ StatsSkillsImportResult Input_PlayerSkillsBossSessionFinalized(int sessionId, L4
 	observation.sessionId = sessionId;
 	observation.type = type;
 	observation.entryCount = 0;
+	observation.controllerCount = 0;
+	if (type == L4D2Boss_Tank)
+	{
+		Input_ReadTankSession(kv, observation);
+	}
 	if (KvJumpToKey(kv, "damage_entries", false) && KvGotoFirstSubKey(kv, false))
 	{
 		do
@@ -339,6 +379,7 @@ StatsSkillsImportResult Input_PlayerSkillsBossSessionFinalized(int sessionId, L4
 			}
 
 			int i = observation.entryCount++;
+			observation.entries[i].accountId = KvGetNum(kv, "accountid", 0);
 			observation.entries[i].userid = KvGetNum(kv, "userid", 0);
 			observation.entries[i].damage = KvGetNum(kv, "damage", 0);
 			observation.entries[i].shots = KvGetNum(kv, "shots", 0);
@@ -421,7 +462,10 @@ bool Input_PlayerSkillsCheckContext(PlayerStatsSkillsStreamType stream, int even
 		Input_PlayerSkillsLogGateFailure(stream, eventId, type, false);
 		return false;
 	}
-	if (!Stats_IsRoundLive())
+	bool closingTank = stream == PlayerStatsSkillsStream_BossSession && type == view_as<int>(L4D2Boss_Tank)
+		&& g_bRoundClosing && g_iClosingSkillsRound > 0 && g_iClosingSkillsRound == g_Round.meta.id
+		&& g_iClosingSkillsMap == g_Trace.mapGeneration;
+	if (!Stats_IsRoundLive() && !closingTank)
 	{
 		result.reason = PlayerStatsSkillsReject_RoundNotLive;
 		Input_PlayerSkillsLogGateFailure(stream, eventId, type, false);

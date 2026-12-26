@@ -3,6 +3,32 @@
 #endif
 #define _l4d2_player_stats_modules_combat_included
 
+// The provider can stay loaded with tracking disabled.
+ConVar g_cvSkillsEnable;
+
+bool Combat_HasTankDamageProvider()
+{
+	if (!g_Runtime.hasPlayerSkills)
+	{
+		return false;
+	}
+	if (g_cvSkillsEnable == null)
+	{
+		g_cvSkillsEnable = FindConVar("sm_skills_enable");
+	}
+	return g_cvSkillsEnable == null || g_cvSkillsEnable.BoolValue;
+}
+
+void Combat_CreditTankDamage(int slot, int damage)
+{
+	g_Round.totals.survivorTotalTankDamage += damage;
+	if (slot != -1)
+	{
+		g_Round.players[slot].combat.tankDamage += damage;
+		g_Round.players[slot].bossDetail.tankDamage += damage;
+	}
+}
+
 void Combat_ApplyCommonKill(int index)
 {
 	if (!Stats_IsValidRoundSlot(index))
@@ -103,10 +129,16 @@ PlayerStatsDamageRouteResult Combat_ApplySurvivorDamage(const StatsPlayerHurtObs
 
 	if (IsValidTank(observation.victimClient))
 	{
-		Stats_RegisterTankVictim(observation.victimClient);
-		g_Round.players[index].combat.tankDamage += observation.damage;
-		g_Round.players[index].combat.tankHits++;
-		g_Round.totals.survivorTotalTankDamage += observation.damage;
+		if (!L4D_IsPlayerIncapacitated(observation.victimClient) && !L4D_IsPlayerGhost(observation.victimClient))
+		{
+			g_Round.players[index].combat.tankHits++;
+			// Skills reports combat HP once, including lethal hits that skip player_hurt.
+			if (!Combat_HasTankDamageProvider())
+			{
+				Detect_StartTankSession(observation.victimClient);
+				Combat_CreditTankDamage(index, observation.damage);
+			}
+		}
 	}
 	else
 	{

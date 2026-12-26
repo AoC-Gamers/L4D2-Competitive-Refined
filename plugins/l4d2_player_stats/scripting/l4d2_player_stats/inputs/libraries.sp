@@ -73,6 +73,7 @@ void Input_OnLibraryRemoved(const char[] name)
 	else if (strcmp(name, LIBRARY_L4D2_PLAYER_SKILLS) == 0)
 	{
 		g_Runtime.hasPlayerSkills = false;
+		g_cvSkillsEnable = null;
 		SkillsImport_OnPlayerSkillsLibraryChanged();
 	}
 	else if (strcmp(name, L4D2_BOSS_PERCENTS_LIBRARY) == 0)

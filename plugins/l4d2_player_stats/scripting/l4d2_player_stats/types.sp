@@ -8,8 +8,8 @@
 #define L4D2_PLAYER_STATS_MAX_TRACKED_BOSSES 16
 #define L4D2_PLAYER_STATS_MAX_SURVIVORS 4
 #define L4D2_PLAYER_STATS_MAX_SUBSTITUTION_SNAPSHOTS 16
-#define L4D2_PLAYER_STATS_MAX_TANK_SESSIONS 4
-#define L4D2_PLAYER_STATS_MAX_TANK_CONTROLLERS 4
+#define L4D2_PLAYER_STATS_MAX_TANK_SESSIONS L4D2_PLAYER_STATS_MAX_TRACKED_BOSSES
+#define L4D2_PLAYER_STATS_MAX_TANK_CONTROLLERS 8
 #define L4D2_PLAYER_STATS_MAX_TANK_DAMAGE_OPERATIONS L4D2_PLAYER_STATS_MAX_PLAYERS
 
 enum PlayerStatsValidDamageFlag
@@ -918,6 +918,11 @@ enum struct PlayerStatsRoundTotalsData
 
 enum struct PlayerStatsTankControllerData
 {
+	int userid;
+	int accountId;
+	float controlTime;
+	int rocksThrown;
+	bool overflow;
 	bool active;
 	char name[MAX_NAME_LENGTH];
 	bool bot;
@@ -933,6 +938,11 @@ enum struct PlayerStatsTankControllerData
 
 	void Reset()
 	{
+		this.userid = 0;
+		this.accountId = 0;
+		this.controlTime = 0.0;
+		this.rocksThrown = 0;
+		this.overflow = false;
 		this.active = false;
 		this.name[0] = '\0';
 		this.bot = false;
@@ -1055,7 +1065,6 @@ enum struct PlayerStatsTankSessionData
 	int sessionId;
 	float startedAt;
 	float endedAt;
-	bool endedAsBot;
 	int totalDamage;
 	int incaps;
 	int deaths;
@@ -1064,7 +1073,10 @@ enum struct PlayerStatsTankSessionData
 	int rocks;
 	int hittables;
 	int currentControllerClient;
-	char lastHumanName[MAX_NAME_LENGTH];
+	int replacementUserid;
+	int skillsSessionId;
+	int skillsGeneration;
+	L4D2TankSessionEndReason endReason;
 	int controllerCount;
 	PlayerStatsTankControllerData controllers[L4D2_PLAYER_STATS_MAX_TANK_CONTROLLERS];
 
@@ -1074,7 +1086,6 @@ enum struct PlayerStatsTankSessionData
 		this.sessionId = 0;
 		this.startedAt = 0.0;
 		this.endedAt = 0.0;
-		this.endedAsBot = false;
 		this.totalDamage = 0;
 		this.incaps = 0;
 		this.deaths = 0;
@@ -1083,7 +1094,10 @@ enum struct PlayerStatsTankSessionData
 		this.rocks = 0;
 		this.hittables = 0;
 		this.currentControllerClient = 0;
-		this.lastHumanName[0] = '\0';
+		this.replacementUserid = 0;
+		this.skillsSessionId = 0;
+		this.skillsGeneration = 0;
+		this.endReason = L4D2TankSessionEnd_None;
 		this.controllerCount = 0;
 
 		for (int i = 0; i < L4D2_PLAYER_STATS_MAX_TANK_CONTROLLERS; i++)
@@ -1123,8 +1137,6 @@ enum struct PlayerStatsRoundData
 	PlayerStatsRoundTotalsData totals;
 	PlayerStatsDuelData duel;
 	PlayerStatsPlayerRoundData players[L4D2_PLAYER_STATS_MAX_SLOTS];
-	int tankVictimUserIds[L4D2_PLAYER_STATS_MAX_TRACKED_BOSSES];
-	int tankVictimCount;
 	int witchEntityIds[L4D2_PLAYER_STATS_MAX_TRACKED_BOSSES];
 	int witchEntityCount;
 	int tankSessionCount;
@@ -1148,13 +1160,11 @@ enum struct PlayerStatsRoundData
 		this.meta.Reset();
 		this.totals.Reset();
 		this.ResetDuel();
-		this.tankVictimCount = 0;
 		this.witchEntityCount = 0;
 		this.tankSessionCount = 0;
 
 		for (int boss = 0; boss < L4D2_PLAYER_STATS_MAX_TRACKED_BOSSES; boss++)
 		{
-			this.tankVictimUserIds[boss] = 0;
 			this.witchEntityIds[boss] = 0;
 		}
 		for (int i = 0; i < L4D2_PLAYER_STATS_MAX_TANK_SESSIONS; i++)

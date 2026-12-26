@@ -4,6 +4,12 @@ Tracks combat, accuracy, support and round MVP/LVP. Use `!mvp`, `!stats_rank`, `
 
 Build with `make deps-smx` and `make build-smx`. The ZIP installs `optional/l4d2_player_stats.smx` under `competitive/addons/sourcemod/plugins/` and the matching translation file. Follow the [profile load order](../../cfg/README.md#player-skills-and-stats) in each mode’s `shared_plugins.cfg`. Consumers use [<l4d2_player_stats>](scripting/include/l4d2_player_stats.inc).
 
+## Tank sessions
+
+With [Player Skills 1.2.3](../l4d2_player_skills/README.md), Stats credits survivor damage when Skills finalizes the Tank. The combat and boss detail counters, team total and optional 1v1 Tank damage use the same effective health loss. Hit counts still come from game events. When Skills is missing or disabled, Stats estimates damage from `player_hurt`. This fallback can miss lethal damage if the engine skips the event.
+
+In competitive modes, `!stats_tank` shows one encounter across transfers. The console displays up to eight control turns in groups of four. After finalization, Skills supplies the control times and the rock row shows hits/throws. Local turns show rock hits only. Stats keeps measuring damage dealt by the Tank to survivors under `sm_stats_tank_valid_damage`, along with punches, hittables, incapacitations and deaths for each turn.
+
 ## Pin damage report
 
 `sm_stats_damage_report` defaults to `0`. Add `confogl_addcvar sm_stats_damage_report 1` to the individual profile CFG to replace `l4d2_nosey_parker.smx`. Remove the old load. Install both 1.2.0 plugins and the Stats translations together.

@@ -73,6 +73,7 @@ enum struct StatsSkillsBossEventObservation
 
 enum struct StatsSkillsBossDamageEntry
 {
+	int accountId;
 	int userid;
 	int damage;
 	int shots;
@@ -84,6 +85,9 @@ enum struct StatsSkillsBossSessionObservation
 	L4D2BossType type;
 	int entryCount;
 	StatsSkillsBossDamageEntry entries[L4D2_PLAYER_STATS_MAX_SKILLS_BOSS_ENTRIES];
+	L4D2TankSessionEndReason endReason;
+	int controllerCount;
+	PlayerStatsTankControllerData controllers[L4D2_PLAYER_STATS_MAX_TANK_CONTROLLERS];
 }
 
 enum struct StatsSkillsImportResult

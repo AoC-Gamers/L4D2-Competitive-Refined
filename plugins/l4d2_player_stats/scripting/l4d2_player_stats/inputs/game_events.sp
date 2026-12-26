@@ -27,13 +27,13 @@ StatsTankSpawnResult Input_TankSpawn(Event event)
 	}
 
 	int client = GetClientOfUserId(event.GetInt("userid"));
-	bool hadActiveSession = Detect_FindActiveTankSessionIndex() != -1;
+	int previousCount = g_Round.tankSessionCount;
 	result.sessionIndex = Detect_StartTankSession(client);
 	if (result.sessionIndex == -1)
 	{
 		result.type = StatsTankSpawnResult_SessionCapacity;
 	}
-	else if (hadActiveSession)
+	else if (previousCount == g_Round.tankSessionCount)
 	{
 		result.type = StatsTankSpawnResult_ExistingSession;
 	}

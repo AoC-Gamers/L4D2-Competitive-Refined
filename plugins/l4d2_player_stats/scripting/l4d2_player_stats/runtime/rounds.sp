@@ -4,6 +4,8 @@
 #define _l4d2_player_stats_runtime_rounds_included
 
 int g_iRoundSerial = 0;
+int g_iClosingSkillsRound;
+int g_iClosingSkillsMap;
 
 enum StatsRoundLifecyclePhase
 {
@@ -458,6 +460,7 @@ void Round_FinalizeActiveSnapshot(const char[] reason, PlayerStatsRoundEndReason
 		return;
 	}
 
+	bool wasLive = Stats_IsRoundLive();
 	int finalizedRoundId = g_Round.meta.id;
 	int finalizedMapGeneration = g_Trace.mapGeneration;
 	StatsRoundLifecyclePhase previousPhase = g_RoundLifecyclePhase;
@@ -552,7 +555,12 @@ void Round_FinalizeActiveSnapshot(const char[] reason, PlayerStatsRoundEndReason
 		g_PendingMatchEndReason = PlayerStatsRoundEndReason_None;
 	}
 	Stats_Debug(PlayerStatsDebug_Core, "Round ended forward dispatch. round=%d end_type=%d end_reason=%d", finalizedRoundId, endType, endReason);
+	// Skills flushes surviving Tanks and pending substitutions synchronously
+	// inside this forward. Ordinary game events remain blocked throughout.
+	g_iClosingSkillsRound = wasLive ? finalizedRoundId : 0;
+	g_iClosingSkillsMap = finalizedMapGeneration;
 	API_FireRoundEnded(finalizedRoundId, endType, endReason);
+	g_iClosingSkillsRound = 0;
 	if (g_Round.meta.id != finalizedRoundId
 		|| g_Trace.mapGeneration != finalizedMapGeneration
 		|| g_RoundLifecyclePhase != StatsRoundLifecyclePhase_Finalized
@@ -671,36 +679,6 @@ stock bool Stats_ShouldHandleRoundEndEvent(const char[] eventName)
 	}
 
 	return false;
-}
-
-
-stock void Stats_RegisterTankVictim(int client)
-{
-	if (!IsValidClient(client))
-	{
-		return;
-	}
-
-	int userid = GetClientUserId(client);
-	if (userid <= 0)
-	{
-		return;
-	}
-
-	for (int i = 0; i < g_Round.tankVictimCount; i++)
-	{
-		if (g_Round.tankVictimUserIds[i] == userid)
-		{
-			return;
-		}
-	}
-
-	if (g_Round.tankVictimCount >= L4D2_PLAYER_STATS_MAX_TRACKED_BOSSES)
-	{
-		return;
-	}
-
-	g_Round.tankVictimUserIds[g_Round.tankVictimCount++] = userid;
 }
 
 

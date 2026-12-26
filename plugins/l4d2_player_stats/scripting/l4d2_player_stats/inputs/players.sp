@@ -9,6 +9,11 @@ void Input_PlayerBotReplace(Event event, StatsTraceContext traceContext)
 	int botUserid = event.GetInt("bot");
 	int player = GetClientOfUserId(playerUserid);
 	int bot = GetClientOfUserId(botUserid);
+	if (IsValidInfected(player) || IsValidInfected(bot))
+	{
+		Detect_ExpectTankReplacement(player, bot);
+		return;
+	}
 	int playerSlotBefore = Stats_GetPlayerRoundIndex(player);
 	int botSlotBefore = Stats_GetPlayerRoundIndex(bot);
 	int roundBefore = g_Round.meta.id;
@@ -25,6 +30,11 @@ void Input_BotPlayerReplace(Event event, StatsTraceContext traceContext)
 	int playerUserid = event.GetInt("player");
 	int bot = GetClientOfUserId(botUserid);
 	int player = GetClientOfUserId(playerUserid);
+	if (IsValidInfected(player) || IsValidInfected(bot))
+	{
+		Detect_ExpectTankReplacement(bot, player);
+		return;
+	}
 	int botSlotBefore = Stats_GetPlayerRoundIndex(bot);
 	int playerSlotBefore = Stats_GetPlayerRoundIndex(player);
 	int roundBefore = g_Round.meta.id;
