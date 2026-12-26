@@ -1,0 +1,44 @@
+"Games"
+{
+    "left4dead2"
+    {
+        "Signatures"
+        {
+            "Tankifier::GetThreatType"
+            {
+                "library" "server"
+                "linux" "@_ZN9CDirector13GetThreatTypeEv"
+            }
+            "Tankifier::ShuffleThreatRoster"
+            {
+                "library" "server"
+                "linux" "@_ZN9CDirector19ShuffleThreatRosterE15ZombieClassType"
+            }
+        }
+        "MemPatches"
+        {
+            "Tankifier::PassTankRoll"
+            {
+                "signature" "Tankifier::GetThreatType"
+                "linux"
+                {
+                    "offset" "126"
+                    "restore_permissions" "1"
+                    "verify" "4B 7F BF 39 F7 74 BB"
+                    "patch" "64"
+                }
+            }
+            "Tankifier::SkipTankRoll"
+            {
+                "signature" "Tankifier::GetThreatType"
+                "linux"
+                {
+                    "offset" "126"
+                    "restore_permissions" "1"
+                    "verify" "4B 7F BF 39 F7 74 BB"
+                    "patch" "00"
+                }
+            }
+        }
+    }
+}

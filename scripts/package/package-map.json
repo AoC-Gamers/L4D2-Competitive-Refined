@@ -907,6 +907,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/witch_and_tankifier": {
+    "gamedata": ["witch_and_tankifier.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/witch_glow": {

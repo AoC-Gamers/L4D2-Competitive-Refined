@@ -6,9 +6,18 @@
 #include <sourcemod>
 #include <sdktools>
 #include <left4dhooks>
-#include <l4d2lib>
 #define L4D2UTIL_STOCKS_ONLY
 #include <l4d2util_rounds>
+#include <dhooks>
+
+#undef REQUIRE_PLUGIN
+#include <l4d2lib>
+#include <confogl>
+#define REQUIRE_PLUGIN
+
+#undef REQUIRE_EXTENSIONS
+#include <sourcescramble>
+#define REQUIRE_EXTENSIONS
 
 #if DEBUG
 #include <profiler>
@@ -16,9 +25,9 @@
 
 public Plugin myinfo = {
 	name = "Tank and Witch ifier!",
-	author = "CanadaRox, Sir, devilesk, Derpduck, Forgetest",
-	version = "2.4.1",
-	description = "Sets a tank spawn and has the option to remove the witch spawn point on every map",
+	author = "CanadaRox, Sir, devilesk, Derpduck, Forgetest, AoC-Gamers",
+	version = "2.5.0",
+	description = "Controls Versus boss flow and preselects Coop threat rosters and Tank checks",
 	url = "https://github.com/devilesk/rl4d2l-plugins"
 };
 
@@ -52,8 +61,54 @@ ArrayList
 // Plugin Setup
 // ======================================
 
+enum FlowAdjustment
+{
+	Adjustment_None,
+	Adjustment_Round,
+	Adjustment_ResumedRound,
+	Adjustment_Rebuild
+}
+
+GlobalForward g_hBossFlowsForced;
+GlobalForward g_hBossFlowsResumed;
+GlobalForward g_hStaticBossFlowsCleared;
+
+enum struct PluginRuntimeState
+{
+	int previousMapStart;
+	bool awaitingConfigs;
+	bool hasConfogl;
+	bool hasL4D2Lib;
+	bool configured;
+	bool competitive;
+	bool roundStarted;
+	bool lateLoad;
+	bool needsFlowSync;
+	bool resumeCoop;
+	int mode;
+	bool modeDeferred;
+	Handle adjustTimer;
+	FlowAdjustment pendingAdjustment;
+	bool pendingForce;
+}
+
+PluginRuntimeState g_Runtime;
+
+#include "witch_and_tankifier/coop.sp"
+#include "witch_and_tankifier/versus.sp"
+
 public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max)
 {
+	g_Runtime.lateLoad = late;
+
+	// MemoryPatch is only used by the optional Coop path.
+	MarkNativeAsOptional("MemoryPatch.CreateFromConf");
+	MarkNativeAsOptional("MemoryPatch.Address.get");
+	MarkNativeAsOptional("MemoryPatch.Validate");
+	MarkNativeAsOptional("MemoryPatch.Enable");
+	MarkNativeAsOptional("MemoryPatch.Disable");
+	CreateNative("GetCoopTankDecision", Native_GetCoopTankDecision);
+	CreateNative("GetCoopThreatRoster", Native_GetCoopThreatRoster);
 	CreateNative("IsStaticTankMap", Native_IsStaticTankMap);
 	CreateNative("IsStaticWitchMap", Native_IsStaticWitchMap);
 	CreateNative("IsTankPercentValid", Native_IsTankPercentValid);
@@ -62,11 +117,16 @@ public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max
 	CreateNative("SetTankPercent", Native_SetTankPercent);
 	CreateNative("SetWitchPercent", Native_SetWitchPercent);
 
+	g_hBossFlowsForced = new GlobalForward("L4D2_OnBossFlowsForced", ET_Ignore);
+	g_hBossFlowsResumed = new GlobalForward("L4D2_OnBossFlowsResumed", ET_Ignore);
+	g_hStaticBossFlowsCleared = new GlobalForward("L4D2_OnStaticBossFlowsCleared", ET_Ignore, Param_Cell, Param_Cell);
+
 	RegPluginLibrary("witch_and_tankifier");
 	return APLRes_Success;
 }
 
 public void OnPluginStart() {
+	RegisterVersusConfig();
 	g_hCvarDebug = CreateConVar("sm_tank_witch_debug", "0", "Tank and Witch ifier debug mode", FCVAR_DONTRECORD, true, 0.0, true, 1.0);
 	g_hCvarTankCanSpawn = CreateConVar("sm_tank_can_spawn", "1", "Tank and Witch ifier enables tanks to spawn", FCVAR_NOTIFY, true, 0.0, true, 1.0);
 	g_hCvarWitchCanSpawn = CreateConVar("sm_witch_can_spawn", "1", "Tank and Witch ifier enables witches to spawn", FCVAR_NOTIFY, true, 0.0, true, 1.0);
@@ -100,45 +160,416 @@ public void OnPluginStart() {
 // Boss Spawn Control
 // ======================================
 
+bool IsSupportedMode(int mode)
+{
+	return mode == GAMEMODE_COOP || mode == GAMEMODE_VERSUS;
+}
+
+bool CanControlBossFlow()
+{
+	return g_Runtime.hasL4D2Lib && L4D_GetGameModeType() == GAMEMODE_VERSUS;
+}
+
 public Action L4D_OnSpawnTank(const float vecPos[3], const float vecAng[3])
 {
-	return g_hCvarTankCanSpawn.BoolValue ? Plugin_Continue : Plugin_Handled;
+	return !CanControlBossFlow() || g_hCvarTankCanSpawn.BoolValue ? Plugin_Continue : Plugin_Handled;
 }
 
 public Action L4D_OnSpawnWitch(const float vecPos[3], const float vecAng[3])
 {
-	return g_hCvarWitchCanSpawn.BoolValue ? Plugin_Continue : Plugin_Handled;
+	return !CanControlBossFlow() || g_hCvarWitchCanSpawn.BoolValue ? Plugin_Continue : Plugin_Handled;
 }
 
 public Action L4D2_OnSpawnWitchBride(const float vecPos[3], const float vecAng[3])
 {
-	return g_hCvarWitchCanSpawn.BoolValue ? Plugin_Continue : Plugin_Handled;
+	return !CanControlBossFlow() || g_hCvarWitchCanSpawn.BoolValue ? Plugin_Continue : Plugin_Handled;
 }
 
 // ======================================
 // Current Map Cache
 // ======================================
 
-public void OnMapStart() {
-	GetCurrentMapLower(g_sCurrentMap, sizeof g_sCurrentMap);
+public void OnMapStart()
+{
+	CacheCurrentMap(false);
+}
+
+void CacheCurrentMap(bool resuming)
+{
+	char map[sizeof(g_sCurrentMap)];
+	GetCurrentMapLower(map, sizeof(map));
+
+	// The newest history entry also changes when the same level is reloaded.
+	int previousStart;
+	if (GetMapHistorySize() > 0)
+	{
+		char unused[1];
+		GetMapHistory(0, unused, sizeof(unused), unused, sizeof(unused), previousStart);
+	}
+
+	if (resuming)
+	{
+		if (previousStart == g_Runtime.previousMapStart && StrEqual(map, g_sCurrentMap, false))
+			return;
+
+		// SourceMod skipped the map forwards during the pause.
+		ResetMode();
+	}
+
+	g_Runtime.previousMapStart = previousStart;
+	g_Runtime.awaitingConfigs = true;
+	strcopy(g_sCurrentMap, sizeof(g_sCurrentMap), map);
 }
 
 // ======================================
 // Flow Handling
 // ======================================
 
-void RoundStartEvent(Event event, const char[] name, bool dontBroadcast) {
-	CreateTimer(0.5, AdjustBossFlow, _, TIMER_FLAG_NO_MAPCHANGE);
+public void OnAllPluginsLoaded()
+{
+	RefreshProviders();
+}
+
+void RefreshProviders()
+{
+	g_Runtime.hasConfogl = LibraryExists(CONFOGL_LIBRARY);
+	bool hasL4D2Lib = LibraryExists(L4D2LIB_LIBRARY);
+	if (g_Runtime.configured && hasL4D2Lib != g_Runtime.hasL4D2Lib)
+		g_Runtime.needsFlowSync = true;
+	g_Runtime.hasL4D2Lib = hasL4D2Lib;
+}
+
+public void OnLibraryAdded(const char[] name)
+{
+	if (StrEqual(name, CONFOGL_LIBRARY))
+		g_Runtime.hasConfogl = true;
+	else if (StrEqual(name, L4D2LIB_LIBRARY))
+		g_Runtime.hasL4D2Lib = true;
+}
+
+public void OnLibraryRemoved(const char[] name)
+{
+	if (StrEqual(name, CONFOGL_LIBRARY))
+		g_Runtime.hasConfogl = false;
+	else if (StrEqual(name, L4D2LIB_LIBRARY))
+	{
+		g_Runtime.hasL4D2Lib = false;
+		g_Runtime.needsFlowSync = true;
+	}
+}
+
+public void OnConfigsExecuted()
+{
+	if (LGO_CanInitializeMap(g_Runtime.hasConfogl))
+		InitializeMode(L4D_GetGameModeType());
+}
+
+public void LGO_OnMatchModeReady(const char[] config)
+{
+	InitializeMode(L4D_GetGameModeType(), true);
+}
+
+public void L4D_OnGameModeChange(int gamemode)
+{
+	if (g_Runtime.configured && g_Runtime.mode != gamemode)
+	{
+		ResetMode(gamemode);
+		if (LGO_CanInitializeMap(g_Runtime.hasConfogl))
+			InitializeMode(gamemode);
+		else
+		{
+			// Unknown is a real intermediate mode, not an absence of pending work.
+			g_Runtime.mode = gamemode;
+			g_Runtime.modeDeferred = true;
+		}
+	}
+	else if (g_Runtime.modeDeferred && g_Runtime.mode != gamemode)
+	{
+		// Confogl can span several mode changes. Discard the previous mode's round.
+		g_Runtime.mode = gamemode;
+		g_Runtime.roundStarted = false;
+		if (gamemode == GAMEMODE_UNKNOWN)
+			g_Suspended.order = 0;
+	}
+}
+
+void InitializeMode(int mode, bool competitive = false)
+{
+	competitive = competitive || (g_Runtime.hasConfogl && LGO_IsMatchReady());
+	if (g_Runtime.configured)
+	{
+		if (g_Runtime.mode == mode)
+		{
+			if (!IsSupportedMode(mode))
+				return;
+			// Readiness can precede OnConfigsExecuted. Never reroll the same round.
+			if (competitive && !g_Runtime.competitive)
+			{
+				g_Runtime.competitive = true;
+				if (g_Rules.staticMaps != null)
+					ClearVersusRules();
+				// The selected MapInfo can change even without standalone rules.
+				if (mode == GAMEMODE_VERSUS)
+					g_Runtime.needsFlowSync = true;
+			}
+			// A pause may have ended while Confogl was still configuring.
+			if (mode == GAMEMODE_COOP)
+			{
+				if (g_Runtime.resumeCoop)
+				{
+					g_Runtime.resumeCoop = false;
+					StartCoop();
+				}
+				return;
+			}
+			if (g_Runtime.adjustTimer == null && (g_Runtime.pendingAdjustment != Adjustment_None || g_Runtime.pendingForce))
+				RestartAdjustmentTimer();
+			else if (g_Runtime.needsFlowSync)
+				SyncFlowIntervals();
+			return;
+		}
+		ResetMode(mode);
+	}
+
+	bool deferredSwitch = g_Runtime.modeDeferred;
+	if (deferredSwitch)
+	{
+		// A pause may have hidden the final mode change from this plugin.
+		if (g_Runtime.mode != mode)
+			g_Runtime.roundStarted = false;
+		g_Runtime.lateLoad = mode == GAMEMODE_VERSUS && !g_Runtime.roundStarted;
+		g_Runtime.modeDeferred = false;
+	}
+	g_Runtime.awaitingConfigs = false;
+	g_Runtime.configured = true;
+	g_Runtime.mode = mode;
+	g_Runtime.competitive = competitive;
+	// Keep mode changes enabled even when this map has no active boss logic.
+	if (!IsSupportedMode(mode))
+	{
+		g_Runtime.roundStarted = false;
+		g_Runtime.lateLoad = false;
+		return;
+	}
+	if (mode == GAMEMODE_COOP)
+		StartCoop();
+	else
+	{
+		if (CanLoadVersusRules())
+			LoadVersusRules();
+		if (g_Runtime.roundStarted)
+			ScheduleAdjustment();
+		else if (g_Runtime.lateLoad)
+		{
+			// A ready profile has finished loading MapInfo. Its consumers may
+			// validate or set percentages in the same readiness callback.
+			if (competitive && deferredSwitch)
+			{
+				g_Runtime.needsFlowSync = true;
+				SyncFlowIntervals();
+			}
+			else
+				ScheduleAdjustment(Adjustment_Rebuild);
+		}
+	}
+}
+
+void ResetMode(int nextMode = GAMEMODE_UNKNOWN)
+{
+	// Map and profile teardown pass no destination. Keep the original snapshot
+	// across same-map mode switches until StartCoop validates the live roster.
+	if (nextMode == GAMEMODE_UNKNOWN)
+		g_Suspended.order = 0;
+	else if (g_Runtime.mode == GAMEMODE_COOP)
+		SuspendCoopDecision();
+
+	// A round_start belongs to the previous mode. Entering Versus on the
+	// same map must not reroll flows until Versus starts its own round.
+	g_Runtime.roundStarted = false;
+	g_Runtime.lateLoad = nextMode == GAMEMODE_VERSUS;
+	g_Runtime.needsFlowSync = false;
+	g_Runtime.resumeCoop = false;
+
+	ClearVersusRules();
+	g_Runtime.competitive = false;
+	g_Runtime.awaitingConfigs = false;
+	g_Runtime.configured = false;
+	g_Runtime.mode = GAMEMODE_UNKNOWN;
+	g_Runtime.modeDeferred = false;
+	delete g_Runtime.adjustTimer;
+	g_Runtime.pendingAdjustment = Adjustment_None;
+	StopCoop();
+	hValidTankFlows.Clear();
+	hValidWitchFlows.Clear();
+}
+
+public void OnMapEnd()
+{
+	ResetMode();
+}
+
+public void LGO_OnMatchModeUnloaded()
+{
+	ResetMode();
+}
+
+public void OnPluginPauseChange(bool paused)
+{
+	if (paused)
+	{
+		if (g_Runtime.configured && g_Runtime.mode == GAMEMODE_VERSUS && !g_Runtime.competitive)
+			g_ConfigPath.GetString(g_ConfigPathBeforePause, sizeof(g_ConfigPathBeforePause));
+		g_Runtime.resumeCoop = g_Runtime.configured && g_Runtime.mode == GAMEMODE_COOP;
+		if (g_Runtime.resumeCoop)
+			SuspendCoopDecision();
+		else if (g_Runtime.mode == GAMEMODE_VERSUS || g_Runtime.mode == GAMEMODE_UNKNOWN)
+			g_Suspended.order = 0;
+		delete g_Runtime.adjustTimer;
+		DeferAdjustment();
+		StopCoop();
+		return;
+	}
+
+	// SourceMod skips library forwards while paused, including mode switches.
+	RefreshProviders();
+	if (!L4D_HasMapStarted())
+	{
+		ResetMode();
+		return;
+	}
+	CacheCurrentMap(true);
+	// A missed standalone configuration is a late load, not a new round.
+	if (g_Runtime.awaitingConfigs)
+		g_Runtime.lateLoad = true;
+	else if (!g_Runtime.configured && !(g_Runtime.hasConfogl && LGO_IsMatchReady()))
+		return;
+	if (!LGO_CanInitializeMap(g_Runtime.hasConfogl))
+		return;
+
+	int mode = L4D_GetGameModeType();
+	if (mode == g_Runtime.mode && CanLoadVersusRules())
+		ResumeVersusConfig();
+	InitializeMode(mode);
+}
+
+public void OnPluginEnd()
+{
+	StopCoop();
+}
+
+void RoundStartEvent(Event event, const char[] name, bool dontBroadcast)
+{
+	if (!IsSupportedMode(L4D_GetGameModeType()))
+		return;
+
+	g_Suspended.order = 0;
+	g_Runtime.roundStarted = true;
+	g_Runtime.lateLoad = false;
+	if (!g_Runtime.configured)
+		return;
+
+	if (g_Runtime.mode == GAMEMODE_COOP)
+		SyncCoopRound();
+	else if (g_Runtime.mode == GAMEMODE_VERSUS)
+		ScheduleAdjustment();
+}
+
+// Let the mode profile finish loading MapInfo and the standalone rules.
+// A real round_start supersedes a pending late-load rebuild.
+void ScheduleAdjustment(FlowAdjustment adjustment = Adjustment_Round)
+{
+	g_Runtime.pendingAdjustment = adjustment;
+	g_Runtime.pendingForce = false;
+	RestartAdjustmentTimer();
+}
+
+void RestartAdjustmentTimer()
+{
+	delete g_Runtime.adjustTimer;
+	g_Runtime.adjustTimer = CreateTimer(0.5, AdjustBossFlow, _, TIMER_FLAG_NO_MAPCHANGE);
+}
+
+void DeferAdjustment()
+{
+	// Boss Percents may have sampled the round before the delayed adjustment.
+	if (g_Runtime.pendingAdjustment == Adjustment_Round)
+		g_Runtime.pendingAdjustment = Adjustment_ResumedRound;
 }
 
 Action AdjustBossFlow(Handle timer) {
-	if (InSecondHalfOfRound()) {
+	if (timer == null || timer != g_Runtime.adjustTimer)
+		return Plugin_Stop;
+	g_Runtime.adjustTimer = null;
+	// The profile can start loading after this timer was scheduled. Keep the
+	// pending work for InitializeMode without polling or writing to the Director.
+	if (!LGO_CanInitializeMap(g_Runtime.hasConfogl))
+	{
+		DeferAdjustment();
 		return Plugin_Stop;
 	}
-	
+	FlowAdjustment adjustment = g_Runtime.pendingAdjustment;
+	bool forced = g_Runtime.pendingForce;
+	g_Runtime.pendingAdjustment = Adjustment_None;
+	g_Runtime.pendingForce = false;
+	if (!g_Runtime.configured || g_Runtime.mode != GAMEMODE_VERSUS || L4D_GetGameModeType() != GAMEMODE_VERSUS)
+		return Plugin_Stop;
+
+	if (forced && (g_Rules.staticMaps == null || !CanLoadVersusRules()))
+		return Plugin_Stop;
+	bool rebuildOnly = !forced && adjustment == Adjustment_Rebuild;
+	if (!rebuildOnly && InSecondHalfOfRound())
+		return Plugin_Stop;
+
+	if (UpdateFlowIntervals(rebuildOnly))
+	{
+		if (forced || adjustment == Adjustment_ResumedRound)
+		{
+			Call_StartForward(forced ? g_hBossFlowsForced : g_hBossFlowsResumed);
+			Call_Finish();
+		}
+		PrintDebugInfoDump();
+	}
+	return Plugin_Stop;
+}
+
+// Library callbacks only record availability. Recover at configuration or
+// first use, without polling or replaying a missed roll in a live round.
+bool SyncFlowIntervals()
+{
+	// Even a zero-percent setter can write both halves before intervals exist.
+	if (!g_Runtime.configured || g_Runtime.mode != GAMEMODE_VERSUS || !g_Runtime.hasL4D2Lib
+		|| L4D_GetGameModeType() != GAMEMODE_VERSUS || !LGO_CanInitializeMap(g_Runtime.hasConfogl))
+		return false;
+	if (!g_Runtime.needsFlowSync)
+		return true;
+	if (g_Runtime.adjustTimer != null || (!g_Runtime.roundStarted && !g_Runtime.lateLoad))
+		return false;
+
+	return UpdateFlowIntervals(true);
+}
+
+bool UpdateFlowIntervals(bool rebuildOnly)
+{
 	hValidTankFlows.Clear();
 	hValidWitchFlows.Clear();
-	
+	delete g_WitchMapFlows;
+
+	// The provider can disappear while the round-start timer is pending.
+	// Never roll flows without the current map's restrictions.
+	if (!g_Runtime.hasL4D2Lib)
+	{
+		g_Runtime.needsFlowSync = true;
+		LogError("L4D2Lib is required for boss flow adjustment. Leaving Director flows unchanged.");
+		return false;
+	}
+
+	g_Runtime.needsFlowSync = false;
+	bool wasBlocked = g_WitchBlockedByTank;
+	g_WitchBlockedByTank = false;
+	bool standalone = g_Rules.staticMaps != null;
+	if (standalone)
+		g_WitchMapFlows = new ArrayList(2);
+
 	int iCvarMinFlow = RoundToCeil(g_hVsBossFlowMin.FloatValue * 100);
 	int iCvarMaxFlow = RoundToFloor(g_hVsBossFlowMax.FloatValue * 100);
 	
@@ -147,10 +578,26 @@ Action AdjustBossFlow(Handle timer) {
 	iCvarMaxFlow = L4D2_GetMapValueInt("versus_boss_flow_max", iCvarMaxFlow);
 	PrintDebug("[AdjustBossFlow] flow: (%i, %i).", iCvarMinFlow, iCvarMaxFlow);
 	
-	if (!IsStaticTankMap(g_sCurrentMap) && g_hCvarTankCanSpawn.BoolValue) {
+	// Static bosses belong to the map. Clear any stale Director Tank before
+	// computing the Witch exclusion, even when rebuilding without a roll.
+	bool staticTank = IsStaticTankMap(g_sCurrentMap);
+	bool staticWitch = IsStaticWitchMap(g_sCurrentMap);
+	bool clearedTank, clearedWitch;
+	if (rebuildOnly)
+	{
+		for (int half; half < 2; half++)
+		{
+			if (staticTank && (L4D2Direct_GetVSTankToSpawnThisRound(half) || L4D2Direct_GetVSTankFlowPercent(half) != 0.0))
+				clearedTank = true;
+			if (staticWitch && (L4D2Direct_GetVSWitchToSpawnThisRound(half) || L4D2Direct_GetVSWitchFlowPercent(half) != 0.0))
+				clearedWitch = true;
+		}
+	}
+	bool rollTank = !staticTank && g_hCvarTankCanSpawn.BoolValue;
+	if (rollTank && (!standalone || g_Rules.tank < 0)) {
 		PrintDebug("[AdjustBossFlow] Not static tank map. Flow tank enabled.");
 		
-		ArrayList hBannedFlows = new ArrayList(2);
+		ArrayList hBannedFlows = standalone ? StandaloneBans(g_Rules.tankBans) : new ArrayList(2);
 		
 		int interval[2];
 		interval[0] = 0, interval[1] = iCvarMinFlow - 1;
@@ -175,28 +622,18 @@ Action AdjustBossFlow(Handle timer) {
 		MakeComplementaryIntervals(hBannedFlows, hValidTankFlows);
 		
 		delete hBannedFlows;
-		
-		// check each array index to see if it is within a ban range
-		int iValidSpawnTotal = hValidTankFlows.Length;
-		if (iValidSpawnTotal == 0) {
-			SetTankPercent(0);
-			PrintDebug("[AdjustBossFlow] Ban range covers entire flow range. Flow tank disabled.");
-		}
-		else {
-			int iTankFlow = GetRandomIntervalNum(hValidTankFlows);
-			PrintDebug("[AdjustBossFlow] iTankFlow: %i. iValidSpawnTotal: %i", iTankFlow, iValidSpawnTotal);
-			SetTankPercent(iTankFlow);
-		}
+
+		if (!rebuildOnly)
+			SetTankPercent(hValidTankFlows.Length ? GetRandomIntervalNum(hValidTankFlows) : 0);
 	}
-	else {
-		SetTankPercent(0);
-		PrintDebug("[AdjustBossFlow] Static tank map. Flow tank disabled.");
-	}
+	else if (!rebuildOnly || staticTank)
+		SetTankPercent(rollTank ? g_Rules.tank : 0);
 	
-	if (!IsStaticWitchMap(g_sCurrentMap) && g_hCvarWitchCanSpawn.BoolValue) {
+	bool rollWitch = !staticWitch && g_hCvarWitchCanSpawn.BoolValue;
+	if (rollWitch && (!standalone || g_Rules.witch < 0)) {
 		PrintDebug("[AdjustBossFlow] Not static witch map. Flow witch enabled.");
 
-		ArrayList hBannedFlows = new ArrayList(2);
+		ArrayList hBannedFlows = standalone ? StandaloneBans(g_Rules.witchBans) : new ArrayList(2);
 		
 		int interval[2];
 		interval[0] = 0, interval[1] = iCvarMinFlow - 1;
@@ -217,37 +654,42 @@ Action AdjustBossFlow(Handle timer) {
 		}
 		delete kv;
 		
-		if (GetTankAvoidInterval(interval))
+		if (standalone)
 		{
-			PrintDebug("[AdjustBossFlow] tank avoid (%i, %i)", interval[0], interval[1]);
-			if (IsValidInterval(interval)) hBannedFlows.PushArray(interval);
+			MergeIntervals(hBannedFlows);
+			MakeComplementaryIntervals(hBannedFlows, g_WitchMapFlows);
+			UpdateStandaloneWitchFlows(StandaloneTankFlow(), interval);
+			// Only a real adjustment can disable a Witch because the Tank blocked it.
+			g_WitchBlockedByTank = g_WitchMapFlows.Length > 0 && (rebuildOnly ? wasBlocked : !hValidWitchFlows.Length);
 		}
-		
-		MergeIntervals(hBannedFlows);
-		MakeComplementaryIntervals(hBannedFlows, hValidWitchFlows);
-		
-		delete hBannedFlows;
-		
-		// check each array index to see if it is within a ban range
-		int iValidSpawnTotal = hValidWitchFlows.Length;
-		if (iValidSpawnTotal == 0) {
-			SetWitchPercent(0);
-			PrintDebug("[AdjustBossFlow] Ban range covers entire flow range. Flow witch disabled.");
+		else
+		{
+			if (GetTankAvoidInterval(interval))
+			{
+				PrintDebug("[AdjustBossFlow] tank avoid (%i, %i)", interval[0], interval[1]);
+				if (IsValidInterval(interval)) hBannedFlows.PushArray(interval);
+			}
+			MergeIntervals(hBannedFlows);
+			MakeComplementaryIntervals(hBannedFlows, hValidWitchFlows);
 		}
-		else {
-			int iWitchFlow = GetRandomIntervalNum(hValidWitchFlows);
-			PrintDebug("[AdjustBossFlow] iWitchFlow: %i. iValidSpawnTotal: %i", iWitchFlow, iValidSpawnTotal);
-			SetWitchPercent(iWitchFlow);
-		}
-	}
-	else {
-		SetWitchPercent(0);
-		PrintDebug("[AdjustBossFlow] Static witch map or witch not enabled. Flow witch disabled.");
-	}
-	
-	PrintDebugInfoDump();
 
-	return Plugin_Stop;
+		delete hBannedFlows;
+
+		if (!rebuildOnly)
+			SetWitchPercent(hValidWitchFlows.Length ? GetRandomIntervalNum(hValidWitchFlows) : 0);
+	}
+	else if (!rebuildOnly || staticWitch)
+		SetWitchPercent(rollWitch ? g_Rules.witch : 0);
+
+	// The rebuild may run from a query long after consumers sampled the round.
+	if (clearedTank || clearedWitch)
+	{
+		Call_StartForward(g_hStaticBossFlowsCleared);
+		Call_PushCell(clearedTank);
+		Call_PushCell(clearedWitch);
+		Call_Finish();
+	}
+	return true;
 }
 
 // ======================================
@@ -256,7 +698,14 @@ Action AdjustBossFlow(Handle timer) {
 
 // Must be called before tank flow is changed
 void DynamicAdjustWitchFlow(int iNewTankFlow) {
-	if (g_hCvarWitchCanSpawn.BoolValue == false) return;
+	// Restoring the old Tank exclusion must never create a flow for a static Witch.
+	if (!g_hCvarWitchCanSpawn.BoolValue || IsStaticWitchMap(g_sCurrentMap))
+		return;
+	if (g_WitchMapFlows != null)
+	{
+		AdjustStandaloneWitch(iNewTankFlow);
+		return;
+	}
 		
 	int interval[2];
 	if (!GetTankAvoidInterval(interval)) return;
@@ -312,12 +761,19 @@ void DynamicAdjustWitchFlow(int iNewTankFlow) {
 // Tank Avoid Flow
 // ======================================
 
+// The Director may retain a percentage after clearing the spawn flag.
+float CurrentTankFlow()
+{
+	int half = InSecondHalfOfRound() ? 1 : 0;
+	return L4D2Direct_GetVSTankToSpawnThisRound(half) ? L4D2Direct_GetVSTankFlowPercent(half) : 0.0;
+}
+
 bool GetTankAvoidInterval(int interval[2]) {
 	if (g_hCvarWitchAvoidTank.FloatValue == 0.0) {
 		return false;
 	}
 	
-	float flow = L4D2Direct_GetVSTankFlowPercent(0);
+	float flow = CurrentTankFlow();
 	if (flow == 0.0) {
 		return false;
 	}
@@ -405,31 +861,58 @@ int GetRandomIntervalNum(ArrayList aList) {
 // Boss Spawn Scheme Commands
 // ======================================
 
-Action StaticTank_Command(int args) {
-	char mapname[64];
-	GetCmdArg(1, mapname, sizeof(mapname));
-	StrToLower(mapname);
-	hStaticTankMaps.SetValue(mapname, true);
-#if DEBUG
-	PrintDebug("[StaticTank_Command] Added: %s", mapname);
-#endif
-	return Plugin_Handled;
+// Confogl can register static maps before the target mode becomes active.
+bool CanRegisterStaticMaps()
+{
+	return IsSupportedMode(L4D_GetGameModeType()) || !LGO_CanInitializeMap(g_Runtime.hasConfogl);
 }
 
-Action StaticWitch_Command(int args) {
-	char mapname[64];
-	GetCmdArg(1, mapname, sizeof(mapname));
-	StrToLower(mapname);
-	hStaticWitchMaps.SetValue(mapname, true);
+Action StaticTank_Command(int args)
+{
+	return RegisterStaticMap(hStaticTankMaps);
+}
+
+Action StaticWitch_Command(int args)
+{
+	return RegisterStaticMap(hStaticWitchMaps);
+}
+
+Action RegisterStaticMap(StringMap maps)
+{
+	if (!CanRegisterStaticMaps())
+		return Plugin_Handled;
+
+	char map[sizeof(g_sCurrentMap)];
+	GetCmdArg(1, map, sizeof(map));
+	StrToLower(map);
+	if (map[0] && maps.SetValue(map, true, false)
+		&& g_Runtime.configured && g_Runtime.mode == GAMEMODE_VERSUS && StrEqual(map, g_sCurrentMap))
+		g_Runtime.needsFlowSync = true;
 #if DEBUG
-	PrintDebug("[StaticWitch_Command] Added: %s", mapname);
+	PrintDebug("[RegisterStaticMap] Added: %s", map);
 #endif
 	return Plugin_Handled;
 }
 
 Action Reset_Command(int args) {
+	// confogl_off.cfg must still clear the previous profile after unload.
+	if (g_Runtime.configured && !IsSupportedMode(g_Runtime.mode))
+		return Plugin_Handled;
+
+	// A late command can change eligibility after the round's intervals were built.
+	bool registered;
+	if (g_Runtime.configured && g_Runtime.mode == GAMEMODE_VERSUS
+		&& (hStaticTankMaps.GetValue(g_sCurrentMap, registered) || hStaticWitchMaps.GetValue(g_sCurrentMap, registered)))
+		g_Runtime.needsFlowSync = true;
 	hStaticTankMaps.Clear();
 	hStaticWitchMaps.Clear();
+	if (g_Rules.staticMaps != null && CanLoadVersusRules())
+	{
+		CancelPendingForce();
+		g_Rules.staticMaps.Clear();
+		g_Rules.tank = g_Rules.witch = -1;
+		g_Runtime.needsFlowSync = true;
+	}
 	return Plugin_Handled;
 }
 
@@ -438,18 +921,35 @@ Action Reset_Command(int args) {
 // ======================================
 
 Action Info_Cmd(int client, int args) {
-	PrintDebugInfoDump();
+	if (L4D_GetGameModeType() == GAMEMODE_COOP)
+	{
+		int slot;
+		if (HasCoopDecision(slot))
+			ReplyToCommand(client, "[Tankifier] Coop Tank slot %d, threshold %d", slot, g_Coop.limit);
+		else
+			ReplyToCommand(client, "[Tankifier] No pending Coop Tank decision");
+		PrintCoopRoster(client);
+		return Plugin_Handled;
+	}
+	if (SyncFlowIntervals())
+		PrintDebugInfoDump();
 	return Plugin_Handled;
 }
 
 #if DEBUG
 Action Test_Cmd(int client, int args) {
+	if (L4D_GetGameModeType() != GAMEMODE_VERSUS)
+		return Plugin_Handled;
+
 	PrintDebug("[Test_Cmd] Starting AdjustBossFlow timer...");
-	CreateTimer(0.5, AdjustBossFlow, _, TIMER_FLAG_NO_MAPCHANGE);
+	ScheduleAdjustment();
 	return Plugin_Handled;
 }
 
 Action Profiler_Cmd(int client, int args) {
+	if (L4D_GetGameModeType() != GAMEMODE_VERSUS)
+		return Plugin_Handled;
+
 	if (args != 1) {
 		ReplyToCommand(client, "[SM] Usage: sm_tank_witch_debug_profiler <times>");
 		return Plugin_Handled;
@@ -485,6 +985,9 @@ Action Profiler_Cmd(int client, int args) {
 // ======================================
 
 int Native_IsStaticTankMap(Handle plugin, int numParams) {
+	if (!IsSupportedMode(L4D_GetGameModeType()))
+		return false;
+
 	int bytes = 0;
 	
 	char mapname[64];
@@ -499,6 +1002,9 @@ int Native_IsStaticTankMap(Handle plugin, int numParams) {
 }
 
 int Native_IsStaticWitchMap(Handle plugin, int numParams) {
+	if (!IsSupportedMode(L4D_GetGameModeType()))
+		return false;
+
 	int bytes = 0;
 	
 	char mapname[64];
@@ -513,14 +1019,22 @@ int Native_IsStaticWitchMap(Handle plugin, int numParams) {
 }
 
 int Native_IsTankPercentValid(Handle plugin, int numParams) {
+	if (!SyncFlowIntervals())
+		return false;
 	int flow = GetNativeCell(1);
 	return IsTankPercentValid(flow);
 }
 
 int Native_IsWitchPercentValid(Handle plugin, int numParams) {
+	if (!SyncFlowIntervals())
+		return false;
 	int flow = GetNativeCell(1);
 	bool ignoreBlock = GetNativeCell(2);
 	
+	if (ignoreBlock && IsStaticWitchMap(g_sCurrentMap))
+		return flow == 0;
+	if (ignoreBlock && g_WitchMapFlows != null)
+		return IsBossPercentValid(flow, g_WitchMapFlows);
 	if (ignoreBlock) {
 		ArrayList p_hValidFlows = hValidWitchFlows.Clone(), p_hTemp = hValidWitchFlows;
 		
@@ -544,7 +1058,15 @@ int Native_IsWitchPercentValid(Handle plugin, int numParams) {
 }
 
 int Native_IsWitchPercentBlockedForTank(Handle plugin, int numParams) {
+	if (!SyncFlowIntervals() || IsStaticWitchMap(g_sCurrentMap))
+		return false;
 	int interval[2];
+	if (g_WitchMapFlows != null)
+	{
+		int flow = GetNativeCell(1);
+		return flow > 0 && StandaloneAvoidance(StandaloneTankFlow(), interval)
+			&& interval[0] <= flow <= interval[1];
+	}
 	if (GetTankAvoidInterval(interval) && IsValidInterval(interval)) {
 		int flow = GetNativeCell(1);
 		return (interval[0] <= flow <= interval[1]);
@@ -553,6 +1075,8 @@ int Native_IsWitchPercentBlockedForTank(Handle plugin, int numParams) {
 }
 
 int Native_SetTankPercent(Handle plugin, int numParams) {
+	if (!SyncFlowIntervals())
+		return false;
 	int flow = GetNativeCell(1);
 	if (!IsTankPercentValid(flow)) return false;
 	DynamicAdjustWitchFlow(flow);
@@ -561,8 +1085,11 @@ int Native_SetTankPercent(Handle plugin, int numParams) {
 }
 
 int Native_SetWitchPercent(Handle plugin, int numParams) {
+	if (!SyncFlowIntervals())
+		return false;
 	int flow = GetNativeCell(1);
 	if (!IsWitchPercentValid(flow)) return false;
+	g_WitchBlockedByTank = false;
 	SetWitchPercent(flow);
 	return true;
 }
@@ -571,54 +1098,52 @@ int Native_SetWitchPercent(Handle plugin, int numParams) {
 // Helper Functions
 // ======================================
 
+bool IsStaticInMapInfo(const char[] map, const char[] key)
+{
+	if (!map[0] || !CanControlBossFlow() || !LGO_CanInitializeMap(g_Runtime.hasConfogl))
+		return false;
+
+	// Keep the active-map fast path and support providers predating L4D2Lib 3.4.0.
+	if (StrEqual(map, g_sCurrentMap))
+		return L4D2_GetMapValueInt(key, 0) != 0;
+
+	return GetFeatureStatus(FeatureType_Native, "L4D2_GetMapValueIntByName") == FeatureStatus_Available
+		&& L4D2_GetMapValueIntByName(map, key, 0) != 0;
+}
+
 bool IsStaticTankMap(const char[] map) {
 	bool dummy;
-	return hStaticTankMaps.GetValue(map, dummy);
+	return hStaticTankMaps.GetValue(map, dummy) || g_Rules.IsStatic(map, STATIC_TANK)
+		|| IsStaticInMapInfo(map, "static_tank_map");
 }
 
 bool IsStaticWitchMap(const char[] map) {
 	bool dummy;
-	return hStaticWitchMaps.GetValue(map, dummy);
+	return hStaticWitchMaps.GetValue(map, dummy) || g_Rules.IsStatic(map, STATIC_WITCH)
+		|| IsStaticInMapInfo(map, "static_witch_map");
 }
 
-bool IsTankPercentValid(int flow) {
-	if (flow == 0) {
-		return true;
-	}
-	int size = hValidTankFlows.Length;
-	if (!size) {
-		return false;
-	}
-	if (flow > hValidTankFlows.Get(size-1, 1)
-		|| flow < hValidTankFlows.Get(0, 0)
-	){ // out of bounds
-		return false;
-	}
-	for (int i = 0; i < size; ++i) {
-		if (flow <= hValidTankFlows.Get(i, 1)) {
-			return flow >= hValidTankFlows.Get(i, 0);
-		}
-	}
-	return false;
+bool IsTankPercentValid(int flow)
+{
+	return IsBossPercentValid(flow, hValidTankFlows);
 }
 
-bool IsWitchPercentValid(int flow){
-	if (flow == 0) {
+bool IsWitchPercentValid(int flow)
+{
+	return IsBossPercentValid(flow, hValidWitchFlows);
+}
+
+bool IsBossPercentValid(int flow, ArrayList flows)
+{
+	if (flow == 0)
 		return true;
-	}
-	int size = hValidWitchFlows.Length;
-	if (!size) {
+	int size = flows.Length;
+	if (!size || flow > flows.Get(size - 1, 1) || flow < flows.Get(0, 0))
 		return false;
-	}
-	if (flow > hValidWitchFlows.Get(size-1, 1)
-		|| flow < hValidWitchFlows.Get(0, 0)
-	){ // out of bounds
-		return false;
-	}
-	for (int i = 0; i < size; ++i) {
-		if (flow <= hValidWitchFlows.Get(i, 1)) {
-			return flow >= hValidWitchFlows.Get(i, 0);
-		}
+	for (int i; i < size; i++)
+	{
+		if (flow <= flows.Get(i, 1))
+			return flow >= flows.Get(i, 0);
 	}
 	return false;
 }

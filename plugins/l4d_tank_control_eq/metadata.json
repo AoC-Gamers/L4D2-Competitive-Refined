@@ -1,14 +1,14 @@
 {
   "name": "L4D2 Tank Control",
-  "version": "0.1.0",
+  "version": "0.1.4",
   "tags": [
     "api",
     "tank"
   ],
   "dependencies": [
     "colors",
-    "left4dhooks",
-    "readyup"
+    "l4d_boss_percent",
+    "left4dhooks"
   ],
   "install": "optional"
 }

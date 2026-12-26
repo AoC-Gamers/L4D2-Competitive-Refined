@@ -6,6 +6,10 @@
 
 - Use the Apex profile from [Competitive Rework at 85139a24](https://github.com/SirPlease/L4D2-Competitive-Rework/tree/85139a242fafc913add3862c7066880b0ed9b991/cfg/cfgogl).
 
+### Refined integration — 2026-12-25
+
+- Load `l4d_boss_percent.smx` alone for boss percentages and survivor progress. It now handles the private `!cur` and `!current` commands previously provided by `current.smx`.
+
 ### Refined integration — 2026-12-19
 
 - Track the match CFG names, lobby reservation setting and restart setting so Confogl restores the server values on unload.

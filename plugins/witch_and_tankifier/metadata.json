@@ -1,15 +1,17 @@
 {
   "name": "Tank and Witch ifier!",
-  "version": "2.4.1",
+  "version": "2.5.0",
   "tags": [
     "api",
     "tank",
     "witch"
   ],
   "dependencies": [
+    "confoglcompmod",
     "l4d2lib",
     "l4d2util",
-    "left4dhooks"
+    "left4dhooks",
+    "sourcescramble"
   ],
   "install": "optional"
 }

@@ -2,232 +2,74 @@
 #pragma newdecls required
 
 #include <sourcemod>
-#include <left4dhooks>
 #include <sdktools>
 
-// A value of 0 will remove the module from the plugin assembly
-#define MODULE_ROUNDS 0
-#define MODULE_MAPINFO 1
-#define MODULE_TANKS 1
-#define MODULE_SURVIVORS 0
+#define CONFOGL_LIBRARY_ONLY
+#include "../../confoglcompmod/scripting/include/confogl.inc"
+#undef CONFOGL_LIBRARY_ONLY
 
-// Modules
-#if MODULE_ROUNDS
-	#include "l4d2lib/rounds.sp"
-#endif
+#define L4D2LIB_PROVIDER
+#include <l4d2lib>
 
-#if MODULE_MAPINFO
-	#include "l4d2lib/mapinfo.sp"
-#endif
+enum struct PluginRuntimeState
+{
+	bool mapStarted;
+}
 
-#if MODULE_TANKS
-	#include "l4d2lib/tanks.sp"
-#endif
+PluginRuntimeState g_Runtime;
 
-#if MODULE_SURVIVORS
-	#include "l4d2lib/survivors.sp"
-#endif
+#include "l4d2lib/mapinfo.sp"
 
 public Plugin myinfo =
 {
 	name = "L4D2Lib",
 	author = "Confogl Team",
-	description = "Useful natives and fowards for L4D2 Plugins",
-	version = "3.3.0",
+	description = "Map data and saferoom queries for L4D2 plugins",
+	version = "3.4.5",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
-public void OnPluginStart()
+public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int errMax)
 {
-#if MODULE_ROUNDS || MODULE_TANKS || MODULE_SURVIVORS
-	HookEvent("round_start", RoundStart_Event, EventHookMode_PostNoCopy);
-#endif
-
-#if MODULE_ROUNDS
-	HookEvent("round_end", RoundEnd_Event, EventHookMode_PostNoCopy);
-#endif
-
-#if MODULE_TANKS
-	HookEvent("tank_spawn", TankSpawn_Event, EventHookMode_Post);
-	HookEvent("item_pickup", ItemPickup_Event, EventHookMode_Post);
-#endif
-
-#if MODULE_TANKS || MODULE_SURVIVORS
-	HookEvent("player_death", PlayerDeath_Event, EventHookMode_Post);
-#endif
-
-#if MODULE_SURVIVORS || MODULE_MAPINFO
-	HookEvent("player_disconnect", PlayerDisconnect_Event, EventHookMode_Post);
-#endif
-
-#if MODULE_SURVIVORS
-	HookEvent("player_spawn", PlayerSpawn_Event, EventHookMode_PostNoCopy);
-	HookEvent("player_bot_replace", PlayerBotReplace_Event, EventHookMode_PostNoCopy);
-	HookEvent("bot_player_replace", BotPlayerReplace_Event, EventHookMode_PostNoCopy);
-	HookEvent("defibrillator_used", DefibrillatorUsed_Event, EventHookMode_PostNoCopy);
-	HookEvent("player_team", PlayerTeam_Event, EventHookMode_PostNoCopy);
-#endif
-
-#if MODULE_MAPINFO
-	MapInfo_Init();
-#endif
+	MapInfo_AskPluginLoad2();
+	RegPluginLibrary(L4D2LIB_LIBRARY);
+	return APLRes_Success;
 }
 
-#if MODULE_MAPINFO
+public void OnPluginStart()
+{
+	MapInfo_Init();
+	HookEvent("player_disconnect", PlayerDisconnect_Event, EventHookMode_Post);
+}
+
 public void OnPluginEnd()
 {
 	MapInfo_OnPluginEnd();
 }
-#endif
 
-public APLRes AskPluginLoad2(Handle hMyself, bool bLate, char[] sError, int iErrMax)
-{
-	/* Plugin Native Declarations */
-#if MODULE_ROUNDS
-	Rounds_AskPluginLoad2();
-#endif
-
-#if MODULE_MAPINFO
-	MapInfo_AskPluginLoad2();
-#endif
-
-#if MODULE_TANKS
-	Tanks_AskPluginLoad2();
-#endif
-
-#if MODULE_SURVIVORS
-	Survivors_AskPluginLoad2();
-#endif
-
-	/* Register our library */
-	RegPluginLibrary("l4d2lib");
-	return APLRes_Success;
-}
-
-#if MODULE_MAPINFO
 public void OnLibraryAdded(const char[] name)
 {
-	if (StrEqual(name, "confogl")) MapInfo_SelectProfile();
+	if (StrEqual(name, CONFOGL_LIBRARY)) MapInfo_SelectProfile();
 }
 
 public void OnLibraryRemoved(const char[] name)
 {
-	if (StrEqual(name, "confogl")) MapInfo_SelectProfile(false);
+	if (StrEqual(name, CONFOGL_LIBRARY)) MapInfo_SelectProfile(false);
 }
-#endif
 
-#if MODULE_MAPINFO || MODULE_TANKS
 public void OnMapStart()
 {
-#if MODULE_MAPINFO
+	g_Runtime.mapStarted = true;
 	MapInfo_OnMapStart_Update();
-#endif
-
-#if MODULE_TANKS
-	Tanks_OnMapStart();
-#endif
 }
-#endif
 
-#if MODULE_MAPINFO || MODULE_ROUNDS
 public void OnMapEnd()
 {
-#if MODULE_MAPINFO
+	g_Runtime.mapStarted = false;
 	MapInfo_OnMapEnd_Update();
-#endif
-
-#if MODULE_ROUNDS
-	Rounds_OnMapEnd_Update();
-#endif
 }
-#endif
 
-/* Events */
-#if MODULE_ROUNDS
-void RoundEnd_Event(Event hEvent, const char[] sEventName, bool bDontBroadcast)
+void PlayerDisconnect_Event(Event event, const char[] name, bool dontBroadcast)
 {
-	Rounds_OnRoundEnd_Update();
+	MapInfo_PlayerDisconnect_Event(event);
 }
-#endif
-
-#if MODULE_ROUNDS || MODULE_TANKS || MODULE_SURVIVORS
-void RoundStart_Event(Event hEvent, const char[] sEventName, bool bDontBroadcast)
-{
-#if MODULE_ROUNDS
-	Rounds_OnRoundStart_Update();
-#endif
-
-#if MODULE_TANKS
-	Tanks_RoundStart();
-#endif
-
-#if MODULE_SURVIVORS
-	Survivors_RebuildArray();
-#endif
-}
-#endif
-
-#if MODULE_TANKS
-void TankSpawn_Event(Event hEvent, const char[] sEventName, bool bDontBroadcast)
-{
-	Tanks_TankSpawn(hEvent);
-}
-
-void ItemPickup_Event(Event hEvent, const char[] sEventName, bool bDontBroadcast)
-{
-	Tanks_ItemPickup(hEvent);
-}
-#endif
-
-#if MODULE_TANKS || MODULE_SURVIVORS
-void PlayerDeath_Event(Event hEvent, const char[] sEventName, bool bDontBroadcast)
-{
-#if MODULE_TANKS
-	Tanks_PlayerDeath(hEvent);
-#endif
-
-#if MODULE_SURVIVORS
-	Survivors_RebuildArray();
-#endif
-}
-#endif
-
-#if MODULE_SURVIVORS || MODULE_MAPINFO
-void PlayerDisconnect_Event(Event hEvent, const char[] sEventName, bool bDontBroadcast)
-{
-#if MODULE_SURVIVORS
-	Survivors_RebuildArray();
-#endif
-
-#if MODULE_MAPINFO
-	MapInfo_PlayerDisconnect_Event(hEvent);
-#endif
-}
-#endif
-
-#if MODULE_SURVIVORS
-void PlayerSpawn_Event(Event hEvent, const char[] sEventName, bool bDontBroadcast)
-{
-	Survivors_RebuildArray();
-}
-
-void PlayerBotReplace_Event(Event hEvent, const char[] sEventName, bool bDontBroadcast)
-{
-	Survivors_RebuildArray();
-}
-
-void BotPlayerReplace_Event(Event hEvent, const char[] sEventName, bool bDontBroadcast)
-{
-	Survivors_RebuildArray();
-}
-
-void DefibrillatorUsed_Event(Event hEvent, const char[] sEventName, bool bDontBroadcast)
-{
-	Survivors_RebuildArray();
-}
-
-void PlayerTeam_Event(Event hEvent, const char[] sEventName, bool bDontBroadcast)
-{
-	Survivors_RebuildArray_Delay();
-}
-#endif

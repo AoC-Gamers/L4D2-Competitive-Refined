@@ -8,7 +8,7 @@ Public API files include [l4d2_saferoom_detect.inc](scripting/include/l4d2_safer
 
 Required providers declared by the SMX include `sdktools.ext`.
 
-Exact boxes from `saferoominfo.txt` take priority. When a map has no exact entry the plugin uses the optional [L4D2Lib provider](../l4d2lib/README.md) for map radii. Missing map data returns false. The plugin tracks provider loads and unloads. See the [changelog](CHANGELOG.md).
+Exact boxes from `saferoominfo.txt` take priority. When a map has no exact entry the plugin uses the optional [L4D2Lib provider](../l4d2lib/README.md) for map radii. A radius check returns false when its `start_point` or `end_point` is missing, even if the section defines boss flags. An explicit `0 0 0` remains a valid center. The plugin tracks provider loads and unloads. See the [changelog](CHANGELOG.md).
 
 The package includes [configs](configs/).
 

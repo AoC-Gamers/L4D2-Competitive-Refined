@@ -16,9 +16,14 @@ out what's going on :D Kinda makes my other plugins look bad huh :/
 #pragma semicolon 1
 #pragma newdecls required
 
+// Room for color tags before colors.inc converts them to single bytes.
+#define MAX_MESSAGE_LENGTH 320
 #include <colors>
 #include <left4dhooks>
+#include "l4d_boss_percent/l4d2_survivor_progress.sp"
 #include <sourcemod>
+#define L4D2_BOSS_PERCENTS_PROVIDER
+#include "include/l4d2_boss_percents.inc"
 #define L4D2UTIL_STOCKS_ONLY
 #include <l4d2util_rounds>
 #undef REQUIRE_PLUGIN
@@ -26,19 +31,43 @@ out what's going on :D Kinda makes my other plugins look bad huh :/
 #include <readyup>
 #include <witch_and_tankifier>
 
-#define PLUGIN_VERSION "3.3.0"
+#define PLUGIN_VERSION "3.4.0"
 
 public Plugin myinfo =
 {
 	name        = "[L4D2] Boss Percents/Vote Boss Hybrid",
-	author      = "Spoon, Forgetest",
+	author      = "Spoon, Forgetest, CanadaRox, Visor",
 	version     = PLUGIN_VERSION,
 	description = "Displays Boss Flows on Ready-Up and via command. Remade for NextMod.",
 	url         = "https://github.com/spoon-l4d2"
 };
 
+enum struct PluginRuntimeState
+{
+	int previousMapStart;
+	bool awaitingConfigs;
+	bool needsInitialSample;
+	bool refreshPending; // A pause can replace the refresh timer with a new round sample.
+	bool hasConfogl;
+	bool hasReadyUp;
+	bool hasWitchAndTankifier;
+	bool modeChangesEnabled;
+	bool mapReady;
+	bool coop;
+	bool coopLayoutVerified;
+	bool roundStarted;
+	bool announcePending;
+	bool announced;
+}
+
+PluginRuntimeState g_Runtime;
+GlobalForward g_hBossPercentsUpdated;
+GlobalForward g_PredictionChanged;
+GlobalForward g_EncounterChanged;
+
 public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max)
 {
+	g_Runtime.needsInitialSample = late;
 	CreateNative("SetTankDisabled", Native_SetTankDisabled);                // Other plugins can use this to set the tank as "disabled" on the ready up, and when the !boss command is used - YOU NEED TO SET THIS EVERY MAP
 	CreateNative("SetWitchDisabled", Native_SetWitchDisabled);              // Other plugins can use this to set the witch as "disabled" on the ready up, and when the !boss command is used - YOU NEED TO SET THIS EVERY MAP
 	CreateNative("UpdateBossPercents", Native_UpdateBossPercents);          // Used for other plugins to update the boss percentages
@@ -48,7 +77,13 @@ public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max
 	CreateNative("RefreshBossPercentReadyUp", Native_RefreshReadyUp);       // Used for other plugins to refresh the boss percents on the ready up
 	CreateNative("IsDarkCarniRemix", Native_IsDarkCarniRemix);              // Used for other plugins to check if the current map is Dark Carnival: Remix (It tends to break things when it comes to bosses)
 
-	RegPluginLibrary("l4d_boss_percent");
+	RegisterEncounterNatives();
+
+	g_hBossPercentsUpdated = new GlobalForward("L4D2_OnBossPercentsUpdated", ET_Ignore, Param_Cell, Param_Cell);
+	g_PredictionChanged = new GlobalForward("L4D2_OnBossPredictionChanged", ET_Ignore, Param_Cell);
+	g_EncounterChanged = new GlobalForward("L4D2_OnBossEncounterChanged", ET_Ignore, Param_Cell, Param_Cell, Param_Cell);
+
+	RegPluginLibrary(L4D2_BOSS_PERCENTS_LIBRARY);
 	return APLRes_Success;
 }
 
@@ -62,39 +97,66 @@ bool g_bCvarGlobalPercent;
 bool g_bCvarTankPercent;
 bool g_bCvarWitchPercent;
 
-// Handles
+Handle g_hPercentTimer;
+Handle g_hRefreshTimer;
 Handle g_hUpdateFooterTimer;
+int g_iReadyUpFooterIndex = -1;
+char g_sCurrentMap[64];
+bool g_bWitchDisabled;
+bool g_bTankDisabled;
+bool g_bIsRemix;
 
-// Variables
-bool g_ReadyUpAvailable;       // Is Ready-Up plugin loaded?
-int  g_iReadyUpFooterIndex;    // Stores the index of our boss percentage string on the ready-up menu footer
-bool g_bReadyUpFooterAdded;    // Stores if our ready-up footer has been added yet
-char g_sCurrentMap[64];        // Stores the current map name
-bool g_bWitchDisabled;         // Stores if another plugin has disabled the witch
-bool g_bTankDisabled;          // Stores if another plugin has disabled the tank
+// Remix reports its own spawn positions. Keep them across the halftime switch.
+int g_iRemixTank = -1;
+int g_iRemixWitch = -1;
+int g_iTankPercent = -1;
+int g_iWitchPercent = -1;
+char g_sWitchString[32];
+char g_sTankString[32];
 
-// Dark Carnival: Remix Work Around Variables
-bool g_bIsRemix;    // Stores if the current map is Dark Carnival: Remix. So we don't have to keep checking via IsDKR()
-// int g_idkrwaAmount; 													// Stores the amount of times the DKRWorkaround method has been executed. We only want to execute it twice, one to get the tank percentage, and a second time to get the witch percentage.
-int  g_fDKRFirstRoundTankPercent;     // Stores the Tank percent from the first half of a DKR map. Used so we can set the 2nd half to the same percent
-int  g_fDKRFirstRoundWitchPercent;    // Stores the Witch percent from the first half of a DKR map. Used so we can set the 2nd half to the same percent
-// bool g_bDKRFirstRoundBossesSet; 										// Stores if the first round of DKR boss percentages have been set
+int g_iLastForwardTankPercent = -1;
+int g_iLastForwardWitchPercent = -1;
 
-// Percent Variables
-int  g_fWitchPercent;    // Stores current Witch Percent
-int  g_fTankPercent;     // Stores current Tank Percent
-char g_sWitchString[32]; // Stores current Witch "State"
-char g_sTankString[32];  // Stores current Tank "State"
+// Survivor progress
+ConVar g_cvBossBuffer;
 
-GlobalForward g_hBossPercentsUpdated;
-int g_iLastForwardTankPercent = -2;
-int g_iLastForwardWitchPercent = -2;
+bool IsSupportedMode(int mode)
+{
+	return mode == GAMEMODE_COOP || mode == GAMEMODE_VERSUS;
+}
+
+void RegisterProgressCommands()
+{
+	g_cvBossBuffer = FindConVar("versus_boss_buffer");
+	RegConsoleCmd("sm_cur", CurrentCmd);
+	RegConsoleCmd("sm_current", CurrentCmd);
+}
+
+Action CurrentCmd(int client, int args)
+{
+	// Progress is independent of the Confogl handoff and the first boss sample.
+	if (client && IsSupportedMode(L4D_GetGameModeType()) && IsClientInGame(client))
+		PrintCurrent(client);
+
+	return Plugin_Handled;
+}
+
+void PrintCurrent(int client)
+{
+	int percent = GetSurvivorProgressPercent(g_cvBossBuffer);
+	if (percent < 0)
+		CPrintToChat(client, "%t %t", "TagCurrent", "CurrentUnavailable");
+	else
+		CPrintToChat(client, "%t %t", "TagCurrent", "Current", percent);
+}
+
+#include "l4d_boss_percent/static_spawns.sp"
+#include "l4d_boss_percent/coop.sp"
+#include "l4d_boss_percent/encounters.sp"
 
 public void OnPluginStart()
 {
 	LoadTranslations("l4d_boss_percent.phrases");
-
-	g_hBossPercentsUpdated = new GlobalForward("L4D2_OnBossPercentsUpdated", ET_Ignore, Param_Cell, Param_Cell);
 
 	// ConVars
 	g_hCvarGlobalPercent = CreateConVar("l4d_global_percent", "0", "Display boss percentages to entire team when using commands");    // Sets if Percents will be displayed to entire team when boss percentage command is used
@@ -108,11 +170,17 @@ public void OnPluginStart()
 	GetCvars();
 
 	// Commands
+	RegisterProgressCommands();
 	RegConsoleCmd("sm_boss", BossCmd);     // Used to see percentages of both bosses
 	RegConsoleCmd("sm_tank", BossCmd);     // Used to see percentages of both bosses
 	RegConsoleCmd("sm_witch", BossCmd);    // Used to see percentages of both bosses
 
 	// Hooks/Events
+	HookEvent("nav_blocked", NavBlocked, EventHookMode_PostNoCopy);
+	HookEvent("tank_spawn", TankSpawnEvent);
+	HookEvent("witch_spawn", WitchSpawnEvent);
+	HookEvent("player_death", TankDeathEvent);
+	HookEvent("witch_killed", WitchKilledEvent);
 	HookEvent("player_left_start_area", LeftStartAreaEvent, EventHookMode_PostNoCopy);    // Called when a player has left the saferoom
 	HookEvent("round_start", RoundStartEvent, EventHookMode_PostNoCopy);                  // When a new round starts (2 rounds in 1 map -- this should be called twice a map)
 	HookEvent("player_say", DKRWorkaround, EventHookMode_Post);                           // Called when a message is sent in chat. Used to grab the Dark Carnival: Remix boss percentages.
@@ -121,6 +189,7 @@ public void OnPluginStart()
 void OnConVarChanged(ConVar convar, const char[] oldValue, const char[] newValue)
 {
 	GetCvars();
+	UpdateReadyUpFooter();
 }
 
 void GetCvars()
@@ -130,37 +199,48 @@ void GetCvars()
 	g_bCvarWitchPercent  = g_hCvarWitchPercent.BoolValue;
 }
 
-/* ========================================================
-// ====================== Section #1 ======================
-// ======================= Natives ========================
-// ========================================================
- *
- * This section contains all the methods that other plugins
- * can use.
- *
- * vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
-*/
+// Natives
+
 
 // Allows other plugins to update boss percentages
 int Native_UpdateBossPercents(Handle plugin, int numParams)
 {
-	CreateTimer(0.1, GetBossPercents);
-	UpdateReadyUpFooter(0.2);
+	if (g_Runtime.coop)
+		RefreshCoopAreas();
+	else if (g_Runtime.mapReady)
+	{
+		g_Runtime.refreshPending = true;
+		InvalidateEncounters();
+		// An early vote must leave the post-adjustment round sample in place.
+		if (g_hRefreshTimer == null)
+			g_hRefreshTimer = CreateTimer(0.1, RefreshRequestedPercents, _, TIMER_FLAG_NO_MAPCHANGE);
+	}
 
 	return 1;
+}
+
+void RefreshCoopAreas()
+{
+	InvalidateEncounters();
+	delete g_ThreatAreaIds;
+	StartActivation();
 }
 
 // Used for other plugins to check if the current map is Dark Carnival: Remix (It tends to break things when it comes to bosses)
 int Native_IsDarkCarniRemix(Handle plugin, int numParams)
 {
-	return g_bIsRemix;
+	return g_bIsRemix && IsSupportedMode(L4D_GetGameModeType());
 }
 
 // Other plugins can use this to set the witch as "disabled" on the ready up, and when the !boss command is used
 // YOU NEED TO SET THIS EVERY MAP
 int Native_SetWitchDisabled(Handle plugin, int numParams)
 {
+	if (!IsSupportedMode(L4D_GetGameModeType()))
+		return false;
+
 	g_bWitchDisabled = view_as<bool>(GetNativeCell(1));
+	InvalidateEncounters();
 	UpdateReadyUpFooter();
 
 	return 1;
@@ -170,7 +250,11 @@ int Native_SetWitchDisabled(Handle plugin, int numParams)
 // YOU NEED TO SET THIS EVERY MAP
 int Native_SetTankDisabled(Handle plugin, int numParams)
 {
+	if (!IsSupportedMode(L4D_GetGameModeType()))
+		return false;
+
 	g_bTankDisabled = view_as<bool>(GetNativeCell(1));
+	InvalidateEncounters();
 	UpdateReadyUpFooter();
 
 	return 1;
@@ -179,182 +263,333 @@ int Native_SetTankDisabled(Handle plugin, int numParams)
 // Used for other plugins to get the stored witch percent
 int Native_GetStoredWitchPercent(Handle plugin, int numParams)
 {
-	return g_fWitchPercent;
+	return g_iWitchPercent;
 }
 
 // Used for other plugins to get the stored tank percent
 int Native_GetStoredTankPercent(Handle plugin, int numParams)
 {
-	return g_fTankPercent;
+	return g_iTankPercent;
 }
 
 // Used for other plugins to get the ready footer index of the boss percents
 int Native_GetReadyUpFooterIndex(Handle plugin, int numParams)
 {
-	if (g_ReadyUpAvailable) return g_iReadyUpFooterIndex;
-	else return -1;
+	return g_Runtime.hasReadyUp ? g_iReadyUpFooterIndex : -1;
 }
 
-// Used for other plugins to refresh the boss percents on the ready up
 int Native_RefreshReadyUp(Handle plugin, int numParams)
 {
-	if (g_ReadyUpAvailable)
-	{
-		UpdateReadyUpFooter();
-		return true;
-	}
-	else return false;
+	if (!g_Runtime.hasReadyUp || !IsSupportedMode(L4D_GetGameModeType()))
+		return false;
+
+	UpdateReadyUpFooter();
+	return true;
 }
 
-/* ========================================================
-// ====================== Section #2 ======================
-// ==================== Ready Up Check ====================
-// ========================================================
- *
- * This section makes sure that the Ready Up plugin is loaded.
- *
- * It's needed to make sure we can actually add to the Ready
- * Up menu, or if we should just diplay percentages in chat.
- *
- * vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
-*/
 public void OnAllPluginsLoaded()
 {
-	g_ReadyUpAvailable = LibraryExists("readyup");
+	RefreshProviders();
+}
+
+void RefreshProviders()
+{
+	g_Runtime.hasConfogl = LibraryExists(CONFOGL_LIBRARY);
+	g_Runtime.hasReadyUp = LibraryExists(READYUP_LIBRARY);
+	g_Runtime.hasWitchAndTankifier = LibraryExists(WITCH_AND_TANKIFIER_LIBRARY);
+	if (!g_Runtime.hasReadyUp)
+		g_iReadyUpFooterIndex = -1;
+}
+
+public void OnPluginPauseChange(bool pause)
+{
+	if (pause)
+	{
+		StopEncounterWatch();
+		// One-shot timers can expire without running their callbacks while paused.
+		CancelBossTimers();
+		if (g_Runtime.coop)
+			ResetActivation(true);
+		return;
+	}
+
+	RefreshProviders();
+	GetCvars();
+	if (!L4D_HasMapStarted())
+	{
+		ResetBossMap(false);
+		return;
+	}
+	CacheCurrentMap(true);
+	if (!g_Runtime.modeChangesEnabled)
+	{
+		// Recover a missed standalone configuration or Ready, never a profile unload.
+		if (!g_Runtime.awaitingConfigs && !(g_Runtime.hasConfogl && LGO_IsMatchReady()))
+			return;
+		g_Runtime.needsInitialSample = true;
+		if (LGO_CanInitializeMap(g_Runtime.hasConfogl))
+			InitializeBossMap(L4D_GetGameModeType());
+		return;
+	}
+	if (!LGO_CanInitializeMap(g_Runtime.hasConfogl))
+	{
+		// The replacement profile will initialize through its ready forward.
+		ResetBossMap(true);
+		return;
+	}
+
+	int mode = L4D_GetGameModeType();
+	if (!g_Runtime.mapReady || mode != (g_Runtime.coop ? GAMEMODE_COOP : GAMEMODE_VERSUS))
+	{
+		L4D_OnGameModeChange(mode);
+		return;
+	}
+
+	StartEncounterWatch();
+	if (g_Runtime.coop)
+		RefreshCoopAreas();
+	else
+		ScheduleBossUpdate(1.0);
 }
 
 public void OnLibraryRemoved(const char[] name)
 {
-	if (StrEqual(name, "readyup")) g_ReadyUpAvailable = false;
+	if (StrEqual(name, CONFOGL_LIBRARY))
+		g_Runtime.hasConfogl = false;
+	else if (StrEqual(name, READYUP_LIBRARY))
+	{
+		g_Runtime.hasReadyUp = false;
+		g_iReadyUpFooterIndex = -1;
+	}
+	else if (StrEqual(name, WITCH_AND_TANKIFIER_LIBRARY))
+		g_Runtime.hasWitchAndTankifier = false;
 }
 
 public void OnLibraryAdded(const char[] name)
 {
-	if (StrEqual(name, "readyup")) g_ReadyUpAvailable = true;
+	if (StrEqual(name, CONFOGL_LIBRARY))
+		g_Runtime.hasConfogl = true;
+	else if (StrEqual(name, READYUP_LIBRARY))
+		g_Runtime.hasReadyUp = true;
+	else if (StrEqual(name, WITCH_AND_TANKIFIER_LIBRARY))
+		g_Runtime.hasWitchAndTankifier = true;
 }
 
-/* ========================================================
-// ====================== Section #3 ======================
-// ======================== Events ========================
-// ========================================================
- *
- * This section is where all of our events will be. Just to
- * make things easier to keep track of.
- *
- * vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
-*/
-
-// Called when a new map is loaded
 public void OnMapStart()
 {
-	// Get Current Map
-	GetCurrentMap(g_sCurrentMap, sizeof(g_sCurrentMap));
+	CacheCurrentMap(false);
+}
 
-	// Check if the current map is part of the Dark Carnival: Remix Campaign -- and save it
+void CacheCurrentMap(bool resuming)
+{
+	char map[sizeof(g_sCurrentMap)];
+	GetCurrentMap(map, sizeof(map));
+
+	// The newest history entry also changes when the same level is reloaded.
+	int previousStart;
+	if (GetMapHistorySize() > 0)
+	{
+		char unused[1];
+		GetMapHistory(0, unused, sizeof(unused), unused, sizeof(unused), previousStart);
+	}
+
+	if (resuming)
+	{
+		if (previousStart == g_Runtime.previousMapStart && StrEqual(map, g_sCurrentMap, false))
+			return;
+
+		// SourceMod skipped the map forwards during the pause.
+		ResetBossMap(false);
+	}
+
+	g_Runtime.previousMapStart = previousStart;
+	g_Runtime.awaitingConfigs = true;
+	strcopy(g_sCurrentMap, sizeof(g_sCurrentMap), map);
 	g_bIsRemix = IsDKR();
 }
 
-// Called when a map ends
+public void OnConfigsExecuted()
+{
+	// Plugin Manager may load us before the replacement Confogl instance.
+	if (LGO_CanInitializeMap(g_Runtime.hasConfogl))
+		InitializeBossMap(L4D_GetGameModeType());
+}
+
+public void LGO_OnMatchModeReady(const char[] config)
+{
+	InitializeBossMap(L4D_GetGameModeType());
+}
+
+public void L4D_OnGameModeChange(int gamemode)
+{
+	// Left4DHooks also announces the initial mode before map configuration.
+	if (!g_Runtime.modeChangesEnabled)
+		return;
+	if (g_Runtime.mapReady && gamemode == (g_Runtime.coop ? GAMEMODE_COOP : GAMEMODE_VERSUS))
+		return;
+
+	ResetBossMap(true);
+	if (LGO_CanInitializeMap(g_Runtime.hasConfogl))
+		InitializeBossMap(gamemode);
+}
+
+void InitializeBossMap(int mode)
+{
+	// A configured map can switch from an unsupported mode to Coop or Versus.
+	g_Runtime.awaitingConfigs = false;
+	g_Runtime.modeChangesEnabled = true;
+	if (g_Runtime.mapReady || !IsSupportedMode(mode))
+		return;
+
+	g_Runtime.mapReady = true;
+	StartEncounterWatch();
+	InvalidateEncounters();
+	g_Runtime.coop = mode == GAMEMODE_COOP;
+	if (g_Runtime.coop)
+		InitializeCoop();
+	// A late load or a same-map switch can miss round_start entirely.
+	if (g_Runtime.roundStarted || g_Runtime.needsInitialSample)
+		ScheduleBossUpdate(g_Runtime.roundStarted ? 5.0 : 1.0);
+	g_Runtime.needsInitialSample = false;
+}
+
+public void LGO_OnMatchModeUnloaded()
+{
+	// The replacement profile may become ready without restarting the map.
+	ResetBossMap(true);
+}
+
 public void OnMapEnd()
 {
-	// Reset Variables
-	g_fDKRFirstRoundTankPercent  = -1;
-	g_fDKRFirstRoundWitchPercent = -1;
-	g_fWitchPercent              = -1;
-	g_fTankPercent               = -1;
-	// g_bDKRFirstRoundBossesSet = false;
-	// g_idkrwaAmount = 0;
-	g_bTankDisabled              = false;
-	g_bWitchDisabled             = false;
-	BroadcastBossPercentsUpdated();
+	g_bIsRemix = false;
+	ResetBossMap(false);
 }
 
-/* Called when survivors leave the saferoom
- * If the Ready Up plugin is not available, we use this.
- * It will print boss percents upon survivors leaving the saferoom.
- */
-void LeftStartAreaEvent(Event event, const char[] name, bool dontBroadcast)
+void ResetBossMap(bool sameMap)
 {
-	if (!g_ReadyUpAvailable)
-	{
-		PrintBossPercents();
+	if (sameMap && g_Runtime.hasReadyUp && g_iReadyUpFooterIndex >= 0 && IsInReady())
+		EditFooterStringAtIndex(g_iReadyUpFooterIndex, "");
 
-		// If it's the first round of a Dark Carnival: Remix map, we want to save our boss percentages so we can set them next round
-		if (g_bIsRemix && !InSecondHalfOfRound())
-		{
-			g_fDKRFirstRoundTankPercent  = g_fTankPercent;
-			g_fDKRFirstRoundWitchPercent = g_fWitchPercent;
-		}
-	}
+	g_Runtime.awaitingConfigs = false;
+	g_Runtime.modeChangesEnabled = false;
+	bool wasReady = g_Runtime.mapReady;
+	StopEncounterWatch();
+	g_Runtime.mapReady = false;
+	g_Runtime.coop = false;
+	g_Runtime.coopLayoutVerified = false;
+	g_Runtime.needsInitialSample = sameMap;
+	g_Runtime.roundStarted = false;
+	ResetRound(wasReady);
+	g_iRemixTank = -1;
+	g_iRemixWitch = -1;
+	g_bTankDisabled = false;
+	g_bWitchDisabled = false;
 }
 
-/* Called when the round goes live (Requires Ready Up Plugin)
- * If the Ready Up plugin is available, we use this.
- * It will print boss percents after all players are ready and the round goes live.
- */
-public void OnRoundIsLive()
+void CancelBossTimers()
 {
-	PrintBossPercents();
-
-	// If it's the first round of a Dark Carnival: Remix map, we want to save our boss percentages so we can set them next round
-	if (g_bIsRemix && !InSecondHalfOfRound())
-	{
-		g_fDKRFirstRoundTankPercent  = g_fTankPercent;
-		g_fDKRFirstRoundWitchPercent = g_fWitchPercent;
-	}
+	delete g_hPercentTimer;
+	delete g_hRefreshTimer;
+	delete g_hUpdateFooterTimer;
 }
 
-/* Called when a new round starts (twice each map)
- * Here we will need to refresh the boss percents.
- */
+void ResetRound(bool notify = true)
+{
+	g_Runtime.refreshPending = false;
+	ResetEncounters();
+	g_Train.Reset();
+	g_Bride.Reset();
+	ResetCoopAttempt();
+	CancelBossTimers();
+	g_iReadyUpFooterIndex = -1;
+	g_Runtime.announcePending = false;
+	g_Runtime.announced = false;
+	g_iTankPercent = -1;
+	g_iWitchPercent = -1;
+	// Publish removals once when leaving an active mode. Idle resets have no listeners to update.
+	if (notify)
+		BroadcastBossPercentsUpdated();
+}
+
 void RoundStartEvent(Event event, const char[] name, bool dontBroadcast)
 {
-	// Reset Ready Up Variables
-	g_bReadyUpFooterAdded = false;
-	g_iReadyUpFooterIndex = -1;
+	if (!IsSupportedMode(L4D_GetGameModeType()))
+		return;
 
-	// Check if the current map is part of the Dark Carnival: Remix Campaign -- and save it
-	// g_bIsRemix = IsDKR();
-
-	// Find percentages and update readyup footer
-	CreateTimer(5.0, GetBossPercents);
-	UpdateReadyUpFooter(6.0);
+	ResetRound();
+	g_Runtime.roundStarted = true;
+	if (g_Runtime.coop)
+		StartActivation();
+	// Tankifier adjusts the spawns asynchronously after round_start.
+	ScheduleBossUpdate(5.0);
 }
 
-/* ========================================================
-// ====================== Section #4 ======================
-// ============ Dark Carnival: Remix Workaround ===========
-// ========================================================
- *
- * This section is where all of our DKR work around stuff
- * well be kept. DKR has it's own boss flow "randomizer"
- * and therefore needs to be set as a static map to avoid
- * having 2 tanks on the map. Because of this, we need to
- * do a few extra steps to determine the boss spawn percents.
- *
- * vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
-*/
+public void OnReadyUpInitiate()
+{
+	// ReadyUp clears its footer on every new preparation phase.
+	g_iReadyUpFooterIndex = -1;
+	UpdateReadyUpFooter();
+}
 
-// Check if the current map name is equal to and of the Dark Carnival: Remix map names
+void LeftStartAreaEvent(Event event, const char[] name, bool dontBroadcast)
+{
+	if (!g_Runtime.hasReadyUp)
+		AnnounceBosses();
+}
+
+public void OnRoundIsLive()
+{
+	delete g_hUpdateFooterTimer;
+	g_iReadyUpFooterIndex = -1;
+	// A fast countdown or a last-second vote can finish before the timer.
+	if (g_Runtime.mapReady && (g_hPercentTimer != null || g_hRefreshTimer != null))
+	{
+		delete g_hPercentTimer;
+		delete g_hRefreshTimer;
+		RefreshBossPercents();
+	}
+	AnnounceBosses();
+}
+
+void AnnounceBosses()
+{
+	if (g_Runtime.coop || g_Runtime.announced || L4D_GetGameModeType() != GAMEMODE_VERSUS)
+		return;
+
+	if (!g_Runtime.mapReady || g_hPercentTimer != null || g_hRefreshTimer != null
+		|| (g_iTankPercent < 0 && g_iWitchPercent < 0))
+	{
+		g_Runtime.announcePending = true;
+		return;
+	}
+
+	g_Runtime.announcePending = false;
+	g_Runtime.announced = true;
+	PrintBossPercents();
+}
+
 bool IsDKR()
 {
-	if (StrEqual(g_sCurrentMap, "dkr_m1_motel", true) || StrEqual(g_sCurrentMap, "dkr_m2_carnival", true) || StrEqual(g_sCurrentMap, "dkr_m3_tunneloflove", true) || StrEqual(g_sCurrentMap, "dkr_m4_ferris", true) || StrEqual(g_sCurrentMap, "dkr_m5_stadium", true))
-	{
-		return true;
-	}
-	return false;
+	return StrEqual(g_sCurrentMap, "dkr_m1_motel")
+		|| StrEqual(g_sCurrentMap, "dkr_m2_carnival")
+		|| StrEqual(g_sCurrentMap, "dkr_m3_tunneloflove")
+		|| StrEqual(g_sCurrentMap, "dkr_m4_ferris")
+		|| StrEqual(g_sCurrentMap, "dkr_m5_stadium");
 }
 
 // Finds a percentage from a string
 int GetPercentageFromText(const char[] text)
 {
 	int end = FindCharInString(text, '%');
+	if (end < 1)
+		return -1;
+
 	int start = end;
 	while (start > 0 && IsCharNumeric(text[start - 1]))
 		start--;
 
 	int digits = end - start;
-	if (digits < 1 || digits > 3)
+	if (digits < 1 || digits > 3 || (start > 0 && (text[start - 1] == '-' || text[start - 1] == '.')))
 		return -1;
 
 	char number[4];
@@ -363,260 +598,173 @@ int GetPercentageFromText(const char[] text)
 	return percentage <= 100 ? percentage : -1;
 }
 
-/*
- *
- * On Dark Carnival: Remix there is a script to display custom boss percentages to users via chat.
- * We can "intercept" this message and read the boss percentages from the message.
- * From there we can add them to our Ready Up menu and to our !boss commands
- *
- */
 void DKRWorkaround(Event event, const char[] name, bool dontBroadcast)
 {
-	// If the current map is not part of the Dark Carnival: Remix campaign, don't continue
-	if (!g_bIsRemix) return;
+	if (!g_bIsRemix || L4D_GetGameModeType() != GAMEMODE_VERSUS || event.GetInt("userid") != 0)
+		return;
 
-	// Check if the function has already ran more than twice this map
-	// if (g_bDKRFirstRoundBossesSet || InSecondHalfOfRound()) return;
-
-	// Check if the message is not from a user (Which means its from the map script)
-	int UserID = GetEventInt(event, "userid", 0);
-	if (!UserID /* && !InSecondHalfOfRound()*/)
-	{
-		// Get the message text
-		char sBuffer[128];
-		GetEventString(event, "text", sBuffer, sizeof(sBuffer), "");
-
-		// If the message contains "The Tank" we can try to grab the Tank Percent from it
-		if (StrContains(sBuffer, "The Tank", false) > -1)
-		{
-			// Create a new int and find the percentage
-			int percentage;
-			percentage = GetPercentageFromText(sBuffer);
-
-			// If GetPercentageFromText didn't return -1 that means it returned our boss percentage.
-			// So, if it did return -1, something weird happened, set our boss to 0 for now.
-			if (percentage > -1)
-			{
-				g_fTankPercent = percentage;
-			}
-			else {
-				g_fTankPercent = 0;
-			}
-
-			g_fDKRFirstRoundTankPercent = g_fTankPercent;
-		}
-
-		// If the message contains "The Witch" we can try to grab the Witch Percent from it
-		if (StrContains(sBuffer, "The Witch", false) > -1)
-		{
-			// Create a new int and find the percentage
-			int percentage;
-			percentage = GetPercentageFromText(sBuffer);
-
-			// If GetPercentageFromText didn't return -1 that means it returned our boss percentage.
-			// So, if it did return -1, something weird happened, set our boss to 0 for now.
-			if (percentage > -1)
-			{
-				g_fWitchPercent = percentage;
-			}
-			else {
-				g_fWitchPercent = 0;
-			}
-
-			g_fDKRFirstRoundWitchPercent = g_fWitchPercent;
-		}
-
-		// Increase the amount of times we've done this function. We only want to do it twice. Once for each boss, for each map.
-		// g_idkrwaAmount = g_idkrwaAmount + 1;
-
-		// Check if both bosses have already been set
-		// if (g_idkrwaAmount > 1)
-		//{
-		// This function has been executed two or more times, so we should be done here for this map.
-		//	g_bDKRFirstRoundBossesSet = true;
-		//}
-
-		ProcessBossString();
-		BroadcastBossPercentsUpdated();
-		UpdateReadyUpFooter();
-	}
+	char text[128];
+	event.GetString("text", text, sizeof(text));
+	// Map scripts can speak before the profile finishes loading.
+	if (StoreRemixMessage(text))
+		RefreshBossPercents();
 }
 
-/* ========================================================
-// ====================== Section #5 ======================
-// ================= Percent Updater/Saver ================
-// ========================================================
- *
- * This section is where we will save our boss percents and
- * where we will call the methods to update our boss percents
- *
- * vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
-*/
-
-// This method will return the Tank flow for a specified round
-stock float GetTankFlow(int round)
+// Ignore malformed or unrelated script messages without losing a previous value.
+bool StoreRemixMessage(const char[] text)
 {
-	return L4D2Direct_GetVSTankFlowPercent(round);
+	bool tank = StrContains(text, "The Tank", false) != -1;
+	bool witch = StrContains(text, "The Witch", false) != -1;
+	if (tank == witch)
+		return false;
+
+	int percent = GetPercentageFromText(text);
+	if (percent < 0)
+		return false;
+
+	if (tank)
+		g_iRemixTank = percent;
+	else
+		g_iRemixWitch = percent;
+	return true;
 }
 
-stock float GetWitchFlow(int round)
+void ScheduleBossUpdate(float delay)
 {
-	return L4D2Direct_GetVSWitchFlowPercent(round);
+	if (!g_Runtime.mapReady || g_Runtime.coop)
+		return;
+
+	delete g_hPercentTimer;
+	g_hPercentTimer = CreateTimer(delay, GetBossPercents, _, TIMER_FLAG_NO_MAPCHANGE);
 }
 
-/*
- *
- * This method will find the current boss percents and will
- * save them to our boss percent variables.
- * This method will be called upon every new round
- *
- */
 Action GetBossPercents(Handle timer)
 {
-	// We need to do things a little differently if it's Dark Carnival: Remix
-	if (g_bIsRemix)
-	{
-		// Our boss percents should be set for us via the Workaround method on round one - so lets skip it
-		if (InSecondHalfOfRound())
-		{
-			// When the first round begines, this variables are set. So, we can just copy them for our second round.
-			g_fWitchPercent = g_fDKRFirstRoundWitchPercent;
-			g_fTankPercent  = g_fDKRFirstRoundTankPercent;
-		}
-		else
-		{
-			// Bosses cannot be changed on Dark Carnival: Remix maps. Unless they are completely disabled. So, we need to check if that's the case here
-
-			// if (g_bDKRFirstRoundBossesSet)
-			//{
-			//  If the Witch is not set to spawn this round, set it's percentage to 0
-			if (!L4D2Direct_GetVSWitchToSpawnThisRound(0))
-			{
-				// Not quite enough yet. We also want to check if the flow is 0
-				if ((GetWitchFlow(0) * 100.0) < 1)
-				{
-					// One last check
-					if (g_bWitchDisabled)
-						g_fWitchPercent = 0;
-				}
-			}
-			else
-			{
-				// The boss must have been re-enabled :)
-				g_fWitchPercent = g_fDKRFirstRoundWitchPercent;
-			}
-
-			// If the Tank is not set to spawn this round, set it's percentage to 0
-			if (!L4D2Direct_GetVSTankToSpawnThisRound(0))
-			{
-				// Not quite enough yet. We also want to check if the flow is 0
-				if ((GetTankFlow(0) * 100) < 1)
-				{
-					// One last check
-					if (g_bTankDisabled)
-						g_fTankPercent = 0;
-				}
-			}
-			else
-			{
-				// The boss must have been re-enabled :)
-				g_fTankPercent = g_fDKRFirstRoundTankPercent;
-			}
-			//}
-		}
-	}
-	else
-	{
-		// This will be any map besides Remix
-		if (InSecondHalfOfRound())
-		{
-			// We're in the second round
-
-			// If the witch flow isn't already 0 from the first round then get the round 2 witch flow
-			if (g_fWitchPercent != 0)
-				g_fWitchPercent = RoundToNearest(GetWitchFlow(1) * 100.0);
-
-			// If the tank flow isn't already 0 from the first round then get the round 2 tank flow
-			if (g_fTankPercent != 0)
-				g_fTankPercent = RoundToNearest(GetTankFlow(1) * 100.0);
-		}
-		else
-		{
-			// We're in the first round.
-
-			// Set our boss percents to 0 - If bosses are not set to spawn this round, they will remain 0
-			g_fWitchPercent = 0;
-			g_fTankPercent  = 0;
-
-			// If the Witch is set to spawn this round. Find the witch flow and set it as our witch percent
-			if (L4D2Direct_GetVSWitchToSpawnThisRound(0))
-			{
-				g_fWitchPercent = RoundToNearest(GetWitchFlow(0) * 100.0);
-			}
-
-			// If the Tank is set to spawn this round. Find the witch flow and set it as our witch percent
-			if (L4D2Direct_GetVSTankToSpawnThisRound(0))
-			{
-				g_fTankPercent = RoundToNearest(GetTankFlow(0) * 100.0);
-			}
-		}
-	}
-
-	// Finally build up our string for effiency, yea.
-	ProcessBossString();
-	BroadcastBossPercentsUpdated();
+	if (timer == null || timer != g_hPercentTimer)
+		return Plugin_Stop;
+	g_hPercentTimer = null;
+	delete g_hRefreshTimer;
+	RefreshBossPercents();
 	return Plugin_Stop;
 }
 
-/*
- *
- * This method will update the ready up footer with our
- * current boss percntages
- * This method will be called upon every new round
- *
- */
-void UpdateReadyUpFooter(float interval = 0.1)
+Action RefreshRequestedPercents(Handle timer)
 {
-	static float fPrevTime = 0.0;
+	if (timer == null || timer != g_hRefreshTimer)
+		return Plugin_Stop;
+	g_hRefreshTimer = null;
+	RefreshBossPercents();
+	return Plugin_Stop;
+}
 
-	if (fPrevTime == 0.0)
-		fPrevTime = GetEngineTime();
-
-	float fTime = GetEngineTime() + interval;
-	if (fTime < fPrevTime)
+public void L4D2_OnStaticBossFlowsCleared(bool tank, bool witch)
+{
+	if (!g_Runtime.mapReady || g_Runtime.coop || g_bIsRemix)
 		return;
 
-	fPrevTime = fTime;
+	// Preserve the other boss even if the Director already consumed its flag.
+	if (tank && g_iTankPercent > 0)
+		g_iTankPercent = 0;
+	if (witch && g_iWitchPercent > 0)
+		g_iWitchPercent = 0;
+	BroadcastBossPercentsUpdated();
+	UpdateReadyUpFooter();
+}
 
-	if (g_hUpdateFooterTimer == null)
-		g_hUpdateFooterTimer = CreateTimer(interval, Timer_UpdateReadyUpFooter);
+public void L4D2_OnBossFlowsForced()
+{
+	ReadAdjustedBossFlows();
+}
+
+public void L4D2_OnBossFlowsResumed()
+{
+	// A long pause can outlast the round sample or an early player query.
+	if (g_iTankPercent >= 0 || g_iWitchPercent >= 0)
+		ReadAdjustedBossFlows();
+}
+
+void ReadAdjustedBossFlows()
+{
+	if (!g_Runtime.mapReady || g_Runtime.coop || g_bIsRemix)
+		return;
+
+	// Both flows were just written. A cleared flag here is an explicit zero.
+	g_iTankPercent = g_iWitchPercent = 0;
+	RefreshBossPercents();
+}
+
+void RefreshBossPercents()
+{
+	if (!g_Runtime.mapReady || g_Runtime.coop)
+		return;
+
+	if (g_bIsRemix)
+	{
+		g_iTankPercent = g_bTankDisabled ? 0 : g_iRemixTank;
+		g_iWitchPercent = g_bWitchDisabled ? 0 : g_iRemixWitch;
+	}
+	else
+	{
+		int half = InSecondHalfOfRound() ? 1 : 0;
+		g_iTankPercent = ReadBossPercent(L4D2Direct_GetVSTankToSpawnThisRound(half),
+			L4D2Direct_GetVSTankFlowPercent(half), g_iTankPercent, g_bTankDisabled);
+		g_iWitchPercent = ReadBossPercent(L4D2Direct_GetVSWitchToSpawnThisRound(half),
+			L4D2Direct_GetVSWitchFlowPercent(half), g_iWitchPercent, g_bWitchDisabled);
+	}
+
+	// A synchronous read (live, force or resume) also completes a requested refresh.
+	g_Runtime.refreshPending = false;
+	BroadcastBossPercentsUpdated();
+	UpdateReadyUpFooter();
+	if (g_Runtime.announcePending)
+		AnnounceBosses();
+}
+
+int ReadBossPercent(bool pending, float flow, int previous, bool disabled)
+{
+	if (pending)
+		return RoundToNearest(flow * 100.0);
+
+	// A consumed spawn loses its pending flag. Tankifier also zeroes the flow
+	// when disabling a boss, including between an early read and the round sample.
+	if ((g_Runtime.announced || g_Runtime.announcePending) && flow > 0.0 && !disabled && previous > 0)
+		return previous;
+	return 0;
+}
+
+void UpdateReadyUpFooter()
+{
+	if (!g_Runtime.mapReady || g_Runtime.coop || !g_Runtime.hasReadyUp || g_hUpdateFooterTimer != null)
+		return;
+	if ((g_iTankPercent < 0 && g_iWitchPercent < 0) || !IsInReady())
+		return;
+
+	g_hUpdateFooterTimer = CreateTimer(0.1, Timer_UpdateReadyUpFooter, _, TIMER_FLAG_NO_MAPCHANGE);
 }
 
 Action Timer_UpdateReadyUpFooter(Handle timer)
 {
+	if (timer == null || timer != g_hUpdateFooterTimer)
+		return Plugin_Stop;
 	g_hUpdateFooterTimer = null;
-
-	// Check to see if Ready Up plugin is available
-	if (g_ReadyUpAvailable)
+	if (g_Runtime.mapReady && g_Runtime.hasReadyUp && IsInReady())
 	{
-		// Create some variables
-		char p_sTankString[32];     // Private Variable - Where our formatted Tank string will be kept
-		char p_sWitchString[32];    // Private Variable - Where our formatted Witch string will be kept
-		bool p_bStaticTank;         // Private Variable - Stores if current map contains static tank spawn
-		bool p_bStaticWitch;        // Private Variable - Stores if current map contains static witch spawn
-		char p_sNewFooter[65];      // Private Variable - Where our new footer string will be kept
-
-		// Check if the current map is from Dark Carnival: Remix
-		if (!g_bIsRemix)
-		{
-			p_bStaticTank  = IsStaticTankMap();
-			p_bStaticWitch = IsStaticWitchMap();
-		}
+		char p_sTankString[40];
+		char p_sWitchString[40];
+		char p_sNewFooter[65];
+		bool p_bStaticTank = !g_bIsRemix && g_Runtime.hasWitchAndTankifier && IsStaticTankMap();
+		bool p_bStaticWitch = !g_bIsRemix && g_Runtime.hasWitchAndTankifier && IsStaticWitchMap();
 
 		// Format our Tank String
-		if (g_fTankPercent > 0)    // If Tank percent is not 0
+		if (g_bCvarTankPercent && ReadVersusTrain())
 		{
-			FormatEx(p_sTankString, sizeof(p_sTankString), "%T", "TankOn", LANG_SERVER, g_fTankPercent);
+			char values[48];
+			FormatVersusStatic(values, sizeof(values), LANG_SERVER, false);
+			FormatEx(p_sTankString, sizeof(p_sTankString), "%T", "TankValues", LANG_SERVER, values);
+		}
+		else if (g_iTankPercent > 0)    // If Tank percent is not 0
+		{
+			FormatEx(p_sTankString, sizeof(p_sTankString), "%T", "TankOn", LANG_SERVER, g_iTankPercent);
 		}
 		else if (g_bTankDisabled)    // If another plugin has disabled the tank
 		{
@@ -632,9 +780,15 @@ Action Timer_UpdateReadyUpFooter(Handle timer)
 		}
 
 		// Format our Witch String
-		if (g_fWitchPercent > 0)    // If Witch percent is not 0
+		if (g_bCvarWitchPercent && ReadVersusBride())
 		{
-			FormatEx(p_sWitchString, sizeof(p_sWitchString), "%T", "WitchOn", LANG_SERVER, g_fWitchPercent);
+			char values[48];
+			FormatVersusStatic(values, sizeof(values), LANG_SERVER, true);
+			FormatEx(p_sWitchString, sizeof(p_sWitchString), "%T", "WitchValues", LANG_SERVER, values);
+		}
+		else if (g_iWitchPercent > 0)    // If Witch percent is not 0
+		{
+			FormatEx(p_sWitchString, sizeof(p_sWitchString), "%T", "WitchOn", LANG_SERVER, g_iWitchPercent);
 		}
 		else if (g_bWitchDisabled)    // If another plugin has disabled the witch
 		{
@@ -650,62 +804,52 @@ Action Timer_UpdateReadyUpFooter(Handle timer)
 		}
 
 		// Combine our Tank and Witch strings together
-		if (g_bCvarWitchPercent && g_bCvarTankPercent)    // Display Both Tank and Witch Percent
+		bool showTank = g_bCvarTankPercent && g_iTankPercent >= 0;
+		bool showWitch = g_bCvarWitchPercent && g_iWitchPercent >= 0;
+		if (showTank && showWitch)
 		{
 			FormatEx(p_sNewFooter, sizeof(p_sNewFooter), "%s, %s", p_sTankString, p_sWitchString);
 		}
-		else if (g_bCvarWitchPercent)    // Display just Witch Percent
+		else if (showWitch)
 		{
 			FormatEx(p_sNewFooter, sizeof(p_sNewFooter), "%s", p_sWitchString);
 		}
-		else if (g_bCvarTankPercent)    // Display just Tank Percent
+		else if (showTank)
 		{
 			FormatEx(p_sNewFooter, sizeof(p_sNewFooter), "%s", p_sTankString);
 		}
 
-		// Check to see if the Ready Up footer has already been added
-		if (g_bReadyUpFooterAdded)
+		if (g_iReadyUpFooterIndex >= 0 && !EditFooterStringAtIndex(g_iReadyUpFooterIndex, p_sNewFooter))
+			g_iReadyUpFooterIndex = -1;
+		if (g_iReadyUpFooterIndex < 0 && p_sNewFooter[0])
 		{
-			// Ready Up footer already exists, so we can just edit it.
-			EditFooterStringAtIndex(g_iReadyUpFooterIndex, p_sNewFooter);
-		}
-		else
-		{
-			// Ready Up footer hasn't been added yet. Must be the start of a new round! Lets add it.
-			g_iReadyUpFooterIndex = AddStringToReadyFooter(p_sNewFooter);
-			g_bReadyUpFooterAdded = true;
+			// An individual plugin reload can leave the previous line on the panel.
+			g_iReadyUpFooterIndex = FindIndexOfFooterString(p_sNewFooter);
+			if (g_iReadyUpFooterIndex < 0)
+				g_iReadyUpFooterIndex = AddStringToReadyFooter(p_sNewFooter);
 		}
 	}
 
 	return Plugin_Stop;
 }
 
-/* ========================================================
-// ====================== Section #6 ======================
-// ======================= Commands =======================
-// ========================================================
- *
- * This is where all of our boss commands will go
- *
- * vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
-*/
+// Commands
+
 Action BossCmd(int client, int args)
 {
 	// Show our boss percents
-	if (client && IsClientInGame(client))
+	if (g_Runtime.mapReady && client && IsClientInGame(client))
 	{
+		// A player may ask before the scheduled round sample. Keep that sample
+		// pending so an early query does not skip Tankifier's adjustment.
+		if (g_hPercentTimer != null && g_iTankPercent < 0 && g_iWitchPercent < 0)
+			RefreshBossPercents();
+
 		PrintBossPercents(client);
-		RequestFrame(PrintCurrent, GetClientUserId(client));
+		PrintCurrent(client);
 	}
 
 	return Plugin_Handled;
-}
-
-void PrintCurrent(int userid)
-{
-	int client = GetClientOfUserId(userid);
-	if (client && IsClientInGame(client))
-		FakeClientCommand(client, "sm_current");
 }
 
 void ProcessBossString()
@@ -715,7 +859,7 @@ void ProcessBossString()
 	bool p_bStaticWitch;    // Private Variable - Stores if current map contains static witch spawn
 
 	// Check if the current map is from Dark Carnival: Remix
-	if (!g_bIsRemix)
+	if (!g_bIsRemix && g_Runtime.hasWitchAndTankifier)
 	{
 		// Not part of the Dark Carnival: Remix Campaign -- Check to see if map contains static boss spawns - and store it to a bool variable
 		p_bStaticTank  = IsStaticTankMap();
@@ -723,7 +867,7 @@ void ProcessBossString()
 	}
 
 	// Store the second translation key
-	if (g_fTankPercent > 0)
+	if (g_iTankPercent > 0)
 		g_sTankString[0] = '\0';
 	else if (g_bTankDisabled)
 		strcopy(g_sTankString, sizeof(g_sTankString), "Disabled");
@@ -732,7 +876,7 @@ void ProcessBossString()
 	else
 		strcopy(g_sTankString, sizeof(g_sTankString), "None");
 
-	if (g_fWitchPercent > 0)
+	if (g_iWitchPercent > 0)
 		g_sWitchString[0] = '\0';
 	else if (g_bWitchDisabled)
 		strcopy(g_sWitchString, sizeof(g_sWitchString), "Disabled");
@@ -744,82 +888,100 @@ void ProcessBossString()
 
 void PrintBossPercents(int client = 0)
 {
-	// Print Messages to client
+	if (!g_bCvarTankPercent && !g_bCvarWitchPercent)
+		return;
 
-	int teamflag = 0;
-
-	if (!client)
+	BossReport report;
+	if (g_Runtime.coop)
 	{
-		teamflag = (1 << 4) - 2;    // without team 0
+		if (!client)
+			return;
+		BuildCoopReport(report);
 	}
-	else if (g_bCvarGlobalPercent)
+	else
 	{
-		int team = GetClientTeam(client);
-		if (team > 1)
-			teamflag = (1 << team);
-	}
+		if (g_iTankPercent < 0 && g_iWitchPercent < 0)
+			return;
 
-	if (g_bCvarTankPercent)
-	{
-		if (teamflag > 0)
-		{
-			for (int i = 1; i <= MaxClients; i++)
-			{
-				if (IsClientInGame(i) && !IsFakeClient(i) && (teamflag & (1 << GetClientTeam(i))))
-				{
-					if (g_sTankString[0] == '\0')
-						CPrintToChat(i, "%t {red}%d%%", "TagTank", g_fTankPercent);
-					else
-						CPrintToChat(i, "%t {red}%t", "TagTank", g_sTankString);
-				}
-			}
-		}
+		// Automatic announcements and competitive profiles keep the stored schedule.
+		if (client && !LGO_CanInitializeMap(g_Runtime.hasConfogl))
+			return;
+		if (client && !UsesStoredVersusSchedule())
+			BuildVersusReport(report);
 		else
-		{
-			if (g_sTankString[0] == '\0')
-				CPrintToChat(client, "%t {red}%d%%", "TagTank", g_fTankPercent);
-			else
-				CPrintToChat(client, "%t {red}%t", "TagTank", g_sTankString);
-		}
+			ProcessBossString();
 	}
-	if (g_bCvarWitchPercent)
+
+	int team = client && g_bCvarGlobalPercent ? GetClientTeam(client) : 0;
+	if (client && team <= 1)
 	{
-		if (teamflag > 0)
+		PrintBossReply(client, report);
+		return;
+	}
+
+	for (int i = 1; i <= MaxClients; i++)
+	{
+		if (!IsClientInGame(i) || IsFakeClient(i))
+			continue;
+		int recipientTeam = GetClientTeam(i);
+		if (recipientTeam && (!team || team == recipientTeam))
+			PrintBossReply(i, report);
+	}
+}
+
+void PrintBossReply(int client, BossReport report)
+{
+	if (report.dynamic)
+	{
+		if (g_bCvarTankPercent)
+			PrintBossLine(client, "TagTank", report.tankLine, g_bTankDisabled, "None");
+		if (g_bCvarWitchPercent)
+			PrintBossLine(client, "TagWitch", report.witchLine, g_bWitchDisabled, "NoWitch");
+		return;
+	}
+
+	if (g_bCvarTankPercent && g_iTankPercent >= 0)
+	{
+		if (ReadVersusTrain())
 		{
-			for (int i = 1; i <= MaxClients; i++)
-			{
-				if (IsClientInGame(i) && !IsFakeClient(i) && (teamflag & (1 << GetClientTeam(i))))
-				{
-					if (g_sWitchString[0] == '\0')
-						CPrintToChat(i, "%t {red}%d%%", "TagWitch", g_fWitchPercent);
-					else
-						CPrintToChat(i, "%t {red}%t", "TagWitch", g_sWitchString);
-				}
-			}
+			char values[48];
+			FormatVersusStatic(values, sizeof(values), client, false);
+			CPrintToChat(client, "%t {red}%s", "TagTank", values);
 		}
+		else if (g_sTankString[0] == '\0')
+			CPrintToChat(client, "%t {red}%d%%", "TagTank", g_iTankPercent);
 		else
+			CPrintToChat(client, "%t {red}%t", "TagTank", g_sTankString);
+	}
+	if (g_bCvarWitchPercent && g_iWitchPercent >= 0)
+	{
+		if (ReadVersusBride())
 		{
-			if (g_sWitchString[0] == '\0')
-				CPrintToChat(client, "%t {red}%d%%", "TagWitch", g_fWitchPercent);
-			else
-				CPrintToChat(client, "%t {red}%t", "TagWitch", g_sWitchString);
+			char values[48];
+			FormatVersusStatic(values, sizeof(values), client, true);
+			CPrintToChat(client, "%t {red}%s", "TagWitch", values);
 		}
+		else if (g_sWitchString[0] == '\0')
+			CPrintToChat(client, "%t {red}%d%%", "TagWitch", g_iWitchPercent);
+		else
+			CPrintToChat(client, "%t {red}%t", "TagWitch", g_sWitchString);
 	}
 }
 
 void BroadcastBossPercentsUpdated()
 {
+	InvalidateEncounters();
 	if (g_hBossPercentsUpdated == null)
 		return;
 
-	if (g_iLastForwardTankPercent == g_fTankPercent && g_iLastForwardWitchPercent == g_fWitchPercent)
+	if (g_iLastForwardTankPercent == g_iTankPercent && g_iLastForwardWitchPercent == g_iWitchPercent)
 		return;
 
-	g_iLastForwardTankPercent = g_fTankPercent;
-	g_iLastForwardWitchPercent = g_fWitchPercent;
+	g_iLastForwardTankPercent = g_iTankPercent;
+	g_iLastForwardWitchPercent = g_iWitchPercent;
 
 	Call_StartForward(g_hBossPercentsUpdated);
-	Call_PushCell(g_fTankPercent);
-	Call_PushCell(g_fWitchPercent);
+	Call_PushCell(g_iTankPercent);
+	Call_PushCell(g_iWitchPercent);
 	Call_Finish();
 }

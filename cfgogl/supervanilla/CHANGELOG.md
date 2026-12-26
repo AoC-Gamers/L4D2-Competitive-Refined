@@ -6,6 +6,10 @@
 
 - Import `svanilla`, `sv1v1`, `sv2v2`, `sv3v3` from [SuperVanilla at 56825df9](https://github.com/AoC-Gamers/SuperVanilla/tree/56825df9a816dcdeff14f9678d5e6c6bb3d0bdc5/cfg/cfgogl). See the [SuperVanilla notices](https://github.com/AoC-Gamers/SuperVanilla/blob/56825df9a816dcdeff14f9678d5e6c6bb3d0bdc5/NOTICES.md).
 
+### Refined integration — 2026-12-25
+
+- Load `l4d_boss_percent.smx` alone for boss percentages and survivor progress. It now handles the private `!cur` and `!current` commands previously provided by `current.smx`.
+
 ### Refined integration — 2026-12-19
 
 - Track the match CFG names, lobby reservation setting and restart setting so Confogl restores the server values on unload.

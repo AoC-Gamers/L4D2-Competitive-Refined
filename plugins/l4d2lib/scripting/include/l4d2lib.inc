@@ -47,82 +47,7 @@ enum /*Saferoom*/
 	eSaferoom_Both = 3
 };
 
-/**
- * Called on a real L4D2 round_start
- *
- * @param iRoundNumber		The round number for the round that is starting
- * @noreturn
- */
-forward void L4D2_OnRealRoundStart(int iRoundNumber);
-
-/**
- * Called on a real L4D2 round_end
- *
- * @param iRoundNumber		The round number for the round that has ended
- * @noreturn
- */
-forward void L4D2_OnRealRoundEnd(int iRoundNumber);
-
-/**
- * @Called when a tank is first spawned into the game
- *
- * @param iTankClient		The client index of the tank
- * @noreturn
- */
-forward void L4D2_OnTankFirstSpawn(int iTankClient);
-
-/**
- * @Called when a tank passes from one client to another
- *
- * @param iOldTank			The client index of the previous tank
- * @param iNewTank			The client index of the new tank
- * @param iPassCount		The number of times this tank has been passed
- * @noreturn
- */
-forward void L4D2_OnTankPassControl(int iOldTank, int iNewTank, int iPassCount);
-
-/**
- * @Called 0.5s after a tank death
- *
- * @param iTankClient		The client index of the tank that died
- * @noreturn
- */
-forward void L4D2_OnTankDeath(int iTankClient);
-
-/**
- * @brief Returns the current round number
- * @remarks Updated on round_start events
- *
- * @return					0 for pre first round, round number otherwise
- */
-native int L4D2_GetCurrentRound();
-
-/**
- * @brief Tells if we're actually in a round or in between rounds
- * @remarks Updated on first round_start/end
- *
- * @return					True if within an actual round, false otherwise.
- */
-native bool L4D2_CurrentlyInRound();
-
-/**
- * @brief Returns the number of alive survivors
- * @remarks Includes all living human and bot survivors
- *
- * @return					The number of alive survivors
- */
-native int L4D2_GetSurvivorCount();
-
-/**
- * @brief Returns the survivor of a specific index
- * @remarks returns 0 if a survivor doesn't exist at the specified index
- * @params iIndex	the index to retrieve the client number from
- *
- * @return					Client number of a survivor stored at the given index.
- */
-native int L4D2_GetSurvivorOfIndex(int iIndex);
-
-
+#if !defined L4D2LIB_PROVIDER
 /**
  * @brief Tells if map data is available
  * @remarks Map data should be available when any map is loaded, after OnMapStart()
@@ -232,14 +157,73 @@ native void L4D2_GetMapValueString(const char[] sKey, char[] sReturn, int iMaxle
  * @remarks Mapinfo keyvalues is used to store static data about maps
  *
  * @param hKv				KeyValues Handle to copy to
- * @param sSectionName		Name of the section to copy
+ * @param sSectionName		Name of the section to copy, or "" for the entire map
  * @noreturn
  */
 native void L4D2_CopyMapSubsection(KeyValues hKv, const char[] sSectionName);
 
+/**
+ * Check the selected MapInfo file without selecting a new active map.
+ *
+ * @param map       Top-level map name, e.g. "c7m1_docks".
+ * @return          True if the file contains this map, even if it is not running.
+ */
+native bool L4D2_IsMapDataAvailableByName(const char[] map);
+
+/**
+ * Read an integer from a named map in the selected MapInfo file.
+ *
+ * @param map       Top-level map name.
+ * @param key       Key within the map.
+ * @param fallback  Value for an unavailable map or missing key.
+ * @return          Configured integer or fallback.
+ */
+native int L4D2_GetMapValueIntByName(const char[] map, const char[] key, int fallback = 0);
+
+/**
+ * Read a float from a named map in the selected MapInfo file.
+ *
+ * @param map       Top-level map name.
+ * @param key       Key within the map.
+ * @param fallback  Value for an unavailable map or missing key.
+ * @return          Configured float or fallback.
+ */
+native float L4D2_GetMapValueFloatByName(const char[] map, const char[] key, float fallback = 0.0);
+
+/**
+ * Read a vector from a named map in the selected MapInfo file.
+ *
+ * @param map       Top-level map name.
+ * @param key       Key within the map.
+ * @param value     Output vector.
+ * @param fallback  Value for an unavailable map or missing key.
+ */
+native void L4D2_GetMapValueVectorByName(const char[] map, const char[] key, float value[3], const float fallback[3] = NULL_VECTOR);
+
+/**
+ * Read a string from a named map in the selected MapInfo file.
+ *
+ * @param map       Top-level map name.
+ * @param key       Key within the map.
+ * @param value     Output buffer.
+ * @param size      Buffer size including the terminator.
+ * @param fallback  Value for an unavailable map or missing key.
+ */
+native void L4D2_GetMapValueStringByName(const char[] map, const char[] key, char[] value, int size, const char[] fallback = "");
+
+/**
+ * Copy the children of a named map's subsection in the selected MapInfo file.
+ *
+ * @param map       Top-level map name.
+ * @param dest      Caller-owned KeyValues at the destination position.
+ * @param section   Subsection within the map, or "" for the entire map.
+ * @return          True if found. Failure leaves the destination unchanged.
+ */
+native bool L4D2_CopyMapSubsectionByName(const char[] map, KeyValues dest, const char[] section);
+
 public SharedPlugin __pl_l4d2lib =
 {
-	name = "l4d2lib",
+	name = L4D2LIB_LIBRARY,
 	file = "l4d2lib.smx",
 #if defined REQUIRE_PLUGIN
 	required = 1,
@@ -251,10 +235,6 @@ public SharedPlugin __pl_l4d2lib =
 #if !defined REQUIRE_PLUGIN
 public void __pl_l4d2lib_SetNTVOptional()
 {
-	MarkNativeAsOptional("L4D2_GetCurrentRound");
-	MarkNativeAsOptional("L4D2_CurrentlyInRound");
-	MarkNativeAsOptional("L4D2_GetSurvivorCount");
-	MarkNativeAsOptional("L4D2_GetSurvivorOfIndex");
 	MarkNativeAsOptional("L4D2_IsMapDataAvailable");
 	MarkNativeAsOptional("L4D2_IsEntityInSaferoom");
 	MarkNativeAsOptional("L4D2_GetMapStartOrigin");
@@ -267,5 +247,12 @@ public void __pl_l4d2lib_SetNTVOptional()
 	MarkNativeAsOptional("L4D2_GetMapValueVector");
 	MarkNativeAsOptional("L4D2_GetMapValueString");
 	MarkNativeAsOptional("L4D2_CopyMapSubsection");
+	MarkNativeAsOptional("L4D2_IsMapDataAvailableByName");
+	MarkNativeAsOptional("L4D2_GetMapValueIntByName");
+	MarkNativeAsOptional("L4D2_GetMapValueFloatByName");
+	MarkNativeAsOptional("L4D2_GetMapValueVectorByName");
+	MarkNativeAsOptional("L4D2_GetMapValueStringByName");
+	MarkNativeAsOptional("L4D2_CopyMapSubsectionByName");
 }
+#endif
 #endif

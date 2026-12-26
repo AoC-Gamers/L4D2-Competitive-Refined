@@ -5,17 +5,8 @@
 
 #define MAPINFO_PATH "configs/l4d2lib/mapinfo.txt"
 
-enum /*Saferoom*/
-{
-	eSaferoom_Neither = 0,
-	eSaferoom_Start = 1,
-	eSaferoom_End = 2,
-	eSaferoom_Both = 3
-};
-
 static KeyValues g_hMIData;
 static char g_sDataPath[PLATFORM_MAX_PATH];
-static bool g_bMapStarted;
 
 static bool
 	g_bMapDataAvailable = false;
@@ -45,6 +36,12 @@ void MapInfo_AskPluginLoad2()
 	CreateNative("L4D2_GetMapValueVector", _native_GetMapValueVector);
 	CreateNative("L4D2_GetMapValueString", _native_GetMapValueString);
 	CreateNative("L4D2_CopyMapSubsection", _native_CopyMapSubsection);
+	CreateNative("L4D2_IsMapDataAvailableByName", _native_IsMapDataAvailable);
+	CreateNative("L4D2_GetMapValueIntByName", _native_GetMapValueInt);
+	CreateNative("L4D2_GetMapValueFloatByName", _native_GetMapValueFloat);
+	CreateNative("L4D2_GetMapValueVectorByName", _native_GetMapValueVector);
+	CreateNative("L4D2_GetMapValueStringByName", _native_GetMapValueString);
+	CreateNative("L4D2_CopyMapSubsectionByName", _native_CopyMapSubsection);
 }
 
 void MapInfo_Init()
@@ -56,13 +53,11 @@ void MapInfo_Init()
 
 void MapInfo_OnMapStart_Update()
 {
-	g_bMapStarted = true;
 	MI_KV_UpdateMapInfo();
 }
 
 void MapInfo_OnMapEnd_Update()
 {
-	g_bMapStarted = false;
 	if (g_hMIData != null) g_hMIData.Rewind();
 	MI_ClearMap();
 
@@ -124,7 +119,7 @@ void MapInfo_SelectProfile(bool useProfile = true)
 		g_hMIData = data;
 		strcopy(g_sDataPath, sizeof(g_sDataPath), path);
 	}
-	if (g_bMapStarted) MI_KV_UpdateMapInfo();
+	if (g_Runtime.mapStarted) MI_KV_UpdateMapInfo();
 }
 
 void MapInfo_PlayerDisconnect_Event(Event hEvent)
@@ -137,7 +132,7 @@ void MapInfo_PlayerDisconnect_Event(Event hEvent)
 
 static bool MI_SelectForEdit(int client)
 {
-	if (g_hMIData == null || !g_bMapStarted)
+	if (g_hMIData == null || !g_Runtime.mapStarted)
 	{
 		ReplyToCommand(client, "[MI] MapInfo is unavailable.");
 		return false;
@@ -178,7 +173,7 @@ Action MI_KV_CmdSaveLoc(int iClient, int iArgs)
 		return Plugin_Handled;
 	}
 
-	if (g_hMIData == null || !g_bMapStarted) return Plugin_Handled;
+	if (g_hMIData == null || !g_Runtime.mapStarted) return Plugin_Handled;
 
 	if (!g_iIsInEditMode[iClient]) {
 		if (!iArgs) {
@@ -247,33 +242,28 @@ static void MI_KV_UpdateMapInfo()
 	char sCurMap[128];
 	GetCurrentMap(sCurMap, sizeof(sCurMap));
 
-	if (g_hMIData != null) g_hMIData.Rewind();
-	if (g_hMIData != null && g_hMIData.JumpToKey(sCurMap)) {
-		KvGetVector(g_hMIData, "start_point", g_fStartPoint);
-		KvGetVector(g_hMIData, "end_point", g_fEndPoint);
-
-		g_fStartDist = KvGetFloat(g_hMIData, "start_dist");
-		g_fStartExtraDist = KvGetFloat(g_hMIData, "start_extra_dist");
-		g_fEndDist = KvGetFloat(g_hMIData, "end_dist");
-
-		g_bMapDataAvailable = true;
-	} else {
-		g_bMapDataAvailable = false;
-		g_fStartDist = FindStartPointHeuristic(g_fStartPoint);
-
-		if (g_fStartDist > 0.0) {
-			// This is the largest Start Extra Dist we've encountered;
-			// May be too much
-			g_fStartExtraDist = 500.0;
-		} else {
-			g_fStartPoint = NULL_VECTOR;
-			g_fStartDist = -1.0;
-			g_fStartExtraDist = -1.0;
-		}
-
-		g_fEndPoint = NULL_VECTOR;
-		g_fEndDist = -1.0;
+	MI_ClearMap();
+	if (g_hMIData != null) {
+		g_hMIData.Rewind();
+		g_bMapDataAvailable = g_hMIData.JumpToKey(sCurMap);
+	}
+	if (!g_bMapDataAvailable)
 		LogMessage("[MI] MapInfo for %s is missing.", sCurMap);
+
+	// A map can define boss flags without providing saferoom coordinates.
+	if (g_bMapDataAvailable && g_hMIData.GetDataType("start_point") != KvData_None) {
+		g_hMIData.GetVector("start_point", g_fStartPoint);
+		g_fStartDist = g_hMIData.GetFloat("start_dist");
+		g_fStartExtraDist = g_hMIData.GetFloat("start_extra_dist");
+	} else {
+		g_fStartDist = FindStartPointHeuristic(g_fStartPoint);
+		if (g_fStartDist > 0.0)
+			g_fStartExtraDist = 500.0;
+	}
+
+	if (g_bMapDataAvailable && g_hMIData.GetDataType("end_point") != KvData_None) {
+		g_hMIData.GetVector("end_point", g_fEndPoint);
+		g_fEndDist = g_hMIData.GetFloat("end_dist");
 	}
 }
 
@@ -347,9 +337,49 @@ static int IsEntityInSaferoom(int iEntity)
 	return iResult;
 }
 
+// The ByName signatures prepend one map argument. Older binaries keep
+// their original argument layout and read directly from the active cursor.
+static KeyValues MI_BeginRead(int offset)
+{
+	if (!offset)
+		return g_bMapDataAvailable ? g_hMIData : null;
+	if (g_hMIData == null)
+		return null;
+
+	int length;
+	GetNativeStringLength(1, length);
+	if (length <= 0 || length >= PLATFORM_MAX_PATH)
+		return null;
+
+	char map[PLATFORM_MAX_PATH];
+	GetNativeString(1, map, sizeof(map));
+	// KeyValues treats slashes as traversal into a nested section.
+	if (FindCharInString(map, '/') != -1)
+		return null;
+
+	// Push the root without losing the active map, even between maps.
+	g_hMIData.Rewind(false);
+	if (g_hMIData.GetDataType(map) == KvData_None && g_hMIData.JumpToKey(map))
+		return g_hMIData;
+
+	g_hMIData.GoBack();
+	return null;
+}
+
+static void MI_EndRead(KeyValues data, int offset)
+{
+	if (offset && data != null)
+	{
+		data.GoBack(); // Named map to root.
+		data.GoBack(); // Root to the original cursor.
+	}
+}
+
 int _native_IsMapDataAvailable(Handle hPlugin, int iNumParams)
 {
-	return g_bMapDataAvailable;
+	KeyValues data = MI_BeginRead(iNumParams);
+	MI_EndRead(data, iNumParams);
+	return data != null;
 }
 
 int _native_IsEntityInSaferoom(Handle hPlugin, int iNumParams)
@@ -386,89 +416,105 @@ int _native_GetMapEndDist(Handle hPlugin, int iNumParams)
 
 int _native_GetMapValueInt(Handle hPlugin, int iNumParams)
 {
-	int iLen;
-	GetNativeStringLength(1, iLen);
-	
-	int iNewLen = iLen + 1;
-	char[] sKey = new char[iNewLen];
-	GetNativeString(1, sKey, iNewLen);
+	int offset = iNumParams - 2;
+	int length;
+	GetNativeStringLength(1 + offset, length);
+	char[] key = new char[length + 1];
+	GetNativeString(1 + offset, key, length + 1);
 
-	int iDefVal = GetNativeCell(2);
-	return g_bMapDataAvailable ? g_hMIData.GetNum(sKey, iDefVal) : iDefVal;
+	int value = GetNativeCell(2 + offset);
+	KeyValues data = MI_BeginRead(offset);
+	if (data != null)
+		value = data.GetNum(key, value);
+	MI_EndRead(data, offset);
+	return value;
 }
 
 int _native_GetMapValueFloat(Handle hPlugin, int iNumParams)
 {
-	int iLen;
-	GetNativeStringLength(1, iLen);
-	
-	int iNewLen = iLen + 1;
-	char[] sKey = new char[iNewLen];
-	GetNativeString(1, sKey, iNewLen);
+	int offset = iNumParams - 2;
+	int length;
+	GetNativeStringLength(1 + offset, length);
+	char[] key = new char[length + 1];
+	GetNativeString(1 + offset, key, length + 1);
 
-	float fDefVal = GetNativeCell(2);
-
-	return view_as<int>(g_bMapDataAvailable ? g_hMIData.GetFloat(sKey, fDefVal) : fDefVal);
+	float value = GetNativeCell(2 + offset);
+	KeyValues data = MI_BeginRead(offset);
+	if (data != null)
+		value = data.GetFloat(key, value);
+	MI_EndRead(data, offset);
+	return view_as<int>(value);
 }
 
 int _native_GetMapValueVector(Handle hPlugin, int iNumParams)
 {
-	int iLen;
-	GetNativeStringLength(1, iLen);
-	
-	int iNewLen = iLen + 1;
-	char[] sKey = new char[iNewLen];
-	GetNativeString(1, sKey, iNewLen);
-	
-	float fDefval[3], fValue[3];
-	GetNativeArray(3, fDefval, 3);
+	int offset = iNumParams - 3;
+	int length;
+	GetNativeStringLength(1 + offset, length);
+	char[] key = new char[length + 1];
+	GetNativeString(1 + offset, key, length + 1);
 
-	if (g_bMapDataAvailable) g_hMIData.GetVector(sKey, fValue, fDefval);
-	else fValue = fDefval;
-	
-	SetNativeArray(2, fValue, 3);
+	float fallback[3], value[3];
+	GetNativeArray(3 + offset, fallback, 3);
+	KeyValues data = MI_BeginRead(offset);
+	if (data != null)
+		data.GetVector(key, value, fallback);
+	else
+		value = fallback;
+	MI_EndRead(data, offset);
+	SetNativeArray(2 + offset, value, 3);
 	return 1;
 }
 
 int _native_GetMapValueString(Handle hPlugin, int iNumParams)
 {
-	int iLen;
-	GetNativeStringLength(1, iLen);
-	
-	int iNewLen = iLen + 1;
-	char[] sKey = new char[iNewLen];
-	GetNativeString(1, sKey, iNewLen);
+	int offset = iNumParams - 4;
+	int size = GetNativeCell(3 + offset);
+	if (size <= 0)
+		return 0;
 
-	GetNativeStringLength(4, iLen);
-	
-	iNewLen = iLen + 1;
-	char[] sDefVal = new char[iNewLen];
-	GetNativeString(4, sDefVal, iNewLen);
+	int length;
+	GetNativeStringLength(1 + offset, length);
+	char[] key = new char[length + 1];
+	GetNativeString(1 + offset, key, length + 1);
 
-	int size = GetNativeCell(3);
-	if (size <= 0) return 0;
+	GetNativeStringLength(4 + offset, length);
+	char[] fallback = new char[length + 1];
+	GetNativeString(4 + offset, fallback, length + 1);
 	char[] value = new char[size];
-	if (g_bMapDataAvailable) g_hMIData.GetString(sKey, value, size, sDefVal);
-	else strcopy(value, size, sDefVal);
-	SetNativeString(2, value, size);
+	KeyValues data = MI_BeginRead(offset);
+	if (data != null)
+		data.GetString(key, value, size, fallback);
+	else
+		strcopy(value, size, fallback);
+	MI_EndRead(data, offset);
+	SetNativeString(2 + offset, value, size);
 	return 1;
 }
 
 int _native_CopyMapSubsection(Handle hPlugin, int iNumParams)
 {
-	int iLen;
-	GetNativeStringLength(2, iLen);
+	int offset = iNumParams - 2;
+	int length;
+	GetNativeStringLength(2 + offset, length);
+	char[] key = new char[length + 1];
+	GetNativeString(2 + offset, key, length + 1);
 
-	int iNewLen = iLen + 1;
-	char[] sKey = new char[iNewLen];
-	GetNativeString(2, sKey, iNewLen);
+	KeyValues dest = GetNativeCell(1 + offset);
+	if (dest == null)
+		return false;
 
-	KeyValues hKv = GetNativeCell(1);
-
-	if (g_bMapDataAvailable && g_hMIData.JumpToKey(sKey)) {
-		KvCopySubkeys(g_hMIData, hKv);
-		KvGoBack(g_hMIData);
+	// Reject invalid handles before moving the provider's shared cursor.
+	dest.NodesInStack();
+	KeyValues data = MI_BeginRead(offset);
+	// An empty section copies the entire map, as in the original native.
+	bool found = data != null && (!length || (data.GetDataType(key) == KvData_None && data.JumpToKey(key)));
+	if (found)
+	{
+		KvCopySubkeys(data, dest);
+		if (length)
+			data.GoBack();
 	}
-	
-	return 1;
+	MI_EndRead(data, offset);
+	return !offset || found;
 }

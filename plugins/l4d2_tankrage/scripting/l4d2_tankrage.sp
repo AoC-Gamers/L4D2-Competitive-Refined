@@ -23,7 +23,7 @@ public Plugin myinfo =
     name = "L4D2 Tank Rage",
     author = "Sir",
     description = "Manage Tank Rage when Survivors are running back.",
-    version = "1.0.3",
+    version = "1.0.4",
     url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
@@ -41,17 +41,17 @@ public void OnPluginStart()
 
 public void OnAllPluginsLoaded()
 {
-    libraryBossPercentAvailable = LibraryExists("l4d_boss_percent");
+    libraryBossPercentAvailable = LibraryExists(L4D2_BOSS_PERCENTS_LIBRARY);
 }
 
 public void OnLibraryRemoved(const char[] name)
 {
-    if (strcmp(name, "l4d_boss_percent") == 0) libraryBossPercentAvailable = false;
+    if (strcmp(name, L4D2_BOSS_PERCENTS_LIBRARY) == 0) libraryBossPercentAvailable = false;
 }
 
 public void OnLibraryAdded(const char[] name)
 {
-    if (strcmp(name, "l4d_boss_percent") == 0) libraryBossPercentAvailable = true;
+    if (strcmp(name, L4D2_BOSS_PERCENTS_LIBRARY) == 0) libraryBossPercentAvailable = true;
 }
 
 public void L4D_OnFirstSurvivorLeftSafeArea_Post()

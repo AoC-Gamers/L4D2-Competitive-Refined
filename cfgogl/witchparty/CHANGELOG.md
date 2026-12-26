@@ -6,6 +6,10 @@
 
 - Import `witchparty`, `wp1v1`, `wp2v2`, `wp3v3` from [WitchParty-Rework at 0d82ec47](https://github.com/AoC-Gamers/WitchParty-Rework/tree/0d82ec479b4047afa33ff22e420648e0ce91a8e8/cfg/cfgogl). See the [WitchParty Rework notices](https://github.com/AoC-Gamers/WitchParty-Rework/blob/0d82ec479b4047afa33ff22e420648e0ce91a8e8/NOTICES.md).
 
+### Refined integration — 2026-12-25
+
+- Load `l4d_boss_percent.smx` alone for boss percentages and survivor progress. It now handles the private `!cur` and `!current` commands previously provided by `current.smx`.
+
 ### Refined integration — 2026-12-19
 
 - Track the match CFG names, lobby reservation setting and restart setting so Confogl restores the server values on unload.

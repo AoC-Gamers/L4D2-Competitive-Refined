@@ -8,6 +8,38 @@
 	{
 		"chi"	"<{olive}Witch{default}>"
 	}
+	"TagCurrent"
+	{
+		"chi"	"<{olive}当前{default}>"
+	}
+	"Current"
+	{
+		"chi"	"当前进度: {green}%d%%{default}"
+	}
+	"CurrentUnavailable"
+	{
+		"chi"	"暂不可用"
+	}
+	"NoWitch"
+	{
+		"chi"	"无"
+	}
+	"TrainTankStatic"
+	{
+		"chi"	"固定位置"
+	}
+	"BrideWitchStatic"
+	{
+		"chi"	"固定位置"
+	}
+	"WitchValues"
+	{
+		"chi"	"Witch: %s"
+	}
+	"TankValues"
+	{
+		"chi"	"Tank: %s"
+	}
 	"TankOn"
 	{
 		"chi"	"Tank: %d%%"

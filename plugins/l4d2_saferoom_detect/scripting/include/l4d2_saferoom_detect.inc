@@ -23,23 +23,39 @@
 #endif
 #define l4d2_saferoom_detect_inc_
 
-/*
-  Check if entity is in a saferoom
-  returns bool (errors/incorrect data returns false)
-*/
+#define L4D2_SAFEROOM_DETECT_LIBRARY "l4d2_saferoom_detect"
+
+/**
+ * Checks the start saferoom. Returns false for invalid input.
+ *
+ * @param entity          Entity index to check.
+ */
 native bool SAFEDETECT_IsEntityInStartSaferoom(int entity);
+
+/**
+ * Checks the end saferoom. Returns false for invalid input.
+ *
+ * @param entity          Entity index to check.
+ */
 native bool SAFEDETECT_IsEntityInEndSaferoom(int entity);
 
-/*
-  Check if player (client) is in a saferoom
-  returns bool (errors/incorrect data returns false)
-*/
+/**
+ * Checks the start saferoom. Returns false for invalid input.
+ *
+ * @param client          Client index to check.
+ */
 native bool SAFEDETECT_IsPlayerInStartSaferoom(int client);
+
+/**
+ * Checks the end saferoom. Returns false for invalid input.
+ *
+ * @param client          Client index to check.
+ */
 native bool SAFEDETECT_IsPlayerInEndSaferoom(int client);
 
 public SharedPlugin __pl_l4d2_saferoom_detect =
 {
-	name = "l4d2_saferoom_detect",
+	name = L4D2_SAFEROOM_DETECT_LIBRARY,
 	file = "l4d2_saferoom_detect.smx",
 #if defined REQUIRE_PLUGIN
 	required = 1,

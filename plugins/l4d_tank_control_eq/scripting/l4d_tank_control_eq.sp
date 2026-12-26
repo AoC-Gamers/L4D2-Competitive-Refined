@@ -2,11 +2,20 @@
 #pragma newdecls required
 
 #include <colors>
-#include <readyup>
 #include <sourcemod>
 #define TANK_CONTROL_PROVIDER
 #include <l4d_tank_control_eq>
 #include <left4dhooks>
+#undef REQUIRE_PLUGIN
+#include <l4d2_boss_percents>
+#define REQUIRE_PLUGIN
+
+enum struct PluginRuntimeState
+{
+    bool hasBossPercents;
+}
+
+PluginRuntimeState g_Runtime;
 
 ArrayList g_hWhosHadTank;
 ArrayList g_hTankQueue;
@@ -25,6 +34,7 @@ GlobalForward
     g_hForwardOnTankEnded;
 
 int g_iTankIdSerial = 0;
+int g_ControlRevision;
 int g_iPendingSubstituteParentTankId = 0;
 
 enum struct TankControlState
@@ -33,9 +43,13 @@ enum struct TankControlState
 	int parentTankId;
 	TankControlStartReason startReason;
 	bool isSubstitute;
-	int currentClient;
-	int pendingClient;
+	int controllerUserId;
+	bool controllerIsBot;
+	int pendingUserId;
+	int replacementUserId;
+	bool abortedDeath;
 	int disconnectFrustration;
+	int disconnectPasses;
 	float graceTime;
 	float gotTankAt;
 
@@ -45,9 +59,13 @@ enum struct TankControlState
 		this.parentTankId = 0;
 		this.startReason = TankControlStart_Unknown;
 		this.isSubstitute = false;
-		this.currentClient = -1;
-		this.pendingClient = -1;
+		this.controllerUserId = 0;
+		this.controllerIsBot = false;
+		this.pendingUserId = 0;
+		this.replacementUserId = 0;
+		this.abortedDeath = false;
 		this.disconnectFrustration = -1;
+		this.disconnectPasses = 0;
 		this.graceTime = 0.0;
 		this.gotTankAt = 0.0;
 	}
@@ -58,12 +76,14 @@ enum struct TankSelectionState
 	char queuedSteamId[64];
 	char initialSteamId[64];
 	float initialTankLeft;
+	bool announcementPending;
 
 	void Reset()
 	{
 		this.queuedSteamId[0] = '\0';
 		this.initialSteamId[0] = '\0';
 		this.initialTankLeft = 0.0;
+		this.announcementPending = false;
 	}
 }
 
@@ -104,12 +124,12 @@ int Native_TankControl_GetActiveTankId(Handle plugin, int numParams)
 
 int Native_TankControl_GetCurrentTankClient(Handle plugin, int numParams)
 {
-    return g_TankControl.id > 0 ? g_TankControl.currentClient : -1;
+    return ResolveClient(g_TankControl.controllerUserId);
 }
 
 int Native_TankControl_GetPendingTankClient(Handle plugin, int numParams)
 {
-    return g_TankControl.pendingClient;
+    return ResolveClient(g_TankControl.pendingUserId);
 }
 
 int Native_TankControl_IsSubstituteTank(Handle plugin, int numParams)
@@ -133,7 +153,7 @@ int Native_TankControl_GetClientTankId(Handle plugin, int numParams)
     if (g_TankControl.id <= 0 || client < 1 || client > MaxClients)
         return 0;
 
-    if (client == g_TankControl.currentClient || client == g_TankControl.pendingClient)
+    if (client == ResolveClient(g_TankControl.controllerUserId) || client == ResolveClient(g_TankControl.pendingUserId))
         return g_TankControl.id;
 
     return 0;
@@ -149,7 +169,7 @@ public Plugin myinfo =
     name = "L4D2 Tank Control",
     author = "arti, (Contributions by: Sheo, Sir, Altair-Sossai)",
     description = "Distributes the role of the tank evenly throughout the team, allows for overrides. (Includes forwards)",
-    version = "0.1.0",
+    version = "0.1.4",
     url = "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 }
 
@@ -158,12 +178,17 @@ public void OnPluginStart()
     LoadTranslation("l4d_tank_control_eq.phrases");
     LoadTranslations("common.phrases");
 
+    ResetTankControlState();
+
     // Event hooks
     HookEvent("player_left_start_area", PlayerLeftStartArea_Event, EventHookMode_PostNoCopy);
     HookEvent("round_start", RoundStart_Event, EventHookMode_PostNoCopy);
     HookEvent("round_end", RoundEnd_Event, EventHookMode_PostNoCopy);
     HookEvent("player_team", PlayerTeam_Event, EventHookMode_Post);
     HookEvent("player_death", PlayerDeath_Event, EventHookMode_Post);
+    HookEvent("player_bot_replace", TankReplacement_Event);
+    HookEvent("bot_player_replace", TankReplacement_Event);
+    HookEvent("player_spawn", PlayerSpawn_Event, EventHookMode_Pre);
 
     // Initialise the tank arrays/data values
     g_hWhosHadTank = new ArrayList(ByteCountToCells(64));
@@ -182,6 +207,44 @@ public void OnPluginStart()
     g_cvTankPrint  = CreateConVar("tankcontrol_print_all", "0", "Who gets to see who will become the tank? (0 = Infected, 1 = Everyone)");
     g_cvTankWindow = CreateConVar("tankcontrol_force_window", "0.0", "Give player that was initially going to be Tank (or was Tank and dced) back the Tank this long after Tank was given to somebody else (0 = Off)");
     g_cvTankDebug  = CreateConVar("tankcontrol_debug", "0", "Whether or not to debug to console");
+}
+
+public void OnAllPluginsLoaded()
+{
+    g_Runtime.hasBossPercents = LibraryExists(L4D2_BOSS_PERCENTS_LIBRARY);
+}
+
+public void OnLibraryAdded(const char[] name)
+{
+    if (StrEqual(name, L4D2_BOSS_PERCENTS_LIBRARY))
+        g_Runtime.hasBossPercents = true;
+}
+
+public void OnLibraryRemoved(const char[] name)
+{
+    if (StrEqual(name, L4D2_BOSS_PERCENTS_LIBRARY))
+    {
+        g_Runtime.hasBossPercents = false;
+        g_TankSelection.announcementPending = false;
+    }
+}
+
+public void OnPluginPauseChange(bool paused)
+{
+    if (paused)
+        g_TankSelection.announcementPending = false;
+    else
+        g_Runtime.hasBossPercents = LibraryExists(L4D2_BOSS_PERCENTS_LIBRARY);
+}
+
+public void OnMapEnd()
+{
+    ResetTankRound();
+}
+
+public void L4D_OnGameModeChange(int mode)
+{
+    ResetTankRound();
 }
 
 public void OnPluginEnd()
@@ -204,12 +267,27 @@ public void OnPluginEnd()
 
 void ResetTankControlState()
 {
+    g_ControlRevision++;
     g_TankControl.Reset();
+}
+
+void ResetTankRound()
+{
+    g_iPendingSubstituteParentTankId = 0;
+    g_TankSelection.Reset();
+    ResetTankControlState();
+}
+
+int ResolveClient(int userId)
+{
+    int client = userId > 0 ? GetClientOfUserId(userId) : 0;
+    return client > 0 && IsClientInGame(client) ? client : -1;
 }
 
 void UpdatePendingTankClient()
 {
-    g_TankControl.pendingClient = FindInfectedPlayerBySteamId(g_TankSelection.queuedSteamId);
+    int client = FindInfectedPlayerBySteamId(g_TankSelection.queuedSteamId);
+    g_TankControl.pendingUserId = client > 0 ? GetClientUserId(client) : 0;
 }
 
 void FireTankStarted(int tankId, int client)
@@ -229,14 +307,14 @@ void FireTankStarted(int tankId, int client)
     Call_Finish();
 }
 
-void FireTankControlChanged(int tankId, int oldClient, int newClient)
+void FireTankControlChanged(int tankId, int oldClient, int newClient, bool oldWasBot)
 {
     Call_StartForward(g_hForwardOnTankControlChanged);
     Call_PushCell(tankId);
     Call_PushCell(oldClient);
     Call_PushCell(newClient);
-    Call_PushCell(oldClient > 0 ? view_as<int>(IsFakeClient(oldClient)) : 1);
-    Call_PushCell(newClient > 0 ? view_as<int>(IsFakeClient(newClient)) : 1);
+    Call_PushCell(oldWasBot);
+    Call_PushCell(g_TankControl.controllerIsBot);
     Call_Finish();
 }
 
@@ -253,11 +331,13 @@ void StartTankControl(int client)
     if (g_TankControl.id > 0)
         return;
 
+    g_ControlRevision++;
     g_TankControl.id = ++g_iTankIdSerial;
     g_TankControl.parentTankId = g_iPendingSubstituteParentTankId;
     g_TankControl.isSubstitute = g_iPendingSubstituteParentTankId > 0;
     g_TankControl.startReason = g_TankControl.isSubstitute ? TankControlStart_Substitute : TankControlStart_Primary;
-    g_TankControl.currentClient = client;
+    g_TankControl.controllerUserId = GetClientUserId(client);
+    g_TankControl.controllerIsBot = IsFakeClient(client);
     FireTankStarted(g_TankControl.id, client);
     g_iPendingSubstituteParentTankId = 0;
 
@@ -272,64 +352,152 @@ void EndTankControl(TankControlEndReason reason)
 
     int tankId = g_TankControl.id;
     if (g_cvTankDebug.BoolValue)
-        PrintToConsoleAll("[TC API] Tank ended: id=%d reason=%d current=%d pending=%d", tankId, reason, g_TankControl.currentClient, g_TankControl.pendingClient);
+        PrintToConsoleAll("[TC API] Tank ended: id=%d reason=%d current=%d pending=%d", tankId, reason, ResolveClient(g_TankControl.controllerUserId), ResolveClient(g_TankControl.pendingUserId));
 
     FireTankEnded(tankId, reason);
     g_iPendingSubstituteParentTankId = reason == TankControlEnd_TankDied ? tankId : 0;
     ResetTankControlState();
 }
 
-void SetCurrentTankController(int client)
+bool bIsLiveTank(int client)
 {
-    if (g_TankControl.id <= 0)
-        StartTankControl(client);
-
-    if (g_TankControl.currentClient == client)
-    {
-        UpdatePendingTankClient();
-        return;
-    }
-
-    int oldClient = g_TankControl.currentClient;
-    g_TankControl.currentClient = client;
-    FireTankControlChanged(g_TankControl.id, oldClient, client);
-    UpdatePendingTankClient();
-
-    if (g_cvTankDebug.BoolValue)
-        PrintToConsoleAll("[TC API] Control changed: id=%d old=%d new=%d", g_TankControl.id, oldClient, client);
+    return client > 0 && client <= MaxClients && bIsValidInfected(client) && IsPlayerAlive(client) && bIsTankPlayer(client);
 }
 
+void SaveTankFrustration(int client)
+{
+    g_TankControl.disconnectFrustration = GetTankFrustration(client);
+    g_TankControl.disconnectPasses = L4D2Direct_GetTankPassedCount();
+    g_TankControl.graceTime = CTimer_GetRemainingTime(GetFrustrationTimer(client));
+
+    // The grace timer can retain a positive remainder after frustration starts.
+    if (g_TankControl.graceTime < 0.0 || g_TankControl.disconnectFrustration < 100)
+        g_TankControl.graceTime = 0.0;
+}
+
+void ClearReplacement()
+{
+    g_ControlRevision++;
+    g_TankControl.replacementUserId = 0;
+    g_TankControl.abortedDeath = false;
+}
+
+void SetCurrentTankController(int client)
+{
+    int previous = ResolveClient(g_TankControl.controllerUserId);
+    bool wasBot = g_TankControl.controllerIsBot;
+    bool isBot = IsFakeClient(client);
+
+    if (!wasBot && isBot && previous > 0 && g_TankControl.disconnectFrustration < 0)
+        SaveTankFrustration(previous);
+
+    if (wasBot && !isBot && g_TankControl.disconnectFrustration >= 0)
+    {
+        SetTankFrustration(client, g_TankControl.disconnectFrustration);
+        CTimer_Start(GetFrustrationTimer(client), g_TankControl.graceTime);
+        // The Director counts a takeover. A forced replacement may skip the increment.
+        if (L4D2Direct_GetTankPassedCount() > g_TankControl.disconnectPasses)
+            L4D2Direct_SetTankPassedCount(g_TankControl.disconnectPasses);
+    }
+    if (!isBot)
+        g_TankControl.disconnectFrustration = -1;
+
+    ClearReplacement();
+    g_TankControl.gotTankAt = GetGameTime();
+    g_TankControl.controllerUserId = GetClientUserId(client);
+    g_TankControl.controllerIsBot = isBot;
+    UpdatePendingTankClient();
+    FireTankControlChanged(g_TankControl.id, previous, client, wasBot);
+
+    if (g_cvTankDebug.BoolValue)
+        PrintToConsoleAll("[TC API] Control changed: id=%d old=%d new=%d", g_TankControl.id, previous, client);
+}
+
+public void OnClientDisconnect(int client)
+{
+    if (!g_TankControl.controllerIsBot && client == ResolveClient(g_TankControl.controllerUserId) && bIsLiveTank(client))
+        SaveTankFrustration(client);
+}
+
+void TankReplacement_Event(Event event, const char[] name, bool dontBroadcast)
+{
+    if (!g_TankControl.id)
+        return;
+
+    bool fromBot = StrEqual(name, "bot_player_replace");
+    int player = event.GetInt("player");
+    int bot = event.GetInt("bot");
+    if (fromBot != g_TankControl.controllerIsBot || (fromBot ? bot : player) != g_TankControl.controllerUserId)
+        return;
+
+    // The outgoing bot can already be a spectator or gone.
+    int target = ResolveClient(fromBot ? player : bot);
+    if (bIsLiveTank(target) && IsFakeClient(target) != fromBot)
+        SetCurrentTankController(target);
+}
+
+// ReplaceTank has a pre-hook only. Its outgoing Tank can die with abort=1
+// before the receiver spawns. Keep the original ID until the outcome is known.
+public void L4D_OnReplaceTank(int tank, int newtank)
+{
+    BeginReplacement(tank, newtank);
+}
+
+bool BeginReplacement(int tank, int target)
+{
+    if (!g_TankControl.id || tank != ResolveClient(g_TankControl.controllerUserId)
+        || !bIsLiveTank(tank) || target <= 0 || target > MaxClients
+        || !bIsValidInfected(target) || bIsLiveTank(target))
+        return false;
+
+    int userId = GetClientUserId(target);
+    if (userId != g_TankControl.replacementUserId)
+    {
+        g_TankControl.replacementUserId = userId;
+        RequestFrame(ResolveReplacement, ++g_ControlRevision);
+    }
+    return true;
+}
+
+bool ConfirmReplacement()
+{
+    int target = ResolveClient(g_TankControl.replacementUserId);
+    if (!bIsLiveTank(target) || bIsLiveTank(ResolveClient(g_TankControl.controllerUserId)))
+        return false;
+
+    SetCurrentTankController(target);
+    return true;
+}
+
+void PlayerSpawn_Event(Event event, const char[] name, bool dontBroadcast)
+{
+    // Direct passes can skip tank_spawn. Publish the ID before post-spawn consumers.
+    if (g_TankControl.replacementUserId && event.GetInt("userid") == g_TankControl.replacementUserId)
+        ConfirmReplacement();
+}
+
+void ResolveReplacement(int revision)
+{
+    if (revision != g_ControlRevision || !g_TankControl.replacementUserId || ConfirmReplacement())
+        return;
+
+    bool died = g_TankControl.abortedDeath && !bIsLiveTank(ResolveClient(g_TankControl.controllerUserId));
+    ClearReplacement();
+    if (died)
+        HandleTankDeath();
+}
 
 /*=========================================================================
 |                            Left4Dhooks                                  |
 =========================================================================*/
 
 
-public void L4D2_OnTankPassControl(int iOldTank, int iNewTank, int iPassCount)
-{
-    /*
-    * As the Player switches to AI on disconnect/team switch, we have to make sure we're only checking this if the old Tank was AI.
-    * Then apply the previous' Tank's Frustration and Grace Period (if it still had Grace)
-    * We'll also be keeping the same Tank pass, which resolves Tanks that dc on 1st pass resulting into the Tank instantly going to 2nd pass.
-    */
-    if (g_TankControl.disconnectFrustration != -1 && IsFakeClient(iOldTank))
-    {
-        SetTankFrustration(iNewTank, g_TankControl.disconnectFrustration);
-        CTimer_Start(GetFrustrationTimer(iNewTank), g_TankControl.graceTime);
-        L4D2Direct_SetTankPassedCount(L4D2Direct_GetTankPassedCount() - 1);
-    }
-
-    g_TankControl.gotTankAt = GetGameTime();
-    SetCurrentTankController(iNewTank);
-    if (g_cvTankDebug.BoolValue)
-        PrintToConsoleAll("[TC] gotTankAt set to %f (iOldTank: %N - iNewTank: %N)", GetGameTime(), iOldTank, iNewTank);
-}
-
 /**
  * Make sure we give the tank to our queued player.
  */
 public Action L4D_OnTryOfferingTankBot(int tank_index, bool &enterStatis)
 {
+    g_TankSelection.announcementPending = false;
     StartTankControl(tank_index);
 
     // Reset the tank's frustration if need be
@@ -387,20 +555,14 @@ public Action L4D_OnTryOfferingTankBot(int tank_index, bool &enterStatis)
 
 public void L4D_OnLeaveStasis(int tank)
 {
-    // Tank is always AI here, delay by a frame.
-    RequestFrame(L4D_OnLeaveStasis_Post, GetClientUserId(tank));
+    if (g_TankControl.controllerIsBot && tank == ResolveClient(g_TankControl.controllerUserId))
+        RequestFrame(L4D_OnLeaveStasis_Post, g_ControlRevision);
 }
 
-void L4D_OnLeaveStasis_Post(int userid)
+void L4D_OnLeaveStasis_Post(int revision)
 {
-    int tank = GetClientOfUserId(userid);
-    // Tank passed from AI to a player, nothing to do here.
-    if (!tank || !IsClientInGame(tank))
-        return;
-
-    // @Forgetest:
-    //   AI Tank may have committed suicide at the moment
-    if (!IsPlayerAlive(tank) || GetEntProp(tank, Prop_Send, "m_isIncapacitated")) // Thanks to @sheo for noting the tank incap
+    int tank = ResolveClient(g_TankControl.controllerUserId);
+    if (revision != g_ControlRevision || !bIsLiveTank(tank) || GetEntProp(tank, Prop_Send, "m_isIncapacitated"))
         return;
 
     if (g_cvTankDebug.BoolValue)
@@ -420,8 +582,9 @@ void L4D_OnLeaveStasis_Post(int userid)
     if (g_cvTankDebug.BoolValue)
         PrintToConsoleAll("[TC] Assigned tank to %N.", newTank);
 
-    L4D_ReplaceTank(tank, newTank);
-    L4D2Direct_SetTankPassedCount(1); // Otherwise the Tank gets 3 controls.
+    bool reconnect = g_TankControl.disconnectFrustration >= 0;
+    if (TryReplaceTank(tank, newTank) && !reconnect)
+        L4D2Direct_SetTankPassedCount(1);
 }
 
 /*=========================================================================
@@ -434,12 +597,11 @@ void L4D_OnLeaveStasis_Post(int userid)
  */
 void RoundStart_Event(Event hEvent, const char[] eName, bool dontBroadcast)
 {
-    CreateTimer(10.0, OnNewGameTimer);
-    g_iPendingSubstituteParentTankId = 0;
-    g_TankControl.disconnectFrustration = -1;
-    g_TankControl.gotTankAt = 0.0;
+    g_TankSelection.announcementPending = false;
     g_TankSelection.initialSteamId[0] = '\0';
+    g_iPendingSubstituteParentTankId = 0;
     ResetTankControlState();
+    CreateTimer(10.0, OnNewGameTimer, _, TIMER_FLAG_NO_MAPCHANGE);
 }
 
 Action OnNewGameTimer(Handle timer)
@@ -453,6 +615,7 @@ Action OnNewGameTimer(Handle timer)
         g_hWhosHadTank.Clear();
         g_hTankQueue.Clear();
         g_TankSelection.Reset();
+        g_TankControl.pendingUserId = 0;
     }
 
     return Plugin_Stop;
@@ -463,6 +626,7 @@ Action OnNewGameTimer(Handle timer)
  */
 void RoundEnd_Event(Event hEvent, const char[] eName, bool dontBroadcast)
 {
+    g_TankSelection.announcementPending = false;
     EndTankControl(TankControlEnd_RoundEnded);
     g_iPendingSubstituteParentTankId = 0;
     g_TankSelection.queuedSteamId[0] = '\0';
@@ -496,23 +660,9 @@ void PlayerTeam_Event(Event hEvent, const char[] name, bool dontBroadcast)
 
     if (view_as<L4DTeam>(oldTeam) == L4DTeam_Infected)
     {
-        /*
-        * Triggers for disconnects as well as forced-swaps and whatnot.
-        * Allows us to always reliably detect when the current Tank player loses control due to unnatural reasons.
-        */
-        if (!IsFakeClient(client))
-        {
-            if (bIsTankPlayer(client))
-            {
-                g_TankControl.disconnectFrustration = GetTankFrustration(client);
-                g_TankControl.graceTime = CTimer_GetRemainingTime(GetFrustrationTimer(client));
-
-                // Slight fix due to the timer seemingly always getting stuck between 0.5s~1.2s even after Grace period has passed.
-                // CTimer_IsElapsed still returns false as well.
-                if (g_TankControl.graceTime < 0.0 || g_TankControl.disconnectFrustration < 100)
-                    g_TankControl.graceTime = 0.0;
-            }
-        }
+        // Some team changes precede player_bot_replace. Never sample a former owner.
+        if (hEvent.GetInt("userid") == g_TankControl.controllerUserId && !g_TankControl.controllerIsBot && bIsTankPlayer(client))
+            SaveTankFrustration(client);
 
         GetClientAuthId(client, AuthId_Steam2, tmpSteamId, sizeof(tmpSteamId));
 
@@ -547,7 +697,7 @@ void PlayerTeam_Event(Event hEvent, const char[] name, bool dontBroadcast)
             if (window > 0.0 && L4D2_GetTankCount() == 1 && tank != -1 && (g_TankControl.gotTankAt - g_TankSelection.initialTankLeft) < window)
             {
                 // Delay by a frame as player needs to "settle in"
-                RequestFrame(ReplaceTank, client);
+                RequestFrame(ReturnTankToInitialPlayer, g_ControlRevision);
             }
             else
             {
@@ -559,24 +709,29 @@ void PlayerTeam_Event(Event hEvent, const char[] name, bool dontBroadcast)
     }
 }
 
-/**
- * Replaces the current tank with the initially chosen Tank.
- * And requeues the old Tank.
- *
- * @param deservingTank
- *      The player to give the Tank to.
- */
-void ReplaceTank(int deservingTank)
+bool TryReplaceTank(int tank, int target)
 {
+    // The bot fallback may not emit the Left 4 DHooks pre-forward.
+    if (!BeginReplacement(tank, target))
+        return false;
+
+    int id = g_TankControl.id;
+    int userId = g_TankControl.replacementUserId;
+    L4D_ReplaceTank(tank, target);
+    if (g_TankControl.id == id && g_TankControl.replacementUserId == userId)
+        ConfirmReplacement();
+    return g_TankControl.id == id && g_TankControl.controllerUserId == userId;
+}
+
+void ReturnTankToInitialPlayer(int revision)
+{
+    if (revision != g_ControlRevision)
+        return;
+
     int oldTank = FindTankPlayer();
-
-    if (oldTank != -1 && bIsInfected(deservingTank))
+    int deservingTank = FindInfectedPlayerBySteamId(g_TankSelection.initialSteamId);
+    if (oldTank > 0 && TryReplaceTank(oldTank, deservingTank))
     {
-        if (g_cvTankDebug.BoolValue)
-            PrintToConsoleAll("[TC] Tank: %N being replaced by %N", oldTank, deservingTank);
-
-        L4D_ReplaceTank(oldTank, deservingTank);
-
         char steamId[64];
 
         // Requeue the old tank
@@ -601,8 +756,6 @@ void ReplaceTank(int deservingTank)
         if (index == -1)
             g_hWhosHadTank.PushString(steamId);
     }
-    else if (g_cvTankDebug.BoolValue)
-        PrintToConsoleAll("[TC] oldTank: %i and deservingTank: is%s valid", oldTank, bIsInfected(deservingTank) ? "" : " NOT");
 }
 
 /**
@@ -610,22 +763,23 @@ void ReplaceTank(int deservingTank)
  */
 void PlayerDeath_Event(Event hEvent, const char[] eName, bool dontBroadcast)
 {
-    int victim = GetClientOfUserId(hEvent.GetInt("userid"));
+    if (!g_TankControl.id || hEvent.GetInt("userid") != g_TankControl.controllerUserId)
+        return;
 
-    if (victim && bIsValidInfected(victim) && g_TankControl.gotTankAt > 0.0)
+    if (g_TankControl.replacementUserId && hEvent.GetBool("abort"))
     {
-        if (bIsTankPlayer(victim))
-        {
-            if (g_cvTankDebug.BoolValue)
-                PrintToConsoleAll("[TC] Tank died (player_death), choosing a new tank");
-
-            EndTankControl(TankControlEnd_TankDied);
-            g_TankSelection.initialSteamId[0] = '\0';
-            SelectTank(0);
-            g_TankControl.gotTankAt = 0.0;
-            g_TankControl.disconnectFrustration = -1;
-        }
+        g_TankControl.abortedDeath = true;
+        return;
     }
+
+    HandleTankDeath();
+}
+
+void HandleTankDeath()
+{
+    EndTankControl(TankControlEnd_TankDied);
+    g_TankSelection.initialSteamId[0] = '\0';
+    SelectTank(0);
 }
 
 /*=========================================================================
@@ -641,6 +795,9 @@ Action Tank_Cmd(int client, int args)
 {
     // Only output if client is in-game and we have a queued tank
     if (!client || !IsClientInGame(client) || StrEqual(g_TankSelection.queuedSteamId, ""))
+        return Plugin_Handled;
+
+    if (g_Runtime.hasBossPercents && !HasScheduledTank())
         return Plugin_Handled;
 
     int tankClientId = FindInfectedPlayerBySteamId(g_TankSelection.queuedSteamId);
@@ -738,6 +895,7 @@ void SelectTank(any data)
     }
 
     g_TankSelection.queuedSteamId[0] = '\0';
+    g_TankControl.pendingUserId = 0;
 
     int nextTankIndex = PeekNextTankIndexInTheQueue();
 
@@ -783,11 +941,38 @@ void SetTankTicketsForPlayer(const char[] steamId, int tickets)
     }
 }
 
-/**
- * Output who will become tank
- */
+bool HasScheduledTank()
+{
+    // A static Tank can be pending even when the stored flow is zero.
+    BossEncounter tank;
+    return L4D2_GetNextBoss(Boss_Tank, tank);
+}
+
 void ShowTankToAll(any data)
 {
+    AnnounceTankSelection(g_Runtime.hasBossPercents);
+}
+
+public void L4D2_OnBossPredictionChanged(BossType type)
+{
+    if (type == Boss_Tank && g_TankSelection.announcementPending)
+        AnnounceTankSelection(true);
+}
+
+void AnnounceTankSelection(bool checkSchedule)
+{
+    // Only broadcasts can wait for the initial sample. Never replay a private command.
+    g_TankSelection.announcementPending = false;
+    if (!g_TankSelection.queuedSteamId[0])
+        return;
+
+    if (checkSchedule && !HasScheduledTank())
+    {
+        BossPredictionStatus status = L4D2_GetBossPredictionStatus(Boss_Tank);
+        g_TankSelection.announcementPending = status == Prediction_Pending || status == Prediction_Partial;
+        return;
+    }
+
     int tankClientId = FindInfectedPlayerBySteamId(g_TankSelection.queuedSteamId);
 
     if (tankClientId != -1)
@@ -818,7 +1003,7 @@ int FindTankPlayer()
         if (!IsClientInGame(i) || !bIsInfected(i) || IsFakeClient(i))
             continue;
 
-        if (bIsTankPlayer(i))
+        if (IsPlayerAlive(i) && bIsTankPlayer(i))
             return i;
     }
 
@@ -836,6 +1021,9 @@ int FindTankPlayer()
  */
 int FindInfectedPlayerBySteamId(const char[] steamId)
 {
+    if (!steamId[0])
+        return -1;
+
     char authSteamId[64];
 
     for (int i = 1; i <= MaxClients; i++)

@@ -52,7 +52,7 @@ public Plugin:myinfo =
     name = "Precise saferoom detection",
     author = "Tabun, devilesk",
     description = "Allows checks whether a coordinate/entity/player is in start or end saferoom (uses saferoominfo.txt).",
-    version = "0.1.0",
+    version = "0.1.2",
     url = "https://github.com/devilesk/rl4d2l-plugins"
 }
 
@@ -97,17 +97,17 @@ public APLRes:AskPluginLoad2(Handle:myself, bool:late, String:error[], err_max)
 
 public OnAllPluginsLoaded()
 {
-    g_bMapProvider = LibraryExists("l4d2lib");
+    g_bMapProvider = LibraryExists(L4D2LIB_LIBRARY);
 }
 
 public void OnLibraryAdded(const char[] name)
 {
-    if (StrEqual(name, "l4d2lib")) g_bMapProvider = true;
+    if (StrEqual(name, L4D2LIB_LIBRARY)) g_bMapProvider = true;
 }
 
 public void OnLibraryRemoved(const char[] name)
 {
-    if (StrEqual(name, "l4d2lib")) g_bMapProvider = false;
+    if (StrEqual(name, L4D2LIB_LIBRARY)) g_bMapProvider = false;
 }
 
 int Native_IsEntityInStartSaferoom(Handle:plugin, numParams)
@@ -221,6 +221,16 @@ bool IsPlayerInEndSaferoom(client)
 }
 
 
+// A MapInfo section alone does not imply a radius center. An explicit zero vector is valid.
+static bool bHasMapPoint(const char[] key)
+{
+    if (!g_bMapProvider) return false;
+
+    char point[2];
+    L4D2_GetMapValueString(key, point, sizeof(point));
+    return point[0] != '\0';
+}
+
 bool IsPointInStartSaferoom(Float:location[3], entity=-1)
 {
     if (g_iMode == DETMODE_EXACT)
@@ -270,7 +280,7 @@ bool IsPointInStartSaferoom(Float:location[3], entity=-1)
         
         return inSaferoom;
     }
-    else if (g_bMapProvider && L4D2_IsMapDataAvailable())
+    else if (bHasMapPoint("start_point"))
     {
         // Use the active profile radius when no exact box is available.
         
@@ -342,7 +352,7 @@ bool IsPointInEndSaferoom(Float:location[3], entity = -1)
         
         return inSaferoom;
     }
-    else if (g_bMapProvider && L4D2_IsMapDataAvailable())
+    else if (bHasMapPoint("end_point"))
     {
         // Use the active profile radius when no exact box is available.
         

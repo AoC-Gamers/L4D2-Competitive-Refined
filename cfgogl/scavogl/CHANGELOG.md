@@ -6,6 +6,10 @@
 
 - Import `scavogl`, `scav1v1`, `scav2v2`, `scav3v3` from [Scavogl-Rework at 2fcb94c4](https://github.com/AoC-Gamers/Scavogl-Rework/tree/2fcb94c426295cd7ff2979d46f928efc2f1955e2/cfg/cfgogl). See the [ScavOgl Rework notices](https://github.com/AoC-Gamers/Scavogl-Rework/blob/2fcb94c426295cd7ff2979d46f928efc2f1955e2/NOTICES.md).
 
+### Refined integration — 2026-12-25
+
+- Remove `witch_and_tankifier.smx`, `sm_tank_can_spawn` and `sm_witch_can_spawn` from all four ScavOgl profiles. Scavenge already prevents natural Tank and Witch spawns. Removing Tankifier avoids Versus flow adjustments and drops its extra veto on forced spawns. The existing Stripper filters for scripted Witches remain in place.
+
 ### Refined integration — 2026-12-19
 
 - Track the match CFG names, lobby reservation setting and restart setting so Confogl restores the server values on unload.

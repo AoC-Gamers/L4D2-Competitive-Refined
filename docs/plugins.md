@@ -179,7 +179,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/l4d2_profitless_ai_tank.smx`](../plugins/l4d2_profitless_ai_tank/README.md) | `0.4` | — |
 | [`optional/l4d2_reload_fix.smx`](../plugins/l4d2_reload_fix/README.md) | `1.8.1` | `l4d2_reload_fix.inc` |
 | [`optional/l4d2_riotcops.smx`](../plugins/l4d2_riotcops/README.md) | `1.6.1` | — |
-| [`optional/l4d2_saferoom_detect.smx`](../plugins/l4d2_saferoom_detect/README.md) | `0.1.0` | `l4d2_saferoom_detect.inc` |
+| [`optional/l4d2_saferoom_detect.smx`](../plugins/l4d2_saferoom_detect/README.md) | `0.1.2` | `l4d2_saferoom_detect.inc` |
 | [`optional/l4d2_saferoom_item_remove.smx`](../plugins/l4d2_saferoom_item_remove/README.md) | `1.1.1` | — |
 | [`optional/l4d2_scav_gascan_selfburn.smx`](../plugins/l4d2_scav_gascan_selfburn/README.md) | `3.0.2` | — |
 | [`optional/l4d2_scoremod.smx`](../plugins/l4d2_scoremod/README.md) | `1.1.3` | `l4d2_scoremod.inc` |
@@ -201,7 +201,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/l4d2_tank_horde_monitor.smx`](../plugins/l4d2_tank_horde_monitor/README.md) | `1.3.1` | — |
 | [`optional/l4d2_tank_melee_fury.smx`](../plugins/l4d2_tank_melee_fury/README.md) | `1.0` | — |
 | [`optional/l4d2_tank_props_glow.smx`](../plugins/l4d2_tank_props_glow/README.md) | `3.0` | — |
-| [`optional/l4d2_tankrage.smx`](../plugins/l4d2_tankrage/README.md) | `1.0.3` | — |
+| [`optional/l4d2_tankrage.smx`](../plugins/l4d2_tankrage/README.md) | `1.0.4` | — |
 | [`optional/l4d2_thirdperson.smx`](../plugins/l4d2_thirdperson/README.md) | `1.8` | — |
 | [`optional/l4d2_tongue_timer.smx`](../plugins/l4d2_tongue_timer/README.md) | `1.2` | — |
 | [`optional/l4d2_ultra_witch.smx`](../plugins/l4d2_ultra_witch/README.md) | `1.2.2` | — |
@@ -213,10 +213,10 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/l4d2_weapon_spawn_variety.smx`](../plugins/l4d2_weapon_spawn_variety/README.md) | `1.2` | — |
 | [`optional/l4d2_weaponrules.smx`](../plugins/l4d2_weaponrules/README.md) | `1.0.2` | — |
 | [`optional/l4d2_zcs.smx`](../plugins/l4d2_zcs/README.md) | `0.9.7` | — |
-| [`optional/l4d2lib.smx`](../plugins/l4d2lib/README.md) | `3.3.0` | `l4d2lib.inc` |
+| [`optional/l4d2lib.smx`](../plugins/l4d2lib/README.md) | `3.4.5` | `l4d2lib.inc` |
 | [`optional/l4d_bash_kills.smx`](../plugins/l4d_bash_kills/README.md) | `1.4` | — |
 | [`optional/l4d_blackandwhite.smx`](../plugins/l4d_blackandwhite/README.md) | `1.31.1` | — |
-| [`optional/l4d_boss_percent.smx`](../plugins/l4d_boss_percent/README.md) | `3.3.0` | `l4d2_boss_percents.inc` |
+| [`optional/l4d_boss_percent.smx`](../plugins/l4d_boss_percent/README.md) | `3.4.0` | `l4d2_boss_percents.inc` |
 | [`optional/l4d_boss_vote.smx`](../plugins/l4d_boss_vote/README.md) | `3.2.10` | `l4d_boss_vote.inc` |
 | [`optional/l4d_ci_ffblock.smx`](../plugins/l4d_ci_ffblock/README.md) | `1.1` | — |
 | [`optional/l4d_common_ragdolls_be_gone.smx`](../plugins/l4d_common_ragdolls_be_gone/README.md) | `1.1` | — |
@@ -229,7 +229,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/l4d_reload_fix.smx`](../plugins/l4d_reload_fix/README.md) | `1.4` | — |
 | [`optional/l4d_return_thrown_items.smx`](../plugins/l4d_return_thrown_items/README.md) | `1.0` | — |
 | [`optional/l4d_rock_lagcomp.smx`](../plugins/l4d_rock_lagcomp/README.md) | `1.13` | — |
-| [`optional/l4d_tank_control_eq.smx`](../plugins/l4d_tank_control_eq/README.md) | `0.1.0` | `l4d_tank_control_eq.inc` |
+| [`optional/l4d_tank_control_eq.smx`](../plugins/l4d_tank_control_eq/README.md) | `0.1.4` | `l4d_tank_control_eq.inc` |
 | [`optional/l4d_tank_painfade.smx`](../plugins/l4d_tank_painfade/README.md) | `1.1` | — |
 | [`optional/l4d_tank_rush.smx`](../plugins/l4d_tank_rush/README.md) | `1.1.4` | — |
 | [`optional/l4d_tankpunchstuckfix.smx`](../plugins/l4d_tankpunchstuckfix/README.md) | `2.0` | — |
@@ -270,7 +270,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/visualise_impacts.smx`](../plugins/visualise_impacts/README.md) | `1.7` | — |
 | [`optional/weapon_loadout_vote.smx`](../plugins/weapon_loadout_vote/README.md) | `2.3.2` | — |
 | [`optional/witch_allow_in_safezone.smx`](../plugins/witch_allow_in_safezone/README.md) | `1.1` | — |
-| [`optional/witch_and_tankifier.smx`](../plugins/witch_and_tankifier/README.md) | `2.4.1` | `witch_and_tankifier.inc` |
+| [`optional/witch_and_tankifier.smx`](../plugins/witch_and_tankifier/README.md) | `2.5.0` | `witch_and_tankifier.inc` |
 | [`optional/Witch_Double_Startle_Fix.smx`](../plugins/Witch_Double_Startle_Fix/README.md) | `1.0` | — |
 | [`optional/witch_glow.smx`](../plugins/witch_glow/README.md) | `1.1` | — |
 | [`optional/witch_prevent_target_loss.smx`](../plugins/witch_prevent_target_loss/README.md) | `1.1.1` | — |

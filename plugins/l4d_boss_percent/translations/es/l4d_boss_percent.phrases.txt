@@ -8,6 +8,38 @@
 	{
 		"es"	"<{olive}Witch{default}>"
 	}
+	"TagCurrent"
+	{
+		"es"	"<{olive}Progreso{default}>"
+	}
+	"Current"
+	{
+		"es"	"{green}%d%%{default}"
+	}
+	"CurrentUnavailable"
+	{
+		"es"	"No disponible"
+	}
+	"NoWitch"
+	{
+		"es"	"Ninguna"
+	}
+	"TrainTankStatic"
+	{
+		"es"	"Estático"
+	}
+	"BrideWitchStatic"
+	{
+		"es"	"Estática"
+	}
+	"WitchValues"
+	{
+		"es"	"Witch: %s"
+	}
+	"TankValues"
+	{
+		"es"	"Tank: %s"
+	}
 	"TankOn"
 	{
 		"es"	"Tank: %d%%"
