@@ -53,7 +53,13 @@ def main(platform, action):
     directory = sm.archive.parent
     executable = "spcomp64.exe" if platform == "win" else "spcomp64"
     if action == "deps":
-        sm.fetch()
+        from scripts.deps import smx_cache
+        if platform == "linux" and smx_cache.enabled():
+            from dataclasses import replace
+            smx_cache.resolve(sm.archive, sm.digest,
+                              lambda path: replace(sm, archive=path).fetch(), private=True)
+        else:
+            sm.fetch()
         with tempfile.TemporaryDirectory(dir=directory) as tmp:
             stage = Path(tmp)
             extract(sm.archive, stage, executable)

@@ -101,3 +101,11 @@ The [Makefile](../Makefile) compiles [l4d2_fix_ladder_collision.sp](../plugins/l
 | Gameplay | The observed behavior matches the intended change. |
 
 For the ladder example, verify in a development match that survivors can pass through the area of an infected-only ladder without getting stuck and that infected players can still climb it. Record the map, component versions and observations.
+
+## Local SourceMod cache on Linux
+
+`make deps-smx` verifies the pinned SHA-256 before using a shared download
+under `${XDG_CACHE_HOME:-$HOME/.cache}/sourcemod`. Offline packaging
+still uses its own verified archive in `deps/`. Set `SMX_CACHE_DIR` to an
+absolute path outside the checkout or use `make deps-smx SMX_CACHE_DIR=off`
+to bypass the cache. CI, Windows, Metamod and native SDKs are unchanged.
