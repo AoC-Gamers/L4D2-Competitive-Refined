@@ -1,106 +1,9 @@
 #include "extension.h"
 #include "mempatch.h"
 
-#include <sourcehook.h>
-#include <sh_memory.h>
-
-#include <am-vector.h>
-
-#include "userconf/mempatches.h"
+#include "memory_patch.h"
 
 HandleType_t g_MemoryPatchType = 0;
-
-void ByteVectorRead(ByteVector &vec, uint8_t* mem, size_t count) {
-	vec.clear();
-	for (size_t i = 0; i < count; i++) {
-		vec.push_back(mem[i]);
-	}
-}
-
-void ByteVectorWrite(ByteVector &vec, uint8_t* mem) {
-	for (size_t i = 0; i < vec.size(); i++) {
-		mem[i] = vec[i];
-	}
-}
-
-class MemoryPatch {
-public:
-	MemoryPatch(uintptr_t pAddress, const MemPatchGameConfig::MemoryPatchInfo& info) {
-		for (auto bit : info.vecPatch) {
-			this->vecPatch.push_back(bit);
-		}
-		for (auto bit : info.vecVerify) {
-			this->vecVerify.push_back(bit);
-		}
-		for (auto bit : info.vecPreserve) {
-			this->vecPreserve.push_back(bit);
-		}
-		
-		// ignore offset if address is bad
-		this->pAddress = pAddress ? pAddress + (info.offset) : 0;
-	}
-	
-	bool Enable() {
-		if (vecRestore.size() > 0) {
-			// already patched, disregard
-			return false;
-		}
-		
-		if (!this->Verify()) {
-			return false;
-		}
-		ByteVectorRead(vecRestore, (uint8_t*) pAddress, vecPatch.size());
-		
-		SourceHook::SetMemAccess((void*) this->pAddress, vecPatch.size() * sizeof(uint8_t),
-				SH_MEM_READ | SH_MEM_WRITE | SH_MEM_EXEC);
-		ByteVectorWrite(vecPatch, (uint8_t*) pAddress);
-		
-		for (size_t i = 0; i < vecPatch.size(); i++) {
-			uint8_t preserveBits = 0;
-			if (i < vecPreserve.size()) {
-				preserveBits = vecPreserve[i];
-			}
-			*((uint8_t*) pAddress + i) = (vecPatch[i] & ~preserveBits) | (vecRestore[i] & preserveBits);
-		}
-		
-		return true;
-	}
-	
-	void Disable() {
-		if (vecRestore.size() == 0) {
-			// no memory to restore, fug
-			return;
-		}
-		ByteVectorWrite(vecRestore, (uint8_t*) pAddress);
-		vecRestore.clear();
-	}
-	
-	bool Verify() {
-		if (!pAddress) {
-			return false;
-		}
-		
-		auto addr = reinterpret_cast<uint8_t*>(pAddress);
-
-		for (size_t i = 0; i < vecVerify.size(); i++) {
-			// wildcard '*' skip
-			if (vecVerify[i] == static_cast<uint8_t>('*')) {
-				continue;
-			}
-
-			if (vecVerify[i] != addr[i]) {
-				return false;
-			}
-		}
-		return true;
-	}
-	~MemoryPatch() {
-		this->Disable();
-	}
-	
-	uintptr_t pAddress;
-	ByteVector vecPatch, vecRestore, vecVerify, vecPreserve;
-};
 
 void MemoryPatchHandler::OnHandleDestroy(HandleType_t type, void* object) {
 	delete (MemoryPatch*) object;
@@ -174,7 +77,8 @@ cell_t sm_MemoryPatchDisable(IPluginContext *pContext, const cell_t *params) {
 		return pContext->ThrowNativeError("Invalid MemoryPatch handle %x (error %d)", hndl, err);
 	}
 	
-	pMemoryPatch->Disable();
+	if (!pMemoryPatch->Disable())
+		return pContext->ThrowNativeError("Failed to restore MemoryPatch bytes or permissions");
 	return true;
 }
 

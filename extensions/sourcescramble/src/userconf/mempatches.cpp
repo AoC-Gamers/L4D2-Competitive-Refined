@@ -1,4 +1,5 @@
 #include "mempatches.h"
+#include <cerrno>
 #include <cstdlib>
 #include <cstring>
 
@@ -11,7 +12,7 @@ unsigned int g_IgnoreLevel;
 MemPatchGameConfig::ParseState g_PlatformOnlyState;
 
 std::string g_CurrentSection;
-MemPatchGameConfig::MemoryPatchInfo *g_CurrentPatchInfo;
+static MemPatchGameConfig::MemoryPatchInfo g_CurrentPatchInfo;
 
 /**
  * Converts a byte string representation (in either signature or space-delimited hex format) to
@@ -86,7 +87,7 @@ SMCResult MemPatchGameConfig::ReadSMC_NewSection(const SMCStates *states, const 
 	// Handle platform specific sections first.
 	if (IsTargetPlatformSection(name)) {
 		if (g_IgnoreLevel > 0) {
-			smutils->LogError(myself, "Unreachable platform specific section in \"%s\" Function: line: %i col: %i", g_CurrentPatchInfo->signature.c_str(), states->line, states->col);
+			smutils->LogError(myself, "Unreachable platform specific section in \"%s\" Function: line: %i col: %i", g_CurrentPatchInfo.signature.c_str(), states->line, states->col);
 			return SMCResult_HaltFail;
 		}
 		
@@ -99,7 +100,7 @@ SMCResult MemPatchGameConfig::ReadSMC_NewSection(const SMCStates *states, const 
 		return SMCResult_Continue;
 	} else if (IsNonTargetPlatformSection(name)) {
 		if (g_PlatformOnlyState != PState_None) {
-			smutils->LogError(myself, "Unreachable platform specific section in \"%s\" Function: line: %i col: %i", g_CurrentPatchInfo->signature.c_str(), states->line, states->col);
+			smutils->LogError(myself, "Unreachable platform specific section in \"%s\" Function: line: %i col: %i", g_CurrentPatchInfo.signature.c_str(), states->line, states->col);
 			return SMCResult_HaltFail;
 		}
 		g_IgnoreLevel++;
@@ -109,12 +110,9 @@ SMCResult MemPatchGameConfig::ReadSMC_NewSection(const SMCStates *states, const 
 	switch (g_ParseState) {
 		case PState_Root: {
 			// fetch or create new struct, push new state
-			auto sig = m_MemPatchInfoMap.find(name);
-			if (sig.found()) {
-				g_CurrentPatchInfo = sig->value;
-			} else {
-				g_CurrentPatchInfo = new MemoryPatchInfo();
-			}
+			// Publish a complete definition only after parsing succeeds. In particular
+			// an omitted restore_permissions must not inherit an earlier opt-in.
+			g_CurrentPatchInfo = MemoryPatchInfo{};
 			g_CurrentSection = name;
 			g_ParseState = PState_Runtime;
 			break;
@@ -142,7 +140,7 @@ SMCResult MemPatchGameConfig::ReadSMC_KeyValue(const SMCStates *states, const ch
 	case PState_Runtime:
 		if (!strcmp(key, "signature")) {
 			if (value && value[0] != '\0') {
-				g_CurrentPatchInfo->signature = value;
+				g_CurrentPatchInfo.signature = value;
 			} else {
 				smutils->LogError(myself, "Error: empty signature in patch \"%s\" at line %i col %i", \
 					g_CurrentSection.c_str(), states->line, states->col);
@@ -150,7 +148,8 @@ SMCResult MemPatchGameConfig::ReadSMC_KeyValue(const SMCStates *states, const ch
 			}
 		} else if (!strcmp(key, "offset")) {
 			// size_t - supports only unsigned int
-			std::string s(value);
+			std::string s(value ? value : "");
+			errno = 0;
 			char* end = nullptr;
 
 			if (s.empty()) {
@@ -161,41 +160,48 @@ SMCResult MemPatchGameConfig::ReadSMC_KeyValue(const SMCStates *states, const ch
 				if (s.back() == 'h' || s.back() == 'H') {
 					// IDA-style hex: "10h"
 					s.pop_back();
-					g_CurrentPatchInfo->offset = strtoul(s.c_str(), &end, 16);
+					g_CurrentPatchInfo.offset = strtoul(s.c_str(), &end, 16);
 				} else if (s.rfind("0x", 0) == 0 || s.rfind("0X", 0) == 0) {
 					// C-style hex: "0x10"
-					g_CurrentPatchInfo->offset = strtoul(s.c_str(), &end, 16);
+					g_CurrentPatchInfo.offset = strtoul(s.c_str(), &end, 16);
 				} else {
 					// Decimal
-					g_CurrentPatchInfo->offset = strtoul(s.c_str(), &end, 10);
+					g_CurrentPatchInfo.offset = strtoul(s.c_str(), &end, 10);
 				}
 
-				if (*end != '\0') {
+				if (errno == ERANGE || end == s.c_str() || *end != '\0' || s[0] == '-') {
 					smutils->LogError(myself, "Error: Invalid offset value \"%s\" at line %i col %i",\
 										value, states->line, states->col);
 					return SMCResult_HaltFail;
 				}
 			}
+		} else if (!strcmp(key, "restore_permissions")) {
+			if (!value || (strcmp(value, "0") && strcmp(value, "1"))) {
+				smutils->LogError(myself, "Expected 0 or 1 for restore_permissions in patch '%s' at line %i",
+					g_CurrentSection.c_str(), states->line);
+				return SMCResult_HaltFail;
+			}
+			g_CurrentPatchInfo.restorePermissions = value[0] == '1';
 		} else if (!strcmp(key, "patch")) {
-			g_CurrentPatchInfo->vecPatch = ByteVectorFromString(value);
+			g_CurrentPatchInfo.vecPatch = ByteVectorFromString(value);
 
-			if (g_CurrentPatchInfo->vecPatch.size() < 1) {
+			if (g_CurrentPatchInfo.vecPatch.size() < 1) {
 				smutils->LogError(myself, "Error: empty patch section in patch \"%s\" at line %i col %i",
 					g_CurrentSection.c_str(), states->line, states->col);
 				return SMCResult_HaltFail;
 			}
 		} else if (!strcmp(key, "verify")) {
-			g_CurrentPatchInfo->vecVerify = ByteVectorFromString(value);
+			g_CurrentPatchInfo.vecVerify = ByteVectorFromString(value);
 			
-			if (g_CurrentPatchInfo->vecVerify.size() < 1) {
+			if (g_CurrentPatchInfo.vecVerify.size() < 1) {
 				smutils->LogError(myself, "Error: empty verify section in patch \"%s\" at line %i col %i",
 					g_CurrentSection.c_str(), states->line, states->col);
 				return SMCResult_HaltFail;
 			}
 		} else if (!strcmp(key, "preserve")) {
-			g_CurrentPatchInfo->vecPreserve = ByteVectorFromString(value);
+			g_CurrentPatchInfo.vecPreserve = ByteVectorFromString(value);
 
-			if (g_CurrentPatchInfo->vecPreserve.size() < 1) {
+			if (g_CurrentPatchInfo.vecPreserve.size() < 1) {
 				smutils->LogError(myself, "Error: empty preserve section in patch \"%s\" at line %i col %i",
 					g_CurrentSection.c_str(), states->line, states->col);
 				return SMCResult_HaltFail;
@@ -235,9 +241,8 @@ SMCResult MemPatchGameConfig::ReadSMC_LeavingSection(const SMCStates *states) {
 	case PState_Runtime:
 		// pop section info
 		g_ParseState = PState_Root;
-		m_MemPatchInfoMap.insert(g_CurrentSection.c_str(), g_CurrentPatchInfo);
-		
-		g_CurrentPatchInfo = nullptr;
+		if (!m_MemPatchInfoMap.replace(g_CurrentSection.c_str(), std::move(g_CurrentPatchInfo)))
+			return SMCResult_HaltFail;
 		g_CurrentSection = "";
 		break;
 	}
@@ -254,7 +259,7 @@ void MemPatchGameConfig::ReadSMC_ParseStart() {
 const MemPatchGameConfig::MemoryPatchInfo* MemPatchGameConfig::GetInfo(const char *key) {
 	auto sig = m_MemPatchInfoMap.find(key);
 	if (sig.found()) {
-		return sig->value;
+		return &sig->value;
 	}
 	return nullptr;
 }

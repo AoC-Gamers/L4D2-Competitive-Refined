@@ -44,6 +44,18 @@ methodmap MemoryPatch < Handle {
 	}
 };
 
+/**
+ * Tracks the page containing a function entry point during detour setup and
+ * teardown. Keep the module loaded and ensure exclusive ownership of writes.
+ */
+methodmap CodePageGuard < Handle {
+	/** Capture before installing the detour. Returns null unless the page is RX. */
+	public static native CodePageGuard Capture(GameData config, const char[] signature);
+
+	/** Restore RX after installing or removing the detour. Also runs on close. */
+	public native bool Restore();
+};
+
 methodmap MemoryBlock < Handle {
 	/**
 	 * Allocates a fixed amount of memory, initializing the contents to zero.
@@ -123,5 +135,7 @@ public Extension __ext_sourcescramble = {
 
 #if !defined REQUIRE_EXTENSIONS
 public void __ext_sourcescramble_SetNTVOptional() {
+	MarkNativeAsOptional("CodePageGuard.Capture");
+	MarkNativeAsOptional("CodePageGuard.Restore");
 }
 #endif

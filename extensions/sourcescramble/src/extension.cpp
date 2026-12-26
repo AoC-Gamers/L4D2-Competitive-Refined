@@ -33,6 +33,7 @@
 
 #include "types/mempatch.h"
 #include "types/memblock.h"
+#include "types/codepage.h"
 #include "userconf/mempatches.h"
 #include "native_utils.h"
 
@@ -47,8 +48,16 @@ SMEXT_LINK(&g_Extension);
 
 MemoryPatchHandler g_MemoryPatchHandler;
 MemoryBlockHandler g_MemoryBlockHandler;
+CodePageHandler g_CodePageHandler;
 
 bool MemPatchExt::SDK_OnLoad(char* error, size_t maxlength, bool late) {
+	g_CodePageType = g_pHandleSys->CreateType("CodePageGuard",
+			&g_CodePageHandler, 0, NULL, NULL, myself->GetIdentity(), NULL);
+	if (!g_CodePageType) {
+		snprintf(error, maxlength, "Could not register CodePageGuard");
+		return false;
+	}
+	sharesys->AddNatives(myself, g_CodePageNatives);
 	sharesys->AddNatives(myself, g_MemoryPatchNatives);
 	sharesys->AddNatives(myself, g_MemoryBlockNatives);
 	sharesys->AddNatives(myself, g_UtilNatives);
@@ -69,4 +78,5 @@ void MemPatchExt::SDK_OnUnload() {
 	gameconfs->RemoveUserConfigHook("MemPatches", &g_MemPatchConfig);
 	g_pHandleSys->RemoveType(g_MemoryPatchType, myself->GetIdentity());
 	g_pHandleSys->RemoveType(g_MemoryBlockType, myself->GetIdentity());
+	g_pHandleSys->RemoveType(g_CodePageType, myself->GetIdentity());
 }

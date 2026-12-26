@@ -8,6 +8,26 @@ SourceMod loads this extension on demand. Keep consumer-specific gamedata with e
 
 Run `make deps-extensions` followed by `make build-extensions` from the repository root. This extension has a generic binary name without the engine suffix.
 
+## Restoring page permissions
+
+Install Refined Source Scramble 0.8.2 before adding this setting to consumer gamedata. Earlier versions reject unknown keys. Inside a named `MemPatches` entry or its platform section, add the following line.
+
+```text
+"restore_permissions" "1"
+```
+
+Each `Enable()` and `Disable()` records the current protections of every affected page, adds write access where necessary and restores the recorded protections before returning successfully. Closing the handle disables an active patch. Check the result of `Enable()`. A failed disable raises a native error and retains the backup for cleanup. Monitor SourceMod errors if the operating system refuses recovery.
+
+Omitting the key or setting it to `"0"` keeps the legacy writable behavior. Migrate direct writes through `MemoryPatch.Address` first. A subsequent `StoreToAddress` can independently change permissions or fault on a read-only page. Serialize edits and avoid overlapping patches. This setting preserves existing write access, including access left by another extension.
+
+### Detours
+
+If a detour leaves a function entry page writable, use `CodePageGuard.Capture(config, signature)` **before** installing it. Capture one guard per entry page. A missing signature or a page that is already writable returns null. Call `guard.Restore()` immediately after attaching and again after detaching, then delete the guard. Check each result and unwind installed hooks on failure. Closing the guard retries restoration.
+
+The guard covers only the page containing the signature. It accepts an unchanged RX page or removes write access from an RWX page captured as RX. It never changes instruction bytes. Keep the module mapped and coordinate with any other writers for the lifetime of the guard.
+
+See the [changelog](CHANGELOG.md).
+
 ## Credits and source code
 
 - **Author** · nosoop.
