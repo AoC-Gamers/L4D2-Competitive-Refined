@@ -172,7 +172,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/l4d2_notankautoaim.smx`](../plugins/l4d2_notankautoaim/README.md) | `0.5` | — |
 | [`optional/l4d2_penalty_bonus.smx`](../plugins/l4d2_penalty_bonus/README.md) | `2.1.2` | `l4d2_penalty_bonus.inc` |
 | [`optional/l4d2_pickup.smx`](../plugins/l4d2_pickup/README.md) | `1.2.3` | — |
-| [`optional/l4d2_player_skills.smx`](../plugins/l4d2_player_skills/README.md) | `1.2.2` | `l4d2_player_skills.inc` |
+| [`optional/l4d2_player_skills.smx`](../plugins/l4d2_player_skills/README.md) | `1.2.3` | `l4d2_player_skills.inc` |
 | [`optional/l4d2_player_stats.smx`](../plugins/l4d2_player_stats/README.md) | `1.2.1` | `l4d2_player_stats.inc` |
 | [`optional/l4d2_profitless_ai_tank.smx`](../plugins/l4d2_profitless_ai_tank/README.md) | `0.4` | — |
 | [`optional/l4d2_reload_fix.smx`](../plugins/l4d2_reload_fix/README.md) | `1.8.1` | `l4d2_reload_fix.inc` |

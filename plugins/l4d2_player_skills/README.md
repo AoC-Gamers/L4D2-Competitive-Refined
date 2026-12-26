@@ -6,6 +6,8 @@ Build with `make deps-smx` and `make build-smx`. The ZIP installs `optional/l4d2
 
 ## Tank transfers and deaths
 
+Tank contributions measure the combat health lost on each hit. Incapacitation ends combat health even when the Tank remains alive during its death animation. Damage from the environment stays unassigned, so survivor contributions can total less than the Tank’s maximum health.
+
 An aborted `player_death` during a pass leaves the Tank session open. Without Tank Control EQ, Player Skills follows the replacement through Left 4 DHooks and confirms the new controller in game. With Tank Control EQ, `TankControl_OnTankEnded` can confirm a death even if the old controller has disconnected. Player Skills waits one frame for a matching game event before closing without killer credit. The round lifecycle still determines wipes and escapes.
 
 ## Damage per infected life

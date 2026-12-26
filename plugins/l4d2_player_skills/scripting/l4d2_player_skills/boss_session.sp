@@ -80,7 +80,7 @@ methodmap L4D2BossSession
 		int observedHealth = maxHealth;
 		if (type == L4D2Boss_Tank && IsValidClient(entity))
 		{
-			observedHealth = GetClientHealth(entity);
+			observedHealth = Boss_GetTankCombatHealth(entity);
 		}
 		g_BossSessions[index].lastHealth = observedHealth;
 		g_BossSessions[index].startedAt	 = GetGameTime();

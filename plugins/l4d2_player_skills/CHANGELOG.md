@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.3 — 2026-12-26
+
+- Credit survivors for the combat health each hit removes from a Tank. Ignore blocked hits, ghost protection and damage during the death animation. Limit a lethal hit to the health left before incapacitation or death.
+- Separate nested hits and account for the final hit before closing the session. Environmental damage stays unassigned.
+
+Update `l4d2_player_skills.smx` in place. The public API and configuration are unchanged.
+
 ## 1.2.2 — 2026-12-26
 
 - Keep accumulated damage and controller history when the outgoing Tank triggers `player_death` with `abort=1`. Ignore late events from the previous controller so they cannot reopen the session.

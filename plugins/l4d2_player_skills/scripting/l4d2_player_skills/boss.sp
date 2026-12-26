@@ -47,6 +47,7 @@ void Boss_ResetAll()
 			SDKUnhook(client, SDKHook_OnTakeDamagePost, Boss_OnTankTakeDamagePost);
 		}
 
+		g_TankDamage[client].depth = 0;
 		g_bBossTankDamageHooked[client] = false;
 		g_iBossTankVictimLastHealth[client] = 0;
 		g_iBossTankVictimLastSession[client] = 0;
@@ -159,7 +160,7 @@ void Boss_OnRoundEnd()
 			int tankClient = GetClientOfUserId(g_BossSessions[index].userid);
 			if (IsValidTank(tankClient))
 			{
-				g_BossSessions[index].lastHealth = GetClientHealth(tankClient);
+				g_BossSessions[index].lastHealth = Boss_GetTankCombatHealth(tankClient);
 				if (IsFakeClient(tankClient))
 				{
 					if (g_BossSessions[index].tank.pendingBotControl

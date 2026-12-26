@@ -3,6 +3,24 @@
 #endif
 #define _l4d2_player_skills_boss_tank_sp_included
 
+#define TANK_HIT_DEPTH 8
+
+enum struct TankDamageContext
+{
+	int depth;
+	int index;
+	int sessionId;
+	int epoch;
+	int userid;
+	int killerUserid;
+	bool discard;
+	int health[TANK_HIT_DEPTH];
+	int attackerUserid[TANK_HIT_DEPTH];
+	int nestedLoss[TANK_HIT_DEPTH];
+}
+
+TankDamageContext g_TankDamage[MAXPLAYERS + 1];
+
 void Boss_HookTankDamageClient(int client)
 {
 	if (client <= 0 || client > MaxClients || g_bBossTankDamageHooked[client])
@@ -26,6 +44,7 @@ void Boss_UnhookTankDamageClient(int client)
 		return;
 	}
 
+	g_TankDamage[client].depth = 0;
 	SDKUnhook(client, SDKHook_OnTakeDamagePost, Boss_OnTankTakeDamagePost);
 	SDKUnhook(client, SDKHook_OnTakeDamage, Boss_OnClientTakeDamage);
 	g_bBossTankDamageHooked[client] = false;
@@ -33,8 +52,18 @@ void Boss_UnhookTankDamageClient(int client)
 
 Action Boss_OnClientTakeDamage(int victim, int &attacker, int &inflictor, float &damage, int &damagetype)
 {
-	if (!Skills_IsRoundLive()
-		|| !IsValidSurvivor(victim)
+	if (!Skills_IsRoundLive())
+	{
+		return Plugin_Continue;
+	}
+
+	if (IsValidTank(victim))
+	{
+		Boss_BeginTankHit(g_TankDamage[victim], victim, attacker);
+		return Plugin_Continue;
+	}
+
+	if (!IsValidSurvivor(victim)
 		|| !IsValidTank(attacker)
 		|| RoundToFloor(damage) <= 0)
 	{
@@ -345,7 +374,7 @@ static void Boss_TransferTankSession(int sessionIndex, int newtank)
 	{
 		Boss_QueuePendingTankBotControlConfirmation(sessionIndex, newtank);
 	}
-	g_BossSessions[sessionIndex].lastHealth = GetClientHealth(newtank);
+	g_BossSessions[sessionIndex].lastHealth = Boss_GetTankCombatHealth(newtank);
 	g_BossSessions[sessionIndex].tank.inStasis = false;
 	Skills_Debug(PlayerSkillsDebug_Boss, "Tank control transferred. session=%d old=%d new=%d userid=%d", g_BossSessions[sessionIndex].id, tank, newtank, g_BossSessions[sessionIndex].userid);
 }
@@ -365,7 +394,7 @@ void Boss_OnTryOfferingTankBot(int tank, bool enterStasis)
 
 	L4D2BossSession(sessionIndex).UpdateOwnerSnapshot(tank);
 	g_BossSessions[sessionIndex].tank.inStasis = enterStasis;
-	g_BossSessions[sessionIndex].lastHealth = GetClientHealth(tank);
+	g_BossSessions[sessionIndex].lastHealth = Boss_GetTankCombatHealth(tank);
 
 	int pendingPlayer = L4D_GetPendingTankPlayer();
 
@@ -387,7 +416,7 @@ void Boss_OnTryOfferingTankBotPost(int tank, bool enterStasis)
 
 	L4D2BossSession(sessionIndex).UpdateOwnerSnapshot(tank);
 	g_BossSessions[sessionIndex].tank.inStasis = enterStasis;
-	g_BossSessions[sessionIndex].lastHealth = GetClientHealth(tank);
+	g_BossSessions[sessionIndex].lastHealth = Boss_GetTankCombatHealth(tank);
 
 	int pendingPlayer = L4D_GetPendingTankPlayer();
 
@@ -431,7 +460,7 @@ void Boss_OnEnterStasis(int tank)
 
 	L4D2BossSession(sessionIndex).UpdateOwnerSnapshot(tank);
 	g_BossSessions[sessionIndex].tank.inStasis = true;
-	g_BossSessions[sessionIndex].lastHealth = GetClientHealth(tank);
+	g_BossSessions[sessionIndex].lastHealth = Boss_GetTankCombatHealth(tank);
 	Skills_Debug(PlayerSkillsDebug_Boss, "Tank entered stasis. session=%d tank=%d", g_BossSessions[sessionIndex].id, tank);
 }
 
@@ -450,7 +479,7 @@ void Boss_OnLeaveStasis(int tank)
 
 	L4D2BossSession(sessionIndex).UpdateOwnerSnapshot(tank);
 	g_BossSessions[sessionIndex].tank.inStasis = false;
-	g_BossSessions[sessionIndex].lastHealth = GetClientHealth(tank);
+	g_BossSessions[sessionIndex].lastHealth = Boss_GetTankCombatHealth(tank);
 	if (IsFakeClient(tank))
 	{
 		L4D2BossSession(sessionIndex).BeginPendingTankBotControl(tank);
@@ -537,76 +566,108 @@ void Boss_EventTankSpawn(Event event)
 	Boss_EnsureTankSession(client);
 }
 
-void Boss_OnTankTakeDamagePost(int victim, int attacker, int inflictor, float damage, int damagetype)
+// The engine can keep a dying Tank alive with a separate animation health pool.
+int Boss_GetTankCombatHealth(int tank)
 {
-	if (!Skills_IsRoundLive() || !IsValidTank(victim) || !IsValidSurvivor(attacker))
+	return IsPlayerAlive(tank) && !L4D_IsPlayerIncapacitated(tank)
+		? L4D2Util_GetMax(0, GetClientHealth(tank)) : 0;
+}
+
+// SDKHooks can re-enter OnTakeDamage for the same victim before Post.
+static void Boss_BeginTankHit(TankDamageContext context, int victim, int attacker)
+{
+	int depth = context.depth;
+	if (depth >= TANK_HIT_DEPTH)
 	{
+		// Keep pairing callbacks, but never charge an unmeasured child to its parent.
+		context.depth++;
+		context.discard = true;
 		return;
 	}
 
-	int sessionIndex = Boss_EnsureTankSession(victim);
-	if (sessionIndex == -1)
+	int health = L4D_IsPlayerGhost(victim) ? 0 : Boss_GetTankCombatHealth(victim);
+	if (depth == 0)
 	{
-		return;
-	}
-
-	L4D2BossSession(sessionIndex).RefreshOwner(victim);
-	Boss_PromotePendingTankBotControlForActivity(sessionIndex, victim, "damage_taken");
-
-	int previousHealth = g_BossSessions[sessionIndex].lastHealth;
-	int currentHealth = GetClientHealth(victim);
-	int healthDelta = previousHealth > 0 && currentHealth >= 0 ? previousHealth - currentHealth : 0;
-	int roundedDamage = RoundToFloor(damage);
-	if (roundedDamage <= 0)
-	{
-		if (healthDelta > 0)
+		if (health <= 0)
 		{
-			Skills_Debug(PlayerSkillsDebug_Boss,
-				"Tank damage post mismatch. session=%d tank=%d attacker=%d inflictor=%d raw=%.1f rounded=%d prev_hp=%d current_hp=%d delta=%d total=%d",
-				g_BossSessions[sessionIndex].id,
-				victim,
-				attacker,
-				inflictor,
-				damage,
-				roundedDamage,
-				previousHealth,
-				currentHealth,
-				healthDelta,
-				g_BossSessions[sessionIndex].totalDamage);
+			return;
 		}
 
-		return;
+		int userid = GetClientUserId(victim);
+		int index = Boss_FindTankSessionByUserid(userid);
+		if (index == -1)
+		{
+			index = Boss_EnsureTankSession(victim);
+		}
+		if (index == -1 || g_BossSessions[index].tank.deathConfirmed)
+		{
+			return;
+		}
+
+		context.index = index;
+		context.sessionId = g_BossSessions[index].id;
+		context.epoch = g_Runtime.lifecycleEpoch;
+		context.userid = userid;
+		context.killerUserid = -1;
+		context.discard = false;
 	}
 
-	int maxHealth = g_BossSessions[sessionIndex].maxHealth;
-	if (maxHealth <= 0)
+	context.health[depth] = health;
+	context.attackerUserid[depth] = IsValidSurvivor(attacker) ? GetClientUserId(attacker) : 0;
+	context.nestedLoss[depth] = 0;
+	context.depth++;
+}
+
+void Boss_OnTankTakeDamagePost(int victim, int attacker, int inflictor, float damage, int damagetype)
+{
+	if (g_TankDamage[victim].depth > 0)
+	{
+		Boss_EndTankHit(g_TankDamage[victim], victim);
+	}
+}
+
+static void Boss_EndTankHit(TankDamageContext context, int victim)
+{
+	int depth = --context.depth;
+	int index = context.index;
+	if (depth >= TANK_HIT_DEPTH || !Skills_IsRoundLive()
+		|| !Boss_IsFinalizationContextCurrent(index, context.sessionId, context.epoch)
+		|| g_BossSessions[index].state != L4D2BossState_Active
+		|| g_BossSessions[index].userid != context.userid
+		|| GetClientOfUserId(context.userid) != victim)
 	{
 		return;
 	}
 
-	if (g_BossSessions[sessionIndex].totalDamage + roundedDamage > maxHealth)
+	if (!context.discard && context.health[depth] > 0)
 	{
-		roundedDamage = maxHealth - g_BossSessions[sessionIndex].totalDamage;
+		int remaining = context.killerUserid >= 0 ? 0 : Boss_GetTankCombatHealth(victim);
+		g_BossSessions[index].lastHealth = remaining;
+		int loss = L4D2Util_GetMax(0, context.health[depth] - remaining);
+		if (depth > 0)
+		{
+			// This includes descendants and environmental hits, even without a survivor.
+			context.nestedLoss[depth - 1] += loss;
+		}
+
+		int credit = L4D2Util_GetMin(loss - context.nestedLoss[depth],
+			g_BossSessions[index].maxHealth - g_BossSessions[index].totalDamage);
+		int attacker = GetClientOfUserId(context.attackerUserid[depth]);
+		if (credit > 0 && IsValidSurvivor(attacker))
+		{
+			L4D2BossSession(index).RefreshOwner(victim);
+			Boss_PromotePendingTankBotControlForActivity(index, victim, "damage_taken");
+			L4D2BossSession(index).AddDamage(attacker, credit);
+			Skills_Debug(PlayerSkillsDebug_Boss,
+				"Tank damage recorded. session=%d tank=%d attacker=%d added=%d prev_hp=%d remaining=%d total=%d",
+				context.sessionId, victim, attacker, credit, context.health[depth], remaining, g_BossSessions[index].totalDamage);
+		}
 	}
 
-	if (roundedDamage > 0)
+	if (depth == 0 && context.killerUserid >= 0)
 	{
-		L4D2BossSession(sessionIndex).AddDamage(attacker, roundedDamage);
-		Skills_Debug(PlayerSkillsDebug_Boss,
-			"Tank damage recorded. session=%d tank=%d attacker=%d inflictor=%d raw=%.1f added=%d prev_hp=%d current_hp=%d delta=%d total=%d",
-			g_BossSessions[sessionIndex].id,
-			victim,
-			attacker,
-			inflictor,
-			damage,
-			roundedDamage,
-			previousHealth,
-			currentHealth,
-			healthDelta,
-			g_BossSessions[sessionIndex].totalDamage);
+		Boss_FinishTankDeath(index, GetClientOfUserId(context.killerUserid));
 	}
-
-	g_BossSessions[sessionIndex].lastHealth = currentHealth;
 }
 
 void Boss_EventPlayerHurt(Event event)
@@ -660,8 +721,7 @@ void Boss_EventPlayerHurt(Event event)
 
 void Boss_EventPlayerDeath(Event event)
 {
-	// An outgoing controller can die with abort=1 before the receiver spawns.
-	if (!Skills_IsEnabled() || event.GetBool("abort"))
+	if (!Skills_IsEnabled())
 	{
 		return;
 	}
@@ -672,9 +732,30 @@ void Boss_EventPlayerDeath(Event event)
 		return;
 	}
 
+	// player_death can run inside OnTakeDamage. Resolve the last hit before
+	// publishing the death, and discard an outgoing controller's aborted hit.
+	int victim = GetClientOfUserId(userid);
+	bool aborted = event.GetBool("abort");
+	if (victim && g_TankDamage[victim].depth > 0 && g_TankDamage[victim].userid == userid)
+	{
+		if (aborted)
+		{
+			g_TankDamage[victim].discard = true;
+		}
+		else
+		{
+			g_TankDamage[victim].killerUserid = L4D2Util_GetMax(0, event.GetInt("attacker"));
+		}
+		return;
+	}
+	if (aborted)
+	{
+		return;
+	}
+
 	// Never create a session from a late death for a previous controller.
 	int index = Boss_FindTankSessionByUserid(userid);
-	if (index != -1 && (g_BossSessions[index].tank.deathConfirmed || IsValidTank(GetClientOfUserId(userid))))
+	if (index != -1 && (g_BossSessions[index].tank.deathConfirmed || IsValidTank(victim)))
 	{
 		Boss_FinishTankDeath(index, GetClientOfUserId(event.GetInt("attacker")));
 	}
