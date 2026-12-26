@@ -41,8 +41,6 @@ Use a unique name per ConVar, ignoring case. Omit either bound for a one-sided c
 
 The plugin divides each five-second cycle into 50 batches and staggers the extra queries across slots. It stops polling when the last human leaves. Reconnects, map changes, toggles and rule edits invalidate outstanding queries. Late loads include players already in the server.
 
-Build with `make deps-smx` and `make build-smx`. Run `make test-confogl` on Linux after `make deps` for the scheduler simulation. On an isolated server check the list, disable and re-enable polling, edit a rule and verify that a reload restores the file. Check both Competitive and Vanilla with human players.
-
 ## Credits and source code
 
 Confogl Team, A1m&#96; and AoC-Gamers. Extracted from [Refined ClientSettings at 516fc85](https://github.com/AoC-Gamers/L4D2-Competitive-Refined/blob/516fc85094ab74313bfe91807b12c1c6abb23100/plugins/confoglcompmod/scripting/confoglcompmod/ClientSettings.sp), based on [SirPlease and contributors](https://github.com/SirPlease/L4D2-Competitive-Rework/tree/85139a242fafc913add3862c7066880b0ed9b991). Refined replaces match registration with server-wide KeyValues rules and administrative commands.

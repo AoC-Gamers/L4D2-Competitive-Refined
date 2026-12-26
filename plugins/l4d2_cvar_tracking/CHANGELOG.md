@@ -1,5 +1,7 @@
 # Changelog
 
+**Documentation update.** Remove instructions for the retired `make test-confogl` scheduler simulation. The polling rules and plugin version are unchanged.
+
 ## 1.1.1 — 2026-12-19
 
 - Silence public kick announcements when `sm_cvar_tracking_show_reason` is `0`. Remove the name-only translation. The default remains `1`.

@@ -43,7 +43,7 @@ Pause 6.12.0 displays the name and team captured at disconnect and a single reco
 
 ## Verification
 
-Run `make deps` and `python3 -m unittest discover -s tests -p test_pause.py` on Linux x86-64. The virtual machine simulates Pause, time and forward delivery. A live test still needs two authenticated clients, an infected spawn timer, a spectator-to-team return, a timeout and an admin override. The fixtures under `tests/pause/` are excluded from the server package.
+On an isolated server, use two authenticated clients. Verify the infected spawn timer, spectator return, timeout and admin override.
 
 ## Credits and source code
 

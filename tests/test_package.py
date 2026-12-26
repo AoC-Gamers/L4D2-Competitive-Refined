@@ -154,6 +154,24 @@ class PublicationTests(unittest.TestCase):
             self.assertEqual(registry[name].target.name, name + suffix + SUFFIX)
             self.assertFalse(registry[name].meta.get("autoload"))
 
+    def test_linux_only_hibernation_package(self):
+        name = "l4d2_hibernation"
+        with patch("scripts.components.PLATFORM", "win"), patch("scripts.components.SUFFIX", ".dll"):
+            self.assertNotIn(name, components())
+        with patch("scripts.components.PLATFORM", "linux"), patch("scripts.components.SUFFIX", ".so"):
+            registry = components()
+            item = registry[name]
+            entries = {}
+            runtime.collect(item, runtime.standard(item), lambda source, target: entries.setdefault(str(target), source))
+            prefix = "addons/sourcemod/"
+            self.assertEqual(entries, {
+                prefix + "extensions/l4d2_hibernation.ext.2.l4d2.so": item.output,
+                prefix + "extensions/l4d2_hibernation.autoload": None,
+                prefix + "gamedata/l4d2_hibernation.games.txt": item.root / "gamedata/l4d2_hibernation.games.txt",
+            })
+            self.assertIn(name, registry["confoglcompmod"].meta["optional_dependencies"])
+            self.assertIn(item.meta["version"], (item.root / "src/smsdk_config.h").read_text())
+
     def test_extension_public_headers(self):
         for name, headers in [
             ("actions", ["actions", "actions_constructor", "actions_processors"]),

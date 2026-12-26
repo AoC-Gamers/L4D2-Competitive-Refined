@@ -16,7 +16,7 @@ Load L4D2Lib after Left 4 DHooks, before any map consumer. It reads the profile 
 
 The selected `cfg/cfgogl/<profile>/mapinfo.txt` takes precedence over [the default file](configs/l4d2lib/mapinfo.txt). The default also works without Confogl. A missing map in a selected file uses caller defaults and the four-medkit start heuristic. It never inherits the previous map. A file that cannot be parsed disables overrides and logs an error. Admin edits write to the selected file and restore the current map cursor.
 
-See the [changelog](CHANGELOG.md) and [runtime check](../../tests/mapinfo/README.md).
+See the [changelog](CHANGELOG.md).
 
 The package includes [configs](configs/).
 

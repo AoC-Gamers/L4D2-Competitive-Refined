@@ -51,7 +51,7 @@ The [setup script](../scripts/deps/sourcemod.py) checks each official SourceMod 
 
 ## Hibernation Manager on Linux
 
-`make deps-extensions` resolves the `public/safetyhook` Git revision in the verified SourceMod SDK. It checks out that exact revision, including Zydis, into `deps/native/safetyhook`. The offline build verifies the checkout before compiling [Hibernation Manager](../extensions/l4d2_hibernation/README.md). After `make deps`, run `make test-hibernation` to check the platform contract, compile both SourcePawn probes and exercise the native transition policy and simulate engine binding failures across builds.
+`make deps-extensions` resolves the `public/safetyhook` Git revision in the verified SourceMod SDK. It checks out that exact revision, including Zydis, into `deps/native/safetyhook`. The offline build verifies the checkout before compiling [Hibernation Manager](../extensions/l4d2_hibernation/README.md).
 
 ## Build targets
 
@@ -93,6 +93,10 @@ The [Makefile](../Makefile) compiles [l4d2_fix_ladder_collision.sp](../plugins/l
 5. Review new and changed files with `git status --short`. Keep generated binaries and local tools out of commits.
 
 ## Verification
+
+Keep repository tests in `tests/`. They cover build tools, dependencies, CFG composition, packaging and publication. Keep individual plugin and extension tests, runtime simulators and server probes outside this repository.
+
+Run `python3 -m unittest discover -s tests` for the repository suite and `python3 -m unittest discover -s tests/local` for local cache checks. The package tests check platform selection and installed files before CI builds the server ZIP.
 
 | Check | Evidence |
 | --- | --- |

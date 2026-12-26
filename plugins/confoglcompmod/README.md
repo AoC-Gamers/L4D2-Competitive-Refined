@@ -71,9 +71,7 @@ Install [confoglcompmod.phrases.txt](translations/confoglcompmod.phrases.txt) in
 
 Defer expensive map-specific work to `LGO_OnMatchModeReady(config)`. Confogl sends it once per configured map after both the profile execution marker and `OnConfigsExecuted`. When the initial restart is disabled, the original map can become ready. A missing profile CFG with no fallback leaves the mode configuring. This signal covers configuration timing, independently of command success, ReadyUp and process restarts.
 
-For plugins that load after the forward, check `LGO_IsMatchReady()` in `OnConfigsExecuted`. It returns true only in `LGO_Match_Ready`. Share an initialization guard between both paths and clear it on map start and mode unload. Optional consumers track the library separately. See the [test consumer](../../tests/confogl/readiness.sp) for both paths. Install the 3.0.0 provider before consumers that use this native.
-
-On a disposable server, compile the test consumer to two distinct SMX files under `plugins/optional/`. Load one alongside L4D2Lib in the profile's general fixes and the other after Confogl in its plugin list. Run `sm_forcematch zm1v1 c9m1_alleys` from another map. Expect one loaded and one initialized message per copy, with initialization only on `c9m1_alleys`. Repeat from an unloaded state with `sm_cvar confogl_match_restart 0` and `sm_forcematch zm1v1` to check initialization on the current map.
+For plugins that load after the forward, check `LGO_IsMatchReady()` in `OnConfigsExecuted`. It returns true only in `LGO_Match_Ready`. Share an initialization guard between both paths and clear it on map start and mode unload. Optional consumers track the library separately. On resume, check the current state in case the forward fired during the pause. Install the 3.0.0 provider before consumers that use this native.
 
 Standalone-capable consumers can call `LGO_CanInitializeMap(hasConfogl)` in `OnConfigsExecuted`. Pass library availability tracked with `OnAllPluginsLoaded`, `OnLibraryAdded` and `OnLibraryRemoved`. During a profile change the new provider may still be loading. The helper checks Confogl's handoff flag while the library is absent, so a transient gap does not trigger standalone initialization. With a provider it accepts only unloaded and ready states. Use the same guarded initialization from `LGO_OnMatchModeReady`. See [ReadyUp](../readyup/scripting/readyup.sp) and [Melee in the Saferoom](../MeleeInTheSafeRoom/scripting/MeleeInTheSafeRoom.sp).
 
@@ -103,17 +101,6 @@ Confogl handles `mp_gamemode` first because the engine can reset other settings 
 
 Keep direct assignments out of the off CFG. Update both SMX files together. Without the Plugin Manager handoff API, Confogl restores all settings during unload. If a transition fails before the replacement claims the saved values, Confogl or Plugin Manager restores them.
 
-### Test a late provider
-
-On a disposable server, compile and load [servercheck.sp](../../tests/confogl/servercheck.sp) and add `pm_protect servercheck.smx` to the test copy of `cfg/protectedplugins.cfg`. Add these lines to the test copy of `cfg/confogl_personalize.cfg`.
-
-```text
-confogl_addcvar refined_probe_early 20
-confogl_addcvar refined_probe_late 40
-```
-
-Run `sm_forcematch zm1v1` and wait until ready. Run `servercheck start` to change the first value and create the second ConVar. Run `changelevel c9m1_alleys`, wait until ready and run `servercheck map`. After `sm_resetmatch` and the plugin refresh, run `servercheck reset`. Expect three passes, including restoration of the original values 10 and 30.
-
 ## Empty server policy
 
 The last human disconnect starts one 60-second SourceMod timer. It survives map changes. A human connection cancels it. `LGO_GetAutoUnloadRemaining()` returns seconds rounded up to the next check or -1 when idle. This is server timer time, which can stop during hibernation.
@@ -132,7 +119,6 @@ Check restoration immediately before sleep. L4D2 can reset ConVars again during 
 
 Confogl 3.0.0 removes internal ScoreMod. See the [changelog](CHANGELOG.md) for migration. The [SirPlease profiles](../../cfg/README.md#competitive-profiles) use [Scoremod+](../l4d2_hybrid_scoremod/README.md) for bonus commands. The AoC profiles use game scoring.
 
-After `make deps` on Linux x86_64, run `make test-confogl` and `make validate-cfg`. The tests compile required and optional consumers and exercise the match module in the SourcePawn VM with simulated engine calls and a controlled clock. Check actual plugin replacement, map transitions and hibernation separately on an isolated server.
 
 ## Credits and source code
 

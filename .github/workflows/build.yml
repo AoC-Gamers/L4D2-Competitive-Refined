@@ -154,9 +154,6 @@ jobs:
         run: make -j${{ steps.parallel.outputs.jobs }} deps
       - name: Build all components
         run: make -j${{ steps.parallel.outputs.jobs }} build
-      - name: Test Hibernation Manager policy and API
-        if: matrix.platform == 'linux'
-        run: make test-hibernation
       - name: Package existing build outputs
         run: make -o build package
       - name: Validate the ZIP

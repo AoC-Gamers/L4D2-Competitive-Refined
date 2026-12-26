@@ -66,11 +66,3 @@ validate-artifact:
 
 test-linux-compat:
 	@bash scripts/ci/test-linux-compat.sh
-
-.PHONY: test-confogl
-test-confogl:
-	@$(PYTHON) -m unittest discover -s tests -p "test_confogl.py" -v
-
-.PHONY: test-hibernation
-test-hibernation:
-	@$(PYTHON) -m unittest discover -s tests -p "test_hibernation.py" -v

@@ -16,11 +16,11 @@ The extension calls `build_number` only when the address matches the expected en
 
 A symbol match alone cannot establish behavioral compatibility. After engine updates, verify the veto, wake and sleep cycle on a disposable server. The optional SourceTV path additionally checks the bot disconnect site and HLTV client identification. Verify these again after an engine or SourceMod update.
 
-Run `make deps`, `make build-extensions` and `make test-hibernation` on Linux. The build uses the SafetyHook revision referenced by the pinned SourceMod SDK, including its bundled Zydis. The policy tests and SourcePawn probes stay outside the server ZIP. Test [the cycle probe](../../tests/hibernation/cycle.sp) only on an empty disposable server. It explicitly requests wake and sleep transitions.
+Run `make deps` and `make build-extensions` on Linux. The build uses the SafetyHook revision referenced by the pinned SourceMod SDK, including its bundled Zydis.
 
 ## Credits and source code
 
-[AoC-Gamers, L4D2 Hibernation Manager at c0514fae](https://github.com/AoC-Gamers/L4D2-Hibernation-Manager/tree/c0514faee11df51a5eb53280f433e08677ea0453). Refined builds the imported sources with its own SDK layout. Version 0.4.1 includes the same compatibility checks and tests as the local standalone extension, based on this original import.
+[AoC-Gamers, L4D2 Hibernation Manager at c0514fae](https://github.com/AoC-Gamers/L4D2-Hibernation-Manager/tree/c0514faee11df51a5eb53280f433e08677ea0453). Refined builds the imported sources with its own SDK layout. Version 0.4.1 includes the same compatibility checks as the local standalone extension, based on this original import.
 
 ## Licenses and notices
 

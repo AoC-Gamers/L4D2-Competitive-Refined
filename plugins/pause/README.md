@@ -39,8 +39,6 @@ The owner may update up to 191 bytes of status through `Pause_SetPanelText(id, t
 
 ## Verification
 
-Run `make deps` and `python3 -m unittest discover -s tests -p test_pause.py` on Linux x86-64. The tests execute compiled SourcePawn with simulated game calls and compile both required and optional consumers. On a test server, check the panel, admin takeover during countdown, owner unload and the actual engine pause state.
-
 Use the Core request target while pause listeners are active. Preserve the spectator transition timer and SourceMod admin targeting rules. Load [Core](../callvote_core/README.md) and [Manager](../callvote_manager/README.md) first.
 
 ## Credits and source code
