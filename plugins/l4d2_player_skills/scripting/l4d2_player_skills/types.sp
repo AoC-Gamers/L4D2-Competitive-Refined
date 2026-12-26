@@ -658,7 +658,9 @@ enum struct L4D2TankControlEntry
 
 enum struct L4D2TankSessionData
 {
-	int lifecycleId;
+	int lifecycleId; // Tank Control ID only. Untracked Tanks use zero.
+	int replacementUserid;
+	bool deathConfirmed;
 	TankControlStartReason startReason;
 	int parentTankId;
 	bool isSubstitute;
@@ -680,6 +682,8 @@ enum struct L4D2TankSessionData
 	void Reset()
 	{
 		this.lifecycleId = 0;
+		this.replacementUserid = 0;
+		this.deathConfirmed = false;
 		this.startReason = TankControlStart_Unknown;
 		this.parentTankId = 0;
 		this.isSubstitute = false;

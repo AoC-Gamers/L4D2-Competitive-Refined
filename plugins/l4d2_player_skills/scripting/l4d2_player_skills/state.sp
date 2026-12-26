@@ -8,7 +8,6 @@ PlayerSkillsIdentityEntry g_IdentityCache[MAXPLAYERS + 1];
 PlayerSkillsRuntimeState g_Runtime;
 
 int	g_iBossSerial		= 0;
-int g_iTankLifecycleSerial = 0;
 int	g_iEventSerial		= 0;
 int	g_iNextEventSlot	= 0;
 int g_iSkillSummarySerial	= 0;

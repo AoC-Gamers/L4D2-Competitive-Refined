@@ -94,6 +94,14 @@ void Lifecycle_OnLibraryAdded(const char[] name)
 void Lifecycle_OnLibraryRemoved(const char[] name)
 {
 	g_Runtime.SetLibraryAvailability(name, false);
+	if (StrEqual(name, LIBRARY_L4D_TANK_CONTROL_EQ))
+	{
+		// A reloaded provider can issue the same IDs for different Tanks.
+		for (int index = 0; index < L4D2_SKILLS_MAX_BOSSES; index++)
+		{
+			g_BossSessions[index].tank.lifecycleId = 0;
+		}
+	}
 }
 
 void Lifecycle_OnMapStart()

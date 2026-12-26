@@ -135,6 +135,17 @@ void Boss_OnRoundEnd()
 			continue;
 		}
 
+		// A confirmed death can precede the round boundary in the same frame.
+		if (g_BossSessions[index].type == L4D2Boss_Tank && g_BossSessions[index].tank.deathConfirmed)
+		{
+			Boss_FinishTankDeath(index, 0);
+			if (epoch != g_Runtime.lifecycleEpoch)
+			{
+				return;
+			}
+			continue;
+		}
+
 		g_BossSessions[index].state = L4D2BossState_Escaped;
 		if (g_BossSessions[index].type == L4D2Boss_Tank)
 		{

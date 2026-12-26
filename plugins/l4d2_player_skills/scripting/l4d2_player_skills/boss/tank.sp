@@ -290,25 +290,55 @@ void Boss_OnReplaceTank(int tank, int newtank)
 		sessionIndex = Boss_FindTankSessionByUserid(GetClientUserId(tank));
 	}
 
-	if (sessionIndex == -1)
+	if (!IsValidTank(newtank) || !IsPlayerAlive(newtank))
 	{
-		if (!IsValidTank(newtank))
+		// ReplaceTank runs before the receiver spawns. Direct passes can skip tank_spawn.
+		if (sessionIndex != -1 && g_BossSessions[sessionIndex].tank.lifecycleId == 0
+			&& IsValidInfected(newtank))
 		{
-			return;
+			g_BossSessions[sessionIndex].tank.replacementUserid = GetClientUserId(newtank);
+			RequestFrame(Boss_ConfirmTankReplacement, g_BossSessions[sessionIndex].id);
 		}
-
-		sessionIndex = Boss_EnsureTankSession(newtank);
-		if (sessionIndex == -1)
-		{
-			return;
-		}
+		return;
 	}
 
-	if (!IsValidTank(newtank))
+	if (sessionIndex == -1)
+	{
+		sessionIndex = Boss_EnsureTankSession(newtank);
+	}
+	if (sessionIndex != -1)
+	{
+		Boss_TransferTankSession(sessionIndex, newtank);
+	}
+}
+
+static bool Boss_CanTransferTankSession(int index)
+{
+	int previous = GetClientOfUserId(g_BossSessions[index].userid);
+	return !g_BossSessions[index].tank.deathConfirmed
+		&& (!IsValidTank(previous) || !IsPlayerAlive(previous));
+}
+
+void Boss_ConfirmTankReplacement(int sessionId)
+{
+	int index = API_GetBossSessionIndexById(sessionId);
+	if (index == -1 || g_BossSessions[index].state != L4D2BossState_Active)
 	{
 		return;
 	}
 
+	int target = GetClientOfUserId(g_BossSessions[index].tank.replacementUserid);
+	g_BossSessions[index].tank.replacementUserid = 0;
+	if (Skills_IsEnabled() && IsValidTank(target) && IsPlayerAlive(target) && Boss_CanTransferTankSession(index))
+	{
+		Boss_TransferTankSession(index, target);
+	}
+}
+
+static void Boss_TransferTankSession(int sessionIndex, int newtank)
+{
+	int tank = g_BossSessions[sessionIndex].entity;
+	g_BossSessions[sessionIndex].tank.replacementUserid = 0;
 	L4D2BossSession(sessionIndex).CancelPendingTankBotControl();
 	L4D2BossSession(sessionIndex).RefreshOwner(newtank);
 	if (IsFakeClient(newtank))
@@ -630,44 +660,67 @@ void Boss_EventPlayerHurt(Event event)
 
 void Boss_EventPlayerDeath(Event event)
 {
-	if (!Skills_IsEnabled())
+	// An outgoing controller can die with abort=1 before the receiver spawns.
+	if (!Skills_IsEnabled() || event.GetBool("abort"))
 	{
 		return;
 	}
 
-	int victim = GetClientOfUserId(event.GetInt("userid"));
-	if (!IsValidInfected(victim) || L4D2_GetPlayerZombieClass(victim) != L4D2ZombieClass_Tank)
+	int userid = event.GetInt("userid");
+	if (userid <= 0)
 	{
 		return;
 	}
 
-	int sessionIndex = Boss_FindTankSessionByUserid(event.GetInt("userid"));
-	if (sessionIndex == -1)
+	// Never create a session from a late death for a previous controller.
+	int index = Boss_FindTankSessionByUserid(userid);
+	if (index != -1 && (g_BossSessions[index].tank.deathConfirmed || IsValidTank(GetClientOfUserId(userid))))
 	{
-		sessionIndex = Boss_FindTankSessionByUserid(GetClientUserId(victim));
+		Boss_FinishTankDeath(index, GetClientOfUserId(event.GetInt("attacker")));
 	}
+}
 
-	if (sessionIndex == -1)
-	{
-		sessionIndex = Boss_FindTankSessionByClient(victim);
-	}
-
-	if (sessionIndex == -1)
-	{
-		sessionIndex = Boss_EnsureTankSession(victim);
-	}
-
-	if (sessionIndex == -1)
+void Boss_OnTankControlDeath(int tankId)
+{
+	int index = Boss_FindTankSessionByLifecycleId(tankId);
+	if (index == -1 || g_BossSessions[index].tank.deathConfirmed)
 	{
 		return;
 	}
 
-	Boss_CreateTankDeadEvent(sessionIndex, GetClientOfUserId(event.GetInt("attacker")));
+	// Both plugins hook player_death post. Give the game event first claim on
+	// killer credit, even when Tank Control runs first or no client remains.
+	g_BossSessions[index].tank.deathConfirmed = true;
+	RequestFrame(Boss_ResolveTankControlDeath, g_BossSessions[index].id);
+}
 
+void Boss_ResolveTankControlDeath(int sessionId)
+{
+	int index = API_GetBossSessionIndexById(sessionId);
+	if (index != -1 && g_BossSessions[index].tank.deathConfirmed)
+	{
+		Boss_FinishTankDeath(index, 0);
+	}
+}
+
+void Boss_FinishTankDeath(int sessionIndex, int killer)
+{
+	if (g_BossSessions[sessionIndex].state != L4D2BossState_Active)
+	{
+		return;
+	}
+
+	int sessionId = g_BossSessions[sessionIndex].id;
+	int epoch = g_Runtime.lifecycleEpoch;
+	g_BossSessions[sessionIndex].tank.deathConfirmed = false;
 	g_BossSessions[sessionIndex].lastHealth = 0;
 	g_BossSessions[sessionIndex].state = L4D2BossState_Dead;
 	g_BossSessions[sessionIndex].tank.endReason = L4D2TankSessionEnd_TankDead;
-	Boss_FinalizeSession(sessionIndex);
+	Boss_CreateTankDeadEvent(sessionIndex, killer);
+	if (Boss_IsFinalizationContextCurrent(sessionIndex, sessionId, epoch))
+	{
+		Boss_FinalizeSession(sessionIndex);
+	}
 }
 
 void Boss_RecordTankLedgeHang(int attacker)
@@ -687,16 +740,26 @@ void Boss_RecordTankLedgeHang(int attacker)
 	g_BossSessions[sessionIndex].tank.ledgeHangs++;
 }
 
-int Boss_EnsureTankSession(int client)
+int Boss_EnsureTankSession(int client, int tankId = 0)
 {
-	if (IsValidClient(client))
+	if (!IsValidClient(client))
 	{
-		Boss_HookTankDamageClient(client);
+		return -1;
 	}
 
+	Boss_HookTankDamageClient(client);
 	int userid = GetClientUserId(client);
+	// Late damage hooks can still refer to the outgoing controller after a pass.
+	if (!IsPlayerAlive(client))
+	{
+		return Boss_FindTankSessionByUserid(userid);
+	}
+
 	bool hasTankControlEq = Skills_HasTankControlEq();
-	int tankId = hasTankControlEq ? TankControl_GetClientTankId(client) : 0;
+	if (tankId <= 0 && hasTankControlEq)
+	{
+		tankId = TankControl_GetClientTankId(client);
+	}
 
 	Skills_Debug(PlayerSkillsDebug_Boss,
 		"EnsureTankSession enter. client=%d userid=%d fake=%d tank_id=%d entity=%d tank_control=%d",
@@ -707,75 +770,72 @@ int Boss_EnsureTankSession(int client)
 		client,
 		hasTankControlEq);
 
-	int sessionIndex = Boss_FindTankSessionByUserid(userid);
-	if (sessionIndex != -1)
+	int sessionIndex = Boss_FindTankSessionByLifecycleId(tankId);
+	if (sessionIndex == -1)
 	{
-		if (tankId > 0)
+		sessionIndex = Boss_FindTankSessionByUserid(userid);
+	}
+	if (sessionIndex == -1)
+	{
+		sessionIndex = Boss_FindTankSessionByClient(client);
+	}
+	if (sessionIndex == -1 && IsValidTank(client))
+	{
+		// A spawn or damage callback may precede the next-frame confirmation.
+		for (int index = 0; index < L4D2_SKILLS_MAX_BOSSES; index++)
 		{
-			Boss_UpdateTankSessionTankControlMetadata(sessionIndex, tankId);
+			if (g_BossSessions[index].state == L4D2BossState_Active
+				&& g_BossSessions[index].type == L4D2Boss_Tank
+				&& g_BossSessions[index].tank.replacementUserid == userid
+				&& Boss_CanTransferTankSession(index))
+			{
+				Boss_TransferTankSession(index, client);
+				sessionIndex = index;
+				break;
+			}
 		}
-
-		Skills_Debug(PlayerSkillsDebug_Boss, "EnsureTankSession matched by userid. session=%d client=%d userid=%d", g_BossSessions[sessionIndex].id, client, userid);
-		L4D2BossSession(sessionIndex).RefreshOwner(client);
-		Boss_MaybeMergePendingTankTransitionIntoSession(sessionIndex);
-		return sessionIndex;
 	}
 
-	sessionIndex = Boss_FindTankSessionByClient(client);
-	if (sessionIndex != -1)
+	if (sessionIndex != -1 && g_BossSessions[sessionIndex].tank.deathConfirmed)
 	{
-		if (tankId > 0)
+		if (tankId <= 0 || tankId == g_BossSessions[sessionIndex].tank.lifecycleId)
 		{
-			Boss_UpdateTankSessionTankControlMetadata(sessionIndex, tankId);
-		}
-
-		Skills_Debug(PlayerSkillsDebug_Boss, "EnsureTankSession matched by client. session=%d client=%d userid=%d", g_BossSessions[sessionIndex].id, client, userid);
-		L4D2BossSession(sessionIndex).RefreshOwner(client);
-		Boss_MaybeMergePendingTankTransitionIntoSession(sessionIndex);
-		return sessionIndex;
-	}
-
-	if (tankId > 0)
-	{
-		sessionIndex = Boss_FindTankSessionByLifecycleId(tankId);
-		if (sessionIndex != -1)
-		{
-			Boss_UpdateTankSessionTankControlMetadata(sessionIndex, tankId);
-			L4D2BossSession(sessionIndex).RefreshOwner(client);
-			Skills_Debug(PlayerSkillsDebug_Boss,
-				"Recovered Tank id session. session=%d client=%d userid=%d tank_id=%d olduserid=%d",
-				g_BossSessions[sessionIndex].id,
-				client,
-				userid,
-				tankId,
-				g_BossSessions[sessionIndex].userid);
-			Boss_MaybeMergePendingTankTransitionIntoSession(sessionIndex);
 			return sessionIndex;
 		}
 
-		Skills_Debug(PlayerSkillsDebug_Boss,
-			"EnsureTankSession tank id lookup failed. client=%d userid=%d tank_id=%d",
-			client,
-			userid,
-			tankId);
+		// A substitute may reuse the controller before the deferred death runs.
+		Boss_FinishTankDeath(sessionIndex, 0);
+		sessionIndex = -1;
+	}
 
-		if (hasTankControlEq && !Skills_HasTankControlEqSubstituteApi())
+	if (sessionIndex != -1)
+	{
+		if (tankId > 0)
 		{
-			sessionIndex = Boss_FindSingleActiveTankSession();
-			if (sessionIndex != -1)
-			{
-				Boss_UpdateTankSessionTankControlMetadata(sessionIndex, tankId);
-				Skills_Debug(PlayerSkillsDebug_Boss,
-					"Recovered Tank sole active session after tank id mismatch. session=%d client=%d userid=%d old_tank_id=%d new_tank_id=%d",
-					g_BossSessions[sessionIndex].id,
-					client,
-					userid,
-					g_BossSessions[sessionIndex].tank.lifecycleId,
-					tankId);
-				L4D2BossSession(sessionIndex).RefreshOwner(client);
-				Boss_MaybeMergePendingTankTransitionIntoSession(sessionIndex);
-				return sessionIndex;
-			}
+			Boss_UpdateTankSessionTankControlMetadata(sessionIndex, tankId);
+		}
+
+		L4D2BossSession(sessionIndex).RefreshOwner(client);
+		Boss_MaybeMergePendingTankTransitionIntoSession(sessionIndex);
+		return sessionIndex;
+	}
+
+	if (tankId > 0 && hasTankControlEq && !Skills_HasTankControlEqSubstituteApi())
+	{
+		sessionIndex = Boss_FindSingleActiveTankSession();
+		if (sessionIndex != -1)
+		{
+			Skills_Debug(PlayerSkillsDebug_Boss,
+				"Recovered Tank sole active session after tank id mismatch. session=%d client=%d userid=%d old_tank_id=%d new_tank_id=%d",
+				g_BossSessions[sessionIndex].id,
+				client,
+				userid,
+				g_BossSessions[sessionIndex].tank.lifecycleId,
+				tankId);
+			Boss_UpdateTankSessionTankControlMetadata(sessionIndex, tankId);
+			L4D2BossSession(sessionIndex).RefreshOwner(client);
+			Boss_MaybeMergePendingTankTransitionIntoSession(sessionIndex);
+			return sessionIndex;
 		}
 	}
 

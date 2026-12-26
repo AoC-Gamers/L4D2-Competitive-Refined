@@ -86,10 +86,6 @@ methodmap L4D2BossSession
 		g_BossSessions[index].startedAt	 = GetGameTime();
 		g_BossSessions[index].closedAt	 = 0.0;
 		g_BossSessions[index].printed	 = false;
-		if (type == L4D2Boss_Tank)
-		{
-			g_BossSessions[index].tank.lifecycleId = ++g_iTankLifecycleSerial;
-		}
 
 		int client						 = GetClientOfUserId(userid);
 		if (IsValidClient(client))

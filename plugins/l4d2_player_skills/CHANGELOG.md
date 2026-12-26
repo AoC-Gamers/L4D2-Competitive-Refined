@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.2 — 2026-12-26
+
+- Keep Tank damage and control history across aborted deaths during transfers, including direct passes without Tank Control EQ.
+- Reconcile `TankControl_OnTankEnded` with `player_death` once per Tank. Preserve survivor kill credit and let the round lifecycle determine wipes and escapes.
+
 ## 1.2.1 — 2026-12-26
 
 - Use the required Left 4 DHooks natives directly for game mode and safe area checks. Keep one pending update for mode changes and Player Stats transitions.

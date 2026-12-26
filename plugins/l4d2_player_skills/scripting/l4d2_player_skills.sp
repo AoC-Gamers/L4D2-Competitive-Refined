@@ -30,7 +30,7 @@ public Plugin myinfo =
 	name		= "L4D2 Player Skills",
 	author		= "lechuga",
 	description = "Skill detection, boss damage tracking and public API for competitive L4D2.",
-	version		= "1.2.1",
+	version		= "1.2.2",
 	url			= "https://github.com/AoC-Gamers/L4D2-Player-Skills"
 };
 
@@ -534,7 +534,7 @@ public void TankControl_OnTankStarted(int tankId, int client, bool isBot)
 		client,
 		isBot);
 
-	Boss_EnsureTankSession(client);
+	Boss_EnsureTankSession(client, tankId);
 }
 
 public void TankControl_OnTankStartedEx(int tankId, int client, bool isBot, TankControlStartReason startReason, int parentTankId)
@@ -552,7 +552,7 @@ public void TankControl_OnTankStartedEx(int tankId, int client, bool isBot, Tank
 		startReason,
 		parentTankId);
 
-	Boss_EnsureTankSession(client);
+	Boss_EnsureTankSession(client, tankId);
 }
 
 public void TankControl_OnTankControlChanged(int tankId, int oldClient, int newClient, bool oldWasBot, bool newWasBot)
@@ -570,7 +570,16 @@ public void TankControl_OnTankControlChanged(int tankId, int oldClient, int newC
 		oldWasBot,
 		newWasBot);
 
-	Boss_EnsureTankSession(newClient);
+	Boss_EnsureTankSession(newClient, tankId);
+}
+
+public void TankControl_OnTankEnded(int tankId, TankControlEndReason reason)
+{
+	// The round lifecycle owns wipes and escapes, including Player Stats boundaries.
+	if (reason == TankControlEnd_TankDied && Skills_IsRoundLive())
+	{
+		Boss_OnTankControlDeath(tankId);
+	}
 }
 
 void Event_RoundEnd(Event event, const char[] name, bool dontBroadcast)
