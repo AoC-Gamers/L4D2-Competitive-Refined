@@ -10,11 +10,13 @@ Public API files include [holdout_bonus.inc](scripting/include/holdout_bonus.inc
 
 Required providers declared by the SMX include `l4d2_penalty_bonus.smx`, `left4dhooks.smx`, `sdkhooks.ext`, `sdktools.ext`.
 
-Optional providers declared by the SMX include `readyup.smx`.
+Optional providers declared by the SMX include `pause.smx`, `readyup.smx`.
 
 The package includes [configs](configs/).
 
 Load `l4d2_penalty_bonus` before this plugin.
+
+[Changelog](CHANGELOG.md)
 
 ## Credits and source code
 

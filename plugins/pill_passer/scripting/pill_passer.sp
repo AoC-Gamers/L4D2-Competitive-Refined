@@ -15,7 +15,7 @@ public Plugin myinfo =
 	name = "Easier Pill Passer",
 	author = "CanadaRox, A1m`, Forgetest",
 	description = "Lets players pass pills and adrenaline with +reload when they are holding one of those items",
-	version = "1.6.3",
+	version = "1.6.4",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
@@ -70,18 +70,18 @@ public void OnPluginStart()
 
 public void OnAllPluginsLoaded()
 {
-	g_bLagCompAvailable = LibraryExists("l4d2_lagcomp_manager");
+	g_bLagCompAvailable = LibraryExists(L4D2_LAGCOMP_MANAGER_LIBRARY);
 }
 
 public void OnLibraryAdded(const char[] name)
 {
-	if (strcmp(name, "l4d2_lagcomp_manager") == 0)
+	if (strcmp(name, L4D2_LAGCOMP_MANAGER_LIBRARY) == 0)
 		g_bLagCompAvailable = true;
 }
 
 public void OnLibraryRemoved(const char[] name)
 {
-	if (strcmp(name, "l4d2_lagcomp_manager") == 0)
+	if (strcmp(name, L4D2_LAGCOMP_MANAGER_LIBRARY) == 0)
 		g_bLagCompAvailable = false;
 }
 

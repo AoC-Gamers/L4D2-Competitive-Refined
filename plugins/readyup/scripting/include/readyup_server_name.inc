@@ -22,6 +22,10 @@ static bool ReadPanelNameSource(const char[] source, char[] name, int size)
 /**
  * Resolve once per panel refresh, outside the recipient loop. A profile or
  * name provider can load after the panel opens. Pause also runs without ReadyUp.
+ *
+ * @param selector        ConVar naming the preferred source, or null for the default lookup.
+ * @param name            Receives the server name, or an empty string if unavailable.
+ * @param size            Output buffer size, including the null terminator.
  */
 stock void ReadyUp_GetPanelServerName(ConVar selector, char[] name, int size)
 {

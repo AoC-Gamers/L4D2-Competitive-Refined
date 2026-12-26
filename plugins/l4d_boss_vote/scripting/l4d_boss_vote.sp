@@ -11,7 +11,7 @@
 #include <l4d2_boss_percents>
 #include <witch_and_tankifier>
 
-#define PLUGIN_VERSION "3.2.8"
+#define PLUGIN_VERSION "3.2.10"
 
 public Plugin myinfo =
 {
@@ -35,6 +35,12 @@ bool
 int
 	bv_iTank,
 	bv_iWitch;
+
+public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int errMax)
+{
+	RegPluginLibrary("l4d_boss_vote");
+	return APLRes_Success;
+}
 
 public void OnPluginStart()
 {

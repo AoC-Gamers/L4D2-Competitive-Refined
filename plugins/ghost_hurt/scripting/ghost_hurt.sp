@@ -3,8 +3,15 @@
 
 #include <sourcemod>
 #include <sdktools>
+#undef REQUIRE_EXTENSIONS
+#undef AUTOLOAD_EXTENSIONS
+#include <left4dhooks>
+#define AUTOLOAD_EXTENSIONS
+#define REQUIRE_EXTENSIONS
+
 #undef REQUIRE_PLUGIN
 #include <readyup>
+#define REQUIRE_PLUGIN
 
 ConVar
 	g_hGhostHurtType = null;
@@ -17,7 +24,7 @@ public Plugin myinfo =
 	name = "Ghost Hurt Management",
 	author = "Jacob",
 	description = "Allows for modifications of trigger_hurt_ghost",
-	version = "1.1",
+	version = "1.1.2",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
@@ -32,19 +39,19 @@ public void OnPluginStart()
 
 public void OnAllPluginsLoaded()
 {
-	g_bReadyUpAvailable = LibraryExists("readyup");
+	g_bReadyUpAvailable = LibraryExists(READYUP_LIBRARY);
 }
 
 public void OnLibraryRemoved(const char[] sName)
 {
-	if (strcmp(sName, "readyup", true) == 0) {
+	if (strcmp(sName, READYUP_LIBRARY, true) == 0) {
 		g_bReadyUpAvailable = false;
 	}
 }
 
 public void OnLibraryAdded(const char[] sName)
 {
-	if (strcmp(sName, "readyup", true) == 0) {
+	if (strcmp(sName, READYUP_LIBRARY, true) == 0) {
 		g_bReadyUpAvailable = true;
 	}
 }

@@ -39,7 +39,7 @@ public Plugin myinfo =
     name = "Pause plugin",
     author = "CanadaRox, Sir, Forgetest, A1m`",
     description = "Adds pause functionality without breaking pauses, also prevents SI from spawning because of the Pause.",
-    version = "6.12.6",
+    version = "6.12.7",
     url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
@@ -109,7 +109,7 @@ public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max
     pauseForward = CreateGlobalForward("OnPause", ET_Ignore);
     unpauseForward = CreateGlobalForward("OnUnpause", ET_Ignore);
 
-    RegPluginLibrary("pause");
+    RegPluginLibrary(PAUSE_LIBRARY);
     return APLRes_Success;
 }
 
@@ -155,9 +155,9 @@ public void OnPluginStart()
 // Readyup Available
 // ======================================
 
-public void OnAllPluginsLoaded() { readyUpIsAvailable = LibraryExists("readyup"); }
-public void OnLibraryAdded(const char[] name) { if (StrEqual(name, "readyup")) readyUpIsAvailable = true; }
-public void OnLibraryRemoved(const char[] name) { if (StrEqual(name, "readyup")) readyUpIsAvailable = false; }
+public void OnAllPluginsLoaded() { readyUpIsAvailable = LibraryExists(READYUP_LIBRARY); }
+public void OnLibraryAdded(const char[] name) { if (StrEqual(name, READYUP_LIBRARY)) readyUpIsAvailable = true; }
+public void OnLibraryRemoved(const char[] name) { if (StrEqual(name, READYUP_LIBRARY)) readyUpIsAvailable = false; }
 
 // ======================================
 // Forwards

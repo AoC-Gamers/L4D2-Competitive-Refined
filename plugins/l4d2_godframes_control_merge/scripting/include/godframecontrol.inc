@@ -3,19 +3,20 @@
 #endif
 #define _godframecontrol_included_
 
+#define GODFRAMECONTROL_LIBRARY "l4d2_godframes_control_merge"
+
 /**
- * Gives a specified client god frames for x amount of time
+ * Grants temporary damage immunity to a player.
  *
- * @param client   	The client to give godframes to.
- * @param time   	Amount of times the godframes will last.
- * @param time   	The ZClass of the attacker.
- * @return          True if successful, false otherwise.
+ * @param client          Client index of the recipient.
+ * @param time            Duration in seconds.
+ * @param zclass          Zombie class of the attacker.
  */
 native void GiveClientGodFrames(int client, float time, int zclass);
 
 public SharedPlugin __pl_godframecontrol =
 {
-	name = "l4d2_godframes_control_merge",
+	name = GODFRAMECONTROL_LIBRARY,
 	file = "l4d2_godframes_control_merge.smx",
 #if defined REQUIRE_PLUGIN
 	required = 1,

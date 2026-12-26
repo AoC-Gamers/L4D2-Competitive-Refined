@@ -1,10 +1,11 @@
 {
   "name": "Ghost Hurt Management",
-  "version": "1.1",
+  "version": "1.1.2",
   "tags": [
     "infected"
   ],
   "dependencies": [
+    "left4dhooks",
     "readyup"
   ],
   "install": "optional"

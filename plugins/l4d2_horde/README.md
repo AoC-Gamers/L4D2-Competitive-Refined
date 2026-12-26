@@ -4,11 +4,13 @@ Modifies Event Horde sizes and stops it completely during Tank.
 
 Build with `make deps-smx` and `make build-smx` from the repository root. The server ZIP installs `addons/sourcemod/plugins/optional/l4d2_horde.smx` under `competitive/`.
 
-Required providers declared by the SMX include `l4d2lib.smx`, `left4dhooks.smx`, `sdkhooks.ext`, `sdktools.ext`.
+Required providers declared by the SMX include `left4dhooks.smx`, `sdkhooks.ext`, `sdktools.ext`.
 
 The package includes [gamedata](gamedata/).
 
 Keep [left4dhooks.l4d2.txt](../left4dhooks/gamedata/left4dhooks.l4d2.txt) from `left4dhooks` installed. Sharing this file alone does not require loading its owner.
+
+[Changelog](CHANGELOG.md)
 
 ## Credits and source code
 

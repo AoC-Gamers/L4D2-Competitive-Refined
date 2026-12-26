@@ -28,7 +28,7 @@
 #define REQUIRE_PLUGIN
 #pragma semicolon 1
 
-#define PLUGIN_VERSION "1.0.1"
+#define PLUGIN_VERSION "1.0.2"
 #define M60_CLASS "weapon_rifle_m60"
 
 //GUNS
@@ -103,17 +103,17 @@ bool g_Configured;
 
 public void OnAllPluginsLoaded()
 {
-	g_HasConfogl = LibraryExists("confogl");
+	g_HasConfogl = LibraryExists(CONFOGL_LIBRARY);
 }
 
 public void OnLibraryAdded(const char[] name)
 {
-	if (StrEqual(name, "confogl")) g_HasConfogl = true;
+	if (StrEqual(name, CONFOGL_LIBRARY)) g_HasConfogl = true;
 }
 
 public void OnLibraryRemoved(const char[] name)
 {
-	if (StrEqual(name, "confogl")) g_HasConfogl = false;
+	if (StrEqual(name, CONFOGL_LIBRARY)) g_HasConfogl = false;
 }
 
 public void OnConfigsExecuted()

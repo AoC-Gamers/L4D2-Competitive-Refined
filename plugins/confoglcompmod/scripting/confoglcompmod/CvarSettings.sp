@@ -55,7 +55,7 @@ void CVS_PrepareChange()
 
 void CVS_CancelChange()
 {
-	if (!LibraryExists("plugin_manager")) return;
+	if (!LibraryExists(PLUGIN_MANAGER_LIBRARY)) return;
 	StringMap originals = PM_TakeConVarRestore();
 	PM_RestoreConVars(originals);
 	delete originals;
@@ -64,7 +64,7 @@ void CVS_CancelChange()
 void CVS_BeginMatch()
 {
 	// Only the instance that queues the new profile can claim the previous settings.
-	if (LibraryExists("plugin_manager")) OriginalValues = PM_TakeConVarRestore();
+	if (LibraryExists(PLUGIN_MANAGER_LIBRARY)) OriginalValues = PM_TakeConVarRestore();
 	if (OriginalValues == null) OriginalValues = new StringMap();
 	settingsRevision++;
 	bCollecting = true;
@@ -217,7 +217,7 @@ static void ClearAllSettings()
 
 	if (OriginalValues != null && OriginalValues.Size > 0)
 	{
-		if (!bChangingProfile || !LibraryExists("plugin_manager") || !PM_DeferConVarRestore(OriginalValues))
+		if (!bChangingProfile || !LibraryExists(PLUGIN_MANAGER_LIBRARY) || !PM_DeferConVarRestore(OriginalValues))
 			PM_RestoreConVars(OriginalValues);
 	}
 	delete OriginalValues;

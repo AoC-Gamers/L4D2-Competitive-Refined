@@ -1,5 +1,10 @@
 # L4D2 Auto-pause changelog
 
+## 2.6.2 — 2026-12-26
+
+- Expose `AUTOPAUSE_LIBRARY` for library lookups. Document public API parameters in the include.
+- Track ReadyUp and Pause through `READYUP_LIBRARY` and `PAUSE_LIBRARY` at startup and when either provider loads or unloads.
+
 ## 2.6.1 — 2026-12-17
 
 - Keep the disconnect classification in the API and server log. Show the reconnection deadline once and avoid repeating the triggering player’s name.

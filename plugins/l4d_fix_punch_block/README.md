@@ -4,9 +4,11 @@ Fix common infected blocking the punch tracing.
 
 Build with `make deps-smx` and `make build-smx` from the repository root. The server ZIP installs `addons/sourcemod/plugins/fixes/l4d_fix_punch_block.smx` under `competitive/`.
 
-Required providers declared by the SMX include `collisionhook.ext`, `left4dhooks.smx`, `sdkhooks.ext`, `sdktools.ext`, `sourcescramble.ext`.
+Required providers declared by the SMX include `collisionhook.ext`, `sdktools.ext`, `sourcescramble.ext`.
 
 The package includes [gamedata](gamedata/).
+
+[Changelog](CHANGELOG.md)
 
 ## Credits and source code
 

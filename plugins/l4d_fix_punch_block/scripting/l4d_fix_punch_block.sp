@@ -4,9 +4,9 @@
 #include <sourcemod>
 #include <sourcescramble>
 #include <collisionhook>
-#include <left4dhooks>
+#include <sdktools>
 
-#define PLUGIN_VERSION "1.2.3"
+#define PLUGIN_VERSION "1.2.4"
 
 public Plugin myinfo =
 {

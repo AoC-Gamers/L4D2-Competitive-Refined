@@ -1,5 +1,9 @@
 # Scavenge GameMode changelog
 
+## 1.2.5 — 2026-12-26
+
+- Use `CONFOGL_LIBRARY` and `READYUP_LIBRARY` for both the initial availability check and subsequent library load and unload callbacks.
+
 ## 1.2.4 — 2026-12-19
 
 - Defer profile limits until Scavenge is configured. Preserve the original class limits through mode votes and restore them on exit.

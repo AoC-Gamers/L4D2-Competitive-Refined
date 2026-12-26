@@ -10,7 +10,11 @@ Server commands include `sm_weapon`, `sm_weapon_attributes_reset`.
 
 Required providers declared by the SMX include `dhooks.ext`, `left4dhooks.smx`, `sdkhooks.ext`, `sdktools.ext`.
 
+Optional providers declared by the SMX include `confoglcompmod.smx`.
+
 The package includes [gamedata](gamedata/).
+
+[Changelog](CHANGELOG.md)
 
 ## Credits and source code
 

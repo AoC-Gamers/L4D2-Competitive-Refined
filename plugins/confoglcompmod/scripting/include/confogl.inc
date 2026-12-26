@@ -29,7 +29,11 @@
  *
  */
 
-#if defined _confogl_included
+#if !defined CONFOGL_LIBRARY
+	#define CONFOGL_LIBRARY "confogl"
+#endif
+
+#if defined _confogl_included || defined CONFOGL_LIBRARY_ONLY
 	#endinput
 #endif
 #define _confogl_included
@@ -256,7 +260,7 @@ native void LGO_ExecuteConfigCfg(const char[] sFileName);
 
 public SharedPlugin __pl_confogl =
 {
-	name = "confogl",
+	name = CONFOGL_LIBRARY,
 	file = "confoglcompmod.smx",
 #if defined REQUIRE_PLUGIN
 	required = 1,

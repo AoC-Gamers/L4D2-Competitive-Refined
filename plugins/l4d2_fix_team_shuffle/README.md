@@ -8,6 +8,8 @@ Public API files include [l4d2_fix_team_shuffle.inc](scripting/include/l4d2_fix_
 
 Required providers declared by the SMX include `left4dhooks.smx`, `sdkhooks.ext`, `sdktools.ext`.
 
+Optional providers declared by the SMX include `readyup.smx`.
+
 The package includes [translations](translations/).
 
 ## Versus map transitions

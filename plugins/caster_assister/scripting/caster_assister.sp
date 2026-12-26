@@ -16,7 +16,7 @@ public Plugin myinfo =
 	name = "Caster Assister",
 	author = "CanadaRox, Sir, Forgetest",
 	description = "Allows spectators to control their own specspeed and move vertically",
-	version = "2.3.2",
+	version = "2.3.3",
 	url = "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 };
 
@@ -37,12 +37,12 @@ public void OnPluginStart()
 
 public void OnAllPluginsLoaded()
 {
-	g_bCasterSystem = LibraryExists("caster_system");
+	g_bCasterSystem = LibraryExists(CASTER_SYSTEM_LIBRARY);
 }
 
 public void OnLibraryAdded(const char[] name)
 {
-	if (StrEqual(name, "caster_system"))
+	if (StrEqual(name, CASTER_SYSTEM_LIBRARY))
 	{
 		g_bCasterSystem = true;
 	}
@@ -50,7 +50,7 @@ public void OnLibraryAdded(const char[] name)
 
 public void OnLibraryRemoved(const char[] name)
 {
-	if (StrEqual(name, "caster_system"))
+	if (StrEqual(name, CASTER_SYSTEM_LIBRARY))
 	{
 		g_bCasterSystem = false;
 	}

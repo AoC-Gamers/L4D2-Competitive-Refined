@@ -3,12 +3,15 @@
 #endif
 #define _specrates_included
 
+#define SPECRATES_LIBRARY "specrates"
+
 enum StatusRates
 {
 	RatesLimit = 0,
 	RatesFree  = 1,
 }
 
+#if !defined SPECRATES_PROVIDER
 /**
  * Sets the status rates for a specific client.
  *
@@ -27,7 +30,7 @@ native StatusRates GetStatusRates(int client);
 
 public SharedPlugin __pl_specrates =
 {
-	name = "specrates",
+	name = SPECRATES_LIBRARY,
 	file = "specrates.smx",
 #if defined REQUIRE_PLUGIN
 	required = 1,
@@ -42,4 +45,5 @@ public void __pl_specrates_SetNTVOptional()
 	MarkNativeAsOptional("SetStatusRates");
 	MarkNativeAsOptional("GetStatusRates");
 }
+#endif
 #endif

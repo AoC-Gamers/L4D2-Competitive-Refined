@@ -20,9 +20,13 @@
 #include <left4dhooks>
 #include <builtinvotes>
 
+#undef REQUIRE_PLUGIN
+#include <readyup>
+#define REQUIRE_PLUGIN
+
 #define L4D_TEAM_SPECTATE 1
 
-#define PLUGIN_VERSION "1.5.2"
+#define PLUGIN_VERSION "1.5.3"
 
 public Plugin myinfo =
 {

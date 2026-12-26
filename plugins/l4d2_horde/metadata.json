@@ -1,11 +1,10 @@
 {
   "name": "L4D2 Horde",
-  "version": "1.3",
+  "version": "1.3.1",
   "tags": [
     "infected"
   ],
   "dependencies": [
-    "l4d2lib",
     "left4dhooks"
   ],
   "install": "optional"

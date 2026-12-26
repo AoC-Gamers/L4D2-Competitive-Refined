@@ -48,7 +48,7 @@ public Plugin myinfo =
 	name		= "Scavenge Rounds",
 	author		= "lechuga",
 	description = "Allows you to adjust the number of rounds",
-	version		= "1.0.2",
+	version		= "1.0.3",
 	url			= "https://github.com/lechuga16/scavogl_rework"
 };
 
@@ -66,23 +66,23 @@ public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max
 
 public void OnAllPluginsLoaded()
 {
-	g_bConfoglAvailable = LibraryExists("confogl");
-	g_bReadyupAvailable = LibraryExists("readyup");
+	g_bConfoglAvailable = LibraryExists(CONFOGL_LIBRARY);
+	g_bReadyupAvailable = LibraryExists(READYUP_LIBRARY);
 }
 
 public void OnLibraryRemoved(const char[] sName)
 {
-	if (StrEqual(sName, "confogl"))
+	if (StrEqual(sName, CONFOGL_LIBRARY))
 		g_bConfoglAvailable = false;
-	else if (StrEqual(sName, "readyup"))
+	else if (StrEqual(sName, READYUP_LIBRARY))
 		g_bReadyupAvailable = false;
 }
 
 public void OnLibraryAdded(const char[] sName)
 {
-	if (StrEqual(sName, "confogl"))
+	if (StrEqual(sName, CONFOGL_LIBRARY))
 		g_bConfoglAvailable = true;
-	else if (StrEqual(sName, "readyup"))
+	else if (StrEqual(sName, READYUP_LIBRARY))
 		g_bReadyupAvailable = true;
 }
 

@@ -137,7 +137,11 @@ enum struct CallVoteLogger
 	}
 }
 
-/** True for in-game human clients. */
+/**
+ * True for in-game human clients.
+ *
+ * @param iClient         Client index to check.
+ */
 stock bool IsValidClient(int iClient)
 {
 	return (iClient > 0 && iClient <= MaxClients && IsClientInGame(iClient) && !IsFakeClient(iClient));

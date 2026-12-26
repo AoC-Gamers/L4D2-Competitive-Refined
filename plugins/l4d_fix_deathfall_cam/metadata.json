@@ -1,7 +1,8 @@
 {
   "name": "[L4D2] Fix DeathFall Camera",
-  "version": "1.6",
+  "version": "1.6.1",
   "tags": [
+    "api",
     "fix"
   ],
   "dependencies": [

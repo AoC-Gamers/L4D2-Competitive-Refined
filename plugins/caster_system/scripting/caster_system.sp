@@ -55,7 +55,7 @@ public Plugin myinfo = {
 	name		= "L4D2 Caster System",
 	author		= "CanadaRox, Forgetest, lechuga",
 	description = "Standalone caster handler.",
-	version		= "2.0.1",
+	version		= "2.0.2",
 	url			= "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 };
 

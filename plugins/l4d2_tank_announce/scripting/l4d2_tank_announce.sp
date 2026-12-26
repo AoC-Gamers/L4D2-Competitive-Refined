@@ -7,11 +7,17 @@
 #include <sourcemod>
 #include <sdktools_sound>
 #include <colors>
+#undef REQUIRE_EXTENSIONS
+#undef AUTOLOAD_EXTENSIONS
+#include <left4dhooks>
+#define AUTOLOAD_EXTENSIONS
+#define REQUIRE_EXTENSIONS
+
 #undef REQUIRE_PLUGIN
 #include <l4d_tank_control_eq>
 #define REQUIRE_PLUGIN
 
-#define PLUGIN_VERSION "1.4.1"
+#define PLUGIN_VERSION "1.4.2"
 #define DANG "ui/pickup_secret01.wav"
 
 public Plugin myinfo = 

@@ -1,5 +1,10 @@
 # Match Vote changelog
 
+## 1.6.2 — 2026-12-26
+
+- Expose `MATCH_VOTE_LIBRARY` for library lookups. Share the public enum definitions with the provider. Document public API parameters in the include.
+- Check `CONFOGL_LIBRARY` during initialization and on provider changes when determining whether match voting can use Confogl.
+
 ## 1.6.1 — 2026-12-19
 
 - Add the 14 AoC profiles to the default voting menu, including `practiceogl` for 1v1 practice. Merge [matchmodes.txt](configs/matchmodes.txt) into any local menu to expose the new entries.

@@ -22,14 +22,13 @@
 
 #include <sourcemod>
 #include <sdktools>
-#include <colors>
 
 public Plugin:myinfo =
 {
 	name = "Christmas Surprise",
 	author = "Jacob",
 	description = "Happy Holidays",
-	version = "1.1",
+	version = "1.1.1",
 	url = "https://github.com/jacob404/myplugins"
 }
 

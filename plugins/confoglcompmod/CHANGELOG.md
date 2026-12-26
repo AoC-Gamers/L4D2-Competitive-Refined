@@ -1,5 +1,10 @@
 # Confogl changelog
 
+## 3.1.3 — 2026-12-26
+
+- Define `CONFOGL_LIBRARY_ONLY` before including `confogl.inc` to import only `CONFOGL_LIBRARY`. SourcePawn 1.12 reads the header once, so consumers that need the full API must omit this flag on the first include.
+- Use `L4D2LIB_LIBRARY` to detect MapInfo and `PLUGIN_MANAGER_LIBRARY` when deferring or resuming ConVar restoration during a profile change.
+
 ## 3.1.2 — 2026-12-19
 
 - Save the server's original `sb_all_bot_game` before loading plugins. Keep it across profile changes and restore it after the final refresh or a failed switch.

@@ -19,6 +19,7 @@
 #include <l4d2_penalty_bonus>
 #undef REQUIRE_PLUGIN
 #include <readyup>
+#include <pause>
 #define REQUIRE_PLUGIN
 
 #define IS_VALID_CLIENT(%1)		(%1 > 0 && %1 <= MaxClients)
@@ -96,7 +97,7 @@ public Plugin myinfo =
 	name = "Holdout Bonus",
 	author = "Tabun",
 	description = "Gives bonus for (partially) surviving holdout/camping events. (Requires penalty_bonus.)",
-	version = "0.1.2",
+	version = "0.1.4",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
@@ -144,25 +145,25 @@ public void OnPluginStart()
 	// commands:
 	RegConsoleCmd("sm_hbonus", Cmd_DisplayBonus, "Shows current holdout bonus");
 
-	g_bReadyUpAvailable = LibraryExists("readyup");
+	g_bReadyUpAvailable = LibraryExists(READYUP_LIBRARY);
 }
 
 // crox readyup usage
 public void OnAllPluginsLoaded()
 {
-	g_bReadyUpAvailable = LibraryExists("readyup");
+	g_bReadyUpAvailable = LibraryExists(READYUP_LIBRARY);
 }
 
 public void OnLibraryRemoved(const char[] name)
 {
-	if (strcmp(name, "readyup") == 0) {
+	if (strcmp(name, READYUP_LIBRARY) == 0) {
 		g_bReadyUpAvailable = false;
 	}
 }
 
 public void OnLibraryAdded(const char[] name)
 {
-	if (strcmp(name, "readyup") == 0) {
+	if (strcmp(name, READYUP_LIBRARY) == 0) {
 		g_bReadyUpAvailable = true; 
 	}
 }

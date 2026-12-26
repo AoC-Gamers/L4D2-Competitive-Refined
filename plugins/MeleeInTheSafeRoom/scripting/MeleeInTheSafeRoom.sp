@@ -7,7 +7,7 @@
 #include <confogl>
 #define REQUIRE_PLUGIN
 
-#define PLUGIN_VERSION "3.1.0"
+#define PLUGIN_VERSION "3.1.1"
 
 #define TEAM_SURVIVOR 2
 
@@ -131,17 +131,17 @@ public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int errMax)
 
 public void OnAllPluginsLoaded()
 {
-	g_Runtime.hasConfogl = LibraryExists("confogl");
+	g_Runtime.hasConfogl = LibraryExists(CONFOGL_LIBRARY);
 }
 
 public void OnLibraryAdded(const char[] name)
 {
-	if (StrEqual(name, "confogl")) g_Runtime.hasConfogl = true;
+	if (StrEqual(name, CONFOGL_LIBRARY)) g_Runtime.hasConfogl = true;
 }
 
 public void OnLibraryRemoved(const char[] name)
 {
-	if (StrEqual(name, "confogl")) g_Runtime.hasConfogl = false;
+	if (StrEqual(name, CONFOGL_LIBRARY)) g_Runtime.hasConfogl = false;
 }
 
 public void OnPluginStart()

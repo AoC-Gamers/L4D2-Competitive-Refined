@@ -86,7 +86,7 @@ public Plugin myinfo =
 	name = "Penalty bonus system",
 	author = "Tabun, A1m`",
 	description = "Allows other plugins to set bonuses for a round that will be given even if the saferoom is not reached.",
-	version = "2.1.1",
+	version = "2.1.2",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 

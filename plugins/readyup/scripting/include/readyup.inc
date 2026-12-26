@@ -23,6 +23,8 @@
 #endif
 #define _readyup_included_
 
+#define READYUP_LIBRARY "readyup"
+
 /**
  * Called before ready up is initiated
  */
@@ -133,13 +135,15 @@ native bool IsReady(int client);
  * @brief Toggle ready panel of one target or all clients.
  * @remarks Always return false if currently not in ready-up phase.
  *
- * @return          True if no target if specified, or previous ready panel state of target.
+ * @param show      True to show the panel, false to hide it.
+ * @param target    Client index, or zero for all clients.
+ * @return          True for all clients, or the previous panel state for one client.
  */
 native bool ToggleReadyPanel(bool show, int target = 0);
 
 public SharedPlugin __pl_readyup =
 {
-	name = "readyup",
+	name = READYUP_LIBRARY,
 	file = "readyup.smx",
 #if defined REQUIRE_PLUGIN
 	required = 1,

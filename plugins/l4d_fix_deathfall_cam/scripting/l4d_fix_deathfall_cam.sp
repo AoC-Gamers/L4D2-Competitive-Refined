@@ -5,7 +5,7 @@
 #include <sdktools_engine>
 #include <left4dhooks>
 
-#define PLUGIN_VERSION "1.6"
+#define PLUGIN_VERSION "1.6.1"
 
 public Plugin myinfo = 
 {
@@ -18,6 +18,7 @@ public Plugin myinfo =
 
 public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max)
 {
+	RegPluginLibrary("l4d_fix_deathfall_cam");
 	CreateNative("L4D_ReleaseFromViewControl", Ntv_ReleaseFromViewControl);
 	return APLRes_Success;
 }

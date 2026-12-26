@@ -5,6 +5,10 @@
 #include <colors>
 #include <left4dhooks>
 
+#undef REQUIRE_PLUGIN
+#include <readyup>
+#define REQUIRE_PLUGIN
+
 #define AUTO_ASSIGN_WARNING_SUPPRESS_ATTEMPTS 2
 
 enum TransitionPhase
@@ -234,7 +238,7 @@ public Plugin myinfo =
 	name		= "L4D2 - Fix team shuffle",
 	author		= "Altair Sossai, lechuga",
 	description = "Fix teams shuffling during map switching",
-	version		= "1.1.2",
+	version		= "1.1.4",
 	url			= "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 };
 

@@ -1,5 +1,14 @@
 # L4D2 - Fix team shuffle changelog
 
+## 1.1.4 — 2026-12-26
+
+- Check `OnRoundIsLive` against the ReadyUp include. ReadyUp remains optional at runtime.
+- Expose the registered name through `L4D2_FIX_TEAM_SHUFFLE_LIBRARY` for consumers that check whether the fix is loaded.
+
+## 1.1.3 — 2026-12-26
+
+- Expose `L4D2_FIX_TEAM_SHUFFLE_LIBRARY` for library lookups. Document public API parameters in the include.
+
 ## 1.1.2 — 2026-12-21
 
 - Restore teams only after a completed second half and a change of map. Stop when both teams are ready. Cancel pending work at live start, on restart or when a survivor leaves the safe area.

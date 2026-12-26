@@ -37,7 +37,7 @@ public Plugin myinfo =
 	name = "Starting Items",
 	author = "CircleSquared, Jacob, A1m`",
 	description = "Gives health items and throwables to survivors at the start of each round",
-	version = "2.2.1",
+	version = "2.2.2",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
@@ -58,19 +58,19 @@ public void OnPluginStart()
 
 public void OnAllPluginsLoaded()
 {
-	g_bReadyUpAvailable = LibraryExists("readyup");
+	g_bReadyUpAvailable = LibraryExists(READYUP_LIBRARY);
 }
 
 public void OnLibraryRemoved(const char[] sPluginName)
 {
-	if (strcmp(sPluginName, "readyup") == 0) {
+	if (strcmp(sPluginName, READYUP_LIBRARY) == 0) {
 		g_bReadyUpAvailable = false;
 	}
 }
 
 public void OnLibraryAdded(const char[] sPluginName)
 {
-	if (strcmp(sPluginName, "readyup") == 0) {
+	if (strcmp(sPluginName, READYUP_LIBRARY) == 0) {
 		g_bReadyUpAvailable = true;
 	}
 }

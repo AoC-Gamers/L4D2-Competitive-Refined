@@ -17,7 +17,6 @@
 
 #include <callvote_stock>
 
-/** Library name for LibraryExists() and library change callbacks. */
 #define CALLVOTE_CORE_LIBRARY "callvote_core"
 
 /** Vote argument capacity in bytes, including the null terminator. */

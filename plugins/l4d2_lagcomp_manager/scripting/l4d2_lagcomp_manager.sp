@@ -6,6 +6,7 @@
 #include <sourcemod>
 #include <sdktools>
 #include <dhooks>
+#define L4D2_LAGCOMP_MANAGER_PROVIDER
 #include <l4d2_lagcomp_manager>
 
 #if DEBUG
@@ -41,7 +42,7 @@ public Plugin myinfo =
 	name = "L4D2 Lag Compensation Manager",
 	author = "ProdigySim, A1m`, Forgetest",
 	description = "Provides lag compensation for entities in left 4 dead 2 (required enable sv_unlag).",
-	version = "1.3",
+	version = "1.3.1",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
@@ -71,7 +72,7 @@ public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max
 											Param_Cell,
 											Param_Cell);
 	
-	RegPluginLibrary("l4d2_lagcomp_manager");
+	RegPluginLibrary(L4D2_LAGCOMP_MANAGER_LIBRARY);
 	
 	return APLRes_Success;
 }

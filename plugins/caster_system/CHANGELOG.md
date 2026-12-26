@@ -1,5 +1,9 @@
 # L4D2 Caster System changelog
 
+## 2.0.2 — 2026-12-26
+
+- Use `CASTER_SYSTEM_LIBRARY` in the public include for presence checks and the shared plugin declaration. The registered name remains `caster_system`.
+
 ## 2.0.1 — 2026-12-15
 
 - Manage casters, whitelist entries and kick immunity by Steam AccountID in memory. Added admin menu integration and self-registration controls. SteamIDTools is compiled into the plugin.

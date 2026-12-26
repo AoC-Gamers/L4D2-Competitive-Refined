@@ -7,6 +7,10 @@
 #include <dhooks>
 #include <colors>
 
+#undef REQUIRE_PLUGIN
+#include <confogl>
+#define REQUIRE_PLUGIN
+
 #define DEBUG						0
 
 #define GAMEDATA_FILE				"l4d2_weapon_attributes"
@@ -217,7 +221,7 @@ public Plugin myinfo =
 {
     name = "L4D2 Weapon Attributes",
     author = "Jahze, A1m`, Forgetest",
-    version = "3.1.1",
+    version = "3.1.2",
     description = "Allowing tweaking of the attributes of all weapons"
 };
 

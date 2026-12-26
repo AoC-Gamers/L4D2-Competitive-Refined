@@ -1,13 +1,12 @@
 {
   "name": "[L4D2] Tank Spawn Anti-Rock Protect",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "tags": [
     "fix",
     "tank",
     "map"
   ],
   "dependencies": [
-    "colors",
     "left4dhooks"
   ],
   "install": "fixes"

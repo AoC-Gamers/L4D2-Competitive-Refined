@@ -20,14 +20,14 @@ public Plugin myinfo =
 {
 	name = "Plugin Manager",
 	author = "Sir (heavily influenced by keyCat)",
-	version = "1.2.1",
+	version = "1.2.2",
 	description = "Unloads plugins from last to first loaded while keeping a protected list loaded at all times.",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 }
 
 public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int errMax)
 {
-	RegPluginLibrary("plugin_manager");
+	RegPluginLibrary(PLUGIN_MANAGER_LIBRARY);
 	CreateNative("PM_DeferConVarRestore", Native_DeferConVarRestore);
 	CreateNative("PM_TakeConVarRestore", Native_TakeConVarRestore);
 	return APLRes_Success;

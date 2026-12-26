@@ -29,7 +29,14 @@
  *
  */
 
- /**
+#if defined _l4d2lib_included
+	#endinput
+#endif
+#define _l4d2lib_included
+
+#define L4D2LIB_LIBRARY "l4d2lib"
+
+/**
  * Describes a saferoom location. Can be OR'd together
  */
 enum /*Saferoom*/

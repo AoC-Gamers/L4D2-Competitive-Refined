@@ -13,7 +13,7 @@ public Plugin myinfo =
     name        = "Scavenge ReadyUp Meds",
     author      = "lechuga",
     description = "Blocks pills and adrenaline pickup during Scavenge ready-up.",
-    version     = "1.0.0",
+    version     = "1.0.1",
     url         = "https://github.com/AoC-Gamers/Scavogl-Rework"
 };
 
@@ -54,7 +54,7 @@ public void OnPluginStart()
 
 public void OnAllPluginsLoaded()
 {
-    g_Runtime.hasReadyUp = LibraryExists("readyup");
+    g_Runtime.hasReadyUp = LibraryExists(READYUP_LIBRARY);
     if (g_Runtime.hasReadyUp)
         return;
 
@@ -63,7 +63,7 @@ public void OnAllPluginsLoaded()
 
 public void OnLibraryAdded(const char[] name)
 {
-    if (!StrEqual(name, "readyup"))
+    if (!StrEqual(name, READYUP_LIBRARY))
         return;
 
     g_Runtime.hasReadyUp = true;
@@ -71,7 +71,7 @@ public void OnLibraryAdded(const char[] name)
 
 public void OnLibraryRemoved(const char[] name)
 {
-    if (!g_Runtime.hasReadyUp || !StrEqual(name, "readyup"))
+    if (!g_Runtime.hasReadyUp || !StrEqual(name, READYUP_LIBRARY))
         return;
 
     g_Runtime.hasReadyUp = false;

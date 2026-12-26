@@ -6,9 +6,11 @@ Build with `make deps-smx` and `make build-smx` from the repository root. The se
 
 Server commands include `sm_reset_ghost_hurt`.
 
-Required providers declared by the SMX include `sdktools.ext`.
+Required providers declared by the SMX include `left4dhooks.smx`, `sdktools.ext`.
 
-Optional providers declared by the SMX include `readyup.smx`.
+Optional providers declared by the SMX include `readyup.smx`, `sdkhooks.ext`.
+
+[Changelog](CHANGELOG.md)
 
 ## Credits and source code
 

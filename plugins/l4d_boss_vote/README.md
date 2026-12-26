@@ -8,7 +8,7 @@ Player commands include `sm_bossvote`, `sm_voteboss`.
 
 Admin commands include `sm_ftank`, `sm_fwitch`.
 
-Public API files include [l4d_boss_vote.inc](scripting/include/l4d_boss_vote.inc).
+Include [l4d_boss_vote.inc](scripting/include/l4d_boss_vote.inc) to receive `OnUpdateBosses`. For presence checks alone, define `L4D_BOSS_VOTE_LIBRARY_ONLY` around the include and use `LibraryExists(L4D_BOSS_VOTE_LIBRARY)`.
 
 Required providers declared by the SMX include `builtinvotes.ext`.
 

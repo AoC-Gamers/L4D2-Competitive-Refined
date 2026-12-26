@@ -1,5 +1,10 @@
 # Pause plugin changelog
 
+## 6.12.7 — 2026-12-26
+
+- Define `PAUSE_LIBRARY_ONLY` before including `pause.inc` to import only `PAUSE_LIBRARY`. SourcePawn 1.12 reads the header once, so consumers that need the full API must omit this flag on the first include. Document public API parameters in the include.
+- Use `READYUP_LIBRARY` for ReadyUp detection on initial load, reload and removal.
+
 ## 6.12.6 — 2026-12-21
 
 - Require the `callvote_core` library from the updated Call Vote Core provider.

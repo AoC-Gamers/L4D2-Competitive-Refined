@@ -51,7 +51,7 @@
 #undef REQUIRE_PLUGIN
 #include <godframecontrol>
 
-#define PLUGIN_VERSION "4.19"
+#define PLUGIN_VERSION "4.19.1"
 
 public Plugin myinfo = 
 {
@@ -183,18 +183,18 @@ public void OnPluginStart()
 
 public void OnAllPluginsLoaded()
 {
-	g_bGodframeControl = LibraryExists("l4d2_godframes_control_merge");
+	g_bGodframeControl = LibraryExists(GODFRAMECONTROL_LIBRARY);
 }
 
 public void OnLibraryAdded(const char[] name)
 {
-	if (strcmp(name, "l4d2_godframes_control_merge") == 0)
+	if (strcmp(name, GODFRAMECONTROL_LIBRARY) == 0)
 		g_bGodframeControl = true;
 }
 
 public void OnLibraryRemoved(const char[] name)
 {
-	if (strcmp(name, "l4d2_godframes_control_merge") == 0)
+	if (strcmp(name, GODFRAMECONTROL_LIBRARY) == 0)
 		g_bGodframeControl = false;
 }
 

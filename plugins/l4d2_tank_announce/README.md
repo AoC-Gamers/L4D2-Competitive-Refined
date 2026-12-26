@@ -4,9 +4,13 @@ Announce in chat and via a sound when a Tank has spawned.
 
 Build with `make deps-smx` and `make build-smx` from the repository root. The server ZIP installs `addons/sourcemod/plugins/optional/l4d2_tank_announce.smx` under `competitive/`.
 
-Optional providers declared by the SMX include `l4d_tank_control_eq.smx`.
+Required providers declared by the SMX include `left4dhooks.smx`.
+
+Optional providers declared by the SMX include `l4d_tank_control_eq.smx`, `sdkhooks.ext`, `sdktools.ext`.
 
 The package includes [translations](translations/).
+
+[Changelog](CHANGELOG.md)
 
 ## Credits and source code
 

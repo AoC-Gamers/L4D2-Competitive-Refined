@@ -4,6 +4,9 @@
 #include <sourcemod>
 #include <sdktools>
 
+#define SPECRATES_PROVIDER
+#include <specrates>
+
 #undef REQUIRE_PLUGIN
 #include <caster_system>
 #define REQUIRE_PLUGIN
@@ -14,12 +17,6 @@ enum L4DTeam
 	L4DTeam_Spectator  = 1,
 	L4DTeam_Survivor   = 2,
 	L4DTeam_Infected   = 3
-}
-
-enum StatusRates
-{
-	RatesLimit = 0,
-	RatesFree  = 1,
 }
 
 enum RateProfile
@@ -63,7 +60,7 @@ public Plugin myinfo =
 	name		= "Lightweight Spectating",
 	author		= "Visor, lechuga",
 	description = "Forces low rates on spectators",
-	version		= "1.3.1",
+	version		= "1.3.2",
 	url			= "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 };
 
@@ -73,24 +70,24 @@ public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max
 	CreateNative("GetStatusRates", Native_GetStatusRates);
 
 	g_bLateload = late;
-	RegPluginLibrary("specrates");
+	RegPluginLibrary(SPECRATES_LIBRARY);
 	return APLRes_Success;
 }
 
 public void OnAllPluginsLoaded()
 {
-	g_bCasterSystem = LibraryExists("caster_system");
+	g_bCasterSystem = LibraryExists(CASTER_SYSTEM_LIBRARY);
 }
 
 public void OnLibraryRemoved(const char[] name)
 {
-	if (StrEqual(name, "caster_system", true))
+	if (StrEqual(name, CASTER_SYSTEM_LIBRARY, true))
 		g_bCasterSystem = false;
 }
 
 public void OnLibraryAdded(const char[] name)
 {
-	if (StrEqual(name, "caster_system", true))
+	if (StrEqual(name, CASTER_SYSTEM_LIBRARY, true))
 		g_bCasterSystem = true;
 }
 
@@ -112,7 +109,7 @@ public void OnPluginStart()
 	if (!g_bLateload)
 		return;
 
-	g_bCasterSystem = LibraryExists("caster_system");
+	g_bCasterSystem = LibraryExists(CASTER_SYSTEM_LIBRARY);
 }
 
 public void OnPluginEnd()

@@ -3,6 +3,8 @@
 #endif
 #define _l4d2_hittable_control_included
 
+#define L4D2_HITTABLE_CONTROL_LIBRARY "l4d2_hittable_control"
+
 /**
  * @brief Returns if forklifts are set to be unbreakable
  *
@@ -12,7 +14,7 @@ native bool AreForkliftsUnbreakable();
 
 public SharedPlugin __pl_l4d2_hittable_control =
 {
-	name = "l4d2_hittable_control",
+	name = L4D2_HITTABLE_CONTROL_LIBRARY,
 	file = "l4d2_hittable_control.smx",
 #if defined REQUIRE_PLUGIN
 	required = 1,

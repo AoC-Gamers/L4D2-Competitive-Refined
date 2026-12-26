@@ -1,11 +1,8 @@
 {
   "name": "Christmas Surprise",
-  "version": "1.1",
+  "version": "1.1.1",
   "tags": [
     "gameplay"
-  ],
-  "dependencies": [
-    "colors"
   ],
   "install": "optional"
 }

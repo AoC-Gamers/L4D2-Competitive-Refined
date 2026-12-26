@@ -8,7 +8,7 @@ Player commands include `sm_show_lagcomp_list`.
 
 Public API files include [l4d2_lagcomp_manager.inc](scripting/include/l4d2_lagcomp_manager.inc).
 
-Required providers declared by the SMX include `dhooks.ext`, `l4d2_lagcomp_manager.smx`, `sdktools.ext`.
+Required providers declared by the SMX include `dhooks.ext`, `sdktools.ext`.
 
 The package includes [gamedata](gamedata/).
 

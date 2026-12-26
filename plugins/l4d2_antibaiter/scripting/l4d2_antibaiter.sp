@@ -68,7 +68,7 @@ public Plugin myinfo =
 	name = "L4D2 Antibaiter",
 	author = "Visor, Sir (assisted by Devilesk), A1m`",
 	description = "Makes you think twice before attempting to bait that shit",
-	version = "1.4.0",
+	version = "1.4.1",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 
@@ -167,19 +167,19 @@ void StartRound()
 
 public void OnAllPluginsLoaded()
 {
-	IsPauseAvailable = LibraryExists("pause");
+	IsPauseAvailable = LibraryExists(PAUSE_LIBRARY);
 }
 
 public void OnLibraryRemoved(const char[] szName)
 {
-	if (strcmp(szName, "pause", true) == 0) {
+	if (strcmp(szName, PAUSE_LIBRARY, true) == 0) {
 		IsPauseAvailable = false;
 	} 
 }
 
 public void OnLibraryAdded(const char[] szName)
 {
-	if (strcmp(szName, "pause", true) == 0) {
+	if (strcmp(szName, PAUSE_LIBRARY, true) == 0) {
 		IsPauseAvailable = true;
 	}
 }

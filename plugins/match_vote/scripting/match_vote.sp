@@ -5,6 +5,9 @@
 #include <builtinvotes>
 #include <colors>
 
+#define MATCH_VOTE_PROVIDER
+#include <match_vote>
+
 #undef REQUIRE_PLUGIN
 #include <confogl>
 #define REQUIRE_PLUGIN
@@ -16,19 +19,6 @@
 #define TEAM_SPECTATE	1
 #define MATCHMODES_PATH "configs/matchmodes.txt"
 #define PATCH_DEBUG		"logs/matchmodes.log"
-
-enum MatchVoteType
-{
-	MatchVote_Load = 0,
-	MatchVote_Change,
-	MatchVote_Reset
-}
-
-enum MatchVoteAccessType
-{
-	MatchVoteAccess_Menu = 0,
-	MatchVoteAccess_Execute
-}
 
 Handle
 	g_hVote;
@@ -70,7 +60,7 @@ public Plugin myinfo =
 	name		= "Match Vote",
 	author		= "vintik, Sir, StarterX4",
 	description = "!match !rmatch !chmatch - Change Hostname and Slots while you're at it!",
-	version		= "1.6.1",
+	version		= "1.6.2",
 	url			= "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 };
 
@@ -80,7 +70,7 @@ public Plugin myinfo =
 
 public APLRes AskPluginLoad2(Handle hMyself, bool bLate, char[] sError, int iErr_max)
 {
-	RegPluginLibrary("match_vote");
+	RegPluginLibrary(MATCH_VOTE_LIBRARY);
 
 	CreateNative("MatchVote_ShowMenu", Native_ShowMenu);
 	CreateNative("MatchVote_StartVote", Native_StartVote);
@@ -98,18 +88,18 @@ public APLRes AskPluginLoad2(Handle hMyself, bool bLate, char[] sError, int iErr
 
 public void OnAllPluginsLoaded()
 {
-	g_bConfogl = LibraryExists("confogl");
+	g_bConfogl = LibraryExists(CONFOGL_LIBRARY);
 }
 
 public void OnLibraryRemoved(const char[] sPluginName)
 {
-	if (StrEqual(sPluginName, "confogl"))
+	if (StrEqual(sPluginName, CONFOGL_LIBRARY))
 		g_bConfogl = false;
 }
 
 public void OnLibraryAdded(const char[] sPluginName)
 {
-	if (StrEqual(sPluginName, "confogl"))
+	if (StrEqual(sPluginName, CONFOGL_LIBRARY))
 		g_bConfogl = true;
 }
 
@@ -145,7 +135,7 @@ public void OnPluginStart()
 	if (!g_bLateload)
 		return;
 
-	g_bConfogl = LibraryExists("confogl");
+	g_bConfogl = LibraryExists(CONFOGL_LIBRARY);
 }
 
 Action OnMatchRequest(int client, int args)

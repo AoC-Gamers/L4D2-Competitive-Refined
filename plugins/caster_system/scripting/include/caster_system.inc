@@ -3,6 +3,8 @@
 #endif
 #define _caster_system_included
 
+#define CASTER_SYSTEM_LIBRARY "caster_system"
+
 /**
  * Supported actions for caster system natives.
  */
@@ -57,7 +59,7 @@ forward void OffCaster(int accountId);
 
 public SharedPlugin __pl_caster_system =
 {
-	name = "caster_system",
+	name = CASTER_SYSTEM_LIBRARY,
 	file = "caster_system.smx",
 #if defined REQUIRE_PLUGIN
 	required = 1,

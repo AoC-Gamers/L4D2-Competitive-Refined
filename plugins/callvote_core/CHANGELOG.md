@@ -1,5 +1,9 @@
 # Call Vote Core changelog
 
+## 2.0.8 — 2026-12-26
+
+- Document the client index passed to `IsValidClient` in `callvote_stock.inc`. The stock still accepts only human clients in game.
+
 ## 2.0.7 — 2026-12-21
 
 - Install `callvote_core.smx` in `plugins/fixes/` for automatic startup. Remove the previous copy in `plugins/optional/` before restarting.

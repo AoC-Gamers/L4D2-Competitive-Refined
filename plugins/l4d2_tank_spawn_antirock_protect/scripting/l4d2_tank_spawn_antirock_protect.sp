@@ -1,6 +1,5 @@
 #include <sourcemod>
 #include <left4dhooks>
-#include <colors>
 
 float g_fSpawnTime[MAXPLAYERS + 1];
 
@@ -11,7 +10,7 @@ public Plugin myinfo =
 	name = "[L4D2] Tank Spawn Anti-Rock Protect",
 	author = "B[R]UTUS",
 	description = "Protects a Tank player from randomly rock attack at his spawn",
-	version = "1.0.2",
+	version = "1.0.3",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 }
 

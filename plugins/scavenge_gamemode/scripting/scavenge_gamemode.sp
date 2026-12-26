@@ -100,7 +100,7 @@ public Plugin myinfo =
 	name		= "Scavenge GameMode",
 	author		= "lechuga",
 	description = "Manages cvar related to the game mode and allows changing it",
-	version		= "1.2.4",
+	version		= "1.2.5",
 	url			= "https://github.com/AoC-Gamers/scavogl_rework"
 };
 
@@ -117,21 +117,21 @@ public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max
 
 public void OnAllPluginsLoaded()
 {
-	g_HasConfogl = LibraryExists("confogl");
-	g_bReadyupAvailable = LibraryExists("readyup");
+	g_HasConfogl = LibraryExists(CONFOGL_LIBRARY);
+	g_bReadyupAvailable = LibraryExists(READYUP_LIBRARY);
 }
 
 public void OnLibraryAdded(const char[] sName)
 {
-	if (StrEqual(sName, "confogl")) g_HasConfogl = true;
-	if (StrEqual(sName, "readyup"))
+	if (StrEqual(sName, CONFOGL_LIBRARY)) g_HasConfogl = true;
+	if (StrEqual(sName, READYUP_LIBRARY))
 		g_bReadyupAvailable = true;
 }
 
 public void OnLibraryRemoved(const char[] sName)
 {
-	if (StrEqual(sName, "confogl")) g_HasConfogl = false;
-	if (StrEqual(sName, "readyup"))
+	if (StrEqual(sName, CONFOGL_LIBRARY)) g_HasConfogl = false;
+	if (StrEqual(sName, READYUP_LIBRARY))
 		g_bReadyupAvailable = false;
 }
 

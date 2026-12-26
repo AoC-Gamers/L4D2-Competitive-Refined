@@ -8,7 +8,7 @@ Required providers declared by the SMX include `dhooks.ext`, `left4dhooks.smx`, 
 
 The package includes [gamedata](gamedata/).
 
-Use `LibraryExists("l4d2_fix_changelevel")` to detect the fix. The library is a presence signal and has no natives.
+Include [l4d2_fix_changelevel.inc](scripting/include/l4d2_fix_changelevel.inc) and use `LibraryExists(L4D2_FIX_CHANGELEVEL_LIBRARY)` to detect the fix. The header exposes only the library name.
 
 [Changelog](CHANGELOG.md)
 

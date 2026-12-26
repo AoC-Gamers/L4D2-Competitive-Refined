@@ -1,5 +1,10 @@
 # L4D2 Ready-Up with convenience fixes changelog
 
+## 10.4.3 — 2026-12-26
+
+- Expose `READYUP_LIBRARY` for library lookups. Document public API parameters in the include.
+- Track Caster System and Confogl with `CASTER_SYSTEM_LIBRARY` and `CONFOGL_LIBRARY` during startup and profile changes.
+
 ## 10.4.2 — 2026-12-21
 
 - Read vote state and team once per panel refresh. Keep per-player eligibility checks.

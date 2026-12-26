@@ -11,7 +11,7 @@ public Plugin myinfo =
 {
 	name = "L4D(2) map-based convar loader.",
 	author = "Tabun",
-	version = "0.1.1",
+	version = "0.1.2",
 	description = "Loads convars on map-load, based on currently active map and confogl config."
 };
 
@@ -28,17 +28,17 @@ public void OnPluginStart()
 
 public void OnAllPluginsLoaded()
 {
-	g_HasConfogl = LibraryExists("confogl");
+	g_HasConfogl = LibraryExists(CONFOGL_LIBRARY);
 }
 
 public void OnLibraryAdded(const char[] name)
 {
-	if (StrEqual(name, "confogl")) g_HasConfogl = true;
+	if (StrEqual(name, CONFOGL_LIBRARY)) g_HasConfogl = true;
 }
 
 public void OnLibraryRemoved(const char[] name)
 {
-	if (StrEqual(name, "confogl")) g_HasConfogl = false;
+	if (StrEqual(name, CONFOGL_LIBRARY)) g_HasConfogl = false;
 }
 
 public void OnConfigsExecuted()

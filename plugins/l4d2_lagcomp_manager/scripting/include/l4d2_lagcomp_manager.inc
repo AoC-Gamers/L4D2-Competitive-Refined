@@ -3,6 +3,16 @@
 #endif
 #define _l4d2_lagcomp_manager_included
 
+#define L4D2_LAGCOMP_MANAGER_LIBRARY "l4d2_lagcomp_manager"
+
+enum LagCompensationType
+{
+	LAG_COMPENSATE_BOUNDS,
+	LAG_COMPENSATE_HITBOXES,
+	LAG_COMPENSATE_HITBOXES_ALONG_RAY,
+};
+
+#if !defined L4D2_LAGCOMP_MANAGER_PROVIDER
 /**
  * @brief Called whenever CTerrorPlayer::WantsLagCompensationOnEntity(CBaseEntity const*, CUserCmd const*, CBitVec<2048> const*) is invoked
  * @remarks Use along with "L4D2_LagComp_StartLagCompensation" if you find lagcomp doesn't work.
@@ -16,13 +26,6 @@
  * @return					Plugin_Handled to override result, Plugin_Continue otherwise
  */
 forward Action L4D2_LagComp_OnWantsLagCompensationOnEntity(int client, int entity, bool &result, int buttons, int impulse);
-
-enum LagCompensationType
-{
-	LAG_COMPENSATE_BOUNDS,
-	LAG_COMPENSATE_HITBOXES,
-	LAG_COMPENSATE_HITBOXES_ALONG_RAY,
-};
 
 /**
  * @brief Starts built-in lag compensation on players.
@@ -78,7 +81,7 @@ native void L4D2_LagComp_RemoveAdditionalEntity(int entity);
 
 public SharedPlugin __pl_l4d2_lagcomp_manager =
 {
-	name = "l4d2_lagcomp_manager",
+	name = L4D2_LAGCOMP_MANAGER_LIBRARY,
 	file = "l4d2_lagcomp_manager.smx",
 #if defined REQUIRE_PLUGIN
 	required = 1,
@@ -95,4 +98,5 @@ public void __pl_l4d2_lagcomp_manager_SetNTVOptional()
 	MarkNativeAsOptional("L4D2_LagComp_AddAdditionalEntity");
 	MarkNativeAsOptional("L4D2_LagComp_RemoveAdditionalEntity");
 }
+#endif
 #endif

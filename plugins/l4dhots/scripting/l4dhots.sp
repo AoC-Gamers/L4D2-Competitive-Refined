@@ -40,7 +40,7 @@ enum struct HealthOverride
 HealthOverride g_Pills, g_Adrenaline;
 bool g_HasConfogl, g_Configured;
 
-#define PLUGIN_VERSION "2.4.1"
+#define PLUGIN_VERSION "2.4.2"
 
 public Plugin myinfo = 
 {
@@ -116,17 +116,17 @@ public void OnPluginStart()
 
 public void OnAllPluginsLoaded()
 {
-	g_HasConfogl = LibraryExists("confogl");
+	g_HasConfogl = LibraryExists(CONFOGL_LIBRARY);
 }
 
 public void OnLibraryAdded(const char[] name)
 {
-	if (StrEqual(name, "confogl")) g_HasConfogl = true;
+	if (StrEqual(name, CONFOGL_LIBRARY)) g_HasConfogl = true;
 }
 
 public void OnLibraryRemoved(const char[] name)
 {
-	if (StrEqual(name, "confogl")) g_HasConfogl = false;
+	if (StrEqual(name, CONFOGL_LIBRARY)) g_HasConfogl = false;
 }
 
 public void OnConfigsExecuted()

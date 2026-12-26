@@ -41,7 +41,7 @@ public Plugin myinfo =
     name = "L4D2 Auto-pause",
     author = "Darkid, Griffin, StarterX4, Forgetest, J.",
     description = "When a player disconnects due to crash, automatically pause the game. When they rejoin, give them a correct spawn timer.",
-    version = "2.6.1",
+    version = "2.6.2",
     url = "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 }
 
@@ -99,18 +99,18 @@ void SeedTeams(any data)
 
 public void OnAllPluginsLoaded()
 {
-    runtime.hasReadyUp = LibraryExists("readyup");
-    runtime.hasPause = LibraryExists("pause");
+    runtime.hasReadyUp = LibraryExists(READYUP_LIBRARY);
+    runtime.hasPause = LibraryExists(PAUSE_LIBRARY);
     runtime.hasOwnership = runtime.hasPause && HasOwnershipAPI();
     runtime.hasPanel = runtime.hasPause && HasPanelAPI();
 }
 
 public void OnLibraryRemoved(const char[] name)
 {
-    if (strcmp(name, "readyup") == 0)
+    if (strcmp(name, READYUP_LIBRARY) == 0)
         runtime.hasReadyUp = false;
 
-    if (strcmp(name, "pause") == 0)
+    if (strcmp(name, PAUSE_LIBRARY) == 0)
     {
         runtime.hasPause = false;
         runtime.hasOwnership = false;
@@ -121,10 +121,10 @@ public void OnLibraryRemoved(const char[] name)
 
 public void OnLibraryAdded(const char[] name)
 {
-    if (strcmp(name, "readyup") == 0)
+    if (strcmp(name, READYUP_LIBRARY) == 0)
         runtime.hasReadyUp = true;
 
-    if (strcmp(name, "pause") == 0)
+    if (strcmp(name, PAUSE_LIBRARY) == 0)
     {
         runtime.hasPause = true;
         runtime.hasOwnership = HasOwnershipAPI();

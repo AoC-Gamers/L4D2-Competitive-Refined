@@ -1,7 +1,8 @@
 {
   "name": "[L4D2] No Reload Animation Fix",
-  "version": "1.8",
+  "version": "1.8.1",
   "tags": [
+    "api",
     "fix",
     "weapons"
   ],

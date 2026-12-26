@@ -12,7 +12,7 @@
 #include <confogl>
 #define REQUIRE_PLUGIN
 
-#define PLUGIN_VERSION "10.4.2"
+#define PLUGIN_VERSION "10.4.3"
 
 public Plugin myinfo =
 {
@@ -238,20 +238,20 @@ public void OnPluginEnd()
 
 public void OnAllPluginsLoaded()
 {
-	g_Runtime.hasCasterSystem = LibraryExists("caster_system");
-	g_Runtime.hasConfogl = LibraryExists("confogl");
+	g_Runtime.hasCasterSystem = LibraryExists(CASTER_SYSTEM_LIBRARY);
+	g_Runtime.hasConfogl = LibraryExists(CONFOGL_LIBRARY);
 }
 
 public void OnLibraryAdded(const char[] name)
 {
-	if (StrEqual(name, "confogl")) g_Runtime.hasConfogl = true;
-	else if (StrEqual(name, "caster_system")) g_Runtime.hasCasterSystem = true;
+	if (StrEqual(name, CONFOGL_LIBRARY)) g_Runtime.hasConfogl = true;
+	else if (StrEqual(name, CASTER_SYSTEM_LIBRARY)) g_Runtime.hasCasterSystem = true;
 }
 
 public void OnLibraryRemoved(const char[] name)
 {
-	if (StrEqual(name, "confogl")) g_Runtime.hasConfogl = false;
-	else if (StrEqual(name, "caster_system")) g_Runtime.hasCasterSystem = false;
+	if (StrEqual(name, CONFOGL_LIBRARY)) g_Runtime.hasConfogl = false;
+	else if (StrEqual(name, CASTER_SYSTEM_LIBRARY)) g_Runtime.hasCasterSystem = false;
 }
 
 public void OnConfigsExecuted()

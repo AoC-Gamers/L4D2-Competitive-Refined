@@ -18,7 +18,11 @@
 	You should have received a copy of the GNU General Public License along
 	with this program. If not, see <http://www.gnu.org/licenses/>.
 */
-#if defined _pause_included_
+#if !defined PAUSE_LIBRARY
+	#define PAUSE_LIBRARY "pause"
+#endif
+
+#if defined _pause_included_ || defined PAUSE_LIBRARY_ONLY
 	#endinput
 #endif
 #define _pause_included_
@@ -60,34 +64,63 @@ enum PauseEndReason
     PauseEnd_ProviderUnloaded
 };
 
-/** Acquire an immediate exclusive pause. Zero indicates refusal. The reason
+/**
+ * Acquire an immediate exclusive pause. Zero indicates refusal. The reason
  * is displayed on the panel. During its release countdown only the same
- * caller may reacquire the same ID to cancel the countdown. */
+ * caller may reacquire the same ID to cancel the countdown.
+ *
+ * @param reason          Reason to display on the pause panel.
+ */
 native int Pause_Acquire(const char[] reason);
 
-/** Set the extra panel lines for the current owned pause, up to 191 bytes.
- * Set hasCountdown when the text already shows a remaining time. This hides
- * elapsed time until the text is replaced, released or ownership is lost. */
+/**
+ * Sets the extra panel lines for an owned pause.
+ *
+ * @param pauseId         Pause ID returned by Pause_Acquire.
+ * @param text            Panel text, up to 191 bytes.
+ * @param hasCountdown    True to hide elapsed time while the text shows a countdown.
+ */
 native bool Pause_SetPanelText(int pauseId, const char[] text, bool hasCountdown = false);
 
-/** Start a server pause with a custom label and normal team-ready controls.
- * This does not acquire ownership or override an existing/pending pause. */
+/**
+ * Start a server pause with a custom label and normal team-ready controls.
+ * This does not acquire ownership or override an existing/pending pause.
+ *
+ * @param reason          Custom label for the server pause.
+ */
 native bool Pause_ForceWithReason(const char[] reason);
 
-/** Begin the normal countdown. The ID remains owned until ownership is lost. */
+/**
+ * Begin the normal countdown. The ID remains owned until ownership is lost.
+ *
+ * @param pauseId         Pause ID returned by Pause_Acquire.
+ */
 native bool Pause_Release(int pauseId);
 
-/** Checks the calling plugin as well as the ID. */
+/**
+ * Checks the calling plugin as well as the ID.
+ *
+ * @param pauseId         Pause ID returned by Pause_Acquire.
+ */
 native bool Pause_IsOwner(int pauseId);
+
+/**
+ * Returns the current pause type, or PauseType_None when unpaused.
+ */
 native PauseType Pause_GetType();
 
-/** ID invalidated. This may occur without an unpause, e.g. admin takeover. */
+/**
+ * ID invalidated. This may occur without an unpause, e.g. admin takeover.
+ *
+ * @param pauseId         ID of the invalidated pause.
+ * @param reason          Reason ownership ended.
+ */
 forward void Pause_OnOwnershipLost(int pauseId, PauseEndReason reason);
 
 #if !defined PAUSE_PROVIDER
 public SharedPlugin __pl_pause =
 {
-	name = "pause",
+	name = PAUSE_LIBRARY,
 	file = "pause.smx",
 #if defined REQUIRE_PLUGIN
 	required = 1,

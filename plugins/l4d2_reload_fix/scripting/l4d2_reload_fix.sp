@@ -16,7 +16,7 @@
 *	along with this program.  If not, see <https://www.gnu.org/licenses/>.
 */
 
-#define PLUGIN_VERSION 		"1.8"
+#define PLUGIN_VERSION 		"1.8.1"
 
 
 

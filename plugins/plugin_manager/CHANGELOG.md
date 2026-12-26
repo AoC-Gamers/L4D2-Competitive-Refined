@@ -1,5 +1,9 @@
 # Plugin Manager changelog
 
+## 1.2.2 — 2026-12-26
+
+- Use `PLUGIN_MANAGER_LIBRARY` in the public include for presence checks and the shared plugin declaration. The registered name remains `plugin_manager`. Document public API parameters in the include.
+
 ## 1.2.1 — 2026-12-19
 
 - Provide the shared PM_OverrideConVar stock for temporary settings. Keep the first value until the owning plugin restores it.

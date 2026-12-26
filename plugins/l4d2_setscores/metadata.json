@@ -1,12 +1,13 @@
 {
   "name": "SetScores",
-  "version": "1.5.2",
+  "version": "1.5.3",
   "tags": [
     "scoring"
   ],
   "dependencies": [
     "builtinvotes",
-    "left4dhooks"
+    "left4dhooks",
+    "readyup"
   ],
   "install": "optional"
 }

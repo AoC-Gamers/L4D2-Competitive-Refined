@@ -3,6 +3,8 @@
 #endif
 #define __lerpmonitor_included
 
+#define LERPMONITOR_LIBRARY "lerpmonitor"
+
 /**
  * @brief				Get the player's stored lerp time, if the stored value is not found in the array,
  * 						then the current lerp time will be returned.
@@ -33,7 +35,7 @@ native float LM_GetStoredLerpTime(int client);
 
 public SharedPlugin __lerpmonitor =
 {
-	name = "LerpMonitor++",
+	name = LERPMONITOR_LIBRARY,
 	file = "lerpmonitor.smx",
 #if defined REQUIRE_PLUGIN
 	required = 1

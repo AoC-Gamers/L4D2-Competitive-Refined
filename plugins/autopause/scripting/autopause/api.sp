@@ -11,7 +11,7 @@ int requestedSeconds;
 public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max)
 {
     runtime.lateLoad = late;
-    RegPluginLibrary("autopause");
+    RegPluginLibrary(AUTOPAUSE_LIBRARY);
     CreateNative("AutoPause_SetManagedMode", Native_SetManagedMode);
     CreateNative("AutoPause_RequestPause", Native_RequestPause);
     CreateNative("AutoPause_RequestResume", Native_RequestResume);

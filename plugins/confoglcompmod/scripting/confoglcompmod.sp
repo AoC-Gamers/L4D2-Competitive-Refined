@@ -3,7 +3,7 @@
 
 #define DEBUG_ALL				   0
 
-#define PLUGIN_VERSION			   "3.1.2"
+#define PLUGIN_VERSION			   "3.1.3"
 
 // Using these macros, you can disable unnecessary modules,
 // and they will not be included in the plugin at compile time,
@@ -103,28 +103,28 @@ public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max
 #endif
 
 	// Other
-	RegPluginLibrary("confogl");
+	RegPluginLibrary(CONFOGL_LIBRARY);
 	return APLRes_Success;
 }
 
 public void OnAllPluginsLoaded()
 {
-	g_bMapProvider = LibraryExists("l4d2lib");
+	g_bMapProvider = LibraryExists(L4D2LIB_LIBRARY);
 }
 
 public void OnLibraryAdded(const char[] name)
 {
-	if (StrEqual(name, "l4d2lib")) g_bMapProvider = true;
+	if (StrEqual(name, L4D2LIB_LIBRARY)) g_bMapProvider = true;
 }
 
 public void OnLibraryRemoved(const char[] name)
 {
-	if (StrEqual(name, "l4d2lib")) g_bMapProvider = false;
+	if (StrEqual(name, L4D2LIB_LIBRARY)) g_bMapProvider = false;
 }
 
 public void OnPluginStart()
 {
-	g_bMapProvider = LibraryExists("l4d2lib");
+	g_bMapProvider = LibraryExists(L4D2LIB_LIBRARY);
 	// Plugin functions
 	Fns_OnModuleStart();		// functions
 	Debug_OnModuleStart();		// debug

@@ -3,9 +3,6 @@
 
 #include <sourcemod>
 #include <left4dhooks>
-#pragma newdecls optional
-#include <l4d2lib>
-#pragma newdecls required
 #include <sdkhooks>
 #include <sdktools>
 
@@ -36,7 +33,7 @@ public Plugin myinfo =
 	name = "L4D2 Horde",
 	author = "Visor, Sir, A1m`",
 	description = "Modifies Event Horde sizes and stops it completely during Tank",
-	version = "1.3",
+	version = "1.3.1",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 

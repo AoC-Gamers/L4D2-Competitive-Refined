@@ -140,7 +140,7 @@ public Plugin myinfo =
 {
 	name = "L4D2 Hittable Control",
 	author = "Stabby, Visor, Sir, Derpduck, Forgetest",
-	version = "0.9.3",
+	version = "0.9.4",
 	description = "Allows for customisation of hittable damage values (and debugging)"
 };
 

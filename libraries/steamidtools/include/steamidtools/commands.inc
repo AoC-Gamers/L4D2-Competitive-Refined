@@ -35,6 +35,8 @@ stock bool SteamIDTools_GetCmdArgNormalized(int iArg, int iArgs, char[] szBuffer
 
 /**
  * Returns true if the string contains only decimal digits.
+ *
+ * @param szValue         Nonempty string to test for decimal digits.
  */
 stock bool SteamIDTools_IsNumericString(const char[] szValue)
 {
@@ -52,6 +54,12 @@ stock bool SteamIDTools_IsNumericString(const char[] szValue)
 
 /**
  * Joins normalized command arguments using a delimiter.
+ *
+ * @param iStartArg       First argument to include, starting at 1.
+ * @param iArgs           Total number of command arguments.
+ * @param szBuffer        Receives the joined text, or an empty string if no argument contributes.
+ * @param iMaxLength      Output buffer size, including the null terminator.
+ * @param szDelimiter     Separator between nonempty arguments. Defaults to a space.
  */
 stock void SteamIDTools_JoinCmdArgs(int iStartArg, int iArgs, char[] szBuffer, int iMaxLength, const char[] szDelimiter = " ")
 {
