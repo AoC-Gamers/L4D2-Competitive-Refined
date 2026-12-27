@@ -124,24 +124,24 @@
 	"RoundMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ko"		"{blue}[{olive}SI MVP{blue}] {olive}{1}{blue} 특수 감염자에게 준 피해 {green}{2}{blue} [{green}{3}%%{blue}]"
+		"ko"		"{blue}[{olive}MVP SI{blue}] {olive}{1}{blue} 특수 감염자에게 준 피해 {green}{2}{blue} [{green}{3}%%{blue}]"
 	}
 
 	"RoundMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ko"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} 일반 감염자 처치 {green}{2}{blue} [{green}{3}%%{blue}]."
+		"ko"		"{blue}[{olive}MVP CI{blue}] {olive}{1}{blue} 일반 감염자 처치 {green}{2}{blue} [{green}{3}%%{blue}]."
 	}
 
 	"RoundLVPFF"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ko"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} 아군에게 준 피해 {green}{2}{blue} [{green}{3}%%{blue}]."
+		"ko"		"{blue}[{olive}LVP FF{blue}] {olive}{1}{blue} 아군에게 준 피해 {green}{2}{blue} [{green}{3}%%{blue}]."
 	}
 
 	"RoundNoFF"
 	{
-		"ko"		"{blue}[{olive}FF LVP{blue}] {green}아군에게 준 피해 없음."
+		"ko"		"{blue}[{olive}LVP FF{blue}] {green}아군에게 준 피해 없음."
 	}
 
 	"RoundMVPInfected"
@@ -503,24 +503,24 @@
 	"PanelMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ko"		"CI MVP: {1} ({2}, {3}%%)"
+		"ko"		"MVP CI: {1} ({2}, {3}%%)"
 	}
 
 	"PanelFFLVPNone"
 	{
-		"ko"		"FF 없음"
+		"ko"		"LVP FF: FF 없음"
 	}
 
 	"PanelFFLVP"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ko"		"FF LVP: {1} ({2}, {3}%%)"
+		"ko"		"LVP FF: {1} ({2}, {3}%%)"
 	}
 
 	"PanelMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ko"		"SI MVP: {1} 특수 감염자 피해 {2} [{3}%%]"
+		"ko"		"MVP SI: {1} 특수 감염자에게 준 피해 {2} [{3}%%]"
 	}
 
 	"ColumnRound"
@@ -605,12 +605,12 @@
 
 	"ColumnKits"
 	{
-		"ko"		"구급상자"
+		"ko"		"구급"
 	}
 
 	"ColumnPills"
 	{
-		"ko"		"진통제"
+		"ko"		"진통"
 	}
 
 	"ColumnRestarts"
@@ -660,7 +660,7 @@
 
 	"ColumnIgnited"
 	{
-		"ko"		"점화한 좀비"
+		"ko"		"점화 수"
 	}
 
 	"ColumnSmoker"
@@ -685,7 +685,7 @@
 
 	"ColumnTongues"
 	{
-		"ko"		"혀로 붙잡기"
+		"ko"		"혀 구속"
 	}
 
 	"ColumnPounces"
@@ -785,7 +785,7 @@
 
 	"ColumnPlayers"
 	{
-		"ko"		"담즙 묻은 인원"
+		"ko"		"피격 인원"
 	}
 
 	"ColumnTank"
@@ -795,17 +795,17 @@
 
 	"ColumnTanksBiled"
 	{
-		"ko"		"담즙 묻은 Tank"
+		"ko"		"피격 Tank"
 	}
 
 	"ColumnAdr"
 	{
-		"ko"		"아드레날린"
+		"ko"		"Adr"
 	}
 
 	"ColumnDefib"
 	{
-		"ko"		"제세동"
+		"ko"		"Defib"
 	}
 
 	"ColumnHeals"
@@ -870,22 +870,22 @@
 
 	"ColumnHittables"
 	{
-		"ko"		"날릴 수 있는 물체"
+		"ko"		"타격 물체"
 	}
 
 	"ColumnSIRank"
 	{
-		"ko"		"SI 순위"
+		"ko"		"SI Rank"
 	}
 
 	"ColumnCIRank"
 	{
-		"ko"		"CI 순위"
+		"ko"		"CI Rank"
 	}
 
 	"ColumnFFRank"
 	{
-		"ko"		"FF 순위"
+		"ko"		"FF Rank"
 	}
 
 	"DuelOnly"
@@ -940,7 +940,7 @@
 	"DuelSkeets"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ko"		"일반 Skeet {olive}{1}{default} | Chip skeet {olive}{2}{default} | Deadstop {olive}{3}{default}"
+		"ko"		"일반 {olive}{1}{default} | 부상 상태 {olive}{2}{default} | Deadstop {olive}{3}{default}"
 	}
 
 	"DuelShots"

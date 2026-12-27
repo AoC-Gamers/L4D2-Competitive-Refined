@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"Hallinta : {1} ({2})"
+		"fi"		"Pelaaja: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"fi"		"Hallinta : AI ({1})"
+		"fi"		"Pelaaja: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"fi"		"Ei siirtoa"
+		"fi"		"alkuhallinta"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"fi"		"Siirto #1"
+		"fi"		"1. hallintavuoro"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"fi"		"Siirto #2"
+		"fi"		"2. hallintavuoro"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"fi"		"Siirto #3"
+		"fi"		"3. hallintavuoro"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"fi"		"Siirto #{1}"
+		"fi"		"{1}. hallintavuoro"
 	}
 
 	"Spechud_Ordinal1"

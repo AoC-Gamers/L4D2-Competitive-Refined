@@ -8,7 +8,7 @@
 	"PinDamageReport"
 	{
 		"#format"	"{1:N},{2:s},{3:d}"
-		"cze"		"Poškození → {red}{1}{default} ({2}): {green}{3}{default}."
+		"cze"		"Hráči {red}{1}{default} ({2}) jsi způsobil poškození za {green}{3}{default}."
 	}
 
 	"StatsUnavailable"
@@ -28,7 +28,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"cze"		"Informace byly odeslány na vaši konzoli."
+		"cze"		"Výsledky najdeš v konzoli."
 	}
 
 	"HelpHeader"
@@ -43,52 +43,52 @@
 
 	"HelpCommandMVPCurrent"
 	{
-		"cze"		"sm_stats_mvp - MVP · Kolo."
+		"cze"		"sm_stats_mvp - Zobrazí přehled MVP (Aktuální kolo)."
 	}
 
 	"HelpCommandMVPRank"
 	{
-		"cze"		"sm_stats_rank - Vaše hodnocení a globální leaderboard."
+		"cze"		"sm_stats_rank - Zobrazí tvoje umístění a celkový žebříček."
 	}
 
 	"HelpCommandMVPAcc"
 	{
-		"cze"		"sm_stats_acc - Přesnost (Kolo)."
+		"cze"		"sm_stats_acc - Zobrazí přesnost střelby (Aktuální kolo)."
 	}
 
 	"HelpCommandMVPUtils"
 	{
-		"cze"		"sm_stats_utils - Kolo · Hody (Molotov, Bile, Pipe Bomb)."
+		"cze"		"sm_stats_utils - Zobrazí statistiky hodů (Aktuální kolo)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"cze"		"sm_stats_items - Kolo · Spotřební předměty (Pills, Adrenaline, Kits, Defib)."
+		"cze"		"sm_stats_items - Zobrazí použité předměty (Aktuální kolo)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"cze"		"sm_stats_support - Kolo · Podpora."
+		"cze"		"sm_stats_support - Zobrazí statistiky podpory (Aktuální kolo)."
 	}
 
 	"HelpCommandMVPScavenge"
 	{
-		"cze"		"sm_stats_scavenge - Scavenge · Kolo (Skóre, Čas)."
+		"cze"		"sm_stats_scavenge - Zobrazí statistiky Scavenge (Aktuální kolo)."
 	}
 
 	"HelpCommandMVPInfect"
 	{
-		"cze"		"sm_stats_infect - Polovina · SI (Pins, Podpora)."
+		"cze"		"sm_stats_infect - Zobrazí chycení a podporu nakažených (Aktuální polovina)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"cze"		"sm_stats_tank - Polovina · Tank (Poškození, Čas)."
+		"cze"		"sm_stats_tank - Zobrazí statistiky jednotlivých Tanků (Aktuální polovina)."
 	}
 
 	"HelpCommandMVPHelp"
 	{
-		"cze"		"sm_stats_help - Ukažte pomoc v konzoli."
+		"cze"		"sm_stats_help - Zobrazí tuto nápovědu v konzoli."
 	}
 
 	"HelpOptionalSeries"
@@ -124,54 +124,54 @@
 	"RoundMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"cze"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Poškození → SI [{green}{3}%%{blue}]"
+		"cze"		"{blue}[{olive}MVP SI{blue}] {olive}{1}{blue}: {green}{2}{blue} bodů poškození proti SI [{green}{3}%%{blue}]"
 	}
 
 	"RoundMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"cze"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Zabití) [{green}{3}%%{blue}]."
+		"cze"		"{blue}[{olive}MVP CI{blue}] {olive}{1}{blue}: {green}{2}{blue} zabitých CI [{green}{3}%%{blue}]."
 	}
 
 	"RoundLVPFF"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"cze"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"cze"		"{blue}[{olive}LVP FF{blue}] {olive}{1}{blue}: {green}{2}{blue} bodů FF [{green}{3}%%{blue}]."
 	}
 
 	"RoundNoFF"
 	{
-		"cze"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+		"cze"		"{blue}[{olive}LVP FF{blue}] {green}Bez poškození spoluhráčů."
 	}
 
 	"RoundMVPInfected"
 	{
 		"#format"	"{1:s},{2:d}"
-		"cze"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+		"cze"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue}: {green}{2}{blue} bodů poškození při chycení."
 	}
 
 	"RoundSupportInfected"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"cze"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Poškození kyselinou."
+		"cze"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue}: {green}{2}{blue} zásahů zvratky a {green}{3}{blue} bodů poškození kyselinou."
 	}
 
 	"YourRankDamage"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"cze"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Poškození [{green}{3}%%{blue}]."
+		"cze"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue}: {green}{2}{blue} bodů poškození celkem [{green}{3}%%{blue}]."
 	}
 
 	"YourRankCommon"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"cze"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Zabití) [{green}{3}%%{blue}]."
+		"cze"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue}: {green}{2}{blue} zabitých CI [{green}{3}%%{blue}]."
 	}
 
 	"YourRankFF"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"cze"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"cze"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue}: {green}{2}{blue} bodů FF [{green}{3}%%{blue}]."
 	}
 
 	"HistoryTitleCampaignMap"
@@ -326,7 +326,7 @@
 	"PanelTitleBossDamageDetail"
 	{
 		"#format"	"{1:s},{2:d}"
-		"cze"		"{1} - Poškození → Tank/Witch -- Kolo {2}"
+		"cze"		"{1} - Poškození proti Tank/Witch -- Kolo {2}"
 	}
 
 	"PanelTotalsInfectedSupport"
@@ -503,24 +503,24 @@
 	"PanelMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"cze"		"CI MVP: {1} ({2}, {3}%%)"
+		"cze"		"MVP CI: {1} ({2}, {3}%%)"
 	}
 
 	"PanelFFLVPNone"
 	{
-		"cze"		"FF LVP: Žádné"
+		"cze"		"LVP FF: Žádné"
 	}
 
 	"PanelFFLVP"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"cze"		"FF LVP: {1} ({2}, {3}%%)"
+		"cze"		"LVP FF: {1} ({2}, {3}%%)"
 	}
 
 	"PanelMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"cze"		"MVP SI: {1} — {2} Poškození → SI [{3}%%]"
+		"cze"		"MVP SI: {1}: {2} bodů poškození proti SI [{3}%%]"
 	}
 
 	"ColumnRound"
@@ -550,7 +550,7 @@
 
 	"ColumnCommon"
 	{
-		"cze"		"CI · Zabití"
+		"cze"		"CI Kills"
 	}
 
 	"ColumnSpecialInfected"
@@ -565,7 +565,7 @@
 
 	"ColumnFriendlyFire"
 	{
-		"cze"		"Přátelský oheň"
+		"cze"		"Do vlastních"
 	}
 
 	"PanelLegendDamageKill"
@@ -605,12 +605,12 @@
 
 	"ColumnKits"
 	{
-		"cze"		"Skříňky první pomoci"
+		"cze"		"Kits"
 	}
 
 	"ColumnPills"
 	{
-		"cze"		"Prášky"
+		"cze"		"Pills"
 	}
 
 	"ColumnRestarts"
@@ -660,7 +660,7 @@
 
 	"ColumnIgnited"
 	{
-		"cze"		"Zapálení zombie"
+		"cze"		"Zapálení"
 	}
 
 	"ColumnSmoker"
@@ -940,7 +940,7 @@
 	"DuelSkeets"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"cze"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+		"cze"		"{olive}{1}{default} běžné | {olive}{2}{default} na zraněných | {olive}{3}{default} Deadstops"
 	}
 
 	"DuelShots"
@@ -952,7 +952,7 @@
 	"DuelPellets"
 	{
 		"#format"	"{1:d}"
-		"cze"		" | Shotgun ({blue}{1}%%{default})"
+		"cze"		" | broky ({blue}{1}%%{default})"
 	}
 
 	"DuelMelee"

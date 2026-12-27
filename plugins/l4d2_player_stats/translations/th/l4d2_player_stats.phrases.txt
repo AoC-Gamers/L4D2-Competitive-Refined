@@ -8,7 +8,7 @@
 	"PinDamageReport"
 	{
 		"#format"	"{1:N},{2:s},{3:d}"
-		"th"		"ความเสียหาย → {red}{1}{default} ({2}): {green}{3}{default}."
+		"th"		"คุณทำความเสียหาย {green}{3}{default} หน่วยต่อ {red}{1}{default} ({2})."
 	}
 
 	"StatsUnavailable"
@@ -28,7 +28,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"th"		"ข้อมูลถูกส่งไปยังคอนโซลของคุณ."
+		"th"		"ส่งผลไปยังคอนโซลของคุณแล้ว."
 	}
 
 	"HelpHeader"
@@ -43,52 +43,52 @@
 
 	"HelpCommandMVPCurrent"
 	{
-		"th"		"sm_stats_mvp - MVP · รอบ."
+		"th"		"sm_stats_mvp - แสดงสรุป MVP (รอบนี้)."
 	}
 
 	"HelpCommandMVPRank"
 	{
-		"th"		"sm_stats_rank - การจัดอันดับของคุณและตารางอันดับโลก."
+		"th"		"sm_stats_rank - แสดงอันดับของคุณและตารางอันดับรวม."
 	}
 
 	"HelpCommandMVPAcc"
 	{
-		"th"		"sm_stats_acc - ความแม่นยำ (รอบ)."
+		"th"		"sm_stats_acc - แสดงความแม่นยำในการยิง (รอบนี้)."
 	}
 
 	"HelpCommandMVPUtils"
 	{
-		"th"		"sm_stats_utils - รอบ · จำนวนครั้งที่ขว้าง (Molotov, Bile, Pipe Bomb)."
+		"th"		"sm_stats_utils - แสดงสถิติการขว้างไอเทม (รอบนี้)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"th"		"sm_stats_items - รอบ · ไอเทมสิ้นเปลือง (Pills, Adrenaline, Kits, Defib)."
+		"th"		"sm_stats_items - แสดงไอเทมที่ใช้ไป (รอบนี้)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"th"		"sm_stats_support - รอบ · การช่วยเหลือ."
+		"th"		"sm_stats_support - แสดงสถิติการสนับสนุน (รอบนี้)."
 	}
 
 	"HelpCommandMVPScavenge"
 	{
-		"th"		"sm_stats_scavenge - Scavenge · รอบ (คะแนน, เวลา)."
+		"th"		"sm_stats_scavenge - แสดงสถิติ Scavenge (รอบนี้)."
 	}
 
 	"HelpCommandMVPInfect"
 	{
-		"th"		"sm_stats_infect - ครึ่ง · SI (Pins, การช่วยเหลือ)."
+		"th"		"sm_stats_infect - สถิติจับและช่วยของ SI ในครึ่งนี้"
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"th"		"sm_stats_tank - ครึ่ง · Tank (ความเสียหาย, เวลา)."
+		"th"		"sm_stats_tank - แสดงสถิติของ Tank แต่ละครั้ง (ครึ่งนี้)."
 	}
 
 	"HelpCommandMVPHelp"
 	{
-		"th"		"sm_stats_help - แสดงตัวช่วยนี้ในคอนโซล."
+		"th"		"sm_stats_help - แสดงความช่วยเหลือนี้ในคอนโซล."
 	}
 
 	"HelpOptionalSeries"
@@ -124,54 +124,54 @@
 	"RoundMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"th"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}ความเสียหาย → SI [{green}{3}%%{blue}]"
+		"th"		"{blue}[{olive}MVP SI{blue}] {olive}{1}{blue}: ความเสียหายต่อ SI {green}{2}{blue} หน่วย [{green}{3}%%{blue}]"
 	}
 
 	"RoundMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"th"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (สังหาร) [{green}{3}%%{blue}]."
+		"th"		"{blue}[{olive}MVP CI{blue}] {olive}{1}{blue}: ฆ่า CI {green}{2}{blue} ตัว [{green}{3}%%{blue}]."
 	}
 
 	"RoundLVPFF"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"th"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"th"		"{blue}[{olive}LVP FF{blue}] {olive}{1}{blue}: ความเสียหายต่อเพื่อน {green}{2}{blue} หน่วย [{green}{3}%%{blue}]."
 	}
 
 	"RoundNoFF"
 	{
-		"th"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+		"th"		"{blue}[{olive}LVP FF{blue}] {green}ไม่มีการทำร้ายเพื่อนร่วมทีม."
 	}
 
 	"RoundMVPInfected"
 	{
 		"#format"	"{1:s},{2:d}"
-		"th"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+		"th"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue}: ความเสียหายจากการจับ {green}{2}{blue} หน่วย."
 	}
 
 	"RoundSupportInfected"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"th"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} ความเสียหายจากกรด."
+		"th"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue}: อ้วกโดน {green}{2}{blue} ครั้ง และทำความเสียหายจากกรด {green}{3}{blue} หน่วย."
 	}
 
 	"YourRankDamage"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"th"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} ความเสียหาย [{green}{3}%%{blue}]."
+		"th"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue}: ความเสียหายรวม {green}{2}{blue} หน่วย [{green}{3}%%{blue}]."
 	}
 
 	"YourRankCommon"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"th"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (สังหาร) [{green}{3}%%{blue}]."
+		"th"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue}: ฆ่า CI {green}{2}{blue} ตัว [{green}{3}%%{blue}]."
 	}
 
 	"YourRankFF"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"th"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"th"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue}: ความเสียหายต่อเพื่อน {green}{2}{blue} หน่วย [{green}{3}%%{blue}]."
 	}
 
 	"HistoryTitleCampaignMap"
@@ -326,7 +326,7 @@
 	"PanelTitleBossDamageDetail"
 	{
 		"#format"	"{1:s},{2:d}"
-		"th"		"{1} - ความเสียหาย → Tank/Witch -- รอบ {2}"
+		"th"		"{1} - ความเสียหายที่ทำต่อ Tank/Witch -- รอบ {2}"
 	}
 
 	"PanelTotalsInfectedSupport"
@@ -481,17 +481,17 @@
 
 	"PanelSupportHeals"
 	{
-		"th"		"รักษา"
+		"th"		"ฮีล"
 	}
 
 	"PanelSupportRevives"
 	{
-		"th"		"ช่วยพยุง"
+		"th"		"พยุง"
 	}
 
 	"PanelSupportRescues"
 	{
-		"th"		"ช่วยชีวิต"
+		"th"		"ช่วย"
 	}
 
 	"PanelRoundDuration"
@@ -503,24 +503,24 @@
 	"PanelMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"th"		"CI MVP: {1} ({2}, {3}%%)"
+		"th"		"MVP CI: {1} ({2}, {3}%%)"
 	}
 
 	"PanelFFLVPNone"
 	{
-		"th"		"FF LVP: ไม่มี"
+		"th"		"LVP FF: ไม่มี"
 	}
 
 	"PanelFFLVP"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"th"		"FF LVP: {1} ({2}, {3}%%)"
+		"th"		"LVP FF: {1} ({2}, {3}%%)"
 	}
 
 	"PanelMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"th"		"MVP SI: {1} — {2} ความเสียหาย → SI [{3}%%]"
+		"th"		"MVP SI: {1}: ความเสียหายต่อ SI {2} หน่วย [{3}%%]"
 	}
 
 	"ColumnRound"
@@ -550,22 +550,22 @@
 
 	"ColumnCommon"
 	{
-		"th"		"CI · สังหาร"
+		"th"		"CI Kills"
 	}
 
 	"ColumnSpecialInfected"
 	{
-		"th"		"ผู้ติดเชื้อพิเศษ"
+		"th"		"SI"
 	}
 
 	"ColumnCommonInfected"
 	{
-		"th"		"ผู้ติดเชื้อทั่วไป"
+		"th"		"CI"
 	}
 
 	"ColumnFriendlyFire"
 	{
-		"th"		"ไฟมิตร"
+		"th"		"FF"
 	}
 
 	"PanelLegendDamageKill"
@@ -605,12 +605,12 @@
 
 	"ColumnKits"
 	{
-		"th"		"ชุดช่วยเหลือครั้งแรก"
+		"th"		"Kits"
 	}
 
 	"ColumnPills"
 	{
-		"th"		"ยาแก้ปวด"
+		"th"		"Pills"
 	}
 
 	"ColumnRestarts"
@@ -635,7 +635,7 @@
 
 	"ColumnCount"
 	{
-		"th"		"จำนวนครั้งที่ขว้าง"
+		"th"		"โยน"
 	}
 
 	"ColumnTotal"
@@ -645,7 +645,7 @@
 
 	"ColumnPoured"
 	{
-		"th"		"เทแล้ว"
+		"th"		"เติม"
 	}
 
 	"ColumnDropped"
@@ -655,12 +655,12 @@
 
 	"ColumnDestroyed"
 	{
-		"th"		"ถูกทำลาย"
+		"th"		"พัง"
 	}
 
 	"ColumnIgnited"
 	{
-		"th"		"ซอมบี้ที่ถูกจุดไฟ"
+		"th"		"เผา"
 	}
 
 	"ColumnSmoker"
@@ -700,7 +700,7 @@
 
 	"ColumnBoomerHits"
 	{
-		"th"		"Boomer ยิงโดน"
+		"th"		"Boomer Hits"
 	}
 
 	"ColumnSpit"
@@ -785,7 +785,7 @@
 
 	"ColumnPlayers"
 	{
-		"th"		"ผู้เล่น · Bile"
+		"th"		"คนโดน"
 	}
 
 	"ColumnTank"
@@ -865,7 +865,7 @@
 
 	"ColumnRocks"
 	{
-		"th"		"ก้อนหิน"
+		"th"		"หิน"
 	}
 
 	"ColumnHittables"
@@ -940,7 +940,7 @@
 	"DuelSkeets"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"th"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+		"th"		"{olive}{1}{default} ปกติ | {olive}{2}{default} ตอน Hunter บาดเจ็บ | {olive}{3}{default} Deadstops"
 	}
 
 	"DuelShots"
@@ -952,7 +952,7 @@
 	"DuelPellets"
 	{
 		"#format"	"{1:d}"
-		"th"		" | Shotgun ({blue}{1}%%{default})"
+		"th"		" | ลูกปราย ({blue}{1}%%{default})"
 	}
 
 	"DuelMelee"

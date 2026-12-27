@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"Besturing : {1} ({2})"
+		"nl"		"Speler: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"nl"		"Besturing : AI ({1})"
+		"nl"		"Speler: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"nl"		"Geen overdracht"
+		"nl"		"startcontrole"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"nl"		"Overdracht #1"
+		"nl"		"1e controle"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"nl"		"Overdracht #2"
+		"nl"		"2e controle"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"nl"		"Overdracht #3"
+		"nl"		"3e controle"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"nl"		"Overdracht #{1}"
+		"nl"		"{1}e controle"
 	}
 
 	"Spechud_Ordinal1"

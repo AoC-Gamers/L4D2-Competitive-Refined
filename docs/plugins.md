@@ -172,8 +172,8 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/l4d2_notankautoaim.smx`](../plugins/l4d2_notankautoaim/README.md) | `0.5` | — |
 | [`optional/l4d2_penalty_bonus.smx`](../plugins/l4d2_penalty_bonus/README.md) | `2.1.7` | `l4d2_penalty_bonus.inc` |
 | [`optional/l4d2_pickup.smx`](../plugins/l4d2_pickup/README.md) | `1.2.8` | — |
-| [`optional/l4d2_player_skills.smx`](../plugins/l4d2_player_skills/README.md) | `1.2.11` | `l4d2_player_skills.inc` |
-| [`optional/l4d2_player_stats.smx`](../plugins/l4d2_player_stats/README.md) | `1.2.10` | `l4d2_player_stats.inc` |
+| [`optional/l4d2_player_skills.smx`](../plugins/l4d2_player_skills/README.md) | `1.2.12` | `l4d2_player_skills.inc` |
+| [`optional/l4d2_player_stats.smx`](../plugins/l4d2_player_stats/README.md) | `1.2.11` | `l4d2_player_stats.inc` |
 | [`optional/l4d2_profitless_ai_tank.smx`](../plugins/l4d2_profitless_ai_tank/README.md) | `0.4` | — |
 | [`optional/l4d2_reload_fix.smx`](../plugins/l4d2_reload_fix/README.md) | `1.8.1` | `l4d2_reload_fix.inc` |
 | [`optional/l4d2_riotcops.smx`](../plugins/l4d2_riotcops/README.md) | `1.6.1` | — |
@@ -258,7 +258,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/simple_witch_bonus.smx`](../plugins/simple_witch_bonus/README.md) | `0.9.7` | — |
 | [`optional/slots_vote.smx`](../plugins/slots_vote/README.md) | `1.0.5` | — |
 | [`optional/smart_ai_rock.smx`](../plugins/smart_ai_rock/README.md) | `1.1` | — |
-| [`optional/spechud.smx`](../plugins/spechud/README.md) | `3.10.8` | — |
+| [`optional/spechud.smx`](../plugins/spechud/README.md) | `3.10.9` | — |
 | [`optional/specrates.smx`](../plugins/specrates/README.md) | `1.3.2` | `specrates.inc` |
 | [`optional/staggersolver.smx`](../plugins/staggersolver/README.md) | `2.4` | — |
 | [`optional/starting_items.smx`](../plugins/starting_items/README.md) | `2.2.2` | — |

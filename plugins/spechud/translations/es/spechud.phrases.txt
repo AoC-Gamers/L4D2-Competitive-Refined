@@ -273,28 +273,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"es"		"sin pase"
+		"es"		"control inicial"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"es"		"1.er pase"
+		"es"		"1.er control"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"es"		"2.º pase"
+		"es"		"2.º control"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"es"		"3.er pase"
+		"es"		"3.er control"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"es"		"pase {1}"
+		"es"		"control {1}"
 	}
 
 	"Spechud_Ordinal1"

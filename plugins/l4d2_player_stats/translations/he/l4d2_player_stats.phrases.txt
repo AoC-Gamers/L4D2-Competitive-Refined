@@ -8,7 +8,7 @@
 	"PinDamageReport"
 	{
 		"#format"	"{1:N},{2:s},{3:d}"
-		"he"		"נזק → {red}{1}{default} ({2}): {green}{3}{default}."
+		"he"		"גרמת {green}{3}{default} נזק ל־{red}{1}{default} ({2})."
 	}
 
 	"StatsUnavailable"
@@ -28,7 +28,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"he"		"המידע נשלח לקונסולה שלך."
+		"he"		"התוצאות נשלחו לקונסולה שלך."
 	}
 
 	"HelpHeader"
@@ -43,52 +43,52 @@
 
 	"HelpCommandMVPCurrent"
 	{
-		"he"		"sm_stats_mvp - MVP · סיבוב."
+		"he"		"sm_stats_mvp - מציג את סיכום ה־MVP (הסיבוב הנוכחי)."
 	}
 
 	"HelpCommandMVPRank"
 	{
-		"he"		"sm_stats_rank - הדירוג שלך והצילום העולמי."
+		"he"		"sm_stats_rank - מציג את הדירוג שלך ואת הטבלה הכללית."
 	}
 
 	"HelpCommandMVPAcc"
 	{
-		"he"		"sm_stats_acc - דיוק (סיבוב)."
+		"he"		"sm_stats_acc - מציג את דיוק הירי (הסיבוב הנוכחי)."
 	}
 
 	"HelpCommandMVPUtils"
 	{
-		"he"		"sm_stats_utils - סיבוב · זריקות (Molotov, Bile, Pipe Bomb)."
+		"he"		"sm_stats_utils - מציג את נתוני הזריקות (הסיבוב הנוכחי)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"he"		"sm_stats_items - סיבוב · פריטים מתכלים (Pills, Adrenaline, Kits, Defib)."
+		"he"		"sm_stats_items - מציג את החפצים שנצרכו (הסיבוב הנוכחי)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"he"		"sm_stats_support - סיבוב · סיוע."
+		"he"		"sm_stats_support - מציג את נתוני התמיכה (הסיבוב הנוכחי)."
 	}
 
 	"HelpCommandMVPScavenge"
 	{
-		"he"		"sm_stats_scavenge - Scavenge · סיבוב (ניקוד, זמן)."
+		"he"		"sm_stats_scavenge - מציג את נתוני Scavenge (הסיבוב הנוכחי)."
 	}
 
 	"HelpCommandMVPInfect"
 	{
-		"he"		"sm_stats_infect - מחצית · SI (Pins, סיוע)."
+		"he"		"sm_stats_infect - מציג את נתוני התפיסות והתמיכה של הנגועים (המחצית הנוכחית)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"he"		"sm_stats_tank - מחצית · Tank (נזק, זמן)."
+		"he"		"sm_stats_tank - מציג את הנתונים של כל הופעת Tank (המחצית הנוכחית)."
 	}
 
 	"HelpCommandMVPHelp"
 	{
-		"he"		"sm_stats_help - הראה את העזרה הזאת בקונסולה."
+		"he"		"sm_stats_help - מציג את העזרה הזו בקונסולה."
 	}
 
 	"HelpOptionalSeries"
@@ -124,54 +124,54 @@
 	"RoundMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"he"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}נזק → SI [{green}{3}%%{blue}]"
+		"he"		"{blue}[{olive}MVP SI{blue}] {olive}{1}{blue} עם {green}{2}{blue} נזק ל־SI [{green}{3}%%{blue}]"
 	}
 
 	"RoundMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"he"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (הריגות) [{green}{3}%%{blue}]."
+		"he"		"{blue}[{olive}MVP CI{blue}] {olive}{1}{blue} עם {green}{2}{blue} הריגות CI [{green}{3}%%{blue}]."
 	}
 
 	"RoundLVPFF"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"he"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"he"		"{blue}[{olive}LVP FF{blue}] {olive}{1}{blue} עם {green}{2}{blue} נזק לחברי הקבוצה [{green}{3}%%{blue}]."
 	}
 
 	"RoundNoFF"
 	{
-		"he"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+		"he"		"{blue}[{olive}LVP FF{blue}] {green}לא נגרם נזק לחברי הקבוצה."
 	}
 
 	"RoundMVPInfected"
 	{
 		"#format"	"{1:s},{2:d}"
-		"he"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+		"he"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} עם {green}{2}{blue} נזק מתפיסה."
 	}
 
 	"RoundSupportInfected"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"he"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} נזק חומצה."
+		"he"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} עם {green}{2}{blue} פגיעות קיא ו־{green}{3}{blue} נזק מחומצה."
 	}
 
 	"YourRankDamage"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"he"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} נזק [{green}{3}%%{blue}]."
+		"he"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} עם {green}{2}{blue} נזק בסך הכול [{green}{3}%%{blue}]."
 	}
 
 	"YourRankCommon"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"he"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (הריגות) [{green}{3}%%{blue}]."
+		"he"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} עם {green}{2}{blue} הריגות CI [{green}{3}%%{blue}]."
 	}
 
 	"YourRankFF"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"he"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"he"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} עם {green}{2}{blue} נזק לחברי הקבוצה [{green}{3}%%{blue}]."
 	}
 
 	"HistoryTitleCampaignMap"
@@ -326,7 +326,7 @@
 	"PanelTitleBossDamageDetail"
 	{
 		"#format"	"{1:s},{2:d}"
-		"he"		"{1} - נזק → Tank/Witch -- סיבוב {2}"
+		"he"		"{1} - נזק שנגרם ל־Tank/Witch -- סיבוב {2}"
 	}
 
 	"PanelTotalsInfectedSupport"
@@ -503,24 +503,24 @@
 	"PanelMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"he"		"CI MVP: {1} ({2}, {3}%%)"
+		"he"		"MVP CI: {1} ({2}, {3}%%)"
 	}
 
 	"PanelFFLVPNone"
 	{
-		"he"		"FF LVP: אין"
+		"he"		"LVP FF: אין"
 	}
 
 	"PanelFFLVP"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"he"		"FF LVP: {1} ({2}, {3}%%)"
+		"he"		"LVP FF: {1} ({2}, {3}%%)"
 	}
 
 	"PanelMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"he"		"MVP SI: {1} — {2} נזק → SI [{3}%%]"
+		"he"		"MVP SI: {1} עם {2} נזק ל־SI [{3}%%]"
 	}
 
 	"ColumnRound"
@@ -550,22 +550,22 @@
 
 	"ColumnCommon"
 	{
-		"he"		"CI · הריגות"
+		"he"		"CI Kills"
 	}
 
 	"ColumnSpecialInfected"
 	{
-		"he"		"נגועים מיוחדים"
+		"he"		"מיוחדים"
 	}
 
 	"ColumnCommonInfected"
 	{
-		"he"		"נגועים רגילים"
+		"he"		"רגילים"
 	}
 
 	"ColumnFriendlyFire"
 	{
-		"he"		"אש ידידותית"
+		"he"		"נזק לקבוצה"
 	}
 
 	"PanelLegendDamageKill"
@@ -605,12 +605,12 @@
 
 	"ColumnKits"
 	{
-		"he"		"ערכות עזרה ראשונה"
+		"he"		"Kits"
 	}
 
 	"ColumnPills"
 	{
-		"he"		"כדורים"
+		"he"		"Pills"
 	}
 
 	"ColumnRestarts"
@@ -660,7 +660,7 @@
 
 	"ColumnIgnited"
 	{
-		"he"		"זומבים שהוצתו"
+		"he"		"הוצתו"
 	}
 
 	"ColumnSmoker"
@@ -700,7 +700,7 @@
 
 	"ColumnBoomerHits"
 	{
-		"he"		"Boomer פגיעות"
+		"he"		"Boomer Hits"
 	}
 
 	"ColumnSpit"
@@ -785,7 +785,7 @@
 
 	"ColumnPlayers"
 	{
-		"he"		"שחקנים · Bile"
+		"he"		"שחקנים"
 	}
 
 	"ColumnTank"
@@ -940,7 +940,7 @@
 	"DuelSkeets"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"he"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+		"he"		"{olive}{1}{default} רגילים | {olive}{2}{default} על Hunter פצוע | {olive}{3}{default} Deadstops"
 	}
 
 	"DuelShots"
@@ -952,7 +952,7 @@
 	"DuelPellets"
 	{
 		"#format"	"{1:d}"
-		"he"		" | Shotgun ({blue}{1}%%{default})"
+		"he"		" | כדוריות ({blue}{1}%%{default})"
 	}
 
 	"DuelMelee"

@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"jp"		"操作: {1} ({2})"
+		"jp"		"プレイヤー: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"jp"		"操作: AI ({1})"
+		"jp"		"プレイヤー: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"jp"		"パスなし"
+		"jp"		"初期操作"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"jp"		"パス1回"
+		"jp"		"1回目の操作"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"jp"		"パス2回"
+		"jp"		"2回目の操作"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"jp"		"パス3回"
+		"jp"		"3回目の操作"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"jp"		"パス{1}回"
+		"jp"		"{1}回目の操作"
 	}
 
 	"Spechud_Ordinal1"

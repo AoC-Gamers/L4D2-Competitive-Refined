@@ -253,7 +253,7 @@
 	"HunterIncapPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"en"		"{olive}{1} {red}attempted a {green}HighPounce {red}on {olive}{2}{red}, but the target was already incapacitated {red}({green}{3} Dmg{red}, {green}{4} height{red})."
+		"en"		"{olive}{1} {red}tried a {green}HighPounce {red}on {olive}{2}{red}, who was already down {red}({green}{3} Dmg{red}, {green}{4} height{red})."
 	}
 
 	"JockeyHighLeap"
@@ -990,7 +990,7 @@
 
 	"MetricSpecialInfectedKills"
 	{
-		"en"		"SpecialInfectedKills"
+		"en"		"SI Kills"
 	}
 
 	"MetricHunterPounces"

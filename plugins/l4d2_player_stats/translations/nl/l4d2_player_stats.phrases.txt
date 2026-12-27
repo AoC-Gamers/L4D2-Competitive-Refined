@@ -8,7 +8,7 @@
 	"PinDamageReport"
 	{
 		"#format"	"{1:N},{2:s},{3:d}"
-		"nl"		"Schade → {red}{1}{default} ({2}): {green}{3}{default}."
+		"nl"		"Je hebt {red}{1}{default} ({2}) {green}{3}{default} schade toegebracht."
 	}
 
 	"StatsUnavailable"
@@ -28,7 +28,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"nl"		"De informatie is naar uw console gestuurd."
+		"nl"		"De resultaten staan in je console."
 	}
 
 	"HelpHeader"
@@ -43,52 +43,52 @@
 
 	"HelpCommandMVPCurrent"
 	{
-		"nl"		"sm_stats_mvp - MVP · Ronde."
+		"nl"		"sm_stats_mvp - Toont het MVP-overzicht (Huidige ronde)."
 	}
 
 	"HelpCommandMVPRank"
 	{
-		"nl"		"sm_stats_rank - Je rangschikking en de wereldwijde leaderboard."
+		"nl"		"sm_stats_rank - Toont je posities en de algemene ranglijst."
 	}
 
 	"HelpCommandMVPAcc"
 	{
-		"nl"		"sm_stats_acc - Trefzekerheid (Ronde)."
+		"nl"		"sm_stats_acc - Toont de trefzekerheid (Huidige ronde)."
 	}
 
 	"HelpCommandMVPUtils"
 	{
-		"nl"		"sm_stats_utils - Ronde · Worpen (Molotov, Bile, Pipe Bomb)."
+		"nl"		"sm_stats_utils - Toont de gegooide voorwerpen (Huidige ronde)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"nl"		"sm_stats_items - Ronde · Verbruiksitems (Pills, Adrenaline, Kits, Defib)."
+		"nl"		"sm_stats_items - Toont de gebruikte verbruiksartikelen (Huidige ronde)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"nl"		"sm_stats_support - Ronde · Ondersteuning."
+		"nl"		"sm_stats_support - Toont de ondersteunende acties (Huidige ronde)."
 	}
 
 	"HelpCommandMVPScavenge"
 	{
-		"nl"		"sm_stats_scavenge - Scavenge · Ronde (Score, Tijd)."
+		"nl"		"sm_stats_scavenge - Toont de Scavenge-statistieken (Huidige ronde)."
 	}
 
 	"HelpCommandMVPInfect"
 	{
-		"nl"		"sm_stats_infect - Helft · SI (Pins, Ondersteuning)."
+		"nl"		"sm_stats_infect - Pins en steun van de SI in deze helft."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"nl"		"sm_stats_tank - Helft · Tank (Schade, Tijd)."
+		"nl"		"sm_stats_tank - Toont de Tank-sessies (Huidige helft)."
 	}
 
 	"HelpCommandMVPHelp"
 	{
-		"nl"		"sm_stats_help - Laat deze hulp in de console zien."
+		"nl"		"sm_stats_help - Toont deze hulp in de console."
 	}
 
 	"HelpOptionalSeries"
@@ -124,54 +124,54 @@
 	"RoundMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"nl"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Schade → SI [{green}{3}%%{blue}]"
+		"nl"		"{blue}[{olive}MVP SI{blue}] {olive}{1}{blue} met {green}{2}{blue} schade aan SI [{green}{3}%%{blue}]"
 	}
 
 	"RoundMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"nl"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Kills) [{green}{3}%%{blue}]."
+		"nl"		"{blue}[{olive}MVP CI{blue}] {olive}{1}{blue} met {green}{2}{blue} CI-kills [{green}{3}%%{blue}]."
 	}
 
 	"RoundLVPFF"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"nl"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"nl"		"{blue}[{olive}LVP FF{blue}] {olive}{1}{blue} met {green}{2}{blue} FF-schade [{green}{3}%%{blue}]."
 	}
 
 	"RoundNoFF"
 	{
-		"nl"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+		"nl"		"{blue}[{olive}LVP FF{blue}] {green}Geen friendly fire."
 	}
 
 	"RoundMVPInfected"
 	{
 		"#format"	"{1:s},{2:d}"
-		"nl"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+		"nl"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} met {green}{2}{blue} pin-schade."
 	}
 
 	"RoundSupportInfected"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"nl"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Zuurbeschadiging."
+		"nl"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} met {green}{2}{blue} keer raak met gal en {green}{3}{blue} spuugschade."
 	}
 
 	"YourRankDamage"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"nl"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Schade [{green}{3}%%{blue}]."
+		"nl"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} met {green}{2}{blue} totale schade [{green}{3}%%{blue}]."
 	}
 
 	"YourRankCommon"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"nl"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Kills) [{green}{3}%%{blue}]."
+		"nl"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} met {green}{2}{blue} CI-kills [{green}{3}%%{blue}]."
 	}
 
 	"YourRankFF"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"nl"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"nl"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} met {green}{2}{blue} FF-schade [{green}{3}%%{blue}]."
 	}
 
 	"HistoryTitleCampaignMap"
@@ -326,7 +326,7 @@
 	"PanelTitleBossDamageDetail"
 	{
 		"#format"	"{1:s},{2:d}"
-		"nl"		"{1} - Schade → Tank/Witch -- Ronde {2}"
+		"nl"		"{1} - Schade aan Tank/Witch -- Ronde {2}"
 	}
 
 	"PanelTotalsInfectedSupport"
@@ -486,7 +486,7 @@
 
 	"PanelSupportRevives"
 	{
-		"nl"		"Overeind geholpen"
+		"nl"		"Geholpen"
 	}
 
 	"PanelSupportRescues"
@@ -503,24 +503,24 @@
 	"PanelMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"nl"		"CI MVP: {1} ({2}, {3}%%)"
+		"nl"		"MVP CI: {1} ({2}, {3}%%)"
 	}
 
 	"PanelFFLVPNone"
 	{
-		"nl"		"FF LVP: Geen"
+		"nl"		"LVP FF: Geen"
 	}
 
 	"PanelFFLVP"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"nl"		"FF LVP: {1} ({2}, {3}%%)"
+		"nl"		"LVP FF: {1} ({2}, {3}%%)"
 	}
 
 	"PanelMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"nl"		"MVP SI: {1} — {2} Schade → SI [{3}%%]"
+		"nl"		"MVP SI: {1} met {2} schade aan SI [{3}%%]"
 	}
 
 	"ColumnRound"
@@ -550,22 +550,22 @@
 
 	"ColumnCommon"
 	{
-		"nl"		"CI · Kills"
+		"nl"		"CI-kills"
 	}
 
 	"ColumnSpecialInfected"
 	{
-		"nl"		"Speciale geïnfecteerden"
+		"nl"		"Speciale SI"
 	}
 
 	"ColumnCommonInfected"
 	{
-		"nl"		"Gewone geïnfecteerden"
+		"nl"		"Gewone CI"
 	}
 
 	"ColumnFriendlyFire"
 	{
-		"nl"		"Vriendelijk vuur"
+		"nl"		"Teamschade"
 	}
 
 	"PanelLegendDamageKill"
@@ -605,7 +605,7 @@
 
 	"ColumnKits"
 	{
-		"nl"		"Eerste hulppakketten"
+		"nl"		"Kits"
 	}
 
 	"ColumnPills"
@@ -660,7 +660,7 @@
 
 	"ColumnIgnited"
 	{
-		"nl"		"In brand gestoken zombies"
+		"nl"		"Aangestoken"
 	}
 
 	"ColumnSmoker"
@@ -700,7 +700,7 @@
 
 	"ColumnBoomerHits"
 	{
-		"nl"		"Boomer Treffers"
+		"nl"		"Galtreffers"
 	}
 
 	"ColumnSpit"
@@ -940,7 +940,7 @@
 	"DuelSkeets"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"nl"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+		"nl"		"{olive}{1}{default} normaal | {olive}{2}{default} op gewonde Hunters | {olive}{3}{default} Deadstops"
 	}
 
 	"DuelShots"
@@ -952,7 +952,7 @@
 	"DuelPellets"
 	{
 		"#format"	"{1:d}"
-		"nl"		" | Shotgun ({blue}{1}%%{default})"
+		"nl"		" | hagelkorrels ({blue}{1}%%{default})"
 	}
 
 	"DuelMelee"

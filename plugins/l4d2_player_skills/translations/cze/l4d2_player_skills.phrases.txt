@@ -13,13 +13,13 @@
 	"SkillsSummaryHeader"
 	{
 		"#format"	"{1:s}"
-		"cze"		"Schopnosti na této mapě — {olive}{1}{default}:"
+		"cze"		"Akce hráče {olive}{1}{default} na této mapě:"
 	}
 
 	"SkillsSummaryEmpty"
 	{
 		"#format"	"{1:s}"
-		"cze"		"Na této mapě nejsou zaznamenány žádné dovednosti — {olive}{1}{default}."
+		"cze"		"Pro hráče {olive}{1}{default} zatím na této mapě nejsou zaznamenány žádné akce."
 	}
 
 	"SkillsComparableTableUnavailable"
@@ -29,7 +29,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"cze"		"Informace byly odeslány na vaši konzoli."
+		"cze"		"Výsledky najdeš v konzoli."
 	}
 
 	"SkillsStatsUsage"
@@ -69,7 +69,7 @@
 
 	"SkillsLabelTongueCut"
 	{
-		"cze"		"TongueCut"
+		"cze"		"Přeříznutí jazyka"
 	}
 
 	"SkillsLabelSelfClear"
@@ -145,445 +145,445 @@
 	"ShoveAttempt"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+		"cze"		"{olive}{1}{blue} se pokusil odstrčit {olive}{2}{blue}."
 	}
 
 	"SkeetSingleShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), s pomocí {olive}{5}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet{blue} proti {olive}{2}{blue} ({green}{3}/{4}{blue}), s pomocí {olive}{5}{blue}."
 	}
 
 	"SkeetMultiShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), s pomocí {olive}{5}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet{blue} proti {olive}{2}{blue} ({green}{3}/{4}{blue}), s pomocí {olive}{5}{blue}."
 	}
 
 	"SkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet{blue} proti {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet{blue} proti {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet-Melee{blue} proti {olive}{2}{blue}."
 	}
 
 	"SkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Perfektní{blue})."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet-Melee{blue} proti {olive}{2}{blue} ({green}Perfektní{blue})."
 	}
 
 	"SkeetMeleeStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"cze"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet-Melee{blue} proti {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"SkeetMeleeStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"cze"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), s pomocí {olive}{4}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet-Melee{blue} proti {olive}{2}{blue} ({green}{3}{blue}), s pomocí {olive}{4}{blue}."
 	}
 
 	"HunterSkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Zbraň: {green}{3} {blue}({green}{4}{blue})."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet{blue} proti {olive}{2}{blue} zbraní {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Zbraň: {green}{3} {blue}({green}Perfektní{blue})."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet{blue} proti {olive}{2}{blue} zbraní {green}{3}{blue} ({green}Perfektní{blue})."
 	}
 
 	"HunterSkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"cze"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Zbraň: {green}{3} {blue}({green}{4}{blue})."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet Headshot{blue} proti {olive}{2}{blue} zbraní {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Zbraň: {green}{3} {blue}({green}{4}{blue}), s pomocí {olive}{5}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet{blue} proti {olive}{2}{blue} zbraní {green}{3}{blue} ({green}{4}{blue}), s pomocí {olive}{5}{blue}."
 	}
 
 	"HunterSkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"cze"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Zbraň: {green}{3} {blue}({green}{4}{blue}), s pomocí {olive}{5}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet Headshot{blue} proti {olive}{2}{blue} zbraní {green}{3}{blue} ({green}{4}{blue}), s pomocí {olive}{5}{blue}."
 	}
 
 	"PerfectSkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Perfektní{blue})."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet{blue} proti {olive}{2}{blue} ({green}Perfektní{blue})."
 	}
 
 	"PerfectSkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Perfektní{blue})."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet{blue} proti {olive}{2}{blue} ({green}Perfektní{blue})."
 	}
 
 	"HunterDeadstop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Deadstop{blue} proti {olive}{2}{blue}."
 	}
 
 	"HunterHighPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"cze"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, Výška: {green}{4}{red})."
+		"cze"		"{olive}{1}{red} předvedl {green}HighPounce{red} proti {olive}{2}{red} ({green}{3} Dmg{red}, výška: {green}{4}{red})."
 	}
 
 	"HunterIncapPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"cze"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — Cíl už zničen {red}({green}{3} Dmg{red}, Výška: {green}{4}{red})."
+		"cze"		"{olive}{1}{red} zkusil {green}HighPounce{red} proti {olive}{2}{red}, cíl už byl na zemi ({green}{3} Dmg{red}, výška: {green}{4}{red})."
 	}
 
 	"JockeyHighLeap"
 	{
 		"#format"	"{1:s},{2:s},{3:.0f}"
-		"cze"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(Výška: {green}{3}{red})."
+		"cze"		"{olive}{1}{red} předvedl {green}HighLeap{red} proti {olive}{2}{red} ({red}výška: {green}{3}{red})."
 	}
 
 	"SmokerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {red}→ {olive}{2} {red}(Visí na římse)"
+		"cze"		"{olive}{1}{red} nechal {olive}{2}{red} viset na okraji."
 	}
 
 	"JockeyLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {red}→ {olive}{2} {red}(Visí na římse)"
+		"cze"		"{olive}{1}{red} nechal {olive}{2}{red} viset na okraji."
 	}
 
 	"JockeyJumpStop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}JumpStop{blue} proti {olive}{2}{blue}."
 	}
 
 	"JockeySkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet-Melee{blue} proti {olive}{2}{blue}."
 	}
 
 	"JockeySkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Perfektní{blue})."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet-Melee{blue} proti {olive}{2}{blue} ({green}Perfektní{blue})."
 	}
 
 	"JockeySkeet"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet{blue} proti {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"JockeySkeetPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Perfektní{blue})."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet{blue} proti {olive}{2}{blue} ({green}Perfektní{blue})."
 	}
 
 	"JockeySkeetAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), s pomocí {olive}{4}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet{blue} proti {olive}{2}{blue} ({green}{3}{blue}), s pomocí {olive}{4}{blue}."
 	}
 
 	"JockeySkeetHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"cze"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet Headshot{blue} proti {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"JockeySkeetHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"cze"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), s pomocí {olive}{4}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet Headshot{blue} proti {olive}{2}{blue} ({green}{3}{blue}), s pomocí {olive}{4}{blue}."
 	}
 
 	"JockeySkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Zbraň: {green}{3} {blue}({green}{4}{blue})."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet{blue} proti {olive}{2}{blue} zbraní {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Zbraň: {green}{3} {blue}({green}Perfektní{blue})."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet{blue} proti {olive}{2}{blue} zbraní {green}{3}{blue} ({green}Perfektní{blue})."
 	}
 
 	"JockeySkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Zbraň: {green}{3} {blue}({green}{4}{blue}), s pomocí {olive}{5}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet{blue} proti {olive}{2}{blue} zbraní {green}{3}{blue} ({green}{4}{blue}), s pomocí {olive}{5}{blue}."
 	}
 
 	"JockeySkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"cze"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Zbraň: {green}{3} {blue}({green}{4}{blue})."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet Headshot{blue} proti {olive}{2}{blue} zbraní {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"cze"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Zbraň: {green}{3} {blue}({green}{4}{blue}), s pomocí {olive}{5}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet Headshot{blue} proti {olive}{2}{blue} zbraní {green}{3}{blue} ({green}{4}{blue}), s pomocí {olive}{5}{blue}."
 	}
 
 	"SpecialPinClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"cze"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, Zachráněn: {olive}{3}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}SpecialClear{blue} proti {olive}{2}{blue} a osvobodil {olive}{3}{blue}."
 	}
 
 	"SpecialPinClearShove"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"cze"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, Zachráněn: {olive}{3}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}SpecialClear-Shove{blue} proti {olive}{2}{blue} a osvobodil {olive}{3}{blue}."
 	}
 
 	"SpecialPinClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"cze"		"{olive}{1} {blue}Zabití → {olive}{2} {blue}({green}{3}{blue}), Zachráněn: {olive}{4}{blue}."
+		"cze"		"{olive}{1}{blue} zabil {olive}{2}{blue} ({green}{3}{blue}) a osvobodil {olive}{4}{blue}."
 	}
 
 	"SpecialPinClearKillHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"cze"		"{olive}{1} {blue}Zabití → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), Zachráněn: {olive}{4}{blue}."
+		"cze"		"{olive}{1}{blue} zabil {olive}{2}{blue} ({green}Headshot, {3}{blue}) a osvobodil {olive}{4}{blue}."
 	}
 
 	"SmokerSpecialPinClearShot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"cze"		"{olive}{1} {green}TongueCut {blue}(výstřel) → {olive}{2} {blue}| Zachráněn: {olive}{3}{blue}."
+		"cze"		"{olive}{1}{blue} ustřelil jazyk hráči {olive}{2}{blue} a osvobodil {olive}{3}{blue}."
 	}
 
 	"SmokerSpecialPinClearCut"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"cze"		"{olive}{1} {green}TongueCut {blue}(zbraň na blízko) → {olive}{2} {blue}| Zachráněn: {olive}{3}{blue}."
+		"cze"		"{olive}{1}{blue} přeřízl jazyk hráči {olive}{2}{blue} a osvobodil {olive}{3}{blue}."
 	}
 
 	"SmokerTongueCut"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+		"cze"		"{olive}{1}{blue} přeřízl jazyk hráči {olive}{2}{blue}."
 	}
 
 	"SmokerTongueCutShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(Výstřel)."
+		"cze"		"{olive}{1}{blue} ustřelil jazyk hráči {olive}{2}{blue}."
 	}
 
 	"SmokerTongueCutWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"cze"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue} · Zbraň: {olive}{3}{blue}."
+		"cze"		"{olive}{1}{blue} přeřízl jazyk hráči {olive}{2}{blue} zbraní {green}{3}{blue}."
 	}
 
 	"SmokerSelfClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"cze"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"cze"		"{olive}{1}{blue} se vyprostil ze sevření hráče {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearKillAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"cze"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), s pomocí {olive}{5}{blue}."
+		"cze"		"{olive}{1}{blue} se vyprostil ze sevření hráče {olive}{2}{blue} ({green}{3}/{4}{blue}), s pomocí {olive}{5}{blue}."
 	}
 
 	"SmokerSelfClearHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"cze"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"cze"		"{olive}{1}{blue} se vyprostil ze sevření hráče {olive}{2}{blue} ({green}Headshot, {3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"cze"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), s pomocí {olive}{5}{blue}."
+		"cze"		"{olive}{1}{blue} se vyprostil ze sevření hráče {olive}{2}{blue} ({green}Headshot, {3}/{4}{blue}), s pomocí {olive}{5}{blue}."
 	}
 
 	"SmokerSelfClearShove"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+		"cze"		"{olive}{1}{blue} se osvobodil odstrčením hráče {olive}{2}{blue}."
 	}
 
 	"SmokerSelfClearShoveAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"cze"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, s pomocí {olive}{3}{blue}."
+		"cze"		"{olive}{1}{blue} se osvobodil odstrčením hráče {olive}{2}{blue}, s pomocí {olive}{3}{blue}."
 	}
 
 	"BoomerPopBot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+		"cze"		"{olive}{1}{blue} odpálil {olive}Boomer (AI){blue} za {green}{2} s{blue}."
 	}
 
 	"BoomerPopBotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"cze"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, s pomocí {olive}{3}{blue}."
+		"cze"		"{olive}{1}{blue} odpálil {olive}Boomer (AI){blue} za {green}{2} s{blue}, s pomocí {olive}{3}{blue}."
 	}
 
 	"BoomerPopBotHeadshot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+		"cze"		"{olive}{1}{blue} odpálil {olive}Boomer (AI){blue} za {green}{2} s{blue} ({green}Headshot{blue})."
 	}
 
 	"BoomerPopBotHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"cze"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, s pomocí {olive}{3}{blue}."
+		"cze"		"{olive}{1}{blue} odpálil {olive}Boomer (AI){blue} za {green}{2} s{blue} ({green}Headshot{blue}), s pomocí {olive}{3}{blue}."
 	}
 
 	"BoomerPopPlayer"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"cze"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+		"cze"		"{olive}{1}{blue} odpálil {olive}{2}{blue} za {green}{3} s{blue}."
 	}
 
 	"BoomerPopPlayerAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"cze"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, s pomocí {olive}{4}{blue}."
+		"cze"		"{olive}{1}{blue} odpálil {olive}{2}{blue} za {green}{3} s{blue}, s pomocí {olive}{4}{blue}."
 	}
 
 	"BoomerPopPlayerHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"cze"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+		"cze"		"{olive}{1}{blue} odpálil {olive}{2}{blue} za {green}{3} s{blue} ({green}Headshot{blue})."
 	}
 
 	"BoomerPopPlayerHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"cze"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, s pomocí {olive}{4}{blue}."
+		"cze"		"{olive}{1}{blue} odpálil {olive}{2}{blue} za {green}{3} s{blue} ({green}Headshot{blue}), s pomocí {olive}{4}{blue}."
 	}
 
 	"BoomerVomitLandedSingle"
 	{
 		"#format"	"{1:s},{2:d}"
-		"cze"		"{olive}{1} {red}— Přeživší · Bile: {green}{2}{red}."
+		"cze"		"{olive}{1}{red} pozvracel {green}{2}{red} přeživšího."
 	}
 
 	"BoomerVomitLandedMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"cze"		"{olive}{1} {red}— Přeživší · Bile: {green}{2}{red}."
+		"cze"		"{olive}{1}{red} pozvracel {green}{2}{red} přeživší."
 	}
 
 	"ChargerLevel"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Level{blue} proti {olive}{2}{blue}."
 	}
 
 	"ChargerLevelClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"cze"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Zachráněn: {olive}{3}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Level{blue} proti {olive}{2}{blue} a osvobodil {olive}{3}{blue}."
 	}
 
 	"ChargerLevelAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"cze"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, s pomocí {olive}{3}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Level{blue} proti {olive}{2}{blue}, s pomocí {olive}{3}{blue}."
 	}
 
 	"ChargerLevelAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"cze"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Zachráněn: {olive}{3}{blue}, s pomocí {olive}{4}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Level{blue} proti {olive}{2}{blue} a osvobodil {olive}{3}{blue}, s pomocí {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"cze"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"cze"		"{olive}{1}{blue} předvedl {green}Level{blue} proti {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"ChargerLevelStatClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"cze"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Zachráněn: {olive}{4}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Level{blue} proti {olive}{2}{blue} ({green}{3}{blue}) a osvobodil {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"cze"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), s pomocí {olive}{4}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Level{blue} proti {olive}{2}{blue} ({green}{3}{blue}), s pomocí {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStatAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
-		"cze"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Zachráněn: {olive}{4}{blue}, s pomocí {olive}{5}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Level{blue} proti {olive}{2}{blue} ({green}{3}{blue}) a osvobodil {olive}{4}{blue}, s pomocí {olive}{5}{blue}."
 	}
 
 	"ChargerLevelPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}Perfektní{blue})."
+		"cze"		"{olive}{1}{blue} předvedl {green}Level{blue} proti {olive}{2}{blue} ({green}Perfektní{blue})."
 	}
 
 	"ChargerLevelPerfectClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"cze"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Zachráněn: {olive}{3}{blue} ({green}Perfektní{blue})."
+		"cze"		"{olive}{1}{blue} předvedl {green}Level{blue} proti {olive}{2}{blue} ({green}Perfektní{blue}) a osvobodil {olive}{3}{blue}."
 	}
 
 	"ChargerBowl"
 	{
 		"#format"	"{1:s},{2:d}"
-		"cze"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Bowl{blue} proti {olive}{2}{blue}."
 	}
 
 	"ChargerBowlPair"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"cze"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Bowl{blue} proti {olive}{2}{blue} a {olive}{3}{blue}."
 	}
 
 	"ChargerBowlTeam"
 	{
 		"#format"	"{1:s}"
-		"cze"		"{olive}{1} {green}Bowl {blue}→ {green}Celý tým{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Bowl{blue} proti {green}celému týmu{blue}."
 	}
 
 	"ChargerClawSummary"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"cze"		"{olive}{1} {blue}— Dráp · Zásahy: {green}{2} {blue}| {olive}{3}{blue}."
+		"cze"		"{olive}{1}{blue} zasáhl drápy {green}{2}{blue}×: {olive}{3}{blue}."
 	}
 
 	"SkillAssistSuffix"
@@ -595,181 +595,181 @@
 	"ChargerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {red}→ {olive}{2} {red}(Visí na římse)"
+		"cze"		"{olive}{1}{red} nechal {olive}{2}{red} viset na okraji."
 	}
 
 	"ChargerDeathSetupIncap"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+		"cze"		"{olive}{1}{red} srazil {olive}{2}{red} k zemi."
 	}
 
 	"TankLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {red}→ {olive}{2} {red}(Visí na římse)"
+		"cze"		"{olive}{1}{red} nechal {olive}{2}{red} viset na okraji."
 	}
 
 	"CarAlarmTriggered"
 	{
 		"#format"	"{1:s}"
-		"cze"		"{olive}{1} {blue}— {green}Autoalarm{blue}."
+		"cze"		"{olive}{1}{blue} spustil {green}autoalarm{blue}."
 	}
 
 	"CarAlarmHit"
 	{
 		"#format"	"{1:s}"
-		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Dopad)."
+		"cze"		"{olive}{1}{blue} spustil {green}autoalarm{blue} (zásah)."
 	}
 
 	"CarAlarmHitAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Dopad) ← {olive}{2}{blue}."
+		"cze"		"{olive}{1}{blue} spustil {green}autoalarm{blue} (zásah) kvůli {olive}{2}{blue}."
 	}
 
 	"CarAlarmHitIndirect"
 	{
 		"#format"	"{1:s}"
-		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Nepřímý zásah)."
+		"cze"		"{olive}{1}{blue} spustil {green}autoalarm{blue} (zásah, nepřímo)."
 	}
 
 	"CarAlarmHitForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Nepřímý zásah) ← {olive}{2}{blue}."
+		"cze"		"{olive}{1}{blue} spustil {green}autoalarm{blue} (zásah, nepřímo) kvůli {olive}{2}{blue}."
 	}
 
 	"CarAlarmTouched"
 	{
 		"#format"	"{1:s}"
-		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Kontaktní údaje)."
+		"cze"		"{olive}{1}{blue} spustil {green}autoalarm{blue} (dotyk)."
 	}
 
 	"CarAlarmTouchedAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Kontaktní údaje) ← {olive}{2}{blue}."
+		"cze"		"{olive}{1}{blue} spustil {green}autoalarm{blue} (dotyk) kvůli {olive}{2}{blue}."
 	}
 
 	"CarAlarmTouchedIndirect"
 	{
 		"#format"	"{1:s}"
-		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Nepřímý kontakt)."
+		"cze"		"{olive}{1}{blue} spustil {green}autoalarm{blue} (dotyk, nepřímo)."
 	}
 
 	"CarAlarmTouchedForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Nepřímý kontakt) ← {olive}{2}{blue}."
+		"cze"		"{olive}{1}{blue} spustil {green}autoalarm{blue} (dotyk, nepřímo) kvůli {olive}{2}{blue}."
 	}
 
 	"CarAlarmExplosion"
 	{
 		"#format"	"{1:s}"
-		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Explosion)."
+		"cze"		"{olive}{1}{blue} spustil {green}autoalarm{blue} (výbuch)."
 	}
 
 	"CarAlarmExplosionAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Explosion) ← {olive}{2}{blue}."
+		"cze"		"{olive}{1}{blue} spustil {green}autoalarm{blue} (výbuch) kvůli {olive}{2}{blue}."
 	}
 
 	"CarAlarmExplosionIndirect"
 	{
 		"#format"	"{1:s}"
-		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Nepřímý výbuch)."
+		"cze"		"{olive}{1}{blue} spustil {green}autoalarm{blue} (výbuch, nepřímo)."
 	}
 
 	"CarAlarmExplosionForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Nepřímý výbuch) ← {olive}{2}{blue}."
+		"cze"		"{olive}{1}{blue} spustil {green}autoalarm{blue} (výbuch, nepřímo) kvůli {olive}{2}{blue}."
 	}
 
 	"CarAlarmBoomer"
 	{
 		"#format"	"{1:s}"
-		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}← {olive}Boomer{blue}."
+		"cze"		"{olive}{1}{blue} spustil {green}autoalarm{blue} kvůli {olive}Boomer{blue}."
 	}
 
 	"CarAlarmBoomerAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}← {olive}{2}{blue}."
+		"cze"		"{olive}{1}{blue} spustil {green}autoalarm{blue} kvůli {olive}{2}{blue}."
 	}
 
 	"BunnyHopStreakSingle"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"cze"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Rychlost: {green}{3}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}BHop{blue} {green}[x{2}]{blue} (rychlost: {green}{3}{blue})."
 	}
 
 	"BunnyHopStreakMulti"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"cze"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Rychlost: {green}{3}{blue}."
+		"cze"		"{olive}{1}{blue} zvládl sérii bhopů: {green}{2}{blue} (rychlost: {green}{3}{blue})."
 	}
 
 	"WitchCrown"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+		"cze"		"{olive}{1}{blue} předvedl {green}Crown{blue} proti {olive}Witch{blue} ({green}{2}{blue})."
 	}
 
 	"WitchCrownPerfect"
 	{
 		"#format"	"{1:s}"
-		"cze"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}Perfektní{blue})."
+		"cze"		"{olive}{1}{blue} předvedl {green}Crown{blue} proti {olive}Witch{blue} ({green}Perfektní{blue})."
 	}
 
 	"WitchCrownAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"cze"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), s pomocí {olive}{3}{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Crown{blue} proti {olive}Witch{blue} ({green}{2}{blue}), s pomocí {olive}{3}{blue}."
 	}
 
 	"TankRockSkeet"
 	{
 		"#format"	"{1:s}"
-		"cze"		"{olive}{1} {green}Skeet-Rock{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}Skeet-Rock{blue}."
 	}
 
 	"TankRockSkeetMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"cze"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+		"cze"		"{olive}{1}{blue} předvedl {green}[x{2}] Skeet-Rocks{blue}."
 	}
 
 	"TankRockHit"
 	{
 		"#format"	"{1:s}"
-		"cze"		"{olive}{1} {red}— Zásahy kamenem (Tank)."
+		"cze"		"{olive}{1}{red} dostal kamenem od Tanka."
 	}
 
 	"TankRockHitMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"cze"		"{olive}{1} {red}— Zásahy kamenem (Tank): {green}×{2}{red}."
+		"cze"		"{olive}{1}{red} dostal kamenem od Tanka {green}[x{2}]{red}."
 	}
 
 	"SpecialInfectedKillLead"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"cze"		"{olive}{2} {blue}zabil {olive}{1} {blue}({green}{3}{blue})"
+		"cze"		"{olive}{2}{blue} zabil {olive}{1}{blue} ({green}{3}{blue})"
 	}
 
 	"SpecialInfectedKillLeadHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"cze"		"{olive}{2} {blue}zabil {olive}{1} {blue}({green}Headshot{blue}, {green}{3}{blue})"
+		"cze"		"{olive}{2}{blue} zabil {olive}{1}{blue} ({green}Headshot, {3}{blue})"
 	}
 
 	"SpecialInfectedKillAssistHead"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{blue}, Asistence: {olive}{1} {blue}({green}{2}{blue})"
+		"cze"		"{blue}, s pomocí {olive}{1}{blue} ({green}{2}{blue})"
 	}
 
 	"SpecialInfectedKillAssistTail"
@@ -781,54 +781,54 @@
 	"BossTankHealthRemaining"
 	{
 		"#format"	"{1:s},{2:d}"
-		"cze"		"{blue}Tank {default}({olive}{1}{default}) — Zbývající zdraví: {green}{2}{default} HP."
+		"cze"		"{blue}Tank {default}({olive}{1}{default}) zbývalo {green}{2}{default} HP."
 	}
 
 	"BossTankHealthRemainingTime"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"cze"		"{blue}Tank {default}({olive}{1}{default}) — Zbývající zdraví: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+		"cze"		"{blue}Tank {default}({olive}{1}{default}) zbývalo {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
 	}
 
 	"BossTankHealthRemainingTimeRocks"
 	{
 		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
-		"cze"		"{blue}Tank {default}({olive}{1}{default}) — Zbývající zdraví: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Kameny {green}{4}/{5}{blue}]{default}:"
+		"cze"		"{blue}Tank {default}({olive}{1}{default}) zbývalo {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Kameny {green}{4}/{5}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitle"
 	{
 		"#format"	"{1:s}"
-		"cze"		"{blue}Poškození {default}→ {blue}Tank {default}({olive}{1}{default}):"
+		"cze"		"{blue}Poškození proti {blue}Tank {default}({olive}{1}{default}):"
 	}
 
 	"BossTankDamageTitleTime"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"{blue}Poškození {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+		"cze"		"{blue}Poškození proti {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitleTimeRocks"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"cze"		"{blue}Poškození {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Kameny {green}{3}/{4}{blue}]{default}:"
+		"cze"		"{blue}Poškození proti {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Kameny {green}{3}/{4}{blue}]{default}:"
 	}
 
 	"BossWitchHealthRemaining"
 	{
 		"#format"	"{1:d}"
-		"cze"		"{blue}Witch — Zbývající zdraví: {green}{1}{blue} HP."
+		"cze"		"{blue}Witch{default} zbývalo {green}{1}{default} HP."
 	}
 
 	"BossWitchHealthRemainingIncap"
 	{
 		"#format"	"{1:s},{2:d}"
-		"cze"		"{red}Witch → {olive}{1}{red} (Incap) | Zbývající zdraví: {green}{2}{red} HP."
+		"cze"		"{red}Witch srazila {olive}{1}{red} k zemi ({green}{2} HP{red})."
 	}
 
 	"BossWitchDamageTitle"
 	{
-		"cze"		"{blue}Poškození → Witch:"
+		"cze"		"{blue}Poškození proti {blue}Witch{default}:"
 	}
 
 	"BossDamageEntry"
@@ -863,12 +863,12 @@
 	"WitchKilledByTank"
 	{
 		"#format"	"{1:s}"
-		"cze"		"{blue}Tank {default}({olive}{1}{default}) — Zabití → {olive}Witch{blue}."
+		"cze"		"{blue}Tank ({olive}{1}{blue}) zabil {olive}Witch{blue}."
 	}
 
 	"WitchKilledByWorld"
 	{
-		"cze"		"{olive}Witch {blue}— Zabiti poškozením životního prostředí."
+		"cze"		"{olive}Witch{blue} zemřela následkem poškození z prostředí."
 	}
 
 	"SurvivorSkills"
@@ -910,12 +910,12 @@
 
 	"MetricSkeetPerfect"
 	{
-		"cze"		"SkeetPerfect"
+		"cze"		"Skeet Perfektní"
 	}
 
 	"MetricSkeetMelees"
 	{
-		"cze"		"SkeetMelees"
+		"cze"		"Skeet-Melee"
 	}
 
 	"MetricDeadstops"
@@ -925,62 +925,62 @@
 
 	"MetricJockeyJumpStops"
 	{
-		"cze"		"JockeyJumpStops"
+		"cze"		"JumpStops"
 	}
 
 	"MetricJockeySkeetMelees"
 	{
-		"cze"		"JockeySkeetMelees"
+		"cze"		"Jockey Skeet-Melee"
 	}
 
 	"MetricJockeySkeets"
 	{
-		"cze"		"JockeySkeets"
+		"cze"		"Jockey Skeets"
 	}
 
 	"MetricTongueCuts"
 	{
-		"cze"		"TongueCuts"
+		"cze"		"Přeříznutí jazyka"
 	}
 
 	"MetricSmokerClears"
 	{
-		"cze"		"SmokerClears"
+		"cze"		"Self-Clears"
 	}
 
 	"MetricSpecialClears"
 	{
-		"cze"		"SpecialClears"
+		"cze"		"Special Clears"
 	}
 
 	"MetricBoomerPops"
 	{
-		"cze"		"BoomerPops"
+		"cze"		"Boomer Pops"
 	}
 
 	"MetricChargerLevels"
 	{
-		"cze"		"ChargerLevels"
+		"cze"		"Charger Levels"
 	}
 
 	"MetricLevelPerfect"
 	{
-		"cze"		"LevelPerfect"
+		"cze"		"Level Perfektní"
 	}
 
 	"MetricWitchCrowns"
 	{
-		"cze"		"WitchCrowns"
+		"cze"		"Witch Crowns"
 	}
 
 	"MetricTankRockSkeets"
 	{
-		"cze"		"TankRockSkeets"
+		"cze"		"Skeet-Rocks"
 	}
 
 	"MetricBunnyHopStreaks"
 	{
-		"cze"		"BunnyHopStreaks"
+		"cze"		"BHops"
 	}
 
 	"MetricCarAlarms"
@@ -990,87 +990,87 @@
 
 	"MetricSpecialInfectedKills"
 	{
-		"cze"		"SI · Zabití"
+		"cze"		"SI: Zabití"
 	}
 
 	"MetricHunterPounces"
 	{
-		"cze"		"HunterPounces"
+		"cze"		"Hunter Pounces"
 	}
 
 	"MetricHunterPounceBest"
 	{
-		"cze"		"Hunter · Best"
+		"cze"		"Nejlepší Pounce"
 	}
 
 	"MetricJockeyPounces"
 	{
-		"cze"		"JockeyPounces"
+		"cze"		"Jockey Leaps"
 	}
 
 	"MetricJockeyPounceBest"
 	{
-		"cze"		"Jockey · Best"
+		"cze"		"Nejlepší Leap"
 	}
 
 	"MetricJockeyLedgeHangs"
 	{
-		"cze"		"Jockey · Římsa"
+		"cze"		"Jockey: Římsa"
 	}
 
 	"MetricSmokerLedgeHangs"
 	{
-		"cze"		"Smoker · Římsa"
+		"cze"		"Smoker: Římsa"
 	}
 
 	"MetricBoomerVomit"
 	{
-		"cze"		"Boomer · Bile"
+		"cze"		"Boomer Vomit"
 	}
 
 	"MetricBoomerVomitTargets"
 	{
-		"cze"		"Boomer · Cíle"
+		"cze"		"Vomit: Zasažení"
 	}
 
 	"MetricBoomerVomitPerfect"
 	{
-		"cze"		"Perfektní"
+		"cze"		"Vomit (Perfektní)"
 	}
 
 	"MetricBoomerVomitBest"
 	{
-		"cze"		"Boomer · Best"
+		"cze"		"Nejlepší Vomit"
 	}
 
 	"MetricChargerInstaKills"
 	{
-		"cze"		"ChargerInstaKills"
+		"cze"		"Charger InstaKills"
 	}
 
 	"MetricChargerDeathSetups"
 	{
-		"cze"		"ChargerDeathSetups"
+		"cze"		"Death Setups"
 	}
 
 	"MetricChargerLedgeHangs"
 	{
-		"cze"		"Charger · Římsa"
+		"cze"		"Charger: Římsa"
 	}
 
 	"MetricChargerBowls"
 	{
-		"cze"		"ChargerBowls"
+		"cze"		"Charger Bowls"
 	}
 
 	"MetricChargerBowlTargets"
 	{
-		"cze"		"Bowl · Cíle"
+		"cze"		"Bowl: Zasažení"
 	}
 
 	"MetricChargerBowlBest"
 	{
-		"cze"		"Bowl · Best"
+		"cze"		"Nejlepší Bowl"
 	}
 
 	"MetricTankRockHits"
@@ -1080,7 +1080,7 @@
 
 	"MetricTankLedgeHangs"
 	{
-		"cze"		"Tank · Římsa"
+		"cze"		"Tank: Římsa"
 	}
 
 	"GroupBosses"
@@ -1411,12 +1411,12 @@
 
 	"ChargerImpact"
 	{
-		"cze"		"Dopad"
+		"cze"		"Náraz"
 	}
 
 	"ChargerSlam"
 	{
-		"cze"		"Slam"
+		"cze"		"Úder o zem"
 	}
 
 	"ChargerFall"
@@ -1433,13 +1433,13 @@
 	"ChargerInstant"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"cze"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+		"cze"		"{olive}{1}{red} předvedl {green}InstaKill{red} proti {olive}{2}{red}{3}{red}."
 	}
 
 	"ChargerInstantAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"cze"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, Asistence: {olive}{4}{red}."
+		"cze"		"{olive}{1}{red} předvedl {green}InstaKill{red} proti {olive}{2}{red}{3}{red}, s pomocí {olive}{4}{red}."
 	}
 
 	"ModeNameUnknown"

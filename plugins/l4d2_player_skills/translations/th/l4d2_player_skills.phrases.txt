@@ -13,13 +13,13 @@
 	"SkillsSummaryHeader"
 	{
 		"#format"	"{1:s}"
-		"th"		"ทักษะบนแผนที่นี้ — {olive}{1}{default}:"
+		"th"		"ผลงานของ {olive}{1}{default} ในแผนที่นี้:"
 	}
 
 	"SkillsSummaryEmpty"
 	{
 		"#format"	"{1:s}"
-		"th"		"ไม่มีทักษะที่บันทึกไว้บนแผนที่นี้ — {olive}{1}{default}."
+		"th"		"ยังไม่มีผลงานของ {olive}{1}{default} ในแผนที่นี้."
 	}
 
 	"SkillsComparableTableUnavailable"
@@ -29,7 +29,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"th"		"ข้อมูลถูกส่งไปยังคอนโซลของคุณ."
+		"th"		"ส่งผลไปยังคอนโซลของคุณแล้ว."
 	}
 
 	"SkillsStatsUsage"
@@ -69,7 +69,7 @@
 
 	"SkillsLabelTongueCut"
 	{
-		"th"		"TongueCut"
+		"th"		"ตัดลิ้น"
 	}
 
 	"SkillsLabelSelfClear"
@@ -145,631 +145,631 @@
 	"ShoveAttempt"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+		"th"		"{olive}{1}{blue} พยายามผลัก {olive}{2}{blue}."
 	}
 
 	"SkeetSingleShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), ช่วยโดย {olive}{5}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet{blue} ใส่ {olive}{2}{blue} ({green}{3}/{4}{blue}) โดยมี {olive}{5}{blue} ช่วย."
 	}
 
 	"SkeetMultiShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), ช่วยโดย {olive}{5}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet{blue} ใส่ {olive}{2}{blue} ({green}{3}/{4}{blue}) โดยมี {olive}{5}{blue} ช่วย."
 	}
 
 	"SkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet{blue} ใส่ {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet{blue} ใส่ {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet-Melee{blue} ใส่ {olive}{2}{blue}."
 	}
 
 	"SkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}สมบูรณ์แบบ{blue})."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet-Melee{blue} ใส่ {olive}{2}{blue} ({green}สมบูรณ์แบบ{blue})."
 	}
 
 	"SkeetMeleeStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"th"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet-Melee{blue} ใส่ {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"SkeetMeleeStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"th"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), ช่วยโดย {olive}{4}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet-Melee{blue} ใส่ {olive}{2}{blue} ({green}{3}{blue}) โดยมี {olive}{4}{blue} ช่วย."
 	}
 
 	"HunterSkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · อาวุธ: {green}{3} {blue}({green}{4}{blue})."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet{blue} ใส่ {olive}{2}{blue} ด้วย {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · อาวุธ: {green}{3} {blue}({green}สมบูรณ์แบบ{blue})."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet{blue} ใส่ {olive}{2}{blue} ด้วย {green}{3}{blue} ({green}สมบูรณ์แบบ{blue})."
 	}
 
 	"HunterSkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"th"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · อาวุธ: {green}{3} {blue}({green}{4}{blue})."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet Headshot{blue} ใส่ {olive}{2}{blue} ด้วย {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · อาวุธ: {green}{3} {blue}({green}{4}{blue}), ช่วยโดย {olive}{5}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet{blue} ใส่ {olive}{2}{blue} ด้วย {green}{3}{blue} ({green}{4}{blue}) โดยมี {olive}{5}{blue} ช่วย."
 	}
 
 	"HunterSkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"th"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · อาวุธ: {green}{3} {blue}({green}{4}{blue}), ช่วยโดย {olive}{5}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet Headshot{blue} ใส่ {olive}{2}{blue} ด้วย {green}{3}{blue} ({green}{4}{blue}) โดยมี {olive}{5}{blue} ช่วย."
 	}
 
 	"PerfectSkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}สมบูรณ์แบบ{blue})."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet{blue} ใส่ {olive}{2}{blue} ({green}สมบูรณ์แบบ{blue})."
 	}
 
 	"PerfectSkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}สมบูรณ์แบบ{blue})."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet{blue} ใส่ {olive}{2}{blue} ({green}สมบูรณ์แบบ{blue})."
 	}
 
 	"HunterDeadstop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Deadstop{blue} ใส่ {olive}{2}{blue}."
 	}
 
 	"HunterHighPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"th"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, ความสูง: {green}{4}{red})."
+		"th"		"{olive}{1}{red} ทำ {green}HighPounce{red} ใส่ {olive}{2}{red} ({green}{3} Dmg{red}, ความสูง: {green}{4}{red})."
 	}
 
 	"HunterIncapPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"th"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — เป้าหมายถูกยิงแล้ว {red}({green}{3} Dmg{red}, ความสูง: {green}{4}{red})."
+		"th"		"{olive}{1}{red} พยายามทำ {green}HighPounce{red} ใส่ {olive}{2}{red}, เป้าหมายล้มอยู่แล้ว ({green}{3} Dmg{red}, ความสูง: {green}{4}{red})."
 	}
 
 	"JockeyHighLeap"
 	{
 		"#format"	"{1:s},{2:s},{3:.0f}"
-		"th"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(ความสูง: {green}{3}{red})."
+		"th"		"{olive}{1}{red} ทำ {green}HighLeap{red} ใส่ {olive}{2}{red} ({red}ความสูง: {green}{3}{red})."
 	}
 
 	"SmokerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {red}→ {olive}{2} {red}(ห้อยขอบ)"
+		"th"		"{olive}{1}{red} ทำให้ {olive}{2}{red} ต้องเกาะขอบ."
 	}
 
 	"JockeyLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {red}→ {olive}{2} {red}(ห้อยขอบ)"
+		"th"		"{olive}{1}{red} ทำให้ {olive}{2}{red} ต้องเกาะขอบ."
 	}
 
 	"JockeyJumpStop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}JumpStop{blue} ใส่ {olive}{2}{blue}."
 	}
 
 	"JockeySkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet-Melee{blue} ใส่ {olive}{2}{blue}."
 	}
 
 	"JockeySkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}สมบูรณ์แบบ{blue})."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet-Melee{blue} ใส่ {olive}{2}{blue} ({green}สมบูรณ์แบบ{blue})."
 	}
 
 	"JockeySkeet"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet{blue} ใส่ {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"JockeySkeetPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}สมบูรณ์แบบ{blue})."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet{blue} ใส่ {olive}{2}{blue} ({green}สมบูรณ์แบบ{blue})."
 	}
 
 	"JockeySkeetAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), ช่วยโดย {olive}{4}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet{blue} ใส่ {olive}{2}{blue} ({green}{3}{blue}) โดยมี {olive}{4}{blue} ช่วย."
 	}
 
 	"JockeySkeetHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"th"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet Headshot{blue} ใส่ {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"JockeySkeetHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"th"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), ช่วยโดย {olive}{4}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet Headshot{blue} ใส่ {olive}{2}{blue} ({green}{3}{blue}) โดยมี {olive}{4}{blue} ช่วย."
 	}
 
 	"JockeySkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · อาวุธ: {green}{3} {blue}({green}{4}{blue})."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet{blue} ใส่ {olive}{2}{blue} ด้วย {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · อาวุธ: {green}{3} {blue}({green}สมบูรณ์แบบ{blue})."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet{blue} ใส่ {olive}{2}{blue} ด้วย {green}{3}{blue} ({green}สมบูรณ์แบบ{blue})."
 	}
 
 	"JockeySkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · อาวุธ: {green}{3} {blue}({green}{4}{blue}), ช่วยโดย {olive}{5}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet{blue} ใส่ {olive}{2}{blue} ด้วย {green}{3}{blue} ({green}{4}{blue}) โดยมี {olive}{5}{blue} ช่วย."
 	}
 
 	"JockeySkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"th"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · อาวุธ: {green}{3} {blue}({green}{4}{blue})."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet Headshot{blue} ใส่ {olive}{2}{blue} ด้วย {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"th"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · อาวุธ: {green}{3} {blue}({green}{4}{blue}), ช่วยโดย {olive}{5}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet Headshot{blue} ใส่ {olive}{2}{blue} ด้วย {green}{3}{blue} ({green}{4}{blue}) โดยมี {olive}{5}{blue} ช่วย."
 	}
 
 	"SpecialPinClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"th"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, ช่วยออกมาได้: {olive}{3}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}SpecialClear{blue} ใส่ {olive}{2}{blue} และช่วย {olive}{3}{blue} ไว้ได้."
 	}
 
 	"SpecialPinClearShove"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"th"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, ช่วยออกมาได้: {olive}{3}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}SpecialClear-Shove{blue} ใส่ {olive}{2}{blue} และช่วย {olive}{3}{blue} ไว้ได้."
 	}
 
 	"SpecialPinClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"th"		"{olive}{1} {blue}สังหาร → {olive}{2} {blue}({green}{3}{blue}), ช่วยออกมาได้: {olive}{4}{blue}."
+		"th"		"{olive}{1}{blue} ฆ่า {olive}{2}{blue} ({green}{3}{blue}) และช่วย {olive}{4}{blue} ไว้ได้."
 	}
 
 	"SpecialPinClearKillHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"th"		"{olive}{1} {blue}สังหาร → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), ช่วยออกมาได้: {olive}{4}{blue}."
+		"th"		"{olive}{1}{blue} ฆ่า {olive}{2}{blue} ({green}Headshot, {3}{blue}) และช่วย {olive}{4}{blue} ไว้ได้."
 	}
 
 	"SmokerSpecialPinClearShot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"th"		"{olive}{1} {green}TongueCut {blue}(ยิง) → {olive}{2} {blue}| ช่วยออกมาได้: {olive}{3}{blue}."
+		"th"		"{olive}{1}{blue} ยิงลิ้นของ {olive}{2}{blue} ขาด และช่วย {olive}{3}{blue} ไว้ได้."
 	}
 
 	"SmokerSpecialPinClearCut"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"th"		"{olive}{1} {green}TongueCut {blue}(อาวุธระยะประชิด) → {olive}{2} {blue}| ช่วยออกมาได้: {olive}{3}{blue}."
+		"th"		"{olive}{1}{blue} ตัดลิ้นของ {olive}{2}{blue} และช่วย {olive}{3}{blue} ไว้ได้."
 	}
 
 	"SmokerTongueCut"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+		"th"		"{olive}{1}{blue} ตัดลิ้นของ {olive}{2}{blue}."
 	}
 
 	"SmokerTongueCutShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(ยิง)."
+		"th"		"{olive}{1}{blue} ยิงลิ้นของ {olive}{2}{blue} ขาด."
 	}
 
 	"SmokerTongueCutWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"th"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue} · อาวุธ: {olive}{3}{blue}."
+		"th"		"{olive}{1}{blue} ตัดลิ้นของ {olive}{2}{blue} ด้วย {green}{3}{blue}."
 	}
 
 	"SmokerSelfClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"th"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"th"		"{olive}{1}{blue} หลุดจากการจับของ {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearKillAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"th"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), ช่วยโดย {olive}{5}{blue}."
+		"th"		"{olive}{1}{blue} หลุดจากการจับของ {olive}{2}{blue} ({green}{3}/{4}{blue}) โดยมี {olive}{5}{blue} ช่วย."
 	}
 
 	"SmokerSelfClearHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"th"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"th"		"{olive}{1}{blue} หลุดจากการจับของ {olive}{2}{blue} ({green}Headshot, {3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"th"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), ช่วยโดย {olive}{5}{blue}."
+		"th"		"{olive}{1}{blue} หลุดจากการจับของ {olive}{2}{blue} ({green}Headshot, {3}/{4}{blue}) โดยมี {olive}{5}{blue} ช่วย."
 	}
 
 	"SmokerSelfClearShove"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+		"th"		"{olive}{1}{blue} ผลัก {olive}{2}{blue} จนหลุด."
 	}
 
 	"SmokerSelfClearShoveAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"th"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, ช่วยโดย {olive}{3}{blue}."
+		"th"		"{olive}{1}{blue} ผลัก {olive}{2}{blue} จนหลุด โดยมี {olive}{3}{blue} ช่วย."
 	}
 
 	"BoomerPopBot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+		"th"		"{olive}{1}{blue} ยิง {olive}Boomer (AI){blue} แตกใน {green}{2} วินาที{blue}."
 	}
 
 	"BoomerPopBotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"th"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, ช่วยโดย {olive}{3}{blue}."
+		"th"		"{olive}{1}{blue} ยิง {olive}Boomer (AI){blue} แตกใน {green}{2} วินาที{blue} โดยมี {olive}{3}{blue} ช่วย."
 	}
 
 	"BoomerPopBotHeadshot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+		"th"		"{olive}{1}{blue} ยิง {olive}Boomer (AI){blue} แตกใน {green}{2} วินาที{blue} ({green}Headshot{blue})."
 	}
 
 	"BoomerPopBotHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"th"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, ช่วยโดย {olive}{3}{blue}."
+		"th"		"{olive}{1}{blue} ยิง {olive}Boomer (AI){blue} แตกใน {green}{2} วินาที{blue} ({green}Headshot{blue}) โดยมี {olive}{3}{blue} ช่วย."
 	}
 
 	"BoomerPopPlayer"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"th"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+		"th"		"{olive}{1}{blue} ยิง {olive}{2}{blue} แตกใน {green}{3} วินาที{blue}."
 	}
 
 	"BoomerPopPlayerAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"th"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, ช่วยโดย {olive}{4}{blue}."
+		"th"		"{olive}{1}{blue} ยิง {olive}{2}{blue} แตกใน {green}{3} วินาที{blue} โดยมี {olive}{4}{blue} ช่วย."
 	}
 
 	"BoomerPopPlayerHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"th"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+		"th"		"{olive}{1}{blue} ยิง {olive}{2}{blue} แตกใน {green}{3} วินาที{blue} ({green}Headshot{blue})."
 	}
 
 	"BoomerPopPlayerHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"th"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, ช่วยโดย {olive}{4}{blue}."
+		"th"		"{olive}{1}{blue} ยิง {olive}{2}{blue} แตกใน {green}{3} วินาที{blue} ({green}Headshot{blue}) โดยมี {olive}{4}{blue} ช่วย."
 	}
 
 	"BoomerVomitLandedSingle"
 	{
 		"#format"	"{1:s},{2:d}"
-		"th"		"{olive}{1} {red}— ผู้รอดชีวิต · Bile: {green}{2}{red}."
+		"th"		"{olive}{1}{red} อ้วกใส่ผู้รอดชีวิต {green}{2}{red} คน."
 	}
 
 	"BoomerVomitLandedMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"th"		"{olive}{1} {red}— ผู้รอดชีวิต · Bile: {green}{2}{red}."
+		"th"		"{olive}{1}{red} อ้วกใส่ผู้รอดชีวิต {green}{2}{red} คน."
 	}
 
 	"ChargerLevel"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Level{blue} ใส่ {olive}{2}{blue}."
 	}
 
 	"ChargerLevelClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"th"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, ช่วยออกมาได้: {olive}{3}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Level{blue} ใส่ {olive}{2}{blue} และช่วย {olive}{3}{blue} ไว้ได้."
 	}
 
 	"ChargerLevelAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"th"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, ช่วยโดย {olive}{3}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Level{blue} ใส่ {olive}{2}{blue} โดยมี {olive}{3}{blue} ช่วย."
 	}
 
 	"ChargerLevelAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"th"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, ช่วยออกมาได้: {olive}{3}{blue}, ช่วยโดย {olive}{4}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Level{blue} ใส่ {olive}{2}{blue} และช่วย {olive}{3}{blue} ไว้ได้ โดยมี {olive}{4}{blue} ช่วย."
 	}
 
 	"ChargerLevelStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"th"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"th"		"{olive}{1}{blue} ทำ {green}Level{blue} ใส่ {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"ChargerLevelStatClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"th"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), ช่วยออกมาได้: {olive}{4}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Level{blue} ใส่ {olive}{2}{blue} ({green}{3}{blue}) และช่วย {olive}{4}{blue} ไว้ได้."
 	}
 
 	"ChargerLevelStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"th"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), ช่วยโดย {olive}{4}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Level{blue} ใส่ {olive}{2}{blue} ({green}{3}{blue}) โดยมี {olive}{4}{blue} ช่วย."
 	}
 
 	"ChargerLevelStatAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
-		"th"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), ช่วยออกมาได้: {olive}{4}{blue}, ช่วยโดย {olive}{5}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Level{blue} ใส่ {olive}{2}{blue} ({green}{3}{blue}) และช่วย {olive}{4}{blue} ไว้ได้ โดยมี {olive}{5}{blue} ช่วย."
 	}
 
 	"ChargerLevelPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}สมบูรณ์แบบ{blue})."
+		"th"		"{olive}{1}{blue} ทำ {green}Level{blue} ใส่ {olive}{2}{blue} ({green}สมบูรณ์แบบ{blue})."
 	}
 
 	"ChargerLevelPerfectClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"th"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, ช่วยออกมาได้: {olive}{3}{blue} ({green}สมบูรณ์แบบ{blue})."
+		"th"		"{olive}{1}{blue} ทำ {green}Level{blue} ใส่ {olive}{2}{blue} ({green}สมบูรณ์แบบ{blue}) และช่วย {olive}{3}{blue} ไว้ได้."
 	}
 
 	"ChargerBowl"
 	{
 		"#format"	"{1:s},{2:d}"
-		"th"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Bowl{blue} ใส่ {olive}{2}{blue}."
 	}
 
 	"ChargerBowlPair"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"th"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Bowl{blue} ใส่ {olive}{2}{blue} และ {olive}{3}{blue}."
 	}
 
 	"ChargerBowlTeam"
 	{
 		"#format"	"{1:s}"
-		"th"		"{olive}{1} {green}Bowl {blue}→ {green}ทีมงานทั้งหมด{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Bowl{blue} ใส่{green}ทั้งทีม{blue}."
 	}
 
 	"ChargerClawSummary"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"th"		"{olive}{1} {blue}— กรงเล็บ · ยิงโดน: {green}{2} {blue}| {olive}{3}{blue}."
+		"th"		"{olive}{1}{blue} ข่วนโดน {green}{2}{blue} ครั้ง: {olive}{3}{blue}."
 	}
 
 	"SkillAssistSuffix"
 	{
 		"#format"	"{1:s}"
-		"th"		"{blue}, ช่วยโดย {olive}{1}{blue}."
+		"th"		"{blue} โดยมี {olive}{1}{blue} ช่วย."
 	}
 
 	"ChargerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {red}→ {olive}{2} {red}(ห้อยขอบ)"
+		"th"		"{olive}{1}{red} ทำให้ {olive}{2}{red} ต้องเกาะขอบ."
 	}
 
 	"ChargerDeathSetupIncap"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+		"th"		"{olive}{1}{red} ทำให้ {olive}{2}{red} ล้ม."
 	}
 
 	"TankLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {red}→ {olive}{2} {red}(ห้อยขอบ)"
+		"th"		"{olive}{1}{red} ทำให้ {olive}{2}{red} ต้องเกาะขอบ."
 	}
 
 	"CarAlarmTriggered"
 	{
 		"#format"	"{1:s}"
-		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ{blue}."
+		"th"		"{olive}{1}{blue} ทำให้ {green}สัญญาณกันขโมยรถ{blue} ดัง."
 	}
 
 	"CarAlarmHit"
 	{
 		"#format"	"{1:s}"
-		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(ผลลัพธ์)."
+		"th"		"{olive}{1}{blue} ทำให้ {green}สัญญาณกันขโมยรถ{blue} ดัง (ถูกกระแทก)."
 	}
 
 	"CarAlarmHitAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(ผลลัพธ์) ← {olive}{2}{blue}."
+		"th"		"{olive}{1}{blue} ทำให้ {green}สัญญาณกันขโมยรถ{blue} ดัง (ถูกกระแทก) เพราะ {olive}{2}{blue}."
 	}
 
 	"CarAlarmHitIndirect"
 	{
 		"#format"	"{1:s}"
-		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(ผลกระทบโดยตรง)."
+		"th"		"{olive}{1}{blue} ทำให้ {green}สัญญาณกันขโมยรถ{blue} ดัง (ถูกกระแทก, ทางอ้อม)."
 	}
 
 	"CarAlarmHitForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(ผลกระทบโดยตรง) ← {olive}{2}{blue}."
+		"th"		"{olive}{1}{blue} ทำให้ {green}สัญญาณกันขโมยรถ{blue} ดัง (ถูกกระแทก, ทางอ้อม) เพราะ {olive}{2}{blue}."
 	}
 
 	"CarAlarmTouched"
 	{
 		"#format"	"{1:s}"
-		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(ติดต่อ)."
+		"th"		"{olive}{1}{blue} ทำให้ {green}สัญญาณกันขโมยรถ{blue} ดัง (สัมผัส)."
 	}
 
 	"CarAlarmTouchedAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(ติดต่อ) ← {olive}{2}{blue}."
+		"th"		"{olive}{1}{blue} ทำให้ {green}สัญญาณกันขโมยรถ{blue} ดัง (สัมผัส) เพราะ {olive}{2}{blue}."
 	}
 
 	"CarAlarmTouchedIndirect"
 	{
 		"#format"	"{1:s}"
-		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(การติดต่อโดยตรง)."
+		"th"		"{olive}{1}{blue} ทำให้ {green}สัญญาณกันขโมยรถ{blue} ดัง (สัมผัส, ทางอ้อม)."
 	}
 
 	"CarAlarmTouchedForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(การติดต่อโดยตรง) ← {olive}{2}{blue}."
+		"th"		"{olive}{1}{blue} ทำให้ {green}สัญญาณกันขโมยรถ{blue} ดัง (สัมผัส, ทางอ้อม) เพราะ {olive}{2}{blue}."
 	}
 
 	"CarAlarmExplosion"
 	{
 		"#format"	"{1:s}"
-		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(Explosion)."
+		"th"		"{olive}{1}{blue} ทำให้ {green}สัญญาณกันขโมยรถ{blue} ดัง (ระเบิด)."
 	}
 
 	"CarAlarmExplosionAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(Explosion) ← {olive}{2}{blue}."
+		"th"		"{olive}{1}{blue} ทำให้ {green}สัญญาณกันขโมยรถ{blue} ดัง (ระเบิด) เพราะ {olive}{2}{blue}."
 	}
 
 	"CarAlarmExplosionIndirect"
 	{
 		"#format"	"{1:s}"
-		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(การระเบิดโดยตรง)."
+		"th"		"{olive}{1}{blue} ทำให้ {green}สัญญาณกันขโมยรถ{blue} ดัง (ระเบิด, ทางอ้อม)."
 	}
 
 	"CarAlarmExplosionForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(การระเบิดโดยตรง) ← {olive}{2}{blue}."
+		"th"		"{olive}{1}{blue} ทำให้ {green}สัญญาณกันขโมยรถ{blue} ดัง (ระเบิด, ทางอ้อม) เพราะ {olive}{2}{blue}."
 	}
 
 	"CarAlarmBoomer"
 	{
 		"#format"	"{1:s}"
-		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}← {olive}Boomer{blue}."
+		"th"		"{olive}{1}{blue} ทำให้ {green}สัญญาณกันขโมยรถ{blue} ดัง เพราะ {olive}Boomer{blue}."
 	}
 
 	"CarAlarmBoomerAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}← {olive}{2}{blue}."
+		"th"		"{olive}{1}{blue} ทำให้ {green}สัญญาณกันขโมยรถ{blue} ดัง เพราะ {olive}{2}{blue}."
 	}
 
 	"BunnyHopStreakSingle"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"th"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| ความเร็ว: {green}{3}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}BHop{blue} ได้สำเร็จ {green}[x{2}]{blue} (ความเร็ว: {green}{3}{blue})."
 	}
 
 	"BunnyHopStreakMulti"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"th"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| ความเร็ว: {green}{3}{blue}."
+		"th"		"{olive}{1}{blue} ทำ bhop ต่อเนื่อง {green}{2}{blue} ครั้ง (ความเร็ว: {green}{3}{blue})."
 	}
 
 	"WitchCrown"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+		"th"		"{olive}{1}{blue} ทำ {green}Crown{blue} ใส่ {olive}Witch{blue} ({green}{2}{blue})."
 	}
 
 	"WitchCrownPerfect"
 	{
 		"#format"	"{1:s}"
-		"th"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}สมบูรณ์แบบ{blue})."
+		"th"		"{olive}{1}{blue} ทำ {green}Crown{blue} ใส่ {olive}Witch{blue} ({green}สมบูรณ์แบบ{blue})."
 	}
 
 	"WitchCrownAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"th"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), ช่วยโดย {olive}{3}{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Crown{blue} ใส่ {olive}Witch{blue} ({green}{2}{blue}) โดยมี {olive}{3}{blue} ช่วย."
 	}
 
 	"TankRockSkeet"
 	{
 		"#format"	"{1:s}"
-		"th"		"{olive}{1} {green}Skeet-Rock{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}Skeet-Rock{blue} ได้สำเร็จ."
 	}
 
 	"TankRockSkeetMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"th"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+		"th"		"{olive}{1}{blue} ทำ {green}[x{2}] Skeet-Rocks{blue} ได้สำเร็จ."
 	}
 
 	"TankRockHit"
 	{
 		"#format"	"{1:s}"
-		"th"		"{olive}{1} {red}— โดนหิน (Tank)."
+		"th"		"{olive}{1}{red} โดนก้อนหินของ Tank."
 	}
 
 	"TankRockHitMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"th"		"{olive}{1} {red}— โดนหิน (Tank): {green}×{2}{red}."
+		"th"		"{olive}{1}{red} โดนก้อนหินของ Tank {green}[x{2}]{red}."
 	}
 
 	"SpecialInfectedKillLead"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"th"		"{olive}{2} {blue}ฆ่า {olive}{1} {blue}({green}{3}{blue})"
+		"th"		"{olive}{2}{blue} ฆ่า {olive}{1}{blue} ({green}{3}{blue})"
 	}
 
 	"SpecialInfectedKillLeadHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"th"		"{olive}{2} {blue}ฆ่า {olive}{1} {blue}({green}Headshot{blue}, {green}{3}{blue})"
+		"th"		"{olive}{2}{blue} ฆ่า {olive}{1}{blue} ({green}Headshot, {3}{blue})"
 	}
 
 	"SpecialInfectedKillAssistHead"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{blue}, ช่วยเหลือ: {olive}{1} {blue}({green}{2}{blue})"
+		"th"		"{blue} โดยมี {olive}{1}{blue} ช่วย ({green}{2}{blue})"
 	}
 
 	"SpecialInfectedKillAssistTail"
@@ -781,54 +781,54 @@
 	"BossTankHealthRemaining"
 	{
 		"#format"	"{1:s},{2:d}"
-		"th"		"{blue}Tank {default}({olive}{1}{default}) — พลังชีวิตที่เหลือ: {green}{2}{default} HP."
+		"th"		"{blue}Tank {default}({olive}{1}{default}) เหลือ {green}{2}{default} HP."
 	}
 
 	"BossTankHealthRemainingTime"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"th"		"{blue}Tank {default}({olive}{1}{default}) — พลังชีวิตที่เหลือ: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+		"th"		"{blue}Tank {default}({olive}{1}{default}) เหลือ {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
 	}
 
 	"BossTankHealthRemainingTimeRocks"
 	{
 		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
-		"th"		"{blue}Tank {default}({olive}{1}{default}) — พลังชีวิตที่เหลือ: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}ก้อนหิน {green}{4}/{5}{blue}]{default}:"
+		"th"		"{blue}Tank {default}({olive}{1}{default}) เหลือ {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}ก้อนหิน {green}{4}/{5}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitle"
 	{
 		"#format"	"{1:s}"
-		"th"		"{blue}ความเสียหาย {default}→ {blue}Tank {default}({olive}{1}{default}):"
+		"th"		"{blue}ความเสียหายที่ทำต่อ {blue}Tank {default}({olive}{1}{default}):"
 	}
 
 	"BossTankDamageTitleTime"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"{blue}ความเสียหาย {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+		"th"		"{blue}ความเสียหายที่ทำต่อ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitleTimeRocks"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"th"		"{blue}ความเสียหาย {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}ก้อนหิน {green}{3}/{4}{blue}]{default}:"
+		"th"		"{blue}ความเสียหายที่ทำต่อ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}ก้อนหิน {green}{3}/{4}{blue}]{default}:"
 	}
 
 	"BossWitchHealthRemaining"
 	{
 		"#format"	"{1:d}"
-		"th"		"{blue}Witch — พลังชีวิตที่เหลือ: {green}{1}{blue} HP."
+		"th"		"{blue}Witch{default} เหลือ {green}{1}{default} HP."
 	}
 
 	"BossWitchHealthRemainingIncap"
 	{
 		"#format"	"{1:s},{2:d}"
-		"th"		"{red}Witch → {olive}{1}{red} (Incap) | พลังชีวิตที่เหลือ: {green}{2}{red} HP."
+		"th"		"{red}Witch ทำให้ {olive}{1}{red} ล้ม ({green}{2} HP{red})."
 	}
 
 	"BossWitchDamageTitle"
 	{
-		"th"		"{blue}ความเสียหาย → Witch:"
+		"th"		"{blue}ความเสียหายที่ทำต่อ {blue}Witch{default}:"
 	}
 
 	"BossDamageEntry"
@@ -863,12 +863,12 @@
 	"WitchKilledByTank"
 	{
 		"#format"	"{1:s}"
-		"th"		"{blue}Tank {default}({olive}{1}{default}) — สังหาร → {olive}Witch{blue}."
+		"th"		"{blue}Tank ({olive}{1}{blue}) ฆ่า {olive}Witch{blue}."
 	}
 
 	"WitchKilledByWorld"
 	{
-		"th"		"{olive}Witch {blue}— เสียชีวิตจากความเสียหายต่อสิ่งแวดล้อม."
+		"th"		"{olive}Witch{blue} ตายจากความเสียหายของฉาก."
 	}
 
 	"SurvivorSkills"
@@ -910,12 +910,12 @@
 
 	"MetricSkeetPerfect"
 	{
-		"th"		"SkeetPerfect"
+		"th"		"Perfect Skeet"
 	}
 
 	"MetricSkeetMelees"
 	{
-		"th"		"SkeetMelees"
+		"th"		"Skeet-Melee"
 	}
 
 	"MetricDeadstops"
@@ -925,162 +925,162 @@
 
 	"MetricJockeyJumpStops"
 	{
-		"th"		"JockeyJumpStops"
+		"th"		"JumpStops"
 	}
 
 	"MetricJockeySkeetMelees"
 	{
-		"th"		"JockeySkeetMelees"
+		"th"		"Jockey Skeet-Melee"
 	}
 
 	"MetricJockeySkeets"
 	{
-		"th"		"JockeySkeets"
+		"th"		"Jockey Skeets"
 	}
 
 	"MetricTongueCuts"
 	{
-		"th"		"TongueCuts"
+		"th"		"ตัดลิ้น"
 	}
 
 	"MetricSmokerClears"
 	{
-		"th"		"SmokerClears"
+		"th"		"Self-Clears"
 	}
 
 	"MetricSpecialClears"
 	{
-		"th"		"SpecialClears"
+		"th"		"Special Clears"
 	}
 
 	"MetricBoomerPops"
 	{
-		"th"		"BoomerPops"
+		"th"		"Boomer Pops"
 	}
 
 	"MetricChargerLevels"
 	{
-		"th"		"ChargerLevels"
+		"th"		"Charger Levels"
 	}
 
 	"MetricLevelPerfect"
 	{
-		"th"		"LevelPerfect"
+		"th"		"Perfect Level"
 	}
 
 	"MetricWitchCrowns"
 	{
-		"th"		"WitchCrowns"
+		"th"		"Witch Crowns"
 	}
 
 	"MetricTankRockSkeets"
 	{
-		"th"		"TankRockSkeets"
+		"th"		"Skeet-Rocks"
 	}
 
 	"MetricBunnyHopStreaks"
 	{
-		"th"		"BunnyHopStreaks"
+		"th"		"BHops"
 	}
 
 	"MetricCarAlarms"
 	{
-		"th"		"สัญญาณกันขโมยรถ"
+		"th"		"กันขโมย"
 	}
 
 	"MetricSpecialInfectedKills"
 	{
-		"th"		"SI · สังหาร"
+		"th"		"SI: สังหาร"
 	}
 
 	"MetricHunterPounces"
 	{
-		"th"		"HunterPounces"
+		"th"		"Hunter Pounces"
 	}
 
 	"MetricHunterPounceBest"
 	{
-		"th"		"Hunter · Best"
+		"th"		"Pounce ดีที่สุด"
 	}
 
 	"MetricJockeyPounces"
 	{
-		"th"		"JockeyPounces"
+		"th"		"Jockey Leaps"
 	}
 
 	"MetricJockeyPounceBest"
 	{
-		"th"		"Jockey · Best"
+		"th"		"Leap ดีที่สุด"
 	}
 
 	"MetricJockeyLedgeHangs"
 	{
-		"th"		"Jockey · ขอบ"
+		"th"		"Jockey: ขอบ"
 	}
 
 	"MetricSmokerLedgeHangs"
 	{
-		"th"		"Smoker · ขอบ"
+		"th"		"Smoker: ขอบ"
 	}
 
 	"MetricBoomerVomit"
 	{
-		"th"		"Boomer · Bile"
+		"th"		"Boomer Vomit"
 	}
 
 	"MetricBoomerVomitTargets"
 	{
-		"th"		"Boomer · เป้าหมาย"
+		"th"		"Vomit: โดน"
 	}
 
 	"MetricBoomerVomitPerfect"
 	{
-		"th"		"สมบูรณ์แบบ"
+		"th"		"Vomit (Perfect)"
 	}
 
 	"MetricBoomerVomitBest"
 	{
-		"th"		"Boomer · Best"
+		"th"		"Vomit ดีที่สุด"
 	}
 
 	"MetricChargerInstaKills"
 	{
-		"th"		"ChargerInstaKills"
+		"th"		"Charger InstaKills"
 	}
 
 	"MetricChargerDeathSetups"
 	{
-		"th"		"ChargerDeathSetups"
+		"th"		"Death Setups"
 	}
 
 	"MetricChargerLedgeHangs"
 	{
-		"th"		"Charger · ขอบ"
+		"th"		"Charger: ขอบ"
 	}
 
 	"MetricChargerBowls"
 	{
-		"th"		"ChargerBowls"
+		"th"		"Charger Bowls"
 	}
 
 	"MetricChargerBowlTargets"
 	{
-		"th"		"Bowl · เป้าหมาย"
+		"th"		"Bowl: โดน"
 	}
 
 	"MetricChargerBowlBest"
 	{
-		"th"		"Bowl · Best"
+		"th"		"Bowl ดีที่สุด"
 	}
 
 	"MetricTankRockHits"
 	{
-		"th"		"โดนหิน"
+		"th"		"หินโดน"
 	}
 
 	"MetricTankLedgeHangs"
 	{
-		"th"		"Tank · ขอบ"
+		"th"		"Tank: ขอบ"
 	}
 
 	"GroupBosses"
@@ -1411,17 +1411,17 @@
 
 	"ChargerImpact"
 	{
-		"th"		"ผลลัพธ์"
+		"th"		"ชน"
 	}
 
 	"ChargerSlam"
 	{
-		"th"		"Slam"
+		"th"		"กระแทกพื้น"
 	}
 
 	"ChargerFall"
 	{
-		"th"		"ล้ม"
+		"th"		"ตกจากที่สูง"
 	}
 
 	"ChargerHeight"
@@ -1433,13 +1433,13 @@
 	"ChargerInstant"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"th"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+		"th"		"{olive}{1}{red} ทำ {green}InstaKill{red} ใส่ {olive}{2}{red}{3}{red}."
 	}
 
 	"ChargerInstantAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"th"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, ช่วยเหลือ: {olive}{4}{red}."
+		"th"		"{olive}{1}{red} ทำ {green}InstaKill{red} ใส่ {olive}{2}{red}{3}{red} โดยมี {olive}{4}{red} ช่วย."
 	}
 
 	"ModeNameUnknown"

@@ -124,24 +124,24 @@
 	"RoundMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"jp"		"{blue}[{olive}SI MVP{blue}] {olive}{1}{blue} 特殊感染者へのダメージ {green}{2}{blue} [{green}{3}%%{blue}]"
+		"jp"		"{blue}[{olive}MVP SI{blue}] {olive}{1}{blue} 特殊感染者へのダメージ {green}{2}{blue} [{green}{3}%%{blue}]"
 	}
 
 	"RoundMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"jp"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} 通常感染者撃破 {green}{2}{blue} [{green}{3}%%{blue}]"
+		"jp"		"{blue}[{olive}MVP CI{blue}] {olive}{1}{blue} 通常感染者撃破 {green}{2}{blue} [{green}{3}%%{blue}]"
 	}
 
 	"RoundLVPFF"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"jp"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} 味方へのダメージ {green}{2}{blue} [{green}{3}%%{blue}]"
+		"jp"		"{blue}[{olive}LVP FF{blue}] {olive}{1}{blue} 味方へのダメージ {green}{2}{blue} [{green}{3}%%{blue}]"
 	}
 
 	"RoundNoFF"
 	{
-		"jp"		"{blue}[{olive}FF LVP{blue}] {green}味方への攻撃なし。"
+		"jp"		"{blue}[{olive}LVP FF{blue}] {green}味方への攻撃なし。"
 	}
 
 	"RoundMVPInfected"
@@ -503,24 +503,24 @@
 	"PanelMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"jp"		"CI MVP: {1} ({2}, {3}%%)"
+		"jp"		"MVP CI: {1} ({2}, {3}%%)"
 	}
 
 	"PanelFFLVPNone"
 	{
-		"jp"		"FFなし"
+		"jp"		"LVP FF: FFなし"
 	}
 
 	"PanelFFLVP"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"jp"		"FF LVP: {1} ({2}, {3}%%)"
+		"jp"		"LVP FF: {1} ({2}, {3}%%)"
 	}
 
 	"PanelMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"jp"		"SI MVP: {1} 特殊へのダメージ {2} [{3}%%]"
+		"jp"		"MVP SI: {1} 特殊感染者へのダメージ {2} [{3}%%]"
 	}
 
 	"ColumnRound"
@@ -565,7 +565,7 @@
 
 	"ColumnFriendlyFire"
 	{
-		"jp"		"味方へのダメージ (FF)"
+		"jp"		"味方への被害"
 	}
 
 	"PanelLegendDamageKill"
@@ -610,7 +610,7 @@
 
 	"ColumnPills"
 	{
-		"jp"		"鎮痛剤"
+		"jp"		"Pills"
 	}
 
 	"ColumnRestarts"
@@ -685,7 +685,7 @@
 
 	"ColumnTongues"
 	{
-		"jp"		"舌による拘束"
+		"jp"		"舌拘束"
 	}
 
 	"ColumnPounces"
@@ -795,17 +795,17 @@
 
 	"ColumnTanksBiled"
 	{
-		"jp"		"胆汁付着Tank"
+		"jp"		"胆汁Tank"
 	}
 
 	"ColumnAdr"
 	{
-		"jp"		"アドレナリン"
+		"jp"		"Adr"
 	}
 
 	"ColumnDefib"
 	{
-		"jp"		"除細動"
+		"jp"		"Defib"
 	}
 
 	"ColumnHeals"
@@ -870,22 +870,22 @@
 
 	"ColumnHittables"
 	{
-		"jp"		"飛ばせるオブジェクト"
+		"jp"		"飛ばす物"
 	}
 
 	"ColumnSIRank"
 	{
-		"jp"		"SI順位"
+		"jp"		"SI Rank"
 	}
 
 	"ColumnCIRank"
 	{
-		"jp"		"CI順位"
+		"jp"		"CI Rank"
 	}
 
 	"ColumnFFRank"
 	{
-		"jp"		"FF順位"
+		"jp"		"FF Rank"
 	}
 
 	"DuelOnly"
@@ -940,7 +940,7 @@
 	"DuelSkeets"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"jp"		"通常Skeet {olive}{1}{default} | Chip skeet {olive}{2}{default} | Deadstop {olive}{3}{default}"
+		"jp"		"通常 {olive}{1}{default} | 負傷済み {olive}{2}{default} | Deadstop {olive}{3}{default}"
 	}
 
 	"DuelShots"
@@ -973,17 +973,17 @@
 
 	"WeaponPump"
 	{
-		"jp"		"ポンプショットガン"
+		"jp"		"ポンプSG"
 	}
 
 	"WeaponAutoShotgun"
 	{
-		"jp"		"オートショットガン"
+		"jp"		"オートSG"
 	}
 
 	"WeaponChrome"
 	{
-		"jp"		"クロームショットガン"
+		"jp"		"クロームSG"
 	}
 
 	"WeaponSPASShotgun"
@@ -1033,12 +1033,12 @@
 
 	"WeaponHuntingRifle"
 	{
-		"jp"		"ハンティングライフル"
+		"jp"		"ハンティング"
 	}
 
 	"WeaponMilitarySniper"
 	{
-		"jp"		"軍用スナイパーライフル"
+		"jp"		"軍用SR"
 	}
 
 	"WeaponAWP"

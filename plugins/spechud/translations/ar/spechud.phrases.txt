@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"التحكم : {1} ({2})"
+		"ar"		"اللاعب: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"ar"		"التحكم : AI ({1})"
+		"ar"		"اللاعب: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"ar"		"بلا تمرير"
+		"ar"		"التحكم الأولي"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"ar"		"تمرير #1"
+		"ar"		"التحكم الأول"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"ar"		"تمرير #2"
+		"ar"		"التحكم الثاني"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"ar"		"تمرير #3"
+		"ar"		"التحكم الثالث"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"ar"		"تمرير #{1}"
+		"ar"		"التحكم {1}"
 	}
 
 	"Spechud_Ordinal1"

@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"bg"		"Контрол : {1} ({2})"
+		"bg"		"Играч: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"bg"		"Контрол : AI ({1})"
+		"bg"		"Играч: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"bg"		"Без предаване"
+		"bg"		"начален контрол"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"bg"		"Предаване #1"
+		"bg"		"контрол 1"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"bg"		"Предаване #2"
+		"bg"		"контрол 2"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"bg"		"Предаване #3"
+		"bg"		"контрол 3"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"bg"		"Предаване #{1}"
+		"bg"		"контрол {1}"
 	}
 
 	"Spechud_Ordinal1"

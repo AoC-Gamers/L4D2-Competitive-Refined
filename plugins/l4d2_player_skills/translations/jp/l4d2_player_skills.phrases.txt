@@ -44,7 +44,7 @@
 
 	"SkillsLabelSkeetMelee"
 	{
-		"jp"		"Melee skeet"
+		"jp"		"Skeet-Melee"
 	}
 
 	"SkillsLabelDeadstop"
@@ -74,7 +74,7 @@
 
 	"SkillsLabelSelfClear"
 	{
-		"jp"		"Self-clear"
+		"jp"		"SelfClear"
 	}
 
 	"SkillsLabelInstaKill"
@@ -99,12 +99,12 @@
 
 	"SkillsLabelHunterHighPounce"
 	{
-		"jp"		"High pounce"
+		"jp"		"HighPounce"
 	}
 
 	"SkillsLabelJockeyHighLeap"
 	{
-		"jp"		"High leap"
+		"jp"		"HighLeap"
 	}
 
 	"SkillsLabelVomit"
@@ -119,7 +119,7 @@
 
 	"SkillsLabelRockSkeet"
 	{
-		"jp"		"Rock skeet"
+		"jp"		"Skeet-Rock"
 	}
 
 	"SkillsLabelBowl"
@@ -129,12 +129,12 @@
 
 	"SkillsLabelJumpStop"
 	{
-		"jp"		"Jumpstop"
+		"jp"		"JumpStop"
 	}
 
 	"SkillsLabelJockeySkeetMelee"
 	{
-		"jp"		"Jockey Melee skeet"
+		"jp"		"Jockey Skeet-Melee"
 	}
 
 	"SkillsLabelJockeySkeet"
@@ -175,25 +175,25 @@
 	"SkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Melee skeet{blue}を決めた。"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Skeet-Melee{blue}を決めた。"
 	}
 
 	"SkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Melee skeet{blue}を決めた（{green}完璧{blue}）。"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Skeet-Melee{blue}を決めた（{green}完璧{blue}）。"
 	}
 
 	"SkeetMeleeStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Melee skeet{blue}を決めた（{green}{3}{blue}）。"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Skeet-Melee{blue}を決めた（{green}{3}{blue}）。"
 	}
 
 	"SkeetMeleeStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Melee skeet{blue}を決めた（{green}{3}{blue}）　アシスト: {olive}{4}{blue}。"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Skeet-Melee{blue}を決めた（{green}{3}{blue}）　アシスト: {olive}{4}{blue}。"
 	}
 
 	"HunterSkeetWeapon"
@@ -211,7 +211,7 @@
 	"HunterSkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"jp"		"{olive}{1}{blue}が{green}{3}{blue}で{olive}{2}{blue}に{green}HS skeet{blue}を決めた（{green}{4}{blue}）。"
+		"jp"		"{olive}{1}{blue}が{green}{3}{blue}で{olive}{2}{blue}に{green}HS Skeet{blue}を決めた（{green}{4}{blue}）。"
 	}
 
 	"HunterSkeetWeaponAssist"
@@ -223,7 +223,7 @@
 	"HunterSkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"jp"		"{olive}{1}{blue}が{green}{3}{blue}で{olive}{2}{blue}に{green}HS skeet{blue}を決めた（{green}{4}{blue}）　アシスト: {olive}{5}{blue}。"
+		"jp"		"{olive}{1}{blue}が{green}{3}{blue}で{olive}{2}{blue}に{green}HS Skeet{blue}を決めた（{green}{4}{blue}）　アシスト: {olive}{5}{blue}。"
 	}
 
 	"PerfectSkeetSingleShot"
@@ -247,19 +247,19 @@
 	"HunterHighPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"jp"		"{olive}{1}{red}が{olive}{2}{red}に{green}High pounce{red}を決めた（ダメージ{green}{3}{red}、高さ{green}{4}{red}）。"
+		"jp"		"{olive}{1}{red}が{olive}{2}{red}に{green}HighPounce{red}を決めた（ダメージ{green}{3}{red}、高さ{green}{4}{red}）。"
 	}
 
 	"HunterIncapPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"jp"		"{olive}{1}{red}が{olive}{2}{red}に{green}High pounce{red}を試みたが、相手はダウン済み（ダメージ{green}{3}{red}、高さ{green}{4}{red}）。"
+		"jp"		"{olive}{1}{red}が{olive}{2}{red}に{green}HighPounce{red}を試みたが、相手はダウン済み（ダメージ{green}{3}{red}、高さ{green}{4}{red}）。"
 	}
 
 	"JockeyHighLeap"
 	{
 		"#format"	"{1:s},{2:s},{3:.0f}"
-		"jp"		"{olive}{1}{red}が{olive}{2}{red}に{green}High leap{red}を決めた（高さ{green}{3}{red}）。"
+		"jp"		"{olive}{1}{red}が{olive}{2}{red}に{green}HighLeap{red}を決めた（高さ{green}{3}{red}）。"
 	}
 
 	"SmokerLedgeHang"
@@ -277,19 +277,19 @@
 	"JockeyJumpStop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Jumpstop{blue}を決めた。"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}JumpStop{blue}を決めた。"
 	}
 
 	"JockeySkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Melee skeet{blue}を決めた。"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Skeet-Melee{blue}を決めた。"
 	}
 
 	"JockeySkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Melee skeet{blue}を決めた（{green}完璧{blue}）。"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}Skeet-Melee{blue}を決めた（{green}完璧{blue}）。"
 	}
 
 	"JockeySkeet"
@@ -313,13 +313,13 @@
 	"JockeySkeetHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}HS skeet{blue}を決めた（{green}{3}{blue}）。"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}HS Skeet{blue}を決めた（{green}{3}{blue}）。"
 	}
 
 	"JockeySkeetHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}HS skeet{blue}を決めた（{green}{3}{blue}）　アシスト: {olive}{4}{blue}。"
+		"jp"		"{olive}{1}{blue}が{olive}{2}{blue}に{green}HS Skeet{blue}を決めた（{green}{3}{blue}）　アシスト: {olive}{4}{blue}。"
 	}
 
 	"JockeySkeetWeapon"
@@ -343,13 +343,13 @@
 	"JockeySkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"jp"		"{olive}{1}{blue}が{green}{3}{blue}で{olive}{2}{blue}に{green}HS skeet{blue}を決めた（{green}{4}{blue}）。"
+		"jp"		"{olive}{1}{blue}が{green}{3}{blue}で{olive}{2}{blue}に{green}HS Skeet{blue}を決めた（{green}{4}{blue}）。"
 	}
 
 	"JockeySkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"jp"		"{olive}{1}{blue}が{green}{3}{blue}で{olive}{2}{blue}に{green}HS skeet{blue}を決めた（{green}{4}{blue}）　アシスト: {olive}{5}{blue}。"
+		"jp"		"{olive}{1}{blue}が{green}{3}{blue}で{olive}{2}{blue}に{green}HS Skeet{blue}を決めた（{green}{4}{blue}）　アシスト: {olive}{5}{blue}。"
 	}
 
 	"SpecialPinClear"
@@ -733,13 +733,13 @@
 	"TankRockSkeet"
 	{
 		"#format"	"{1:s}"
-		"jp"		"{olive}{1}{blue}が{green}Rock skeet{blue}を決めた！"
+		"jp"		"{olive}{1}{blue}が{green}Skeet-Rock{blue}を決めた！"
 	}
 
 	"TankRockSkeetMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"jp"		"{olive}{1}{blue}が{green}Rock skeet{blue}を{green}{2}{blue}回決めた！"
+		"jp"		"{olive}{1}{blue}が{green}Skeet-Rocks [x{2}]{blue}を決めた！"
 	}
 
 	"TankRockHit"
@@ -751,7 +751,7 @@
 	"TankRockHitMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"jp"		"{olive}{1}{red}にTankの岩が{green}{2}{red}回命中。"
+		"jp"		"{olive}{1}{red}にTankの岩が命中 {green}[x{2}]{red}。"
 	}
 
 	"SpecialInfectedKillLead"
@@ -840,7 +840,7 @@
 	"BossDamageEntryRockSkeet"
 	{
 		"#format"	"{1:d},{2:d},{3:s},{4:d}"
-		"jp"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {blue}[{green}Rock skeet {4}{blue}]"
+		"jp"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {blue}[{green}Skeet-Rock {4}{blue}]"
 	}
 
 	"BossDamageEntryCrown"
@@ -910,12 +910,12 @@
 
 	"MetricSkeetPerfect"
 	{
-		"jp"		"Perfect skeet"
+		"jp"		"Perfect Skeet"
 	}
 
 	"MetricSkeetMelees"
 	{
-		"jp"		"Melee skeet"
+		"jp"		"Skeet-Melee"
 	}
 
 	"MetricDeadstops"
@@ -925,12 +925,12 @@
 
 	"MetricJockeyJumpStops"
 	{
-		"jp"		"Jumpstop"
+		"jp"		"JumpStop"
 	}
 
 	"MetricJockeySkeetMelees"
 	{
-		"jp"		"Jockey Melee skeet"
+		"jp"		"Jockey Skeet-Melee"
 	}
 
 	"MetricJockeySkeets"
@@ -965,7 +965,7 @@
 
 	"MetricLevelPerfect"
 	{
-		"jp"		"Perfect level"
+		"jp"		"Perfect Level"
 	}
 
 	"MetricWitchCrowns"
@@ -975,7 +975,7 @@
 
 	"MetricTankRockSkeets"
 	{
-		"jp"		"Rock skeet"
+		"jp"		"Skeet-Rocks"
 	}
 
 	"MetricBunnyHopStreaks"

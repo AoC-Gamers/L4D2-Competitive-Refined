@@ -19,12 +19,12 @@
 
 	"DuelHelp"
 	{
-		"pt"		"!skeets - Mostra kills, skeets, deadstops e precisão do 1v1."
+		"pt"		"!skeets - Mostra mortes, skeets, deadstops e precisão do 1v1."
 	}
 
 	"DuelTagKills"
 	{
-		"pt"		"{green}Kills{default}:"
+		"pt"		"{green}Mortes{default}:"
 	}
 
 	"DuelTagSkeet"
@@ -40,31 +40,31 @@
 	"DuelDamageKillsCommon"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"pt"		"{olive}{1}{default} de dano | {olive}{2}{default} kills | {olive}{3}{default} CI"
+		"pt"		"{olive}{1}{default} de dano | {olive}{2}{default} mortes | {olive}{3}{default} comuns"
 	}
 
 	"DuelDamageKills"
 	{
 		"#format"	"{1:d},{2:d}"
-		"pt"		"{olive}{1}{default} de dano | {olive}{2}{default} kills"
+		"pt"		"{olive}{1}{default} de dano | {olive}{2}{default} mortes"
 	}
 
 	"DuelKillsCommon"
 	{
 		"#format"	"{1:d},{2:d}"
-		"pt"		"{olive}{1}{default} kills | {olive}{2}{default} CI"
+		"pt"		"{olive}{1}{default} mortes | {olive}{2}{default} comuns"
 	}
 
 	"DuelKills"
 	{
 		"#format"	"{1:d}"
-		"pt"		"{olive}{1}{default} kills"
+		"pt"		"{olive}{1}{default} mortes"
 	}
 
 	"DuelSkeets"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"pt"		"{olive}{1}{default} skeets limpos | {olive}{2}{default} chip skeets | {olive}{3}{default} deadstops"
+		"pt"		"{olive}{1}{default} normais | {olive}{2}{default} feridos | {olive}{3}{default} deadstops"
 	}
 
 	"DuelShots"
@@ -203,54 +203,54 @@
 	"RoundMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"pt"		"{blue}[{olive}SI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} de dano em SI [{green}{3}%%{blue}]"
+		"pt"		"{blue}[{olive}MVP SI{blue}] {olive}{1}{blue} com {green}{2}{blue} de dano em SI [{green}{3}%%{blue}]"
 	}
 
 	"RoundMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"pt"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} kills de CI [{green}{3}%%{blue}]."
+		"pt"		"{blue}[{olive}MVP CI{blue}] {olive}{1}{blue} com {green}{2}{blue} kills de CI [{green}{3}%%{blue}]."
 	}
 
 	"RoundLVPFF"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"pt"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} de FF [{green}{3}%%{blue}]."
+		"pt"		"{blue}[{olive}LVP FF{blue}] {olive}{1}{blue} com {green}{2}{blue} de FF [{green}{3}%%{blue}]."
 	}
 
 	"RoundNoFF"
 	{
-		"pt"		"{blue}[{olive}FF LVP{blue}] {green}Sem fogo amigo."
+		"pt"		"{blue}[{olive}LVP FF{blue}] {green}Sem fogo amigo."
 	}
 
 	"RoundMVPInfected"
 	{
 		"#format"	"{1:s},{2:d}"
-		"pt"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} de dano em pins."
+		"pt"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} com {green}{2}{blue} de dano em pins."
 	}
 
 	"RoundSupportInfected"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"pt"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} vômitos e {green}{3}{blue} de dano de ácido."
+		"pt"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} com {green}{2}{blue} vômitos e {green}{3}{blue} de dano de ácido."
 	}
 
 	"YourRankDamage"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"pt"		"{blue}[{olive}SI Rank{blue}] #{green}{1}{blue} — {green}{2}{blue} de dano total [{green}{3}%%{blue}]."
+		"pt"		"{blue}[{olive}SI Rank{blue}] #{green}{1}{blue} com {green}{2}{blue} de dano total [{green}{3}%%{blue}]."
 	}
 
 	"YourRankCommon"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"pt"		"{blue}[{olive}CI Rank{blue}] #{green}{1}{blue} — {green}{2}{blue} kills de CI [{green}{3}%%{blue}]."
+		"pt"		"{blue}[{olive}CI Rank{blue}] #{green}{1}{blue} com {green}{2}{blue} kills de CI [{green}{3}%%{blue}]."
 	}
 
 	"YourRankFF"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"pt"		"{blue}[{olive}FF Rank{blue}] #{green}{1}{blue} — {green}{2}{blue} de FF [{green}{3}%%{blue}]."
+		"pt"		"{blue}[{olive}FF Rank{blue}] #{green}{1}{blue} com {green}{2}{blue} de FF [{green}{3}%%{blue}]."
 	}
 
 	"HistoryTitleCampaignMap"
@@ -582,24 +582,24 @@
 	"PanelMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"pt"		"CI MVP: {1} ({2}, {3}%%)"
+		"pt"		"MVP CI: {1} ({2}, {3}%%)"
 	}
 
 	"PanelFFLVPNone"
 	{
-		"pt"		"FF LVP: ninguém"
+		"pt"		"LVP FF: ninguém"
 	}
 
 	"PanelFFLVP"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"pt"		"FF LVP: {1} ({2}, {3}%%)"
+		"pt"		"LVP FF: {1} ({2}, {3}%%)"
 	}
 
 	"PanelMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"pt"		"SI MVP: {1} com {2} de dano a especiais [{3}%%]"
+		"pt"		"MVP SI: {1} com {2} de dano em SI [{3}%%]"
 	}
 
 	"ColumnRound"
@@ -629,7 +629,7 @@
 
 	"ColumnCommon"
 	{
-		"pt"		"Kills de CI"
+		"pt"		"Kills CI"
 	}
 
 	"ColumnSpecialInfected"
@@ -739,7 +739,7 @@
 
 	"ColumnIgnited"
 	{
-		"pt"		"Zumbis incendiados"
+		"pt"		"Incendiados"
 	}
 
 	"ColumnSmoker"
@@ -779,7 +779,7 @@
 
 	"ColumnBoomerHits"
 	{
-		"pt"		"Alvos do Boomer"
+		"pt"		"Vômitos"
 	}
 
 	"ColumnSpit"
@@ -864,7 +864,7 @@
 
 	"ColumnPlayers"
 	{
-		"pt"		"Jogadores com bile"
+		"pt"		"Jogadores"
 	}
 
 	"ColumnTank"
@@ -884,7 +884,7 @@
 
 	"ColumnDefib"
 	{
-		"pt"		"Desfib."
+		"pt"		"Defib"
 	}
 
 	"ColumnHeals"
@@ -954,17 +954,17 @@
 
 	"ColumnSIRank"
 	{
-		"pt"		"Rank de SI"
+		"pt"		"SI Rank"
 	}
 
 	"ColumnCIRank"
 	{
-		"pt"		"Rank de CI"
+		"pt"		"CI Rank"
 	}
 
 	"ColumnFFRank"
 	{
-		"pt"		"Rank de FF"
+		"pt"		"FF Rank"
 	}
 
 	"WeaponUnknown"
@@ -1039,7 +1039,7 @@
 
 	"WeaponMilitarySniper"
 	{
-		"pt"		"Rifle de precisão militar"
+		"pt"		"Sniper militar"
 	}
 
 	"WeaponAWP"

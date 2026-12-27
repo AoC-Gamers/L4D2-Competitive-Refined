@@ -13,13 +13,13 @@
 	"SkillsSummaryHeader"
 	{
 		"#format"	"{1:s}"
-		"fr"		"Les compétences sur cette carte — {olive}{1}{default}:"
+		"fr"		"Actions de {olive}{1}{default} sur cette carte:"
 	}
 
 	"SkillsSummaryEmpty"
 	{
 		"#format"	"{1:s}"
-		"fr"		"Aucune compétence enregistrée sur cette carte — {olive}{1}{default}."
+		"fr"		"{olive}{1}{default} n’a encore réalisé aucune action sur cette carte."
 	}
 
 	"SkillsComparableTableUnavailable"
@@ -29,7 +29,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"fr"		"L'information a été envoyée à votre console."
+		"fr"		"Résultats envoyés dans ta console."
 	}
 
 	"SkillsStatsUsage"
@@ -69,7 +69,7 @@
 
 	"SkillsLabelTongueCut"
 	{
-		"fr"		"TongueCut"
+		"fr"		"Langue coupée"
 	}
 
 	"SkillsLabelSelfClear"
@@ -145,445 +145,445 @@
 	"ShoveAttempt"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+		"fr"		"{olive}{1}{blue} a tenté de repousser {olive}{2}{blue}."
 	}
 
 	"SkeetSingleShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"fr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), avec l’aide de {olive}{5}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet{blue} sur {olive}{2}{blue} ({green}{3}/{4}{blue}), avec l’aide de {olive}{5}{blue}."
 	}
 
 	"SkeetMultiShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"fr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), avec l’aide de {olive}{5}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet{blue} sur {olive}{2}{blue} ({green}{3}/{4}{blue}), avec l’aide de {olive}{5}{blue}."
 	}
 
 	"SkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"fr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet{blue} sur {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"fr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet{blue} sur {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet-Melee{blue} sur {olive}{2}{blue}."
 	}
 
 	"SkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Parfait{blue})."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet-Melee{blue} sur {olive}{2}{blue} ({green}Parfait{blue})."
 	}
 
 	"SkeetMeleeStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fr"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet-Melee{blue} sur {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"SkeetMeleeStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"fr"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), avec l’aide de {olive}{4}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet-Melee{blue} sur {olive}{2}{blue} ({green}{3}{blue}), avec l’aide de {olive}{4}{blue}."
 	}
 
 	"HunterSkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"fr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Arme : {green}{3} {blue}({green}{4}{blue})."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet{blue} sur {olive}{2}{blue} avec {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"fr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Arme : {green}{3} {blue}({green}Parfait{blue})."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet{blue} sur {olive}{2}{blue} avec {green}{3}{blue} ({green}Parfait{blue})."
 	}
 
 	"HunterSkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"fr"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Arme : {green}{3} {blue}({green}{4}{blue})."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet Headshot{blue} sur {olive}{2}{blue} avec {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"fr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Arme : {green}{3} {blue}({green}{4}{blue}), avec l’aide de {olive}{5}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet{blue} sur {olive}{2}{blue} avec {green}{3}{blue} ({green}{4}{blue}), avec l’aide de {olive}{5}{blue}."
 	}
 
 	"HunterSkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"fr"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Arme : {green}{3} {blue}({green}{4}{blue}), avec l’aide de {olive}{5}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet Headshot{blue} sur {olive}{2}{blue} avec {green}{3}{blue} ({green}{4}{blue}), avec l’aide de {olive}{5}{blue}."
 	}
 
 	"PerfectSkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Parfait{blue})."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet{blue} sur {olive}{2}{blue} ({green}Parfait{blue})."
 	}
 
 	"PerfectSkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Parfait{blue})."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet{blue} sur {olive}{2}{blue} ({green}Parfait{blue})."
 	}
 
 	"HunterDeadstop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Deadstop{blue} sur {olive}{2}{blue}."
 	}
 
 	"HunterHighPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"fr"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, Hauteur: {green}{4}{red})."
+		"fr"		"{olive}{1}{red} a réussi un {green}HighPounce{red} sur {olive}{2}{red} ({green}{3} Dmg{red}, hauteur: {green}{4}{red})."
 	}
 
 	"HunterIncapPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"fr"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — La cible est déjà abattue {red}({green}{3} Dmg{red}, Hauteur: {green}{4}{red})."
+		"fr"		"{olive}{1}{red} a tenté un {green}HighPounce{red} sur {olive}{2}{red}, cible déjà à terre ({green}{3} Dmg{red}, hauteur: {green}{4}{red})."
 	}
 
 	"JockeyHighLeap"
 	{
 		"#format"	"{1:s},{2:s},{3:.0f}"
-		"fr"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(Hauteur: {green}{3}{red})."
+		"fr"		"{olive}{1}{red} a réussi un {green}HighLeap{red} sur {olive}{2}{red} ({red}hauteur: {green}{3}{red})."
 	}
 
 	"SmokerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {red}→ {olive}{2} {red}(Suspendu au rebord)"
+		"fr"		"{olive}{1}{red} a laissé {olive}{2}{red} accroché au bord."
 	}
 
 	"JockeyLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {red}→ {olive}{2} {red}(Suspendu au rebord)"
+		"fr"		"{olive}{1}{red} a laissé {olive}{2}{red} accroché au bord."
 	}
 
 	"JockeyJumpStop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}JumpStop{blue} sur {olive}{2}{blue}."
 	}
 
 	"JockeySkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet-Melee{blue} sur {olive}{2}{blue}."
 	}
 
 	"JockeySkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Parfait{blue})."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet-Melee{blue} sur {olive}{2}{blue} ({green}Parfait{blue})."
 	}
 
 	"JockeySkeet"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet{blue} sur {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"JockeySkeetPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Parfait{blue})."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet{blue} sur {olive}{2}{blue} ({green}Parfait{blue})."
 	}
 
 	"JockeySkeetAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"fr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), avec l’aide de {olive}{4}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet{blue} sur {olive}{2}{blue} ({green}{3}{blue}), avec l’aide de {olive}{4}{blue}."
 	}
 
 	"JockeySkeetHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fr"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet Headshot{blue} sur {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"JockeySkeetHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"fr"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), avec l’aide de {olive}{4}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet Headshot{blue} sur {olive}{2}{blue} ({green}{3}{blue}), avec l’aide de {olive}{4}{blue}."
 	}
 
 	"JockeySkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"fr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Arme : {green}{3} {blue}({green}{4}{blue})."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet{blue} sur {olive}{2}{blue} avec {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"fr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Arme : {green}{3} {blue}({green}Parfait{blue})."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet{blue} sur {olive}{2}{blue} avec {green}{3}{blue} ({green}Parfait{blue})."
 	}
 
 	"JockeySkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"fr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Arme : {green}{3} {blue}({green}{4}{blue}), avec l’aide de {olive}{5}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet{blue} sur {olive}{2}{blue} avec {green}{3}{blue} ({green}{4}{blue}), avec l’aide de {olive}{5}{blue}."
 	}
 
 	"JockeySkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"fr"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Arme : {green}{3} {blue}({green}{4}{blue})."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet Headshot{blue} sur {olive}{2}{blue} avec {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"fr"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Arme : {green}{3} {blue}({green}{4}{blue}), avec l’aide de {olive}{5}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet Headshot{blue} sur {olive}{2}{blue} avec {green}{3}{blue} ({green}{4}{blue}), avec l’aide de {olive}{5}{blue}."
 	}
 
 	"SpecialPinClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fr"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, Joueur libéré : {olive}{3}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}SpecialClear{blue} sur {olive}{2}{blue} et a libéré {olive}{3}{blue}."
 	}
 
 	"SpecialPinClearShove"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fr"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, Joueur libéré : {olive}{3}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}SpecialClear-Shove{blue} sur {olive}{2}{blue} et a libéré {olive}{3}{blue}."
 	}
 
 	"SpecialPinClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"fr"		"{olive}{1} {blue}Élimination → {olive}{2} {blue}({green}{3}{blue}), Joueur libéré : {olive}{4}{blue}."
+		"fr"		"{olive}{1}{blue} a tué {olive}{2}{blue} ({green}{3}{blue}) et a libéré {olive}{4}{blue}."
 	}
 
 	"SpecialPinClearKillHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"fr"		"{olive}{1} {blue}Élimination → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), Joueur libéré : {olive}{4}{blue}."
+		"fr"		"{olive}{1}{blue} a tué {olive}{2}{blue} ({green}Headshot, {3}{blue}) et a libéré {olive}{4}{blue}."
 	}
 
 	"SmokerSpecialPinClearShot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fr"		"{olive}{1} {green}TongueCut {blue}(tir) → {olive}{2} {blue}| Joueur libéré : {olive}{3}{blue}."
+		"fr"		"{olive}{1}{blue} a tiré sur la langue de {olive}{2}{blue} et a libéré {olive}{3}{blue}."
 	}
 
 	"SmokerSpecialPinClearCut"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fr"		"{olive}{1} {green}TongueCut {blue}(corps à corps) → {olive}{2} {blue}| Joueur libéré : {olive}{3}{blue}."
+		"fr"		"{olive}{1}{blue} a coupé la langue de {olive}{2}{blue} et a libéré {olive}{3}{blue}."
 	}
 
 	"SmokerTongueCut"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+		"fr"		"{olive}{1}{blue} a coupé la langue de {olive}{2}{blue}."
 	}
 
 	"SmokerTongueCutShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(Tir)."
+		"fr"		"{olive}{1}{blue} a tiré sur la langue de {olive}{2}{blue}."
 	}
 
 	"SmokerTongueCutWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"fr"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue} · Arme : {olive}{3}{blue}."
+		"fr"		"{olive}{1}{blue} a coupé la langue de {olive}{2}{blue} avec {green}{3}{blue}."
 	}
 
 	"SmokerSelfClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"fr"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"fr"		"{olive}{1}{blue} s’est libéré de {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearKillAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"fr"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), avec l’aide de {olive}{5}{blue}."
+		"fr"		"{olive}{1}{blue} s’est libéré de {olive}{2}{blue} ({green}{3}/{4}{blue}), avec l’aide de {olive}{5}{blue}."
 	}
 
 	"SmokerSelfClearHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"fr"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"fr"		"{olive}{1}{blue} s’est libéré de {olive}{2}{blue} ({green}Headshot, {3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"fr"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), avec l’aide de {olive}{5}{blue}."
+		"fr"		"{olive}{1}{blue} s’est libéré de {olive}{2}{blue} ({green}Headshot, {3}/{4}{blue}), avec l’aide de {olive}{5}{blue}."
 	}
 
 	"SmokerSelfClearShove"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+		"fr"		"{olive}{1}{blue} s’est libéré en repoussant {olive}{2}{blue}."
 	}
 
 	"SmokerSelfClearShoveAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fr"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, avec l’aide de {olive}{3}{blue}."
+		"fr"		"{olive}{1}{blue} s’est libéré en repoussant {olive}{2}{blue}, avec l’aide de {olive}{3}{blue}."
 	}
 
 	"BoomerPopBot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+		"fr"		"{olive}{1}{blue} a éclaté {olive}le Boomer (IA){blue} en {green}{2} s{blue}."
 	}
 
 	"BoomerPopBotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fr"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, avec l’aide de {olive}{3}{blue}."
+		"fr"		"{olive}{1}{blue} a éclaté {olive}le Boomer (IA){blue} en {green}{2} s{blue}, avec l’aide de {olive}{3}{blue}."
 	}
 
 	"BoomerPopBotHeadshot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+		"fr"		"{olive}{1}{blue} a éclaté {olive}le Boomer (IA){blue} en {green}{2} s{blue} ({green}Headshot{blue})."
 	}
 
 	"BoomerPopBotHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fr"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, avec l’aide de {olive}{3}{blue}."
+		"fr"		"{olive}{1}{blue} a éclaté {olive}le Boomer (IA){blue} en {green}{2} s{blue} ({green}Headshot{blue}), avec l’aide de {olive}{3}{blue}."
 	}
 
 	"BoomerPopPlayer"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fr"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+		"fr"		"{olive}{1}{blue} a éclaté {olive}{2}{blue} en {green}{3} s{blue}."
 	}
 
 	"BoomerPopPlayerAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"fr"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, avec l’aide de {olive}{4}{blue}."
+		"fr"		"{olive}{1}{blue} a éclaté {olive}{2}{blue} en {green}{3} s{blue}, avec l’aide de {olive}{4}{blue}."
 	}
 
 	"BoomerPopPlayerHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fr"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+		"fr"		"{olive}{1}{blue} a éclaté {olive}{2}{blue} en {green}{3} s{blue} ({green}Headshot{blue})."
 	}
 
 	"BoomerPopPlayerHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"fr"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, avec l’aide de {olive}{4}{blue}."
+		"fr"		"{olive}{1}{blue} a éclaté {olive}{2}{blue} en {green}{3} s{blue} ({green}Headshot{blue}), avec l’aide de {olive}{4}{blue}."
 	}
 
 	"BoomerVomitLandedSingle"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fr"		"{olive}{1} {red}— Survivants · Bile: {green}{2}{red}."
+		"fr"		"{olive}{1}{red} a vomi sur {green}{2}{red} survivant."
 	}
 
 	"BoomerVomitLandedMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fr"		"{olive}{1} {red}— Survivants · Bile: {green}{2}{red}."
+		"fr"		"{olive}{1}{red} a vomi sur {green}{2}{red} survivants."
 	}
 
 	"ChargerLevel"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Level{blue} sur {olive}{2}{blue}."
 	}
 
 	"ChargerLevelClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fr"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Joueur libéré : {olive}{3}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Level{blue} sur {olive}{2}{blue} et a libéré {olive}{3}{blue}."
 	}
 
 	"ChargerLevelAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fr"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, avec l’aide de {olive}{3}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Level{blue} sur {olive}{2}{blue}, avec l’aide de {olive}{3}{blue}."
 	}
 
 	"ChargerLevelAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"fr"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Joueur libéré : {olive}{3}{blue}, avec l’aide de {olive}{4}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Level{blue} sur {olive}{2}{blue} et a libéré {olive}{3}{blue}, avec l’aide de {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fr"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Level{blue} sur {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"ChargerLevelStatClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"fr"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Joueur libéré : {olive}{4}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Level{blue} sur {olive}{2}{blue} ({green}{3}{blue}) et a libéré {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"fr"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), avec l’aide de {olive}{4}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Level{blue} sur {olive}{2}{blue} ({green}{3}{blue}), avec l’aide de {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStatAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
-		"fr"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Joueur libéré : {olive}{4}{blue}, avec l’aide de {olive}{5}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Level{blue} sur {olive}{2}{blue} ({green}{3}{blue}) et a libéré {olive}{4}{blue}, avec l’aide de {olive}{5}{blue}."
 	}
 
 	"ChargerLevelPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}Parfait{blue})."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Level{blue} sur {olive}{2}{blue} ({green}Parfait{blue})."
 	}
 
 	"ChargerLevelPerfectClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fr"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Joueur libéré : {olive}{3}{blue} ({green}Parfait{blue})."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Level{blue} sur {olive}{2}{blue} ({green}Parfait{blue}) et a libéré {olive}{3}{blue}."
 	}
 
 	"ChargerBowl"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fr"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Bowl{blue} sur {olive}{2}{blue}."
 	}
 
 	"ChargerBowlPair"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fr"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Bowl{blue} sur {olive}{2}{blue} et {olive}{3}{blue}."
 	}
 
 	"ChargerBowlTeam"
 	{
 		"#format"	"{1:s}"
-		"fr"		"{olive}{1} {green}Bowl {blue}→ {green}Toute l'équipe{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Bowl{blue} sur {green}toute l’équipe{blue}."
 	}
 
 	"ChargerClawSummary"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"fr"		"{olive}{1} {blue}— Griffe · Touches: {green}{2} {blue}| {olive}{3}{blue}."
+		"fr"		"{olive}{1}{blue} a porté {green}{2}{blue} coups de griffe: {olive}{3}{blue}."
 	}
 
 	"SkillAssistSuffix"
@@ -595,181 +595,181 @@
 	"ChargerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {red}→ {olive}{2} {red}(Suspendu au rebord)"
+		"fr"		"{olive}{1}{red} a laissé {olive}{2}{red} accroché au bord."
 	}
 
 	"ChargerDeathSetupIncap"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+		"fr"		"{olive}{1}{red} a mis {olive}{2}{red} à terre."
 	}
 
 	"TankLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {red}→ {olive}{2} {red}(Suspendu au rebord)"
+		"fr"		"{olive}{1}{red} a laissé {olive}{2}{red} accroché au bord."
 	}
 
 	"CarAlarmTriggered"
 	{
 		"#format"	"{1:s}"
-		"fr"		"{olive}{1} {blue}— {green}Alarme de voiture{blue}."
+		"fr"		"{olive}{1}{blue} a déclenché {green}l’alarme de la voiture{blue}."
 	}
 
 	"CarAlarmHit"
 	{
 		"#format"	"{1:s}"
-		"fr"		"{olive}{1} {blue}— {green}Alarme de voiture {blue}(Les effets)."
+		"fr"		"{olive}{1}{blue} a déclenché {green}l’alarme de la voiture{blue} (choc)."
 	}
 
 	"CarAlarmHitAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {blue}— {green}Alarme de voiture {blue}(Les effets) ← {olive}{2}{blue}."
+		"fr"		"{olive}{1}{blue} a déclenché {green}l’alarme de la voiture{blue} (choc) à cause de {olive}{2}{blue}."
 	}
 
 	"CarAlarmHitIndirect"
 	{
 		"#format"	"{1:s}"
-		"fr"		"{olive}{1} {blue}— {green}Alarme de voiture {blue}(Accident indirect)."
+		"fr"		"{olive}{1}{blue} a déclenché {green}l’alarme de la voiture{blue} (choc, indirectement)."
 	}
 
 	"CarAlarmHitForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {blue}— {green}Alarme de voiture {blue}(Accident indirect) ← {olive}{2}{blue}."
+		"fr"		"{olive}{1}{blue} a déclenché {green}l’alarme de la voiture{blue} (choc, indirectement) à cause de {olive}{2}{blue}."
 	}
 
 	"CarAlarmTouched"
 	{
 		"#format"	"{1:s}"
-		"fr"		"{olive}{1} {blue}— {green}Alarme de voiture {blue}(Contacts)."
+		"fr"		"{olive}{1}{blue} a déclenché {green}l’alarme de la voiture{blue} (contact)."
 	}
 
 	"CarAlarmTouchedAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {blue}— {green}Alarme de voiture {blue}(Contacts) ← {olive}{2}{blue}."
+		"fr"		"{olive}{1}{blue} a déclenché {green}l’alarme de la voiture{blue} (contact) à cause de {olive}{2}{blue}."
 	}
 
 	"CarAlarmTouchedIndirect"
 	{
 		"#format"	"{1:s}"
-		"fr"		"{olive}{1} {blue}— {green}Alarme de voiture {blue}(Contacts indirects)."
+		"fr"		"{olive}{1}{blue} a déclenché {green}l’alarme de la voiture{blue} (contact, indirectement)."
 	}
 
 	"CarAlarmTouchedForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {blue}— {green}Alarme de voiture {blue}(Contacts indirects) ← {olive}{2}{blue}."
+		"fr"		"{olive}{1}{blue} a déclenché {green}l’alarme de la voiture{blue} (contact, indirectement) à cause de {olive}{2}{blue}."
 	}
 
 	"CarAlarmExplosion"
 	{
 		"#format"	"{1:s}"
-		"fr"		"{olive}{1} {blue}— {green}Alarme de voiture {blue}(Explosion)."
+		"fr"		"{olive}{1}{blue} a déclenché {green}l’alarme de la voiture{blue} (explosion)."
 	}
 
 	"CarAlarmExplosionAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {blue}— {green}Alarme de voiture {blue}(Explosion) ← {olive}{2}{blue}."
+		"fr"		"{olive}{1}{blue} a déclenché {green}l’alarme de la voiture{blue} (explosion) à cause de {olive}{2}{blue}."
 	}
 
 	"CarAlarmExplosionIndirect"
 	{
 		"#format"	"{1:s}"
-		"fr"		"{olive}{1} {blue}— {green}Alarme de voiture {blue}(Explosion indirecte)."
+		"fr"		"{olive}{1}{blue} a déclenché {green}l’alarme de la voiture{blue} (explosion, indirectement)."
 	}
 
 	"CarAlarmExplosionForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {blue}— {green}Alarme de voiture {blue}(Explosion indirecte) ← {olive}{2}{blue}."
+		"fr"		"{olive}{1}{blue} a déclenché {green}l’alarme de la voiture{blue} (explosion, indirectement) à cause de {olive}{2}{blue}."
 	}
 
 	"CarAlarmBoomer"
 	{
 		"#format"	"{1:s}"
-		"fr"		"{olive}{1} {blue}— {green}Alarme de voiture {blue}← {olive}Boomer{blue}."
+		"fr"		"{olive}{1}{blue} a déclenché {green}l’alarme de la voiture{blue} à cause de {olive}Boomer{blue}."
 	}
 
 	"CarAlarmBoomerAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {blue}— {green}Alarme de voiture {blue}← {olive}{2}{blue}."
+		"fr"		"{olive}{1}{blue} a déclenché {green}l’alarme de la voiture{blue} à cause de {olive}{2}{blue}."
 	}
 
 	"BunnyHopStreakSingle"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"fr"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| La vitesse: {green}{3}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}BHop{blue} {green}[x{2}]{blue} (vitesse: {green}{3}{blue})."
 	}
 
 	"BunnyHopStreakMulti"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"fr"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| La vitesse: {green}{3}{blue}."
+		"fr"		"{olive}{1}{blue} a enchaîné {green}{2}{blue} bhops (vitesse: {green}{3}{blue})."
 	}
 
 	"WitchCrown"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Crown{blue} sur la {olive}Witch{blue} ({green}{2}{blue})."
 	}
 
 	"WitchCrownPerfect"
 	{
 		"#format"	"{1:s}"
-		"fr"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}Parfait{blue})."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Crown{blue} sur la {olive}Witch{blue} ({green}Parfait{blue})."
 	}
 
 	"WitchCrownAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fr"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), avec l’aide de {olive}{3}{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Crown{blue} sur la {olive}Witch{blue} ({green}{2}{blue}), avec l’aide de {olive}{3}{blue}."
 	}
 
 	"TankRockSkeet"
 	{
 		"#format"	"{1:s}"
-		"fr"		"{olive}{1} {green}Skeet-Rock{blue}."
+		"fr"		"{olive}{1}{blue} a réussi un {green}Skeet-Rock{blue}."
 	}
 
 	"TankRockSkeetMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fr"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+		"fr"		"{olive}{1}{blue} a réussi {green}[x{2}] Skeet-Rocks{blue}."
 	}
 
 	"TankRockHit"
 	{
 		"#format"	"{1:s}"
-		"fr"		"{olive}{1} {red}— Impacts de rocher (Tank)."
+		"fr"		"{olive}{1}{red} a reçu un rocher du Tank."
 	}
 
 	"TankRockHitMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fr"		"{olive}{1} {red}— Impacts de rocher (Tank): {green}×{2}{red}."
+		"fr"		"{olive}{1}{red} a reçu {green}[x{2}]{red} rochers du Tank."
 	}
 
 	"SpecialInfectedKillLead"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fr"		"{olive}{2} {blue}a éliminé {olive}{1} {blue}({green}{3}{blue})"
+		"fr"		"{olive}{2}{blue} a tué {olive}{1}{blue} ({green}{3}{blue})"
 	}
 
 	"SpecialInfectedKillLeadHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fr"		"{olive}{2} {blue}a éliminé {olive}{1} {blue}({green}Headshot{blue}, {green}{3}{blue})"
+		"fr"		"{olive}{2}{blue} a tué {olive}{1}{blue} ({green}Headshot, {3}{blue})"
 	}
 
 	"SpecialInfectedKillAssistHead"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{blue}, Assistance: {olive}{1} {blue}({green}{2}{blue})"
+		"fr"		"{blue}, avec l’aide de {olive}{1}{blue} ({green}{2}{blue})"
 	}
 
 	"SpecialInfectedKillAssistTail"
@@ -781,54 +781,54 @@
 	"BossTankHealthRemaining"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fr"		"{blue}Tank {default}({olive}{1}{default}) — Santé restante: {green}{2}{default} HP."
+		"fr"		"{blue}Il restait {green}{2}{default} PV au {blue}Tank {default}({olive}{1}{default})."
 	}
 
 	"BossTankHealthRemainingTime"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"fr"		"{blue}Tank {default}({olive}{1}{default}) — Santé restante: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+		"fr"		"{blue}Il restait {green}{2}{default} PV au {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{3}{blue}]{default}:"
 	}
 
 	"BossTankHealthRemainingTimeRocks"
 	{
 		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
-		"fr"		"{blue}Tank {default}({olive}{1}{default}) — Santé restante: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Rochers {green}{4}/{5}{blue}]{default}:"
+		"fr"		"{blue}Il restait {green}{2}{default} PV au {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{3}{blue}] [{blue}Rochers {green}{4}/{5}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitle"
 	{
 		"#format"	"{1:s}"
-		"fr"		"{blue}Dégâts {default}→ {blue}Tank {default}({olive}{1}{default}):"
+		"fr"		"{blue}Dégâts infligés au {blue}Tank {default}({olive}{1}{default}):"
 	}
 
 	"BossTankDamageTitleTime"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fr"		"{blue}Dégâts {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+		"fr"		"{blue}Dégâts infligés au {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitleTimeRocks"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"fr"		"{blue}Dégâts {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Rochers {green}{3}/{4}{blue}]{default}:"
+		"fr"		"{blue}Dégâts infligés au {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Rochers {green}{3}/{4}{blue}]{default}:"
 	}
 
 	"BossWitchHealthRemaining"
 	{
 		"#format"	"{1:d}"
-		"fr"		"{blue}Witch — Santé restante: {green}{1}{blue} HP."
+		"fr"		"{blue}Il restait {green}{1}{default} PV à la {blue}Witch{default}."
 	}
 
 	"BossWitchHealthRemainingIncap"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fr"		"{red}Witch → {olive}{1}{red} (Incap) | Santé restante: {green}{2}{red} HP."
+		"fr"		"{red}La Witch a mis {olive}{1}{red} à terre ({green}{2} HP{red})."
 	}
 
 	"BossWitchDamageTitle"
 	{
-		"fr"		"{blue}Dégâts → Witch:"
+		"fr"		"{blue}Dégâts infligés à la {blue}Witch{default}:"
 	}
 
 	"BossDamageEntry"
@@ -863,12 +863,12 @@
 	"WitchKilledByTank"
 	{
 		"#format"	"{1:s}"
-		"fr"		"{blue}Tank {default}({olive}{1}{default}) — Élimination → {olive}Witch{blue}."
+		"fr"		"{blue}Le Tank ({olive}{1}{blue}) a tué la {olive}Witch{blue}."
 	}
 
 	"WitchKilledByWorld"
 	{
-		"fr"		"{olive}Witch {blue}— Tués par des dommages environnementaux."
+		"fr"		"{blue}La {olive}Witch{blue} est morte à cause du décor."
 	}
 
 	"SurvivorSkills"
@@ -900,7 +900,7 @@
 
 	"SkillsAI"
 	{
-		"fr"		"AI"
+		"fr"		"IA"
 	}
 
 	"MetricSkeets"
@@ -910,12 +910,12 @@
 
 	"MetricSkeetPerfect"
 	{
-		"fr"		"SkeetPerfect"
+		"fr"		"Skeet Parfait"
 	}
 
 	"MetricSkeetMelees"
 	{
-		"fr"		"SkeetMelees"
+		"fr"		"Skeet-Melee"
 	}
 
 	"MetricDeadstops"
@@ -925,62 +925,62 @@
 
 	"MetricJockeyJumpStops"
 	{
-		"fr"		"JockeyJumpStops"
+		"fr"		"JumpStops"
 	}
 
 	"MetricJockeySkeetMelees"
 	{
-		"fr"		"JockeySkeetMelees"
+		"fr"		"Jockey Skeet-Melee"
 	}
 
 	"MetricJockeySkeets"
 	{
-		"fr"		"JockeySkeets"
+		"fr"		"Jockey Skeets"
 	}
 
 	"MetricTongueCuts"
 	{
-		"fr"		"TongueCuts"
+		"fr"		"Langue coupée"
 	}
 
 	"MetricSmokerClears"
 	{
-		"fr"		"SmokerClears"
+		"fr"		"Self-Clears"
 	}
 
 	"MetricSpecialClears"
 	{
-		"fr"		"SpecialClears"
+		"fr"		"Special Clears"
 	}
 
 	"MetricBoomerPops"
 	{
-		"fr"		"BoomerPops"
+		"fr"		"Boomer Pops"
 	}
 
 	"MetricChargerLevels"
 	{
-		"fr"		"ChargerLevels"
+		"fr"		"Charger Levels"
 	}
 
 	"MetricLevelPerfect"
 	{
-		"fr"		"LevelPerfect"
+		"fr"		"Level Parfait"
 	}
 
 	"MetricWitchCrowns"
 	{
-		"fr"		"WitchCrowns"
+		"fr"		"Witch Crowns"
 	}
 
 	"MetricTankRockSkeets"
 	{
-		"fr"		"TankRockSkeets"
+		"fr"		"Skeet-Rocks"
 	}
 
 	"MetricBunnyHopStreaks"
 	{
-		"fr"		"BunnyHopStreaks"
+		"fr"		"BHops"
 	}
 
 	"MetricCarAlarms"
@@ -990,97 +990,97 @@
 
 	"MetricSpecialInfectedKills"
 	{
-		"fr"		"SI · Éliminations"
+		"fr"		"SI: Éliminations"
 	}
 
 	"MetricHunterPounces"
 	{
-		"fr"		"HunterPounces"
+		"fr"		"Hunter Pounces"
 	}
 
 	"MetricHunterPounceBest"
 	{
-		"fr"		"Hunter · Best"
+		"fr"		"Meilleur Pounce"
 	}
 
 	"MetricJockeyPounces"
 	{
-		"fr"		"JockeyPounces"
+		"fr"		"Jockey Leaps"
 	}
 
 	"MetricJockeyPounceBest"
 	{
-		"fr"		"Jockey · Best"
+		"fr"		"Meilleur Leap"
 	}
 
 	"MetricJockeyLedgeHangs"
 	{
-		"fr"		"Jockey · Rebord"
+		"fr"		"Jockey: Rebord"
 	}
 
 	"MetricSmokerLedgeHangs"
 	{
-		"fr"		"Smoker · Rebord"
+		"fr"		"Smoker: Rebord"
 	}
 
 	"MetricBoomerVomit"
 	{
-		"fr"		"Boomer · Bile"
+		"fr"		"Boomer Vomit"
 	}
 
 	"MetricBoomerVomitTargets"
 	{
-		"fr"		"Boomer · Objectifs"
+		"fr"		"Vomit: Touchés"
 	}
 
 	"MetricBoomerVomitPerfect"
 	{
-		"fr"		"Parfait"
+		"fr"		"Vomit (Parfait)"
 	}
 
 	"MetricBoomerVomitBest"
 	{
-		"fr"		"Boomer · Best"
+		"fr"		"Meilleur Vomit"
 	}
 
 	"MetricChargerInstaKills"
 	{
-		"fr"		"ChargerInstaKills"
+		"fr"		"Charger InstaKills"
 	}
 
 	"MetricChargerDeathSetups"
 	{
-		"fr"		"ChargerDeathSetups"
+		"fr"		"Death Setups"
 	}
 
 	"MetricChargerLedgeHangs"
 	{
-		"fr"		"Charger · Rebord"
+		"fr"		"Charger: Rebord"
 	}
 
 	"MetricChargerBowls"
 	{
-		"fr"		"ChargerBowls"
+		"fr"		"Charger Bowls"
 	}
 
 	"MetricChargerBowlTargets"
 	{
-		"fr"		"Bowl · Objectifs"
+		"fr"		"Bowl: Touchés"
 	}
 
 	"MetricChargerBowlBest"
 	{
-		"fr"		"Bowl · Best"
+		"fr"		"Meilleur Bowl"
 	}
 
 	"MetricTankRockHits"
 	{
-		"fr"		"Impacts de rocher"
+		"fr"		"Rochers au but"
 	}
 
 	"MetricTankLedgeHangs"
 	{
-		"fr"		"Tank · Rebord"
+		"fr"		"Tank: Rebord"
 	}
 
 	"GroupBosses"
@@ -1411,17 +1411,17 @@
 
 	"ChargerImpact"
 	{
-		"fr"		"Les effets"
+		"fr"		"Impact"
 	}
 
 	"ChargerSlam"
 	{
-		"fr"		"Slam"
+		"fr"		"Plaquage au sol"
 	}
 
 	"ChargerFall"
 	{
-		"fr"		"La chute"
+		"fr"		"Chute"
 	}
 
 	"ChargerHeight"
@@ -1433,13 +1433,13 @@
 	"ChargerInstant"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fr"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+		"fr"		"{olive}{1}{red} a réussi un {green}InstaKill{red} sur {olive}{2}{red}{3}{red}."
 	}
 
 	"ChargerInstantAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"fr"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, Assistance: {olive}{4}{red}."
+		"fr"		"{olive}{1}{red} a réussi un {green}InstaKill{red} sur {olive}{2}{red}{3}{red}, avec l’aide de {olive}{4}{red}."
 	}
 
 	"ModeNameUnknown"

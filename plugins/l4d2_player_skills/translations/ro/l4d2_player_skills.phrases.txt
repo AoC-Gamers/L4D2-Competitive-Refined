@@ -13,13 +13,13 @@
 	"SkillsSummaryHeader"
 	{
 		"#format"	"{1:s}"
-		"ro"		"Abilităţi pe această hartă — {olive}{1}{default}:"
+		"ro"		"Fazele lui {olive}{1}{default} pe această hartă:"
 	}
 
 	"SkillsSummaryEmpty"
 	{
 		"#format"	"{1:s}"
-		"ro"		"Nici o abilitate înregistrată pe această hartă — {olive}{1}{default}."
+		"ro"		"Nu s-a înregistrat încă nicio fază pentru {olive}{1}{default} pe această hartă."
 	}
 
 	"SkillsComparableTableUnavailable"
@@ -29,7 +29,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"ro"		"Informaţia a fost trimisă pe consola dvs."
+		"ro"		"Rezultatele au fost trimise în consolă."
 	}
 
 	"SkillsStatsUsage"
@@ -69,7 +69,7 @@
 
 	"SkillsLabelTongueCut"
 	{
-		"ro"		"TongueCut"
+		"ro"		"Tăierea limbii"
 	}
 
 	"SkillsLabelSelfClear"
@@ -145,445 +145,445 @@
 	"ShoveAttempt"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+		"ro"		"{olive}{1}{blue} a încercat să-l împingă pe {olive}{2}{blue}."
 	}
 
 	"SkeetSingleShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"ro"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), cu ajutorul lui {olive}{5}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet{blue} pe {olive}{2}{blue} ({green}{3}/{4}{blue}), cu ajutorul lui {olive}{5}{blue}."
 	}
 
 	"SkeetMultiShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"ro"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), cu ajutorul lui {olive}{5}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet{blue} pe {olive}{2}{blue} ({green}{3}/{4}{blue}), cu ajutorul lui {olive}{5}{blue}."
 	}
 
 	"SkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"ro"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet{blue} pe {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"ro"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet{blue} pe {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet-Melee{blue} pe {olive}{2}{blue}."
 	}
 
 	"SkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Perfect{blue})."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet-Melee{blue} pe {olive}{2}{blue} ({green}Perfect{blue})."
 	}
 
 	"SkeetMeleeStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ro"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet-Melee{blue} pe {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"SkeetMeleeStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ro"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), cu ajutorul lui {olive}{4}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet-Melee{blue} pe {olive}{2}{blue} ({green}{3}{blue}), cu ajutorul lui {olive}{4}{blue}."
 	}
 
 	"HunterSkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"ro"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Armă: {green}{3} {blue}({green}{4}{blue})."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet{blue} pe {olive}{2}{blue} cu {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"ro"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Armă: {green}{3} {blue}({green}Perfect{blue})."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet{blue} pe {olive}{2}{blue} cu {green}{3}{blue} ({green}Perfect{blue})."
 	}
 
 	"HunterSkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"ro"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Armă: {green}{3} {blue}({green}{4}{blue})."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet Headshot{blue} pe {olive}{2}{blue} cu {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"ro"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Armă: {green}{3} {blue}({green}{4}{blue}), cu ajutorul lui {olive}{5}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet{blue} pe {olive}{2}{blue} cu {green}{3}{blue} ({green}{4}{blue}), cu ajutorul lui {olive}{5}{blue}."
 	}
 
 	"HunterSkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"ro"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Armă: {green}{3} {blue}({green}{4}{blue}), cu ajutorul lui {olive}{5}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet Headshot{blue} pe {olive}{2}{blue} cu {green}{3}{blue} ({green}{4}{blue}), cu ajutorul lui {olive}{5}{blue}."
 	}
 
 	"PerfectSkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Perfect{blue})."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet{blue} pe {olive}{2}{blue} ({green}Perfect{blue})."
 	}
 
 	"PerfectSkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Perfect{blue})."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet{blue} pe {olive}{2}{blue} ({green}Perfect{blue})."
 	}
 
 	"HunterDeadstop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Deadstop{blue} pe {olive}{2}{blue}."
 	}
 
 	"HunterHighPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"ro"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, Înălțime: {green}{4}{red})."
+		"ro"		"{olive}{1}{red} a reușit un {green}HighPounce{red} pe {olive}{2}{red} ({green}{3} Dmg{red}, înălțime: {green}{4}{red})."
 	}
 
 	"HunterIncapPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"ro"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — Ţinta deja doborâtă {red}({green}{3} Dmg{red}, Înălțime: {green}{4}{red})."
+		"ro"		"{olive}{1}{red} a încercat un {green}HighPounce{red} pe {olive}{2}{red}, deja la pământ ({green}{3} Dmg{red}, înălțime: {green}{4}{red})."
 	}
 
 	"JockeyHighLeap"
 	{
 		"#format"	"{1:s},{2:s},{3:.0f}"
-		"ro"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(Înălțime: {green}{3}{red})."
+		"ro"		"{olive}{1}{red} a reușit un {green}HighLeap{red} pe {olive}{2}{red} ({red}înălțime: {green}{3}{red})."
 	}
 
 	"SmokerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {red}→ {olive}{2} {red}(Atârnă de margine)"
+		"ro"		"{olive}{1}{red} l-a lăsat pe {olive}{2}{red} atârnat de margine."
 	}
 
 	"JockeyLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {red}→ {olive}{2} {red}(Atârnă de margine)"
+		"ro"		"{olive}{1}{red} l-a lăsat pe {olive}{2}{red} atârnat de margine."
 	}
 
 	"JockeyJumpStop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}JumpStop{blue} pe {olive}{2}{blue}."
 	}
 
 	"JockeySkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet-Melee{blue} pe {olive}{2}{blue}."
 	}
 
 	"JockeySkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Perfect{blue})."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet-Melee{blue} pe {olive}{2}{blue} ({green}Perfect{blue})."
 	}
 
 	"JockeySkeet"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ro"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet{blue} pe {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"JockeySkeetPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Perfect{blue})."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet{blue} pe {olive}{2}{blue} ({green}Perfect{blue})."
 	}
 
 	"JockeySkeetAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ro"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), cu ajutorul lui {olive}{4}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet{blue} pe {olive}{2}{blue} ({green}{3}{blue}), cu ajutorul lui {olive}{4}{blue}."
 	}
 
 	"JockeySkeetHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ro"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet Headshot{blue} pe {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"JockeySkeetHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ro"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), cu ajutorul lui {olive}{4}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet Headshot{blue} pe {olive}{2}{blue} ({green}{3}{blue}), cu ajutorul lui {olive}{4}{blue}."
 	}
 
 	"JockeySkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"ro"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Armă: {green}{3} {blue}({green}{4}{blue})."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet{blue} pe {olive}{2}{blue} cu {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"ro"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Armă: {green}{3} {blue}({green}Perfect{blue})."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet{blue} pe {olive}{2}{blue} cu {green}{3}{blue} ({green}Perfect{blue})."
 	}
 
 	"JockeySkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"ro"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Armă: {green}{3} {blue}({green}{4}{blue}), cu ajutorul lui {olive}{5}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet{blue} pe {olive}{2}{blue} cu {green}{3}{blue} ({green}{4}{blue}), cu ajutorul lui {olive}{5}{blue}."
 	}
 
 	"JockeySkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"ro"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Armă: {green}{3} {blue}({green}{4}{blue})."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet Headshot{blue} pe {olive}{2}{blue} cu {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"ro"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Armă: {green}{3} {blue}({green}{4}{blue}), cu ajutorul lui {olive}{5}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet Headshot{blue} pe {olive}{2}{blue} cu {green}{3}{blue} ({green}{4}{blue}), cu ajutorul lui {olive}{5}{blue}."
 	}
 
 	"SpecialPinClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ro"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, Eliberat: {olive}{3}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}SpecialClear{blue} pe {olive}{2}{blue} și l-a eliberat pe {olive}{3}{blue}."
 	}
 
 	"SpecialPinClearShove"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ro"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, Eliberat: {olive}{3}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}SpecialClear-Shove{blue} pe {olive}{2}{blue} și l-a eliberat pe {olive}{3}{blue}."
 	}
 
 	"SpecialPinClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ro"		"{olive}{1} {blue}Eliminare → {olive}{2} {blue}({green}{3}{blue}), Eliberat: {olive}{4}{blue}."
+		"ro"		"{olive}{1}{blue} l-a ucis pe {olive}{2}{blue} ({green}{3}{blue}) și l-a eliberat pe {olive}{4}{blue}."
 	}
 
 	"SpecialPinClearKillHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ro"		"{olive}{1} {blue}Eliminare → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), Eliberat: {olive}{4}{blue}."
+		"ro"		"{olive}{1}{blue} l-a ucis pe {olive}{2}{blue} ({green}Headshot, {3}{blue}) și l-a eliberat pe {olive}{4}{blue}."
 	}
 
 	"SmokerSpecialPinClearShot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ro"		"{olive}{1} {green}TongueCut {blue}(foc de armă) → {olive}{2} {blue}| Eliberat: {olive}{3}{blue}."
+		"ro"		"{olive}{1}{blue} a împușcat limba lui {olive}{2}{blue} și l-a eliberat pe {olive}{3}{blue}."
 	}
 
 	"SmokerSpecialPinClearCut"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ro"		"{olive}{1} {green}TongueCut {blue}(corp la corp) → {olive}{2} {blue}| Eliberat: {olive}{3}{blue}."
+		"ro"		"{olive}{1}{blue} a tăiat limba lui {olive}{2}{blue} și l-a eliberat pe {olive}{3}{blue}."
 	}
 
 	"SmokerTongueCut"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+		"ro"		"{olive}{1}{blue} a tăiat limba lui {olive}{2}{blue}."
 	}
 
 	"SmokerTongueCutShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(Foc)."
+		"ro"		"{olive}{1}{blue} a împușcat limba lui {olive}{2}{blue}."
 	}
 
 	"SmokerTongueCutWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"ro"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue} · Armă: {olive}{3}{blue}."
+		"ro"		"{olive}{1}{blue} a tăiat limba lui {olive}{2}{blue} cu {green}{3}{blue}."
 	}
 
 	"SmokerSelfClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"ro"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"ro"		"{olive}{1}{blue} s-a eliberat de {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearKillAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"ro"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), cu ajutorul lui {olive}{5}{blue}."
+		"ro"		"{olive}{1}{blue} s-a eliberat de {olive}{2}{blue} ({green}{3}/{4}{blue}), cu ajutorul lui {olive}{5}{blue}."
 	}
 
 	"SmokerSelfClearHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"ro"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"ro"		"{olive}{1}{blue} s-a eliberat de {olive}{2}{blue} ({green}Headshot, {3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"ro"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), cu ajutorul lui {olive}{5}{blue}."
+		"ro"		"{olive}{1}{blue} s-a eliberat de {olive}{2}{blue} ({green}Headshot, {3}/{4}{blue}), cu ajutorul lui {olive}{5}{blue}."
 	}
 
 	"SmokerSelfClearShove"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+		"ro"		"{olive}{1}{blue} s-a eliberat împingându-l pe {olive}{2}{blue}."
 	}
 
 	"SmokerSelfClearShoveAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ro"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, cu ajutorul lui {olive}{3}{blue}."
+		"ro"		"{olive}{1}{blue} s-a eliberat împingându-l pe {olive}{2}{blue}, cu ajutorul lui {olive}{3}{blue}."
 	}
 
 	"BoomerPopBot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+		"ro"		"{olive}{1}{blue} a aruncat în aer {olive}Boomer (AI){blue} în {green}{2} s{blue}."
 	}
 
 	"BoomerPopBotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ro"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, cu ajutorul lui {olive}{3}{blue}."
+		"ro"		"{olive}{1}{blue} a aruncat în aer {olive}Boomer (AI){blue} în {green}{2} s{blue}, cu ajutorul lui {olive}{3}{blue}."
 	}
 
 	"BoomerPopBotHeadshot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+		"ro"		"{olive}{1}{blue} a aruncat în aer {olive}Boomer (AI){blue} în {green}{2} s{blue} ({green}Headshot{blue})."
 	}
 
 	"BoomerPopBotHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ro"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, cu ajutorul lui {olive}{3}{blue}."
+		"ro"		"{olive}{1}{blue} a aruncat în aer {olive}Boomer (AI){blue} în {green}{2} s{blue} ({green}Headshot{blue}), cu ajutorul lui {olive}{3}{blue}."
 	}
 
 	"BoomerPopPlayer"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ro"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+		"ro"		"{olive}{1}{blue} l-a aruncat în aer pe {olive}{2}{blue} în {green}{3} s{blue}."
 	}
 
 	"BoomerPopPlayerAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ro"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, cu ajutorul lui {olive}{4}{blue}."
+		"ro"		"{olive}{1}{blue} l-a aruncat în aer pe {olive}{2}{blue} în {green}{3} s{blue}, cu ajutorul lui {olive}{4}{blue}."
 	}
 
 	"BoomerPopPlayerHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ro"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+		"ro"		"{olive}{1}{blue} l-a aruncat în aer pe {olive}{2}{blue} în {green}{3} s{blue} ({green}Headshot{blue})."
 	}
 
 	"BoomerPopPlayerHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ro"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, cu ajutorul lui {olive}{4}{blue}."
+		"ro"		"{olive}{1}{blue} l-a aruncat în aer pe {olive}{2}{blue} în {green}{3} s{blue} ({green}Headshot{blue}), cu ajutorul lui {olive}{4}{blue}."
 	}
 
 	"BoomerVomitLandedSingle"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ro"		"{olive}{1} {red}— Supraviețuitori · Bile: {green}{2}{red}."
+		"ro"		"{olive}{1}{red} a vomitat pe {green}{2}{red} supraviețuitor."
 	}
 
 	"BoomerVomitLandedMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ro"		"{olive}{1} {red}— Supraviețuitori · Bile: {green}{2}{red}."
+		"ro"		"{olive}{1}{red} a vomitat pe {green}{2}{red} supraviețuitori."
 	}
 
 	"ChargerLevel"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Level{blue} pe {olive}{2}{blue}."
 	}
 
 	"ChargerLevelClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ro"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Eliberat: {olive}{3}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Level{blue} pe {olive}{2}{blue} și l-a eliberat pe {olive}{3}{blue}."
 	}
 
 	"ChargerLevelAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ro"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, cu ajutorul lui {olive}{3}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Level{blue} pe {olive}{2}{blue}, cu ajutorul lui {olive}{3}{blue}."
 	}
 
 	"ChargerLevelAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ro"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Eliberat: {olive}{3}{blue}, cu ajutorul lui {olive}{4}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Level{blue} pe {olive}{2}{blue} și l-a eliberat pe {olive}{3}{blue}, cu ajutorul lui {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ro"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Level{blue} pe {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"ChargerLevelStatClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ro"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Eliberat: {olive}{4}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Level{blue} pe {olive}{2}{blue} ({green}{3}{blue}) și l-a eliberat pe {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ro"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), cu ajutorul lui {olive}{4}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Level{blue} pe {olive}{2}{blue} ({green}{3}{blue}), cu ajutorul lui {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStatAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
-		"ro"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Eliberat: {olive}{4}{blue}, cu ajutorul lui {olive}{5}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Level{blue} pe {olive}{2}{blue} ({green}{3}{blue}) și l-a eliberat pe {olive}{4}{blue}, cu ajutorul lui {olive}{5}{blue}."
 	}
 
 	"ChargerLevelPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}Perfect{blue})."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Level{blue} pe {olive}{2}{blue} ({green}Perfect{blue})."
 	}
 
 	"ChargerLevelPerfectClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ro"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Eliberat: {olive}{3}{blue} ({green}Perfect{blue})."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Level{blue} pe {olive}{2}{blue} ({green}Perfect{blue}) și l-a eliberat pe {olive}{3}{blue}."
 	}
 
 	"ChargerBowl"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ro"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Bowl{blue} pe {olive}{2}{blue}."
 	}
 
 	"ChargerBowlPair"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ro"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Bowl{blue} pe {olive}{2}{blue} și {olive}{3}{blue}."
 	}
 
 	"ChargerBowlTeam"
 	{
 		"#format"	"{1:s}"
-		"ro"		"{olive}{1} {green}Bowl {blue}→ {green}Întreaga echipă{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Bowl{blue} pe {green}toată echipa{blue}."
 	}
 
 	"ChargerClawSummary"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ro"		"{olive}{1} {blue}— Gheară · Lovituri: {green}{2} {blue}| {olive}{3}{blue}."
+		"ro"		"{olive}{1}{blue} a dat {green}{2}{blue} lovituri cu ghearele: {olive}{3}{blue}."
 	}
 
 	"SkillAssistSuffix"
@@ -595,181 +595,181 @@
 	"ChargerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {red}→ {olive}{2} {red}(Atârnă de margine)"
+		"ro"		"{olive}{1}{red} l-a lăsat pe {olive}{2}{red} atârnat de margine."
 	}
 
 	"ChargerDeathSetupIncap"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+		"ro"		"{olive}{1}{red} l-a doborât pe {olive}{2}{red}."
 	}
 
 	"TankLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {red}→ {olive}{2} {red}(Atârnă de margine)"
+		"ro"		"{olive}{1}{red} l-a lăsat pe {olive}{2}{red} atârnat de margine."
 	}
 
 	"CarAlarmTriggered"
 	{
 		"#format"	"{1:s}"
-		"ro"		"{olive}{1} {blue}— {green}Alarmă auto{blue}."
+		"ro"		"{olive}{1}{blue} a declanșat {green}alarma mașinii{blue}."
 	}
 
 	"CarAlarmHit"
 	{
 		"#format"	"{1:s}"
-		"ro"		"{olive}{1} {blue}— {green}Alarmă auto {blue}(Impactul)."
+		"ro"		"{olive}{1}{blue} a declanșat {green}alarma mașinii{blue} (lovitură)."
 	}
 
 	"CarAlarmHitAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {blue}— {green}Alarmă auto {blue}(Impactul) ← {olive}{2}{blue}."
+		"ro"		"{olive}{1}{blue} a declanșat {green}alarma mașinii{blue} (lovitură) din cauza lui {olive}{2}{blue}."
 	}
 
 	"CarAlarmHitIndirect"
 	{
 		"#format"	"{1:s}"
-		"ro"		"{olive}{1} {blue}— {green}Alarmă auto {blue}(Impact indirect)."
+		"ro"		"{olive}{1}{blue} a declanșat {green}alarma mașinii{blue} (lovitură, indirect)."
 	}
 
 	"CarAlarmHitForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {blue}— {green}Alarmă auto {blue}(Impact indirect) ← {olive}{2}{blue}."
+		"ro"		"{olive}{1}{blue} a declanșat {green}alarma mașinii{blue} (lovitură, indirect) din cauza lui {olive}{2}{blue}."
 	}
 
 	"CarAlarmTouched"
 	{
 		"#format"	"{1:s}"
-		"ro"		"{olive}{1} {blue}— {green}Alarmă auto {blue}(Contactează)."
+		"ro"		"{olive}{1}{blue} a declanșat {green}alarma mașinii{blue} (atingere)."
 	}
 
 	"CarAlarmTouchedAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {blue}— {green}Alarmă auto {blue}(Contactează) ← {olive}{2}{blue}."
+		"ro"		"{olive}{1}{blue} a declanșat {green}alarma mașinii{blue} (atingere) din cauza lui {olive}{2}{blue}."
 	}
 
 	"CarAlarmTouchedIndirect"
 	{
 		"#format"	"{1:s}"
-		"ro"		"{olive}{1} {blue}— {green}Alarmă auto {blue}(Contact indirect)."
+		"ro"		"{olive}{1}{blue} a declanșat {green}alarma mașinii{blue} (atingere, indirect)."
 	}
 
 	"CarAlarmTouchedForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {blue}— {green}Alarmă auto {blue}(Contact indirect) ← {olive}{2}{blue}."
+		"ro"		"{olive}{1}{blue} a declanșat {green}alarma mașinii{blue} (atingere, indirect) din cauza lui {olive}{2}{blue}."
 	}
 
 	"CarAlarmExplosion"
 	{
 		"#format"	"{1:s}"
-		"ro"		"{olive}{1} {blue}— {green}Alarmă auto {blue}(Explosion)."
+		"ro"		"{olive}{1}{blue} a declanșat {green}alarma mașinii{blue} (explozie)."
 	}
 
 	"CarAlarmExplosionAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {blue}— {green}Alarmă auto {blue}(Explosion) ← {olive}{2}{blue}."
+		"ro"		"{olive}{1}{blue} a declanșat {green}alarma mașinii{blue} (explozie) din cauza lui {olive}{2}{blue}."
 	}
 
 	"CarAlarmExplosionIndirect"
 	{
 		"#format"	"{1:s}"
-		"ro"		"{olive}{1} {blue}— {green}Alarmă auto {blue}(Explozie indirectă)."
+		"ro"		"{olive}{1}{blue} a declanșat {green}alarma mașinii{blue} (explozie, indirect)."
 	}
 
 	"CarAlarmExplosionForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {blue}— {green}Alarmă auto {blue}(Explozie indirectă) ← {olive}{2}{blue}."
+		"ro"		"{olive}{1}{blue} a declanșat {green}alarma mașinii{blue} (explozie, indirect) din cauza lui {olive}{2}{blue}."
 	}
 
 	"CarAlarmBoomer"
 	{
 		"#format"	"{1:s}"
-		"ro"		"{olive}{1} {blue}— {green}Alarmă auto {blue}← {olive}Boomer{blue}."
+		"ro"		"{olive}{1}{blue} a declanșat {green}alarma mașinii{blue} din cauza lui {olive}Boomer{blue}."
 	}
 
 	"CarAlarmBoomerAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {blue}— {green}Alarmă auto {blue}← {olive}{2}{blue}."
+		"ro"		"{olive}{1}{blue} a declanșat {green}alarma mașinii{blue} din cauza lui {olive}{2}{blue}."
 	}
 
 	"BunnyHopStreakSingle"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ro"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Viteza: {green}{3}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}BHop{blue} {green}[x{2}]{blue} (viteză: {green}{3}{blue})."
 	}
 
 	"BunnyHopStreakMulti"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ro"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Viteza: {green}{3}{blue}."
+		"ro"		"{olive}{1}{blue} a făcut {green}{2}{blue} bhop-uri la rând (viteză: {green}{3}{blue})."
 	}
 
 	"WitchCrown"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Crown{blue} pe {olive}Witch{blue} ({green}{2}{blue})."
 	}
 
 	"WitchCrownPerfect"
 	{
 		"#format"	"{1:s}"
-		"ro"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}Perfect{blue})."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Crown{blue} pe {olive}Witch{blue} ({green}Perfect{blue})."
 	}
 
 	"WitchCrownAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ro"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), cu ajutorul lui {olive}{3}{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Crown{blue} pe {olive}Witch{blue} ({green}{2}{blue}), cu ajutorul lui {olive}{3}{blue}."
 	}
 
 	"TankRockSkeet"
 	{
 		"#format"	"{1:s}"
-		"ro"		"{olive}{1} {green}Skeet-Rock{blue}."
+		"ro"		"{olive}{1}{blue} a reușit un {green}Skeet-Rock{blue}."
 	}
 
 	"TankRockSkeetMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ro"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+		"ro"		"{olive}{1}{blue} a reușit {green}[x{2}] Skeet-Rocks{blue}."
 	}
 
 	"TankRockHit"
 	{
 		"#format"	"{1:s}"
-		"ro"		"{olive}{1} {red}— Lovituri cu bolovanul (Tank)."
+		"ro"		"{olive}{1}{red} a fost lovit de o piatră aruncată de Tank."
 	}
 
 	"TankRockHitMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ro"		"{olive}{1} {red}— Lovituri cu bolovanul (Tank): {green}×{2}{red}."
+		"ro"		"{olive}{1}{red} a fost lovit de o piatră aruncată de Tank {green}[x{2}]{red}."
 	}
 
 	"SpecialInfectedKillLead"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ro"		"{olive}{2} {green}Eliminare {blue}→ {olive}{1} {blue}({green}{3}{blue})"
+		"ro"		"{olive}{2}{blue} l-a ucis pe {olive}{1}{blue} ({green}{3}{blue})"
 	}
 
 	"SpecialInfectedKillLeadHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ro"		"{olive}{2} {green}Headshot {blue}→ {olive}{1} {blue}({green}{3}{blue})"
+		"ro"		"{olive}{2}{blue} l-a ucis pe {olive}{1}{blue} ({green}Headshot, {3}{blue})"
 	}
 
 	"SpecialInfectedKillAssistHead"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{blue}, Asistare: {olive}{1} {blue}({green}{2}{blue})"
+		"ro"		"{blue}, cu ajutorul lui {olive}{1}{blue} ({green}{2}{blue})"
 	}
 
 	"SpecialInfectedKillAssistTail"
@@ -781,54 +781,54 @@
 	"BossTankHealthRemaining"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ro"		"{blue}Tank {default}({olive}{1}{default}) — Viață rămasă: {green}{2}{default} HP."
+		"ro"		"{blue}Tank {default}({olive}{1}{default}) a rămas cu {green}{2}{default} HP."
 	}
 
 	"BossTankHealthRemainingTime"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ro"		"{blue}Tank {default}({olive}{1}{default}) — Viață rămasă: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+		"ro"		"{blue}Tank {default}({olive}{1}{default}) a rămas cu {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
 	}
 
 	"BossTankHealthRemainingTimeRocks"
 	{
 		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
-		"ro"		"{blue}Tank {default}({olive}{1}{default}) — Viață rămasă: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Bolovani {green}{4}/{5}{blue}]{default}:"
+		"ro"		"{blue}Tank {default}({olive}{1}{default}) a rămas cu {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Bolovani {green}{4}/{5}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitle"
 	{
 		"#format"	"{1:s}"
-		"ro"		"{blue}Daune {default}→ {blue}Tank {default}({olive}{1}{default}):"
+		"ro"		"{blue}Daune provocate lui {blue}Tank {default}({olive}{1}{default}):"
 	}
 
 	"BossTankDamageTitleTime"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"{blue}Daune {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+		"ro"		"{blue}Daune provocate lui {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitleTimeRocks"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"ro"		"{blue}Daune {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Bolovani {green}{3}/{4}{blue}]{default}:"
+		"ro"		"{blue}Daune provocate lui {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Bolovani {green}{3}/{4}{blue}]{default}:"
 	}
 
 	"BossWitchHealthRemaining"
 	{
 		"#format"	"{1:d}"
-		"ro"		"{blue}Witch — Viață rămasă: {green}{1}{blue} HP."
+		"ro"		"{blue}Witch{default} a rămas cu {green}{1}{default} HP."
 	}
 
 	"BossWitchHealthRemainingIncap"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ro"		"{red}Witch → {olive}{1}{red} (Incap) | Viață rămasă: {green}{2}{red} HP."
+		"ro"		"{red}Witch l-a doborât pe {olive}{1}{red} ({green}{2} HP{red})."
 	}
 
 	"BossWitchDamageTitle"
 	{
-		"ro"		"{blue}Daune → Witch:"
+		"ro"		"{blue}Daune provocate lui {blue}Witch{default}:"
 	}
 
 	"BossDamageEntry"
@@ -863,12 +863,12 @@
 	"WitchKilledByTank"
 	{
 		"#format"	"{1:s}"
-		"ro"		"{blue}Tank {default}({olive}{1}{default}) — Eliminare → {olive}Witch{blue}."
+		"ro"		"{blue}Tank ({olive}{1}{blue}) a ucis-o pe {olive}Witch{blue}."
 	}
 
 	"WitchKilledByWorld"
 	{
-		"ro"		"{olive}Witch {blue}— Au murit din cauza daunelor aduse mediului."
+		"ro"		"{olive}Witch{blue} a murit din cauza mediului."
 	}
 
 	"SurvivorSkills"
@@ -910,12 +910,12 @@
 
 	"MetricSkeetPerfect"
 	{
-		"ro"		"SkeetPerfect"
+		"ro"		"Skeet Perfect"
 	}
 
 	"MetricSkeetMelees"
 	{
-		"ro"		"SkeetMelees"
+		"ro"		"Skeet-Melee"
 	}
 
 	"MetricDeadstops"
@@ -925,62 +925,62 @@
 
 	"MetricJockeyJumpStops"
 	{
-		"ro"		"JockeyJumpStops"
+		"ro"		"JumpStops"
 	}
 
 	"MetricJockeySkeetMelees"
 	{
-		"ro"		"JockeySkeetMelees"
+		"ro"		"Jockey Skeet-Melee"
 	}
 
 	"MetricJockeySkeets"
 	{
-		"ro"		"JockeySkeets"
+		"ro"		"Jockey Skeets"
 	}
 
 	"MetricTongueCuts"
 	{
-		"ro"		"TongueCuts"
+		"ro"		"Tăierea limbii"
 	}
 
 	"MetricSmokerClears"
 	{
-		"ro"		"SmokerClears"
+		"ro"		"Self-Clears"
 	}
 
 	"MetricSpecialClears"
 	{
-		"ro"		"SpecialClears"
+		"ro"		"Special Clears"
 	}
 
 	"MetricBoomerPops"
 	{
-		"ro"		"BoomerPops"
+		"ro"		"Boomer Pops"
 	}
 
 	"MetricChargerLevels"
 	{
-		"ro"		"ChargerLevels"
+		"ro"		"Charger Levels"
 	}
 
 	"MetricLevelPerfect"
 	{
-		"ro"		"LevelPerfect"
+		"ro"		"Level Perfect"
 	}
 
 	"MetricWitchCrowns"
 	{
-		"ro"		"WitchCrowns"
+		"ro"		"Witch Crowns"
 	}
 
 	"MetricTankRockSkeets"
 	{
-		"ro"		"TankRockSkeets"
+		"ro"		"Skeet-Rocks"
 	}
 
 	"MetricBunnyHopStreaks"
 	{
-		"ro"		"BunnyHopStreaks"
+		"ro"		"BHops"
 	}
 
 	"MetricCarAlarms"
@@ -990,97 +990,97 @@
 
 	"MetricSpecialInfectedKills"
 	{
-		"ro"		"SI · Eliminări"
+		"ro"		"SI: Eliminări"
 	}
 
 	"MetricHunterPounces"
 	{
-		"ro"		"HunterPounces"
+		"ro"		"Hunter Pounces"
 	}
 
 	"MetricHunterPounceBest"
 	{
-		"ro"		"Hunter · Best"
+		"ro"		"Cel mai bun Pounce"
 	}
 
 	"MetricJockeyPounces"
 	{
-		"ro"		"JockeyPounces"
+		"ro"		"Jockey Leaps"
 	}
 
 	"MetricJockeyPounceBest"
 	{
-		"ro"		"Jockey · Best"
+		"ro"		"Cel mai bun Leap"
 	}
 
 	"MetricJockeyLedgeHangs"
 	{
-		"ro"		"Jockey · Margine"
+		"ro"		"Jockey: Margine"
 	}
 
 	"MetricSmokerLedgeHangs"
 	{
-		"ro"		"Smoker · Margine"
+		"ro"		"Smoker: Margine"
 	}
 
 	"MetricBoomerVomit"
 	{
-		"ro"		"Boomer · Bile"
+		"ro"		"Boomer Vomit"
 	}
 
 	"MetricBoomerVomitTargets"
 	{
-		"ro"		"Boomer · Obiective"
+		"ro"		"Vomit: Loviți"
 	}
 
 	"MetricBoomerVomitPerfect"
 	{
-		"ro"		"Perfect"
+		"ro"		"Vomit (Perfect)"
 	}
 
 	"MetricBoomerVomitBest"
 	{
-		"ro"		"Boomer · Best"
+		"ro"		"Cel mai bun Vomit"
 	}
 
 	"MetricChargerInstaKills"
 	{
-		"ro"		"ChargerInstaKills"
+		"ro"		"Charger InstaKills"
 	}
 
 	"MetricChargerDeathSetups"
 	{
-		"ro"		"ChargerDeathSetups"
+		"ro"		"Death Setups"
 	}
 
 	"MetricChargerLedgeHangs"
 	{
-		"ro"		"Charger · Margine"
+		"ro"		"Charger: Margine"
 	}
 
 	"MetricChargerBowls"
 	{
-		"ro"		"ChargerBowls"
+		"ro"		"Charger Bowls"
 	}
 
 	"MetricChargerBowlTargets"
 	{
-		"ro"		"Bowl · Obiective"
+		"ro"		"Bowl: Loviți"
 	}
 
 	"MetricChargerBowlBest"
 	{
-		"ro"		"Bowl · Best"
+		"ro"		"Cel mai bun Bowl"
 	}
 
 	"MetricTankRockHits"
 	{
-		"ro"		"Lovituri cu bolovanul"
+		"ro"		"Lovituri cu piatra"
 	}
 
 	"MetricTankLedgeHangs"
 	{
-		"ro"		"Tank · Margine"
+		"ro"		"Tank: Margine"
 	}
 
 	"GroupBosses"
@@ -1411,17 +1411,17 @@
 
 	"ChargerImpact"
 	{
-		"ro"		"Impactul"
+		"ro"		"Impact"
 	}
 
 	"ChargerSlam"
 	{
-		"ro"		"Slam"
+		"ro"		"Izbire de sol"
 	}
 
 	"ChargerFall"
 	{
-		"ro"		"Căderea"
+		"ro"		"Cădere"
 	}
 
 	"ChargerHeight"
@@ -1433,13 +1433,13 @@
 	"ChargerInstant"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ro"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+		"ro"		"{olive}{1}{red} a reușit un {green}InstaKill{red} pe {olive}{2}{red}{3}{red}."
 	}
 
 	"ChargerInstantAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ro"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, Asistare: {olive}{4}{red}."
+		"ro"		"{olive}{1}{red} a reușit un {green}InstaKill{red} pe {olive}{2}{red}{3}{red}, cu ajutorul lui {olive}{4}{red}."
 	}
 
 	"ModeNameUnknown"

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.12 — 2026-12-27
+
+- Restore the original Spanish messages in both Spanish catalogs. Use the same style for skill announcements, assists and rescues in other languages. Keep localized weapon names and show Skeet-Rock, [xN] Skeet-Rocks and the matching damage and skill labels. Install the updated translations with the plugin.
+- Shorten long announcements and table labels. Allow room for all six entries and their color tags in each `!skills` summary line.
+
 ## 1.2.11 — 2026-12-26
 
 - Distinguish weapons, assists, kills and rescued survivors in skill announcements. Install the updated phrase files with the plugin.

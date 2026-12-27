@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"sv"		"Kontroll : {1} ({2})"
+		"sv"		"Spelare: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"sv"		"Kontroll : AI ({1})"
+		"sv"		"Spelare: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"sv"		"Ingen överlämning"
+		"sv"		"startkontroll"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"sv"		"Överlämning #1"
+		"sv"		"1:a kontrollen"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"sv"		"Överlämning #2"
+		"sv"		"2:a kontrollen"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"sv"		"Överlämning #3"
+		"sv"		"3:e kontrollen"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"sv"		"Överlämning #{1}"
+		"sv"		"kontroll {1}"
 	}
 
 	"Spechud_Ordinal1"

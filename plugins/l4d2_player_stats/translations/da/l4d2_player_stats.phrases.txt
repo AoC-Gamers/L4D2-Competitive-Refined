@@ -8,7 +8,7 @@
 	"PinDamageReport"
 	{
 		"#format"	"{1:N},{2:s},{3:d}"
-		"da"		"Skade → {red}{1}{default} ({2}): {green}{3}{default}."
+		"da"		"Du gav {red}{1}{default} ({2}) {green}{3}{default} i skade."
 	}
 
 	"StatsUnavailable"
@@ -28,7 +28,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"da"		"Oplysningerne blev sendt til din konsol."
+		"da"		"Resultaterne er sendt til din konsol."
 	}
 
 	"HelpHeader"
@@ -43,52 +43,52 @@
 
 	"HelpCommandMVPCurrent"
 	{
-		"da"		"sm_stats_mvp - MVP · Runde."
+		"da"		"sm_stats_mvp - Viser MVP-oversigten (Aktuel runde)."
 	}
 
 	"HelpCommandMVPRank"
 	{
-		"da"		"sm_stats_rank - Din placering og den globale rangliste."
+		"da"		"sm_stats_rank - Viser dine placeringer og den samlede rangliste."
 	}
 
 	"HelpCommandMVPAcc"
 	{
-		"da"		"sm_stats_acc - Præcision (Runde)."
+		"da"		"sm_stats_acc - Viser træfsikkerheden (Aktuel runde)."
 	}
 
 	"HelpCommandMVPUtils"
 	{
-		"da"		"sm_stats_utils - Runde · Kast (Molotov, Bile, Pipe Bomb)."
+		"da"		"sm_stats_utils - Viser kastede genstande (Aktuel runde)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"da"		"sm_stats_items - Runde · Forbrugsgenstande (Pills, Adrenaline, Kits, Defib)."
+		"da"		"sm_stats_items - Viser brugte forbrugsgenstande (Aktuel runde)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"da"		"sm_stats_support - Runde · Støtte."
+		"da"		"sm_stats_support - Viser støttehandlinger (Aktuel runde)."
 	}
 
 	"HelpCommandMVPScavenge"
 	{
-		"da"		"sm_stats_scavenge - Scavenge · Runde (Resultat, Tid)."
+		"da"		"sm_stats_scavenge - Viser Scavenge-statistik (Aktuel runde)."
 	}
 
 	"HelpCommandMVPInfect"
 	{
-		"da"		"sm_stats_infect - Halvleg · SI (Pins, Støtte)."
+		"da"		"sm_stats_infect - Viser de smittedes greb og støtte (Aktuel halvleg)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"da"		"sm_stats_tank - Halvleg · Tank (Skade, Tid)."
+		"da"		"sm_stats_tank - Viser hver tur som Tank (Aktuel halvleg)."
 	}
 
 	"HelpCommandMVPHelp"
 	{
-		"da"		"sm_stats_help - Vis denne hjælp i konsollen."
+		"da"		"sm_stats_help - Viser denne hjælp i konsollen."
 	}
 
 	"HelpOptionalSeries"
@@ -124,54 +124,54 @@
 	"RoundMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"da"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Skade → SI [{green}{3}%%{blue}]"
+		"da"		"{blue}[{olive}MVP SI{blue}] {olive}{1}{blue} med {green}{2}{blue} i skade på SI [{green}{3}%%{blue}]"
 	}
 
 	"RoundMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"da"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Drab) [{green}{3}%%{blue}]."
+		"da"		"{blue}[{olive}MVP CI{blue}] {olive}{1}{blue} med {green}{2}{blue} dræbte CI [{green}{3}%%{blue}]."
 	}
 
 	"RoundLVPFF"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"da"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"da"		"{blue}[{olive}LVP FF{blue}] {olive}{1}{blue} med {green}{2}{blue} i FF-skade [{green}{3}%%{blue}]."
 	}
 
 	"RoundNoFF"
 	{
-		"da"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+		"da"		"{blue}[{olive}LVP FF{blue}] {green}Ingen skade på holdkammerater."
 	}
 
 	"RoundMVPInfected"
 	{
 		"#format"	"{1:s},{2:d}"
-		"da"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+		"da"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} med {green}{2}{blue} i pin-skade."
 	}
 
 	"RoundSupportInfected"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"da"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Syreskader."
+		"da"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} med {green}{2}{blue} opkast og {green}{3}{blue} i spytskade."
 	}
 
 	"YourRankDamage"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"da"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Skade [{green}{3}%%{blue}]."
+		"da"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} med {green}{2}{blue} i samlet skade [{green}{3}%%{blue}]."
 	}
 
 	"YourRankCommon"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"da"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Drab) [{green}{3}%%{blue}]."
+		"da"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} med {green}{2}{blue} dræbte CI [{green}{3}%%{blue}]."
 	}
 
 	"YourRankFF"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"da"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"da"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} med {green}{2}{blue} i FF-skade [{green}{3}%%{blue}]."
 	}
 
 	"HistoryTitleCampaignMap"
@@ -326,7 +326,7 @@
 	"PanelTitleBossDamageDetail"
 	{
 		"#format"	"{1:s},{2:d}"
-		"da"		"{1} - Skade → Tank/Witch -- Runde {2}"
+		"da"		"{1} - Skade på Tank/Witch -- Runde {2}"
 	}
 
 	"PanelTotalsInfectedSupport"
@@ -503,24 +503,24 @@
 	"PanelMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"da"		"CI MVP: {1} ({2}, {3}%%)"
+		"da"		"MVP CI: {1} ({2}, {3}%%)"
 	}
 
 	"PanelFFLVPNone"
 	{
-		"da"		"FF LVP: Ingen"
+		"da"		"LVP FF: Ingen"
 	}
 
 	"PanelFFLVP"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"da"		"FF LVP: {1} ({2}, {3}%%)"
+		"da"		"LVP FF: {1} ({2}, {3}%%)"
 	}
 
 	"PanelMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"da"		"MVP SI: {1} — {2} Skade → SI [{3}%%]"
+		"da"		"MVP SI: {1} med {2} i skade på SI [{3}%%]"
 	}
 
 	"ColumnRound"
@@ -565,7 +565,7 @@
 
 	"ColumnFriendlyFire"
 	{
-		"da"		"Venskabelig ild"
+		"da"		"Holdskade"
 	}
 
 	"PanelLegendDamageKill"
@@ -605,7 +605,7 @@
 
 	"ColumnKits"
 	{
-		"da"		"Førstehjælpskasser"
+		"da"		"Kits"
 	}
 
 	"ColumnPills"
@@ -660,7 +660,7 @@
 
 	"ColumnIgnited"
 	{
-		"da"		"Zombier sat i brand"
+		"da"		"Antændte"
 	}
 
 	"ColumnSmoker"
@@ -700,7 +700,7 @@
 
 	"ColumnBoomerHits"
 	{
-		"da"		"Boomer Træffere"
+		"da"		"Galdetræf"
 	}
 
 	"ColumnSpit"
@@ -785,7 +785,7 @@
 
 	"ColumnPlayers"
 	{
-		"da"		"Spillere · Bile"
+		"da"		"Spillere"
 	}
 
 	"ColumnTank"
@@ -940,7 +940,7 @@
 	"DuelSkeets"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"da"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+		"da"		"{olive}{1}{default} normale | {olive}{2}{default} på sårede Hunters | {olive}{3}{default} Deadstops"
 	}
 
 	"DuelShots"
@@ -952,7 +952,7 @@
 	"DuelPellets"
 	{
 		"#format"	"{1:d}"
-		"da"		" | Shotgun ({blue}{1}%%{default})"
+		"da"		" | hagl ({blue}{1}%%{default})"
 	}
 
 	"DuelMelee"

@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"no"		"Kontroll : {1} ({2})"
+		"no"		"Spiller: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"no"		"Kontroll : AI ({1})"
+		"no"		"Spiller: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"no"		"Ikke overført"
+		"no"		"startkontroll"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"no"		"Overføring #1"
+		"no"		"1. kontroll"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"no"		"Overføring #2"
+		"no"		"2. kontroll"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"no"		"Overføring #3"
+		"no"		"3. kontroll"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"no"		"Overføring #{1}"
+		"no"		"{1}. kontroll"
 	}
 
 	"Spechud_Ordinal1"

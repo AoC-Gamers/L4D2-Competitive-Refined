@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"pl"		"Kontrola : {1} ({2})"
+		"pl"		"Gracz: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"pl"		"Kontrola : AI ({1})"
+		"pl"		"Gracz: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"pl"		"Bez przekazania"
+		"pl"		"początkowa kontrola"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"pl"		"Przekazanie #1"
+		"pl"		"1. kontrola"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"pl"		"Przekazanie #2"
+		"pl"		"2. kontrola"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"pl"		"Przekazanie #3"
+		"pl"		"3. kontrola"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"pl"		"Przekazanie #{1}"
+		"pl"		"{1}. kontrola"
 	}
 
 	"Spechud_Ordinal1"

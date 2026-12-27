@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ru"		"Контроль : {1} ({2})"
+		"ru"		"Игрок: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"ru"		"Контроль : AI ({1})"
+		"ru"		"Игрок: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"ru"		"Без передачи"
+		"ru"		"начальный контроль"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"ru"		"Передача #1"
+		"ru"		"1-й контроль"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"ru"		"Передача #2"
+		"ru"		"2-й контроль"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"ru"		"Передача #3"
+		"ru"		"3-й контроль"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"ru"		"Передача #{1}"
+		"ru"		"контроль №{1}"
 	}
 
 	"Spechud_Ordinal1"

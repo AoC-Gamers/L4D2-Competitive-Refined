@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"el"		"Έλεγχος : {1} ({2})"
+		"el"		"Παίκτης: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"el"		"Έλεγχος : AI ({1})"
+		"el"		"Παίκτης: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"el"		"Χωρίς παράδοση"
+		"el"		"αρχικός έλεγχος"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"el"		"Παράδοση #1"
+		"el"		"1ος έλεγχος"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"el"		"Παράδοση #2"
+		"el"		"2ος έλεγχος"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"el"		"Παράδοση #3"
+		"el"		"3ος έλεγχος"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"el"		"Παράδοση #{1}"
+		"el"		"{1}ος έλεγχος"
 	}
 
 	"Spechud_Ordinal1"

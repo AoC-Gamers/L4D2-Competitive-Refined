@@ -8,7 +8,7 @@
 	"PinDamageReport"
 	{
 		"#format"	"{1:N},{2:s},{3:d}"
-		"ar"		"الضرر → {red}{1}{default} ({2}): {green}{3}{default}."
+		"ar"		"ألحقت {green}{3}{default} نقطة ضرر باللاعب {red}{1}{default} ({2})."
 	}
 
 	"StatsUnavailable"
@@ -28,7 +28,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"ar"		"تم إرسال المعلومات إلى جهاز التحكم الخاص بك."
+		"ar"		"أُرسلت النتائج إلى وحدة التحكم."
 	}
 
 	"HelpHeader"
@@ -43,52 +43,52 @@
 
 	"HelpCommandMVPCurrent"
 	{
-		"ar"		"sm_stats_mvp - MVP · الجولة."
+		"ar"		"sm_stats_mvp - يعرض ملخص MVP (الجولة الحالية)."
 	}
 
 	"HelpCommandMVPRank"
 	{
-		"ar"		"sm_stats_rank - تصنيفك و قائمة القيادة العالمية."
+		"ar"		"sm_stats_rank - يعرض ترتيبك وجدول الترتيب العام."
 	}
 
 	"HelpCommandMVPAcc"
 	{
-		"ar"		"sm_stats_acc - الدقة (الجولة)."
+		"ar"		"sm_stats_acc - يعرض دقة التصويب (الجولة الحالية)."
 	}
 
 	"HelpCommandMVPUtils"
 	{
-		"ar"		"sm_stats_utils - الجولة · الرميات (Molotov, Bile, Pipe Bomb)."
+		"ar"		"sm_stats_utils - يعرض إحصاءات المقذوفات (الجولة الحالية)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"ar"		"sm_stats_items - الجولة · المستهلكات (Pills, Adrenaline, Kits, Defib)."
+		"ar"		"sm_stats_items - يعرض العناصر المستهلكة (الجولة الحالية)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"ar"		"sm_stats_support - الجولة · الدعم."
+		"ar"		"sm_stats_support - يعرض إحصاءات الدعم (الجولة الحالية)."
 	}
 
 	"HelpCommandMVPScavenge"
 	{
-		"ar"		"sm_stats_scavenge - Scavenge · الجولة (النتيجة, الوقت)."
+		"ar"		"sm_stats_scavenge - يعرض إحصاءات Scavenge (الجولة الحالية)."
 	}
 
 	"HelpCommandMVPInfect"
 	{
-		"ar"		"sm_stats_infect - الشوط · SI (Pins, الدعم)."
+		"ar"		"sm_stats_infect - يعرض إحصاءات الإمساك والدعم للمصابين (الشوط الحالي)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"ar"		"sm_stats_tank - الشوط · Tank (الضرر, الوقت)."
+		"ar"		"sm_stats_tank - يعرض إحصاءات كل ظهور للـ Tank (الشوط الحالي)."
 	}
 
 	"HelpCommandMVPHelp"
 	{
-		"ar"		"sm_stats_help - أظهر هذا المساعدة في وحدة التحكم."
+		"ar"		"sm_stats_help - يعرض هذه المساعدة في وحدة التحكم."
 	}
 
 	"HelpOptionalSeries"
@@ -124,54 +124,54 @@
 	"RoundMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ar"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}الضرر → SI [{green}{3}%%{blue}]"
+		"ar"		"{blue}[{olive}MVP SI{blue}] {olive}{1}{blue} برصيد {green}{2}{blue} ضرر ضد SI [{green}{3}%%{blue}]"
 	}
 
 	"RoundMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ar"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (القتلى) [{green}{3}%%{blue}]."
+		"ar"		"{blue}[{olive}MVP CI{blue}] {olive}{1}{blue} برصيد {green}{2}{blue} من قتلى CI [{green}{3}%%{blue}]."
 	}
 
 	"RoundLVPFF"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ar"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"ar"		"{blue}[{olive}LVP FF{blue}] {olive}{1}{blue} برصيد {green}{2}{blue} ضرر للحلفاء [{green}{3}%%{blue}]."
 	}
 
 	"RoundNoFF"
 	{
-		"ar"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+		"ar"		"{blue}[{olive}LVP FF{blue}] {green}لم يتضرر أي حليف."
 	}
 
 	"RoundMVPInfected"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ar"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+		"ar"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} برصيد {green}{2}{blue} ضرر بالإمساك."
 	}
 
 	"RoundSupportInfected"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ar"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} أضرار الحمض."
+		"ar"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} برصيد {green}{2}{blue} إصابات بالقيء و{green}{3}{blue} ضرر بالحمض."
 	}
 
 	"YourRankDamage"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ar"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} الضرر [{green}{3}%%{blue}]."
+		"ar"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} برصيد {green}{2}{blue} ضرر إجمالي [{green}{3}%%{blue}]."
 	}
 
 	"YourRankCommon"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ar"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (القتلى) [{green}{3}%%{blue}]."
+		"ar"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} برصيد {green}{2}{blue} من قتلى CI [{green}{3}%%{blue}]."
 	}
 
 	"YourRankFF"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ar"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"ar"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} برصيد {green}{2}{blue} ضرر للحلفاء [{green}{3}%%{blue}]."
 	}
 
 	"HistoryTitleCampaignMap"
@@ -326,7 +326,7 @@
 	"PanelTitleBossDamageDetail"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ar"		"{1} - الضرر → Tank/Witch -- الجولة {2}"
+		"ar"		"{1} - الضرر الملحق بـ Tank/Witch -- الجولة {2}"
 	}
 
 	"PanelTotalsInfectedSupport"
@@ -481,12 +481,12 @@
 
 	"PanelSupportHeals"
 	{
-		"ar"		"العلاجات"
+		"ar"		"علاج"
 	}
 
 	"PanelSupportRevives"
 	{
-		"ar"		"المساعدة على النهوض"
+		"ar"		"نهوض"
 	}
 
 	"PanelSupportRescues"
@@ -503,24 +503,24 @@
 	"PanelMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ar"		"CI MVP: {1} ({2}, {3}%%)"
+		"ar"		"MVP CI: {1} ({2}, {3}%%)"
 	}
 
 	"PanelFFLVPNone"
 	{
-		"ar"		"FF LVP: لا يوجد"
+		"ar"		"LVP FF: لا يوجد"
 	}
 
 	"PanelFFLVP"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ar"		"FF LVP: {1} ({2}, {3}%%)"
+		"ar"		"LVP FF: {1} ({2}, {3}%%)"
 	}
 
 	"PanelMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ar"		"MVP SI: {1} — {2} الضرر → SI [{3}%%]"
+		"ar"		"MVP SI: {1} برصيد {2} ضرر ضد SI [{3}%%]"
 	}
 
 	"ColumnRound"
@@ -550,22 +550,22 @@
 
 	"ColumnCommon"
 	{
-		"ar"		"CI · القتلى"
+		"ar"		"CI Kills"
 	}
 
 	"ColumnSpecialInfected"
 	{
-		"ar"		"المصابون الخاصون"
+		"ar"		"الخاصون"
 	}
 
 	"ColumnCommonInfected"
 	{
-		"ar"		"المصابون العاديون"
+		"ar"		"العاديون"
 	}
 
 	"ColumnFriendlyFire"
 	{
-		"ar"		"النار الصديقة"
+		"ar"		"نيران صديقة"
 	}
 
 	"PanelLegendDamageKill"
@@ -605,12 +605,12 @@
 
 	"ColumnKits"
 	{
-		"ar"		"صناديق الإسعافات الأولية"
+		"ar"		"Kits"
 	}
 
 	"ColumnPills"
 	{
-		"ar"		"مسكنات"
+		"ar"		"Pills"
 	}
 
 	"ColumnRestarts"
@@ -640,12 +640,12 @@
 
 	"ColumnTotal"
 	{
-		"ar"		"الإجمالي"
+		"ar"		"مجموع"
 	}
 
 	"ColumnPoured"
 	{
-		"ar"		"تم تفريغها"
+		"ar"		"تعبئة"
 	}
 
 	"ColumnDropped"
@@ -660,7 +660,7 @@
 
 	"ColumnIgnited"
 	{
-		"ar"		"زومبي أُحرقت"
+		"ar"		"حرق"
 	}
 
 	"ColumnSmoker"
@@ -700,7 +700,7 @@
 
 	"ColumnBoomerHits"
 	{
-		"ar"		"Boomer الإصابات"
+		"ar"		"Boomer Hits"
 	}
 
 	"ColumnSpit"
@@ -785,7 +785,7 @@
 
 	"ColumnPlayers"
 	{
-		"ar"		"اللاعبون · Bile"
+		"ar"		"لاعبون"
 	}
 
 	"ColumnTank"
@@ -940,7 +940,7 @@
 	"DuelSkeets"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ar"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+		"ar"		"{olive}{1}{default} عادي | {olive}{2}{default} ضد Hunter مصاب | {olive}{3}{default} Deadstops"
 	}
 
 	"DuelShots"
@@ -952,7 +952,7 @@
 	"DuelPellets"
 	{
 		"#format"	"{1:d}"
-		"ar"		" | Shotgun ({blue}{1}%%{default})"
+		"ar"		" | حبيبات الخرطوش ({blue}{1}%%{default})"
 	}
 
 	"DuelMelee"

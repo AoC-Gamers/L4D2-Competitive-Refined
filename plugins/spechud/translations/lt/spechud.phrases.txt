@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"lt"		"Valdymas : {1} ({2})"
+		"lt"		"Žaidėjas: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"lt"		"Valdymas : AI ({1})"
+		"lt"		"Žaidėjas: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"lt"		"Be perdavimo"
+		"lt"		"pradinis valdymas"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"lt"		"Perdavimas #1"
+		"lt"		"1-as valdymas"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"lt"		"Perdavimas #2"
+		"lt"		"2-as valdymas"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"lt"		"Perdavimas #3"
+		"lt"		"3-ias valdymas"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"lt"		"Perdavimas #{1}"
+		"lt"		"valdymas Nr. {1}"
 	}
 
 	"Spechud_Ordinal1"

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.11 — 2026-12-27
+
+- Restore the original Spanish messages and the Brazilian Portuguese and Simplified Chinese damage and duel reports. Match the original MVP and LVP labels across chat and console, clarify 1v1 stats and distinguish round and half commands in the translated help. Install the updated translations with the plugin.
+- Shorten command help and table labels so item counts, damage and other metrics fit their columns and retain their units.
+
 ## 1.2.10 — 2026-12-26
 
 - Clarify round summaries, Scavenge halves, Survival attempts and command help. Install the updated phrase files with the plugin.

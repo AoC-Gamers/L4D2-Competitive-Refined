@@ -8,7 +8,7 @@
 	"PinDamageReport"
 	{
 		"#format"	"{1:N},{2:s},{3:d}"
-		"hu"		"Sebzés → {red}{1}{default} ({2}): {green}{3}{default}."
+		"hu"		"{green}{3}{default} sebzést okoztál neki: {red}{1}{default} ({2})."
 	}
 
 	"StatsUnavailable"
@@ -28,7 +28,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"hu"		"Az információt elküldték a konzoljára."
+		"hu"		"Az eredményeket a konzolban találod."
 	}
 
 	"HelpHeader"
@@ -43,52 +43,52 @@
 
 	"HelpCommandMVPCurrent"
 	{
-		"hu"		"sm_stats_mvp - MVP · Kör."
+		"hu"		"sm_stats_mvp - Megjeleníti az MVP-összesítést (Aktuális kör)."
 	}
 
 	"HelpCommandMVPRank"
 	{
-		"hu"		"sm_stats_rank - A rangsorolásod és a globális rangsor."
+		"hu"		"sm_stats_rank - Megjeleníti a helyezéseidet és az összesített ranglistát."
 	}
 
 	"HelpCommandMVPAcc"
 	{
-		"hu"		"sm_stats_acc - Pontosság (Kör)."
+		"hu"		"sm_stats_acc - Megjeleníti a lövések pontosságát (Aktuális kör)."
 	}
 
 	"HelpCommandMVPUtils"
 	{
-		"hu"		"sm_stats_utils - Kör · Dobások (Molotov, Bile, Pipe Bomb)."
+		"hu"		"sm_stats_utils - Megjeleníti a dobások statisztikáit (Aktuális kör)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"hu"		"sm_stats_items - Kör · Fogyóeszközök (Pills, Adrenaline, Kits, Defib)."
+		"hu"		"sm_stats_items - Megjeleníti a felhasznált tárgyakat (Aktuális kör)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"hu"		"sm_stats_support - Kör · Támogatás."
+		"hu"		"sm_stats_support - Csapattámogatás ebben a körben."
 	}
 
 	"HelpCommandMVPScavenge"
 	{
-		"hu"		"sm_stats_scavenge - Scavenge · Kör (Pontszám, Idő)."
+		"hu"		"sm_stats_scavenge - Megjeleníti a Scavenge statisztikáit (Aktuális kör)."
 	}
 
 	"HelpCommandMVPInfect"
 	{
-		"hu"		"sm_stats_infect - Félidő · SI (Pins, Támogatás)."
+		"hu"		"sm_stats_infect - SI-fogások és támogatás ebben a félidőben."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"hu"		"sm_stats_tank - Félidő · Tank (Sebzés, Idő)."
+		"hu"		"sm_stats_tank - Megjeleníti az egyes Tankok statisztikáit (Aktuális félidő)."
 	}
 
 	"HelpCommandMVPHelp"
 	{
-		"hu"		"sm_stats_help - Mutasd ezt a segítőt a konzolban."
+		"hu"		"sm_stats_help - Megjeleníti ezt a súgót a konzolban."
 	}
 
 	"HelpOptionalSeries"
@@ -124,54 +124,54 @@
 	"RoundMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"hu"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Sebzés → SI [{green}{3}%%{blue}]"
+		"hu"		"{blue}[{olive}MVP SI{blue}] {olive}{1}{blue}: {green}{2}{blue} sebzés SI ellen [{green}{3}%%{blue}]"
 	}
 
 	"RoundMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"hu"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Ölések) [{green}{3}%%{blue}]."
+		"hu"		"{blue}[{olive}MVP CI{blue}] {olive}{1}{blue}: {green}{2}{blue} CI-ölés [{green}{3}%%{blue}]."
 	}
 
 	"RoundLVPFF"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"hu"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"hu"		"{blue}[{olive}LVP FF{blue}] {olive}{1}{blue}: {green}{2}{blue} FF sebzés [{green}{3}%%{blue}]."
 	}
 
 	"RoundNoFF"
 	{
-		"hu"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+		"hu"		"{blue}[{olive}LVP FF{blue}] {green}Nem volt baráti tűz."
 	}
 
 	"RoundMVPInfected"
 	{
 		"#format"	"{1:s},{2:d}"
-		"hu"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+		"hu"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue}: {green}{2}{blue} sebzés lefogással."
 	}
 
 	"RoundSupportInfected"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"hu"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Savkárosodás."
+		"hu"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue}: {green}{2}{blue} hányás és {green}{3}{blue} savsebzés."
 	}
 
 	"YourRankDamage"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"hu"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Sebzés [{green}{3}%%{blue}]."
+		"hu"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue}: {green}{2}{blue} összes sebzés [{green}{3}%%{blue}]."
 	}
 
 	"YourRankCommon"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"hu"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Ölések) [{green}{3}%%{blue}]."
+		"hu"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue}: {green}{2}{blue} CI-ölés [{green}{3}%%{blue}]."
 	}
 
 	"YourRankFF"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"hu"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"hu"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue}: {green}{2}{blue} FF sebzés [{green}{3}%%{blue}]."
 	}
 
 	"HistoryTitleCampaignMap"
@@ -326,7 +326,7 @@
 	"PanelTitleBossDamageDetail"
 	{
 		"#format"	"{1:s},{2:d}"
-		"hu"		"{1} - Sebzés → Tank/Witch -- Kör {2}"
+		"hu"		"{1} - Sebzés a következő célponton: Tank/Witch -- Kör {2}"
 	}
 
 	"PanelTotalsInfectedSupport"
@@ -503,24 +503,24 @@
 	"PanelMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"hu"		"CI MVP: {1} ({2}, {3}%%)"
+		"hu"		"MVP CI: {1} ({2}, {3}%%)"
 	}
 
 	"PanelFFLVPNone"
 	{
-		"hu"		"FF LVP: Nincs"
+		"hu"		"LVP FF: Nincs"
 	}
 
 	"PanelFFLVP"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"hu"		"FF LVP: {1} ({2}, {3}%%)"
+		"hu"		"LVP FF: {1} ({2}, {3}%%)"
 	}
 
 	"PanelMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"hu"		"MVP SI: {1} — {2} Sebzés → SI [{3}%%]"
+		"hu"		"MVP SI: {1}: {2} sebzés SI ellen [{3}%%]"
 	}
 
 	"ColumnRound"
@@ -550,22 +550,22 @@
 
 	"ColumnCommon"
 	{
-		"hu"		"CI · Ölések"
+		"hu"		"CI-ölés"
 	}
 
 	"ColumnSpecialInfected"
 	{
-		"hu"		"Speciális fertőzöttek"
+		"hu"		"Speciálisak"
 	}
 
 	"ColumnCommonInfected"
 	{
-		"hu"		"Közönséges fertőzöttek"
+		"hu"		"Közönségesek"
 	}
 
 	"ColumnFriendlyFire"
 	{
-		"hu"		"Barátságos tűz"
+		"hu"		"Csapattársak sebzése"
 	}
 
 	"PanelLegendDamageKill"
@@ -605,12 +605,12 @@
 
 	"ColumnKits"
 	{
-		"hu"		"Elsősegélykészlet"
+		"hu"		"Kits"
 	}
 
 	"ColumnPills"
 	{
-		"hu"		"Pirulák"
+		"hu"		"Pills"
 	}
 
 	"ColumnRestarts"
@@ -660,7 +660,7 @@
 
 	"ColumnIgnited"
 	{
-		"hu"		"Felgyújtott zombik"
+		"hu"		"Felgyújtva"
 	}
 
 	"ColumnSmoker"
@@ -700,7 +700,7 @@
 
 	"ColumnBoomerHits"
 	{
-		"hu"		"Boomer Találatok"
+		"hu"		"Boomer Hits"
 	}
 
 	"ColumnSpit"
@@ -785,7 +785,7 @@
 
 	"ColumnPlayers"
 	{
-		"hu"		"Játékosok · Bile"
+		"hu"		"Játékosok"
 	}
 
 	"ColumnTank"
@@ -940,7 +940,7 @@
 	"DuelSkeets"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"hu"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+		"hu"		"{olive}{1}{default} normál | {olive}{2}{default} sérült Hunter ellen | {olive}{3}{default} Deadstops"
 	}
 
 	"DuelShots"
@@ -952,7 +952,7 @@
 	"DuelPellets"
 	{
 		"#format"	"{1:d}"
-		"hu"		" | Shotgun ({blue}{1}%%{default})"
+		"hu"		" | sörétek ({blue}{1}%%{default})"
 	}
 
 	"DuelMelee"

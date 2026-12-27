@@ -38,62 +38,62 @@
 
 	"HelpCoreOnly"
 	{
-		"en"		"Core commands included in the main PlayerStats artifact:"
+		"en"		"Player Stats commands:"
 	}
 
 	"HelpCommandMVPCurrent"
 	{
-		"en"		"sm_stats_mvp - Print the MVP summary for the current round."
+		"en"		"sm_stats_mvp - Round MVP summary."
 	}
 
 	"HelpCommandMVPRank"
 	{
-		"en"		"sm_stats_rank - Print your current ranks and the global rank table."
+		"en"		"sm_stats_rank - Your ranks and the overall standings."
 	}
 
 	"HelpCommandMVPAcc"
 	{
-		"en"		"sm_stats_acc - Print summarized accuracy for the current round."
+		"en"		"sm_stats_acc - Round accuracy."
 	}
 
 	"HelpCommandMVPUtils"
 	{
-		"en"		"sm_stats_utils - Print throwable utility tables for the current round."
+		"en"		"sm_stats_utils - Throwables this round."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"en"		"sm_stats_items - Print consumable usage for the current round."
+		"en"		"sm_stats_items - Items used this round."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"en"		"sm_stats_support - Print support stats for the current round."
+		"en"		"sm_stats_support - Team support this round."
 	}
 
 	"HelpCommandMVPScavenge"
 	{
-		"en"		"sm_stats_scavenge - Print scavenge-specific stats for the current round."
+		"en"		"sm_stats_scavenge - Scavenge stats this round."
 	}
 
 	"HelpCommandMVPInfect"
 	{
-		"en"		"sm_stats_infect - Print infected grab and support stats for the current half."
+		"en"		"sm_stats_infect - SI pins and support this half."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"en"		"sm_stats_tank - Print tank session stats for the current half."
+		"en"		"sm_stats_tank - Tank sessions this half."
 	}
 
 	"HelpCommandMVPHelp"
 	{
-		"en"		"sm_stats_help - Print this help in console."
+		"en"		"sm_stats_help - Show this help."
 	}
 
 	"HelpOptionalSeries"
 	{
-		"en"		"Optional companion: sm_stats_series is provided by l4d2_player_stats_series."
+		"en"		"sm_stats_series - Requires l4d2_player_stats_series."
 	}
 
 	"ModeNameUnknown"
@@ -177,61 +177,61 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"en"		"{1} - General data per campaign round -- Run {2} -- {3}"
+		"en"		"{1} - Campaign rounds -- Run {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"en"		"{1} - General data per campaign round -- Run {2} -- all maps"
+		"en"		"{1} - Campaign rounds -- Run {2} -- all maps"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"en"		"{1} - General data per series round -- Series {2} -- {3}"
+		"en"		"{1} - Series rounds -- Series {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"en"		"{1} - General data per series round -- Series {2} -- all maps"
+		"en"		"{1} - Series rounds -- Series {2} -- all maps"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"en"		"{1} - General data per scavenge half -- Match {2} -- {3}"
+		"en"		"{1} - Scavenge halves -- Match {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"en"		"{1} - General data per scavenge half -- Match {2} -- all maps"
+		"en"		"{1} - Scavenge halves -- Match {2} -- all maps"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"en"		"{1} - General data per survival run -- Set {2} -- {3}"
+		"en"		"{1} - Survival attempts -- Set {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"en"		"{1} - General data per survival run -- Set {2} -- all maps"
+		"en"		"{1} - Survival attempts -- Set {2} -- all maps"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"en"		"{1} - General data per round -- Session {2} -- {3}"
+		"en"		"{1} - Rounds -- Session {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"en"		"{1} - General data per round -- Session {2} -- all maps"
+		"en"		"{1} - Rounds -- Session {2} -- all maps"
 	}
 
 	"HistorySummaryCampaign"
@@ -550,7 +550,7 @@
 
 	"ColumnCommon"
 	{
-		"en"		"Common Kills"
+		"en"		"CI Kills"
 	}
 
 	"ColumnSpecialInfected"
@@ -660,7 +660,7 @@
 
 	"ColumnIgnited"
 	{
-		"en"		"Zombies Ignited"
+		"en"		"Ignited"
 	}
 
 	"ColumnSmoker"

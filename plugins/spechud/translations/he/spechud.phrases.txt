@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"שליטה : {1} ({2})"
+		"he"		"שחקן: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"he"		"שליטה : AI ({1})"
+		"he"		"שחקן: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"he"		"ללא העברה"
+		"he"		"שליטה התחלתית"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"he"		"העברה #1"
+		"he"		"שליטה ראשונה"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"he"		"העברה #2"
+		"he"		"שליטה שנייה"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"he"		"העברה #3"
+		"he"		"שליטה שלישית"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"he"		"העברה #{1}"
+		"he"		"שליטה {1}"
 	}
 
 	"Spechud_Ordinal1"

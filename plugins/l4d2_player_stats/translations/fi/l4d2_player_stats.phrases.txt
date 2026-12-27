@@ -8,7 +8,7 @@
 	"PinDamageReport"
 	{
 		"#format"	"{1:N},{2:s},{3:d}"
-		"fi"		"Vahinko → {red}{1}{default} ({2}): {green}{3}{default}."
+		"fi"		"Teit {green}{3}{default} vahinkoa pelaajalle {red}{1}{default} ({2})."
 	}
 
 	"StatsUnavailable"
@@ -28,7 +28,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"fi"		"Tiedot lähetettiin ohjaimellesi."
+		"fi"		"Tulokset lähetettiin konsoliin."
 	}
 
 	"HelpHeader"
@@ -43,52 +43,52 @@
 
 	"HelpCommandMVPCurrent"
 	{
-		"fi"		"sm_stats_mvp - MVP · Kierros."
+		"fi"		"sm_stats_mvp - Näyttää MVP-yhteenvedon (Nykyinen kierros)."
 	}
 
 	"HelpCommandMVPRank"
 	{
-		"fi"		"sm_stats_rank - Sinun sijoituksesi ja globaali johtoluettelo."
+		"fi"		"sm_stats_rank - Näyttää sijoituksesi ja koko tulostaulukon."
 	}
 
 	"HelpCommandMVPAcc"
 	{
-		"fi"		"sm_stats_acc - Tarkkuus (Kierros)."
+		"fi"		"sm_stats_acc - Näyttää osumatarkkuuden (Nykyinen kierros)."
 	}
 
 	"HelpCommandMVPUtils"
 	{
-		"fi"		"sm_stats_utils - Kierros · Heitot (Molotov, Bile, Pipe Bomb)."
+		"fi"		"sm_stats_utils - Näyttää heittojen tilastot (Nykyinen kierros)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"fi"		"sm_stats_items - Kierros · Kulutustavarat (Pills, Adrenaline, Kits, Defib)."
+		"fi"		"sm_stats_items - Näyttää käytetyt tarvikkeet (Nykyinen kierros)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"fi"		"sm_stats_support - Kierros · Tuki."
+		"fi"		"sm_stats_support - Näyttää tukitoimien tilastot (Nykyinen kierros)."
 	}
 
 	"HelpCommandMVPScavenge"
 	{
-		"fi"		"sm_stats_scavenge - Scavenge · Kierros (Pisteet, Aika)."
+		"fi"		"sm_stats_scavenge - Näyttää Scavenge-tilastot (Nykyinen kierros)."
 	}
 
 	"HelpCommandMVPInfect"
 	{
-		"fi"		"sm_stats_infect - Puolisko · SI (Pins, Tuki)."
+		"fi"		"sm_stats_infect - SI:n otteet ja tuki tällä puoliskolla."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"fi"		"sm_stats_tank - Puolisko · Tank (Vahinko, Aika)."
+		"fi"		"sm_stats_tank - Näyttää kunkin Tankin tilastot (Nykyinen puolisko)."
 	}
 
 	"HelpCommandMVPHelp"
 	{
-		"fi"		"sm_stats_help - Näytä tämä apuväline konsolissa."
+		"fi"		"sm_stats_help - Näyttää tämän ohjeen konsolissa."
 	}
 
 	"HelpOptionalSeries"
@@ -124,54 +124,54 @@
 	"RoundMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"fi"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Vahinko → SI [{green}{3}%%{blue}]"
+		"fi"		"{blue}[{olive}MVP SI{blue}] {olive}{1}{blue}: {green}{2}{blue} vahinkoa SI:hin [{green}{3}%%{blue}]"
 	}
 
 	"RoundMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"fi"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Tapot) [{green}{3}%%{blue}]."
+		"fi"		"{blue}[{olive}MVP CI{blue}] {olive}{1}{blue}: {green}{2}{blue} CI-tappoa [{green}{3}%%{blue}]."
 	}
 
 	"RoundLVPFF"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"fi"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"fi"		"{blue}[{olive}LVP FF{blue}] {olive}{1}{blue}: {green}{2}{blue} vahinkoa omiin [{green}{3}%%{blue}]."
 	}
 
 	"RoundNoFF"
 	{
-		"fi"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+		"fi"		"{blue}[{olive}LVP FF{blue}] {green}Ei vahinkoa omiin."
 	}
 
 	"RoundMVPInfected"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fi"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+		"fi"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue}: {green}{2}{blue} vahinkoa kiinniotolla."
 	}
 
 	"RoundSupportInfected"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"fi"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Happovauriot."
+		"fi"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue}: {green}{2}{blue} osumaa oksennuksella ja {green}{3}{blue} happovahinkoa."
 	}
 
 	"YourRankDamage"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"fi"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Vahinko [{green}{3}%%{blue}]."
+		"fi"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue}: {green}{2}{blue} vahinkoa yhteensä [{green}{3}%%{blue}]."
 	}
 
 	"YourRankCommon"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"fi"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Tapot) [{green}{3}%%{blue}]."
+		"fi"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue}: {green}{2}{blue} CI-tappoa [{green}{3}%%{blue}]."
 	}
 
 	"YourRankFF"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"fi"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"fi"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue}: {green}{2}{blue} vahinkoa omiin [{green}{3}%%{blue}]."
 	}
 
 	"HistoryTitleCampaignMap"
@@ -326,7 +326,7 @@
 	"PanelTitleBossDamageDetail"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fi"		"{1} - Vahinko → Tank/Witch -- Kierros {2}"
+		"fi"		"{1} - Vahinko kohteelle Tank/Witch -- Kierros {2}"
 	}
 
 	"PanelTotalsInfectedSupport"
@@ -503,24 +503,24 @@
 	"PanelMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"fi"		"CI MVP: {1} ({2}, {3}%%)"
+		"fi"		"MVP CI: {1} ({2}, {3}%%)"
 	}
 
 	"PanelFFLVPNone"
 	{
-		"fi"		"FF LVP: Ei mitään"
+		"fi"		"LVP FF: Ei mitään"
 	}
 
 	"PanelFFLVP"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"fi"		"FF LVP: {1} ({2}, {3}%%)"
+		"fi"		"LVP FF: {1} ({2}, {3}%%)"
 	}
 
 	"PanelMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"fi"		"MVP SI: {1} — {2} Vahinko → SI [{3}%%]"
+		"fi"		"MVP SI: {1}: {2} vahinkoa SI:hin [{3}%%]"
 	}
 
 	"ColumnRound"
@@ -550,22 +550,22 @@
 
 	"ColumnCommon"
 	{
-		"fi"		"CI · Tapot"
+		"fi"		"CI-tapot"
 	}
 
 	"ColumnSpecialInfected"
 	{
-		"fi"		"Erikoistartunnan saaneet"
+		"fi"		"Erikoiset"
 	}
 
 	"ColumnCommonInfected"
 	{
-		"fi"		"Tavalliset tartunnan saaneet"
+		"fi"		"Tavalliset"
 	}
 
 	"ColumnFriendlyFire"
 	{
-		"fi"		"Ystävällinen tuli"
+		"fi"		"Vahinko omiin"
 	}
 
 	"PanelLegendDamageKill"
@@ -605,12 +605,12 @@
 
 	"ColumnKits"
 	{
-		"fi"		"Ensiapulaatikot"
+		"fi"		"Kits"
 	}
 
 	"ColumnPills"
 	{
-		"fi"		"Pillerit"
+		"fi"		"Pills"
 	}
 
 	"ColumnRestarts"
@@ -660,7 +660,7 @@
 
 	"ColumnIgnited"
 	{
-		"fi"		"Sytytetyt zombit"
+		"fi"		"Sytytetyt"
 	}
 
 	"ColumnSmoker"
@@ -785,7 +785,7 @@
 
 	"ColumnPlayers"
 	{
-		"fi"		"Pelaajat · Bile"
+		"fi"		"Pelaajat"
 	}
 
 	"ColumnTank"
@@ -940,7 +940,7 @@
 	"DuelSkeets"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"fi"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+		"fi"		"{olive}{1}{default} tavallista | {olive}{2}{default} haavoittuneisiin | {olive}{3}{default} Deadstops"
 	}
 
 	"DuelShots"
@@ -952,7 +952,7 @@
 	"DuelPellets"
 	{
 		"#format"	"{1:d}"
-		"fi"		" | Shotgun ({blue}{1}%%{default})"
+		"fi"		" | haulit ({blue}{1}%%{default})"
 	}
 
 	"DuelMelee"

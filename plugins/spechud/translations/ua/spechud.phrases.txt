@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"Керування : {1} ({2})"
+		"ua"		"Гравець: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"ua"		"Керування : AI ({1})"
+		"ua"		"Гравець: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"ua"		"Без передачі"
+		"ua"		"поч. керування"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"ua"		"Передача #1"
+		"ua"		"1-ше керування"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"ua"		"Передача #2"
+		"ua"		"2-ге керування"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"ua"		"Передача #3"
+		"ua"		"3-тє керування"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"ua"		"Передача #{1}"
+		"ua"		"керування №{1}"
 	}
 
 	"Spechud_Ordinal1"

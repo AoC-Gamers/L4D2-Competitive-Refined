@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"th"		"การควบคุม : {1} ({2})"
+		"th"		"ผู้เล่น: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"th"		"การควบคุม : AI ({1})"
+		"th"		"ผู้เล่น: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"th"		"ยังไม่ส่งต่อ"
+		"th"		"เริ่มคุม"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"th"		"ส่งต่อ #1"
+		"th"		"คุม #1"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"th"		"ส่งต่อ #2"
+		"th"		"คุม #2"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"th"		"ส่งต่อ #3"
+		"th"		"คุม #3"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"th"		"ส่งต่อ #{1}"
+		"th"		"คุม #{1}"
 	}
 
 	"Spechud_Ordinal1"

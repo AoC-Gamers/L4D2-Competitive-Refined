@@ -13,13 +13,13 @@
 	"SkillsSummaryHeader"
 	{
 		"#format"	"{1:s}"
-		"hu"		"Képességek ezen a térképen — {olive}{1}{default}:"
+		"hu"		"{olive}{1}{default} akciói ezen a pályán:"
 	}
 
 	"SkillsSummaryEmpty"
 	{
 		"#format"	"{1:s}"
-		"hu"		"A térképen nincsenek feljegyzett készségek — {olive}{1}{default}."
+		"hu"		"{olive}{1}{default} még nem hajtott végre akciót ezen a pályán."
 	}
 
 	"SkillsComparableTableUnavailable"
@@ -29,7 +29,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"hu"		"Az információt elküldték a konzoljára."
+		"hu"		"Az eredményeket a konzolban találod."
 	}
 
 	"SkillsStatsUsage"
@@ -69,7 +69,7 @@
 
 	"SkillsLabelTongueCut"
 	{
-		"hu"		"TongueCut"
+		"hu"		"Nyelvvágás"
 	}
 
 	"SkillsLabelSelfClear"
@@ -145,445 +145,445 @@
 	"ShoveAttempt"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+		"hu"		"{olive}{1}{blue} megpróbálta ellökni {olive}{2}{blue} játékost."
 	}
 
 	"SkeetSingleShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), segített {olive}{5}{blue}."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Skeet{blue} ({green}{3}/{4}{blue}), segített {olive}{5}{blue}."
 	}
 
 	"SkeetMultiShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), segített {olive}{5}{blue}."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Skeet{blue} ({green}{3}/{4}{blue}), segített {olive}{5}{blue}."
 	}
 
 	"SkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Skeet{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Skeet{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Skeet-Melee{blue}."
 	}
 
 	"SkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Tökéletes{blue})."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Skeet-Melee{blue} ({green}Tökéletes{blue})."
 	}
 
 	"SkeetMeleeStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"hu"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Skeet-Melee{blue} ({green}{3}{blue})."
 	}
 
 	"SkeetMeleeStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"hu"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), segített {olive}{4}{blue}."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Skeet-Melee{blue} ({green}{3}{blue}), segített {olive}{4}{blue}."
 	}
 
 	"HunterSkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Fegyver: {green}{3} {blue}({green}{4}{blue})."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Skeet{blue} ezzel: {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Fegyver: {green}{3} {blue}({green}Tökéletes{blue})."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Skeet{blue} ezzel: {green}{3}{blue} ({green}Tökéletes{blue})."
 	}
 
 	"HunterSkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"hu"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Fegyver: {green}{3} {blue}({green}{4}{blue})."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Skeet Headshot{blue} ezzel: {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Fegyver: {green}{3} {blue}({green}{4}{blue}), segített {olive}{5}{blue}."
+		"hu"		"{olive}{1}{blue} sikerrel járt {olive}{2}{blue} ellen: {green}Skeet{blue} ezzel: {green}{3}{blue} ({green}{4}{blue}), segített {olive}{5}{blue}."
 	}
 
 	"HunterSkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"hu"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Fegyver: {green}{3} {blue}({green}{4}{blue}), segített {olive}{5}{blue}."
+		"hu"		"{olive}{1}{blue} sikerrel járt {olive}{2}{blue} ellen: {green}Skeet Headshot{blue} ezzel: {green}{3}{blue} ({green}{4}{blue}), segített {olive}{5}{blue}."
 	}
 
 	"PerfectSkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Tökéletes{blue})."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Skeet{blue} ({green}Tökéletes{blue})."
 	}
 
 	"PerfectSkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Tökéletes{blue})."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Skeet{blue} ({green}Tökéletes{blue})."
 	}
 
 	"HunterDeadstop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Deadstop{blue}."
 	}
 
 	"HunterHighPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"hu"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, Magasság: {green}{4}{red})."
+		"hu"		"{olive}{1}{red} sikerrel járt {olive}{2}{red} ellen: {green}HighPounce{red} ({green}{3} Dmg{red}, magasság: {green}{4}{red})."
 	}
 
 	"HunterIncapPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"hu"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — A célpont már le van lőve {red}({green}{3} Dmg{red}, Magasság: {green}{4}{red})."
+		"hu"		"{olive}{1}{red} {green}HighPounce{red} kísérlete {olive}{2}{red} ellen, a cél már lent volt ({green}{3} Dmg{red}, magasság: {green}{4}{red})."
 	}
 
 	"JockeyHighLeap"
 	{
 		"#format"	"{1:s},{2:s},{3:.0f}"
-		"hu"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(Magasság: {green}{3}{red})."
+		"hu"		"{olive}{1}{red} sikeresen végrehajtotta {olive}{2}{red} ellen: {green}HighLeap{red} ({red}magasság: {green}{3}{red})."
 	}
 
 	"SmokerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {red}→ {olive}{2} {red}(Peremen lóg)"
+		"hu"		"{olive}{1}{red} miatt {olive}{2}{red} a peremen lóg."
 	}
 
 	"JockeyLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {red}→ {olive}{2} {red}(Peremen lóg)"
+		"hu"		"{olive}{1}{red} miatt {olive}{2}{red} a peremen lóg."
 	}
 
 	"JockeyJumpStop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}JumpStop{blue}."
 	}
 
 	"JockeySkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Skeet-Melee{blue}."
 	}
 
 	"JockeySkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Tökéletes{blue})."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Skeet-Melee{blue} ({green}Tökéletes{blue})."
 	}
 
 	"JockeySkeet"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Skeet{blue} ({green}{3}{blue})."
 	}
 
 	"JockeySkeetPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Tökéletes{blue})."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Skeet{blue} ({green}Tökéletes{blue})."
 	}
 
 	"JockeySkeetAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), segített {olive}{4}{blue}."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Skeet{blue} ({green}{3}{blue}), segített {olive}{4}{blue}."
 	}
 
 	"JockeySkeetHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"hu"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Skeet Headshot{blue} ({green}{3}{blue})."
 	}
 
 	"JockeySkeetHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"hu"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), segített {olive}{4}{blue}."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Skeet Headshot{blue} ({green}{3}{blue}), segített {olive}{4}{blue}."
 	}
 
 	"JockeySkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Fegyver: {green}{3} {blue}({green}{4}{blue})."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Skeet{blue} ezzel: {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Fegyver: {green}{3} {blue}({green}Tökéletes{blue})."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Skeet{blue} ezzel: {green}{3}{blue} ({green}Tökéletes{blue})."
 	}
 
 	"JockeySkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Fegyver: {green}{3} {blue}({green}{4}{blue}), segített {olive}{5}{blue}."
+		"hu"		"{olive}{1}{blue} sikerrel járt {olive}{2}{blue} ellen: {green}Skeet{blue} ezzel: {green}{3}{blue} ({green}{4}{blue}), segített {olive}{5}{blue}."
 	}
 
 	"JockeySkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"hu"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Fegyver: {green}{3} {blue}({green}{4}{blue})."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Skeet Headshot{blue} ezzel: {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"hu"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Fegyver: {green}{3} {blue}({green}{4}{blue}), segített {olive}{5}{blue}."
+		"hu"		"{olive}{1}{blue} sikerrel járt {olive}{2}{blue} ellen: {green}Skeet Headshot{blue} ezzel: {green}{3}{blue} ({green}{4}{blue}), segített {olive}{5}{blue}."
 	}
 
 	"SpecialPinClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"hu"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, Kiszabadítva: {olive}{3}{blue}."
+		"hu"		"{olive}{1}{blue} sikerrel járt {olive}{2}{blue} ellen: {green}SpecialClear{blue} és kiszabadította {olive}{3}{blue} játékost."
 	}
 
 	"SpecialPinClearShove"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"hu"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, Kiszabadítva: {olive}{3}{blue}."
+		"hu"		"{olive}{1}{blue} sikerrel járt {olive}{2}{blue} ellen: {green}SpecialClear-Shove{blue} és kiszabadította {olive}{3}{blue} játékost."
 	}
 
 	"SpecialPinClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"hu"		"{olive}{1} {blue}Ölés → {olive}{2} {blue}({green}{3}{blue}), Kiszabadítva: {olive}{4}{blue}."
+		"hu"		"{olive}{1}{blue} megölte {olive}{2}{blue} játékost ({green}{3}{blue}) és kiszabadította {olive}{4}{blue} játékost."
 	}
 
 	"SpecialPinClearKillHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"hu"		"{olive}{1} {blue}Ölés → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), Kiszabadítva: {olive}{4}{blue}."
+		"hu"		"{olive}{1}{blue} megölte {olive}{2}{blue} játékost ({green}Headshot, {3}{blue}) és kiszabadította {olive}{4}{blue} játékost."
 	}
 
 	"SmokerSpecialPinClearShot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"hu"		"{olive}{1} {green}TongueCut {blue}(lövés) → {olive}{2} {blue}| Kiszabadítva: {olive}{3}{blue}."
+		"hu"		"{olive}{1}{blue} szétlőtte {olive}{2}{blue} nyelvét és kiszabadította {olive}{3}{blue} játékost."
 	}
 
 	"SmokerSpecialPinClearCut"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"hu"		"{olive}{1} {green}TongueCut {blue}(közelharc) → {olive}{2} {blue}| Kiszabadítva: {olive}{3}{blue}."
+		"hu"		"{olive}{1}{blue} elvágta {olive}{2}{blue} nyelvét és kiszabadította {olive}{3}{blue} játékost."
 	}
 
 	"SmokerTongueCut"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+		"hu"		"{olive}{1}{blue} elvágta {olive}{2}{blue} nyelvét."
 	}
 
 	"SmokerTongueCutShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(Lövés)."
+		"hu"		"{olive}{1}{blue} szétlőtte {olive}{2}{blue} nyelvét."
 	}
 
 	"SmokerTongueCutWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"hu"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue} · Fegyver: {olive}{3}{blue}."
+		"hu"		"{olive}{1}{blue} elvágta {olive}{2}{blue} nyelvét ezzel: {green}{3}{blue}."
 	}
 
 	"SmokerSelfClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"hu"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"hu"		"{olive}{1}{blue} kiszabadult {olive}{2}{blue} szorításából ({green}{3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearKillAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"hu"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), segített {olive}{5}{blue}."
+		"hu"		"{olive}{1}{blue} kiszabadult {olive}{2}{blue} szorításából ({green}{3}/{4}{blue}), segített {olive}{5}{blue}."
 	}
 
 	"SmokerSelfClearHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"hu"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"hu"		"{olive}{1}{blue} kiszabadult {olive}{2}{blue} szorításából ({green}Headshot, {3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"hu"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), segített {olive}{5}{blue}."
+		"hu"		"{olive}{1}{blue} kiszabadult {olive}{2}{blue} szorításából ({green}Headshot, {3}/{4}{blue}), segített {olive}{5}{blue}."
 	}
 
 	"SmokerSelfClearShove"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+		"hu"		"{olive}{1}{blue} ellökte {olive}{2}{blue} játékost és kiszabadult."
 	}
 
 	"SmokerSelfClearShoveAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"hu"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, segített {olive}{3}{blue}."
+		"hu"		"{olive}{1}{blue} ellökte {olive}{2}{blue} játékost és kiszabadult, segített {olive}{3}{blue}."
 	}
 
 	"BoomerPopBot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+		"hu"		"{olive}{1}{blue} felrobbantotta {olive}Boomer (AI){blue} {green}{2} s{blue} alatt."
 	}
 
 	"BoomerPopBotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"hu"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, segített {olive}{3}{blue}."
+		"hu"		"{olive}{1}{blue} felrobbantotta {olive}Boomer (AI){blue} {green}{2} s{blue} alatt, segített {olive}{3}{blue}."
 	}
 
 	"BoomerPopBotHeadshot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+		"hu"		"{olive}{1}{blue} felrobbantotta {olive}Boomer (AI){blue} {green}{2} s{blue} alatt ({green}Headshot{blue})."
 	}
 
 	"BoomerPopBotHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"hu"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, segített {olive}{3}{blue}."
+		"hu"		"{olive}{1}{blue} felrobbantotta {olive}Boomer (AI){blue} {green}{2} s{blue} alatt ({green}Headshot{blue}), segített {olive}{3}{blue}."
 	}
 
 	"BoomerPopPlayer"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"hu"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+		"hu"		"{olive}{1}{blue} felrobbantotta {olive}{2}{blue} játékost {green}{3} s{blue} alatt."
 	}
 
 	"BoomerPopPlayerAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"hu"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, segített {olive}{4}{blue}."
+		"hu"		"{olive}{1}{blue} felrobbantotta {olive}{2}{blue} játékost {green}{3} s{blue} alatt, segített {olive}{4}{blue}."
 	}
 
 	"BoomerPopPlayerHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"hu"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+		"hu"		"{olive}{1}{blue} felrobbantotta {olive}{2}{blue} játékost {green}{3} s{blue} alatt ({green}Headshot{blue})."
 	}
 
 	"BoomerPopPlayerHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"hu"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, segített {olive}{4}{blue}."
+		"hu"		"{olive}{1}{blue} felrobbantotta {olive}{2}{blue} játékost {green}{3} s{blue} alatt ({green}Headshot{blue}), segített {olive}{4}{blue}."
 	}
 
 	"BoomerVomitLandedSingle"
 	{
 		"#format"	"{1:s},{2:d}"
-		"hu"		"{olive}{1} {red}— Túlélők · Bile: {green}{2}{red}."
+		"hu"		"{olive}{1}{red} lehányt {green}{2}{red} túlélőt."
 	}
 
 	"BoomerVomitLandedMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"hu"		"{olive}{1} {red}— Túlélők · Bile: {green}{2}{red}."
+		"hu"		"{olive}{1}{red} lehányt {green}{2}{red} túlélőt."
 	}
 
 	"ChargerLevel"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Level{blue}."
 	}
 
 	"ChargerLevelClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"hu"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Kiszabadítva: {olive}{3}{blue}."
+		"hu"		"{olive}{1}{blue} sikerrel járt {olive}{2}{blue} ellen: {green}Level{blue} és kiszabadította {olive}{3}{blue} játékost."
 	}
 
 	"ChargerLevelAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"hu"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, segített {olive}{3}{blue}."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Level{blue}, segített {olive}{3}{blue}."
 	}
 
 	"ChargerLevelAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"hu"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Kiszabadítva: {olive}{3}{blue}, segített {olive}{4}{blue}."
+		"hu"		"{olive}{1}{blue} sikerrel járt {olive}{2}{blue} ellen: {green}Level{blue} és kiszabadította {olive}{3}{blue} játékost, segített {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"hu"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Level{blue} ({green}{3}{blue})."
 	}
 
 	"ChargerLevelStatClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"hu"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Kiszabadítva: {olive}{4}{blue}."
+		"hu"		"{olive}{1}{blue} sikerrel járt {olive}{2}{blue} ellen: {green}Level{blue} ({green}{3}{blue}) és kiszabadította {olive}{4}{blue} játékost."
 	}
 
 	"ChargerLevelStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"hu"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), segített {olive}{4}{blue}."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Level{blue} ({green}{3}{blue}), segített {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStatAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
-		"hu"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Kiszabadítva: {olive}{4}{blue}, segített {olive}{5}{blue}."
+		"hu"		"{olive}{1}{blue} sikerrel járt {olive}{2}{blue} ellen: {green}Level{blue} ({green}{3}{blue}) és kiszabadította {olive}{4}{blue} játékost, segített {olive}{5}{blue}."
 	}
 
 	"ChargerLevelPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}Tökéletes{blue})."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Level{blue} ({green}Tökéletes{blue})."
 	}
 
 	"ChargerLevelPerfectClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"hu"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Kiszabadítva: {olive}{3}{blue} ({green}Tökéletes{blue})."
+		"hu"		"{olive}{1}{blue} sikerrel járt {olive}{2}{blue} ellen: {green}Level{blue} ({green}Tökéletes{blue}) és kiszabadította {olive}{3}{blue} játékost."
 	}
 
 	"ChargerBowl"
 	{
 		"#format"	"{1:s},{2:d}"
-		"hu"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} ellen: {green}Bowl{blue}."
 	}
 
 	"ChargerBowlPair"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"hu"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}{2}{blue} és {olive}{3}{blue} ellen: {green}Bowl{blue}."
 	}
 
 	"ChargerBowlTeam"
 	{
 		"#format"	"{1:s}"
-		"hu"		"{olive}{1} {green}Bowl {blue}→ {green}Az egész csapat{blue}."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {green}az egész csapat{blue} ellen: {green}Bowl{blue}."
 	}
 
 	"ChargerClawSummary"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"hu"		"{olive}{1} {blue}— Karom · Találatok: {green}{2} {blue}| {olive}{3}{blue}."
+		"hu"		"{olive}{1}{blue} karmolással {green}{2}{blue} találatot ért el: {olive}{3}{blue}."
 	}
 
 	"SkillAssistSuffix"
@@ -595,181 +595,181 @@
 	"ChargerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {red}→ {olive}{2} {red}(Peremen lóg)"
+		"hu"		"{olive}{1}{red} miatt {olive}{2}{red} a peremen lóg."
 	}
 
 	"ChargerDeathSetupIncap"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+		"hu"		"{olive}{1}{red} földre vitte {olive}{2}{red} játékost."
 	}
 
 	"TankLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {red}→ {olive}{2} {red}(Peremen lóg)"
+		"hu"		"{olive}{1}{red} miatt {olive}{2}{red} a peremen lóg."
 	}
 
 	"CarAlarmTriggered"
 	{
 		"#format"	"{1:s}"
-		"hu"		"{olive}{1} {blue}— {green}Autóriasztó{blue}."
+		"hu"		"{olive}{1}{blue} beindította {green}az autóriasztót{blue}."
 	}
 
 	"CarAlarmHit"
 	{
 		"#format"	"{1:s}"
-		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Hatás)."
+		"hu"		"{olive}{1}{blue} beindította {green}az autóriasztót{blue} (ütés)."
 	}
 
 	"CarAlarmHitAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Hatás) ← {olive}{2}{blue}."
+		"hu"		"{olive}{1}{blue} beindította {green}az autóriasztót{blue} (ütés) {olive}{2}{blue} miatt."
 	}
 
 	"CarAlarmHitIndirect"
 	{
 		"#format"	"{1:s}"
-		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Közvetett ütés)."
+		"hu"		"{olive}{1}{blue} beindította {green}az autóriasztót{blue} (ütés, közvetve)."
 	}
 
 	"CarAlarmHitForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Közvetett ütés) ← {olive}{2}{blue}."
+		"hu"		"{olive}{1}{blue} beindította {green}az autóriasztót{blue} (ütés, közvetve) {olive}{2}{blue} miatt."
 	}
 
 	"CarAlarmTouched"
 	{
 		"#format"	"{1:s}"
-		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Kapcsolat)."
+		"hu"		"{olive}{1}{blue} beindította {green}az autóriasztót{blue} (érintés)."
 	}
 
 	"CarAlarmTouchedAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Kapcsolat) ← {olive}{2}{blue}."
+		"hu"		"{olive}{1}{blue} beindította {green}az autóriasztót{blue} (érintés) {olive}{2}{blue} miatt."
 	}
 
 	"CarAlarmTouchedIndirect"
 	{
 		"#format"	"{1:s}"
-		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Közvetett kapcsolat)."
+		"hu"		"{olive}{1}{blue} beindította {green}az autóriasztót{blue} (érintés, közvetve)."
 	}
 
 	"CarAlarmTouchedForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Közvetett kapcsolat) ← {olive}{2}{blue}."
+		"hu"		"{olive}{1}{blue} beindította {green}az autóriasztót{blue} (érintés, közvetve) {olive}{2}{blue} miatt."
 	}
 
 	"CarAlarmExplosion"
 	{
 		"#format"	"{1:s}"
-		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Explosion)."
+		"hu"		"{olive}{1}{blue} beindította {green}az autóriasztót{blue} (robbanás)."
 	}
 
 	"CarAlarmExplosionAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Explosion) ← {olive}{2}{blue}."
+		"hu"		"{olive}{1}{blue} beindította {green}az autóriasztót{blue} (robbanás) {olive}{2}{blue} miatt."
 	}
 
 	"CarAlarmExplosionIndirect"
 	{
 		"#format"	"{1:s}"
-		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Közvetett robbanás)."
+		"hu"		"{olive}{1}{blue} beindította {green}az autóriasztót{blue} (robbanás, közvetve)."
 	}
 
 	"CarAlarmExplosionForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Közvetett robbanás) ← {olive}{2}{blue}."
+		"hu"		"{olive}{1}{blue} beindította {green}az autóriasztót{blue} (robbanás, közvetve) {olive}{2}{blue} miatt."
 	}
 
 	"CarAlarmBoomer"
 	{
 		"#format"	"{1:s}"
-		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}← {olive}Boomer{blue}."
+		"hu"		"{olive}{1}{blue} beindította {green}az autóriasztót{blue} {olive}Boomer{blue} miatt."
 	}
 
 	"CarAlarmBoomerAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}← {olive}{2}{blue}."
+		"hu"		"{olive}{1}{blue} beindította {green}az autóriasztót{blue} {olive}{2}{blue} miatt."
 	}
 
 	"BunnyHopStreakSingle"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"hu"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| A sebesség: {green}{3}{blue}."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta: {green}BHop{blue} {green}[x{2}]{blue} (sebesség: {green}{3}{blue})."
 	}
 
 	"BunnyHopStreakMulti"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"hu"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| A sebesség: {green}{3}{blue}."
+		"hu"		"{olive}{1}{blue} egymás után {green}{2}{blue} bhopot ugrott (sebesség: {green}{3}{blue})."
 	}
 
 	"WitchCrown"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}Witch{blue} ellen: {green}Crown{blue} ({green}{2}{blue})."
 	}
 
 	"WitchCrownPerfect"
 	{
 		"#format"	"{1:s}"
-		"hu"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}Tökéletes{blue})."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}Witch{blue} ellen: {green}Crown{blue} ({green}Tökéletes{blue})."
 	}
 
 	"WitchCrownAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"hu"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), segített {olive}{3}{blue}."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta {olive}Witch{blue} ellen: {green}Crown{blue} ({green}{2}{blue}), segített {olive}{3}{blue}."
 	}
 
 	"TankRockSkeet"
 	{
 		"#format"	"{1:s}"
-		"hu"		"{olive}{1} {green}Skeet-Rock{blue}."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta: {green}Skeet-Rock{blue}."
 	}
 
 	"TankRockSkeetMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"hu"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+		"hu"		"{olive}{1}{blue} sikeresen végrehajtotta: {green}[x{2}] Skeet-Rocks{blue}."
 	}
 
 	"TankRockHit"
 	{
 		"#format"	"{1:s}"
-		"hu"		"{olive}{1} {red}— Sziklatalálatok (Tank)."
+		"hu"		"{olive}{1}{red} találatot kapott a Tank sziklájától."
 	}
 
 	"TankRockHitMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"hu"		"{olive}{1} {red}— Sziklatalálatok (Tank): {green}×{2}{red}."
+		"hu"		"{olive}{1}{red} találatot kapott a Tank sziklájától {green}[x{2}]{red}."
 	}
 
 	"SpecialInfectedKillLead"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"hu"		"{olive}{2} {green}Ölés {blue}→ {olive}{1} {blue}({green}{3}{blue})"
+		"hu"		"{olive}{2}{blue} megölte {olive}{1}{blue} játékost ({green}{3}{blue})"
 	}
 
 	"SpecialInfectedKillLeadHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"hu"		"{olive}{2} {green}Headshot {blue}→ {olive}{1} {blue}({green}{3}{blue})"
+		"hu"		"{olive}{2}{blue} megölte {olive}{1}{blue} játékost ({green}Headshot, {3}{blue})"
 	}
 
 	"SpecialInfectedKillAssistHead"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{blue}, Assziszt: {olive}{1} {blue}({green}{2}{blue})"
+		"hu"		"{blue}, segített {olive}{1}{blue} ({green}{2}{blue})"
 	}
 
 	"SpecialInfectedKillAssistTail"
@@ -781,54 +781,54 @@
 	"BossTankHealthRemaining"
 	{
 		"#format"	"{1:s},{2:d}"
-		"hu"		"{blue}Tank {default}({olive}{1}{default}) — Maradék életerő: {green}{2}{default} HP."
+		"hu"		"{blue}Tank {default}({olive}{1}{default}) életereje {green}{2}{default} HP maradt."
 	}
 
 	"BossTankHealthRemainingTime"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"hu"		"{blue}Tank {default}({olive}{1}{default}) — Maradék életerő: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+		"hu"		"{blue}Tank {default}({olive}{1}{default}) életereje {green}{2}{default} HP maradt {blue}[{green}{3}{blue}]{default}:"
 	}
 
 	"BossTankHealthRemainingTimeRocks"
 	{
 		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
-		"hu"		"{blue}Tank {default}({olive}{1}{default}) — Maradék életerő: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Sziklák {green}{4}/{5}{blue}]{default}:"
+		"hu"		"{blue}Tank {default}({olive}{1}{default}) életereje {green}{2}{default} HP maradt {blue}[{green}{3}{blue}] [{blue}Sziklák {green}{4}/{5}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitle"
 	{
 		"#format"	"{1:s}"
-		"hu"		"{blue}Sebzés {default}→ {blue}Tank {default}({olive}{1}{default}):"
+		"hu"		"{blue}Sebzés a következő célponton: {blue}Tank {default}({olive}{1}{default}):"
 	}
 
 	"BossTankDamageTitleTime"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"{blue}Sebzés {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+		"hu"		"{blue}Sebzés a következő célponton: {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitleTimeRocks"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"hu"		"{blue}Sebzés {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Sziklák {green}{3}/{4}{blue}]{default}:"
+		"hu"		"{blue}Sebzés a következő célponton: {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Sziklák {green}{3}/{4}{blue}]{default}:"
 	}
 
 	"BossWitchHealthRemaining"
 	{
 		"#format"	"{1:d}"
-		"hu"		"{blue}Witch — Maradék életerő: {green}{1}{blue} HP."
+		"hu"		"{blue}Witch{default} életereje {green}{1}{default} HP maradt."
 	}
 
 	"BossWitchHealthRemainingIncap"
 	{
 		"#format"	"{1:s},{2:d}"
-		"hu"		"{red}Witch → {olive}{1}{red} (Incap) | Maradék életerő: {green}{2}{red} HP."
+		"hu"		"{red}A Witch földre vitte {olive}{1}{red} játékost ({green}{2} HP{red})."
 	}
 
 	"BossWitchDamageTitle"
 	{
-		"hu"		"{blue}Sebzés → Witch:"
+		"hu"		"{blue}Sebzés a következő célponton: {blue}Witch{default}:"
 	}
 
 	"BossDamageEntry"
@@ -863,12 +863,12 @@
 	"WitchKilledByTank"
 	{
 		"#format"	"{1:s}"
-		"hu"		"{blue}Tank {default}({olive}{1}{default}) — Ölés → {olive}Witch{blue}."
+		"hu"		"{blue}A Tank ({olive}{1}{blue}) megölte a {olive}Witch{blue}et."
 	}
 
 	"WitchKilledByWorld"
 	{
-		"hu"		"{olive}Witch {blue}— Környezetkárosodás okozta halálesetek."
+		"hu"		"{blue}A {olive}Witch{blue} környezeti sebzésbe halt bele."
 	}
 
 	"SurvivorSkills"
@@ -910,12 +910,12 @@
 
 	"MetricSkeetPerfect"
 	{
-		"hu"		"SkeetPerfect"
+		"hu"		"Skeet Tökéletes"
 	}
 
 	"MetricSkeetMelees"
 	{
-		"hu"		"SkeetMelees"
+		"hu"		"Skeet-Melee"
 	}
 
 	"MetricDeadstops"
@@ -925,62 +925,62 @@
 
 	"MetricJockeyJumpStops"
 	{
-		"hu"		"JockeyJumpStops"
+		"hu"		"JumpStops"
 	}
 
 	"MetricJockeySkeetMelees"
 	{
-		"hu"		"JockeySkeetMelees"
+		"hu"		"Jockey Skeet-Melee"
 	}
 
 	"MetricJockeySkeets"
 	{
-		"hu"		"JockeySkeets"
+		"hu"		"Jockey Skeets"
 	}
 
 	"MetricTongueCuts"
 	{
-		"hu"		"TongueCuts"
+		"hu"		"Nyelvvágás"
 	}
 
 	"MetricSmokerClears"
 	{
-		"hu"		"SmokerClears"
+		"hu"		"Self-Clears"
 	}
 
 	"MetricSpecialClears"
 	{
-		"hu"		"SpecialClears"
+		"hu"		"Special Clears"
 	}
 
 	"MetricBoomerPops"
 	{
-		"hu"		"BoomerPops"
+		"hu"		"Boomer Pops"
 	}
 
 	"MetricChargerLevels"
 	{
-		"hu"		"ChargerLevels"
+		"hu"		"Charger Levels"
 	}
 
 	"MetricLevelPerfect"
 	{
-		"hu"		"LevelPerfect"
+		"hu"		"Level Tökéletes"
 	}
 
 	"MetricWitchCrowns"
 	{
-		"hu"		"WitchCrowns"
+		"hu"		"Witch Crowns"
 	}
 
 	"MetricTankRockSkeets"
 	{
-		"hu"		"TankRockSkeets"
+		"hu"		"Skeet-Rocks"
 	}
 
 	"MetricBunnyHopStreaks"
 	{
-		"hu"		"BunnyHopStreaks"
+		"hu"		"BHops"
 	}
 
 	"MetricCarAlarms"
@@ -990,87 +990,87 @@
 
 	"MetricSpecialInfectedKills"
 	{
-		"hu"		"SI · Ölések"
+		"hu"		"SI: Ölések"
 	}
 
 	"MetricHunterPounces"
 	{
-		"hu"		"HunterPounces"
+		"hu"		"Hunter Pounces"
 	}
 
 	"MetricHunterPounceBest"
 	{
-		"hu"		"Hunter · Best"
+		"hu"		"Legjobb Pounce"
 	}
 
 	"MetricJockeyPounces"
 	{
-		"hu"		"JockeyPounces"
+		"hu"		"Jockey Leaps"
 	}
 
 	"MetricJockeyPounceBest"
 	{
-		"hu"		"Jockey · Best"
+		"hu"		"Legjobb Leap"
 	}
 
 	"MetricJockeyLedgeHangs"
 	{
-		"hu"		"Jockey · Perem"
+		"hu"		"Jockey: Perem"
 	}
 
 	"MetricSmokerLedgeHangs"
 	{
-		"hu"		"Smoker · Perem"
+		"hu"		"Smoker: Perem"
 	}
 
 	"MetricBoomerVomit"
 	{
-		"hu"		"Boomer · Bile"
+		"hu"		"Boomer Vomit"
 	}
 
 	"MetricBoomerVomitTargets"
 	{
-		"hu"		"Boomer · Célok"
+		"hu"		"Vomit: Eltalálva"
 	}
 
 	"MetricBoomerVomitPerfect"
 	{
-		"hu"		"Tökéletes"
+		"hu"		"Vomit (Tökéletes)"
 	}
 
 	"MetricBoomerVomitBest"
 	{
-		"hu"		"Boomer · Best"
+		"hu"		"Legjobb Vomit"
 	}
 
 	"MetricChargerInstaKills"
 	{
-		"hu"		"ChargerInstaKills"
+		"hu"		"Charger InstaKills"
 	}
 
 	"MetricChargerDeathSetups"
 	{
-		"hu"		"ChargerDeathSetups"
+		"hu"		"Death Setups"
 	}
 
 	"MetricChargerLedgeHangs"
 	{
-		"hu"		"Charger · Perem"
+		"hu"		"Charger: Perem"
 	}
 
 	"MetricChargerBowls"
 	{
-		"hu"		"ChargerBowls"
+		"hu"		"Charger Bowls"
 	}
 
 	"MetricChargerBowlTargets"
 	{
-		"hu"		"Bowl · Célok"
+		"hu"		"Bowl: Eltalálva"
 	}
 
 	"MetricChargerBowlBest"
 	{
-		"hu"		"Bowl · Best"
+		"hu"		"Legjobb Bowl"
 	}
 
 	"MetricTankRockHits"
@@ -1080,7 +1080,7 @@
 
 	"MetricTankLedgeHangs"
 	{
-		"hu"		"Tank · Perem"
+		"hu"		"Tank: Perem"
 	}
 
 	"GroupBosses"
@@ -1411,17 +1411,17 @@
 
 	"ChargerImpact"
 	{
-		"hu"		"Hatás"
+		"hu"		"Ütközés"
 	}
 
 	"ChargerSlam"
 	{
-		"hu"		"Slam"
+		"hu"		"Földhöz csapás"
 	}
 
 	"ChargerFall"
 	{
-		"hu"		"Esés"
+		"hu"		"Zuhanás"
 	}
 
 	"ChargerHeight"
@@ -1433,13 +1433,13 @@
 	"ChargerInstant"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"hu"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+		"hu"		"{olive}{1}{red} sikeresen végrehajtotta {olive}{2}{red} ellen: {green}InstaKill{red}{3}{red}."
 	}
 
 	"ChargerInstantAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"hu"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, Assziszt: {olive}{4}{red}."
+		"hu"		"{olive}{1}{red} sikeresen végrehajtotta {olive}{2}{red} ellen: {green}InstaKill{red}{3}{red}, segített {olive}{4}{red}."
 	}
 
 	"ModeNameUnknown"

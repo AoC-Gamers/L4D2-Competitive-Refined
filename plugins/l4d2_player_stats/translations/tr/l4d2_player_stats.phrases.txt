@@ -8,7 +8,7 @@
 	"PinDamageReport"
 	{
 		"#format"	"{1:N},{2:s},{3:d}"
-		"tr"		"Hasar → {red}{1}{default} ({2}): {green}{3}{default}."
+		"tr"		"{red}{1}{default} ({2}) hedefine {green}{3}{default} hasar verdin."
 	}
 
 	"StatsUnavailable"
@@ -28,7 +28,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"tr"		"Bilgi konsoluna gönderildi."
+		"tr"		"Sonuçlar konsoluna gönderildi."
 	}
 
 	"HelpHeader"
@@ -43,52 +43,52 @@
 
 	"HelpCommandMVPCurrent"
 	{
-		"tr"		"sm_stats_mvp - MVP · Tur."
+		"tr"		"sm_stats_mvp - MVP özetini gösterir (Bu tur)."
 	}
 
 	"HelpCommandMVPRank"
 	{
-		"tr"		"sm_stats_rank - Senin sıralaman ve küresel lider listesi."
+		"tr"		"sm_stats_rank - Sıralamanı ve genel sıralamayı gösterir."
 	}
 
 	"HelpCommandMVPAcc"
 	{
-		"tr"		"sm_stats_acc - İsabet oranı (Tur)."
+		"tr"		"sm_stats_acc - Atış isabet oranını gösterir (Bu tur)."
 	}
 
 	"HelpCommandMVPUtils"
 	{
-		"tr"		"sm_stats_utils - Tur · Atışlar (Molotov, Bile, Pipe Bomb)."
+		"tr"		"sm_stats_utils - Fırlatılan eşyaların istatistiklerini gösterir (Bu tur)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"tr"		"sm_stats_items - Tur · Tüketilen eşyalar (Pills, Adrenaline, Kits, Defib)."
+		"tr"		"sm_stats_items - Kullanılan sarf malzemelerini gösterir (Bu tur)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"tr"		"sm_stats_support - Tur · Destek."
+		"tr"		"sm_stats_support - Destek istatistiklerini gösterir (Bu tur)."
 	}
 
 	"HelpCommandMVPScavenge"
 	{
-		"tr"		"sm_stats_scavenge - Scavenge · Tur (Skor, Süre)."
+		"tr"		"sm_stats_scavenge - Scavenge istatistiklerini gösterir (Bu tur)."
 	}
 
 	"HelpCommandMVPInfect"
 	{
-		"tr"		"sm_stats_infect - Devre · SI (Pins, Destek)."
+		"tr"		"sm_stats_infect - Bu yarıdaki SI yakalama ve destek verileri."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"tr"		"sm_stats_tank - Devre · Tank (Hasar, Süre)."
+		"tr"		"sm_stats_tank - Her Tank oturumunun istatistiklerini gösterir (Bu yarı)."
 	}
 
 	"HelpCommandMVPHelp"
 	{
-		"tr"		"sm_stats_help - Bu yardımı konsolda göster."
+		"tr"		"sm_stats_help - Bu yardımı konsolda gösterir."
 	}
 
 	"HelpOptionalSeries"
@@ -124,54 +124,54 @@
 	"RoundMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"tr"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Hasar → SI [{green}{3}%%{blue}]"
+		"tr"		"{blue}[{olive}MVP SI{blue}] {olive}{1}{blue}: SI hedeflerine {green}{2}{blue} hasar [{green}{3}%%{blue}]"
 	}
 
 	"RoundMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"tr"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Öldürme) [{green}{3}%%{blue}]."
+		"tr"		"{blue}[{olive}MVP CI{blue}] {olive}{1}{blue}: {green}{2}{blue} CI öldürme [{green}{3}%%{blue}]."
 	}
 
 	"RoundLVPFF"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"tr"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"tr"		"{blue}[{olive}LVP FF{blue}] {olive}{1}{blue}: {green}{2}{blue} FF hasarı [{green}{3}%%{blue}]."
 	}
 
 	"RoundNoFF"
 	{
-		"tr"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+		"tr"		"{blue}[{olive}LVP FF{blue}] {green}Dost ateşi yok."
 	}
 
 	"RoundMVPInfected"
 	{
 		"#format"	"{1:s},{2:d}"
-		"tr"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+		"tr"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue}: {green}{2}{blue} yakalama hasarı."
 	}
 
 	"RoundSupportInfected"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"tr"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Asit hasarı."
+		"tr"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue}: {green}{2}{blue} kusma ve {green}{3}{blue} asit hasarı."
 	}
 
 	"YourRankDamage"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"tr"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Hasar [{green}{3}%%{blue}]."
+		"tr"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue}: toplam {green}{2}{blue} hasar [{green}{3}%%{blue}]."
 	}
 
 	"YourRankCommon"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"tr"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Öldürme) [{green}{3}%%{blue}]."
+		"tr"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue}: {green}{2}{blue} CI öldürme [{green}{3}%%{blue}]."
 	}
 
 	"YourRankFF"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"tr"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"tr"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue}: {green}{2}{blue} FF hasarı [{green}{3}%%{blue}]."
 	}
 
 	"HistoryTitleCampaignMap"
@@ -326,7 +326,7 @@
 	"PanelTitleBossDamageDetail"
 	{
 		"#format"	"{1:s},{2:d}"
-		"tr"		"{1} - Hasar → Tank/Witch -- Tur {2}"
+		"tr"		"{1} - Tank/Witch hedefine verilen hasar -- Tur {2}"
 	}
 
 	"PanelTotalsInfectedSupport"
@@ -503,24 +503,24 @@
 	"PanelMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"tr"		"CI MVP: {1} ({2}, {3}%%)"
+		"tr"		"MVP CI: {1} ({2}, {3}%%)"
 	}
 
 	"PanelFFLVPNone"
 	{
-		"tr"		"FF LVP: Yok"
+		"tr"		"LVP FF: Yok"
 	}
 
 	"PanelFFLVP"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"tr"		"FF LVP: {1} ({2}, {3}%%)"
+		"tr"		"LVP FF: {1} ({2}, {3}%%)"
 	}
 
 	"PanelMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"tr"		"MVP SI: {1} — {2} Hasar → SI [{3}%%]"
+		"tr"		"MVP SI: {1}: SI hedeflerine {2} hasar [{3}%%]"
 	}
 
 	"ColumnRound"
@@ -550,7 +550,7 @@
 
 	"ColumnCommon"
 	{
-		"tr"		"CI · Öldürme"
+		"tr"		"CI kill"
 	}
 
 	"ColumnSpecialInfected"
@@ -565,7 +565,7 @@
 
 	"ColumnFriendlyFire"
 	{
-		"tr"		"Arkadaş Ateşi"
+		"tr"		"Dost ateşi"
 	}
 
 	"PanelLegendDamageKill"
@@ -605,7 +605,7 @@
 
 	"ColumnKits"
 	{
-		"tr"		"İlk yardım çantası"
+		"tr"		"Kits"
 	}
 
 	"ColumnPills"
@@ -660,7 +660,7 @@
 
 	"ColumnIgnited"
 	{
-		"tr"		"Yakılan zombiler"
+		"tr"		"Yakılanlar"
 	}
 
 	"ColumnSmoker"
@@ -785,7 +785,7 @@
 
 	"ColumnPlayers"
 	{
-		"tr"		"Oyuncular · Bile"
+		"tr"		"Oyuncular"
 	}
 
 	"ColumnTank"
@@ -940,7 +940,7 @@
 	"DuelSkeets"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"tr"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+		"tr"		"{olive}{1}{default} normal | {olive}{2}{default} yaralı Hunter | {olive}{3}{default} Deadstops"
 	}
 
 	"DuelShots"
@@ -952,7 +952,7 @@
 	"DuelPellets"
 	{
 		"#format"	"{1:d}"
-		"tr"		" | Shotgun ({blue}{1}%%{default})"
+		"tr"		" | saçmalar ({blue}{1}%%{default})"
 	}
 
 	"DuelMelee"

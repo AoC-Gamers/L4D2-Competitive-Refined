@@ -13,13 +13,13 @@
 	"SkillsSummaryHeader"
 	{
 		"#format"	"{1:s}"
-		"fi"		"Taidot tässä kartassa — {olive}{1}{default}:"
+		"fi"		"Pelaajan {olive}{1}{default} suoritukset tällä kartalla:"
 	}
 
 	"SkillsSummaryEmpty"
 	{
 		"#format"	"{1:s}"
-		"fi"		"Tässä kartassa ei ole merkitty taitoja — {olive}{1}{default}."
+		"fi"		"Pelaajalla {olive}{1}{default} ei vielä ole suorituksia tällä kartalla."
 	}
 
 	"SkillsComparableTableUnavailable"
@@ -29,7 +29,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"fi"		"Tiedot lähetettiin ohjaimellesi."
+		"fi"		"Tulokset lähetettiin konsoliin."
 	}
 
 	"SkillsStatsUsage"
@@ -69,7 +69,7 @@
 
 	"SkillsLabelTongueCut"
 	{
-		"fi"		"TongueCut"
+		"fi"		"Kielen katkaisu"
 	}
 
 	"SkillsLabelSelfClear"
@@ -145,631 +145,631 @@
 	"ShoveAttempt"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+		"fi"		"{olive}{1}{blue} yritti tönäistä pelaajaa {olive}{2}{blue}."
 	}
 
 	"SkeetSingleShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), avustajana {olive}{5}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet{blue} pelaajaa {olive}{2}{blue} vastaan ({green}{3}/{4}{blue}), apuna {olive}{5}{blue}."
 	}
 
 	"SkeetMultiShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), avustajana {olive}{5}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet{blue} pelaajaa {olive}{2}{blue} vastaan ({green}{3}/{4}{blue}), apuna {olive}{5}{blue}."
 	}
 
 	"SkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet{blue} pelaajaa {olive}{2}{blue} vastaan ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet{blue} pelaajaa {olive}{2}{blue} vastaan ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet-Melee{blue} pelaajaa {olive}{2}{blue} vastaan."
 	}
 
 	"SkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Täydellinen{blue})."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet-Melee{blue} pelaajaa {olive}{2}{blue} vastaan ({green}Täydellinen{blue})."
 	}
 
 	"SkeetMeleeStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet-Melee{blue} pelaajaa {olive}{2}{blue} vastaan ({green}{3}{blue})."
 	}
 
 	"SkeetMeleeStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"fi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), avustajana {olive}{4}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet-Melee{blue} pelaajaa {olive}{2}{blue} vastaan ({green}{3}{blue}), apuna {olive}{4}{blue}."
 	}
 
 	"HunterSkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Ase: {green}{3} {blue}({green}{4}{blue})."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet{blue} pelaajaa {olive}{2}{blue} vastaan aseella {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Ase: {green}{3} {blue}({green}Täydellinen{blue})."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet{blue} pelaajaa {olive}{2}{blue} vastaan aseella {green}{3}{blue} ({green}Täydellinen{blue})."
 	}
 
 	"HunterSkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"fi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Ase: {green}{3} {blue}({green}{4}{blue})."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet Headshot{blue} pelaajaa {olive}{2}{blue} vastaan aseella {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Ase: {green}{3} {blue}({green}{4}{blue}), avustajana {olive}{5}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet{blue} pelaajaa {olive}{2}{blue} vastaan aseella {green}{3}{blue} ({green}{4}{blue}), apuna {olive}{5}{blue}."
 	}
 
 	"HunterSkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"fi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Ase: {green}{3} {blue}({green}{4}{blue}), avustajana {olive}{5}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet Headshot{blue} {olive}{2}{blue} vastaan aseella {green}{3}{blue} ({green}{4}{blue}), apuna {olive}{5}{blue}."
 	}
 
 	"PerfectSkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Täydellinen{blue})."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet{blue} pelaajaa {olive}{2}{blue} vastaan ({green}Täydellinen{blue})."
 	}
 
 	"PerfectSkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Täydellinen{blue})."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet{blue} pelaajaa {olive}{2}{blue} vastaan ({green}Täydellinen{blue})."
 	}
 
 	"HunterDeadstop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Deadstop{blue} pelaajaa {olive}{2}{blue} vastaan."
 	}
 
 	"HunterHighPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"fi"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, Korkeus: {green}{4}{red})."
+		"fi"		"{olive}{1}{red} teki tempun {green}HighPounce{red} pelaajaa {olive}{2}{red} vastaan ({green}{3} Dmg{red}, korkeus: {green}{4}{red})."
 	}
 
 	"HunterIncapPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"fi"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — Kohde on jo maassa {red}({green}{3} Dmg{red}, Korkeus: {green}{4}{red})."
+		"fi"		"{olive}{1}{red} yritti {green}HighPouncea{red} pelaajaan {olive}{2}{red}, kohde jo maassa ({green}{3} Dmg{red}, korkeus: {green}{4}{red})."
 	}
 
 	"JockeyHighLeap"
 	{
 		"#format"	"{1:s},{2:s},{3:.0f}"
-		"fi"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(Korkeus: {green}{3}{red})."
+		"fi"		"{olive}{1}{red} teki tempun {green}HighLeap{red} pelaajaa {olive}{2}{red} vastaan ({red}korkeus: {green}{3}{red})."
 	}
 
 	"SmokerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {red}→ {olive}{2} {red}(Roikkuu reunalla)"
+		"fi"		"{olive}{1}{red} jätti pelaajan {olive}{2}{red} roikkumaan reunalle."
 	}
 
 	"JockeyLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {red}→ {olive}{2} {red}(Roikkuu reunalla)"
+		"fi"		"{olive}{1}{red} jätti pelaajan {olive}{2}{red} roikkumaan reunalle."
 	}
 
 	"JockeyJumpStop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}JumpStop{blue} pelaajaa {olive}{2}{blue} vastaan."
 	}
 
 	"JockeySkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet-Melee{blue} pelaajaa {olive}{2}{blue} vastaan."
 	}
 
 	"JockeySkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Täydellinen{blue})."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet-Melee{blue} pelaajaa {olive}{2}{blue} vastaan ({green}Täydellinen{blue})."
 	}
 
 	"JockeySkeet"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet{blue} pelaajaa {olive}{2}{blue} vastaan ({green}{3}{blue})."
 	}
 
 	"JockeySkeetPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Täydellinen{blue})."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet{blue} pelaajaa {olive}{2}{blue} vastaan ({green}Täydellinen{blue})."
 	}
 
 	"JockeySkeetAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), avustajana {olive}{4}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet{blue} pelaajaa {olive}{2}{blue} vastaan ({green}{3}{blue}), apuna {olive}{4}{blue}."
 	}
 
 	"JockeySkeetHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet Headshot{blue} pelaajaa {olive}{2}{blue} vastaan ({green}{3}{blue})."
 	}
 
 	"JockeySkeetHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"fi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), avustajana {olive}{4}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet Headshot{blue} pelaajaa {olive}{2}{blue} vastaan ({green}{3}{blue}), apuna {olive}{4}{blue}."
 	}
 
 	"JockeySkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Ase: {green}{3} {blue}({green}{4}{blue})."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet{blue} pelaajaa {olive}{2}{blue} vastaan aseella {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Ase: {green}{3} {blue}({green}Täydellinen{blue})."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet{blue} pelaajaa {olive}{2}{blue} vastaan aseella {green}{3}{blue} ({green}Täydellinen{blue})."
 	}
 
 	"JockeySkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Ase: {green}{3} {blue}({green}{4}{blue}), avustajana {olive}{5}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet{blue} pelaajaa {olive}{2}{blue} vastaan aseella {green}{3}{blue} ({green}{4}{blue}), apuna {olive}{5}{blue}."
 	}
 
 	"JockeySkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"fi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Ase: {green}{3} {blue}({green}{4}{blue})."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet Headshot{blue} pelaajaa {olive}{2}{blue} vastaan aseella {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"fi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Ase: {green}{3} {blue}({green}{4}{blue}), avustajana {olive}{5}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet Headshot{blue} {olive}{2}{blue} vastaan aseella {green}{3}{blue} ({green}{4}{blue}), apuna {olive}{5}{blue}."
 	}
 
 	"SpecialPinClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fi"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, Pelastettu: {olive}{3}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}SpecialClear{blue} {olive}{2}{blue} vastaan ja vapautti {olive}{3}{blue}."
 	}
 
 	"SpecialPinClearShove"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fi"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, Pelastettu: {olive}{3}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}SpecialClear-Shove{blue} {olive}{2}{blue} vastaan ja vapautti {olive}{3}{blue}."
 	}
 
 	"SpecialPinClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"fi"		"{olive}{1} {blue}Tappo → {olive}{2} {blue}({green}{3}{blue}), Pelastettu: {olive}{4}{blue}."
+		"fi"		"{olive}{1}{blue} tappoi pelaajan {olive}{2}{blue} ({green}{3}{blue}) ja vapautti pelaajan {olive}{4}{blue}."
 	}
 
 	"SpecialPinClearKillHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"fi"		"{olive}{1} {blue}Tappo → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), Pelastettu: {olive}{4}{blue}."
+		"fi"		"{olive}{1}{blue} tappoi pelaajan {olive}{2}{blue} ({green}Headshot, {3}{blue}) ja vapautti pelaajan {olive}{4}{blue}."
 	}
 
 	"SmokerSpecialPinClearShot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fi"		"{olive}{1} {green}TongueCut {blue}(laukaus) → {olive}{2} {blue}| Pelastettu: {olive}{3}{blue}."
+		"fi"		"{olive}{1}{blue} ampui pelaajan {olive}{2}{blue} kielen poikki ja vapautti pelaajan {olive}{3}{blue}."
 	}
 
 	"SmokerSpecialPinClearCut"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fi"		"{olive}{1} {green}TongueCut {blue}(lähitaistelu) → {olive}{2} {blue}| Pelastettu: {olive}{3}{blue}."
+		"fi"		"{olive}{1}{blue} katkaisi pelaajan {olive}{2}{blue} kielen ja vapautti pelaajan {olive}{3}{blue}."
 	}
 
 	"SmokerTongueCut"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+		"fi"		"{olive}{1}{blue} katkaisi pelaajan {olive}{2}{blue} kielen."
 	}
 
 	"SmokerTongueCutShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(Laukaus)."
+		"fi"		"{olive}{1}{blue} ampui pelaajan {olive}{2}{blue} kielen poikki."
 	}
 
 	"SmokerTongueCutWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"fi"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue} · Ase: {olive}{3}{blue}."
+		"fi"		"{olive}{1}{blue} katkaisi pelaajan {olive}{2}{blue} kielen aseella {green}{3}{blue}."
 	}
 
 	"SmokerSelfClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"fi"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"fi"		"{olive}{1}{blue} irtautui pelaajan {olive}{2}{blue} otteesta ({green}{3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearKillAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"fi"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), avustajana {olive}{5}{blue}."
+		"fi"		"{olive}{1}{blue} irtautui pelaajan {olive}{2}{blue} otteesta ({green}{3}/{4}{blue}), apuna {olive}{5}{blue}."
 	}
 
 	"SmokerSelfClearHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"fi"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"fi"		"{olive}{1}{blue} irtautui pelaajan {olive}{2}{blue} otteesta ({green}Headshot, {3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"fi"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), avustajana {olive}{5}{blue}."
+		"fi"		"{olive}{1}{blue} irtautui pelaajan {olive}{2}{blue} otteesta ({green}Headshot, {3}/{4}{blue}), apuna {olive}{5}{blue}."
 	}
 
 	"SmokerSelfClearShove"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+		"fi"		"{olive}{1}{blue} vapautui tönäisemällä pelaajaa {olive}{2}{blue}."
 	}
 
 	"SmokerSelfClearShoveAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fi"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, avustajana {olive}{3}{blue}."
+		"fi"		"{olive}{1}{blue} vapautui tönäisemällä pelaajaa {olive}{2}{blue}, apuna {olive}{3}{blue}."
 	}
 
 	"BoomerPopBot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+		"fi"		"{olive}{1}{blue} räjäytti {olive}Boomerin (AI){blue} ajassa {green}{2} s{blue}."
 	}
 
 	"BoomerPopBotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fi"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, avustajana {olive}{3}{blue}."
+		"fi"		"{olive}{1}{blue} räjäytti {olive}Boomerin (AI){blue} ajassa {green}{2} s{blue}, apuna {olive}{3}{blue}."
 	}
 
 	"BoomerPopBotHeadshot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+		"fi"		"{olive}{1}{blue} räjäytti {olive}Boomerin (AI){blue} ajassa {green}{2} s{blue} ({green}Headshot{blue})."
 	}
 
 	"BoomerPopBotHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fi"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, avustajana {olive}{3}{blue}."
+		"fi"		"{olive}{1}{blue} räjäytti {olive}Boomerin (AI){blue} ajassa {green}{2} s{blue} ({green}Headshot{blue}), apuna {olive}{3}{blue}."
 	}
 
 	"BoomerPopPlayer"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fi"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+		"fi"		"{olive}{1}{blue} räjäytti pelaajan {olive}{2}{blue} ajassa {green}{3} s{blue}."
 	}
 
 	"BoomerPopPlayerAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"fi"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, avustajana {olive}{4}{blue}."
+		"fi"		"{olive}{1}{blue} räjäytti pelaajan {olive}{2}{blue} ajassa {green}{3} s{blue}, apuna {olive}{4}{blue}."
 	}
 
 	"BoomerPopPlayerHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fi"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+		"fi"		"{olive}{1}{blue} räjäytti pelaajan {olive}{2}{blue} ajassa {green}{3} s{blue} ({green}Headshot{blue})."
 	}
 
 	"BoomerPopPlayerHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"fi"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, avustajana {olive}{4}{blue}."
+		"fi"		"{olive}{1}{blue} räjäytti pelaajan {olive}{2}{blue} ajassa {green}{3} s{blue} ({green}Headshot{blue}), apuna {olive}{4}{blue}."
 	}
 
 	"BoomerVomitLandedSingle"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fi"		"{olive}{1} {red}— Selviytyjät · Bile: {green}{2}{red}."
+		"fi"		"{olive}{1}{red} oksensi {green}{2}{red} selviytyjän päälle."
 	}
 
 	"BoomerVomitLandedMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fi"		"{olive}{1} {red}— Selviytyjät · Bile: {green}{2}{red}."
+		"fi"		"{olive}{1}{red} oksensi {green}{2}{red} selviytyjän päälle."
 	}
 
 	"ChargerLevel"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Level{blue} pelaajaa {olive}{2}{blue} vastaan."
 	}
 
 	"ChargerLevelClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Pelastettu: {olive}{3}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Level{blue} pelaajaa {olive}{2}{blue} vastaan ja vapautti pelaajan {olive}{3}{blue}."
 	}
 
 	"ChargerLevelAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, avustajana {olive}{3}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Level{blue} pelaajaa {olive}{2}{blue} vastaan, apuna {olive}{3}{blue}."
 	}
 
 	"ChargerLevelAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"fi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Pelastettu: {olive}{3}{blue}, avustajana {olive}{4}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Level{blue} {olive}{2}{blue} vastaan ja vapautti {olive}{3}{blue}, apuna {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fi"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Level{blue} pelaajaa {olive}{2}{blue} vastaan ({green}{3}{blue})."
 	}
 
 	"ChargerLevelStatClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"fi"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Pelastettu: {olive}{4}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Level{blue} pelaajaa {olive}{2}{blue} vastaan ({green}{3}{blue}) ja vapautti pelaajan {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"fi"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), avustajana {olive}{4}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Level{blue} pelaajaa {olive}{2}{blue} vastaan ({green}{3}{blue}), apuna {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStatAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
-		"fi"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Pelastettu: {olive}{4}{blue}, avustajana {olive}{5}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Level{blue} {olive}{2}{blue} vastaan ({green}{3}{blue}) ja vapautti {olive}{4}{blue}, apuna {olive}{5}{blue}."
 	}
 
 	"ChargerLevelPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}Täydellinen{blue})."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Level{blue} pelaajaa {olive}{2}{blue} vastaan ({green}Täydellinen{blue})."
 	}
 
 	"ChargerLevelPerfectClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Pelastettu: {olive}{3}{blue} ({green}Täydellinen{blue})."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Level{blue} {olive}{2}{blue} vastaan ({green}Täydellinen{blue}) ja vapautti {olive}{3}{blue}."
 	}
 
 	"ChargerBowl"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fi"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Bowl{blue} pelaajaa {olive}{2}{blue} vastaan."
 	}
 
 	"ChargerBowlPair"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fi"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Bowl{blue} pelaajaa {olive}{2}{blue} ja {olive}{3}{blue} vastaan."
 	}
 
 	"ChargerBowlTeam"
 	{
 		"#format"	"{1:s}"
-		"fi"		"{olive}{1} {green}Bowl {blue}→ {green}Koko tiimi{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Bowl{blue} {green}koko joukkuetta{blue} vastaan."
 	}
 
 	"ChargerClawSummary"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"fi"		"{olive}{1} {blue}— Kynsi · Osumat: {green}{2} {blue}| {olive}{3}{blue}."
+		"fi"		"{olive}{1}{blue} osui kynsillä {green}{2}{blue} kertaa: {olive}{3}{blue}."
 	}
 
 	"SkillAssistSuffix"
 	{
 		"#format"	"{1:s}"
-		"fi"		"{blue}, avustajana {olive}{1}{blue}."
+		"fi"		"{blue}, apuna {olive}{1}{blue}."
 	}
 
 	"ChargerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {red}→ {olive}{2} {red}(Roikkuu reunalla)"
+		"fi"		"{olive}{1}{red} jätti pelaajan {olive}{2}{red} roikkumaan reunalle."
 	}
 
 	"ChargerDeathSetupIncap"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+		"fi"		"{olive}{1}{red} kaatoi pelaajan {olive}{2}{red}."
 	}
 
 	"TankLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {red}→ {olive}{2} {red}(Roikkuu reunalla)"
+		"fi"		"{olive}{1}{red} jätti pelaajan {olive}{2}{red} roikkumaan reunalle."
 	}
 
 	"CarAlarmTriggered"
 	{
 		"#format"	"{1:s}"
-		"fi"		"{olive}{1} {blue}— {green}Autohälytin{blue}."
+		"fi"		"{olive}{1}{blue} laukaisi {green}auton hälyttimen{blue}."
 	}
 
 	"CarAlarmHit"
 	{
 		"#format"	"{1:s}"
-		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Vaikutukset)."
+		"fi"		"{olive}{1}{blue} laukaisi {green}auton hälyttimen{blue} (osuma)."
 	}
 
 	"CarAlarmHitAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Vaikutukset) ← {olive}{2}{blue}."
+		"fi"		"{olive}{1}{blue} laukaisi {green}auton hälyttimen{blue} (osuma) pelaajan {olive}{2}{blue} takia."
 	}
 
 	"CarAlarmHitIndirect"
 	{
 		"#format"	"{1:s}"
-		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Välillinen osuma)."
+		"fi"		"{olive}{1}{blue} laukaisi {green}auton hälyttimen{blue} (osuma, epäsuorasti)."
 	}
 
 	"CarAlarmHitForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Välillinen osuma) ← {olive}{2}{blue}."
+		"fi"		"{olive}{1}{blue} laukaisi {green}auton hälyttimen{blue} (osuma, epäsuorasti) pelaajan {olive}{2}{blue} takia."
 	}
 
 	"CarAlarmTouched"
 	{
 		"#format"	"{1:s}"
-		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Yhteydenotto)."
+		"fi"		"{olive}{1}{blue} laukaisi {green}auton hälyttimen{blue} (kosketus)."
 	}
 
 	"CarAlarmTouchedAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Yhteydenotto) ← {olive}{2}{blue}."
+		"fi"		"{olive}{1}{blue} laukaisi {green}auton hälyttimen{blue} (kosketus) pelaajan {olive}{2}{blue} takia."
 	}
 
 	"CarAlarmTouchedIndirect"
 	{
 		"#format"	"{1:s}"
-		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Välillinen yhteys)."
+		"fi"		"{olive}{1}{blue} laukaisi {green}auton hälyttimen{blue} (kosketus, epäsuorasti)."
 	}
 
 	"CarAlarmTouchedForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Välillinen yhteys) ← {olive}{2}{blue}."
+		"fi"		"{olive}{1}{blue} laukaisi {green}auton hälyttimen{blue} (kosketus, epäsuorasti) pelaajan {olive}{2}{blue} takia."
 	}
 
 	"CarAlarmExplosion"
 	{
 		"#format"	"{1:s}"
-		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Explosion)."
+		"fi"		"{olive}{1}{blue} laukaisi {green}auton hälyttimen{blue} (räjähdys)."
 	}
 
 	"CarAlarmExplosionAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Explosion) ← {olive}{2}{blue}."
+		"fi"		"{olive}{1}{blue} laukaisi {green}auton hälyttimen{blue} (räjähdys) pelaajan {olive}{2}{blue} takia."
 	}
 
 	"CarAlarmExplosionIndirect"
 	{
 		"#format"	"{1:s}"
-		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Välillinen räjähdys)."
+		"fi"		"{olive}{1}{blue} laukaisi {green}auton hälyttimen{blue} (räjähdys, epäsuorasti)."
 	}
 
 	"CarAlarmExplosionForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Välillinen räjähdys) ← {olive}{2}{blue}."
+		"fi"		"{olive}{1}{blue} laukaisi {green}auton hälyttimen{blue} (räjähdys, epäsuorasti) pelaajan {olive}{2}{blue} takia."
 	}
 
 	"CarAlarmBoomer"
 	{
 		"#format"	"{1:s}"
-		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}← {olive}Boomer{blue}."
+		"fi"		"{olive}{1}{blue} laukaisi {green}auton hälyttimen{blue} pelaajan {olive}Boomer{blue} takia."
 	}
 
 	"CarAlarmBoomerAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}← {olive}{2}{blue}."
+		"fi"		"{olive}{1}{blue} laukaisi {green}auton hälyttimen{blue} pelaajan {olive}{2}{blue} takia."
 	}
 
 	"BunnyHopStreakSingle"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"fi"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Nopeus: {green}{3}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}BHop{blue} {green}[x{2}]{blue} (nopeus: {green}{3}{blue})."
 	}
 
 	"BunnyHopStreakMulti"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"fi"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Nopeus: {green}{3}{blue}."
+		"fi"		"{olive}{1}{blue} teki {green}{2}{blue} bhopia peräkkäin (nopeus: {green}{3}{blue})."
 	}
 
 	"WitchCrown"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Crown{blue} {olive}Witch{blue}iä vastaan ({green}{2}{blue})."
 	}
 
 	"WitchCrownPerfect"
 	{
 		"#format"	"{1:s}"
-		"fi"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}Täydellinen{blue})."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Crown{blue} {olive}Witch{blue}iä vastaan ({green}Täydellinen{blue})."
 	}
 
 	"WitchCrownAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fi"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), avustajana {olive}{3}{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Crown{blue} {olive}Witch{blue}iä vastaan ({green}{2}{blue}), apuna {olive}{3}{blue}."
 	}
 
 	"TankRockSkeet"
 	{
 		"#format"	"{1:s}"
-		"fi"		"{olive}{1} {green}Skeet-Rock{blue}."
+		"fi"		"{olive}{1}{blue} teki tempun {green}Skeet-Rock{blue}."
 	}
 
 	"TankRockSkeetMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fi"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+		"fi"		"{olive}{1}{blue} teki {green}[x{2}] Skeet-Rocks{blue}."
 	}
 
 	"TankRockHit"
 	{
 		"#format"	"{1:s}"
-		"fi"		"{olive}{1} {red}— Kiviosumat (Tank)."
+		"fi"		"{olive}{1}{red} sai osuman Tankin kivestä."
 	}
 
 	"TankRockHitMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fi"		"{olive}{1} {red}— Kiviosumat (Tank): {green}×{2}{red}."
+		"fi"		"{olive}{1}{red} sai osumia Tankin kivistä {green}[x{2}]{red}."
 	}
 
 	"SpecialInfectedKillLead"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fi"		"{olive}{2} {green}Tappo {blue}→ {olive}{1} {blue}({green}{3}{blue})"
+		"fi"		"{olive}{2}{blue} tappoi pelaajan {olive}{1}{blue} ({green}{3}{blue})"
 	}
 
 	"SpecialInfectedKillLeadHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fi"		"{olive}{2} {green}Headshot {blue}→ {olive}{1} {blue}({green}{3}{blue})"
+		"fi"		"{olive}{2}{blue} tappoi pelaajan {olive}{1}{blue} ({green}Headshot, {3}{blue})"
 	}
 
 	"SpecialInfectedKillAssistHead"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{blue}, Avustus: {olive}{1} {blue}({green}{2}{blue})"
+		"fi"		"{blue}, apuna {olive}{1}{blue} ({green}{2}{blue})"
 	}
 
 	"SpecialInfectedKillAssistTail"
@@ -781,54 +781,54 @@
 	"BossTankHealthRemaining"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fi"		"{blue}Tank {default}({olive}{1}{default}) — Terveyttä jäljellä: {green}{2}{default} HP."
+		"fi"		"{blue}Kohteelle {blue}Tank {default}({olive}{1}{default}) jäi {green}{2}{default} HP."
 	}
 
 	"BossTankHealthRemainingTime"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"fi"		"{blue}Tank {default}({olive}{1}{default}) — Terveyttä jäljellä: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+		"fi"		"{blue}Kohteelle {blue}Tank {default}({olive}{1}{default}) jäi {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
 	}
 
 	"BossTankHealthRemainingTimeRocks"
 	{
 		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
-		"fi"		"{blue}Tank {default}({olive}{1}{default}) — Terveyttä jäljellä: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Kivet {green}{4}/{5}{blue}]{default}:"
+		"fi"		"{blue}Kohteelle {blue}Tank {default}({olive}{1}{default}) jäi {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Kivet {green}{4}/{5}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitle"
 	{
 		"#format"	"{1:s}"
-		"fi"		"{blue}Vahinko {default}→ {blue}Tank {default}({olive}{1}{default}):"
+		"fi"		"{blue}Vahinko kohteelle {blue}Tank {default}({olive}{1}{default}):"
 	}
 
 	"BossTankDamageTitleTime"
 	{
 		"#format"	"{1:s},{2:s}"
-		"fi"		"{blue}Vahinko {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+		"fi"		"{blue}Vahinko kohteelle {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitleTimeRocks"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"fi"		"{blue}Vahinko {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Kivet {green}{3}/{4}{blue}]{default}:"
+		"fi"		"{blue}Vahinko kohteelle {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Kivet {green}{3}/{4}{blue}]{default}:"
 	}
 
 	"BossWitchHealthRemaining"
 	{
 		"#format"	"{1:d}"
-		"fi"		"{blue}Witch — Terveyttä jäljellä: {green}{1}{blue} HP."
+		"fi"		"{blue}Kohteelle {blue}Witch{default} jäi {green}{1}{default} HP."
 	}
 
 	"BossWitchHealthRemainingIncap"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fi"		"{red}Witch → {olive}{1}{red} (Incap) | Terveyttä jäljellä: {green}{2}{red} HP."
+		"fi"		"{red}Witch kaatoi pelaajan {olive}{1}{red} ({green}{2} HP{red})."
 	}
 
 	"BossWitchDamageTitle"
 	{
-		"fi"		"{blue}Vahinko → Witch:"
+		"fi"		"{blue}Vahinko kohteelle {blue}Witch{default}:"
 	}
 
 	"BossDamageEntry"
@@ -863,12 +863,12 @@
 	"WitchKilledByTank"
 	{
 		"#format"	"{1:s}"
-		"fi"		"{blue}Tank {default}({olive}{1}{default}) — Tappo → {olive}Witch{blue}."
+		"fi"		"{blue}Tank ({olive}{1}{blue}) tappoi {olive}Witch{blue}in."
 	}
 
 	"WitchKilledByWorld"
 	{
-		"fi"		"{olive}Witch {blue}— Ympäristövahinkojen aiheuttamat kuolemat."
+		"fi"		"{olive}Witch{blue} kuoli ympäristövahinkoon."
 	}
 
 	"SurvivorSkills"
@@ -910,12 +910,12 @@
 
 	"MetricSkeetPerfect"
 	{
-		"fi"		"SkeetPerfect"
+		"fi"		"Skeet Täydellinen"
 	}
 
 	"MetricSkeetMelees"
 	{
-		"fi"		"SkeetMelees"
+		"fi"		"Skeet-Melee"
 	}
 
 	"MetricDeadstops"
@@ -925,62 +925,62 @@
 
 	"MetricJockeyJumpStops"
 	{
-		"fi"		"JockeyJumpStops"
+		"fi"		"JumpStops"
 	}
 
 	"MetricJockeySkeetMelees"
 	{
-		"fi"		"JockeySkeetMelees"
+		"fi"		"Jockey Skeet-Melee"
 	}
 
 	"MetricJockeySkeets"
 	{
-		"fi"		"JockeySkeets"
+		"fi"		"Jockey Skeets"
 	}
 
 	"MetricTongueCuts"
 	{
-		"fi"		"TongueCuts"
+		"fi"		"Kielen katkaisu"
 	}
 
 	"MetricSmokerClears"
 	{
-		"fi"		"SmokerClears"
+		"fi"		"Self-Clears"
 	}
 
 	"MetricSpecialClears"
 	{
-		"fi"		"SpecialClears"
+		"fi"		"Special Clears"
 	}
 
 	"MetricBoomerPops"
 	{
-		"fi"		"BoomerPops"
+		"fi"		"Boomer Pops"
 	}
 
 	"MetricChargerLevels"
 	{
-		"fi"		"ChargerLevels"
+		"fi"		"Charger Levels"
 	}
 
 	"MetricLevelPerfect"
 	{
-		"fi"		"LevelPerfect"
+		"fi"		"Level Täydellinen"
 	}
 
 	"MetricWitchCrowns"
 	{
-		"fi"		"WitchCrowns"
+		"fi"		"Witch Crowns"
 	}
 
 	"MetricTankRockSkeets"
 	{
-		"fi"		"TankRockSkeets"
+		"fi"		"Skeet-Rocks"
 	}
 
 	"MetricBunnyHopStreaks"
 	{
-		"fi"		"BunnyHopStreaks"
+		"fi"		"BHops"
 	}
 
 	"MetricCarAlarms"
@@ -990,87 +990,87 @@
 
 	"MetricSpecialInfectedKills"
 	{
-		"fi"		"SI · Tapot"
+		"fi"		"SI: Tapot"
 	}
 
 	"MetricHunterPounces"
 	{
-		"fi"		"HunterPounces"
+		"fi"		"Hunter Pounces"
 	}
 
 	"MetricHunterPounceBest"
 	{
-		"fi"		"Hunter · Best"
+		"fi"		"Paras Pounce"
 	}
 
 	"MetricJockeyPounces"
 	{
-		"fi"		"JockeyPounces"
+		"fi"		"Jockey Leaps"
 	}
 
 	"MetricJockeyPounceBest"
 	{
-		"fi"		"Jockey · Best"
+		"fi"		"Paras Leap"
 	}
 
 	"MetricJockeyLedgeHangs"
 	{
-		"fi"		"Jockey · Reuna"
+		"fi"		"Jockey: Reuna"
 	}
 
 	"MetricSmokerLedgeHangs"
 	{
-		"fi"		"Smoker · Reuna"
+		"fi"		"Smoker: Reuna"
 	}
 
 	"MetricBoomerVomit"
 	{
-		"fi"		"Boomer · Bile"
+		"fi"		"Boomer Vomit"
 	}
 
 	"MetricBoomerVomitTargets"
 	{
-		"fi"		"Boomer · Tavoitteet"
+		"fi"		"Vomit: Osuneet"
 	}
 
 	"MetricBoomerVomitPerfect"
 	{
-		"fi"		"Täydellinen"
+		"fi"		"Vomit (Perfect)"
 	}
 
 	"MetricBoomerVomitBest"
 	{
-		"fi"		"Boomer · Best"
+		"fi"		"Paras Vomit"
 	}
 
 	"MetricChargerInstaKills"
 	{
-		"fi"		"ChargerInstaKills"
+		"fi"		"Charger InstaKills"
 	}
 
 	"MetricChargerDeathSetups"
 	{
-		"fi"		"ChargerDeathSetups"
+		"fi"		"Death Setups"
 	}
 
 	"MetricChargerLedgeHangs"
 	{
-		"fi"		"Charger · Reuna"
+		"fi"		"Charger: Reuna"
 	}
 
 	"MetricChargerBowls"
 	{
-		"fi"		"ChargerBowls"
+		"fi"		"Charger Bowls"
 	}
 
 	"MetricChargerBowlTargets"
 	{
-		"fi"		"Bowl · Tavoitteet"
+		"fi"		"Bowl: Osuneet"
 	}
 
 	"MetricChargerBowlBest"
 	{
-		"fi"		"Bowl · Best"
+		"fi"		"Paras Bowl"
 	}
 
 	"MetricTankRockHits"
@@ -1080,7 +1080,7 @@
 
 	"MetricTankLedgeHangs"
 	{
-		"fi"		"Tank · Reuna"
+		"fi"		"Tank: Reuna"
 	}
 
 	"GroupBosses"
@@ -1411,17 +1411,17 @@
 
 	"ChargerImpact"
 	{
-		"fi"		"Vaikutukset"
+		"fi"		"Törmäys"
 	}
 
 	"ChargerSlam"
 	{
-		"fi"		"Slam"
+		"fi"		"Isku maahan"
 	}
 
 	"ChargerFall"
 	{
-		"fi"		"Syntymä"
+		"fi"		"Putoaminen"
 	}
 
 	"ChargerHeight"
@@ -1433,13 +1433,13 @@
 	"ChargerInstant"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"fi"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+		"fi"		"{olive}{1}{red} teki tempun {green}InstaKill{red} pelaajaa {olive}{2}{red} vastaan{3}{red}."
 	}
 
 	"ChargerInstantAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"fi"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, Avustus: {olive}{4}{red}."
+		"fi"		"{olive}{1}{red} teki tempun {green}InstaKill{red} pelaajaa {olive}{2}{red} vastaan{3}{red}, apuna {olive}{4}{red}."
 	}
 
 	"ModeNameUnknown"

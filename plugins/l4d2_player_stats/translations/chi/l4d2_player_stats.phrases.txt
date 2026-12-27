@@ -34,13 +34,13 @@
 
 	"DuelTagAcc"
 	{
-		"chi"		"{green}命中率{default}:"
+		"chi"		"{green}准确度{default}:"
 	}
 
 	"DuelDamageKillsCommon"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"chi"		"{olive}{1}{default} 伤害 | {olive}{2}{default} 击杀 | {olive}{3}{default} 普感击杀"
+		"chi"		"{olive}{1}{default} 伤害 | {olive}{2}{default} 击杀 | {olive}{3}{default} 丧尸"
 	}
 
 	"DuelDamageKills"
@@ -52,19 +52,19 @@
 	"DuelKillsCommon"
 	{
 		"#format"	"{1:d},{2:d}"
-		"chi"		"{olive}{1}{default} 特感击杀 | {olive}{2}{default} 普感击杀"
+		"chi"		"{olive}{1}{default} 特感 | {olive}{2}{default} 丧尸"
 	}
 
 	"DuelKills"
 	{
 		"#format"	"{1:d}"
-		"chi"		"{olive}{1}{default} 特感击杀"
+		"chi"		"{olive}{1}{default} 特感"
 	}
 
 	"DuelSkeets"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"chi"		"满血空爆 {olive}{1}{default} | 残血空爆 {olive}{2}{default} | 推停 {olive}{3}{default}"
+		"chi"		"{olive}{1}{default} 满血 | {olive}{2}{default} 残血 | {olive}{3}{default} 推停"
 	}
 
 	"DuelShots"
@@ -203,24 +203,24 @@
 	"RoundMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"chi"		"{blue}[{olive}SI MVP{blue}] {olive}{1}{blue} 特感伤害 {green}{2}{blue} [{green}{3}%%{blue}]"
+		"chi"		"{blue}[{olive}MVP SI{blue}] {olive}{1}{blue} 特感伤害 {green}{2}{blue} [{green}{3}%%{blue}]"
 	}
 
 	"RoundMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"chi"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} 普感击杀 {green}{2}{blue} [{green}{3}%%{blue}]"
+		"chi"		"{blue}[{olive}MVP CI{blue}] {olive}{1}{blue} 普感击杀 {green}{2}{blue} [{green}{3}%%{blue}]"
 	}
 
 	"RoundLVPFF"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"chi"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} 友伤 {green}{2}{blue} [{green}{3}%%{blue}]"
+		"chi"		"{blue}[{olive}LVP FF{blue}] {olive}{1}{blue} 友伤 {green}{2}{blue} [{green}{3}%%{blue}]"
 	}
 
 	"RoundNoFF"
 	{
-		"chi"		"{blue}[{olive}FF LVP{blue}] {green}无友伤。"
+		"chi"		"{blue}[{olive}LVP FF{blue}] {green}无友伤。"
 	}
 
 	"RoundMVPInfected"
@@ -582,24 +582,24 @@
 	"PanelMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"chi"		"普感 MVP: {1} ({2}, {3}%%)"
+		"chi"		"MVP CI: {1} ({2}, {3}%%)"
 	}
 
 	"PanelFFLVPNone"
 	{
-		"chi"		"无友伤"
+		"chi"		"LVP FF: 无友伤"
 	}
 
 	"PanelFFLVP"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"chi"		"友伤 LVP: {1} ({2}, {3}%%)"
+		"chi"		"LVP FF: {1} ({2}, {3}%%)"
 	}
 
 	"PanelMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"chi"		"特感 MVP：{1} 对特感伤害 {2} [{3}%%]"
+		"chi"		"MVP SI: {1} 特感伤害 {2} [{3}%%]"
 	}
 
 	"ColumnRound"
@@ -629,7 +629,7 @@
 
 	"ColumnCommon"
 	{
-		"chi"		"普感击杀"
+		"chi"		"普感"
 	}
 
 	"ColumnSpecialInfected"
@@ -684,12 +684,12 @@
 
 	"ColumnKits"
 	{
-		"chi"		"急救包"
+		"chi"		"急救"
 	}
 
 	"ColumnPills"
 	{
-		"chi"		"止痛药"
+		"chi"		"止痛"
 	}
 
 	"ColumnRestarts"
@@ -864,7 +864,7 @@
 
 	"ColumnPlayers"
 	{
-		"chi"		"胆汁命中玩家"
+		"chi"		"命中玩家"
 	}
 
 	"ColumnTank"
@@ -874,12 +874,12 @@
 
 	"ColumnTanksBiled"
 	{
-		"chi"		"胆汁命中 Tank"
+		"chi"		"命中 Tank"
 	}
 
 	"ColumnAdr"
 	{
-		"chi"		"肾上腺素"
+		"chi"		"Adr"
 	}
 
 	"ColumnDefib"
@@ -954,17 +954,17 @@
 
 	"ColumnSIRank"
 	{
-		"chi"		"特感排名"
+		"chi"		"SI Rank"
 	}
 
 	"ColumnCIRank"
 	{
-		"chi"		"普感排名"
+		"chi"		"CI Rank"
 	}
 
 	"ColumnFFRank"
 	{
-		"chi"		"友伤排名"
+		"chi"		"FF Rank"
 	}
 
 	"WeaponUnknown"

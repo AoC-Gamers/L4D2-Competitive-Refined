@@ -8,7 +8,7 @@
 	"PinDamageReport"
 	{
 		"#format"	"{1:N},{2:s},{3:d}"
-		"lv"		"Bojājumi → {red}{1}{default} ({2}): {green}{3}{default}."
+		"lv"		"Tu nodarīji {green}{3}{default} kaitējuma punktus spēlētājam {red}{1}{default} ({2})."
 	}
 
 	"StatsUnavailable"
@@ -28,7 +28,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"lv"		"Informācija tika nosūtīta uz jūsu konsolu."
+		"lv"		"Rezultāti nosūtīti uz tavu konsoli."
 	}
 
 	"HelpHeader"
@@ -43,52 +43,52 @@
 
 	"HelpCommandMVPCurrent"
 	{
-		"lv"		"sm_stats_mvp - MVP · Raunds."
+		"lv"		"sm_stats_mvp - Rāda MVP kopsavilkumu (Pašreizējais raunds)."
 	}
 
 	"HelpCommandMVPRank"
 	{
-		"lv"		"sm_stats_rank - Jūsu reitings un pasaules līderi."
+		"lv"		"sm_stats_rank - Rāda tavas vietas un kopējo reitingu."
 	}
 
 	"HelpCommandMVPAcc"
 	{
-		"lv"		"sm_stats_acc - Precizitāte (Raunds)."
+		"lv"		"sm_stats_acc - Rāda šaušanas precizitāti (Pašreizējais raunds)."
 	}
 
 	"HelpCommandMVPUtils"
 	{
-		"lv"		"sm_stats_utils - Raunds · Metieni (Molotov, Bile, Pipe Bomb)."
+		"lv"		"sm_stats_utils - Rāda metienu statistiku (Pašreizējais raunds)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"lv"		"sm_stats_items - Raunds · Patēriņa priekšmeti (Pills, Adrenaline, Kits, Defib)."
+		"lv"		"sm_stats_items - Rāda izmantotos priekšmetus (Pašreizējais raunds)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"lv"		"sm_stats_support - Raunds · Atbalsts."
+		"lv"		"sm_stats_support - Rāda atbalsta statistiku (Pašreizējais raunds)."
 	}
 
 	"HelpCommandMVPScavenge"
 	{
-		"lv"		"sm_stats_scavenge - Scavenge · Raunds (Rezultāts, Laiks)."
+		"lv"		"sm_stats_scavenge - Rāda Scavenge statistiku (Pašreizējais raunds)."
 	}
 
 	"HelpCommandMVPInfect"
 	{
-		"lv"		"sm_stats_infect - Puslaiks · SI (Pins, Atbalsts)."
+		"lv"		"sm_stats_infect - Inficēto tvērieni un atbalsts šajā puslaikā."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"lv"		"sm_stats_tank - Puslaiks · Tank (Bojājumi, Laiks)."
+		"lv"		"sm_stats_tank - Rāda katra Tank uzbrukuma statistiku (Pašreizējais puslaiks)."
 	}
 
 	"HelpCommandMVPHelp"
 	{
-		"lv"		"sm_stats_help - Parādiet šo palīdzību konsolē."
+		"lv"		"sm_stats_help - Rāda šo palīdzību konsolē."
 	}
 
 	"HelpOptionalSeries"
@@ -124,54 +124,54 @@
 	"RoundMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"lv"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Bojājumi → SI [{green}{3}%%{blue}]"
+		"lv"		"{blue}[{olive}MVP SI{blue}] {olive}{1}{blue}: {green}{2}{blue} kaitējuma punkti pret SI [{green}{3}%%{blue}]"
 	}
 
 	"RoundMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"lv"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Nogalinātie) [{green}{3}%%{blue}]."
+		"lv"		"{blue}[{olive}MVP CI{blue}] {olive}{1}{blue}: {green}{2}{blue} nogalināti CI [{green}{3}%%{blue}]."
 	}
 
 	"RoundLVPFF"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"lv"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"lv"		"{blue}[{olive}LVP FF{blue}] {olive}{1}{blue}: {green}{2}{blue} FF punkti [{green}{3}%%{blue}]."
 	}
 
 	"RoundNoFF"
 	{
-		"lv"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+		"lv"		"{blue}[{olive}LVP FF{blue}] {green}Sabiedrotie nav ievainoti."
 	}
 
 	"RoundMVPInfected"
 	{
 		"#format"	"{1:s},{2:d}"
-		"lv"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+		"lv"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue}: {green}{2}{blue} kaitējuma punkti satvērienā."
 	}
 
 	"RoundSupportInfected"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"lv"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Skābes bojājums."
+		"lv"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue}: {green}{2}{blue} trāpījumi ar vēmekļiem un {green}{3}{blue} skābes kaitējuma punkti."
 	}
 
 	"YourRankDamage"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"lv"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Bojājumi [{green}{3}%%{blue}]."
+		"lv"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue}: {green}{2}{blue} kaitējuma punkti kopā [{green}{3}%%{blue}]."
 	}
 
 	"YourRankCommon"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"lv"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Nogalinātie) [{green}{3}%%{blue}]."
+		"lv"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue}: {green}{2}{blue} nogalināti CI [{green}{3}%%{blue}]."
 	}
 
 	"YourRankFF"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"lv"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"lv"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue}: {green}{2}{blue} FF punkti [{green}{3}%%{blue}]."
 	}
 
 	"HistoryTitleCampaignMap"
@@ -326,7 +326,7 @@
 	"PanelTitleBossDamageDetail"
 	{
 		"#format"	"{1:s},{2:d}"
-		"lv"		"{1} - Bojājumi → Tank/Witch -- Raunds {2}"
+		"lv"		"{1} - Kaitējums pret Tank/Witch -- Raunds {2}"
 	}
 
 	"PanelTotalsInfectedSupport"
@@ -503,24 +503,24 @@
 	"PanelMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"lv"		"CI MVP: {1} ({2}, {3}%%)"
+		"lv"		"MVP CI: {1} ({2}, {3}%%)"
 	}
 
 	"PanelFFLVPNone"
 	{
-		"lv"		"FF LVP: Nav"
+		"lv"		"LVP FF: Nav"
 	}
 
 	"PanelFFLVP"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"lv"		"FF LVP: {1} ({2}, {3}%%)"
+		"lv"		"LVP FF: {1} ({2}, {3}%%)"
 	}
 
 	"PanelMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"lv"		"MVP SI: {1} — {2} Bojājumi → SI [{3}%%]"
+		"lv"		"MVP SI: {1}: {2} kaitējuma punkti pret SI [{3}%%]"
 	}
 
 	"ColumnRound"
@@ -550,7 +550,7 @@
 
 	"ColumnCommon"
 	{
-		"lv"		"CI · Nogalinātie"
+		"lv"		"CI Kills"
 	}
 
 	"ColumnSpecialInfected"
@@ -565,7 +565,7 @@
 
 	"ColumnFriendlyFire"
 	{
-		"lv"		"Draudzīgā uguns"
+		"lv"		"Savējo bojājumi"
 	}
 
 	"PanelLegendDamageKill"
@@ -605,12 +605,12 @@
 
 	"ColumnKits"
 	{
-		"lv"		"Pirmās palīdzības komplekti"
+		"lv"		"Kits"
 	}
 
 	"ColumnPills"
 	{
-		"lv"		"Tabletes"
+		"lv"		"Pills"
 	}
 
 	"ColumnRestarts"
@@ -660,7 +660,7 @@
 
 	"ColumnIgnited"
 	{
-		"lv"		"Aizdedzinātie zombiji"
+		"lv"		"Aizdedzināti"
 	}
 
 	"ColumnSmoker"
@@ -700,7 +700,7 @@
 
 	"ColumnBoomerHits"
 	{
-		"lv"		"Boomer Trāpījumi"
+		"lv"		"Boomer Hits"
 	}
 
 	"ColumnSpit"
@@ -785,7 +785,7 @@
 
 	"ColumnPlayers"
 	{
-		"lv"		"Spēlētāji · Bile"
+		"lv"		"Spēlētāji"
 	}
 
 	"ColumnTank"
@@ -940,7 +940,7 @@
 	"DuelSkeets"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"lv"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+		"lv"		"{olive}{1}{default} parasti | {olive}{2}{default} pret ievainotiem | {olive}{3}{default} Deadstops"
 	}
 
 	"DuelShots"
@@ -952,7 +952,7 @@
 	"DuelPellets"
 	{
 		"#format"	"{1:d}"
-		"lv"		" | Shotgun ({blue}{1}%%{default})"
+		"lv"		" | skrotis ({blue}{1}%%{default})"
 	}
 
 	"DuelMelee"

@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"lv"		"Vadība : {1} ({2})"
+		"lv"		"Spēlētājs: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"lv"		"Vadība : AI ({1})"
+		"lv"		"Spēlētājs: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"lv"		"Bez nodošanas"
+		"lv"		"sākotnējā vadība"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"lv"		"Nodošana #1"
+		"lv"		"1. vadība"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"lv"		"Nodošana #2"
+		"lv"		"2. vadība"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"lv"		"Nodošana #3"
+		"lv"		"3. vadība"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"lv"		"Nodošana #{1}"
+		"lv"		"{1}. vadība"
 	}
 
 	"Spechud_Ordinal1"

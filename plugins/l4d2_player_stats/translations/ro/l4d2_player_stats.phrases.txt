@@ -8,7 +8,7 @@
 	"PinDamageReport"
 	{
 		"#format"	"{1:N},{2:s},{3:d}"
-		"ro"		"Daune → {red}{1}{default} ({2}): {green}{3}{default}."
+		"ro"		"Ai provocat {green}{3}{default} daune lui {red}{1}{default} ({2})."
 	}
 
 	"StatsUnavailable"
@@ -28,7 +28,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"ro"		"Informaţia a fost trimisă pe consola dvs."
+		"ro"		"Rezultatele au fost trimise în consolă."
 	}
 
 	"HelpHeader"
@@ -43,52 +43,52 @@
 
 	"HelpCommandMVPCurrent"
 	{
-		"ro"		"sm_stats_mvp - MVP · Rundă."
+		"ro"		"sm_stats_mvp - Afișează rezumatul MVP (Runda curentă)."
 	}
 
 	"HelpCommandMVPRank"
 	{
-		"ro"		"sm_stats_rank - Clasificarea ta şi clasamentul mondial."
+		"ro"		"sm_stats_rank - Afișează pozițiile tale și clasamentul general."
 	}
 
 	"HelpCommandMVPAcc"
 	{
-		"ro"		"sm_stats_acc - Precizie (Rundă)."
+		"ro"		"sm_stats_acc - Afișează precizia tragerilor (Runda curentă)."
 	}
 
 	"HelpCommandMVPUtils"
 	{
-		"ro"		"sm_stats_utils - Rundă · Aruncări (Molotov, Bile, Pipe Bomb)."
+		"ro"		"sm_stats_utils - Afișează obiectele aruncate (Runda curentă)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"ro"		"sm_stats_items - Rundă · Consumabile (Pills, Adrenaline, Kits, Defib)."
+		"ro"		"sm_stats_items - Afișează consumabilele folosite (Runda curentă)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"ro"		"sm_stats_support - Rundă · Sprijin."
+		"ro"		"sm_stats_support - Afișează acțiunile de sprijin (Runda curentă)."
 	}
 
 	"HelpCommandMVPScavenge"
 	{
-		"ro"		"sm_stats_scavenge - Scavenge · Rundă (Scor, Timp)."
+		"ro"		"sm_stats_scavenge - Afișează statisticile Scavenge (Runda curentă)."
 	}
 
 	"HelpCommandMVPInfect"
 	{
-		"ro"		"sm_stats_infect - Repriză · SI (Pins, Sprijin)."
+		"ro"		"sm_stats_infect - Imobilizări și sprijin SI în această repriză."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"ro"		"sm_stats_tank - Repriză · Tank (Daune, Timp)."
+		"ro"		"sm_stats_tank - Afișează fiecare sesiune de Tank (Repriza curentă)."
 	}
 
 	"HelpCommandMVPHelp"
 	{
-		"ro"		"sm_stats_help - Arată acest ajutor în consola."
+		"ro"		"sm_stats_help - Afișează acest ajutor în consolă."
 	}
 
 	"HelpOptionalSeries"
@@ -124,54 +124,54 @@
 	"RoundMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ro"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Daune → SI [{green}{3}%%{blue}]"
+		"ro"		"{blue}[{olive}MVP SI{blue}] {olive}{1}{blue} cu {green}{2}{blue} daune contra SI [{green}{3}%%{blue}]"
 	}
 
 	"RoundMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ro"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Eliminări) [{green}{3}%%{blue}]."
+		"ro"		"{blue}[{olive}MVP CI{blue}] {olive}{1}{blue} cu {green}{2}{blue} CI uciși [{green}{3}%%{blue}]."
 	}
 
 	"RoundLVPFF"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ro"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"ro"		"{blue}[{olive}LVP FF{blue}] {olive}{1}{blue} cu {green}{2}{blue} daune FF [{green}{3}%%{blue}]."
 	}
 
 	"RoundNoFF"
 	{
-		"ro"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+		"ro"		"{blue}[{olive}LVP FF{blue}] {green}Fără foc aliat."
 	}
 
 	"RoundMVPInfected"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ro"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+		"ro"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} cu {green}{2}{blue} daune din imobilizări."
 	}
 
 	"RoundSupportInfected"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ro"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Deteriorarea prin acid."
+		"ro"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} cu {green}{2}{blue} vomitări și {green}{3}{blue} daune din acid."
 	}
 
 	"YourRankDamage"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ro"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Daune [{green}{3}%%{blue}]."
+		"ro"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} cu {green}{2}{blue} daune în total [{green}{3}%%{blue}]."
 	}
 
 	"YourRankCommon"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ro"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Eliminări) [{green}{3}%%{blue}]."
+		"ro"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} cu {green}{2}{blue} CI uciși [{green}{3}%%{blue}]."
 	}
 
 	"YourRankFF"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ro"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"ro"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} cu {green}{2}{blue} daune FF [{green}{3}%%{blue}]."
 	}
 
 	"HistoryTitleCampaignMap"
@@ -326,7 +326,7 @@
 	"PanelTitleBossDamageDetail"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ro"		"{1} - Daune → Tank/Witch -- Rundă {2}"
+		"ro"		"{1} - Daune provocate lui Tank/Witch -- Rundă {2}"
 	}
 
 	"PanelTotalsInfectedSupport"
@@ -503,24 +503,24 @@
 	"PanelMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ro"		"CI MVP: {1} ({2}, {3}%%)"
+		"ro"		"MVP CI: {1} ({2}, {3}%%)"
 	}
 
 	"PanelFFLVPNone"
 	{
-		"ro"		"FF LVP: Niciunul"
+		"ro"		"LVP FF: Niciunul"
 	}
 
 	"PanelFFLVP"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ro"		"FF LVP: {1} ({2}, {3}%%)"
+		"ro"		"LVP FF: {1} ({2}, {3}%%)"
 	}
 
 	"PanelMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ro"		"MVP SI: {1} — {2} Daune → SI [{3}%%]"
+		"ro"		"MVP SI: {1} cu {2} daune contra SI [{3}%%]"
 	}
 
 	"ColumnRound"
@@ -550,7 +550,7 @@
 
 	"ColumnCommon"
 	{
-		"ro"		"CI · Eliminări"
+		"ro"		"CI Kills"
 	}
 
 	"ColumnSpecialInfected"
@@ -565,7 +565,7 @@
 
 	"ColumnFriendlyFire"
 	{
-		"ro"		"Foc prietenos"
+		"ro"		"Daune aliaților"
 	}
 
 	"PanelLegendDamageKill"
@@ -605,12 +605,12 @@
 
 	"ColumnKits"
 	{
-		"ro"		"Seturi de prim ajutor"
+		"ro"		"Kits"
 	}
 
 	"ColumnPills"
 	{
-		"ro"		"Pastile"
+		"ro"		"Pills"
 	}
 
 	"ColumnRestarts"
@@ -660,7 +660,7 @@
 
 	"ColumnIgnited"
 	{
-		"ro"		"Zombi incendiați"
+		"ro"		"Incendiați"
 	}
 
 	"ColumnSmoker"
@@ -700,7 +700,7 @@
 
 	"ColumnBoomerHits"
 	{
-		"ro"		"Boomer Lovituri"
+		"ro"		"Vărsături"
 	}
 
 	"ColumnSpit"
@@ -785,7 +785,7 @@
 
 	"ColumnPlayers"
 	{
-		"ro"		"Jucători · Bile"
+		"ro"		"Jucători"
 	}
 
 	"ColumnTank"
@@ -940,7 +940,7 @@
 	"DuelSkeets"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ro"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+		"ro"		"{olive}{1}{default} normale | {olive}{2}{default} pe Hunter răniți | {olive}{3}{default} Deadstops"
 	}
 
 	"DuelShots"
@@ -952,7 +952,7 @@
 	"DuelPellets"
 	{
 		"#format"	"{1:d}"
-		"ro"		" | Shotgun ({blue}{1}%%{default})"
+		"ro"		" | alice ({blue}{1}%%{default})"
 	}
 
 	"DuelMelee"

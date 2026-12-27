@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"cze"		"Ovládání : {1} ({2})"
+		"cze"		"Hráč: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"cze"		"Ovládání : AI ({1})"
+		"cze"		"Hráč: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"cze"		"Bez předání"
+		"cze"		"úvodní ovládání"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"cze"		"Předání #1"
+		"cze"		"1. ovládání"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"cze"		"Předání #2"
+		"cze"		"2. ovládání"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"cze"		"Předání #3"
+		"cze"		"3. ovládání"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"cze"		"Předání #{1}"
+		"cze"		"{1}. ovládání"
 	}
 
 	"Spechud_Ordinal1"

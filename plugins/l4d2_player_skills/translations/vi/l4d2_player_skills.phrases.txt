@@ -13,13 +13,13 @@
 	"SkillsSummaryHeader"
 	{
 		"#format"	"{1:s}"
-		"vi"		"Kỹ năng trên bản đồ này — {olive}{1}{default}:"
+		"vi"		"Các pha xử lý của {olive}{1}{default} trên bản đồ này:"
 	}
 
 	"SkillsSummaryEmpty"
 	{
 		"#format"	"{1:s}"
-		"vi"		"Không có kỹ năng được ghi nhận trên bản đồ này — {olive}{1}{default}."
+		"vi"		"Chưa ghi nhận pha xử lý nào của {olive}{1}{default} trên bản đồ này."
 	}
 
 	"SkillsComparableTableUnavailable"
@@ -29,7 +29,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"vi"		"Thông tin đã được gửi đến bảng điều khiển của bạn."
+		"vi"		"Đã gửi kết quả đến console của bạn."
 	}
 
 	"SkillsStatsUsage"
@@ -69,7 +69,7 @@
 
 	"SkillsLabelTongueCut"
 	{
-		"vi"		"TongueCut"
+		"vi"		"Cắt lưỡi"
 	}
 
 	"SkillsLabelSelfClear"
@@ -145,631 +145,631 @@
 	"ShoveAttempt"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+		"vi"		"{olive}{1}{blue} đã cố đẩy {olive}{2}{blue}."
 	}
 
 	"SkeetSingleShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet{blue} lên {olive}{2}{blue} ({green}{3}/{4}{blue}), với sự hỗ trợ của {olive}{5}{blue}."
 	}
 
 	"SkeetMultiShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet{blue} lên {olive}{2}{blue} ({green}{3}/{4}{blue}), với sự hỗ trợ của {olive}{5}{blue}."
 	}
 
 	"SkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet{blue} lên {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet{blue} lên {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet-Melee{blue} lên {olive}{2}{blue}."
 	}
 
 	"SkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Hoàn hảo{blue})."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet-Melee{blue} lên {olive}{2}{blue} ({green}Hoàn hảo{blue})."
 	}
 
 	"SkeetMeleeStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet-Melee{blue} lên {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"SkeetMeleeStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"vi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), hỗ trợ bởi {olive}{4}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet-Melee{blue} lên {olive}{2}{blue} ({green}{3}{blue}), với sự hỗ trợ của {olive}{4}{blue}."
 	}
 
 	"HunterSkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Vũ khí: {green}{3} {blue}({green}{4}{blue})."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet{blue} lên {olive}{2}{blue} bằng {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Vũ khí: {green}{3} {blue}({green}Hoàn hảo{blue})."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet{blue} lên {olive}{2}{blue} bằng {green}{3}{blue} ({green}Hoàn hảo{blue})."
 	}
 
 	"HunterSkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"vi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Vũ khí: {green}{3} {blue}({green}{4}{blue})."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet Headshot{blue} lên {olive}{2}{blue} bằng {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Vũ khí: {green}{3} {blue}({green}{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet{blue} lên {olive}{2}{blue} bằng {green}{3}{blue} ({green}{4}{blue}), với sự hỗ trợ của {olive}{5}{blue}."
 	}
 
 	"HunterSkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"vi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Vũ khí: {green}{3} {blue}({green}{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet Headshot{blue} lên {olive}{2}{blue} bằng {green}{3}{blue} ({green}{4}{blue}), với sự hỗ trợ của {olive}{5}{blue}."
 	}
 
 	"PerfectSkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Hoàn hảo{blue})."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet{blue} lên {olive}{2}{blue} ({green}Hoàn hảo{blue})."
 	}
 
 	"PerfectSkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Hoàn hảo{blue})."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet{blue} lên {olive}{2}{blue} ({green}Hoàn hảo{blue})."
 	}
 
 	"HunterDeadstop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Deadstop{blue} lên {olive}{2}{blue}."
 	}
 
 	"HunterHighPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"vi"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, Chiều cao: {green}{4}{red})."
+		"vi"		"{olive}{1}{red} đã thực hiện {green}HighPounce{red} lên {olive}{2}{red} ({green}{3} Dmg{red}, độ cao: {green}{4}{red})."
 	}
 
 	"HunterIncapPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"vi"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — Mục tiêu đã bị hạ {red}({green}{3} Dmg{red}, Chiều cao: {green}{4}{red})."
+		"vi"		"{olive}{1}{red} đã thử {green}HighPounce{red} lên {olive}{2}{red}, đã gục sẵn ({green}{3} Dmg{red}, độ cao: {green}{4}{red})."
 	}
 
 	"JockeyHighLeap"
 	{
 		"#format"	"{1:s},{2:s},{3:.0f}"
-		"vi"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(Chiều cao: {green}{3}{red})."
+		"vi"		"{olive}{1}{red} đã thực hiện {green}HighLeap{red} lên {olive}{2}{red} ({red}độ cao: {green}{3}{red})."
 	}
 
 	"SmokerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {red}→ {olive}{2} {red}(Đang đu mép)"
+		"vi"		"{olive}{1}{red} khiến {olive}{2}{red} phải bám mép vực."
 	}
 
 	"JockeyLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {red}→ {olive}{2} {red}(Đang đu mép)"
+		"vi"		"{olive}{1}{red} khiến {olive}{2}{red} phải bám mép vực."
 	}
 
 	"JockeyJumpStop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}JumpStop{blue} lên {olive}{2}{blue}."
 	}
 
 	"JockeySkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet-Melee{blue} lên {olive}{2}{blue}."
 	}
 
 	"JockeySkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Hoàn hảo{blue})."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet-Melee{blue} lên {olive}{2}{blue} ({green}Hoàn hảo{blue})."
 	}
 
 	"JockeySkeet"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet{blue} lên {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"JockeySkeetPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Hoàn hảo{blue})."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet{blue} lên {olive}{2}{blue} ({green}Hoàn hảo{blue})."
 	}
 
 	"JockeySkeetAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), hỗ trợ bởi {olive}{4}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet{blue} lên {olive}{2}{blue} ({green}{3}{blue}), với sự hỗ trợ của {olive}{4}{blue}."
 	}
 
 	"JockeySkeetHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet Headshot{blue} lên {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"JockeySkeetHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"vi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), hỗ trợ bởi {olive}{4}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet Headshot{blue} lên {olive}{2}{blue} ({green}{3}{blue}), với sự hỗ trợ của {olive}{4}{blue}."
 	}
 
 	"JockeySkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Vũ khí: {green}{3} {blue}({green}{4}{blue})."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet{blue} lên {olive}{2}{blue} bằng {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Vũ khí: {green}{3} {blue}({green}Hoàn hảo{blue})."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet{blue} lên {olive}{2}{blue} bằng {green}{3}{blue} ({green}Hoàn hảo{blue})."
 	}
 
 	"JockeySkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Vũ khí: {green}{3} {blue}({green}{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet{blue} lên {olive}{2}{blue} bằng {green}{3}{blue} ({green}{4}{blue}), với sự hỗ trợ của {olive}{5}{blue}."
 	}
 
 	"JockeySkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"vi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Vũ khí: {green}{3} {blue}({green}{4}{blue})."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet Headshot{blue} lên {olive}{2}{blue} bằng {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"vi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Vũ khí: {green}{3} {blue}({green}{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet Headshot{blue} lên {olive}{2}{blue} bằng {green}{3}{blue} ({green}{4}{blue}), với sự hỗ trợ của {olive}{5}{blue}."
 	}
 
 	"SpecialPinClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, Giải cứu: {olive}{3}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}SpecialClear{blue} lên {olive}{2}{blue} và cứu {olive}{3}{blue}."
 	}
 
 	"SpecialPinClearShove"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, Giải cứu: {olive}{3}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}SpecialClear-Shove{blue} lên {olive}{2}{blue} và cứu {olive}{3}{blue}."
 	}
 
 	"SpecialPinClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"vi"		"{olive}{1} {blue}Hạ gục → {olive}{2} {blue}({green}{3}{blue}), Giải cứu: {olive}{4}{blue}."
+		"vi"		"{olive}{1}{blue} đã hạ {olive}{2}{blue} ({green}{3}{blue}) và cứu {olive}{4}{blue}."
 	}
 
 	"SpecialPinClearKillHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"vi"		"{olive}{1} {blue}Hạ gục → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), Giải cứu: {olive}{4}{blue}."
+		"vi"		"{olive}{1}{blue} đã hạ {olive}{2}{blue} ({green}Headshot, {3}{blue}) và cứu {olive}{4}{blue}."
 	}
 
 	"SmokerSpecialPinClearShot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{1} {green}TongueCut {blue}(bắn) → {olive}{2} {blue}| Giải cứu: {olive}{3}{blue}."
+		"vi"		"{olive}{1}{blue} đã bắn đứt lưỡi của {olive}{2}{blue} và cứu {olive}{3}{blue}."
 	}
 
 	"SmokerSpecialPinClearCut"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{1} {green}TongueCut {blue}(cận chiến) → {olive}{2} {blue}| Giải cứu: {olive}{3}{blue}."
+		"vi"		"{olive}{1}{blue} đã cắt lưỡi của {olive}{2}{blue} và cứu {olive}{3}{blue}."
 	}
 
 	"SmokerTongueCut"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+		"vi"		"{olive}{1}{blue} đã cắt lưỡi của {olive}{2}{blue}."
 	}
 
 	"SmokerTongueCutShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(Bắn)."
+		"vi"		"{olive}{1}{blue} đã bắn đứt lưỡi của {olive}{2}{blue}."
 	}
 
 	"SmokerTongueCutWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"vi"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue} · Vũ khí: {olive}{3}{blue}."
+		"vi"		"{olive}{1}{blue} đã cắt lưỡi của {olive}{2}{blue} bằng {green}{3}{blue}."
 	}
 
 	"SmokerSelfClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"vi"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"vi"		"{olive}{1}{blue} đã thoát khỏi {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearKillAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"vi"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
+		"vi"		"{olive}{1}{blue} đã thoát khỏi {olive}{2}{blue} ({green}{3}/{4}{blue}), với sự hỗ trợ của {olive}{5}{blue}."
 	}
 
 	"SmokerSelfClearHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"vi"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"vi"		"{olive}{1}{blue} đã thoát khỏi {olive}{2}{blue} ({green}Headshot, {3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"vi"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
+		"vi"		"{olive}{1}{blue} đã thoát khỏi {olive}{2}{blue} ({green}Headshot, {3}/{4}{blue}), với sự hỗ trợ của {olive}{5}{blue}."
 	}
 
 	"SmokerSelfClearShove"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+		"vi"		"{olive}{1}{blue} đã đẩy {olive}{2}{blue} để tự giải thoát."
 	}
 
 	"SmokerSelfClearShoveAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, hỗ trợ bởi {olive}{3}{blue}."
+		"vi"		"{olive}{1}{blue} đã đẩy {olive}{2}{blue} để tự giải thoát, với sự hỗ trợ của {olive}{3}{blue}."
 	}
 
 	"BoomerPopBot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+		"vi"		"{olive}{1}{blue} đã bắn nổ {olive}Boomer (AI){blue} trong {green}{2} giây{blue}."
 	}
 
 	"BoomerPopBotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, hỗ trợ bởi {olive}{3}{blue}."
+		"vi"		"{olive}{1}{blue} đã bắn nổ {olive}Boomer (AI){blue} trong {green}{2} giây{blue}, với sự hỗ trợ của {olive}{3}{blue}."
 	}
 
 	"BoomerPopBotHeadshot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+		"vi"		"{olive}{1}{blue} đã bắn nổ {olive}Boomer (AI){blue} trong {green}{2} giây{blue} ({green}Headshot{blue})."
 	}
 
 	"BoomerPopBotHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, hỗ trợ bởi {olive}{3}{blue}."
+		"vi"		"{olive}{1}{blue} đã bắn nổ {olive}Boomer (AI){blue} trong {green}{2} giây{blue} ({green}Headshot{blue}), với sự hỗ trợ của {olive}{3}{blue}."
 	}
 
 	"BoomerPopPlayer"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+		"vi"		"{olive}{1}{blue} đã bắn nổ {olive}{2}{blue} trong {green}{3} giây{blue}."
 	}
 
 	"BoomerPopPlayerAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"vi"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, hỗ trợ bởi {olive}{4}{blue}."
+		"vi"		"{olive}{1}{blue} đã bắn nổ {olive}{2}{blue} trong {green}{3} giây{blue}, với sự hỗ trợ của {olive}{4}{blue}."
 	}
 
 	"BoomerPopPlayerHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+		"vi"		"{olive}{1}{blue} đã bắn nổ {olive}{2}{blue} trong {green}{3} giây{blue} ({green}Headshot{blue})."
 	}
 
 	"BoomerPopPlayerHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"vi"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, hỗ trợ bởi {olive}{4}{blue}."
+		"vi"		"{olive}{1}{blue} đã bắn nổ {olive}{2}{blue} trong {green}{3} giây{blue} ({green}Headshot{blue}), với sự hỗ trợ của {olive}{4}{blue}."
 	}
 
 	"BoomerVomitLandedSingle"
 	{
 		"#format"	"{1:s},{2:d}"
-		"vi"		"{olive}{1} {red}— Người sống sót · Bile: {green}{2}{red}."
+		"vi"		"{olive}{1}{red} đã nôn trúng {green}{2}{red} người sống sót."
 	}
 
 	"BoomerVomitLandedMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"vi"		"{olive}{1} {red}— Người sống sót · Bile: {green}{2}{red}."
+		"vi"		"{olive}{1}{red} đã nôn trúng {green}{2}{red} người sống sót."
 	}
 
 	"ChargerLevel"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Level{blue} lên {olive}{2}{blue}."
 	}
 
 	"ChargerLevelClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Giải cứu: {olive}{3}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Level{blue} lên {olive}{2}{blue} và cứu {olive}{3}{blue}."
 	}
 
 	"ChargerLevelAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, hỗ trợ bởi {olive}{3}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Level{blue} lên {olive}{2}{blue}, với sự hỗ trợ của {olive}{3}{blue}."
 	}
 
 	"ChargerLevelAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"vi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Giải cứu: {olive}{3}{blue}, hỗ trợ bởi {olive}{4}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Level{blue} lên {olive}{2}{blue} và cứu {olive}{3}{blue}, với sự hỗ trợ của {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Level{blue} lên {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"ChargerLevelStatClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"vi"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Giải cứu: {olive}{4}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Level{blue} lên {olive}{2}{blue} ({green}{3}{blue}) và cứu {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"vi"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), hỗ trợ bởi {olive}{4}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Level{blue} lên {olive}{2}{blue} ({green}{3}{blue}), với sự hỗ trợ của {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStatAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
-		"vi"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Giải cứu: {olive}{4}{blue}, hỗ trợ bởi {olive}{5}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Level{blue} lên {olive}{2}{blue} ({green}{3}{blue}) và cứu {olive}{4}{blue}, với sự hỗ trợ của {olive}{5}{blue}."
 	}
 
 	"ChargerLevelPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}Hoàn hảo{blue})."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Level{blue} lên {olive}{2}{blue} ({green}Hoàn hảo{blue})."
 	}
 
 	"ChargerLevelPerfectClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Giải cứu: {olive}{3}{blue} ({green}Hoàn hảo{blue})."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Level{blue} lên {olive}{2}{blue} ({green}Hoàn hảo{blue}) và cứu {olive}{3}{blue}."
 	}
 
 	"ChargerBowl"
 	{
 		"#format"	"{1:s},{2:d}"
-		"vi"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Bowl{blue} lên {olive}{2}{blue}."
 	}
 
 	"ChargerBowlPair"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Bowl{blue} lên {olive}{2}{blue} và {olive}{3}{blue}."
 	}
 
 	"ChargerBowlTeam"
 	{
 		"#format"	"{1:s}"
-		"vi"		"{olive}{1} {green}Bowl {blue}→ {green}Toàn đội{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Bowl{blue} lên {green}cả đội{blue}."
 	}
 
 	"ChargerClawSummary"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"vi"		"{olive}{1} {blue}— Vuốt · Trúng đích: {green}{2} {blue}| {olive}{3}{blue}."
+		"vi"		"{olive}{1}{blue} đã cào trúng {green}{2}{blue} lần: {olive}{3}{blue}."
 	}
 
 	"SkillAssistSuffix"
 	{
 		"#format"	"{1:s}"
-		"vi"		"{blue}, hỗ trợ bởi {olive}{1}{blue}."
+		"vi"		"{blue}, với sự hỗ trợ của {olive}{1}{blue}."
 	}
 
 	"ChargerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {red}→ {olive}{2} {red}(Đang đu mép)"
+		"vi"		"{olive}{1}{red} khiến {olive}{2}{red} phải bám mép vực."
 	}
 
 	"ChargerDeathSetupIncap"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+		"vi"		"{olive}{1}{red} đã đánh gục {olive}{2}{red}."
 	}
 
 	"TankLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {red}→ {olive}{2} {red}(Đang đu mép)"
+		"vi"		"{olive}{1}{red} khiến {olive}{2}{red} phải bám mép vực."
 	}
 
 	"CarAlarmTriggered"
 	{
 		"#format"	"{1:s}"
-		"vi"		"{olive}{1} {blue}— {green}Báo động xe{blue}."
+		"vi"		"{olive}{1}{blue} đã kích hoạt {green}còi báo động ô tô{blue}."
 	}
 
 	"CarAlarmHit"
 	{
 		"#format"	"{1:s}"
-		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Tác động)."
+		"vi"		"{olive}{1}{blue} đã kích hoạt {green}còi báo động ô tô{blue} (va đập)."
 	}
 
 	"CarAlarmHitAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Tác động) ← {olive}{2}{blue}."
+		"vi"		"{olive}{1}{blue} đã kích hoạt {green}còi báo động ô tô{blue} (va đập) do {olive}{2}{blue}."
 	}
 
 	"CarAlarmHitIndirect"
 	{
 		"#format"	"{1:s}"
-		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Trúng gián tiếp)."
+		"vi"		"{olive}{1}{blue} đã kích hoạt {green}còi báo động ô tô{blue} (va đập, gián tiếp)."
 	}
 
 	"CarAlarmHitForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Trúng gián tiếp) ← {olive}{2}{blue}."
+		"vi"		"{olive}{1}{blue} đã kích hoạt {green}còi báo động ô tô{blue} (va đập, gián tiếp) do {olive}{2}{blue}."
 	}
 
 	"CarAlarmTouched"
 	{
 		"#format"	"{1:s}"
-		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Liên hệ)."
+		"vi"		"{olive}{1}{blue} đã kích hoạt {green}còi báo động ô tô{blue} (chạm)."
 	}
 
 	"CarAlarmTouchedAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Liên hệ) ← {olive}{2}{blue}."
+		"vi"		"{olive}{1}{blue} đã kích hoạt {green}còi báo động ô tô{blue} (chạm) do {olive}{2}{blue}."
 	}
 
 	"CarAlarmTouchedIndirect"
 	{
 		"#format"	"{1:s}"
-		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Liên lạc gián tiếp)."
+		"vi"		"{olive}{1}{blue} đã kích hoạt {green}còi báo động ô tô{blue} (chạm, gián tiếp)."
 	}
 
 	"CarAlarmTouchedForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Liên lạc gián tiếp) ← {olive}{2}{blue}."
+		"vi"		"{olive}{1}{blue} đã kích hoạt {green}còi báo động ô tô{blue} (chạm, gián tiếp) do {olive}{2}{blue}."
 	}
 
 	"CarAlarmExplosion"
 	{
 		"#format"	"{1:s}"
-		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Explosion)."
+		"vi"		"{olive}{1}{blue} đã kích hoạt {green}còi báo động ô tô{blue} (vụ nổ)."
 	}
 
 	"CarAlarmExplosionAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Explosion) ← {olive}{2}{blue}."
+		"vi"		"{olive}{1}{blue} đã kích hoạt {green}còi báo động ô tô{blue} (vụ nổ) do {olive}{2}{blue}."
 	}
 
 	"CarAlarmExplosionIndirect"
 	{
 		"#format"	"{1:s}"
-		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Vụ nổ gián tiếp)."
+		"vi"		"{olive}{1}{blue} đã kích hoạt {green}còi báo động ô tô{blue} (vụ nổ, gián tiếp)."
 	}
 
 	"CarAlarmExplosionForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Vụ nổ gián tiếp) ← {olive}{2}{blue}."
+		"vi"		"{olive}{1}{blue} đã kích hoạt {green}còi báo động ô tô{blue} (vụ nổ, gián tiếp) do {olive}{2}{blue}."
 	}
 
 	"CarAlarmBoomer"
 	{
 		"#format"	"{1:s}"
-		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}← {olive}Boomer{blue}."
+		"vi"		"{olive}{1}{blue} đã kích hoạt {green}còi báo động ô tô{blue} do {olive}Boomer{blue}."
 	}
 
 	"CarAlarmBoomerAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}← {olive}{2}{blue}."
+		"vi"		"{olive}{1}{blue} đã kích hoạt {green}còi báo động ô tô{blue} do {olive}{2}{blue}."
 	}
 
 	"BunnyHopStreakSingle"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"vi"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Tốc độ: {green}{3}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}BHop{blue} {green}[x{2}]{blue} (tốc độ: {green}{3}{blue})."
 	}
 
 	"BunnyHopStreakMulti"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"vi"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Tốc độ: {green}{3}{blue}."
+		"vi"		"{olive}{1}{blue} đã bhop {green}{2}{blue} lần liên tiếp (tốc độ: {green}{3}{blue})."
 	}
 
 	"WitchCrown"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Crown{blue} lên {olive}Witch{blue} ({green}{2}{blue})."
 	}
 
 	"WitchCrownPerfect"
 	{
 		"#format"	"{1:s}"
-		"vi"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}Hoàn hảo{blue})."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Crown{blue} lên {olive}Witch{blue} ({green}Hoàn hảo{blue})."
 	}
 
 	"WitchCrownAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), hỗ trợ bởi {olive}{3}{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Crown{blue} lên {olive}Witch{blue} ({green}{2}{blue}), với sự hỗ trợ của {olive}{3}{blue}."
 	}
 
 	"TankRockSkeet"
 	{
 		"#format"	"{1:s}"
-		"vi"		"{olive}{1} {green}Skeet-Rock{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}Skeet-Rock{blue}."
 	}
 
 	"TankRockSkeetMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"vi"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+		"vi"		"{olive}{1}{blue} đã thực hiện {green}[x{2}] Skeet-Rocks{blue}."
 	}
 
 	"TankRockHit"
 	{
 		"#format"	"{1:s}"
-		"vi"		"{olive}{1} {red}— Trúng đá (Tank)."
+		"vi"		"{olive}{1}{red} bị Tank ném đá trúng."
 	}
 
 	"TankRockHitMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"vi"		"{olive}{1} {red}— Trúng đá (Tank): {green}×{2}{red}."
+		"vi"		"{olive}{1}{red} bị Tank ném đá trúng {green}[x{2}]{red}."
 	}
 
 	"SpecialInfectedKillLead"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{2} {blue}đã hạ {olive}{1} {blue}({green}{3}{blue})"
+		"vi"		"{olive}{2}{blue} đã hạ {olive}{1}{blue} ({green}{3}{blue})"
 	}
 
 	"SpecialInfectedKillLeadHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{2} {blue}đã hạ {olive}{1} {blue}({green}Headshot{blue}, {green}{3}{blue})"
+		"vi"		"{olive}{2}{blue} đã hạ {olive}{1}{blue} ({green}Headshot, {3}{blue})"
 	}
 
 	"SpecialInfectedKillAssistHead"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{blue}, Hỗ trợ: {olive}{1} {blue}({green}{2}{blue})"
+		"vi"		"{blue}, với sự hỗ trợ của {olive}{1}{blue} ({green}{2}{blue})"
 	}
 
 	"SpecialInfectedKillAssistTail"
@@ -781,54 +781,54 @@
 	"BossTankHealthRemaining"
 	{
 		"#format"	"{1:s},{2:d}"
-		"vi"		"{blue}Tank {default}({olive}{1}{default}) — Máu còn lại: {green}{2}{default} HP."
+		"vi"		"{blue}Tank {default}({olive}{1}{default}) còn {green}{2}{default} HP."
 	}
 
 	"BossTankHealthRemainingTime"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"vi"		"{blue}Tank {default}({olive}{1}{default}) — Máu còn lại: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+		"vi"		"{blue}Tank {default}({olive}{1}{default}) còn {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
 	}
 
 	"BossTankHealthRemainingTimeRocks"
 	{
 		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
-		"vi"		"{blue}Tank {default}({olive}{1}{default}) — Máu còn lại: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Đá {green}{4}/{5}{blue}]{default}:"
+		"vi"		"{blue}Tank {default}({olive}{1}{default}) còn {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Đá {green}{4}/{5}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitle"
 	{
 		"#format"	"{1:s}"
-		"vi"		"{blue}Sát thương {default}→ {blue}Tank {default}({olive}{1}{default}):"
+		"vi"		"{blue}Sát thương gây ra cho {blue}Tank {default}({olive}{1}{default}):"
 	}
 
 	"BossTankDamageTitleTime"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"{blue}Sát thương {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+		"vi"		"{blue}Sát thương gây ra cho {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitleTimeRocks"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"vi"		"{blue}Sát thương {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Đá {green}{3}/{4}{blue}]{default}:"
+		"vi"		"{blue}Sát thương gây ra cho {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Đá {green}{3}/{4}{blue}]{default}:"
 	}
 
 	"BossWitchHealthRemaining"
 	{
 		"#format"	"{1:d}"
-		"vi"		"{blue}Witch — Máu còn lại: {green}{1}{blue} HP."
+		"vi"		"{blue}Witch{default} còn {green}{1}{default} HP."
 	}
 
 	"BossWitchHealthRemainingIncap"
 	{
 		"#format"	"{1:s},{2:d}"
-		"vi"		"{red}Witch → {olive}{1}{red} (Incap) | Máu còn lại: {green}{2}{red} HP."
+		"vi"		"{red}Witch đã đánh gục {olive}{1}{red} ({green}{2} HP{red})."
 	}
 
 	"BossWitchDamageTitle"
 	{
-		"vi"		"{blue}Sát thương → Witch:"
+		"vi"		"{blue}Sát thương gây ra cho {blue}Witch{default}:"
 	}
 
 	"BossDamageEntry"
@@ -863,12 +863,12 @@
 	"WitchKilledByTank"
 	{
 		"#format"	"{1:s}"
-		"vi"		"{blue}Tank {default}({olive}{1}{default}) — Hạ gục → {olive}Witch{blue}."
+		"vi"		"{blue}Tank ({olive}{1}{blue}) đã hạ {olive}Witch{blue}."
 	}
 
 	"WitchKilledByWorld"
 	{
-		"vi"		"{olive}Witch {blue}— Chết vì thiệt hại môi trường."
+		"vi"		"{olive}Witch{blue} chết do sát thương môi trường."
 	}
 
 	"SurvivorSkills"
@@ -910,12 +910,12 @@
 
 	"MetricSkeetPerfect"
 	{
-		"vi"		"SkeetPerfect"
+		"vi"		"Skeet Hoàn hảo"
 	}
 
 	"MetricSkeetMelees"
 	{
-		"vi"		"SkeetMelees"
+		"vi"		"Skeet-Melee"
 	}
 
 	"MetricDeadstops"
@@ -925,62 +925,62 @@
 
 	"MetricJockeyJumpStops"
 	{
-		"vi"		"JockeyJumpStops"
+		"vi"		"JumpStops"
 	}
 
 	"MetricJockeySkeetMelees"
 	{
-		"vi"		"JockeySkeetMelees"
+		"vi"		"Jockey Skeet-Melee"
 	}
 
 	"MetricJockeySkeets"
 	{
-		"vi"		"JockeySkeets"
+		"vi"		"Jockey Skeets"
 	}
 
 	"MetricTongueCuts"
 	{
-		"vi"		"TongueCuts"
+		"vi"		"Cắt lưỡi"
 	}
 
 	"MetricSmokerClears"
 	{
-		"vi"		"SmokerClears"
+		"vi"		"Self-Clears"
 	}
 
 	"MetricSpecialClears"
 	{
-		"vi"		"SpecialClears"
+		"vi"		"Special Clears"
 	}
 
 	"MetricBoomerPops"
 	{
-		"vi"		"BoomerPops"
+		"vi"		"Boomer Pops"
 	}
 
 	"MetricChargerLevels"
 	{
-		"vi"		"ChargerLevels"
+		"vi"		"Charger Levels"
 	}
 
 	"MetricLevelPerfect"
 	{
-		"vi"		"LevelPerfect"
+		"vi"		"Level Hoàn hảo"
 	}
 
 	"MetricWitchCrowns"
 	{
-		"vi"		"WitchCrowns"
+		"vi"		"Witch Crowns"
 	}
 
 	"MetricTankRockSkeets"
 	{
-		"vi"		"TankRockSkeets"
+		"vi"		"Skeet-Rocks"
 	}
 
 	"MetricBunnyHopStreaks"
 	{
-		"vi"		"BunnyHopStreaks"
+		"vi"		"BHops"
 	}
 
 	"MetricCarAlarms"
@@ -990,97 +990,97 @@
 
 	"MetricSpecialInfectedKills"
 	{
-		"vi"		"SI · Hạ gục"
+		"vi"		"SI: Hạ gục"
 	}
 
 	"MetricHunterPounces"
 	{
-		"vi"		"HunterPounces"
+		"vi"		"Hunter Pounces"
 	}
 
 	"MetricHunterPounceBest"
 	{
-		"vi"		"Hunter · Best"
+		"vi"		"Pounce tốt nhất"
 	}
 
 	"MetricJockeyPounces"
 	{
-		"vi"		"JockeyPounces"
+		"vi"		"Jockey Leaps"
 	}
 
 	"MetricJockeyPounceBest"
 	{
-		"vi"		"Jockey · Best"
+		"vi"		"Leap tốt nhất"
 	}
 
 	"MetricJockeyLedgeHangs"
 	{
-		"vi"		"Jockey · Mép vực"
+		"vi"		"Jockey: Mép vực"
 	}
 
 	"MetricSmokerLedgeHangs"
 	{
-		"vi"		"Smoker · Mép vực"
+		"vi"		"Smoker: Mép vực"
 	}
 
 	"MetricBoomerVomit"
 	{
-		"vi"		"Boomer · Bile"
+		"vi"		"Boomer Vomit"
 	}
 
 	"MetricBoomerVomitTargets"
 	{
-		"vi"		"Boomer · Mục tiêu"
+		"vi"		"Vomit: Trúng đòn"
 	}
 
 	"MetricBoomerVomitPerfect"
 	{
-		"vi"		"Hoàn hảo"
+		"vi"		"Vomit (Hoàn hảo)"
 	}
 
 	"MetricBoomerVomitBest"
 	{
-		"vi"		"Boomer · Best"
+		"vi"		"Vomit tốt nhất"
 	}
 
 	"MetricChargerInstaKills"
 	{
-		"vi"		"ChargerInstaKills"
+		"vi"		"Charger InstaKills"
 	}
 
 	"MetricChargerDeathSetups"
 	{
-		"vi"		"ChargerDeathSetups"
+		"vi"		"Death Setups"
 	}
 
 	"MetricChargerLedgeHangs"
 	{
-		"vi"		"Charger · Mép vực"
+		"vi"		"Charger: Mép vực"
 	}
 
 	"MetricChargerBowls"
 	{
-		"vi"		"ChargerBowls"
+		"vi"		"Charger Bowls"
 	}
 
 	"MetricChargerBowlTargets"
 	{
-		"vi"		"Bowl · Mục tiêu"
+		"vi"		"Bowl: Trúng đòn"
 	}
 
 	"MetricChargerBowlBest"
 	{
-		"vi"		"Bowl · Best"
+		"vi"		"Bowl tốt nhất"
 	}
 
 	"MetricTankRockHits"
 	{
-		"vi"		"Trúng đá"
+		"vi"		"Ném đá trúng"
 	}
 
 	"MetricTankLedgeHangs"
 	{
-		"vi"		"Tank · Mép vực"
+		"vi"		"Tank: Mép vực"
 	}
 
 	"GroupBosses"
@@ -1411,17 +1411,17 @@
 
 	"ChargerImpact"
 	{
-		"vi"		"Tác động"
+		"vi"		"Va chạm"
 	}
 
 	"ChargerSlam"
 	{
-		"vi"		"Slam"
+		"vi"		"Đập xuống đất"
 	}
 
 	"ChargerFall"
 	{
-		"vi"		"Tụi"
+		"vi"		"Rơi từ trên cao"
 	}
 
 	"ChargerHeight"
@@ -1433,13 +1433,13 @@
 	"ChargerInstant"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+		"vi"		"{olive}{1}{red} đã thực hiện {green}InstaKill{red} lên {olive}{2}{red}{3}{red}."
 	}
 
 	"ChargerInstantAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"vi"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, Hỗ trợ: {olive}{4}{red}."
+		"vi"		"{olive}{1}{red} đã thực hiện {green}InstaKill{red} lên {olive}{2}{red}{3}{red}, với sự hỗ trợ của {olive}{4}{red}."
 	}
 
 	"ModeNameUnknown"

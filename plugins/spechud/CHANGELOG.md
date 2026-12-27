@@ -1,5 +1,9 @@
 # Hyper-V HUD Manager changelog
 
+## 3.10.9 — 2026-12-27
+
+- Show the Tank control number next to the player or AI in all 33 languages. The same player can start a new control when the meter refills. Install the updated SpecHUD phrase files with the plugin.
+
 ## 3.10.8 — 2026-12-26
 
 - Distinguish survivor incaps from Tank passes in the spectator HUD. Install the updated phrase files with the plugin.

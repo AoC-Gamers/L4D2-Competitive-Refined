@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"zho"		"操控者: {1} ({2})"
+		"zho"		"玩家: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"zho"		"操控者: AI ({1})"
+		"zho"		"玩家: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"zho"		"未傳遞"
+		"zho"		"初始控制"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"zho"		"第1傳"
+		"zho"		"第1次控制"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"zho"		"第2傳"
+		"zho"		"第2次控制"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"zho"		"第3傳"
+		"zho"		"第3次控制"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"zho"		"第{1}傳"
+		"zho"		"第{1}次控制"
 	}
 
 	"Spechud_Ordinal1"

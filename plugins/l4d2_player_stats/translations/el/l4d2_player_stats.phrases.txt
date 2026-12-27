@@ -8,7 +8,7 @@
 	"PinDamageReport"
 	{
 		"#format"	"{1:N},{2:s},{3:d}"
-		"el"		"Ζημιά → {red}{1}{default} ({2}): {green}{3}{default}."
+		"el"		"Έκανες {green}{3}{default} ζημιά στον {red}{1}{default} ({2})."
 	}
 
 	"StatsUnavailable"
@@ -28,7 +28,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"el"		"Η πληροφορία στάλθηκε στην κονσόλα σας."
+		"el"		"Τα αποτελέσματα στάλθηκαν στην κονσόλα σου."
 	}
 
 	"HelpHeader"
@@ -43,52 +43,52 @@
 
 	"HelpCommandMVPCurrent"
 	{
-		"el"		"sm_stats_mvp - MVP · Γύρος."
+		"el"		"sm_stats_mvp - Εμφανίζει τη σύνοψη MVP (Τρέχων γύρος)."
 	}
 
 	"HelpCommandMVPRank"
 	{
-		"el"		"sm_stats_rank - Η κατάταξή σου και η παγκόσμια κατάταξη."
+		"el"		"sm_stats_rank - Εμφανίζει τις θέσεις σου και τη γενική κατάταξη."
 	}
 
 	"HelpCommandMVPAcc"
 	{
-		"el"		"sm_stats_acc - Ευστοχία (Γύρος)."
+		"el"		"sm_stats_acc - Εμφανίζει την ακρίβεια των βολών (Τρέχων γύρος)."
 	}
 
 	"HelpCommandMVPUtils"
 	{
-		"el"		"sm_stats_utils - Γύρος · Ρίψεις (Molotov, Bile, Pipe Bomb)."
+		"el"		"sm_stats_utils - Εμφανίζει τα στατιστικά ρίψεων (Τρέχων γύρος)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"el"		"sm_stats_items - Γύρος · Αναλώσιμα (Pills, Adrenaline, Kits, Defib)."
+		"el"		"sm_stats_items - Εμφανίζει τα αναλώσιμα που χρησιμοποιήθηκαν (Τρέχων γύρος)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"el"		"sm_stats_support - Γύρος · Υποστήριξη."
+		"el"		"sm_stats_support - Εμφανίζει τις ενέργειες υποστήριξης (Τρέχων γύρος)."
 	}
 
 	"HelpCommandMVPScavenge"
 	{
-		"el"		"sm_stats_scavenge - Scavenge · Γύρος (Σκορ, Χρόνος)."
+		"el"		"sm_stats_scavenge - Εμφανίζει τα στατιστικά του Scavenge (Τρέχων γύρος)."
 	}
 
 	"HelpCommandMVPInfect"
 	{
-		"el"		"sm_stats_infect - Ημίχρονο · SI (Pins, Υποστήριξη)."
+		"el"		"sm_stats_infect - Αρπαγές και υποστήριξη SI στο τρέχον ημίχρονο."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"el"		"sm_stats_tank - Ημίχρονο · Tank (Ζημιά, Χρόνος)."
+		"el"		"sm_stats_tank - Στατιστικά ανά Tank στο τρέχον ημίχρονο."
 	}
 
 	"HelpCommandMVPHelp"
 	{
-		"el"		"sm_stats_help - Δείξε αυτή τη βοήθεια στην κονσόλα."
+		"el"		"sm_stats_help - Εμφανίζει αυτή τη βοήθεια στην κονσόλα."
 	}
 
 	"HelpOptionalSeries"
@@ -124,54 +124,54 @@
 	"RoundMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"el"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Ζημιά → SI [{green}{3}%%{blue}]"
+		"el"		"{blue}[{olive}MVP SI{blue}] {olive}{1}{blue} με {green}{2}{blue} ζημιά σε SI [{green}{3}%%{blue}]"
 	}
 
 	"RoundMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"el"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Εξοντώσεις) [{green}{3}%%{blue}]."
+		"el"		"{blue}[{olive}MVP CI{blue}] {olive}{1}{blue} με {green}{2}{blue} σκοτωμένους CI [{green}{3}%%{blue}]."
 	}
 
 	"RoundLVPFF"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"el"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"el"		"{blue}[{olive}LVP FF{blue}] {olive}{1}{blue} με {green}{2}{blue} ζημιά σε συμπαίκτες [{green}{3}%%{blue}]."
 	}
 
 	"RoundNoFF"
 	{
-		"el"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+		"el"		"{blue}[{olive}LVP FF{blue}] {green}Χωρίς φιλικά πυρά."
 	}
 
 	"RoundMVPInfected"
 	{
 		"#format"	"{1:s},{2:d}"
-		"el"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+		"el"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} με {green}{2}{blue} ζημιά από αρπαγές."
 	}
 
 	"RoundSupportInfected"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"el"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Βλάβη από οξύ."
+		"el"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} με {green}{2}{blue} εμετούς και {green}{3}{blue} ζημιά από οξύ."
 	}
 
 	"YourRankDamage"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"el"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Ζημιά [{green}{3}%%{blue}]."
+		"el"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} με {green}{2}{blue} συνολική ζημιά [{green}{3}%%{blue}]."
 	}
 
 	"YourRankCommon"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"el"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Εξοντώσεις) [{green}{3}%%{blue}]."
+		"el"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} με {green}{2}{blue} σκοτωμένους CI [{green}{3}%%{blue}]."
 	}
 
 	"YourRankFF"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"el"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"el"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} με {green}{2}{blue} ζημιά σε συμπαίκτες [{green}{3}%%{blue}]."
 	}
 
 	"HistoryTitleCampaignMap"
@@ -326,7 +326,7 @@
 	"PanelTitleBossDamageDetail"
 	{
 		"#format"	"{1:s},{2:d}"
-		"el"		"{1} - Ζημιά → Tank/Witch -- Γύρος {2}"
+		"el"		"{1} - Ζημιά σε Tank/Witch -- Γύρος {2}"
 	}
 
 	"PanelTotalsInfectedSupport"
@@ -481,12 +481,12 @@
 
 	"PanelSupportHeals"
 	{
-		"el"		"Θεραπείες"
+		"el"		"Ίαση"
 	}
 
 	"PanelSupportRevives"
 	{
-		"el"		"Επαναφορές"
+		"el"		"Σήκωμα"
 	}
 
 	"PanelSupportRescues"
@@ -503,24 +503,24 @@
 	"PanelMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"el"		"CI MVP: {1} ({2}, {3}%%)"
+		"el"		"MVP CI: {1} ({2}, {3}%%)"
 	}
 
 	"PanelFFLVPNone"
 	{
-		"el"		"FF LVP: Κανένα"
+		"el"		"LVP FF: Κανένα"
 	}
 
 	"PanelFFLVP"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"el"		"FF LVP: {1} ({2}, {3}%%)"
+		"el"		"LVP FF: {1} ({2}, {3}%%)"
 	}
 
 	"PanelMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"el"		"MVP SI: {1} — {2} Ζημιά → SI [{3}%%]"
+		"el"		"MVP SI: {1} με {2} ζημιά σε SI [{3}%%]"
 	}
 
 	"ColumnRound"
@@ -550,22 +550,22 @@
 
 	"ColumnCommon"
 	{
-		"el"		"CI · Εξοντώσεις"
+		"el"		"CI Kills"
 	}
 
 	"ColumnSpecialInfected"
 	{
-		"el"		"Ειδικοί μολυσμένοι"
+		"el"		"Ειδικοί"
 	}
 
 	"ColumnCommonInfected"
 	{
-		"el"		"Κοινοί μολυσμένοι"
+		"el"		"Κοινοί"
 	}
 
 	"ColumnFriendlyFire"
 	{
-		"el"		"Φιλική φωτιά"
+		"el"		"Φιλικά πυρά"
 	}
 
 	"PanelLegendDamageKill"
@@ -605,12 +605,12 @@
 
 	"ColumnKits"
 	{
-		"el"		"Συσκευές πρώτων βοηθειών"
+		"el"		"Kits"
 	}
 
 	"ColumnPills"
 	{
-		"el"		"Χάπια"
+		"el"		"Pills"
 	}
 
 	"ColumnRestarts"
@@ -640,12 +640,12 @@
 
 	"ColumnTotal"
 	{
-		"el"		"Συνολικά"
+		"el"		"Όλα"
 	}
 
 	"ColumnPoured"
 	{
-		"el"		"Αδειάστηκαν"
+		"el"		"Γέμισμα"
 	}
 
 	"ColumnDropped"
@@ -655,12 +655,12 @@
 
 	"ColumnDestroyed"
 	{
-		"el"		"Καταστράφηκαν"
+		"el"		"Κατεστ."
 	}
 
 	"ColumnIgnited"
 	{
-		"el"		"Ζόμπι που πήραν φωτιά"
+		"el"		"Καμένα"
 	}
 
 	"ColumnSmoker"
@@ -700,7 +700,7 @@
 
 	"ColumnBoomerHits"
 	{
-		"el"		"Boomer Επιτυχίες"
+		"el"		"Boomer Hits"
 	}
 
 	"ColumnSpit"
@@ -785,7 +785,7 @@
 
 	"ColumnPlayers"
 	{
-		"el"		"Παίκτες · Bile"
+		"el"		"Παίκτες"
 	}
 
 	"ColumnTank"
@@ -940,7 +940,7 @@
 	"DuelSkeets"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"el"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+		"el"		"{olive}{1}{default} κανονικά | {olive}{2}{default} σε τραυματισμένους | {olive}{3}{default} Deadstops"
 	}
 
 	"DuelShots"
@@ -952,7 +952,7 @@
 	"DuelPellets"
 	{
 		"#format"	"{1:d}"
-		"el"		" | Shotgun ({blue}{1}%%{default})"
+		"el"		" | σκάγια ({blue}{1}%%{default})"
 	}
 
 	"DuelMelee"

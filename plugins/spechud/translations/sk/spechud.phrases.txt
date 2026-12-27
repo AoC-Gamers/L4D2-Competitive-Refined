@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"sk"		"Ovládanie : {1} ({2})"
+		"sk"		"Hráč: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"sk"		"Ovládanie : AI ({1})"
+		"sk"		"Hráč: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"sk"		"Bez odovzdania"
+		"sk"		"úvodné ovládanie"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"sk"		"Odovzdanie #1"
+		"sk"		"1. ovládanie"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"sk"		"Odovzdanie #2"
+		"sk"		"2. ovládanie"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"sk"		"Odovzdanie #3"
+		"sk"		"3. ovládanie"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"sk"		"Odovzdanie #{1}"
+		"sk"		"{1}. ovládanie"
 	}
 
 	"Spechud_Ordinal1"

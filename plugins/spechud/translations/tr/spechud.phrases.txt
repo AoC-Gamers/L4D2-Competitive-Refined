@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"tr"		"Kontrol : {1} ({2})"
+		"tr"		"Oyuncu: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"tr"		"Kontrol : AI ({1})"
+		"tr"		"Oyuncu: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"tr"		"Devredilmedi"
+		"tr"		"başlangıç kontrolü"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"tr"		"Devir #1"
+		"tr"		"1. kontrol"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"tr"		"Devir #2"
+		"tr"		"2. kontrol"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"tr"		"Devir #3"
+		"tr"		"3. kontrol"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"tr"		"Devir #{1}"
+		"tr"		"{1}. kontrol"
 	}
 
 	"Spechud_Ordinal1"

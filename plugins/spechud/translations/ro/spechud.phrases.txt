@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ro"		"Control : {1} ({2})"
+		"ro"		"Jucător: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"ro"		"Control : AI ({1})"
+		"ro"		"Jucător: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"ro"		"Fără transfer"
+		"ro"		"control inițial"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"ro"		"Transfer #1"
+		"ro"		"primul control"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"ro"		"Transfer #2"
+		"ro"		"al doilea control"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"ro"		"Transfer #3"
+		"ro"		"al treilea control"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"ro"		"Transfer #{1}"
+		"ro"		"controlul {1}"
 	}
 
 	"Spechud_Ordinal1"

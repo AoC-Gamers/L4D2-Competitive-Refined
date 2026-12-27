@@ -8,7 +8,7 @@
 	"PinDamageReport"
 	{
 		"#format"	"{1:N},{2:s},{3:d}"
-		"ua"		"Шкода → {red}{1}{default} ({2}): {green}{3}{default}."
+		"ua"		"Ви завдали {green}{3}{default} шкоди гравцеві {red}{1}{default} ({2})."
 	}
 
 	"StatsUnavailable"
@@ -28,7 +28,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"ua"		"Інформація була відправлена на вашу консоль."
+		"ua"		"Результати надіслано в консоль."
 	}
 
 	"HelpHeader"
@@ -43,52 +43,52 @@
 
 	"HelpCommandMVPCurrent"
 	{
-		"ua"		"sm_stats_mvp - MVP · Раунд."
+		"ua"		"sm_stats_mvp - Показує підсумок MVP (Поточний раунд)."
 	}
 
 	"HelpCommandMVPRank"
 	{
-		"ua"		"sm_stats_rank - Твій рейтинг і глобальна таблиця лідерів."
+		"ua"		"sm_stats_rank - Показує ваші місця й загальну таблицю рейтингу."
 	}
 
 	"HelpCommandMVPAcc"
 	{
-		"ua"		"sm_stats_acc - Влучність (Раунд)."
+		"ua"		"sm_stats_acc - Показує влучність стрільби (Поточний раунд)."
 	}
 
 	"HelpCommandMVPUtils"
 	{
-		"ua"		"sm_stats_utils - Раунд · Кидки (Molotov, Bile, Pipe Bomb)."
+		"ua"		"sm_stats_utils - Показує статистику кидків (Поточний раунд)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"ua"		"sm_stats_items - Раунд · Витратні предмети (Pills, Adrenaline, Kits, Defib)."
+		"ua"		"sm_stats_items - Показує використані предмети (Поточний раунд)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"ua"		"sm_stats_support - Раунд · Підтримка."
+		"ua"		"sm_stats_support - Показує статистику допомоги команді (Поточний раунд)."
 	}
 
 	"HelpCommandMVPScavenge"
 	{
-		"ua"		"sm_stats_scavenge - Scavenge · Раунд (Рахунок, Час)."
+		"ua"		"sm_stats_scavenge - Показує статистику Scavenge (Поточний раунд)."
 	}
 
 	"HelpCommandMVPInfect"
 	{
-		"ua"		"sm_stats_infect - Половина · SI (Pins, Підтримка)."
+		"ua"		"sm_stats_infect - Показує захоплення й підтримку заражених (Поточна половина)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"ua"		"sm_stats_tank - Половина · Tank (Шкода, Час)."
+		"ua"		"sm_stats_tank - Показує статистику кожного виходу Танка (Поточна половина)."
 	}
 
 	"HelpCommandMVPHelp"
 	{
-		"ua"		"sm_stats_help - Покажіть цю допомогу на консолі."
+		"ua"		"sm_stats_help - Показує цю довідку в консолі."
 	}
 
 	"HelpOptionalSeries"
@@ -124,54 +124,54 @@
 	"RoundMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ua"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Шкода → SI [{green}{3}%%{blue}]"
+		"ua"		"{blue}[{olive}MVP SI{blue}] {olive}{1}{blue}: {green}{2}{blue} шкоди по SI [{green}{3}%%{blue}]"
 	}
 
 	"RoundMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ua"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Вбивства) [{green}{3}%%{blue}]."
+		"ua"		"{blue}[{olive}MVP CI{blue}] {olive}{1}{blue}: {green}{2}{blue} вбивств CI [{green}{3}%%{blue}]."
 	}
 
 	"RoundLVPFF"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ua"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"ua"		"{blue}[{olive}LVP FF{blue}] {olive}{1}{blue}: {green}{2}{blue} шкоди по своїх [{green}{3}%%{blue}]."
 	}
 
 	"RoundNoFF"
 	{
-		"ua"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+		"ua"		"{blue}[{olive}LVP FF{blue}] {green}По своїх не стріляли."
 	}
 
 	"RoundMVPInfected"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ua"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+		"ua"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue}: {green}{2}{blue} шкоди в захваті."
 	}
 
 	"RoundSupportInfected"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ua"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Пошкодження кислотою."
+		"ua"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue}: {green}{2}{blue} влучань блювотою та {green}{3}{blue} шкоди плювком."
 	}
 
 	"YourRankDamage"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ua"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Шкода [{green}{3}%%{blue}]."
+		"ua"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue}: {green}{2}{blue} загальної шкоди [{green}{3}%%{blue}]."
 	}
 
 	"YourRankCommon"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ua"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Вбивства) [{green}{3}%%{blue}]."
+		"ua"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue}: {green}{2}{blue} вбивств CI [{green}{3}%%{blue}]."
 	}
 
 	"YourRankFF"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ua"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"ua"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue}: {green}{2}{blue} шкоди по своїх [{green}{3}%%{blue}]."
 	}
 
 	"HistoryTitleCampaignMap"
@@ -326,7 +326,7 @@
 	"PanelTitleBossDamageDetail"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ua"		"{1} - Шкода → Tank/Witch -- Раунд {2}"
+		"ua"		"{1} - Шкода по Tank/Witch -- Раунд {2}"
 	}
 
 	"PanelTotalsInfectedSupport"
@@ -481,17 +481,17 @@
 
 	"PanelSupportHeals"
 	{
-		"ua"		"Лікування"
+		"ua"		"Лікув."
 	}
 
 	"PanelSupportRevives"
 	{
-		"ua"		"Підняття"
+		"ua"		"Підйоми"
 	}
 
 	"PanelSupportRescues"
 	{
-		"ua"		"Порятунок"
+		"ua"		"Рятув."
 	}
 
 	"PanelRoundDuration"
@@ -503,24 +503,24 @@
 	"PanelMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ua"		"CI MVP: {1} ({2}, {3}%%)"
+		"ua"		"MVP CI: {1} ({2}, {3}%%)"
 	}
 
 	"PanelFFLVPNone"
 	{
-		"ua"		"FF LVP: Немає"
+		"ua"		"LVP FF: Немає"
 	}
 
 	"PanelFFLVP"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ua"		"FF LVP: {1} ({2}, {3}%%)"
+		"ua"		"LVP FF: {1} ({2}, {3}%%)"
 	}
 
 	"PanelMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ua"		"MVP SI: {1} — {2} Шкода → SI [{3}%%]"
+		"ua"		"MVP SI: {1}: {2} шкоди по SI [{3}%%]"
 	}
 
 	"ColumnRound"
@@ -550,22 +550,22 @@
 
 	"ColumnCommon"
 	{
-		"ua"		"CI · Вбивства"
+		"ua"		"CI Kills"
 	}
 
 	"ColumnSpecialInfected"
 	{
-		"ua"		"Особливі заражені"
+		"ua"		"Особливі"
 	}
 
 	"ColumnCommonInfected"
 	{
-		"ua"		"Звичайні заражені"
+		"ua"		"Звичайні"
 	}
 
 	"ColumnFriendlyFire"
 	{
-		"ua"		"Дружній вогонь"
+		"ua"		"По своїх"
 	}
 
 	"PanelLegendDamageKill"
@@ -605,12 +605,12 @@
 
 	"ColumnKits"
 	{
-		"ua"		"Збірки першої допомоги"
+		"ua"		"Kits"
 	}
 
 	"ColumnPills"
 	{
-		"ua"		"Пігулки"
+		"ua"		"Pills"
 	}
 
 	"ColumnRestarts"
@@ -640,7 +640,7 @@
 
 	"ColumnTotal"
 	{
-		"ua"		"Сумарно"
+		"ua"		"Разом"
 	}
 
 	"ColumnPoured"
@@ -660,7 +660,7 @@
 
 	"ColumnIgnited"
 	{
-		"ua"		"Підпалені зомбі"
+		"ua"		"Підпали"
 	}
 
 	"ColumnSmoker"
@@ -700,7 +700,7 @@
 
 	"ColumnBoomerHits"
 	{
-		"ua"		"Boomer Влучання"
+		"ua"		"Boomer Hits"
 	}
 
 	"ColumnSpit"
@@ -785,7 +785,7 @@
 
 	"ColumnPlayers"
 	{
-		"ua"		"Гравці · Bile"
+		"ua"		"Гравці"
 	}
 
 	"ColumnTank"
@@ -940,7 +940,7 @@
 	"DuelSkeets"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ua"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+		"ua"		"{olive}{1}{default} звичайних | {olive}{2}{default} по поранених | {olive}{3}{default} Deadstops"
 	}
 
 	"DuelShots"
@@ -952,7 +952,7 @@
 	"DuelPellets"
 	{
 		"#format"	"{1:d}"
-		"ua"		" | Shotgun ({blue}{1}%%{default})"
+		"ua"		" | дробинки ({blue}{1}%%{default})"
 	}
 
 	"DuelMelee"

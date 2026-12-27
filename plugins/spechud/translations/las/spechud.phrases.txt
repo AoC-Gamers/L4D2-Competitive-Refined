@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"las"		"sin pase"
+		"las"		"control inicial"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"las"		"1.er pase"
+		"las"		"1.er control"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"las"		"2.º pase"
+		"las"		"2.º control"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"las"		"3.er pase"
+		"las"		"3.er control"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"las"		"pase {1}"
+		"las"		"control {1}"
 	}
 
 	"Spechud_Ordinal1"

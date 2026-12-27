@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"hu"		"Irányítás : {1} ({2})"
+		"hu"		"Játékos: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"hu"		"Irányítás : AI ({1})"
+		"hu"		"Játékos: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"hu"		"Nincs átadás"
+		"hu"		"kezdeti irányítás"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"hu"		"Átadás #1"
+		"hu"		"1. irányítás"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"hu"		"Átadás #2"
+		"hu"		"2. irányítás"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"hu"		"Átadás #3"
+		"hu"		"3. irányítás"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"hu"		"Átadás #{1}"
+		"hu"		"{1}. irányítás"
 	}
 
 	"Spechud_Ordinal1"

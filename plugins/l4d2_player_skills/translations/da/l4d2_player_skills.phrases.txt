@@ -13,13 +13,13 @@
 	"SkillsSummaryHeader"
 	{
 		"#format"	"{1:s}"
-		"da"		"Færdigheder på dette kort — {olive}{1}{default}:"
+		"da"		"Præstationer for {olive}{1}{default} på dette kort:"
 	}
 
 	"SkillsSummaryEmpty"
 	{
 		"#format"	"{1:s}"
-		"da"		"Ingen færdigheder registreret på dette kort — {olive}{1}{default}."
+		"da"		"Ingen præstationer registreret for {olive}{1}{default} på dette kort endnu."
 	}
 
 	"SkillsComparableTableUnavailable"
@@ -29,7 +29,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"da"		"Oplysningerne blev sendt til din konsol."
+		"da"		"Resultaterne er sendt til din konsol."
 	}
 
 	"SkillsStatsUsage"
@@ -69,7 +69,7 @@
 
 	"SkillsLabelTongueCut"
 	{
-		"da"		"TongueCut"
+		"da"		"Afskåret tunge"
 	}
 
 	"SkillsLabelSelfClear"
@@ -145,445 +145,445 @@
 	"ShoveAttempt"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+		"da"		"{olive}{1}{blue} forsøgte at skubbe {olive}{2}{blue} væk."
 	}
 
 	"SkeetSingleShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"da"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), med hjælp fra {olive}{5}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet{blue} på {olive}{2}{blue} ({green}{3}/{4}{blue}), med hjælp fra {olive}{5}{blue}."
 	}
 
 	"SkeetMultiShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"da"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), med hjælp fra {olive}{5}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet{blue} på {olive}{2}{blue} ({green}{3}/{4}{blue}), med hjælp fra {olive}{5}{blue}."
 	}
 
 	"SkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"da"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet{blue} på {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"da"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet{blue} på {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet-Melee{blue} på {olive}{2}{blue}."
 	}
 
 	"SkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Perfekt{blue})."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet-Melee{blue} på {olive}{2}{blue} ({green}Perfekt{blue})."
 	}
 
 	"SkeetMeleeStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"da"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet-Melee{blue} på {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"SkeetMeleeStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"da"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), med hjælp fra {olive}{4}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet-Melee{blue} på {olive}{2}{blue} ({green}{3}{blue}), med hjælp fra {olive}{4}{blue}."
 	}
 
 	"HunterSkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"da"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Våben: {green}{3} {blue}({green}{4}{blue})."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet{blue} på {olive}{2}{blue} med {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"da"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Våben: {green}{3} {blue}({green}Perfekt{blue})."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet{blue} på {olive}{2}{blue} med {green}{3}{blue} ({green}Perfekt{blue})."
 	}
 
 	"HunterSkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"da"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Våben: {green}{3} {blue}({green}{4}{blue})."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet Headshot{blue} på {olive}{2}{blue} med {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"da"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Våben: {green}{3} {blue}({green}{4}{blue}), med hjælp fra {olive}{5}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet{blue} på {olive}{2}{blue} med {green}{3}{blue} ({green}{4}{blue}), med hjælp fra {olive}{5}{blue}."
 	}
 
 	"HunterSkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"da"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Våben: {green}{3} {blue}({green}{4}{blue}), med hjælp fra {olive}{5}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet Headshot{blue} på {olive}{2}{blue} med {green}{3}{blue} ({green}{4}{blue}), med hjælp fra {olive}{5}{blue}."
 	}
 
 	"PerfectSkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Perfekt{blue})."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet{blue} på {olive}{2}{blue} ({green}Perfekt{blue})."
 	}
 
 	"PerfectSkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Perfekt{blue})."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet{blue} på {olive}{2}{blue} ({green}Perfekt{blue})."
 	}
 
 	"HunterDeadstop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Deadstop{blue} på {olive}{2}{blue}."
 	}
 
 	"HunterHighPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"da"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, Højde: {green}{4}{red})."
+		"da"		"{olive}{1}{red} lavede en {green}HighPounce{red} på {olive}{2}{red} ({green}{3} Dmg{red}, højde: {green}{4}{red})."
 	}
 
 	"HunterIncapPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"da"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — Målet er allerede ned {red}({green}{3} Dmg{red}, Højde: {green}{4}{red})."
+		"da"		"{olive}{1}{red} forsøgte en {green}HighPounce{red} på {olive}{2}{red}, som allerede lå ned ({green}{3} Dmg{red}, højde: {green}{4}{red})."
 	}
 
 	"JockeyHighLeap"
 	{
 		"#format"	"{1:s},{2:s},{3:.0f}"
-		"da"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(Højde: {green}{3}{red})."
+		"da"		"{olive}{1}{red} lavede en {green}HighLeap{red} på {olive}{2}{red} ({red}højde: {green}{3}{red})."
 	}
 
 	"SmokerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {red}→ {olive}{2} {red}(Hænger på kanten)"
+		"da"		"{olive}{1}{red} lod {olive}{2}{red} hænge ud over kanten."
 	}
 
 	"JockeyLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {red}→ {olive}{2} {red}(Hænger på kanten)"
+		"da"		"{olive}{1}{red} lod {olive}{2}{red} hænge ud over kanten."
 	}
 
 	"JockeyJumpStop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}JumpStop{blue} på {olive}{2}{blue}."
 	}
 
 	"JockeySkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet-Melee{blue} på {olive}{2}{blue}."
 	}
 
 	"JockeySkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Perfekt{blue})."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet-Melee{blue} på {olive}{2}{blue} ({green}Perfekt{blue})."
 	}
 
 	"JockeySkeet"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"da"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet{blue} på {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"JockeySkeetPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Perfekt{blue})."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet{blue} på {olive}{2}{blue} ({green}Perfekt{blue})."
 	}
 
 	"JockeySkeetAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"da"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), med hjælp fra {olive}{4}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet{blue} på {olive}{2}{blue} ({green}{3}{blue}), med hjælp fra {olive}{4}{blue}."
 	}
 
 	"JockeySkeetHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"da"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet Headshot{blue} på {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"JockeySkeetHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"da"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), med hjælp fra {olive}{4}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet Headshot{blue} på {olive}{2}{blue} ({green}{3}{blue}), med hjælp fra {olive}{4}{blue}."
 	}
 
 	"JockeySkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"da"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Våben: {green}{3} {blue}({green}{4}{blue})."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet{blue} på {olive}{2}{blue} med {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"da"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Våben: {green}{3} {blue}({green}Perfekt{blue})."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet{blue} på {olive}{2}{blue} med {green}{3}{blue} ({green}Perfekt{blue})."
 	}
 
 	"JockeySkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"da"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Våben: {green}{3} {blue}({green}{4}{blue}), med hjælp fra {olive}{5}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet{blue} på {olive}{2}{blue} med {green}{3}{blue} ({green}{4}{blue}), med hjælp fra {olive}{5}{blue}."
 	}
 
 	"JockeySkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"da"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Våben: {green}{3} {blue}({green}{4}{blue})."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet Headshot{blue} på {olive}{2}{blue} med {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"da"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Våben: {green}{3} {blue}({green}{4}{blue}), med hjælp fra {olive}{5}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet Headshot{blue} på {olive}{2}{blue} med {green}{3}{blue} ({green}{4}{blue}), med hjælp fra {olive}{5}{blue}."
 	}
 
 	"SpecialPinClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"da"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, Reddet: {olive}{3}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}SpecialClear{blue} på {olive}{2}{blue} og befriede {olive}{3}{blue}."
 	}
 
 	"SpecialPinClearShove"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"da"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, Reddet: {olive}{3}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}SpecialClear-Shove{blue} på {olive}{2}{blue} og befriede {olive}{3}{blue}."
 	}
 
 	"SpecialPinClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"da"		"{olive}{1} {blue}Drab → {olive}{2} {blue}({green}{3}{blue}), Reddet: {olive}{4}{blue}."
+		"da"		"{olive}{1}{blue} dræbte {olive}{2}{blue} ({green}{3}{blue}) og befriede {olive}{4}{blue}."
 	}
 
 	"SpecialPinClearKillHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"da"		"{olive}{1} {blue}Drab → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), Reddet: {olive}{4}{blue}."
+		"da"		"{olive}{1}{blue} dræbte {olive}{2}{blue} ({green}Headshot, {3}{blue}) og befriede {olive}{4}{blue}."
 	}
 
 	"SmokerSpecialPinClearShot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"da"		"{olive}{1} {green}TongueCut {blue}(skud) → {olive}{2} {blue}| Reddet: {olive}{3}{blue}."
+		"da"		"{olive}{1}{blue} skød tungen af {olive}{2}{blue} og befriede {olive}{3}{blue}."
 	}
 
 	"SmokerSpecialPinClearCut"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"da"		"{olive}{1} {green}TongueCut {blue}(nærkamp) → {olive}{2} {blue}| Reddet: {olive}{3}{blue}."
+		"da"		"{olive}{1}{blue} skar tungen af {olive}{2}{blue} og befriede {olive}{3}{blue}."
 	}
 
 	"SmokerTongueCut"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+		"da"		"{olive}{1}{blue} skar tungen af {olive}{2}{blue}."
 	}
 
 	"SmokerTongueCutShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(Skud)."
+		"da"		"{olive}{1}{blue} skød tungen af {olive}{2}{blue}."
 	}
 
 	"SmokerTongueCutWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"da"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue} · Våben: {olive}{3}{blue}."
+		"da"		"{olive}{1}{blue} skar tungen af {olive}{2}{blue} med {green}{3}{blue}."
 	}
 
 	"SmokerSelfClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"da"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"da"		"{olive}{1}{blue} slap fri af {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearKillAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"da"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), med hjælp fra {olive}{5}{blue}."
+		"da"		"{olive}{1}{blue} slap fri af {olive}{2}{blue} ({green}{3}/{4}{blue}), med hjælp fra {olive}{5}{blue}."
 	}
 
 	"SmokerSelfClearHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"da"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"da"		"{olive}{1}{blue} slap fri af {olive}{2}{blue} ({green}Headshot, {3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"da"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), med hjælp fra {olive}{5}{blue}."
+		"da"		"{olive}{1}{blue} slap fri af {olive}{2}{blue} ({green}Headshot, {3}/{4}{blue}), med hjælp fra {olive}{5}{blue}."
 	}
 
 	"SmokerSelfClearShove"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+		"da"		"{olive}{1}{blue} slap fri ved at skubbe {olive}{2}{blue} væk."
 	}
 
 	"SmokerSelfClearShoveAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"da"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, med hjælp fra {olive}{3}{blue}."
+		"da"		"{olive}{1}{blue} slap fri ved at skubbe {olive}{2}{blue} væk, med hjælp fra {olive}{3}{blue}."
 	}
 
 	"BoomerPopBot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+		"da"		"{olive}{1}{blue} fik {olive}Boomer (AI){blue} til at eksplodere på {green}{2} s{blue}."
 	}
 
 	"BoomerPopBotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"da"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, med hjælp fra {olive}{3}{blue}."
+		"da"		"{olive}{1}{blue} fik {olive}Boomer (AI){blue} til at eksplodere på {green}{2} s{blue}, med hjælp fra {olive}{3}{blue}."
 	}
 
 	"BoomerPopBotHeadshot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+		"da"		"{olive}{1}{blue} fik {olive}Boomer (AI){blue} til at eksplodere på {green}{2} s{blue} ({green}Headshot{blue})."
 	}
 
 	"BoomerPopBotHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"da"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, med hjælp fra {olive}{3}{blue}."
+		"da"		"{olive}{1}{blue} fik {olive}Boomer (AI){blue} til at eksplodere på {green}{2} s{blue} ({green}Headshot{blue}), med hjælp fra {olive}{3}{blue}."
 	}
 
 	"BoomerPopPlayer"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"da"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+		"da"		"{olive}{1}{blue} fik {olive}{2}{blue} til at eksplodere på {green}{3} s{blue}."
 	}
 
 	"BoomerPopPlayerAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"da"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, med hjælp fra {olive}{4}{blue}."
+		"da"		"{olive}{1}{blue} fik {olive}{2}{blue} til at eksplodere på {green}{3} s{blue}, med hjælp fra {olive}{4}{blue}."
 	}
 
 	"BoomerPopPlayerHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"da"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+		"da"		"{olive}{1}{blue} fik {olive}{2}{blue} til at eksplodere på {green}{3} s{blue} ({green}Headshot{blue})."
 	}
 
 	"BoomerPopPlayerHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"da"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, med hjælp fra {olive}{4}{blue}."
+		"da"		"{olive}{1}{blue} fik {olive}{2}{blue} til at eksplodere på {green}{3} s{blue} ({green}Headshot{blue}), med hjælp fra {olive}{4}{blue}."
 	}
 
 	"BoomerVomitLandedSingle"
 	{
 		"#format"	"{1:s},{2:d}"
-		"da"		"{olive}{1} {red}— Overlevende · Bile: {green}{2}{red}."
+		"da"		"{olive}{1}{red} kastede op på {green}{2}{red} overlevende."
 	}
 
 	"BoomerVomitLandedMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"da"		"{olive}{1} {red}— Overlevende · Bile: {green}{2}{red}."
+		"da"		"{olive}{1}{red} kastede op på {green}{2}{red} overlevende."
 	}
 
 	"ChargerLevel"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Level{blue} på {olive}{2}{blue}."
 	}
 
 	"ChargerLevelClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"da"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Reddet: {olive}{3}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Level{blue} på {olive}{2}{blue} og befriede {olive}{3}{blue}."
 	}
 
 	"ChargerLevelAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"da"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, med hjælp fra {olive}{3}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Level{blue} på {olive}{2}{blue}, med hjælp fra {olive}{3}{blue}."
 	}
 
 	"ChargerLevelAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"da"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Reddet: {olive}{3}{blue}, med hjælp fra {olive}{4}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Level{blue} på {olive}{2}{blue} og befriede {olive}{3}{blue}, med hjælp fra {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"da"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"da"		"{olive}{1}{blue} lavede en {green}Level{blue} på {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"ChargerLevelStatClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"da"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Reddet: {olive}{4}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Level{blue} på {olive}{2}{blue} ({green}{3}{blue}) og befriede {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"da"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), med hjælp fra {olive}{4}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Level{blue} på {olive}{2}{blue} ({green}{3}{blue}), med hjælp fra {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStatAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
-		"da"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Reddet: {olive}{4}{blue}, med hjælp fra {olive}{5}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Level{blue} på {olive}{2}{blue} ({green}{3}{blue}) og befriede {olive}{4}{blue}, med hjælp fra {olive}{5}{blue}."
 	}
 
 	"ChargerLevelPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}Perfekt{blue})."
+		"da"		"{olive}{1}{blue} lavede en {green}Level{blue} på {olive}{2}{blue} ({green}Perfekt{blue})."
 	}
 
 	"ChargerLevelPerfectClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"da"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Reddet: {olive}{3}{blue} ({green}Perfekt{blue})."
+		"da"		"{olive}{1}{blue} lavede en {green}Level{blue} på {olive}{2}{blue} ({green}Perfekt{blue}) og befriede {olive}{3}{blue}."
 	}
 
 	"ChargerBowl"
 	{
 		"#format"	"{1:s},{2:d}"
-		"da"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Bowl{blue} på {olive}{2}{blue}."
 	}
 
 	"ChargerBowlPair"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"da"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Bowl{blue} på {olive}{2}{blue} og {olive}{3}{blue}."
 	}
 
 	"ChargerBowlTeam"
 	{
 		"#format"	"{1:s}"
-		"da"		"{olive}{1} {green}Bowl {blue}→ {green}Hele holdet{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Bowl{blue} på {green}hele holdet{blue}."
 	}
 
 	"ChargerClawSummary"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"da"		"{olive}{1} {blue}— Klo · Træffere: {green}{2} {blue}| {olive}{3}{blue}."
+		"da"		"{olive}{1}{blue} ramte {green}{2}{blue} gange med kløerne: {olive}{3}{blue}."
 	}
 
 	"SkillAssistSuffix"
@@ -595,181 +595,181 @@
 	"ChargerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {red}→ {olive}{2} {red}(Hænger på kanten)"
+		"da"		"{olive}{1}{red} lod {olive}{2}{red} hænge ud over kanten."
 	}
 
 	"ChargerDeathSetupIncap"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+		"da"		"{olive}{1}{red} slog {olive}{2}{red} ned."
 	}
 
 	"TankLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {red}→ {olive}{2} {red}(Hænger på kanten)"
+		"da"		"{olive}{1}{red} lod {olive}{2}{red} hænge ud over kanten."
 	}
 
 	"CarAlarmTriggered"
 	{
 		"#format"	"{1:s}"
-		"da"		"{olive}{1} {blue}— {green}Bilalarm{blue}."
+		"da"		"{olive}{1}{blue} udløste {green}bilalarmen{blue}."
 	}
 
 	"CarAlarmHit"
 	{
 		"#format"	"{1:s}"
-		"da"		"{olive}{1} {blue}— {green}Bilalarm {blue}(Virkning)."
+		"da"		"{olive}{1}{blue} udløste {green}bilalarmen{blue} (træffer)."
 	}
 
 	"CarAlarmHitAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {blue}— {green}Bilalarm {blue}(Virkning) ← {olive}{2}{blue}."
+		"da"		"{olive}{1}{blue} udløste {green}bilalarmen{blue} (træffer) på grund af {olive}{2}{blue}."
 	}
 
 	"CarAlarmHitIndirect"
 	{
 		"#format"	"{1:s}"
-		"da"		"{olive}{1} {blue}— {green}Bilalarm {blue}(Indirekte rammer)."
+		"da"		"{olive}{1}{blue} udløste {green}bilalarmen{blue} (træffer, indirekte)."
 	}
 
 	"CarAlarmHitForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {blue}— {green}Bilalarm {blue}(Indirekte rammer) ← {olive}{2}{blue}."
+		"da"		"{olive}{1}{blue} udløste {green}bilalarmen{blue} (træffer, indirekte) på grund af {olive}{2}{blue}."
 	}
 
 	"CarAlarmTouched"
 	{
 		"#format"	"{1:s}"
-		"da"		"{olive}{1} {blue}— {green}Bilalarm {blue}(Kontakt)."
+		"da"		"{olive}{1}{blue} udløste {green}bilalarmen{blue} (berøring)."
 	}
 
 	"CarAlarmTouchedAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {blue}— {green}Bilalarm {blue}(Kontakt) ← {olive}{2}{blue}."
+		"da"		"{olive}{1}{blue} udløste {green}bilalarmen{blue} (berøring) på grund af {olive}{2}{blue}."
 	}
 
 	"CarAlarmTouchedIndirect"
 	{
 		"#format"	"{1:s}"
-		"da"		"{olive}{1} {blue}— {green}Bilalarm {blue}(Indirekte kontakter)."
+		"da"		"{olive}{1}{blue} udløste {green}bilalarmen{blue} (berøring, indirekte)."
 	}
 
 	"CarAlarmTouchedForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {blue}— {green}Bilalarm {blue}(Indirekte kontakter) ← {olive}{2}{blue}."
+		"da"		"{olive}{1}{blue} udløste {green}bilalarmen{blue} (berøring, indirekte) på grund af {olive}{2}{blue}."
 	}
 
 	"CarAlarmExplosion"
 	{
 		"#format"	"{1:s}"
-		"da"		"{olive}{1} {blue}— {green}Bilalarm {blue}(Explosion)."
+		"da"		"{olive}{1}{blue} udløste {green}bilalarmen{blue} (eksplosion)."
 	}
 
 	"CarAlarmExplosionAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {blue}— {green}Bilalarm {blue}(Explosion) ← {olive}{2}{blue}."
+		"da"		"{olive}{1}{blue} udløste {green}bilalarmen{blue} (eksplosion) på grund af {olive}{2}{blue}."
 	}
 
 	"CarAlarmExplosionIndirect"
 	{
 		"#format"	"{1:s}"
-		"da"		"{olive}{1} {blue}— {green}Bilalarm {blue}(Indirekte eksplosion)."
+		"da"		"{olive}{1}{blue} udløste {green}bilalarmen{blue} (eksplosion, indirekte)."
 	}
 
 	"CarAlarmExplosionForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {blue}— {green}Bilalarm {blue}(Indirekte eksplosion) ← {olive}{2}{blue}."
+		"da"		"{olive}{1}{blue} udløste {green}bilalarmen{blue} (eksplosion, indirekte) på grund af {olive}{2}{blue}."
 	}
 
 	"CarAlarmBoomer"
 	{
 		"#format"	"{1:s}"
-		"da"		"{olive}{1} {blue}— {green}Bilalarm {blue}← {olive}Boomer{blue}."
+		"da"		"{olive}{1}{blue} udløste {green}bilalarmen{blue} på grund af {olive}Boomer{blue}."
 	}
 
 	"CarAlarmBoomerAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {blue}— {green}Bilalarm {blue}← {olive}{2}{blue}."
+		"da"		"{olive}{1}{blue} udløste {green}bilalarmen{blue} på grund af {olive}{2}{blue}."
 	}
 
 	"BunnyHopStreakSingle"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"da"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Hastighed: {green}{3}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}BHop{blue} {green}[x{2}]{blue} (fart: {green}{3}{blue})."
 	}
 
 	"BunnyHopStreakMulti"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"da"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Hastighed: {green}{3}{blue}."
+		"da"		"{olive}{1}{blue} lavede {green}{2}{blue} bhops i træk (fart: {green}{3}{blue})."
 	}
 
 	"WitchCrown"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+		"da"		"{olive}{1}{blue} lavede en {green}Crown{blue} på {olive}Witch{blue} ({green}{2}{blue})."
 	}
 
 	"WitchCrownPerfect"
 	{
 		"#format"	"{1:s}"
-		"da"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}Perfekt{blue})."
+		"da"		"{olive}{1}{blue} lavede en {green}Crown{blue} på {olive}Witch{blue} ({green}Perfekt{blue})."
 	}
 
 	"WitchCrownAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"da"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), med hjælp fra {olive}{3}{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Crown{blue} på {olive}Witch{blue} ({green}{2}{blue}), med hjælp fra {olive}{3}{blue}."
 	}
 
 	"TankRockSkeet"
 	{
 		"#format"	"{1:s}"
-		"da"		"{olive}{1} {green}Skeet-Rock{blue}."
+		"da"		"{olive}{1}{blue} lavede en {green}Skeet-Rock{blue}."
 	}
 
 	"TankRockSkeetMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"da"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+		"da"		"{olive}{1}{blue} lavede {green}[x{2}] Skeet-Rocks{blue}."
 	}
 
 	"TankRockHit"
 	{
 		"#format"	"{1:s}"
-		"da"		"{olive}{1} {red}— Stentræffere (Tank)."
+		"da"		"{olive}{1}{red} blev ramt af en sten fra Tank."
 	}
 
 	"TankRockHitMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"da"		"{olive}{1} {red}— Stentræffere (Tank): {green}×{2}{red}."
+		"da"		"{olive}{1}{red} blev ramt af sten fra Tank {green}[x{2}]{red}."
 	}
 
 	"SpecialInfectedKillLead"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"da"		"{olive}{2} {blue}dræbte {olive}{1} {blue}({green}{3}{blue})"
+		"da"		"{olive}{2}{blue} dræbte {olive}{1}{blue} ({green}{3}{blue})"
 	}
 
 	"SpecialInfectedKillLeadHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"da"		"{olive}{2} {blue}dræbte {olive}{1} {blue}({green}Headshot{blue}, {green}{3}{blue})"
+		"da"		"{olive}{2}{blue} dræbte {olive}{1}{blue} ({green}Headshot, {3}{blue})"
 	}
 
 	"SpecialInfectedKillAssistHead"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{blue}, Assist: {olive}{1} {blue}({green}{2}{blue})"
+		"da"		"{blue}, med hjælp fra {olive}{1}{blue} ({green}{2}{blue})"
 	}
 
 	"SpecialInfectedKillAssistTail"
@@ -781,54 +781,54 @@
 	"BossTankHealthRemaining"
 	{
 		"#format"	"{1:s},{2:d}"
-		"da"		"{blue}Tank {default}({olive}{1}{default}) — Liv tilbage: {green}{2}{default} HP."
+		"da"		"{blue}Tank {default}({olive}{1}{default}) havde {green}{2}{default} HP tilbage."
 	}
 
 	"BossTankHealthRemainingTime"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"da"		"{blue}Tank {default}({olive}{1}{default}) — Liv tilbage: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+		"da"		"{blue}Tank {default}({olive}{1}{default}) havde {green}{2}{default} HP tilbage {blue}[{green}{3}{blue}]{default}:"
 	}
 
 	"BossTankHealthRemainingTimeRocks"
 	{
 		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
-		"da"		"{blue}Tank {default}({olive}{1}{default}) — Liv tilbage: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Sten {green}{4}/{5}{blue}]{default}:"
+		"da"		"{blue}Tank {default}({olive}{1}{default}) havde {green}{2}{default} HP tilbage {blue}[{green}{3}{blue}] [{blue}Sten {green}{4}/{5}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitle"
 	{
 		"#format"	"{1:s}"
-		"da"		"{blue}Skade {default}→ {blue}Tank {default}({olive}{1}{default}):"
+		"da"		"{blue}Skade på {blue}Tank {default}({olive}{1}{default}):"
 	}
 
 	"BossTankDamageTitleTime"
 	{
 		"#format"	"{1:s},{2:s}"
-		"da"		"{blue}Skade {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+		"da"		"{blue}Skade på {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitleTimeRocks"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"da"		"{blue}Skade {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Sten {green}{3}/{4}{blue}]{default}:"
+		"da"		"{blue}Skade på {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Sten {green}{3}/{4}{blue}]{default}:"
 	}
 
 	"BossWitchHealthRemaining"
 	{
 		"#format"	"{1:d}"
-		"da"		"{blue}Witch — Liv tilbage: {green}{1}{blue} HP."
+		"da"		"{blue}Witch{default} havde {green}{1}{default} HP tilbage."
 	}
 
 	"BossWitchHealthRemainingIncap"
 	{
 		"#format"	"{1:s},{2:d}"
-		"da"		"{red}Witch → {olive}{1}{red} (Incap) | Liv tilbage: {green}{2}{red} HP."
+		"da"		"{red}Witch slog {olive}{1}{red} ned ({green}{2} HP{red})."
 	}
 
 	"BossWitchDamageTitle"
 	{
-		"da"		"{blue}Skade → Witch:"
+		"da"		"{blue}Skade på {blue}Witch{default}:"
 	}
 
 	"BossDamageEntry"
@@ -863,12 +863,12 @@
 	"WitchKilledByTank"
 	{
 		"#format"	"{1:s}"
-		"da"		"{blue}Tank {default}({olive}{1}{default}) — Drab → {olive}Witch{blue}."
+		"da"		"{blue}Tank ({olive}{1}{blue}) dræbte {olive}Witch{blue}."
 	}
 
 	"WitchKilledByWorld"
 	{
-		"da"		"{olive}Witch {blue}— Døde af miljøskader."
+		"da"		"{olive}Witch{blue} døde af miljøskade."
 	}
 
 	"SurvivorSkills"
@@ -910,12 +910,12 @@
 
 	"MetricSkeetPerfect"
 	{
-		"da"		"SkeetPerfect"
+		"da"		"Skeet Perfekt"
 	}
 
 	"MetricSkeetMelees"
 	{
-		"da"		"SkeetMelees"
+		"da"		"Skeet-Melee"
 	}
 
 	"MetricDeadstops"
@@ -925,62 +925,62 @@
 
 	"MetricJockeyJumpStops"
 	{
-		"da"		"JockeyJumpStops"
+		"da"		"JumpStops"
 	}
 
 	"MetricJockeySkeetMelees"
 	{
-		"da"		"JockeySkeetMelees"
+		"da"		"Jockey Skeet-Melee"
 	}
 
 	"MetricJockeySkeets"
 	{
-		"da"		"JockeySkeets"
+		"da"		"Jockey Skeets"
 	}
 
 	"MetricTongueCuts"
 	{
-		"da"		"TongueCuts"
+		"da"		"Afskåret tunge"
 	}
 
 	"MetricSmokerClears"
 	{
-		"da"		"SmokerClears"
+		"da"		"Self-Clears"
 	}
 
 	"MetricSpecialClears"
 	{
-		"da"		"SpecialClears"
+		"da"		"Special Clears"
 	}
 
 	"MetricBoomerPops"
 	{
-		"da"		"BoomerPops"
+		"da"		"Boomer Pops"
 	}
 
 	"MetricChargerLevels"
 	{
-		"da"		"ChargerLevels"
+		"da"		"Charger Levels"
 	}
 
 	"MetricLevelPerfect"
 	{
-		"da"		"LevelPerfect"
+		"da"		"Level Perfekt"
 	}
 
 	"MetricWitchCrowns"
 	{
-		"da"		"WitchCrowns"
+		"da"		"Witch Crowns"
 	}
 
 	"MetricTankRockSkeets"
 	{
-		"da"		"TankRockSkeets"
+		"da"		"Skeet-Rocks"
 	}
 
 	"MetricBunnyHopStreaks"
 	{
-		"da"		"BunnyHopStreaks"
+		"da"		"BHops"
 	}
 
 	"MetricCarAlarms"
@@ -990,87 +990,87 @@
 
 	"MetricSpecialInfectedKills"
 	{
-		"da"		"SI · Drab"
+		"da"		"SI: Drab"
 	}
 
 	"MetricHunterPounces"
 	{
-		"da"		"HunterPounces"
+		"da"		"Hunter Pounces"
 	}
 
 	"MetricHunterPounceBest"
 	{
-		"da"		"Hunter · Best"
+		"da"		"Bedste Pounce"
 	}
 
 	"MetricJockeyPounces"
 	{
-		"da"		"JockeyPounces"
+		"da"		"Jockey Leaps"
 	}
 
 	"MetricJockeyPounceBest"
 	{
-		"da"		"Jockey · Best"
+		"da"		"Bedste Leap"
 	}
 
 	"MetricJockeyLedgeHangs"
 	{
-		"da"		"Jockey · Kant"
+		"da"		"Jockey: Kant"
 	}
 
 	"MetricSmokerLedgeHangs"
 	{
-		"da"		"Smoker · Kant"
+		"da"		"Smoker: Kant"
 	}
 
 	"MetricBoomerVomit"
 	{
-		"da"		"Boomer · Bile"
+		"da"		"Boomer Vomit"
 	}
 
 	"MetricBoomerVomitTargets"
 	{
-		"da"		"Boomer · Mål"
+		"da"		"Vomit: Ramt"
 	}
 
 	"MetricBoomerVomitPerfect"
 	{
-		"da"		"Perfekt"
+		"da"		"Vomit (Perfekt)"
 	}
 
 	"MetricBoomerVomitBest"
 	{
-		"da"		"Boomer · Best"
+		"da"		"Bedste Vomit"
 	}
 
 	"MetricChargerInstaKills"
 	{
-		"da"		"ChargerInstaKills"
+		"da"		"Charger InstaKills"
 	}
 
 	"MetricChargerDeathSetups"
 	{
-		"da"		"ChargerDeathSetups"
+		"da"		"Death Setups"
 	}
 
 	"MetricChargerLedgeHangs"
 	{
-		"da"		"Charger · Kant"
+		"da"		"Charger: Kant"
 	}
 
 	"MetricChargerBowls"
 	{
-		"da"		"ChargerBowls"
+		"da"		"Charger Bowls"
 	}
 
 	"MetricChargerBowlTargets"
 	{
-		"da"		"Bowl · Mål"
+		"da"		"Bowl: Ramt"
 	}
 
 	"MetricChargerBowlBest"
 	{
-		"da"		"Bowl · Best"
+		"da"		"Bedste Bowl"
 	}
 
 	"MetricTankRockHits"
@@ -1080,7 +1080,7 @@
 
 	"MetricTankLedgeHangs"
 	{
-		"da"		"Tank · Kant"
+		"da"		"Tank: Kant"
 	}
 
 	"GroupBosses"
@@ -1411,12 +1411,12 @@
 
 	"ChargerImpact"
 	{
-		"da"		"Virkning"
+		"da"		"Sammenstød"
 	}
 
 	"ChargerSlam"
 	{
-		"da"		"Slam"
+		"da"		"Slag i jorden"
 	}
 
 	"ChargerFall"
@@ -1433,13 +1433,13 @@
 	"ChargerInstant"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"da"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+		"da"		"{olive}{1}{red} lavede en {green}InstaKill{red} på {olive}{2}{red}{3}{red}."
 	}
 
 	"ChargerInstantAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"da"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, Assist: {olive}{4}{red}."
+		"da"		"{olive}{1}{red} lavede en {green}InstaKill{red} på {olive}{2}{red}{3}{red}, med hjælp fra {olive}{4}{red}."
 	}
 
 	"ModeNameUnknown"

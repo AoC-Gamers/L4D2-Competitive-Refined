@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"chi"		"操控者: {1} ({2})"
+		"chi"		"玩家: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"chi"		"操控者: AI ({1})"
+		"chi"		"玩家: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"chi"		"未传递"
+		"chi"		"初始控制"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"chi"		"第1传"
+		"chi"		"第1次控制"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"chi"		"第2传"
+		"chi"		"第2次控制"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"chi"		"第3传"
+		"chi"		"第3次控制"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"chi"		"第{1}传"
+		"chi"		"第{1}次控制"
 	}
 
 	"Spechud_Ordinal1"

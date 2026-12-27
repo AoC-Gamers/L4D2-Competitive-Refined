@@ -13,13 +13,13 @@
 	"SkillsSummaryHeader"
 	{
 		"#format"	"{1:s}"
-		"he"		"מיומנויות על המפה הזאת — {olive}{1}{default}:"
+		"he"		"המהלכים של {olive}{1}{default} במפה זו:"
 	}
 
 	"SkillsSummaryEmpty"
 	{
 		"#format"	"{1:s}"
-		"he"		"אין מיומנויות רשומות על המפה — {olive}{1}{default}."
+		"he"		"עדיין לא נרשמו מהלכים של {olive}{1}{default} במפה זו."
 	}
 
 	"SkillsComparableTableUnavailable"
@@ -29,7 +29,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"he"		"המידע נשלח לקונסולה שלך."
+		"he"		"התוצאות נשלחו לקונסולה שלך."
 	}
 
 	"SkillsStatsUsage"
@@ -69,7 +69,7 @@
 
 	"SkillsLabelTongueCut"
 	{
-		"he"		"TongueCut"
+		"he"		"חיתוך לשון"
 	}
 
 	"SkillsLabelSelfClear"
@@ -145,445 +145,445 @@
 	"ShoveAttempt"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+		"he"		"{olive}{1}{blue} ניסה לדחוף את {olive}{2}{blue}."
 	}
 
 	"SkeetSingleShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), בסיוע {olive}{5}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet{blue} על {olive}{2}{blue} ({green}{3}/{4}{blue}), בסיוע {olive}{5}{blue}."
 	}
 
 	"SkeetMultiShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), בסיוע {olive}{5}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet{blue} על {olive}{2}{blue} ({green}{3}/{4}{blue}), בסיוע {olive}{5}{blue}."
 	}
 
 	"SkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet{blue} על {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet{blue} על {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet-Melee{blue} על {olive}{2}{blue}."
 	}
 
 	"SkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}מושלם{blue})."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet-Melee{blue} על {olive}{2}{blue} ({green}מושלם{blue})."
 	}
 
 	"SkeetMeleeStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"he"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet-Melee{blue} על {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"SkeetMeleeStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"he"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), בסיוע {olive}{4}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet-Melee{blue} על {olive}{2}{blue} ({green}{3}{blue}), בסיוע {olive}{4}{blue}."
 	}
 
 	"HunterSkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · נשק: {green}{3} {blue}({green}{4}{blue})."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet{blue} על {olive}{2}{blue} עם {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · נשק: {green}{3} {blue}({green}מושלם{blue})."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet{blue} על {olive}{2}{blue} עם {green}{3}{blue} ({green}מושלם{blue})."
 	}
 
 	"HunterSkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"he"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · נשק: {green}{3} {blue}({green}{4}{blue})."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet Headshot{blue} על {olive}{2}{blue} עם {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · נשק: {green}{3} {blue}({green}{4}{blue}), בסיוע {olive}{5}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet{blue} על {olive}{2}{blue} עם {green}{3}{blue} ({green}{4}{blue}), בסיוע {olive}{5}{blue}."
 	}
 
 	"HunterSkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"he"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · נשק: {green}{3} {blue}({green}{4}{blue}), בסיוע {olive}{5}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet Headshot{blue} על {olive}{2}{blue} עם {green}{3}{blue} ({green}{4}{blue}), בסיוע {olive}{5}{blue}."
 	}
 
 	"PerfectSkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}מושלם{blue})."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet{blue} על {olive}{2}{blue} ({green}מושלם{blue})."
 	}
 
 	"PerfectSkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}מושלם{blue})."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet{blue} על {olive}{2}{blue} ({green}מושלם{blue})."
 	}
 
 	"HunterDeadstop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Deadstop{blue} על {olive}{2}{blue}."
 	}
 
 	"HunterHighPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"he"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, גובה: {green}{4}{red})."
+		"he"		"{olive}{1}{red} ביצע {green}HighPounce{red} על {olive}{2}{red} ({green}{3} Dmg{red}, גובה: {green}{4}{red})."
 	}
 
 	"HunterIncapPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"he"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — המטרה כבר נפלה {red}({green}{3} Dmg{red}, גובה: {green}{4}{red})."
+		"he"		"{olive}{1}{red} ניסה לבצע {green}HighPounce{red} על {olive}{2}{red}, שכבר נפל ({green}{3} Dmg{red}, גובה: {green}{4}{red})."
 	}
 
 	"JockeyHighLeap"
 	{
 		"#format"	"{1:s},{2:s},{3:.0f}"
-		"he"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(גובה: {green}{3}{red})."
+		"he"		"{olive}{1}{red} ביצע {green}HighLeap{red} על {olive}{2}{red} ({red}גובה: {green}{3}{red})."
 	}
 
 	"SmokerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {red}→ {olive}{2} {red}(תלוי בקצה)"
+		"he"		"{olive}{1}{red} השאיר את {olive}{2}{red} תלוי על הקצה."
 	}
 
 	"JockeyLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {red}→ {olive}{2} {red}(תלוי בקצה)"
+		"he"		"{olive}{1}{red} השאיר את {olive}{2}{red} תלוי על הקצה."
 	}
 
 	"JockeyJumpStop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}JumpStop{blue} על {olive}{2}{blue}."
 	}
 
 	"JockeySkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet-Melee{blue} על {olive}{2}{blue}."
 	}
 
 	"JockeySkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}מושלם{blue})."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet-Melee{blue} על {olive}{2}{blue} ({green}מושלם{blue})."
 	}
 
 	"JockeySkeet"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet{blue} על {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"JockeySkeetPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}מושלם{blue})."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet{blue} על {olive}{2}{blue} ({green}מושלם{blue})."
 	}
 
 	"JockeySkeetAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), בסיוע {olive}{4}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet{blue} על {olive}{2}{blue} ({green}{3}{blue}), בסיוע {olive}{4}{blue}."
 	}
 
 	"JockeySkeetHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"he"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet Headshot{blue} על {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"JockeySkeetHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"he"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), בסיוע {olive}{4}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet Headshot{blue} על {olive}{2}{blue} ({green}{3}{blue}), בסיוע {olive}{4}{blue}."
 	}
 
 	"JockeySkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · נשק: {green}{3} {blue}({green}{4}{blue})."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet{blue} על {olive}{2}{blue} עם {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · נשק: {green}{3} {blue}({green}מושלם{blue})."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet{blue} על {olive}{2}{blue} עם {green}{3}{blue} ({green}מושלם{blue})."
 	}
 
 	"JockeySkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · נשק: {green}{3} {blue}({green}{4}{blue}), בסיוע {olive}{5}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet{blue} על {olive}{2}{blue} עם {green}{3}{blue} ({green}{4}{blue}), בסיוע {olive}{5}{blue}."
 	}
 
 	"JockeySkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"he"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · נשק: {green}{3} {blue}({green}{4}{blue})."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet Headshot{blue} על {olive}{2}{blue} עם {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"he"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · נשק: {green}{3} {blue}({green}{4}{blue}), בסיוע {olive}{5}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet Headshot{blue} על {olive}{2}{blue} עם {green}{3}{blue} ({green}{4}{blue}), בסיוע {olive}{5}{blue}."
 	}
 
 	"SpecialPinClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"he"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, שחרור: {olive}{3}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}SpecialClear{blue} על {olive}{2}{blue} ושחרר את {olive}{3}{blue}."
 	}
 
 	"SpecialPinClearShove"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"he"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, שחרור: {olive}{3}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}SpecialClear-Shove{blue} על {olive}{2}{blue} ושחרר את {olive}{3}{blue}."
 	}
 
 	"SpecialPinClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"he"		"{olive}{1} {blue}הריגה → {olive}{2} {blue}({green}{3}{blue}), שחרור: {olive}{4}{blue}."
+		"he"		"{olive}{1}{blue} הרג את {olive}{2}{blue} ({green}{3}{blue}) ושחרר את {olive}{4}{blue}."
 	}
 
 	"SpecialPinClearKillHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"he"		"{olive}{1} {blue}הריגה → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), שחרור: {olive}{4}{blue}."
+		"he"		"{olive}{1}{blue} הרג את {olive}{2}{blue} ({green}Headshot, {3}{blue}) ושחרר את {olive}{4}{blue}."
 	}
 
 	"SmokerSpecialPinClearShot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"he"		"{olive}{1} {green}TongueCut {blue}(ירי) → {olive}{2} {blue}| שחרור: {olive}{3}{blue}."
+		"he"		"{olive}{1}{blue} ירה בלשון של {olive}{2}{blue} ושחרר את {olive}{3}{blue}."
 	}
 
 	"SmokerSpecialPinClearCut"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"he"		"{olive}{1} {green}TongueCut {blue}(תגרה) → {olive}{2} {blue}| שחרור: {olive}{3}{blue}."
+		"he"		"{olive}{1}{blue} חתך את הלשון של {olive}{2}{blue} ושחרר את {olive}{3}{blue}."
 	}
 
 	"SmokerTongueCut"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+		"he"		"{olive}{1}{blue} חתך את הלשון של {olive}{2}{blue}."
 	}
 
 	"SmokerTongueCutShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(ירייה)."
+		"he"		"{olive}{1}{blue} ירה בלשון של {olive}{2}{blue}."
 	}
 
 	"SmokerTongueCutWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"he"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue} · נשק: {olive}{3}{blue}."
+		"he"		"{olive}{1}{blue} חתך את הלשון של {olive}{2}{blue} עם {green}{3}{blue}."
 	}
 
 	"SmokerSelfClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"he"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"he"		"{olive}{1}{blue} השתחרר מהאחיזה של {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearKillAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"he"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), בסיוע {olive}{5}{blue}."
+		"he"		"{olive}{1}{blue} השתחרר מהאחיזה של {olive}{2}{blue} ({green}{3}/{4}{blue}), בסיוע {olive}{5}{blue}."
 	}
 
 	"SmokerSelfClearHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"he"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"he"		"{olive}{1}{blue} השתחרר מהאחיזה של {olive}{2}{blue} ({green}Headshot, {3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"he"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), בסיוע {olive}{5}{blue}."
+		"he"		"{olive}{1}{blue} השתחרר מהאחיזה של {olive}{2}{blue} ({green}Headshot, {3}/{4}{blue}), בסיוע {olive}{5}{blue}."
 	}
 
 	"SmokerSelfClearShove"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+		"he"		"{olive}{1}{blue} השתחרר בדחיפה של {olive}{2}{blue}."
 	}
 
 	"SmokerSelfClearShoveAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"he"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, בסיוע {olive}{3}{blue}."
+		"he"		"{olive}{1}{blue} השתחרר בדחיפה של {olive}{2}{blue}, בסיוע {olive}{3}{blue}."
 	}
 
 	"BoomerPopBot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+		"he"		"{olive}{1}{blue} פוצץ את {olive}Boomer (AI){blue} תוך {green}{2} s{blue}."
 	}
 
 	"BoomerPopBotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"he"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, בסיוע {olive}{3}{blue}."
+		"he"		"{olive}{1}{blue} פוצץ את {olive}Boomer (AI){blue} תוך {green}{2} s{blue}, בסיוע {olive}{3}{blue}."
 	}
 
 	"BoomerPopBotHeadshot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+		"he"		"{olive}{1}{blue} פוצץ את {olive}Boomer (AI){blue} תוך {green}{2} s{blue} ({green}Headshot{blue})."
 	}
 
 	"BoomerPopBotHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"he"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, בסיוע {olive}{3}{blue}."
+		"he"		"{olive}{1}{blue} פוצץ את {olive}Boomer (AI){blue} תוך {green}{2} s{blue} ({green}Headshot{blue}), בסיוע {olive}{3}{blue}."
 	}
 
 	"BoomerPopPlayer"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"he"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+		"he"		"{olive}{1}{blue} פוצץ את {olive}{2}{blue} תוך {green}{3} s{blue}."
 	}
 
 	"BoomerPopPlayerAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"he"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, בסיוע {olive}{4}{blue}."
+		"he"		"{olive}{1}{blue} פוצץ את {olive}{2}{blue} תוך {green}{3} s{blue}, בסיוע {olive}{4}{blue}."
 	}
 
 	"BoomerPopPlayerHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"he"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+		"he"		"{olive}{1}{blue} פוצץ את {olive}{2}{blue} תוך {green}{3} s{blue} ({green}Headshot{blue})."
 	}
 
 	"BoomerPopPlayerHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"he"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, בסיוע {olive}{4}{blue}."
+		"he"		"{olive}{1}{blue} פוצץ את {olive}{2}{blue} תוך {green}{3} s{blue} ({green}Headshot{blue}), בסיוע {olive}{4}{blue}."
 	}
 
 	"BoomerVomitLandedSingle"
 	{
 		"#format"	"{1:s},{2:d}"
-		"he"		"{olive}{1} {red}— שורדים · Bile: {green}{2}{red}."
+		"he"		"{olive}{1}{red} הקיא על {green}{2}{red} שורד."
 	}
 
 	"BoomerVomitLandedMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"he"		"{olive}{1} {red}— שורדים · Bile: {green}{2}{red}."
+		"he"		"{olive}{1}{red} הקיא על {green}{2}{red} שורדים."
 	}
 
 	"ChargerLevel"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Level{blue} על {olive}{2}{blue}."
 	}
 
 	"ChargerLevelClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"he"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, שחרור: {olive}{3}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Level{blue} על {olive}{2}{blue} ושחרר את {olive}{3}{blue}."
 	}
 
 	"ChargerLevelAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"he"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, בסיוע {olive}{3}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Level{blue} על {olive}{2}{blue}, בסיוע {olive}{3}{blue}."
 	}
 
 	"ChargerLevelAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"he"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, שחרור: {olive}{3}{blue}, בסיוע {olive}{4}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Level{blue} על {olive}{2}{blue} ושחרר את {olive}{3}{blue}, בסיוע {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"he"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"he"		"{olive}{1}{blue} ביצע {green}Level{blue} על {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"ChargerLevelStatClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"he"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), שחרור: {olive}{4}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Level{blue} על {olive}{2}{blue} ({green}{3}{blue}) ושחרר את {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"he"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), בסיוע {olive}{4}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Level{blue} על {olive}{2}{blue} ({green}{3}{blue}), בסיוע {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStatAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
-		"he"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), שחרור: {olive}{4}{blue}, בסיוע {olive}{5}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Level{blue} על {olive}{2}{blue} ({green}{3}{blue}) ושחרר את {olive}{4}{blue}, בסיוע {olive}{5}{blue}."
 	}
 
 	"ChargerLevelPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}מושלם{blue})."
+		"he"		"{olive}{1}{blue} ביצע {green}Level{blue} על {olive}{2}{blue} ({green}מושלם{blue})."
 	}
 
 	"ChargerLevelPerfectClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"he"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, שחרור: {olive}{3}{blue} ({green}מושלם{blue})."
+		"he"		"{olive}{1}{blue} ביצע {green}Level{blue} על {olive}{2}{blue} ({green}מושלם{blue}) ושחרר את {olive}{3}{blue}."
 	}
 
 	"ChargerBowl"
 	{
 		"#format"	"{1:s},{2:d}"
-		"he"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Bowl{blue} על {olive}{2}{blue}."
 	}
 
 	"ChargerBowlPair"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"he"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Bowl{blue} על {olive}{2}{blue} ו{olive}{3}{blue}."
 	}
 
 	"ChargerBowlTeam"
 	{
 		"#format"	"{1:s}"
-		"he"		"{olive}{1} {green}Bowl {blue}→ {green}כל הצוות{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Bowl{blue} על {green}כל הקבוצה{blue}."
 	}
 
 	"ChargerClawSummary"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"he"		"{olive}{1} {blue}— טופר · פגיעות: {green}{2} {blue}| {olive}{3}{blue}."
+		"he"		"{olive}{1}{blue} פגע {green}{2}{blue} פעמים עם הטפרים: {olive}{3}{blue}."
 	}
 
 	"SkillAssistSuffix"
@@ -595,181 +595,181 @@
 	"ChargerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {red}→ {olive}{2} {red}(תלוי בקצה)"
+		"he"		"{olive}{1}{red} השאיר את {olive}{2}{red} תלוי על הקצה."
 	}
 
 	"ChargerDeathSetupIncap"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+		"he"		"{olive}{1}{red} הפיל את {olive}{2}{red}."
 	}
 
 	"TankLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {red}→ {olive}{2} {red}(תלוי בקצה)"
+		"he"		"{olive}{1}{red} השאיר את {olive}{2}{red} תלוי על הקצה."
 	}
 
 	"CarAlarmTriggered"
 	{
 		"#format"	"{1:s}"
-		"he"		"{olive}{1} {blue}— {green}אזעקת רכב{blue}."
+		"he"		"{olive}{1}{blue} הפעיל את {green}אזעקת הרכב{blue}."
 	}
 
 	"CarAlarmHit"
 	{
 		"#format"	"{1:s}"
-		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(השפעה)."
+		"he"		"{olive}{1}{blue} הפעיל את {green}אזעקת הרכב{blue} (מכה)."
 	}
 
 	"CarAlarmHitAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(השפעה) ← {olive}{2}{blue}."
+		"he"		"{olive}{1}{blue} הפעיל את {green}אזעקת הרכב{blue} (מכה) בגלל {olive}{2}{blue}."
 	}
 
 	"CarAlarmHitIndirect"
 	{
 		"#format"	"{1:s}"
-		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(פגיעה עקיפה)."
+		"he"		"{olive}{1}{blue} הפעיל את {green}אזעקת הרכב{blue} (מכה, בעקיפין)."
 	}
 
 	"CarAlarmHitForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(פגיעה עקיפה) ← {olive}{2}{blue}."
+		"he"		"{olive}{1}{blue} הפעיל את {green}אזעקת הרכב{blue} (מכה, בעקיפין) בגלל {olive}{2}{blue}."
 	}
 
 	"CarAlarmTouched"
 	{
 		"#format"	"{1:s}"
-		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(קשר)."
+		"he"		"{olive}{1}{blue} הפעיל את {green}אזעקת הרכב{blue} (מגע)."
 	}
 
 	"CarAlarmTouchedAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(קשר) ← {olive}{2}{blue}."
+		"he"		"{olive}{1}{blue} הפעיל את {green}אזעקת הרכב{blue} (מגע) בגלל {olive}{2}{blue}."
 	}
 
 	"CarAlarmTouchedIndirect"
 	{
 		"#format"	"{1:s}"
-		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(מגע עקיף)."
+		"he"		"{olive}{1}{blue} הפעיל את {green}אזעקת הרכב{blue} (מגע, בעקיפין)."
 	}
 
 	"CarAlarmTouchedForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(מגע עקיף) ← {olive}{2}{blue}."
+		"he"		"{olive}{1}{blue} הפעיל את {green}אזעקת הרכב{blue} (מגע, בעקיפין) בגלל {olive}{2}{blue}."
 	}
 
 	"CarAlarmExplosion"
 	{
 		"#format"	"{1:s}"
-		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(Explosion)."
+		"he"		"{olive}{1}{blue} הפעיל את {green}אזעקת הרכב{blue} (פיצוץ)."
 	}
 
 	"CarAlarmExplosionAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(Explosion) ← {olive}{2}{blue}."
+		"he"		"{olive}{1}{blue} הפעיל את {green}אזעקת הרכב{blue} (פיצוץ) בגלל {olive}{2}{blue}."
 	}
 
 	"CarAlarmExplosionIndirect"
 	{
 		"#format"	"{1:s}"
-		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(פיצוץ עקיף)."
+		"he"		"{olive}{1}{blue} הפעיל את {green}אזעקת הרכב{blue} (פיצוץ, בעקיפין)."
 	}
 
 	"CarAlarmExplosionForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(פיצוץ עקיף) ← {olive}{2}{blue}."
+		"he"		"{olive}{1}{blue} הפעיל את {green}אזעקת הרכב{blue} (פיצוץ, בעקיפין) בגלל {olive}{2}{blue}."
 	}
 
 	"CarAlarmBoomer"
 	{
 		"#format"	"{1:s}"
-		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}← {olive}Boomer{blue}."
+		"he"		"{olive}{1}{blue} הפעיל את {green}אזעקת הרכב{blue} בגלל {olive}Boomer{blue}."
 	}
 
 	"CarAlarmBoomerAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}← {olive}{2}{blue}."
+		"he"		"{olive}{1}{blue} הפעיל את {green}אזעקת הרכב{blue} בגלל {olive}{2}{blue}."
 	}
 
 	"BunnyHopStreakSingle"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"he"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| מהירות: {green}{3}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}BHop{blue} {green}[x{2}]{blue} (מהירות: {green}{3}{blue})."
 	}
 
 	"BunnyHopStreakMulti"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"he"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| מהירות: {green}{3}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}{2}{blue} קפיצות bhop ברצף (מהירות: {green}{3}{blue})."
 	}
 
 	"WitchCrown"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+		"he"		"{olive}{1}{blue} ביצע {green}Crown{blue} על {olive}Witch{blue} ({green}{2}{blue})."
 	}
 
 	"WitchCrownPerfect"
 	{
 		"#format"	"{1:s}"
-		"he"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}מושלם{blue})."
+		"he"		"{olive}{1}{blue} ביצע {green}Crown{blue} על {olive}Witch{blue} ({green}מושלם{blue})."
 	}
 
 	"WitchCrownAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"he"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), בסיוע {olive}{3}{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Crown{blue} על {olive}Witch{blue} ({green}{2}{blue}), בסיוע {olive}{3}{blue}."
 	}
 
 	"TankRockSkeet"
 	{
 		"#format"	"{1:s}"
-		"he"		"{olive}{1} {green}Skeet-Rock{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}Skeet-Rock{blue}."
 	}
 
 	"TankRockSkeetMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"he"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+		"he"		"{olive}{1}{blue} ביצע {green}[x{2}] Skeet-Rocks{blue}."
 	}
 
 	"TankRockHit"
 	{
 		"#format"	"{1:s}"
-		"he"		"{olive}{1} {red}— פגיעות סלע (Tank)."
+		"he"		"{olive}{1}{red} נפגע מסלע של Tank."
 	}
 
 	"TankRockHitMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"he"		"{olive}{1} {red}— פגיעות סלע (Tank): {green}×{2}{red}."
+		"he"		"{olive}{1}{red} נפגע מסלעים של Tank {green}[x{2}]{red}."
 	}
 
 	"SpecialInfectedKillLead"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"he"		"{olive}{2} {blue}הרג את {olive}{1} {blue}({green}{3}{blue})"
+		"he"		"{olive}{2}{blue} הרג את {olive}{1}{blue} ({green}{3}{blue})"
 	}
 
 	"SpecialInfectedKillLeadHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"he"		"{olive}{2} {blue}הרג את {olive}{1} {blue}({green}Headshot{blue}, {green}{3}{blue})"
+		"he"		"{olive}{2}{blue} הרג את {olive}{1}{blue} ({green}Headshot, {3}{blue})"
 	}
 
 	"SpecialInfectedKillAssistHead"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{blue}, סיוע: {olive}{1} {blue}({green}{2}{blue})"
+		"he"		"{blue}, בסיוע {olive}{1}{blue} ({green}{2}{blue})"
 	}
 
 	"SpecialInfectedKillAssistTail"
@@ -781,54 +781,54 @@
 	"BossTankHealthRemaining"
 	{
 		"#format"	"{1:s},{2:d}"
-		"he"		"{blue}Tank {default}({olive}{1}{default}) — חיים שנותרו: {green}{2}{default} HP."
+		"he"		"{blue}ל־{blue}Tank {default}({olive}{1}{default}) נותרו {green}{2}{default} HP."
 	}
 
 	"BossTankHealthRemainingTime"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"he"		"{blue}Tank {default}({olive}{1}{default}) — חיים שנותרו: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+		"he"		"{blue}ל־{blue}Tank {default}({olive}{1}{default}) נותרו {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
 	}
 
 	"BossTankHealthRemainingTimeRocks"
 	{
 		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
-		"he"		"{blue}Tank {default}({olive}{1}{default}) — חיים שנותרו: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}סלעים {green}{4}/{5}{blue}]{default}:"
+		"he"		"{blue}ל־{blue}Tank {default}({olive}{1}{default}) נותרו {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}סלעים {green}{4}/{5}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitle"
 	{
 		"#format"	"{1:s}"
-		"he"		"{blue}נזק {default}→ {blue}Tank {default}({olive}{1}{default}):"
+		"he"		"{blue}נזק שנגרם ל־{blue}Tank {default}({olive}{1}{default}):"
 	}
 
 	"BossTankDamageTitleTime"
 	{
 		"#format"	"{1:s},{2:s}"
-		"he"		"{blue}נזק {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+		"he"		"{blue}נזק שנגרם ל־{blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitleTimeRocks"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"he"		"{blue}נזק {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}סלעים {green}{3}/{4}{blue}]{default}:"
+		"he"		"{blue}נזק שנגרם ל־{blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}סלעים {green}{3}/{4}{blue}]{default}:"
 	}
 
 	"BossWitchHealthRemaining"
 	{
 		"#format"	"{1:d}"
-		"he"		"{blue}Witch — חיים שנותרו: {green}{1}{blue} HP."
+		"he"		"{blue}ל־{blue}Witch{default} נותרו {green}{1}{default} HP."
 	}
 
 	"BossWitchHealthRemainingIncap"
 	{
 		"#format"	"{1:s},{2:d}"
-		"he"		"{red}Witch → {olive}{1}{red} (Incap) | חיים שנותרו: {green}{2}{red} HP."
+		"he"		"{red}Witch הפילה את {olive}{1}{red} ({green}{2} HP{red})."
 	}
 
 	"BossWitchDamageTitle"
 	{
-		"he"		"{blue}נזק → Witch:"
+		"he"		"{blue}נזק שנגרם ל־{blue}Witch{default}:"
 	}
 
 	"BossDamageEntry"
@@ -863,12 +863,12 @@
 	"WitchKilledByTank"
 	{
 		"#format"	"{1:s}"
-		"he"		"{blue}Tank {default}({olive}{1}{default}) — הריגה → {olive}Witch{blue}."
+		"he"		"{blue}Tank ({olive}{1}{blue}) הרג את {olive}Witch{blue}."
 	}
 
 	"WitchKilledByWorld"
 	{
-		"he"		"{olive}Witch {blue}— נהרגו בגלל נזקים סביבתיים."
+		"he"		"{olive}Witch{blue} מתה מנזק סביבתי."
 	}
 
 	"SurvivorSkills"
@@ -910,12 +910,12 @@
 
 	"MetricSkeetPerfect"
 	{
-		"he"		"SkeetPerfect"
+		"he"		"Skeet מושלם"
 	}
 
 	"MetricSkeetMelees"
 	{
-		"he"		"SkeetMelees"
+		"he"		"Skeet-Melee"
 	}
 
 	"MetricDeadstops"
@@ -925,62 +925,62 @@
 
 	"MetricJockeyJumpStops"
 	{
-		"he"		"JockeyJumpStops"
+		"he"		"JumpStops"
 	}
 
 	"MetricJockeySkeetMelees"
 	{
-		"he"		"JockeySkeetMelees"
+		"he"		"Jockey Skeet-Melee"
 	}
 
 	"MetricJockeySkeets"
 	{
-		"he"		"JockeySkeets"
+		"he"		"Jockey Skeets"
 	}
 
 	"MetricTongueCuts"
 	{
-		"he"		"TongueCuts"
+		"he"		"חיתוך לשון"
 	}
 
 	"MetricSmokerClears"
 	{
-		"he"		"SmokerClears"
+		"he"		"Self-Clears"
 	}
 
 	"MetricSpecialClears"
 	{
-		"he"		"SpecialClears"
+		"he"		"Special Clears"
 	}
 
 	"MetricBoomerPops"
 	{
-		"he"		"BoomerPops"
+		"he"		"Boomer Pops"
 	}
 
 	"MetricChargerLevels"
 	{
-		"he"		"ChargerLevels"
+		"he"		"Charger Levels"
 	}
 
 	"MetricLevelPerfect"
 	{
-		"he"		"LevelPerfect"
+		"he"		"Level מושלם"
 	}
 
 	"MetricWitchCrowns"
 	{
-		"he"		"WitchCrowns"
+		"he"		"Witch Crowns"
 	}
 
 	"MetricTankRockSkeets"
 	{
-		"he"		"TankRockSkeets"
+		"he"		"Skeet-Rocks"
 	}
 
 	"MetricBunnyHopStreaks"
 	{
-		"he"		"BunnyHopStreaks"
+		"he"		"BHops"
 	}
 
 	"MetricCarAlarms"
@@ -990,87 +990,87 @@
 
 	"MetricSpecialInfectedKills"
 	{
-		"he"		"SI · הריגות"
+		"he"		"SI: הריגות"
 	}
 
 	"MetricHunterPounces"
 	{
-		"he"		"HunterPounces"
+		"he"		"Hunter Pounces"
 	}
 
 	"MetricHunterPounceBest"
 	{
-		"he"		"Hunter · Best"
+		"he"		"שיא Pounce"
 	}
 
 	"MetricJockeyPounces"
 	{
-		"he"		"JockeyPounces"
+		"he"		"Jockey Leaps"
 	}
 
 	"MetricJockeyPounceBest"
 	{
-		"he"		"Jockey · Best"
+		"he"		"שיא Leap"
 	}
 
 	"MetricJockeyLedgeHangs"
 	{
-		"he"		"Jockey · קצה"
+		"he"		"Jockey: קצה"
 	}
 
 	"MetricSmokerLedgeHangs"
 	{
-		"he"		"Smoker · קצה"
+		"he"		"Smoker: קצה"
 	}
 
 	"MetricBoomerVomit"
 	{
-		"he"		"Boomer · Bile"
+		"he"		"Boomer Vomit"
 	}
 
 	"MetricBoomerVomitTargets"
 	{
-		"he"		"Boomer · מטרות"
+		"he"		"Vomit: נפגעו"
 	}
 
 	"MetricBoomerVomitPerfect"
 	{
-		"he"		"מושלם"
+		"he"		"Vomit (מושלם)"
 	}
 
 	"MetricBoomerVomitBest"
 	{
-		"he"		"Boomer · Best"
+		"he"		"שיא Vomit"
 	}
 
 	"MetricChargerInstaKills"
 	{
-		"he"		"ChargerInstaKills"
+		"he"		"Charger InstaKills"
 	}
 
 	"MetricChargerDeathSetups"
 	{
-		"he"		"ChargerDeathSetups"
+		"he"		"Death Setups"
 	}
 
 	"MetricChargerLedgeHangs"
 	{
-		"he"		"Charger · קצה"
+		"he"		"Charger: קצה"
 	}
 
 	"MetricChargerBowls"
 	{
-		"he"		"ChargerBowls"
+		"he"		"Charger Bowls"
 	}
 
 	"MetricChargerBowlTargets"
 	{
-		"he"		"Bowl · מטרות"
+		"he"		"Bowl: נפגעו"
 	}
 
 	"MetricChargerBowlBest"
 	{
-		"he"		"Bowl · Best"
+		"he"		"שיא Bowl"
 	}
 
 	"MetricTankRockHits"
@@ -1080,7 +1080,7 @@
 
 	"MetricTankLedgeHangs"
 	{
-		"he"		"Tank · קצה"
+		"he"		"Tank: קצה"
 	}
 
 	"GroupBosses"
@@ -1411,17 +1411,17 @@
 
 	"ChargerImpact"
 	{
-		"he"		"השפעה"
+		"he"		"התנגשות"
 	}
 
 	"ChargerSlam"
 	{
-		"he"		"Slam"
+		"he"		"הטחה בקרקע"
 	}
 
 	"ChargerFall"
 	{
-		"he"		"ירידה"
+		"he"		"נפילה"
 	}
 
 	"ChargerHeight"
@@ -1433,13 +1433,13 @@
 	"ChargerInstant"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"he"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+		"he"		"{olive}{1}{red} ביצע {green}InstaKill{red} על {olive}{2}{red}{3}{red}."
 	}
 
 	"ChargerInstantAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"he"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, סיוע: {olive}{4}{red}."
+		"he"		"{olive}{1}{red} ביצע {green}InstaKill{red} על {olive}{2}{red}{3}{red}, בסיוע {olive}{4}{red}."
 	}
 
 	"ModeNameUnknown"

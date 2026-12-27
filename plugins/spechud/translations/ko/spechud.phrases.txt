@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ko"		"조종: {1} ({2})"
+		"ko"		"플레이어: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"ko"		"조종: AI ({1})"
+		"ko"		"플레이어: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"ko"		"패스 없음"
+		"ko"		"초기 조종"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"ko"		"패스 1회"
+		"ko"		"첫 번째 조종"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"ko"		"패스 2회"
+		"ko"		"두 번째 조종"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"ko"		"패스 3회"
+		"ko"		"세 번째 조종"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"ko"		"패스 {1}회"
+		"ko"		"{1}번째 조종"
 	}
 
 	"Spechud_Ordinal1"

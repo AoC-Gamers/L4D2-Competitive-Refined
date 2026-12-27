@@ -13,13 +13,13 @@
 	"SkillsSummaryHeader"
 	{
 		"#format"	"{1:s}"
-		"ar"		"المهارات على هذه الخريطة — {olive}{1}{default}:"
+		"ar"		"مهارات {olive}{1}{default} في هذه الخريطة:"
 	}
 
 	"SkillsSummaryEmpty"
 	{
 		"#format"	"{1:s}"
-		"ar"		"لا توجد مهارات مسجلة على هذه الخريطة — {olive}{1}{default}."
+		"ar"		"لم تُسجّل أي مهارات للاعب {olive}{1}{default} على هذه الخريطة بعد."
 	}
 
 	"SkillsComparableTableUnavailable"
@@ -29,7 +29,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"ar"		"تم إرسال المعلومات إلى جهاز التحكم الخاص بك."
+		"ar"		"أُرسلت النتائج إلى وحدة التحكم."
 	}
 
 	"SkillsStatsUsage"
@@ -69,7 +69,7 @@
 
 	"SkillsLabelTongueCut"
 	{
-		"ar"		"TongueCut"
+		"ar"		"قطع اللسان"
 	}
 
 	"SkillsLabelSelfClear"
@@ -145,631 +145,631 @@
 	"ShoveAttempt"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+		"ar"		"{blue}حاول {olive}{1}{blue} دفع {olive}{2}{blue}."
 	}
 
 	"SkeetSingleShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), بمساعدة {olive}{5}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet{blue} ضد {olive}{2}{blue} ({green}{3}/{4}{blue}) بمساعدة {olive}{5}{blue}."
 	}
 
 	"SkeetMultiShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), بمساعدة {olive}{5}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet{blue} ضد {olive}{2}{blue} ({green}{3}/{4}{blue}) بمساعدة {olive}{5}{blue}."
 	}
 
 	"SkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet{blue} ضد {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet{blue} ضد {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet-Melee{blue} ضد {olive}{2}{blue}."
 	}
 
 	"SkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}مثالي{blue})."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet-Melee{blue} ضد {olive}{2}{blue} ({green}مثالي{blue})."
 	}
 
 	"SkeetMeleeStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ar"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet-Melee{blue} ضد {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"SkeetMeleeStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ar"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), بمساعدة {olive}{4}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet-Melee{blue} ضد {olive}{2}{blue} ({green}{3}{blue}) بمساعدة {olive}{4}{blue}."
 	}
 
 	"HunterSkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · السلاح: {green}{3} {blue}({green}{4}{blue})."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet{blue} ضد {olive}{2}{blue} باستخدام {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · السلاح: {green}{3} {blue}({green}مثالي{blue})."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet{blue} ضد {olive}{2}{blue} باستخدام {green}{3}{blue} ({green}مثالي{blue})."
 	}
 
 	"HunterSkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"ar"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · السلاح: {green}{3} {blue}({green}{4}{blue})."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet Headshot{blue} ضد {olive}{2}{blue} باستخدام {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · السلاح: {green}{3} {blue}({green}{4}{blue}), بمساعدة {olive}{5}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet{blue} ضد {olive}{2}{blue} باستخدام {green}{3}{blue} ({green}{4}{blue}) بمساعدة {olive}{5}{blue}."
 	}
 
 	"HunterSkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"ar"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · السلاح: {green}{3} {blue}({green}{4}{blue}), بمساعدة {olive}{5}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet Headshot{blue} ضد {olive}{2}{blue} باستخدام {green}{3}{blue} ({green}{4}{blue}) بمساعدة {olive}{5}{blue}."
 	}
 
 	"PerfectSkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}مثالي{blue})."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet{blue} ضد {olive}{2}{blue} ({green}مثالي{blue})."
 	}
 
 	"PerfectSkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}مثالي{blue})."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet{blue} ضد {olive}{2}{blue} ({green}مثالي{blue})."
 	}
 
 	"HunterDeadstop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Deadstop{blue} ضد {olive}{2}{blue}."
 	}
 
 	"HunterHighPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"ar"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, الطول: {green}{4}{red})."
+		"ar"		"{red}نفّذ {olive}{1}{red} {green}HighPounce{red} ضد {olive}{2}{red} ({green}{3} Dmg{red}, الارتفاع: {green}{4}{red})."
 	}
 
 	"HunterIncapPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"ar"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — الهدف قد سقط بالفعل {red}({green}{3} Dmg{red}, الطول: {green}{4}{red})."
+		"ar"		"{red}حاول {olive}{1}{red} تنفيذ {green}HighPounce{red} ضد {olive}{2}{red}، وهو ساقط أصلًا ({green}{3} Dmg{red}, الارتفاع: {green}{4}{red})."
 	}
 
 	"JockeyHighLeap"
 	{
 		"#format"	"{1:s},{2:s},{3:.0f}"
-		"ar"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(الطول: {green}{3}{red})."
+		"ar"		"{red}نفّذ {olive}{1}{red} {green}HighLeap{red} ضد {olive}{2}{red} ({red}الارتفاع: {green}{3}{red})."
 	}
 
 	"SmokerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {red}→ {olive}{2} {red}(معلّق بالحافة)"
+		"ar"		"{red}ترك {olive}{1}{red} اللاعب {olive}{2}{red} معلقًا بالحافة."
 	}
 
 	"JockeyLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {red}→ {olive}{2} {red}(معلّق بالحافة)"
+		"ar"		"{red}ترك {olive}{1}{red} اللاعب {olive}{2}{red} معلقًا بالحافة."
 	}
 
 	"JockeyJumpStop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}JumpStop{blue} ضد {olive}{2}{blue}."
 	}
 
 	"JockeySkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet-Melee{blue} ضد {olive}{2}{blue}."
 	}
 
 	"JockeySkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}مثالي{blue})."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet-Melee{blue} ضد {olive}{2}{blue} ({green}مثالي{blue})."
 	}
 
 	"JockeySkeet"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet{blue} ضد {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"JockeySkeetPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}مثالي{blue})."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet{blue} ضد {olive}{2}{blue} ({green}مثالي{blue})."
 	}
 
 	"JockeySkeetAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), بمساعدة {olive}{4}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet{blue} ضد {olive}{2}{blue} ({green}{3}{blue}) بمساعدة {olive}{4}{blue}."
 	}
 
 	"JockeySkeetHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ar"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet Headshot{blue} ضد {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"JockeySkeetHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ar"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), بمساعدة {olive}{4}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet Headshot{blue} ضد {olive}{2}{blue} ({green}{3}{blue}) بمساعدة {olive}{4}{blue}."
 	}
 
 	"JockeySkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · السلاح: {green}{3} {blue}({green}{4}{blue})."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet{blue} ضد {olive}{2}{blue} باستخدام {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · السلاح: {green}{3} {blue}({green}مثالي{blue})."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet{blue} ضد {olive}{2}{blue} باستخدام {green}{3}{blue} ({green}مثالي{blue})."
 	}
 
 	"JockeySkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · السلاح: {green}{3} {blue}({green}{4}{blue}), بمساعدة {olive}{5}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet{blue} ضد {olive}{2}{blue} باستخدام {green}{3}{blue} ({green}{4}{blue}) بمساعدة {olive}{5}{blue}."
 	}
 
 	"JockeySkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"ar"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · السلاح: {green}{3} {blue}({green}{4}{blue})."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet Headshot{blue} ضد {olive}{2}{blue} باستخدام {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"ar"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · السلاح: {green}{3} {blue}({green}{4}{blue}), بمساعدة {olive}{5}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet Headshot{blue} ضد {olive}{2}{blue} باستخدام {green}{3}{blue} ({green}{4}{blue}) بمساعدة {olive}{5}{blue}."
 	}
 
 	"SpecialPinClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ar"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, تم إنقاذ: {olive}{3}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}SpecialClear{blue} ضد {olive}{2}{blue} وحرّر {olive}{3}{blue}."
 	}
 
 	"SpecialPinClearShove"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ar"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, تم إنقاذ: {olive}{3}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}SpecialClear-Shove{blue} ضد {olive}{2}{blue} وحرّر {olive}{3}{blue}."
 	}
 
 	"SpecialPinClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ar"		"{olive}{1} {blue}قتل → {olive}{2} {blue}({green}{3}{blue}), تم إنقاذ: {olive}{4}{blue}."
+		"ar"		"{blue}قتل {olive}{1}{blue} اللاعب {olive}{2}{blue} ({green}{3}{blue}) وحرّر {olive}{4}{blue}."
 	}
 
 	"SpecialPinClearKillHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ar"		"{olive}{1} {blue}قتل → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), تم إنقاذ: {olive}{4}{blue}."
+		"ar"		"{blue}قتل {olive}{1}{blue} اللاعب {olive}{2}{blue} ({green}Headshot, {3}{blue}) وحرّر {olive}{4}{blue}."
 	}
 
 	"SmokerSpecialPinClearShot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ar"		"{olive}{1} {green}TongueCut {blue}(إطلاق نار) → {olive}{2} {blue}| تم إنقاذ: {olive}{3}{blue}."
+		"ar"		"{blue}أطلق {olive}{1}{blue} النار على لسان {olive}{2}{blue} وحرّر {olive}{3}{blue}."
 	}
 
 	"SmokerSpecialPinClearCut"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ar"		"{olive}{1} {green}TongueCut {blue}(سلاح أبيض) → {olive}{2} {blue}| تم إنقاذ: {olive}{3}{blue}."
+		"ar"		"{blue}قطع {olive}{1}{blue} لسان {olive}{2}{blue} وحرّر {olive}{3}{blue}."
 	}
 
 	"SmokerTongueCut"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+		"ar"		"{blue}قطع {olive}{1}{blue} لسان {olive}{2}{blue}."
 	}
 
 	"SmokerTongueCutShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(طلقة)."
+		"ar"		"{blue}أطلق {olive}{1}{blue} النار على لسان {olive}{2}{blue}."
 	}
 
 	"SmokerTongueCutWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"ar"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue} · السلاح: {olive}{3}{blue}."
+		"ar"		"{blue}قطع {olive}{1}{blue} لسان {olive}{2}{blue} باستخدام {green}{3}{blue}."
 	}
 
 	"SmokerSelfClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"ar"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"ar"		"{blue}أفلت {olive}{1}{blue} من قبضة {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearKillAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"ar"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), بمساعدة {olive}{5}{blue}."
+		"ar"		"{blue}أفلت {olive}{1}{blue} من قبضة {olive}{2}{blue} ({green}{3}/{4}{blue}) بمساعدة {olive}{5}{blue}."
 	}
 
 	"SmokerSelfClearHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"ar"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"ar"		"{blue}أفلت {olive}{1}{blue} من قبضة {olive}{2}{blue} ({green}Headshot, {3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"ar"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), بمساعدة {olive}{5}{blue}."
+		"ar"		"{blue}أفلت {olive}{1}{blue} من قبضة {olive}{2}{blue} ({green}Headshot, {3}/{4}{blue}) بمساعدة {olive}{5}{blue}."
 	}
 
 	"SmokerSelfClearShove"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+		"ar"		"{blue}تحرّر {olive}{1}{blue} بدفع {olive}{2}{blue}."
 	}
 
 	"SmokerSelfClearShoveAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ar"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, بمساعدة {olive}{3}{blue}."
+		"ar"		"{blue}تحرّر {olive}{1}{blue} بدفع {olive}{2}{blue} بمساعدة {olive}{3}{blue}."
 	}
 
 	"BoomerPopBot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+		"ar"		"{blue}فجّر {olive}{1}{blue} {olive}Boomer (AI){blue} خلال {green}{2} ث{blue}."
 	}
 
 	"BoomerPopBotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ar"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, بمساعدة {olive}{3}{blue}."
+		"ar"		"{blue}فجّر {olive}{1}{blue} {olive}Boomer (AI){blue} خلال {green}{2} ث{blue} بمساعدة {olive}{3}{blue}."
 	}
 
 	"BoomerPopBotHeadshot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+		"ar"		"{blue}فجّر {olive}{1}{blue} {olive}Boomer (AI){blue} خلال {green}{2} ث{blue} ({green}Headshot{blue})."
 	}
 
 	"BoomerPopBotHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ar"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, بمساعدة {olive}{3}{blue}."
+		"ar"		"{blue}فجّر {olive}{1}{blue} {olive}Boomer (AI){blue} خلال {green}{2} ث{blue} ({green}Headshot{blue}) بمساعدة {olive}{3}{blue}."
 	}
 
 	"BoomerPopPlayer"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ar"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+		"ar"		"{blue}فجّر {olive}{1}{blue} اللاعب {olive}{2}{blue} خلال {green}{3} ث{blue}."
 	}
 
 	"BoomerPopPlayerAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ar"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, بمساعدة {olive}{4}{blue}."
+		"ar"		"{blue}فجّر {olive}{1}{blue} اللاعب {olive}{2}{blue} خلال {green}{3} ث{blue} بمساعدة {olive}{4}{blue}."
 	}
 
 	"BoomerPopPlayerHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ar"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+		"ar"		"{blue}فجّر {olive}{1}{blue} اللاعب {olive}{2}{blue} خلال {green}{3} ث{blue} ({green}Headshot{blue})."
 	}
 
 	"BoomerPopPlayerHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ar"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, بمساعدة {olive}{4}{blue}."
+		"ar"		"{blue}فجّر {olive}{1}{blue} اللاعب {olive}{2}{blue} خلال {green}{3} ث{blue} ({green}Headshot{blue}) بمساعدة {olive}{4}{blue}."
 	}
 
 	"BoomerVomitLandedSingle"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ar"		"{olive}{1} {red}— الناجون · Bile: {green}{2}{red}."
+		"ar"		"{red}تقيأ {olive}{1}{red} على {green}{2}{red} من الناجين."
 	}
 
 	"BoomerVomitLandedMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ar"		"{olive}{1} {red}— الناجون · Bile: {green}{2}{red}."
+		"ar"		"{red}تقيأ {olive}{1}{red} على {green}{2}{red} من الناجين."
 	}
 
 	"ChargerLevel"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Level{blue} ضد {olive}{2}{blue}."
 	}
 
 	"ChargerLevelClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ar"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, تم إنقاذ: {olive}{3}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Level{blue} ضد {olive}{2}{blue} وحرّر {olive}{3}{blue}."
 	}
 
 	"ChargerLevelAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ar"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, بمساعدة {olive}{3}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Level{blue} ضد {olive}{2}{blue} بمساعدة {olive}{3}{blue}."
 	}
 
 	"ChargerLevelAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ar"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, تم إنقاذ: {olive}{3}{blue}, بمساعدة {olive}{4}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Level{blue} ضد {olive}{2}{blue} وحرّر {olive}{3}{blue} بمساعدة {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ar"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Level{blue} ضد {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"ChargerLevelStatClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ar"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), تم إنقاذ: {olive}{4}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Level{blue} ضد {olive}{2}{blue} ({green}{3}{blue}) وحرّر {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ar"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), بمساعدة {olive}{4}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Level{blue} ضد {olive}{2}{blue} ({green}{3}{blue}) بمساعدة {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStatAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
-		"ar"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), تم إنقاذ: {olive}{4}{blue}, بمساعدة {olive}{5}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Level{blue} ضد {olive}{2}{blue} ({green}{3}{blue}) وحرّر {olive}{4}{blue} بمساعدة {olive}{5}{blue}."
 	}
 
 	"ChargerLevelPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}مثالي{blue})."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Level{blue} ضد {olive}{2}{blue} ({green}مثالي{blue})."
 	}
 
 	"ChargerLevelPerfectClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ar"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, تم إنقاذ: {olive}{3}{blue} ({green}مثالي{blue})."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Level{blue} ضد {olive}{2}{blue} ({green}مثالي{blue}) وحرّر {olive}{3}{blue}."
 	}
 
 	"ChargerBowl"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ar"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Bowl{blue} ضد {olive}{2}{blue}."
 	}
 
 	"ChargerBowlPair"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ar"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Bowl{blue} ضد {olive}{2}{blue} و{olive}{3}{blue}."
 	}
 
 	"ChargerBowlTeam"
 	{
 		"#format"	"{1:s}"
-		"ar"		"{olive}{1} {green}Bowl {blue}→ {green}فريق كامل{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Bowl{blue} ضد {green}الفريق بأكمله{blue}."
 	}
 
 	"ChargerClawSummary"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ar"		"{olive}{1} {blue}— مخلب · الإصابات: {green}{2} {blue}| {olive}{3}{blue}."
+		"ar"		"{blue}سدّد {olive}{1}{blue} بالمخالب {green}{2}{blue} من الضربات: {olive}{3}{blue}."
 	}
 
 	"SkillAssistSuffix"
 	{
 		"#format"	"{1:s}"
-		"ar"		"{blue}, بمساعدة {olive}{1}{blue}."
+		"ar"		"{blue} بمساعدة {olive}{1}{blue}."
 	}
 
 	"ChargerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {red}→ {olive}{2} {red}(معلّق بالحافة)"
+		"ar"		"{red}ترك {olive}{1}{red} اللاعب {olive}{2}{red} معلقًا بالحافة."
 	}
 
 	"ChargerDeathSetupIncap"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+		"ar"		"{red}أسقط {olive}{1}{red} اللاعب {olive}{2}{red}."
 	}
 
 	"TankLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {red}→ {olive}{2} {red}(معلّق بالحافة)"
+		"ar"		"{red}ترك {olive}{1}{red} اللاعب {olive}{2}{red} معلقًا بالحافة."
 	}
 
 	"CarAlarmTriggered"
 	{
 		"#format"	"{1:s}"
-		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة{blue}."
+		"ar"		"{blue}فعّل {olive}{1}{blue} {green}إنذار السيارة{blue}."
 	}
 
 	"CarAlarmHit"
 	{
 		"#format"	"{1:s}"
-		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(التأثير)."
+		"ar"		"{blue}فعّل {olive}{1}{blue} {green}إنذار السيارة{blue} (ضربة)."
 	}
 
 	"CarAlarmHitAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(التأثير) ← {olive}{2}{blue}."
+		"ar"		"{blue}فعّل {olive}{1}{blue} {green}إنذار السيارة{blue} (ضربة) بسبب {olive}{2}{blue}."
 	}
 
 	"CarAlarmHitIndirect"
 	{
 		"#format"	"{1:s}"
-		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(ضربة غير مباشرة)."
+		"ar"		"{blue}فعّل {olive}{1}{blue} {green}إنذار السيارة{blue} (ضربة, بشكل غير مباشر)."
 	}
 
 	"CarAlarmHitForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(ضربة غير مباشرة) ← {olive}{2}{blue}."
+		"ar"		"{blue}فعّل {olive}{1}{blue} {green}إنذار السيارة{blue} (ضربة, بشكل غير مباشر) بسبب {olive}{2}{blue}."
 	}
 
 	"CarAlarmTouched"
 	{
 		"#format"	"{1:s}"
-		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(الاتصال)."
+		"ar"		"{blue}فعّل {olive}{1}{blue} {green}إنذار السيارة{blue} (لمس)."
 	}
 
 	"CarAlarmTouchedAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(الاتصال) ← {olive}{2}{blue}."
+		"ar"		"{blue}فعّل {olive}{1}{blue} {green}إنذار السيارة{blue} (لمس) بسبب {olive}{2}{blue}."
 	}
 
 	"CarAlarmTouchedIndirect"
 	{
 		"#format"	"{1:s}"
-		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(الاتصال غير المباشر)."
+		"ar"		"{blue}فعّل {olive}{1}{blue} {green}إنذار السيارة{blue} (لمس, بشكل غير مباشر)."
 	}
 
 	"CarAlarmTouchedForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(الاتصال غير المباشر) ← {olive}{2}{blue}."
+		"ar"		"{blue}فعّل {olive}{1}{blue} {green}إنذار السيارة{blue} (لمس, بشكل غير مباشر) بسبب {olive}{2}{blue}."
 	}
 
 	"CarAlarmExplosion"
 	{
 		"#format"	"{1:s}"
-		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(Explosion)."
+		"ar"		"{blue}فعّل {olive}{1}{blue} {green}إنذار السيارة{blue} (انفجار)."
 	}
 
 	"CarAlarmExplosionAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(Explosion) ← {olive}{2}{blue}."
+		"ar"		"{blue}فعّل {olive}{1}{blue} {green}إنذار السيارة{blue} (انفجار) بسبب {olive}{2}{blue}."
 	}
 
 	"CarAlarmExplosionIndirect"
 	{
 		"#format"	"{1:s}"
-		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(انفجار غير مباشر)."
+		"ar"		"{blue}فعّل {olive}{1}{blue} {green}إنذار السيارة{blue} (انفجار, بشكل غير مباشر)."
 	}
 
 	"CarAlarmExplosionForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(انفجار غير مباشر) ← {olive}{2}{blue}."
+		"ar"		"{blue}فعّل {olive}{1}{blue} {green}إنذار السيارة{blue} (انفجار, بشكل غير مباشر) بسبب {olive}{2}{blue}."
 	}
 
 	"CarAlarmBoomer"
 	{
 		"#format"	"{1:s}"
-		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}← {olive}Boomer{blue}."
+		"ar"		"{blue}فعّل {olive}{1}{blue} {green}إنذار السيارة{blue} بسبب {olive}Boomer{blue}."
 	}
 
 	"CarAlarmBoomerAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}← {olive}{2}{blue}."
+		"ar"		"{blue}فعّل {olive}{1}{blue} {green}إنذار السيارة{blue} بسبب {olive}{2}{blue}."
 	}
 
 	"BunnyHopStreakSingle"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ar"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| السرعة: {green}{3}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}BHop{blue} {green}[x{2}]{blue} (السرعة: {green}{3}{blue})."
 	}
 
 	"BunnyHopStreakMulti"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ar"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| السرعة: {green}{3}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} سلسلة من {green}{2}{blue} قفزات bhop (السرعة: {green}{3}{blue})."
 	}
 
 	"WitchCrown"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Crown{blue} ضد {olive}Witch{blue} ({green}{2}{blue})."
 	}
 
 	"WitchCrownPerfect"
 	{
 		"#format"	"{1:s}"
-		"ar"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}مثالي{blue})."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Crown{blue} ضد {olive}Witch{blue} ({green}مثالي{blue})."
 	}
 
 	"WitchCrownAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ar"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), بمساعدة {olive}{3}{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Crown{blue} ضد {olive}Witch{blue} ({green}{2}{blue}) بمساعدة {olive}{3}{blue}."
 	}
 
 	"TankRockSkeet"
 	{
 		"#format"	"{1:s}"
-		"ar"		"{olive}{1} {green}Skeet-Rock{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}Skeet-Rock{blue}."
 	}
 
 	"TankRockSkeetMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ar"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+		"ar"		"{blue}نفّذ {olive}{1}{blue} {green}[x{2}] Skeet-Rocks{blue}."
 	}
 
 	"TankRockHit"
 	{
 		"#format"	"{1:s}"
-		"ar"		"{olive}{1} {red}— إصابات بالصخور (Tank)."
+		"ar"		"{red}أصابت {olive}{1}{red} صخرة من Tank."
 	}
 
 	"TankRockHitMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ar"		"{olive}{1} {red}— إصابات بالصخور (Tank): {green}×{2}{red}."
+		"ar"		"{red}أصابت {olive}{1}{red} صخور من Tank {green}[x{2}]{red}."
 	}
 
 	"SpecialInfectedKillLead"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ar"		"{olive}{2} {green}قتل {blue}→ {olive}{1} {blue}({green}{3}{blue})"
+		"ar"		"{blue}قتل {olive}{2}{blue} اللاعب {olive}{1}{blue} ({green}{3}{blue})"
 	}
 
 	"SpecialInfectedKillLeadHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ar"		"{olive}{2} {green}Headshot {blue}→ {olive}{1} {blue}({green}{3}{blue})"
+		"ar"		"{blue}قتل {olive}{2}{blue} اللاعب {olive}{1}{blue} ({green}Headshot, {3}{blue})"
 	}
 
 	"SpecialInfectedKillAssistHead"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{blue}, مساعدة: {olive}{1} {blue}({green}{2}{blue})"
+		"ar"		"{blue} بمساعدة {olive}{1}{blue} ({green}{2}{blue})"
 	}
 
 	"SpecialInfectedKillAssistTail"
@@ -781,54 +781,54 @@
 	"BossTankHealthRemaining"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ar"		"{blue}Tank {default}({olive}{1}{default}) — الصحة المتبقية: {green}{2}{default} HP."
+		"ar"		"{blue}تبقّى لدى {blue}Tank {default}({olive}{1}{default}) {green}{2}{default} HP."
 	}
 
 	"BossTankHealthRemainingTime"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ar"		"{blue}Tank {default}({olive}{1}{default}) — الصحة المتبقية: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+		"ar"		"{blue}تبقّى لدى {blue}Tank {default}({olive}{1}{default}) {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
 	}
 
 	"BossTankHealthRemainingTimeRocks"
 	{
 		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
-		"ar"		"{blue}Tank {default}({olive}{1}{default}) — الصحة المتبقية: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}الصخور {green}{4}/{5}{blue}]{default}:"
+		"ar"		"{blue}تبقّى لدى {blue}Tank {default}({olive}{1}{default}) {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}الصخور {green}{4}/{5}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitle"
 	{
 		"#format"	"{1:s}"
-		"ar"		"{blue}الضرر {default}→ {blue}Tank {default}({olive}{1}{default}):"
+		"ar"		"{blue}الضرر الملحق بـ {blue}Tank {default}({olive}{1}{default}):"
 	}
 
 	"BossTankDamageTitleTime"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ar"		"{blue}الضرر {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+		"ar"		"{blue}الضرر الملحق بـ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitleTimeRocks"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"ar"		"{blue}الضرر {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}الصخور {green}{3}/{4}{blue}]{default}:"
+		"ar"		"{blue}الضرر الملحق بـ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}الصخور {green}{3}/{4}{blue}]{default}:"
 	}
 
 	"BossWitchHealthRemaining"
 	{
 		"#format"	"{1:d}"
-		"ar"		"{blue}Witch — الصحة المتبقية: {green}{1}{blue} HP."
+		"ar"		"{blue}تبقّى لدى {blue}Witch{default} {green}{1}{default} HP."
 	}
 
 	"BossWitchHealthRemainingIncap"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ar"		"{red}Witch → {olive}{1}{red} (Incap) | الصحة المتبقية: {green}{2}{red} HP."
+		"ar"		"{red}أسقطت Witch اللاعب {olive}{1}{red} ({green}{2} HP{red})."
 	}
 
 	"BossWitchDamageTitle"
 	{
-		"ar"		"{blue}الضرر → Witch:"
+		"ar"		"{blue}الضرر الملحق بـ {blue}Witch{default}:"
 	}
 
 	"BossDamageEntry"
@@ -863,12 +863,12 @@
 	"WitchKilledByTank"
 	{
 		"#format"	"{1:s}"
-		"ar"		"{blue}Tank {default}({olive}{1}{default}) — قتل → {olive}Witch{blue}."
+		"ar"		"{blue}قتل Tank ({olive}{1}{blue}) الساحرة {olive}Witch{blue}."
 	}
 
 	"WitchKilledByWorld"
 	{
-		"ar"		"{olive}Witch {blue}— ماتت بسبب الأضرار البيئية."
+		"ar"		"{blue}ماتت {olive}Witch{blue} بسبب ضرر البيئة."
 	}
 
 	"SurvivorSkills"
@@ -910,12 +910,12 @@
 
 	"MetricSkeetPerfect"
 	{
-		"ar"		"SkeetPerfect"
+		"ar"		"Skeet مثالي"
 	}
 
 	"MetricSkeetMelees"
 	{
-		"ar"		"SkeetMelees"
+		"ar"		"Skeet-Melee"
 	}
 
 	"MetricDeadstops"
@@ -925,62 +925,62 @@
 
 	"MetricJockeyJumpStops"
 	{
-		"ar"		"JockeyJumpStops"
+		"ar"		"JumpStops"
 	}
 
 	"MetricJockeySkeetMelees"
 	{
-		"ar"		"JockeySkeetMelees"
+		"ar"		"Jockey Skeet-Melee"
 	}
 
 	"MetricJockeySkeets"
 	{
-		"ar"		"JockeySkeets"
+		"ar"		"Jockey Skeets"
 	}
 
 	"MetricTongueCuts"
 	{
-		"ar"		"TongueCuts"
+		"ar"		"قطع اللسان"
 	}
 
 	"MetricSmokerClears"
 	{
-		"ar"		"SmokerClears"
+		"ar"		"Self-Clears"
 	}
 
 	"MetricSpecialClears"
 	{
-		"ar"		"SpecialClears"
+		"ar"		"Special Clears"
 	}
 
 	"MetricBoomerPops"
 	{
-		"ar"		"BoomerPops"
+		"ar"		"Boomer Pops"
 	}
 
 	"MetricChargerLevels"
 	{
-		"ar"		"ChargerLevels"
+		"ar"		"Charger Levels"
 	}
 
 	"MetricLevelPerfect"
 	{
-		"ar"		"LevelPerfect"
+		"ar"		"Level مثالي"
 	}
 
 	"MetricWitchCrowns"
 	{
-		"ar"		"WitchCrowns"
+		"ar"		"Witch Crowns"
 	}
 
 	"MetricTankRockSkeets"
 	{
-		"ar"		"TankRockSkeets"
+		"ar"		"Skeet-Rocks"
 	}
 
 	"MetricBunnyHopStreaks"
 	{
-		"ar"		"BunnyHopStreaks"
+		"ar"		"BHops"
 	}
 
 	"MetricCarAlarms"
@@ -990,97 +990,97 @@
 
 	"MetricSpecialInfectedKills"
 	{
-		"ar"		"SI · القتلى"
+		"ar"		"SI: القتلى"
 	}
 
 	"MetricHunterPounces"
 	{
-		"ar"		"HunterPounces"
+		"ar"		"Hunter Pounces"
 	}
 
 	"MetricHunterPounceBest"
 	{
-		"ar"		"Hunter · Best"
+		"ar"		"أفضل Pounce"
 	}
 
 	"MetricJockeyPounces"
 	{
-		"ar"		"JockeyPounces"
+		"ar"		"Jockey Leaps"
 	}
 
 	"MetricJockeyPounceBest"
 	{
-		"ar"		"Jockey · Best"
+		"ar"		"أفضل Leap"
 	}
 
 	"MetricJockeyLedgeHangs"
 	{
-		"ar"		"Jockey · حافة"
+		"ar"		"Jockey: حافة"
 	}
 
 	"MetricSmokerLedgeHangs"
 	{
-		"ar"		"Smoker · حافة"
+		"ar"		"Smoker: حافة"
 	}
 
 	"MetricBoomerVomit"
 	{
-		"ar"		"Boomer · Bile"
+		"ar"		"Boomer Vomit"
 	}
 
 	"MetricBoomerVomitTargets"
 	{
-		"ar"		"Boomer · الأهداف"
+		"ar"		"Vomit: ضحايا"
 	}
 
 	"MetricBoomerVomitPerfect"
 	{
-		"ar"		"مثالي"
+		"ar"		"Vomit (مثالي)"
 	}
 
 	"MetricBoomerVomitBest"
 	{
-		"ar"		"Boomer · Best"
+		"ar"		"أفضل Vomit"
 	}
 
 	"MetricChargerInstaKills"
 	{
-		"ar"		"ChargerInstaKills"
+		"ar"		"Charger InstaKills"
 	}
 
 	"MetricChargerDeathSetups"
 	{
-		"ar"		"ChargerDeathSetups"
+		"ar"		"Death Setups"
 	}
 
 	"MetricChargerLedgeHangs"
 	{
-		"ar"		"Charger · حافة"
+		"ar"		"Charger: حافة"
 	}
 
 	"MetricChargerBowls"
 	{
-		"ar"		"ChargerBowls"
+		"ar"		"Charger Bowls"
 	}
 
 	"MetricChargerBowlTargets"
 	{
-		"ar"		"Bowl · الأهداف"
+		"ar"		"Bowl: ضحايا"
 	}
 
 	"MetricChargerBowlBest"
 	{
-		"ar"		"Bowl · Best"
+		"ar"		"أفضل Bowl"
 	}
 
 	"MetricTankRockHits"
 	{
-		"ar"		"إصابات بالصخور"
+		"ar"		"ضربات الصخر"
 	}
 
 	"MetricTankLedgeHangs"
 	{
-		"ar"		"Tank · حافة"
+		"ar"		"Tank: حافة"
 	}
 
 	"GroupBosses"
@@ -1411,17 +1411,17 @@
 
 	"ChargerImpact"
 	{
-		"ar"		"التأثير"
+		"ar"		"اصطدام"
 	}
 
 	"ChargerSlam"
 	{
-		"ar"		"Slam"
+		"ar"		"ضربة أرضية"
 	}
 
 	"ChargerFall"
 	{
-		"ar"		"السقوط"
+		"ar"		"سقوط"
 	}
 
 	"ChargerHeight"
@@ -1433,13 +1433,13 @@
 	"ChargerInstant"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ar"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+		"ar"		"{red}نفّذ {olive}{1}{red} {green}InstaKill{red} ضد {olive}{2}{red}{3}{red}."
 	}
 
 	"ChargerInstantAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ar"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, مساعدة: {olive}{4}{red}."
+		"ar"		"{red}نفّذ {olive}{1}{red} {green}InstaKill{red} ضد {olive}{2}{red}{3}{red} بمساعدة {olive}{4}{red}."
 	}
 
 	"ModeNameUnknown"

@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"en"		"Control : {1} ({2})"
+		"en"		"Player: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"en"		"Control : AI ({1})"
+		"en"		"Player: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"en"		"native"
+		"en"		"initial control"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"en"		"1st"
+		"en"		"1st control"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"en"		"2nd"
+		"en"		"2nd control"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"en"		"3rd"
+		"en"		"3rd control"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"en"		"{1}th"
+		"en"		"control {1}"
 	}
 
 	"Spechud_Ordinal1"

@@ -13,13 +13,13 @@
 	"SkillsSummaryHeader"
 	{
 		"#format"	"{1:s}"
-		"nl"		"Vaardigheden op deze kaart — {olive}{1}{default}:"
+		"nl"		"Acties van {olive}{1}{default} op deze map:"
 	}
 
 	"SkillsSummaryEmpty"
 	{
 		"#format"	"{1:s}"
-		"nl"		"Geen vaardigheden geregistreerd op deze kaart — {olive}{1}{default}."
+		"nl"		"Voor {olive}{1}{default} zijn nog geen acties op deze map geregistreerd."
 	}
 
 	"SkillsComparableTableUnavailable"
@@ -29,7 +29,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"nl"		"De informatie is naar uw console gestuurd."
+		"nl"		"De resultaten staan in je console."
 	}
 
 	"SkillsStatsUsage"
@@ -69,7 +69,7 @@
 
 	"SkillsLabelTongueCut"
 	{
-		"nl"		"TongueCut"
+		"nl"		"Tong doorgesneden"
 	}
 
 	"SkillsLabelSelfClear"
@@ -145,445 +145,445 @@
 	"ShoveAttempt"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+		"nl"		"{olive}{1}{blue} probeerde {olive}{2}{blue} weg te duwen."
 	}
 
 	"SkeetSingleShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"nl"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), met hulp van {olive}{5}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet{blue} op {olive}{2}{blue} ({green}{3}/{4}{blue}), met hulp van {olive}{5}{blue}."
 	}
 
 	"SkeetMultiShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"nl"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), met hulp van {olive}{5}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet{blue} op {olive}{2}{blue} ({green}{3}/{4}{blue}), met hulp van {olive}{5}{blue}."
 	}
 
 	"SkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"nl"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet{blue} op {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"nl"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet{blue} op {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet-Melee{blue} op {olive}{2}{blue}."
 	}
 
 	"SkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Perfect{blue})."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet-Melee{blue} op {olive}{2}{blue} ({green}Perfect{blue})."
 	}
 
 	"SkeetMeleeStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"nl"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet-Melee{blue} op {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"SkeetMeleeStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"nl"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), met hulp van {olive}{4}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet-Melee{blue} op {olive}{2}{blue} ({green}{3}{blue}), met hulp van {olive}{4}{blue}."
 	}
 
 	"HunterSkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"nl"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Wapen: {green}{3} {blue}({green}{4}{blue})."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet{blue} op {olive}{2}{blue} met {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"nl"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Wapen: {green}{3} {blue}({green}Perfect{blue})."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet{blue} op {olive}{2}{blue} met {green}{3}{blue} ({green}Perfect{blue})."
 	}
 
 	"HunterSkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"nl"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Wapen: {green}{3} {blue}({green}{4}{blue})."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet Headshot{blue} op {olive}{2}{blue} met {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"nl"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Wapen: {green}{3} {blue}({green}{4}{blue}), met hulp van {olive}{5}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet{blue} op {olive}{2}{blue} met {green}{3}{blue} ({green}{4}{blue}), met hulp van {olive}{5}{blue}."
 	}
 
 	"HunterSkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"nl"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Wapen: {green}{3} {blue}({green}{4}{blue}), met hulp van {olive}{5}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet Headshot{blue} op {olive}{2}{blue} met {green}{3}{blue} ({green}{4}{blue}), met hulp van {olive}{5}{blue}."
 	}
 
 	"PerfectSkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Perfect{blue})."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet{blue} op {olive}{2}{blue} ({green}Perfect{blue})."
 	}
 
 	"PerfectSkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Perfect{blue})."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet{blue} op {olive}{2}{blue} ({green}Perfect{blue})."
 	}
 
 	"HunterDeadstop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Deadstop{blue} op {olive}{2}{blue}."
 	}
 
 	"HunterHighPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"nl"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, Hoogte: {green}{4}{red})."
+		"nl"		"{olive}{1}{red} deed een {green}HighPounce{red} op {olive}{2}{red} ({green}{3} Dmg{red}, hoogte: {green}{4}{red})."
 	}
 
 	"HunterIncapPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"nl"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — Doelwit al neergeschoten {red}({green}{3} Dmg{red}, Hoogte: {green}{4}{red})."
+		"nl"		"{olive}{1}{red} probeerde een {green}HighPounce{red} op {olive}{2}{red}, die al neer was ({green}{3} Dmg{red}, hoogte: {green}{4}{red})."
 	}
 
 	"JockeyHighLeap"
 	{
 		"#format"	"{1:s},{2:s},{3:.0f}"
-		"nl"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(Hoogte: {green}{3}{red})."
+		"nl"		"{olive}{1}{red} deed een {green}HighLeap{red} op {olive}{2}{red} ({red}hoogte: {green}{3}{red})."
 	}
 
 	"SmokerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {red}→ {olive}{2} {red}(Hangt aan de rand)"
+		"nl"		"{olive}{1}{red} liet {olive}{2}{red} aan de rand hangen."
 	}
 
 	"JockeyLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {red}→ {olive}{2} {red}(Hangt aan de rand)"
+		"nl"		"{olive}{1}{red} liet {olive}{2}{red} aan de rand hangen."
 	}
 
 	"JockeyJumpStop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}JumpStop{blue} op {olive}{2}{blue}."
 	}
 
 	"JockeySkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet-Melee{blue} op {olive}{2}{blue}."
 	}
 
 	"JockeySkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Perfect{blue})."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet-Melee{blue} op {olive}{2}{blue} ({green}Perfect{blue})."
 	}
 
 	"JockeySkeet"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"nl"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet{blue} op {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"JockeySkeetPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Perfect{blue})."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet{blue} op {olive}{2}{blue} ({green}Perfect{blue})."
 	}
 
 	"JockeySkeetAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"nl"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), met hulp van {olive}{4}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet{blue} op {olive}{2}{blue} ({green}{3}{blue}), met hulp van {olive}{4}{blue}."
 	}
 
 	"JockeySkeetHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"nl"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet Headshot{blue} op {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"JockeySkeetHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"nl"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), met hulp van {olive}{4}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet Headshot{blue} op {olive}{2}{blue} ({green}{3}{blue}), met hulp van {olive}{4}{blue}."
 	}
 
 	"JockeySkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"nl"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Wapen: {green}{3} {blue}({green}{4}{blue})."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet{blue} op {olive}{2}{blue} met {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"nl"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Wapen: {green}{3} {blue}({green}Perfect{blue})."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet{blue} op {olive}{2}{blue} met {green}{3}{blue} ({green}Perfect{blue})."
 	}
 
 	"JockeySkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"nl"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Wapen: {green}{3} {blue}({green}{4}{blue}), met hulp van {olive}{5}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet{blue} op {olive}{2}{blue} met {green}{3}{blue} ({green}{4}{blue}), met hulp van {olive}{5}{blue}."
 	}
 
 	"JockeySkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"nl"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Wapen: {green}{3} {blue}({green}{4}{blue})."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet Headshot{blue} op {olive}{2}{blue} met {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"nl"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Wapen: {green}{3} {blue}({green}{4}{blue}), met hulp van {olive}{5}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet Headshot{blue} op {olive}{2}{blue} met {green}{3}{blue} ({green}{4}{blue}), met hulp van {olive}{5}{blue}."
 	}
 
 	"SpecialPinClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"nl"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, Bevrijd: {olive}{3}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}SpecialClear{blue} op {olive}{2}{blue} en bevrijdde {olive}{3}{blue}."
 	}
 
 	"SpecialPinClearShove"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"nl"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, Bevrijd: {olive}{3}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}SpecialClear-Shove{blue} op {olive}{2}{blue} en bevrijdde {olive}{3}{blue}."
 	}
 
 	"SpecialPinClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"nl"		"{olive}{1} {blue}Kill → {olive}{2} {blue}({green}{3}{blue}), Bevrijd: {olive}{4}{blue}."
+		"nl"		"{olive}{1}{blue} doodde {olive}{2}{blue} ({green}{3}{blue}) en bevrijdde {olive}{4}{blue}."
 	}
 
 	"SpecialPinClearKillHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"nl"		"{olive}{1} {blue}Kill → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), Bevrijd: {olive}{4}{blue}."
+		"nl"		"{olive}{1}{blue} doodde {olive}{2}{blue} ({green}Headshot, {3}{blue}) en bevrijdde {olive}{4}{blue}."
 	}
 
 	"SmokerSpecialPinClearShot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"nl"		"{olive}{1} {green}TongueCut {blue}(schot) → {olive}{2} {blue}| Bevrijd: {olive}{3}{blue}."
+		"nl"		"{olive}{1}{blue} schoot de tong van {olive}{2}{blue} kapot en bevrijdde {olive}{3}{blue}."
 	}
 
 	"SmokerSpecialPinClearCut"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"nl"		"{olive}{1} {green}TongueCut {blue}(melee) → {olive}{2} {blue}| Bevrijd: {olive}{3}{blue}."
+		"nl"		"{olive}{1}{blue} sneed de tong van {olive}{2}{blue} door en bevrijdde {olive}{3}{blue}."
 	}
 
 	"SmokerTongueCut"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+		"nl"		"{olive}{1}{blue} sneed de tong van {olive}{2}{blue} door."
 	}
 
 	"SmokerTongueCutShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(Schot)."
+		"nl"		"{olive}{1}{blue} schoot de tong van {olive}{2}{blue} kapot."
 	}
 
 	"SmokerTongueCutWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"nl"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue} · Wapen: {olive}{3}{blue}."
+		"nl"		"{olive}{1}{blue} sneed de tong van {olive}{2}{blue} door met {green}{3}{blue}."
 	}
 
 	"SmokerSelfClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"nl"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"nl"		"{olive}{1}{blue} bevrijdde zich van {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearKillAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"nl"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), met hulp van {olive}{5}{blue}."
+		"nl"		"{olive}{1}{blue} bevrijdde zich van {olive}{2}{blue} ({green}{3}/{4}{blue}), met hulp van {olive}{5}{blue}."
 	}
 
 	"SmokerSelfClearHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"nl"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"nl"		"{olive}{1}{blue} bevrijdde zich van {olive}{2}{blue} ({green}Headshot, {3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"nl"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), met hulp van {olive}{5}{blue}."
+		"nl"		"{olive}{1}{blue} bevrijdde zich van {olive}{2}{blue} ({green}Headshot, {3}/{4}{blue}), met hulp van {olive}{5}{blue}."
 	}
 
 	"SmokerSelfClearShove"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+		"nl"		"{olive}{1}{blue} kwam los door {olive}{2}{blue} weg te duwen."
 	}
 
 	"SmokerSelfClearShoveAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"nl"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, met hulp van {olive}{3}{blue}."
+		"nl"		"{olive}{1}{blue} kwam los door {olive}{2}{blue} weg te duwen, met hulp van {olive}{3}{blue}."
 	}
 
 	"BoomerPopBot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+		"nl"		"{olive}{1}{blue} liet {olive}Boomer (AI){blue} in {green}{2} s{blue} ontploffen."
 	}
 
 	"BoomerPopBotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"nl"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, met hulp van {olive}{3}{blue}."
+		"nl"		"{olive}{1}{blue} liet {olive}Boomer (AI){blue} in {green}{2} s{blue} ontploffen, met hulp van {olive}{3}{blue}."
 	}
 
 	"BoomerPopBotHeadshot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+		"nl"		"{olive}{1}{blue} liet {olive}Boomer (AI){blue} in {green}{2} s{blue} ontploffen ({green}Headshot{blue})."
 	}
 
 	"BoomerPopBotHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"nl"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, met hulp van {olive}{3}{blue}."
+		"nl"		"{olive}{1}{blue} liet {olive}Boomer (AI){blue} in {green}{2} s{blue} ontploffen ({green}Headshot{blue}), met hulp van {olive}{3}{blue}."
 	}
 
 	"BoomerPopPlayer"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"nl"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+		"nl"		"{olive}{1}{blue} liet {olive}{2}{blue} in {green}{3} s{blue} ontploffen."
 	}
 
 	"BoomerPopPlayerAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"nl"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, met hulp van {olive}{4}{blue}."
+		"nl"		"{olive}{1}{blue} liet {olive}{2}{blue} in {green}{3} s{blue} ontploffen, met hulp van {olive}{4}{blue}."
 	}
 
 	"BoomerPopPlayerHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"nl"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+		"nl"		"{olive}{1}{blue} liet {olive}{2}{blue} in {green}{3} s{blue} ontploffen ({green}Headshot{blue})."
 	}
 
 	"BoomerPopPlayerHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"nl"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, met hulp van {olive}{4}{blue}."
+		"nl"		"{olive}{1}{blue} liet {olive}{2}{blue} in {green}{3} s{blue} ontploffen ({green}Headshot{blue}), met hulp van {olive}{4}{blue}."
 	}
 
 	"BoomerVomitLandedSingle"
 	{
 		"#format"	"{1:s},{2:d}"
-		"nl"		"{olive}{1} {red}— Overlevenden · Bile: {green}{2}{red}."
+		"nl"		"{olive}{1}{red} kotste op {green}{2}{red} overlevende."
 	}
 
 	"BoomerVomitLandedMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"nl"		"{olive}{1} {red}— Overlevenden · Bile: {green}{2}{red}."
+		"nl"		"{olive}{1}{red} kotste op {green}{2}{red} overlevenden."
 	}
 
 	"ChargerLevel"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Level{blue} op {olive}{2}{blue}."
 	}
 
 	"ChargerLevelClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"nl"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Bevrijd: {olive}{3}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Level{blue} op {olive}{2}{blue} en bevrijdde {olive}{3}{blue}."
 	}
 
 	"ChargerLevelAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"nl"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, met hulp van {olive}{3}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Level{blue} op {olive}{2}{blue}, met hulp van {olive}{3}{blue}."
 	}
 
 	"ChargerLevelAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"nl"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Bevrijd: {olive}{3}{blue}, met hulp van {olive}{4}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Level{blue} op {olive}{2}{blue} en bevrijdde {olive}{3}{blue}, met hulp van {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"nl"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"nl"		"{olive}{1}{blue} deed een {green}Level{blue} op {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"ChargerLevelStatClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"nl"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Bevrijd: {olive}{4}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Level{blue} op {olive}{2}{blue} ({green}{3}{blue}) en bevrijdde {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"nl"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), met hulp van {olive}{4}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Level{blue} op {olive}{2}{blue} ({green}{3}{blue}), met hulp van {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStatAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
-		"nl"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Bevrijd: {olive}{4}{blue}, met hulp van {olive}{5}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Level{blue} op {olive}{2}{blue} ({green}{3}{blue}) en bevrijdde {olive}{4}{blue}, met hulp van {olive}{5}{blue}."
 	}
 
 	"ChargerLevelPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}Perfect{blue})."
+		"nl"		"{olive}{1}{blue} deed een {green}Level{blue} op {olive}{2}{blue} ({green}Perfect{blue})."
 	}
 
 	"ChargerLevelPerfectClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"nl"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Bevrijd: {olive}{3}{blue} ({green}Perfect{blue})."
+		"nl"		"{olive}{1}{blue} deed een {green}Level{blue} op {olive}{2}{blue} ({green}Perfect{blue}) en bevrijdde {olive}{3}{blue}."
 	}
 
 	"ChargerBowl"
 	{
 		"#format"	"{1:s},{2:d}"
-		"nl"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Bowl{blue} op {olive}{2}{blue}."
 	}
 
 	"ChargerBowlPair"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"nl"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Bowl{blue} op {olive}{2}{blue} en {olive}{3}{blue}."
 	}
 
 	"ChargerBowlTeam"
 	{
 		"#format"	"{1:s}"
-		"nl"		"{olive}{1} {green}Bowl {blue}→ {green}Het hele team{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Bowl{blue} op {green}het hele team{blue}."
 	}
 
 	"ChargerClawSummary"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"nl"		"{olive}{1} {blue}— Klauw · Treffers: {green}{2} {blue}| {olive}{3}{blue}."
+		"nl"		"{olive}{1}{blue} raakte {green}{2}{blue} keer met de klauwen: {olive}{3}{blue}."
 	}
 
 	"SkillAssistSuffix"
@@ -595,181 +595,181 @@
 	"ChargerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {red}→ {olive}{2} {red}(Hangt aan de rand)"
+		"nl"		"{olive}{1}{red} liet {olive}{2}{red} aan de rand hangen."
 	}
 
 	"ChargerDeathSetupIncap"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+		"nl"		"{olive}{1}{red} sloeg {olive}{2}{red} tegen de grond."
 	}
 
 	"TankLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {red}→ {olive}{2} {red}(Hangt aan de rand)"
+		"nl"		"{olive}{1}{red} liet {olive}{2}{red} aan de rand hangen."
 	}
 
 	"CarAlarmTriggered"
 	{
 		"#format"	"{1:s}"
-		"nl"		"{olive}{1} {blue}— {green}Autoalarm{blue}."
+		"nl"		"{olive}{1}{blue} liet {green}het autoalarm{blue} afgaan."
 	}
 
 	"CarAlarmHit"
 	{
 		"#format"	"{1:s}"
-		"nl"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Gevolgen)."
+		"nl"		"{olive}{1}{blue} liet {green}het autoalarm{blue} afgaan (treffer)."
 	}
 
 	"CarAlarmHitAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Gevolgen) ← {olive}{2}{blue}."
+		"nl"		"{olive}{1}{blue} liet {green}het autoalarm{blue} afgaan (treffer) door {olive}{2}{blue}."
 	}
 
 	"CarAlarmHitIndirect"
 	{
 		"#format"	"{1:s}"
-		"nl"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Indirecte hit)."
+		"nl"		"{olive}{1}{blue} liet {green}het autoalarm{blue} afgaan (treffer, indirect)."
 	}
 
 	"CarAlarmHitForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Indirecte hit) ← {olive}{2}{blue}."
+		"nl"		"{olive}{1}{blue} liet {green}het autoalarm{blue} afgaan (treffer, indirect) door {olive}{2}{blue}."
 	}
 
 	"CarAlarmTouched"
 	{
 		"#format"	"{1:s}"
-		"nl"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Contact)."
+		"nl"		"{olive}{1}{blue} liet {green}het autoalarm{blue} afgaan (aanraking)."
 	}
 
 	"CarAlarmTouchedAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Contact) ← {olive}{2}{blue}."
+		"nl"		"{olive}{1}{blue} liet {green}het autoalarm{blue} afgaan (aanraking) door {olive}{2}{blue}."
 	}
 
 	"CarAlarmTouchedIndirect"
 	{
 		"#format"	"{1:s}"
-		"nl"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Indirect contact)."
+		"nl"		"{olive}{1}{blue} liet {green}het autoalarm{blue} afgaan (aanraking, indirect)."
 	}
 
 	"CarAlarmTouchedForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Indirect contact) ← {olive}{2}{blue}."
+		"nl"		"{olive}{1}{blue} liet {green}het autoalarm{blue} afgaan (aanraking, indirect) door {olive}{2}{blue}."
 	}
 
 	"CarAlarmExplosion"
 	{
 		"#format"	"{1:s}"
-		"nl"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Explosion)."
+		"nl"		"{olive}{1}{blue} liet {green}het autoalarm{blue} afgaan (explosie)."
 	}
 
 	"CarAlarmExplosionAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Explosion) ← {olive}{2}{blue}."
+		"nl"		"{olive}{1}{blue} liet {green}het autoalarm{blue} afgaan (explosie) door {olive}{2}{blue}."
 	}
 
 	"CarAlarmExplosionIndirect"
 	{
 		"#format"	"{1:s}"
-		"nl"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Indirecte explosie)."
+		"nl"		"{olive}{1}{blue} liet {green}het autoalarm{blue} afgaan (explosie, indirect)."
 	}
 
 	"CarAlarmExplosionForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Indirecte explosie) ← {olive}{2}{blue}."
+		"nl"		"{olive}{1}{blue} liet {green}het autoalarm{blue} afgaan (explosie, indirect) door {olive}{2}{blue}."
 	}
 
 	"CarAlarmBoomer"
 	{
 		"#format"	"{1:s}"
-		"nl"		"{olive}{1} {blue}— {green}Autoalarm {blue}← {olive}Boomer{blue}."
+		"nl"		"{olive}{1}{blue} liet {green}het autoalarm{blue} afgaan door {olive}Boomer{blue}."
 	}
 
 	"CarAlarmBoomerAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {blue}— {green}Autoalarm {blue}← {olive}{2}{blue}."
+		"nl"		"{olive}{1}{blue} liet {green}het autoalarm{blue} afgaan door {olive}{2}{blue}."
 	}
 
 	"BunnyHopStreakSingle"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"nl"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Snelheid: {green}{3}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}BHop{blue} {green}[x{2}]{blue} (snelheid: {green}{3}{blue})."
 	}
 
 	"BunnyHopStreakMulti"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"nl"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Snelheid: {green}{3}{blue}."
+		"nl"		"{olive}{1}{blue} maakte {green}{2}{blue} bhops op rij (snelheid: {green}{3}{blue})."
 	}
 
 	"WitchCrown"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+		"nl"		"{olive}{1}{blue} deed een {green}Crown{blue} op {olive}Witch{blue} ({green}{2}{blue})."
 	}
 
 	"WitchCrownPerfect"
 	{
 		"#format"	"{1:s}"
-		"nl"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}Perfect{blue})."
+		"nl"		"{olive}{1}{blue} deed een {green}Crown{blue} op {olive}Witch{blue} ({green}Perfect{blue})."
 	}
 
 	"WitchCrownAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"nl"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), met hulp van {olive}{3}{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Crown{blue} op {olive}Witch{blue} ({green}{2}{blue}), met hulp van {olive}{3}{blue}."
 	}
 
 	"TankRockSkeet"
 	{
 		"#format"	"{1:s}"
-		"nl"		"{olive}{1} {green}Skeet-Rock{blue}."
+		"nl"		"{olive}{1}{blue} deed een {green}Skeet-Rock{blue}."
 	}
 
 	"TankRockSkeetMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"nl"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+		"nl"		"{olive}{1}{blue} deed {green}[x{2}] Skeet-Rocks{blue}."
 	}
 
 	"TankRockHit"
 	{
 		"#format"	"{1:s}"
-		"nl"		"{olive}{1} {red}— Steentreffers (Tank)."
+		"nl"		"{olive}{1}{red} werd geraakt door een steen van de Tank."
 	}
 
 	"TankRockHitMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"nl"		"{olive}{1} {red}— Steentreffers (Tank): {green}×{2}{red}."
+		"nl"		"{olive}{1}{red} werd geraakt door stenen van de Tank {green}[x{2}]{red}."
 	}
 
 	"SpecialInfectedKillLead"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"nl"		"{olive}{2} {blue}doodde {olive}{1} {blue}({green}{3}{blue})"
+		"nl"		"{olive}{2}{blue} doodde {olive}{1}{blue} ({green}{3}{blue})"
 	}
 
 	"SpecialInfectedKillLeadHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"nl"		"{olive}{2} {blue}doodde {olive}{1} {blue}({green}Headshot{blue}, {green}{3}{blue})"
+		"nl"		"{olive}{2}{blue} doodde {olive}{1}{blue} ({green}Headshot, {3}{blue})"
 	}
 
 	"SpecialInfectedKillAssistHead"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{blue}, Assist: {olive}{1} {blue}({green}{2}{blue})"
+		"nl"		"{blue}, met hulp van {olive}{1}{blue} ({green}{2}{blue})"
 	}
 
 	"SpecialInfectedKillAssistTail"
@@ -781,54 +781,54 @@
 	"BossTankHealthRemaining"
 	{
 		"#format"	"{1:s},{2:d}"
-		"nl"		"{blue}Tank {default}({olive}{1}{default}) — Resterende HP: {green}{2}{default} HP."
+		"nl"		"{blue}Tank {default}({olive}{1}{default}) had nog {green}{2}{default} HP over."
 	}
 
 	"BossTankHealthRemainingTime"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"nl"		"{blue}Tank {default}({olive}{1}{default}) — Resterende HP: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+		"nl"		"{blue}Tank {default}({olive}{1}{default}) had nog {green}{2}{default} HP over {blue}[{green}{3}{blue}]{default}:"
 	}
 
 	"BossTankHealthRemainingTimeRocks"
 	{
 		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
-		"nl"		"{blue}Tank {default}({olive}{1}{default}) — Resterende HP: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Stenen {green}{4}/{5}{blue}]{default}:"
+		"nl"		"{blue}Tank {default}({olive}{1}{default}) had nog {green}{2}{default} HP over {blue}[{green}{3}{blue}] [{blue}Stenen {green}{4}/{5}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitle"
 	{
 		"#format"	"{1:s}"
-		"nl"		"{blue}Schade {default}→ {blue}Tank {default}({olive}{1}{default}):"
+		"nl"		"{blue}Schade aan {blue}Tank {default}({olive}{1}{default}):"
 	}
 
 	"BossTankDamageTitleTime"
 	{
 		"#format"	"{1:s},{2:s}"
-		"nl"		"{blue}Schade {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+		"nl"		"{blue}Schade aan {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitleTimeRocks"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"nl"		"{blue}Schade {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Stenen {green}{3}/{4}{blue}]{default}:"
+		"nl"		"{blue}Schade aan {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Stenen {green}{3}/{4}{blue}]{default}:"
 	}
 
 	"BossWitchHealthRemaining"
 	{
 		"#format"	"{1:d}"
-		"nl"		"{blue}Witch — Resterende HP: {green}{1}{blue} HP."
+		"nl"		"{blue}Witch{default} had nog {green}{1}{default} HP over."
 	}
 
 	"BossWitchHealthRemainingIncap"
 	{
 		"#format"	"{1:s},{2:d}"
-		"nl"		"{red}Witch → {olive}{1}{red} (Incap) | Resterende HP: {green}{2}{red} HP."
+		"nl"		"{red}De Witch sloeg {olive}{1}{red} tegen de grond ({green}{2} HP{red})."
 	}
 
 	"BossWitchDamageTitle"
 	{
-		"nl"		"{blue}Schade → Witch:"
+		"nl"		"{blue}Schade aan {blue}Witch{default}:"
 	}
 
 	"BossDamageEntry"
@@ -863,12 +863,12 @@
 	"WitchKilledByTank"
 	{
 		"#format"	"{1:s}"
-		"nl"		"{blue}Tank {default}({olive}{1}{default}) — Kill → {olive}Witch{blue}."
+		"nl"		"{blue}De Tank ({olive}{1}{blue}) doodde de {olive}Witch{blue}."
 	}
 
 	"WitchKilledByWorld"
 	{
-		"nl"		"{olive}Witch {blue}— Dood door milieuschade."
+		"nl"		"{blue}De {olive}Witch{blue} stierf door omgevingsschade."
 	}
 
 	"SurvivorSkills"
@@ -910,12 +910,12 @@
 
 	"MetricSkeetPerfect"
 	{
-		"nl"		"SkeetPerfect"
+		"nl"		"Skeet Perfect"
 	}
 
 	"MetricSkeetMelees"
 	{
-		"nl"		"SkeetMelees"
+		"nl"		"Skeet-Melee"
 	}
 
 	"MetricDeadstops"
@@ -925,62 +925,62 @@
 
 	"MetricJockeyJumpStops"
 	{
-		"nl"		"JockeyJumpStops"
+		"nl"		"JumpStops"
 	}
 
 	"MetricJockeySkeetMelees"
 	{
-		"nl"		"JockeySkeetMelees"
+		"nl"		"Jockey Skeet-Melee"
 	}
 
 	"MetricJockeySkeets"
 	{
-		"nl"		"JockeySkeets"
+		"nl"		"Jockey Skeets"
 	}
 
 	"MetricTongueCuts"
 	{
-		"nl"		"TongueCuts"
+		"nl"		"Tong doorgesneden"
 	}
 
 	"MetricSmokerClears"
 	{
-		"nl"		"SmokerClears"
+		"nl"		"Self-Clears"
 	}
 
 	"MetricSpecialClears"
 	{
-		"nl"		"SpecialClears"
+		"nl"		"Special Clears"
 	}
 
 	"MetricBoomerPops"
 	{
-		"nl"		"BoomerPops"
+		"nl"		"Boomer Pops"
 	}
 
 	"MetricChargerLevels"
 	{
-		"nl"		"ChargerLevels"
+		"nl"		"Charger Levels"
 	}
 
 	"MetricLevelPerfect"
 	{
-		"nl"		"LevelPerfect"
+		"nl"		"Level Perfect"
 	}
 
 	"MetricWitchCrowns"
 	{
-		"nl"		"WitchCrowns"
+		"nl"		"Witch Crowns"
 	}
 
 	"MetricTankRockSkeets"
 	{
-		"nl"		"TankRockSkeets"
+		"nl"		"Skeet-Rocks"
 	}
 
 	"MetricBunnyHopStreaks"
 	{
-		"nl"		"BunnyHopStreaks"
+		"nl"		"BHops"
 	}
 
 	"MetricCarAlarms"
@@ -990,87 +990,87 @@
 
 	"MetricSpecialInfectedKills"
 	{
-		"nl"		"SI · Kills"
+		"nl"		"SI: Kills"
 	}
 
 	"MetricHunterPounces"
 	{
-		"nl"		"HunterPounces"
+		"nl"		"Hunter Pounces"
 	}
 
 	"MetricHunterPounceBest"
 	{
-		"nl"		"Hunter · Best"
+		"nl"		"Beste Pounce"
 	}
 
 	"MetricJockeyPounces"
 	{
-		"nl"		"JockeyPounces"
+		"nl"		"Jockey Leaps"
 	}
 
 	"MetricJockeyPounceBest"
 	{
-		"nl"		"Jockey · Best"
+		"nl"		"Beste Leap"
 	}
 
 	"MetricJockeyLedgeHangs"
 	{
-		"nl"		"Jockey · Rand"
+		"nl"		"Jockey: Rand"
 	}
 
 	"MetricSmokerLedgeHangs"
 	{
-		"nl"		"Smoker · Rand"
+		"nl"		"Smoker: Rand"
 	}
 
 	"MetricBoomerVomit"
 	{
-		"nl"		"Boomer · Bile"
+		"nl"		"Boomer Vomit"
 	}
 
 	"MetricBoomerVomitTargets"
 	{
-		"nl"		"Boomer · Doelstellingen"
+		"nl"		"Vomit: Geraakt"
 	}
 
 	"MetricBoomerVomitPerfect"
 	{
-		"nl"		"Perfect"
+		"nl"		"Vomit (Perfect)"
 	}
 
 	"MetricBoomerVomitBest"
 	{
-		"nl"		"Boomer · Best"
+		"nl"		"Beste Vomit"
 	}
 
 	"MetricChargerInstaKills"
 	{
-		"nl"		"ChargerInstaKills"
+		"nl"		"Charger InstaKills"
 	}
 
 	"MetricChargerDeathSetups"
 	{
-		"nl"		"ChargerDeathSetups"
+		"nl"		"Death Setups"
 	}
 
 	"MetricChargerLedgeHangs"
 	{
-		"nl"		"Charger · Rand"
+		"nl"		"Charger: Rand"
 	}
 
 	"MetricChargerBowls"
 	{
-		"nl"		"ChargerBowls"
+		"nl"		"Charger Bowls"
 	}
 
 	"MetricChargerBowlTargets"
 	{
-		"nl"		"Bowl · Doelstellingen"
+		"nl"		"Bowl: Geraakt"
 	}
 
 	"MetricChargerBowlBest"
 	{
-		"nl"		"Bowl · Best"
+		"nl"		"Beste Bowl"
 	}
 
 	"MetricTankRockHits"
@@ -1080,7 +1080,7 @@
 
 	"MetricTankLedgeHangs"
 	{
-		"nl"		"Tank · Rand"
+		"nl"		"Tank: Rand"
 	}
 
 	"GroupBosses"
@@ -1411,12 +1411,12 @@
 
 	"ChargerImpact"
 	{
-		"nl"		"Gevolgen"
+		"nl"		"Botsing"
 	}
 
 	"ChargerSlam"
 	{
-		"nl"		"Slam"
+		"nl"		"Tegen de grond"
 	}
 
 	"ChargerFall"
@@ -1433,13 +1433,13 @@
 	"ChargerInstant"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"nl"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+		"nl"		"{olive}{1}{red} deed een {green}InstaKill{red} op {olive}{2}{red}{3}{red}."
 	}
 
 	"ChargerInstantAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"nl"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, Assist: {olive}{4}{red}."
+		"nl"		"{olive}{1}{red} deed een {green}InstaKill{red} op {olive}{2}{red}{3}{red}, met hulp van {olive}{4}{red}."
 	}
 
 	"ModeNameUnknown"

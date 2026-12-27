@@ -8,7 +8,7 @@
 	"PinDamageReport"
 	{
 		"#format"	"{1:N},{2:s},{3:d}"
-		"lt"		"Žala → {red}{1}{default} ({2}): {green}{3}{default}."
+		"lt"		"Žaidėjui {red}{1}{default} ({2}) padarei {green}{3}{default} žalos."
 	}
 
 	"StatsUnavailable"
@@ -28,7 +28,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"lt"		"Informacija buvo išsiųsta į jūsų konsolę."
+		"lt"		"Rezultatai išsiųsti į tavo konsolę."
 	}
 
 	"HelpHeader"
@@ -43,52 +43,52 @@
 
 	"HelpCommandMVPCurrent"
 	{
-		"lt"		"sm_stats_mvp - MVP · Raundas."
+		"lt"		"sm_stats_mvp - Rodo MVP suvestinę (Šis raundas)."
 	}
 
 	"HelpCommandMVPRank"
 	{
-		"lt"		"sm_stats_rank - Jūsų reitingas ir pasaulinė lyderių lentelė."
+		"lt"		"sm_stats_rank - Rodo tavo vietas ir bendrą reitingą."
 	}
 
 	"HelpCommandMVPAcc"
 	{
-		"lt"		"sm_stats_acc - Tikslumas (Raundas)."
+		"lt"		"sm_stats_acc - Rodo šaudymo taiklumą (Šis raundas)."
 	}
 
 	"HelpCommandMVPUtils"
 	{
-		"lt"		"sm_stats_utils - Raundas · Metimai (Molotov, Bile, Pipe Bomb)."
+		"lt"		"sm_stats_utils - Rodo metimų statistiką (Šis raundas)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"lt"		"sm_stats_items - Raundas · Sunaudojami daiktai (Pills, Adrenaline, Kits, Defib)."
+		"lt"		"sm_stats_items - Rodo sunaudotus daiktus (Šis raundas)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"lt"		"sm_stats_support - Raundas · Pagalba."
+		"lt"		"sm_stats_support - Rodo pagalbos komandai statistiką (Šis raundas)."
 	}
 
 	"HelpCommandMVPScavenge"
 	{
-		"lt"		"sm_stats_scavenge - Scavenge · Raundas (Rezultatas, Laikas)."
+		"lt"		"sm_stats_scavenge - Rodo Scavenge statistiką (Šis raundas)."
 	}
 
 	"HelpCommandMVPInfect"
 	{
-		"lt"		"sm_stats_infect - Pusė · SI (Pins, Pagalba)."
+		"lt"		"sm_stats_infect - Rodo užkrėstųjų sugriebimus ir pagalbą (Ši pusė)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"lt"		"sm_stats_tank - Pusė · Tank (Žala, Laikas)."
+		"lt"		"sm_stats_tank - Rodo kiekvieno Tank pasirodymo statistiką (Ši pusė)."
 	}
 
 	"HelpCommandMVPHelp"
 	{
-		"lt"		"sm_stats_help - Parodykite šią pagalbą konsolėje."
+		"lt"		"sm_stats_help - Rodo šią pagalbą konsolėje."
 	}
 
 	"HelpOptionalSeries"
@@ -124,54 +124,54 @@
 	"RoundMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"lt"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Žala → SI [{green}{3}%%{blue}]"
+		"lt"		"{blue}[{olive}MVP SI{blue}] {olive}{1}{blue}: {green}{2}{blue} žalos prieš SI [{green}{3}%%{blue}]"
 	}
 
 	"RoundMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"lt"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Nukovimai) [{green}{3}%%{blue}]."
+		"lt"		"{blue}[{olive}MVP CI{blue}] {olive}{1}{blue}: {green}{2}{blue} nukautų CI [{green}{3}%%{blue}]."
 	}
 
 	"RoundLVPFF"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"lt"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"lt"		"{blue}[{olive}LVP FF{blue}] {olive}{1}{blue}: {green}{2}{blue} FF žalos [{green}{3}%%{blue}]."
 	}
 
 	"RoundNoFF"
 	{
-		"lt"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+		"lt"		"{blue}[{olive}LVP FF{blue}] {green}Žalos saviems nepadaryta."
 	}
 
 	"RoundMVPInfected"
 	{
 		"#format"	"{1:s},{2:d}"
-		"lt"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+		"lt"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue}: {green}{2}{blue} žalos sugriebus."
 	}
 
 	"RoundSupportInfected"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"lt"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Rūgšties pažeidimai."
+		"lt"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue}: {green}{2}{blue} pataikymus vėmalais ir {green}{3}{blue} žalos rūgštimi."
 	}
 
 	"YourRankDamage"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"lt"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Žala [{green}{3}%%{blue}]."
+		"lt"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue}: {green}{2}{blue} žalos iš viso [{green}{3}%%{blue}]."
 	}
 
 	"YourRankCommon"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"lt"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Nukovimai) [{green}{3}%%{blue}]."
+		"lt"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue}: {green}{2}{blue} nukautų CI [{green}{3}%%{blue}]."
 	}
 
 	"YourRankFF"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"lt"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"lt"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue}: {green}{2}{blue} FF žalos [{green}{3}%%{blue}]."
 	}
 
 	"HistoryTitleCampaignMap"
@@ -326,7 +326,7 @@
 	"PanelTitleBossDamageDetail"
 	{
 		"#format"	"{1:s},{2:d}"
-		"lt"		"{1} - Žala → Tank/Witch -- Raundas {2}"
+		"lt"		"{1} - Žala prieš Tank/Witch -- Raundas {2}"
 	}
 
 	"PanelTotalsInfectedSupport"
@@ -503,24 +503,24 @@
 	"PanelMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"lt"		"CI MVP: {1} ({2}, {3}%%)"
+		"lt"		"MVP CI: {1} ({2}, {3}%%)"
 	}
 
 	"PanelFFLVPNone"
 	{
-		"lt"		"FF LVP: Nėra"
+		"lt"		"LVP FF: Nėra"
 	}
 
 	"PanelFFLVP"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"lt"		"FF LVP: {1} ({2}, {3}%%)"
+		"lt"		"LVP FF: {1} ({2}, {3}%%)"
 	}
 
 	"PanelMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"lt"		"MVP SI: {1} — {2} Žala → SI [{3}%%]"
+		"lt"		"MVP SI: {1}: {2} žalos prieš SI [{3}%%]"
 	}
 
 	"ColumnRound"
@@ -550,22 +550,22 @@
 
 	"ColumnCommon"
 	{
-		"lt"		"CI · Nukovimai"
+		"lt"		"CI Kills"
 	}
 
 	"ColumnSpecialInfected"
 	{
-		"lt"		"Specialieji užkrėstieji"
+		"lt"		"Specialieji"
 	}
 
 	"ColumnCommonInfected"
 	{
-		"lt"		"Paprastieji užkrėstieji"
+		"lt"		"Paprastieji"
 	}
 
 	"ColumnFriendlyFire"
 	{
-		"lt"		"Draugiškas ugnis"
+		"lt"		"Žala saviems"
 	}
 
 	"PanelLegendDamageKill"
@@ -605,12 +605,12 @@
 
 	"ColumnKits"
 	{
-		"lt"		"Pirmosios pagalbos rinkiniai"
+		"lt"		"Kits"
 	}
 
 	"ColumnPills"
 	{
-		"lt"		"Tabletės"
+		"lt"		"Pills"
 	}
 
 	"ColumnRestarts"
@@ -660,7 +660,7 @@
 
 	"ColumnIgnited"
 	{
-		"lt"		"Padegti zombiai"
+		"lt"		"Padegti"
 	}
 
 	"ColumnSmoker"
@@ -700,7 +700,7 @@
 
 	"ColumnBoomerHits"
 	{
-		"lt"		"Boomer Pataikymai"
+		"lt"		"Boomer Hits"
 	}
 
 	"ColumnSpit"
@@ -785,7 +785,7 @@
 
 	"ColumnPlayers"
 	{
-		"lt"		"Žaidėjai · Bile"
+		"lt"		"Žaidėjai"
 	}
 
 	"ColumnTank"
@@ -940,7 +940,7 @@
 	"DuelSkeets"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"lt"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+		"lt"		"{olive}{1}{default} įprasti | {olive}{2}{default} prieš sužeistus | {olive}{3}{default} Deadstops"
 	}
 
 	"DuelShots"
@@ -952,7 +952,7 @@
 	"DuelPellets"
 	{
 		"#format"	"{1:d}"
-		"lt"		" | Shotgun ({blue}{1}%%{default})"
+		"lt"		" | šratai ({blue}{1}%%{default})"
 	}
 
 	"DuelMelee"

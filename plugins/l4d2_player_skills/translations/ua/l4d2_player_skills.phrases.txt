@@ -13,13 +13,13 @@
 	"SkillsSummaryHeader"
 	{
 		"#format"	"{1:s}"
-		"ua"		"Вміння на цій карті — {olive}{1}{default}:"
+		"ua"		"Прийоми гравця {olive}{1}{default} на цій мапі:"
 	}
 
 	"SkillsSummaryEmpty"
 	{
 		"#format"	"{1:s}"
-		"ua"		"На цій карті немає ніяких навичок — {olive}{1}{default}."
+		"ua"		"Гравець {olive}{1}{default} ще не виконав жодного прийому на цій мапі."
 	}
 
 	"SkillsComparableTableUnavailable"
@@ -29,7 +29,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"ua"		"Інформація була відправлена на вашу консоль."
+		"ua"		"Результати надіслано в консоль."
 	}
 
 	"SkillsStatsUsage"
@@ -69,7 +69,7 @@
 
 	"SkillsLabelTongueCut"
 	{
-		"ua"		"TongueCut"
+		"ua"		"Зріз язика"
 	}
 
 	"SkillsLabelSelfClear"
@@ -145,445 +145,445 @@
 	"ShoveAttempt"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+		"ua"		"{olive}{1}{blue} спробував відштовхнути {olive}{2}{blue}."
 	}
 
 	"SkeetSingleShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"ua"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), допоміг {olive}{5}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet{blue} по {olive}{2}{blue} ({green}{3}/{4}{blue}), допоміг {olive}{5}{blue}."
 	}
 
 	"SkeetMultiShotAssisted"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"ua"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), допоміг {olive}{5}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet{blue} по {olive}{2}{blue} ({green}{3}/{4}{blue}), допоміг {olive}{5}{blue}."
 	}
 
 	"SkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"ua"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet{blue} по {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"ua"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet{blue} по {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet-Melee{blue} по {olive}{2}{blue}."
 	}
 
 	"SkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Ідеально{blue})."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet-Melee{blue} по {olive}{2}{blue} ({green}Ідеально{blue})."
 	}
 
 	"SkeetMeleeStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ua"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet-Melee{blue} по {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"SkeetMeleeStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ua"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), допоміг {olive}{4}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet-Melee{blue} по {olive}{2}{blue} ({green}{3}{blue}), допоміг {olive}{4}{blue}."
 	}
 
 	"HunterSkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"ua"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Зброя: {green}{3} {blue}({green}{4}{blue})."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet{blue} по {olive}{2}{blue} зі зброєю {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"ua"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Зброя: {green}{3} {blue}({green}Ідеально{blue})."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet{blue} по {olive}{2}{blue} зі зброєю {green}{3}{blue} ({green}Ідеально{blue})."
 	}
 
 	"HunterSkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"ua"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Зброя: {green}{3} {blue}({green}{4}{blue})."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet Headshot{blue} по {olive}{2}{blue} зі зброєю {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"ua"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Зброя: {green}{3} {blue}({green}{4}{blue}), допоміг {olive}{5}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet{blue} по {olive}{2}{blue} зі зброєю {green}{3}{blue} ({green}{4}{blue}), допоміг {olive}{5}{blue}."
 	}
 
 	"HunterSkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"ua"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Зброя: {green}{3} {blue}({green}{4}{blue}), допоміг {olive}{5}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet Headshot{blue} по {olive}{2}{blue} зі зброєю {green}{3}{blue} ({green}{4}{blue}), допоміг {olive}{5}{blue}."
 	}
 
 	"PerfectSkeetSingleShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Ідеально{blue})."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet{blue} по {olive}{2}{blue} ({green}Ідеально{blue})."
 	}
 
 	"PerfectSkeetMultiShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Ідеально{blue})."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet{blue} по {olive}{2}{blue} ({green}Ідеально{blue})."
 	}
 
 	"HunterDeadstop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Deadstop{blue} по {olive}{2}{blue}."
 	}
 
 	"HunterHighPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"ua"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, Висота: {green}{4}{red})."
+		"ua"		"{olive}{1}{red} зробив {green}HighPounce{red} по {olive}{2}{red} ({green}{3} Dmg{red}, висота: {green}{4}{red})."
 	}
 
 	"HunterIncapPounce"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
-		"ua"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — Мета вже знищена {red}({green}{3} Dmg{red}, Висота: {green}{4}{red})."
+		"ua"		"{olive}{1}{red} спробував {green}HighPounce{red} по {olive}{2}{red}, ціль уже лежала ({green}{3} Dmg{red}, висота: {green}{4}{red})."
 	}
 
 	"JockeyHighLeap"
 	{
 		"#format"	"{1:s},{2:s},{3:.0f}"
-		"ua"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(Висота: {green}{3}{red})."
+		"ua"		"{olive}{1}{red} зробив {green}HighLeap{red} по {olive}{2}{red} ({red}висота: {green}{3}{red})."
 	}
 
 	"SmokerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {red}→ {olive}{2} {red}(Висить на краю)"
+		"ua"		"{olive}{1}{red} залишив {olive}{2}{red} висіти на краю."
 	}
 
 	"JockeyLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {red}→ {olive}{2} {red}(Висить на краю)"
+		"ua"		"{olive}{1}{red} залишив {olive}{2}{red} висіти на краю."
 	}
 
 	"JockeyJumpStop"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}JumpStop{blue} по {olive}{2}{blue}."
 	}
 
 	"JockeySkeetMelee"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet-Melee{blue} по {olive}{2}{blue}."
 	}
 
 	"JockeySkeetMeleePerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Ідеально{blue})."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet-Melee{blue} по {olive}{2}{blue} ({green}Ідеально{blue})."
 	}
 
 	"JockeySkeet"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ua"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet{blue} по {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"JockeySkeetPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Ідеально{blue})."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet{blue} по {olive}{2}{blue} ({green}Ідеально{blue})."
 	}
 
 	"JockeySkeetAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ua"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), допоміг {olive}{4}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet{blue} по {olive}{2}{blue} ({green}{3}{blue}), допоміг {olive}{4}{blue}."
 	}
 
 	"JockeySkeetHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ua"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet Headshot{blue} по {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"JockeySkeetHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ua"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), допоміг {olive}{4}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet Headshot{blue} по {olive}{2}{blue} ({green}{3}{blue}), допоміг {olive}{4}{blue}."
 	}
 
 	"JockeySkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"ua"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Зброя: {green}{3} {blue}({green}{4}{blue})."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet{blue} по {olive}{2}{blue} зі зброєю {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"ua"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Зброя: {green}{3} {blue}({green}Ідеально{blue})."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet{blue} по {olive}{2}{blue} зі зброєю {green}{3}{blue} ({green}Ідеально{blue})."
 	}
 
 	"JockeySkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"ua"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Зброя: {green}{3} {blue}({green}{4}{blue}), допоміг {olive}{5}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet{blue} по {olive}{2}{blue} зі зброєю {green}{3}{blue} ({green}{4}{blue}), допоміг {olive}{5}{blue}."
 	}
 
 	"JockeySkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"ua"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Зброя: {green}{3} {blue}({green}{4}{blue})."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet Headshot{blue} по {olive}{2}{blue} зі зброєю {green}{3}{blue} ({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"ua"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Зброя: {green}{3} {blue}({green}{4}{blue}), допоміг {olive}{5}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet Headshot{blue} по {olive}{2}{blue} зі зброєю {green}{3}{blue} ({green}{4}{blue}), допоміг {olive}{5}{blue}."
 	}
 
 	"SpecialPinClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ua"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, Звільнено: {olive}{3}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}SpecialClear{blue} по {olive}{2}{blue} і звільнив {olive}{3}{blue}."
 	}
 
 	"SpecialPinClearShove"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ua"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, Звільнено: {olive}{3}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}SpecialClear-Shove{blue} по {olive}{2}{blue} і звільнив {olive}{3}{blue}."
 	}
 
 	"SpecialPinClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ua"		"{olive}{1} {blue}Вбивство → {olive}{2} {blue}({green}{3}{blue}), Звільнено: {olive}{4}{blue}."
+		"ua"		"{olive}{1}{blue} убив {olive}{2}{blue} ({green}{3}{blue}) і звільнив {olive}{4}{blue}."
 	}
 
 	"SpecialPinClearKillHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ua"		"{olive}{1} {blue}Вбивство → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), Звільнено: {olive}{4}{blue}."
+		"ua"		"{olive}{1}{blue} убив {olive}{2}{blue} ({green}Headshot, {3}{blue}) і звільнив {olive}{4}{blue}."
 	}
 
 	"SmokerSpecialPinClearShot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ua"		"{olive}{1} {green}TongueCut {blue}(постріл) → {olive}{2} {blue}| Звільнено: {olive}{3}{blue}."
+		"ua"		"{olive}{1}{blue} відстрелив язик {olive}{2}{blue} і звільнив {olive}{3}{blue}."
 	}
 
 	"SmokerSpecialPinClearCut"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ua"		"{olive}{1} {green}TongueCut {blue}(ближній бій) → {olive}{2} {blue}| Звільнено: {olive}{3}{blue}."
+		"ua"		"{olive}{1}{blue} перерізав язик {olive}{2}{blue} і звільнив {olive}{3}{blue}."
 	}
 
 	"SmokerTongueCut"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+		"ua"		"{olive}{1}{blue} перерізав язик {olive}{2}{blue}."
 	}
 
 	"SmokerTongueCutShot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(Постріл)."
+		"ua"		"{olive}{1}{blue} відстрелив язик {olive}{2}{blue}."
 	}
 
 	"SmokerTongueCutWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"ua"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue} · Зброя: {olive}{3}{blue}."
+		"ua"		"{olive}{1}{blue} перерізав язик {olive}{2}{blue} зі зброєю {green}{3}{blue}."
 	}
 
 	"SmokerSelfClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"ua"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"ua"		"{olive}{1}{blue} звільнився від {olive}{2}{blue} ({green}{3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearKillAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"ua"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), допоміг {olive}{5}{blue}."
+		"ua"		"{olive}{1}{blue} звільнився від {olive}{2}{blue} ({green}{3}/{4}{blue}), допоміг {olive}{5}{blue}."
 	}
 
 	"SmokerSelfClearHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"ua"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+		"ua"		"{olive}{1}{blue} звільнився від {olive}{2}{blue} ({green}Headshot, {3}/{4}{blue})."
 	}
 
 	"SmokerSelfClearHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
-		"ua"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), допоміг {olive}{5}{blue}."
+		"ua"		"{olive}{1}{blue} звільнився від {olive}{2}{blue} ({green}Headshot, {3}/{4}{blue}), допоміг {olive}{5}{blue}."
 	}
 
 	"SmokerSelfClearShove"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+		"ua"		"{olive}{1}{blue} звільнився, відштовхнувши {olive}{2}{blue}."
 	}
 
 	"SmokerSelfClearShoveAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ua"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, допоміг {olive}{3}{blue}."
+		"ua"		"{olive}{1}{blue} звільнився, відштовхнувши {olive}{2}{blue}, допоміг {olive}{3}{blue}."
 	}
 
 	"BoomerPopBot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+		"ua"		"{olive}{1}{blue} підірвав {olive}Boomer (AI){blue} за {green}{2} с{blue}."
 	}
 
 	"BoomerPopBotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ua"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, допоміг {olive}{3}{blue}."
+		"ua"		"{olive}{1}{blue} підірвав {olive}Boomer (AI){blue} за {green}{2} с{blue}, допоміг {olive}{3}{blue}."
 	}
 
 	"BoomerPopBotHeadshot"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+		"ua"		"{olive}{1}{blue} підірвав {olive}Boomer (AI){blue} за {green}{2} с{blue} ({green}Headshot{blue})."
 	}
 
 	"BoomerPopBotHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ua"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, допоміг {olive}{3}{blue}."
+		"ua"		"{olive}{1}{blue} підірвав {olive}Boomer (AI){blue} за {green}{2} с{blue} ({green}Headshot{blue}), допоміг {olive}{3}{blue}."
 	}
 
 	"BoomerPopPlayer"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ua"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+		"ua"		"{olive}{1}{blue} підірвав {olive}{2}{blue} за {green}{3} с{blue}."
 	}
 
 	"BoomerPopPlayerAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ua"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, допоміг {olive}{4}{blue}."
+		"ua"		"{olive}{1}{blue} підірвав {olive}{2}{blue} за {green}{3} с{blue}, допоміг {olive}{4}{blue}."
 	}
 
 	"BoomerPopPlayerHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ua"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+		"ua"		"{olive}{1}{blue} підірвав {olive}{2}{blue} за {green}{3} с{blue} ({green}Headshot{blue})."
 	}
 
 	"BoomerPopPlayerHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ua"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, допоміг {olive}{4}{blue}."
+		"ua"		"{olive}{1}{blue} підірвав {olive}{2}{blue} за {green}{3} с{blue} ({green}Headshot{blue}), допоміг {olive}{4}{blue}."
 	}
 
 	"BoomerVomitLandedSingle"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ua"		"{olive}{1} {red}— Вцілілі · Bile: {green}{2}{red}."
+		"ua"		"{olive}{1}{red} обблював уцілілих: {green}{2}{red}."
 	}
 
 	"BoomerVomitLandedMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ua"		"{olive}{1} {red}— Вцілілі · Bile: {green}{2}{red}."
+		"ua"		"{olive}{1}{red} обблював уцілілих: {green}{2}{red}."
 	}
 
 	"ChargerLevel"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Level{blue} по {olive}{2}{blue}."
 	}
 
 	"ChargerLevelClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ua"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Звільнено: {olive}{3}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Level{blue} по {olive}{2}{blue} і звільнив {olive}{3}{blue}."
 	}
 
 	"ChargerLevelAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ua"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, допоміг {olive}{3}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Level{blue} по {olive}{2}{blue}, допоміг {olive}{3}{blue}."
 	}
 
 	"ChargerLevelAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ua"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Звільнено: {olive}{3}{blue}, допоміг {olive}{4}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Level{blue} по {olive}{2}{blue} і звільнив {olive}{3}{blue}, допоміг {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStat"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ua"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+		"ua"		"{olive}{1}{blue} зробив {green}Level{blue} по {olive}{2}{blue} ({green}{3}{blue})."
 	}
 
 	"ChargerLevelStatClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ua"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Звільнено: {olive}{4}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Level{blue} по {olive}{2}{blue} ({green}{3}{blue}) і звільнив {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStatAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ua"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), допоміг {olive}{4}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Level{blue} по {olive}{2}{blue} ({green}{3}{blue}), допоміг {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStatAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
-		"ua"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Звільнено: {olive}{4}{blue}, допоміг {olive}{5}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Level{blue} по {olive}{2}{blue} ({green}{3}{blue}) і звільнив {olive}{4}{blue}, допоміг {olive}{5}{blue}."
 	}
 
 	"ChargerLevelPerfect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}Ідеально{blue})."
+		"ua"		"{olive}{1}{blue} зробив {green}Level{blue} по {olive}{2}{blue} ({green}Ідеально{blue})."
 	}
 
 	"ChargerLevelPerfectClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ua"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Звільнено: {olive}{3}{blue} ({green}Ідеально{blue})."
+		"ua"		"{olive}{1}{blue} зробив {green}Level{blue} по {olive}{2}{blue} ({green}Ідеально{blue}) і звільнив {olive}{3}{blue}."
 	}
 
 	"ChargerBowl"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ua"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Bowl{blue} по {olive}{2}{blue}."
 	}
 
 	"ChargerBowlPair"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ua"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Bowl{blue} по {olive}{2}{blue} і {olive}{3}{blue}."
 	}
 
 	"ChargerBowlTeam"
 	{
 		"#format"	"{1:s}"
-		"ua"		"{olive}{1} {green}Bowl {blue}→ {green}Вся команда{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Bowl{blue} по {green}всій команді{blue}."
 	}
 
 	"ChargerClawSummary"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ua"		"{olive}{1} {blue}— Кіготь · Влучання: {green}{2} {blue}| {olive}{3}{blue}."
+		"ua"		"{olive}{1}{blue} завдав ударів кігтями: {green}{2}{blue} ({olive}{3}{blue})."
 	}
 
 	"SkillAssistSuffix"
@@ -595,181 +595,181 @@
 	"ChargerLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {red}→ {olive}{2} {red}(Висить на краю)"
+		"ua"		"{olive}{1}{red} залишив {olive}{2}{red} висіти на краю."
 	}
 
 	"ChargerDeathSetupIncap"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+		"ua"		"{olive}{1}{red} вивів {olive}{2}{red} з ладу."
 	}
 
 	"TankLedgeHang"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {red}→ {olive}{2} {red}(Висить на краю)"
+		"ua"		"{olive}{1}{red} залишив {olive}{2}{red} висіти на краю."
 	}
 
 	"CarAlarmTriggered"
 	{
 		"#format"	"{1:s}"
-		"ua"		"{olive}{1} {blue}— {green}Автосигналізація{blue}."
+		"ua"		"{olive}{1}{blue} увімкнув {green}автосигналізацію{blue}."
 	}
 
 	"CarAlarmHit"
 	{
 		"#format"	"{1:s}"
-		"ua"		"{olive}{1} {blue}— {green}Автосигналізація {blue}(Вплив)."
+		"ua"		"{olive}{1}{blue} увімкнув {green}автосигналізацію{blue} (удар)."
 	}
 
 	"CarAlarmHitAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {blue}— {green}Автосигналізація {blue}(Вплив) ← {olive}{2}{blue}."
+		"ua"		"{olive}{1}{blue} увімкнув {green}автосигналізацію{blue} (удар) через {olive}{2}{blue}."
 	}
 
 	"CarAlarmHitIndirect"
 	{
 		"#format"	"{1:s}"
-		"ua"		"{olive}{1} {blue}— {green}Автосигналізація {blue}(Непрямий удар)."
+		"ua"		"{olive}{1}{blue} увімкнув {green}автосигналізацію{blue} (удар, опосередковано)."
 	}
 
 	"CarAlarmHitForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {blue}— {green}Автосигналізація {blue}(Непрямий удар) ← {olive}{2}{blue}."
+		"ua"		"{olive}{1}{blue} увімкнув {green}автосигналізацію{blue} (удар, опосередковано) через {olive}{2}{blue}."
 	}
 
 	"CarAlarmTouched"
 	{
 		"#format"	"{1:s}"
-		"ua"		"{olive}{1} {blue}— {green}Автосигналізація {blue}(Контакт)."
+		"ua"		"{olive}{1}{blue} увімкнув {green}автосигналізацію{blue} (дотик)."
 	}
 
 	"CarAlarmTouchedAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {blue}— {green}Автосигналізація {blue}(Контакт) ← {olive}{2}{blue}."
+		"ua"		"{olive}{1}{blue} увімкнув {green}автосигналізацію{blue} (дотик) через {olive}{2}{blue}."
 	}
 
 	"CarAlarmTouchedIndirect"
 	{
 		"#format"	"{1:s}"
-		"ua"		"{olive}{1} {blue}— {green}Автосигналізація {blue}(Непрямий контакт)."
+		"ua"		"{olive}{1}{blue} увімкнув {green}автосигналізацію{blue} (дотик, опосередковано)."
 	}
 
 	"CarAlarmTouchedForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {blue}— {green}Автосигналізація {blue}(Непрямий контакт) ← {olive}{2}{blue}."
+		"ua"		"{olive}{1}{blue} увімкнув {green}автосигналізацію{blue} (дотик, опосередковано) через {olive}{2}{blue}."
 	}
 
 	"CarAlarmExplosion"
 	{
 		"#format"	"{1:s}"
-		"ua"		"{olive}{1} {blue}— {green}Автосигналізація {blue}(Explosion)."
+		"ua"		"{olive}{1}{blue} увімкнув {green}автосигналізацію{blue} (вибух)."
 	}
 
 	"CarAlarmExplosionAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {blue}— {green}Автосигналізація {blue}(Explosion) ← {olive}{2}{blue}."
+		"ua"		"{olive}{1}{blue} увімкнув {green}автосигналізацію{blue} (вибух) через {olive}{2}{blue}."
 	}
 
 	"CarAlarmExplosionIndirect"
 	{
 		"#format"	"{1:s}"
-		"ua"		"{olive}{1} {blue}— {green}Автосигналізація {blue}(Непрямий вибух)."
+		"ua"		"{olive}{1}{blue} увімкнув {green}автосигналізацію{blue} (вибух, опосередковано)."
 	}
 
 	"CarAlarmExplosionForcedIndirect"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {blue}— {green}Автосигналізація {blue}(Непрямий вибух) ← {olive}{2}{blue}."
+		"ua"		"{olive}{1}{blue} увімкнув {green}автосигналізацію{blue} (вибух, опосередковано) через {olive}{2}{blue}."
 	}
 
 	"CarAlarmBoomer"
 	{
 		"#format"	"{1:s}"
-		"ua"		"{olive}{1} {blue}— {green}Автосигналізація {blue}← {olive}Boomer{blue}."
+		"ua"		"{olive}{1}{blue} увімкнув {green}автосигналізацію{blue} через {olive}Boomer{blue}."
 	}
 
 	"CarAlarmBoomerAssist"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {blue}— {green}Автосигналізація {blue}← {olive}{2}{blue}."
+		"ua"		"{olive}{1}{blue} увімкнув {green}автосигналізацію{blue} через {olive}{2}{blue}."
 	}
 
 	"BunnyHopStreakSingle"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ua"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Швидкість: {green}{3}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}BHop{blue} {green}[x{2}]{blue} (швидкість: {green}{3}{blue})."
 	}
 
 	"BunnyHopStreakMulti"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ua"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Швидкість: {green}{3}{blue}."
+		"ua"		"{olive}{1}{blue} виконав серію бхопів: {green}{2}{blue} (швидкість: {green}{3}{blue})."
 	}
 
 	"WitchCrown"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+		"ua"		"{olive}{1}{blue} зробив {green}Crown{blue} по {olive}Witch{blue} ({green}{2}{blue})."
 	}
 
 	"WitchCrownPerfect"
 	{
 		"#format"	"{1:s}"
-		"ua"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}Ідеально{blue})."
+		"ua"		"{olive}{1}{blue} зробив {green}Crown{blue} по {olive}Witch{blue} ({green}Ідеально{blue})."
 	}
 
 	"WitchCrownAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ua"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), допоміг {olive}{3}{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Crown{blue} по {olive}Witch{blue} ({green}{2}{blue}), допоміг {olive}{3}{blue}."
 	}
 
 	"TankRockSkeet"
 	{
 		"#format"	"{1:s}"
-		"ua"		"{olive}{1} {green}Skeet-Rock{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}Skeet-Rock{blue}."
 	}
 
 	"TankRockSkeetMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ua"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+		"ua"		"{olive}{1}{blue} зробив {green}[x{2}] Skeet-Rocks{blue}."
 	}
 
 	"TankRockHit"
 	{
 		"#format"	"{1:s}"
-		"ua"		"{olive}{1} {red}— Влучання каменем (Tank)."
+		"ua"		"{olive}{1}{red} отримав каменем від Танка."
 	}
 
 	"TankRockHitMulti"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ua"		"{olive}{1} {red}— Влучання каменем (Tank): {green}×{2}{red}."
+		"ua"		"{olive}{1}{red} отримав каменем від Танка {green}[x{2}]{red}."
 	}
 
 	"SpecialInfectedKillLead"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ua"		"{olive}{2} {blue}убив {olive}{1} {blue}({green}{3}{blue})"
+		"ua"		"{olive}{2}{blue} убив {olive}{1}{blue} ({green}{3}{blue})"
 	}
 
 	"SpecialInfectedKillLeadHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ua"		"{olive}{2} {blue}убив {olive}{1} {blue}({green}Headshot{blue}, {green}{3}{blue})"
+		"ua"		"{olive}{2}{blue} убив {olive}{1}{blue} ({green}Headshot, {3}{blue})"
 	}
 
 	"SpecialInfectedKillAssistHead"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{blue}, Допомога: {olive}{1} {blue}({green}{2}{blue})"
+		"ua"		"{blue}, допоміг {olive}{1}{blue} ({green}{2}{blue})"
 	}
 
 	"SpecialInfectedKillAssistTail"
@@ -781,54 +781,54 @@
 	"BossTankHealthRemaining"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ua"		"{blue}Tank {default}({olive}{1}{default}) — Залишилося: {green}{2}{default} HP."
+		"ua"		"{blue}У Танка ({olive}{1}{default}) залишилося {green}{2}{default} HP."
 	}
 
 	"BossTankHealthRemainingTime"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ua"		"{blue}Tank {default}({olive}{1}{default}) — Залишилося: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+		"ua"		"{blue}У Танка ({olive}{1}{default}) залишилося {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
 	}
 
 	"BossTankHealthRemainingTimeRocks"
 	{
 		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
-		"ua"		"{blue}Tank {default}({olive}{1}{default}) — Залишилося: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Камені {green}{4}/{5}{blue}]{default}:"
+		"ua"		"{blue}У Танка ({olive}{1}{default}) залишилося {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Камені {green}{4}/{5}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitle"
 	{
 		"#format"	"{1:s}"
-		"ua"		"{blue}Шкода {default}→ {blue}Tank {default}({olive}{1}{default}):"
+		"ua"		"{blue}Шкода по {blue}Tank {default}({olive}{1}{default}):"
 	}
 
 	"BossTankDamageTitleTime"
 	{
 		"#format"	"{1:s},{2:s}"
-		"ua"		"{blue}Шкода {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+		"ua"		"{blue}Шкода по {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
 	}
 
 	"BossTankDamageTitleTimeRocks"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
-		"ua"		"{blue}Шкода {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Камені {green}{3}/{4}{blue}]{default}:"
+		"ua"		"{blue}Шкода по {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Камені {green}{3}/{4}{blue}]{default}:"
 	}
 
 	"BossWitchHealthRemaining"
 	{
 		"#format"	"{1:d}"
-		"ua"		"{blue}Witch — Залишилося: {green}{1}{blue} HP."
+		"ua"		"{blue}У Відьми залишилося {green}{1}{default} HP."
 	}
 
 	"BossWitchHealthRemainingIncap"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ua"		"{red}Witch → {olive}{1}{red} (Incap) | Залишилося: {green}{2}{red} HP."
+		"ua"		"{red}Відьма вивела {olive}{1}{red} з ладу ({green}{2} HP{red})."
 	}
 
 	"BossWitchDamageTitle"
 	{
-		"ua"		"{blue}Шкода → Witch:"
+		"ua"		"{blue}Шкода по {blue}Witch{default}:"
 	}
 
 	"BossDamageEntry"
@@ -863,12 +863,12 @@
 	"WitchKilledByTank"
 	{
 		"#format"	"{1:s}"
-		"ua"		"{blue}Tank {default}({olive}{1}{default}) — Вбивство → {olive}Witch{blue}."
+		"ua"		"{blue}Танк ({olive}{1}{blue}) убив Відьму."
 	}
 
 	"WitchKilledByWorld"
 	{
-		"ua"		"{olive}Witch {blue}— Вбиті внаслідок пошкодження навколишнього середовища."
+		"ua"		"{blue}Відьма загинула від шкоди оточення."
 	}
 
 	"SurvivorSkills"
@@ -910,12 +910,12 @@
 
 	"MetricSkeetPerfect"
 	{
-		"ua"		"SkeetPerfect"
+		"ua"		"Skeet Ідеально"
 	}
 
 	"MetricSkeetMelees"
 	{
-		"ua"		"SkeetMelees"
+		"ua"		"Skeet-Melee"
 	}
 
 	"MetricDeadstops"
@@ -925,152 +925,152 @@
 
 	"MetricJockeyJumpStops"
 	{
-		"ua"		"JockeyJumpStops"
+		"ua"		"JumpStops"
 	}
 
 	"MetricJockeySkeetMelees"
 	{
-		"ua"		"JockeySkeetMelees"
+		"ua"		"Jockey Skeet-Melee"
 	}
 
 	"MetricJockeySkeets"
 	{
-		"ua"		"JockeySkeets"
+		"ua"		"Jockey Skeets"
 	}
 
 	"MetricTongueCuts"
 	{
-		"ua"		"TongueCuts"
+		"ua"		"Зріз язика"
 	}
 
 	"MetricSmokerClears"
 	{
-		"ua"		"SmokerClears"
+		"ua"		"Self-Clears"
 	}
 
 	"MetricSpecialClears"
 	{
-		"ua"		"SpecialClears"
+		"ua"		"Special Clears"
 	}
 
 	"MetricBoomerPops"
 	{
-		"ua"		"BoomerPops"
+		"ua"		"Boomer Pops"
 	}
 
 	"MetricChargerLevels"
 	{
-		"ua"		"ChargerLevels"
+		"ua"		"Charger Levels"
 	}
 
 	"MetricLevelPerfect"
 	{
-		"ua"		"LevelPerfect"
+		"ua"		"Level Ідеально"
 	}
 
 	"MetricWitchCrowns"
 	{
-		"ua"		"WitchCrowns"
+		"ua"		"Witch Crowns"
 	}
 
 	"MetricTankRockSkeets"
 	{
-		"ua"		"TankRockSkeets"
+		"ua"		"Skeet-Rocks"
 	}
 
 	"MetricBunnyHopStreaks"
 	{
-		"ua"		"BunnyHopStreaks"
+		"ua"		"BHops"
 	}
 
 	"MetricCarAlarms"
 	{
-		"ua"		"Автосигналізація"
+		"ua"		"Сигналізація"
 	}
 
 	"MetricSpecialInfectedKills"
 	{
-		"ua"		"SI · Вбивства"
+		"ua"		"SI: Вбивства"
 	}
 
 	"MetricHunterPounces"
 	{
-		"ua"		"HunterPounces"
+		"ua"		"Hunter Pounces"
 	}
 
 	"MetricHunterPounceBest"
 	{
-		"ua"		"Hunter · Best"
+		"ua"		"Найкращий Pounce"
 	}
 
 	"MetricJockeyPounces"
 	{
-		"ua"		"JockeyPounces"
+		"ua"		"Jockey Leaps"
 	}
 
 	"MetricJockeyPounceBest"
 	{
-		"ua"		"Jockey · Best"
+		"ua"		"Найкращий Leap"
 	}
 
 	"MetricJockeyLedgeHangs"
 	{
-		"ua"		"Jockey · Край"
+		"ua"		"Jockey: Край"
 	}
 
 	"MetricSmokerLedgeHangs"
 	{
-		"ua"		"Smoker · Край"
+		"ua"		"Smoker: Край"
 	}
 
 	"MetricBoomerVomit"
 	{
-		"ua"		"Boomer · Bile"
+		"ua"		"Boomer Vomit"
 	}
 
 	"MetricBoomerVomitTargets"
 	{
-		"ua"		"Boomer · Цілі"
+		"ua"		"Vomit: Зачеплено"
 	}
 
 	"MetricBoomerVomitPerfect"
 	{
-		"ua"		"Ідеально"
+		"ua"		"Vomit (Ідеально)"
 	}
 
 	"MetricBoomerVomitBest"
 	{
-		"ua"		"Boomer · Best"
+		"ua"		"Найкращий Vomit"
 	}
 
 	"MetricChargerInstaKills"
 	{
-		"ua"		"ChargerInstaKills"
+		"ua"		"Charger InstaKills"
 	}
 
 	"MetricChargerDeathSetups"
 	{
-		"ua"		"ChargerDeathSetups"
+		"ua"		"Death Setups"
 	}
 
 	"MetricChargerLedgeHangs"
 	{
-		"ua"		"Charger · Край"
+		"ua"		"Charger: Край"
 	}
 
 	"MetricChargerBowls"
 	{
-		"ua"		"ChargerBowls"
+		"ua"		"Charger Bowls"
 	}
 
 	"MetricChargerBowlTargets"
 	{
-		"ua"		"Bowl · Цілі"
+		"ua"		"Bowl: Зачеплено"
 	}
 
 	"MetricChargerBowlBest"
 	{
-		"ua"		"Bowl · Best"
+		"ua"		"Найкращий Bowl"
 	}
 
 	"MetricTankRockHits"
@@ -1080,7 +1080,7 @@
 
 	"MetricTankLedgeHangs"
 	{
-		"ua"		"Tank · Край"
+		"ua"		"Tank: Край"
 	}
 
 	"GroupBosses"
@@ -1411,12 +1411,12 @@
 
 	"ChargerImpact"
 	{
-		"ua"		"Вплив"
+		"ua"		"Зіткнення"
 	}
 
 	"ChargerSlam"
 	{
-		"ua"		"Slam"
+		"ua"		"Удар об землю"
 	}
 
 	"ChargerFall"
@@ -1433,13 +1433,13 @@
 	"ChargerInstant"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"ua"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+		"ua"		"{olive}{1}{red} зробив {green}InstaKill{red} по {olive}{2}{red}{3}{red}."
 	}
 
 	"ChargerInstantAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"ua"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, Допомога: {olive}{4}{red}."
+		"ua"		"{olive}{1}{red} зробив {green}InstaKill{red} по {olive}{2}{red}{3}{red}, допоміг {olive}{4}{red}."
 	}
 
 	"ModeNameUnknown"

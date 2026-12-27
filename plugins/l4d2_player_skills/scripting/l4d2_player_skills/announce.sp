@@ -730,7 +730,7 @@ void Announce_PrintSkillsSummaryLine(int client, const int counts[L4D2Skill_Size
 	L4D2SkillType typeE, const char[] phraseE,
 	L4D2SkillType typeF, const char[] phraseF)
 {
-	char line[256];
+	char line[MAX_MESSAGE_LENGTH];
 	bool hasAny = false;
 
 	Announce_AppendSkillStat(client, line, sizeof(line), counts, typeA, phraseA, hasAny);

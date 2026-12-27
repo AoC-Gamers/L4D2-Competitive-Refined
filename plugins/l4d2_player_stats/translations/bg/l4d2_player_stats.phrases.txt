@@ -8,7 +8,7 @@
 	"PinDamageReport"
 	{
 		"#format"	"{1:N},{2:s},{3:d}"
-		"bg"		"Щети → {red}{1}{default} ({2}): {green}{3}{default}."
+		"bg"		"Нанесе {green}{3}{default} щети на {red}{1}{default} ({2})."
 	}
 
 	"StatsUnavailable"
@@ -28,7 +28,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"bg"		"Информацията е изпратена на вашата конзола."
+		"bg"		"Резултатите са изпратени в конзолата ти."
 	}
 
 	"HelpHeader"
@@ -43,52 +43,52 @@
 
 	"HelpCommandMVPCurrent"
 	{
-		"bg"		"sm_stats_mvp - MVP · Рунд."
+		"bg"		"sm_stats_mvp - Показва обобщението за MVP (Текущ рунд)."
 	}
 
 	"HelpCommandMVPRank"
 	{
-		"bg"		"sm_stats_rank - Вашата класация и световната класация."
+		"bg"		"sm_stats_rank - Показва позициите ти и общото класиране."
 	}
 
 	"HelpCommandMVPAcc"
 	{
-		"bg"		"sm_stats_acc - Точност (Рунд)."
+		"bg"		"sm_stats_acc - Показва точността на стрелбата (Текущ рунд)."
 	}
 
 	"HelpCommandMVPUtils"
 	{
-		"bg"		"sm_stats_utils - Рунд · Хвърляния (Molotov, Bile, Pipe Bomb)."
+		"bg"		"sm_stats_utils - Показва хвърлените предмети (Текущ рунд)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"bg"		"sm_stats_items - Рунд · Консумативи (Pills, Adrenaline, Kits, Defib)."
+		"bg"		"sm_stats_items - Показва използваните консумативи (Текущ рунд)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"bg"		"sm_stats_support - Рунд · Подкрепа."
+		"bg"		"sm_stats_support - Показва помощта за отбора (Текущ рунд)."
 	}
 
 	"HelpCommandMVPScavenge"
 	{
-		"bg"		"sm_stats_scavenge - Scavenge · Рунд (Резултат, Време)."
+		"bg"		"sm_stats_scavenge - Показва статистиката за Scavenge (Текущ рунд)."
 	}
 
 	"HelpCommandMVPInfect"
 	{
-		"bg"		"sm_stats_infect - Полувреме · SI (Pins, Подкрепа)."
+		"bg"		"sm_stats_infect - Захвати и подкрепа на SI през тази половина."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"bg"		"sm_stats_tank - Полувреме · Tank (Щети, Време)."
+		"bg"		"sm_stats_tank - Показва всяко излизане на Tank (Текущо полувреме)."
 	}
 
 	"HelpCommandMVPHelp"
 	{
-		"bg"		"sm_stats_help - Покажи тази помощ в конзолата."
+		"bg"		"sm_stats_help - Показва тази помощ в конзолата."
 	}
 
 	"HelpOptionalSeries"
@@ -124,54 +124,54 @@
 	"RoundMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"bg"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Щети → SI [{green}{3}%%{blue}]"
+		"bg"		"{blue}[{olive}MVP SI{blue}] {olive}{1}{blue} с {green}{2}{blue} щети по SI [{green}{3}%%{blue}]"
 	}
 
 	"RoundMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"bg"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Убийства) [{green}{3}%%{blue}]."
+		"bg"		"{blue}[{olive}MVP CI{blue}] {olive}{1}{blue} с {green}{2}{blue} убити CI [{green}{3}%%{blue}]."
 	}
 
 	"RoundLVPFF"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"bg"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"bg"		"{blue}[{olive}LVP FF{blue}] {olive}{1}{blue} с {green}{2}{blue} щети по съотборници [{green}{3}%%{blue}]."
 	}
 
 	"RoundNoFF"
 	{
-		"bg"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+		"bg"		"{blue}[{olive}LVP FF{blue}] {green}Няма щети по съотборници."
 	}
 
 	"RoundMVPInfected"
 	{
 		"#format"	"{1:s},{2:d}"
-		"bg"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+		"bg"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} с {green}{2}{blue} щети при захват."
 	}
 
 	"RoundSupportInfected"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"bg"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Увреждане от киселина."
+		"bg"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} с {green}{2}{blue} повръщания и {green}{3}{blue} щети от киселина."
 	}
 
 	"YourRankDamage"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"bg"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Щети [{green}{3}%%{blue}]."
+		"bg"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} с {green}{2}{blue} общо щети [{green}{3}%%{blue}]."
 	}
 
 	"YourRankCommon"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"bg"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Убийства) [{green}{3}%%{blue}]."
+		"bg"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} с {green}{2}{blue} убити CI [{green}{3}%%{blue}]."
 	}
 
 	"YourRankFF"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"bg"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"bg"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} с {green}{2}{blue} щети по съотборници [{green}{3}%%{blue}]."
 	}
 
 	"HistoryTitleCampaignMap"
@@ -326,7 +326,7 @@
 	"PanelTitleBossDamageDetail"
 	{
 		"#format"	"{1:s},{2:d}"
-		"bg"		"{1} - Щети → Tank/Witch -- Рунд {2}"
+		"bg"		"{1} - Щети по Tank/Witch -- Рунд {2}"
 	}
 
 	"PanelTotalsInfectedSupport"
@@ -481,17 +481,17 @@
 
 	"PanelSupportHeals"
 	{
-		"bg"		"Лекувания"
+		"bg"		"Лечение"
 	}
 
 	"PanelSupportRevives"
 	{
-		"bg"		"Вдигания"
+		"bg"		"Вдиг."
 	}
 
 	"PanelSupportRescues"
 	{
-		"bg"		"Спасяване"
+		"bg"		"Спас."
 	}
 
 	"PanelRoundDuration"
@@ -503,24 +503,24 @@
 	"PanelMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"bg"		"CI MVP: {1} ({2}, {3}%%)"
+		"bg"		"MVP CI: {1} ({2}, {3}%%)"
 	}
 
 	"PanelFFLVPNone"
 	{
-		"bg"		"FF LVP: Няма"
+		"bg"		"LVP FF: Няма"
 	}
 
 	"PanelFFLVP"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"bg"		"FF LVP: {1} ({2}, {3}%%)"
+		"bg"		"LVP FF: {1} ({2}, {3}%%)"
 	}
 
 	"PanelMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"bg"		"MVP SI: {1} — {2} Щети → SI [{3}%%]"
+		"bg"		"MVP SI: {1} с {2} щети по SI [{3}%%]"
 	}
 
 	"ColumnRound"
@@ -550,22 +550,22 @@
 
 	"ColumnCommon"
 	{
-		"bg"		"CI · Убийства"
+		"bg"		"CI Kills"
 	}
 
 	"ColumnSpecialInfected"
 	{
-		"bg"		"Специални заразени"
+		"bg"		"Специални"
 	}
 
 	"ColumnCommonInfected"
 	{
-		"bg"		"Обикновени заразени"
+		"bg"		"Обикновени"
 	}
 
 	"ColumnFriendlyFire"
 	{
-		"bg"		"Приятелски огън"
+		"bg"		"По свои"
 	}
 
 	"PanelLegendDamageKill"
@@ -605,12 +605,12 @@
 
 	"ColumnKits"
 	{
-		"bg"		"Комплект за първа помощ"
+		"bg"		"Kits"
 	}
 
 	"ColumnPills"
 	{
-		"bg"		"Хапчета"
+		"bg"		"Pills"
 	}
 
 	"ColumnRestarts"
@@ -635,7 +635,7 @@
 
 	"ColumnCount"
 	{
-		"bg"		"Хвърляния"
+		"bg"		"Хвърл."
 	}
 
 	"ColumnTotal"
@@ -650,17 +650,17 @@
 
 	"ColumnDropped"
 	{
-		"bg"		"Изпуснати"
+		"bg"		"Паднали"
 	}
 
 	"ColumnDestroyed"
 	{
-		"bg"		"Унищожени"
+		"bg"		"Унищ."
 	}
 
 	"ColumnIgnited"
 	{
-		"bg"		"Подпалени зомбита"
+		"bg"		"Горящи"
 	}
 
 	"ColumnSmoker"
@@ -700,7 +700,7 @@
 
 	"ColumnBoomerHits"
 	{
-		"bg"		"Boomer Попадения"
+		"bg"		"Boomer Hits"
 	}
 
 	"ColumnSpit"
@@ -785,7 +785,7 @@
 
 	"ColumnPlayers"
 	{
-		"bg"		"Играчи · Bile"
+		"bg"		"Играчи"
 	}
 
 	"ColumnTank"
@@ -940,7 +940,7 @@
 	"DuelSkeets"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"bg"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+		"bg"		"{olive}{1}{default} нормални | {olive}{2}{default} по ранени | {olive}{3}{default} Deadstops"
 	}
 
 	"DuelShots"
@@ -952,7 +952,7 @@
 	"DuelPellets"
 	{
 		"#format"	"{1:d}"
-		"bg"		" | Shotgun ({blue}{1}%%{default})"
+		"bg"		" | сачми ({blue}{1}%%{default})"
 	}
 
 	"DuelMelee"

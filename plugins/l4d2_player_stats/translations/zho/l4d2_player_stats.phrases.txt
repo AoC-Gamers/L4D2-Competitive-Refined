@@ -124,24 +124,24 @@
 	"RoundMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"zho"		"{blue}[{olive}SI MVP{blue}] {olive}{1}{blue} 特感傷害 {green}{2}{blue} [{green}{3}%%{blue}]"
+		"zho"		"{blue}[{olive}MVP SI{blue}] {olive}{1}{blue} 特感傷害 {green}{2}{blue} [{green}{3}%%{blue}]"
 	}
 
 	"RoundMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"zho"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} 普感擊殺 {green}{2}{blue} [{green}{3}%%{blue}]"
+		"zho"		"{blue}[{olive}MVP CI{blue}] {olive}{1}{blue} 普感擊殺 {green}{2}{blue} [{green}{3}%%{blue}]"
 	}
 
 	"RoundLVPFF"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"zho"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} 友傷 {green}{2}{blue} [{green}{3}%%{blue}]"
+		"zho"		"{blue}[{olive}LVP FF{blue}] {olive}{1}{blue} 友傷 {green}{2}{blue} [{green}{3}%%{blue}]"
 	}
 
 	"RoundNoFF"
 	{
-		"zho"		"{blue}[{olive}FF LVP{blue}] {green}無友傷。"
+		"zho"		"{blue}[{olive}LVP FF{blue}] {green}無友傷。"
 	}
 
 	"RoundMVPInfected"
@@ -503,24 +503,24 @@
 	"PanelMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"zho"		"普感 MVP: {1} ({2}, {3}%%)"
+		"zho"		"MVP CI: {1} ({2}, {3}%%)"
 	}
 
 	"PanelFFLVPNone"
 	{
-		"zho"		"無友傷"
+		"zho"		"LVP FF: 無友傷"
 	}
 
 	"PanelFFLVP"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"zho"		"友傷 LVP: {1} ({2}, {3}%%)"
+		"zho"		"LVP FF: {1} ({2}, {3}%%)"
 	}
 
 	"PanelMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"zho"		"特感 MVP：{1} 對特感傷害 {2} [{3}%%]"
+		"zho"		"MVP SI: {1} 特感傷害 {2} [{3}%%]"
 	}
 
 	"ColumnRound"
@@ -550,7 +550,7 @@
 
 	"ColumnCommon"
 	{
-		"zho"		"普感擊殺"
+		"zho"		"普感"
 	}
 
 	"ColumnSpecialInfected"
@@ -605,12 +605,12 @@
 
 	"ColumnKits"
 	{
-		"zho"		"急救包"
+		"zho"		"急救"
 	}
 
 	"ColumnPills"
 	{
-		"zho"		"止痛藥"
+		"zho"		"止痛"
 	}
 
 	"ColumnRestarts"
@@ -785,7 +785,7 @@
 
 	"ColumnPlayers"
 	{
-		"zho"		"膽汁命中玩家"
+		"zho"		"命中玩家"
 	}
 
 	"ColumnTank"
@@ -795,12 +795,12 @@
 
 	"ColumnTanksBiled"
 	{
-		"zho"		"膽汁命中 Tank"
+		"zho"		"命中 Tank"
 	}
 
 	"ColumnAdr"
 	{
-		"zho"		"腎上腺素"
+		"zho"		"Adr"
 	}
 
 	"ColumnDefib"
@@ -875,17 +875,17 @@
 
 	"ColumnSIRank"
 	{
-		"zho"		"特感排名"
+		"zho"		"SI Rank"
 	}
 
 	"ColumnCIRank"
 	{
-		"zho"		"普感排名"
+		"zho"		"CI Rank"
 	}
 
 	"ColumnFFRank"
 	{
-		"zho"		"友傷排名"
+		"zho"		"FF Rank"
 	}
 
 	"DuelOnly"
@@ -940,7 +940,7 @@
 	"DuelSkeets"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"zho"		"滿血空爆 {olive}{1}{default} | 殘血空爆 {olive}{2}{default} | 推停 {olive}{3}{default}"
+		"zho"		"{olive}{1}{default} 滿血 | {olive}{2}{default} 殘血 | {olive}{3}{default} 推停"
 	}
 
 	"DuelShots"

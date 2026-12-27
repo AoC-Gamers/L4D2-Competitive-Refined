@@ -140,13 +140,13 @@
 	"Spechud_ControlPlayer"
 	{
 		"#format"	"{1:s},{2:s}"
-		"vi"		"Điều khiển : {1} ({2})"
+		"vi"		"Người chơi: {1} ({2})"
 	}
 
 	"Spechud_ControlAI"
 	{
 		"#format"	"{1:s}"
-		"vi"		"Điều khiển : AI ({1})"
+		"vi"		"Người chơi: AI ({1})"
 	}
 
 	"Spechud_HealthDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"vi"		"Chưa chuyển"
+		"vi"		"điều khiển ban đầu"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"vi"		"Chuyển Tank #1"
+		"vi"		"điều khiển lần 1"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"vi"		"Chuyển Tank #2"
+		"vi"		"điều khiển lần 2"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"vi"		"Chuyển Tank #3"
+		"vi"		"điều khiển lần 3"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"vi"		"Chuyển Tank #{1}"
+		"vi"		"điều khiển lần {1}"
 	}
 
 	"Spechud_Ordinal1"

@@ -8,7 +8,7 @@
 	"PinDamageReport"
 	{
 		"#format"	"{1:N},{2:s},{3:d}"
-		"vi"		"Sát thương → {red}{1}{default} ({2}): {green}{3}{default}."
+		"vi"		"Bạn đã gây {green}{3}{default} sát thương cho {red}{1}{default} ({2})."
 	}
 
 	"StatsUnavailable"
@@ -28,7 +28,7 @@
 
 	"ConsoleDeliveryNotice"
 	{
-		"vi"		"Thông tin đã được gửi đến bảng điều khiển của bạn."
+		"vi"		"Đã gửi kết quả đến console của bạn."
 	}
 
 	"HelpHeader"
@@ -43,52 +43,52 @@
 
 	"HelpCommandMVPCurrent"
 	{
-		"vi"		"sm_stats_mvp - MVP · Vòng."
+		"vi"		"sm_stats_mvp - Hiển thị tóm tắt MVP (Vòng hiện tại)."
 	}
 
 	"HelpCommandMVPRank"
 	{
-		"vi"		"sm_stats_rank - Xếp hạng của bạn và bảng xếp hạng toàn cầu."
+		"vi"		"sm_stats_rank - Hiển thị thứ hạng của bạn và bảng xếp hạng chung."
 	}
 
 	"HelpCommandMVPAcc"
 	{
-		"vi"		"sm_stats_acc - Độ chính xác (Vòng)."
+		"vi"		"sm_stats_acc - Hiển thị độ chính xác khi bắn (Vòng hiện tại)."
 	}
 
 	"HelpCommandMVPUtils"
 	{
-		"vi"		"sm_stats_utils - Vòng · Số lần ném (Molotov, Bile, Pipe Bomb)."
+		"vi"		"sm_stats_utils - Hiển thị thống kê vật phẩm đã ném (Vòng hiện tại)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"vi"		"sm_stats_items - Vòng · Vật phẩm tiêu hao (Pills, Adrenaline, Kits, Defib)."
+		"vi"		"sm_stats_items - Hiển thị vật phẩm đã dùng (Vòng hiện tại)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"vi"		"sm_stats_support - Vòng · Hỗ trợ."
+		"vi"		"sm_stats_support - Hiển thị thống kê hỗ trợ (Vòng hiện tại)."
 	}
 
 	"HelpCommandMVPScavenge"
 	{
-		"vi"		"sm_stats_scavenge - Scavenge · Vòng (Điểm, Thời gian)."
+		"vi"		"sm_stats_scavenge - Hiển thị thống kê Scavenge (Vòng hiện tại)."
 	}
 
 	"HelpCommandMVPInfect"
 	{
-		"vi"		"sm_stats_infect - Hiệp · SI (Pins, Hỗ trợ)."
+		"vi"		"sm_stats_infect - Khống chế và hỗ trợ của SI trong nửa trận này."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"vi"		"sm_stats_tank - Hiệp · Tank (Sát thương, Thời gian)."
+		"vi"		"sm_stats_tank - Hiển thị thống kê từng lượt Tank (Nửa trận hiện tại)."
 	}
 
 	"HelpCommandMVPHelp"
 	{
-		"vi"		"sm_stats_help - Hiển thị trợ giúp này trong bảng điều khiển."
+		"vi"		"sm_stats_help - Hiển thị trợ giúp này trong console."
 	}
 
 	"HelpOptionalSeries"
@@ -124,54 +124,54 @@
 	"RoundMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"vi"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Sát thương → SI [{green}{3}%%{blue}]"
+		"vi"		"{blue}[{olive}MVP SI{blue}] {olive}{1}{blue} với {green}{2}{blue} sát thương lên SI [{green}{3}%%{blue}]"
 	}
 
 	"RoundMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"vi"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Hạ gục) [{green}{3}%%{blue}]."
+		"vi"		"{blue}[{olive}MVP CI{blue}] {olive}{1}{blue} với {green}{2}{blue} mạng CI [{green}{3}%%{blue}]."
 	}
 
 	"RoundLVPFF"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"vi"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"vi"		"{blue}[{olive}LVP FF{blue}] {olive}{1}{blue} với {green}{2}{blue} sát thương đồng đội [{green}{3}%%{blue}]."
 	}
 
 	"RoundNoFF"
 	{
-		"vi"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+		"vi"		"{blue}[{olive}LVP FF{blue}] {green}Không có sát thương đồng đội."
 	}
 
 	"RoundMVPInfected"
 	{
 		"#format"	"{1:s},{2:d}"
-		"vi"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+		"vi"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} với {green}{2}{blue} sát thương khi khống chế."
 	}
 
 	"RoundSupportInfected"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"vi"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Thiệt hại do axit."
+		"vi"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} với {green}{2}{blue} lần nôn trúng và {green}{3}{blue} sát thương từ axit."
 	}
 
 	"YourRankDamage"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"vi"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Sát thương [{green}{3}%%{blue}]."
+		"vi"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} với tổng cộng {green}{2}{blue} sát thương [{green}{3}%%{blue}]."
 	}
 
 	"YourRankCommon"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"vi"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Hạ gục) [{green}{3}%%{blue}]."
+		"vi"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} với {green}{2}{blue} mạng CI [{green}{3}%%{blue}]."
 	}
 
 	"YourRankFF"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"vi"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+		"vi"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} với {green}{2}{blue} sát thương đồng đội [{green}{3}%%{blue}]."
 	}
 
 	"HistoryTitleCampaignMap"
@@ -326,7 +326,7 @@
 	"PanelTitleBossDamageDetail"
 	{
 		"#format"	"{1:s},{2:d}"
-		"vi"		"{1} - Sát thương → Tank/Witch -- Vòng {2}"
+		"vi"		"{1} - Sát thương gây ra cho Tank/Witch -- Vòng {2}"
 	}
 
 	"PanelTotalsInfectedSupport"
@@ -503,24 +503,24 @@
 	"PanelMVPCommon"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"vi"		"CI MVP: {1} ({2}, {3}%%)"
+		"vi"		"MVP CI: {1} ({2}, {3}%%)"
 	}
 
 	"PanelFFLVPNone"
 	{
-		"vi"		"FF LVP: Không có"
+		"vi"		"LVP FF: Không có"
 	}
 
 	"PanelFFLVP"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"vi"		"FF LVP: {1} ({2}, {3}%%)"
+		"vi"		"LVP FF: {1} ({2}, {3}%%)"
 	}
 
 	"PanelMVPDamageBase"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"vi"		"MVP SI: {1} — {2} Sát thương → SI [{3}%%]"
+		"vi"		"MVP SI: {1} với {2} sát thương lên SI [{3}%%]"
 	}
 
 	"ColumnRound"
@@ -550,7 +550,7 @@
 
 	"ColumnCommon"
 	{
-		"vi"		"CI · Hạ gục"
+		"vi"		"Hạ CI"
 	}
 
 	"ColumnSpecialInfected"
@@ -565,7 +565,7 @@
 
 	"ColumnFriendlyFire"
 	{
-		"vi"		"Lửa thân thiện"
+		"vi"		"Dmg đồng đội"
 	}
 
 	"PanelLegendDamageKill"
@@ -605,12 +605,12 @@
 
 	"ColumnKits"
 	{
-		"vi"		"Bộ dụng cụ sơ cứu"
+		"vi"		"Kits"
 	}
 
 	"ColumnPills"
 	{
-		"vi"		"Thuốc"
+		"vi"		"Pills"
 	}
 
 	"ColumnRestarts"
@@ -635,7 +635,7 @@
 
 	"ColumnCount"
 	{
-		"vi"		"Số lần ném"
+		"vi"		"Lần ném"
 	}
 
 	"ColumnTotal"
@@ -660,7 +660,7 @@
 
 	"ColumnIgnited"
 	{
-		"vi"		"Số zombie bị đốt"
+		"vi"		"Đốt cháy"
 	}
 
 	"ColumnSmoker"
@@ -700,7 +700,7 @@
 
 	"ColumnBoomerHits"
 	{
-		"vi"		"Boomer Trúng đích"
+		"vi"		"Nôn trúng"
 	}
 
 	"ColumnSpit"
@@ -785,7 +785,7 @@
 
 	"ColumnPlayers"
 	{
-		"vi"		"Người chơi · Bile"
+		"vi"		"Người chơi"
 	}
 
 	"ColumnTank"
@@ -940,7 +940,7 @@
 	"DuelSkeets"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"vi"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+		"vi"		"{olive}{1}{default} thường | {olive}{2}{default} khi Hunter bị thương | {olive}{3}{default} Deadstops"
 	}
 
 	"DuelShots"
@@ -952,7 +952,7 @@
 	"DuelPellets"
 	{
 		"#format"	"{1:d}"
-		"vi"		" | Shotgun ({blue}{1}%%{default})"
+		"vi"		" | viên đạn ghém ({blue}{1}%%{default})"
 	}
 
 	"DuelMelee"
