@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"th"		"Scavenge — ปิดการเลือกโหมด"
+	}
+
+	"GameMode"
+	{
+		"th"		"คําสั่งนี้ใช้ได้ใน Scavenge."
+	}
+
+	"MenuTitle"
+	{
+		"th"		"โหมดเกม:"
+	}
+
+	"ModeNoSupported"
+	{
+		"th"		"โหมดเกมไม่สนับสนุน"
+	}
+
+	"Error_InvalidMode"
+	{
+		"th"		"ความผิดพลาด: โหมดเกมที่ไม่ใช้"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"th"		"โหมดเปลี่ยนเป็น: {blue}{1}{default}"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"th"		"เปลี่ยนโหมดเกม → {1}?"
+	}
+
+	"VoteSpect"
+	{
+		"th"		"ผู้ชมไม่สามารถโหวตจํานวนรอบ."
+	}
+
+	"VoteInProgress"
+	{
+		"th"		"การโหวตกําลังดําเนินอยู่."
+	}
+
+	"MatchInProgress"
+	{
+		"th"		"คุณไม่สามารถเริ่มการโหวตระหว่างการแข่งขัน."
+	}
+
+	"Usage"
+	{
+		"th"		"วิธีใช้:"
+	}
+
+	"NoAccess"
+	{
+		"th"		"คุณไม่สามารถใช้คําสั่งนี้ได้."
+	}
+
+	"VotePassed"
+	{
+		"th"		"เปลี่ยนโหมดเกม…"
+	}
+}

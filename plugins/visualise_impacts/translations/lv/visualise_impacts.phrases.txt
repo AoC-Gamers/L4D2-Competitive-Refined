@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"lv"		"[Info] Atklājiet vecus triecienu pazīmes uz konzola: r_removedecals"
+	}
+}

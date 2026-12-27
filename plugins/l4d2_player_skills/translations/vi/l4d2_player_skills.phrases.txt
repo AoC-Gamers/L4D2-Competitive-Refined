@@ -1,0 +1,1479 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"[{olive}Skill{default}]"
+	}
+
+	"Tag1"
+	{
+		"vi"		"[{olive}★{default}]"
+	}
+
+	"SkillsSummaryHeader"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Kỹ năng trên bản đồ này — {olive}{1}{default}:"
+	}
+
+	"SkillsSummaryEmpty"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Không có kỹ năng được ghi nhận trên bản đồ này — {olive}{1}{default}."
+	}
+
+	"SkillsComparableTableUnavailable"
+	{
+		"vi"		"Không có so sánh cho nhóm này."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"vi"		"Thông tin đã được gửi đến bảng điều khiển của bạn."
+	}
+
+	"SkillsStatsUsage"
+	{
+		"vi"		"Cách dùng: sm_skills_stats <surv|infect|all>"
+	}
+
+	"SkillsLabelSkeet"
+	{
+		"vi"		"Skeet"
+	}
+
+	"SkillsLabelSkeetMelee"
+	{
+		"vi"		"Skeet-Melee"
+	}
+
+	"SkillsLabelDeadstop"
+	{
+		"vi"		"Deadstop"
+	}
+
+	"SkillsLabelPop"
+	{
+		"vi"		"Pop"
+	}
+
+	"SkillsLabelLevel"
+	{
+		"vi"		"Level"
+	}
+
+	"SkillsLabelCrown"
+	{
+		"vi"		"Crown"
+	}
+
+	"SkillsLabelTongueCut"
+	{
+		"vi"		"TongueCut"
+	}
+
+	"SkillsLabelSelfClear"
+	{
+		"vi"		"SelfClear"
+	}
+
+	"SkillsLabelInstaKill"
+	{
+		"vi"		"InstaKill"
+	}
+
+	"SkillsLabelDeathSetup"
+	{
+		"vi"		"DeathSetup"
+	}
+
+	"SkillsLabelPinClear"
+	{
+		"vi"		"PinClear"
+	}
+
+	"SkillsLabelBHop"
+	{
+		"vi"		"BHop"
+	}
+
+	"SkillsLabelHunterHighPounce"
+	{
+		"vi"		"HunterHP"
+	}
+
+	"SkillsLabelJockeyHighLeap"
+	{
+		"vi"		"JockeyHL"
+	}
+
+	"SkillsLabelVomit"
+	{
+		"vi"		"Vomit"
+	}
+
+	"SkillsLabelCarAlarm"
+	{
+		"vi"		"CarAlarm"
+	}
+
+	"SkillsLabelRockSkeet"
+	{
+		"vi"		"Skeet-Rock"
+	}
+
+	"SkillsLabelBowl"
+	{
+		"vi"		"Bowl"
+	}
+
+	"SkillsLabelJumpStop"
+	{
+		"vi"		"JumpStop"
+	}
+
+	"SkillsLabelJockeySkeetMelee"
+	{
+		"vi"		"JockeySM"
+	}
+
+	"SkillsLabelJockeySkeet"
+	{
+		"vi"		"JockeySkeet"
+	}
+
+	"ShoveAttempt"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+	}
+
+	"SkeetSingleShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
+	}
+
+	"SkeetMultiShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
+	}
+
+	"SkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"SkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Hoàn hảo{blue})."
+	}
+
+	"SkeetMeleeStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"SkeetMeleeStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"vi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), hỗ trợ bởi {olive}{4}{blue}."
+	}
+
+	"HunterSkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Hoàn hảo{blue})."
+	}
+
+	"HunterSkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"vi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
+	}
+
+	"HunterSkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"vi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
+	}
+
+	"PerfectSkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Hoàn hảo{blue})."
+	}
+
+	"PerfectSkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Hoàn hảo{blue})."
+	}
+
+	"HunterDeadstop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+	}
+
+	"HunterHighPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"vi"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, Chiều cao: {green}{4}{red})."
+	}
+
+	"HunterIncapPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"vi"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — Mục tiêu đã bị hạ {red}({green}{3} Dmg{red}, Chiều cao: {green}{4}{red})."
+	}
+
+	"JockeyHighLeap"
+	{
+		"#format"	"{1:s},{2:s},{3:.0f}"
+		"vi"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(Chiều cao: {green}{3}{red})."
+	}
+
+	"SmokerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {red}→ {olive}{2} {red}(Đang đu mép)"
+	}
+
+	"JockeyLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {red}→ {olive}{2} {red}(Đang đu mép)"
+	}
+
+	"JockeyJumpStop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Hoàn hảo{blue})."
+	}
+
+	"JockeySkeet"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Hoàn hảo{blue})."
+	}
+
+	"JockeySkeetAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), hỗ trợ bởi {olive}{4}{blue}."
+	}
+
+	"JockeySkeetHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"vi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), hỗ trợ bởi {olive}{4}{blue}."
+	}
+
+	"JockeySkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Hoàn hảo{blue})."
+	}
+
+	"JockeySkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
+	}
+
+	"JockeySkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"vi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"vi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
+	}
+
+	"SpecialPinClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, Giải cứu: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearShove"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, Giải cứu: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"vi"		"{olive}{1} {blue}Hạ gục → {olive}{2} {blue}({green}{3}{blue}), Giải cứu: {olive}{4}{blue}."
+	}
+
+	"SpecialPinClearKillHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"vi"		"{olive}{1} {blue}Hạ gục → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), Giải cứu: {olive}{4}{blue}."
+	}
+
+	"SmokerSpecialPinClearShot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"{olive}{1} {blue}→ {green}Clear {blue}(Bắn) → {olive}{2} {blue}| Giải cứu: {olive}{3}{blue}."
+	}
+
+	"SmokerSpecialPinClearCut"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"{olive}{1} {blue}→ {green}Clear {blue}(Cắt) → {olive}{2} {blue}| Giải cứu: {olive}{3}{blue}."
+	}
+
+	"SmokerTongueCut"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerTongueCutShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(Bắn)."
+	}
+
+	"SmokerTongueCutWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"vi"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"SmokerSelfClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"vi"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearKillAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"vi"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"vi"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"vi"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearShove"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerSelfClearShoveAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, hỗ trợ bởi {olive}{3}{blue}."
+	}
+
+	"BoomerPopBot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, hỗ trợ bởi {olive}{3}{blue}."
+	}
+
+	"BoomerPopBotHeadshot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, hỗ trợ bởi {olive}{3}{blue}."
+	}
+
+	"BoomerPopPlayer"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"vi"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, hỗ trợ bởi {olive}{4}{blue}."
+	}
+
+	"BoomerPopPlayerHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"vi"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, hỗ trợ bởi {olive}{4}{blue}."
+	}
+
+	"BoomerVomitLandedSingle"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{olive}{1} {red}— Người sống sót · Bile: {green}{2}{red}."
+	}
+
+	"BoomerVomitLandedMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{olive}{1} {red}— Người sống sót · Bile: {green}{2}{red}."
+	}
+
+	"ChargerLevel"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+	}
+
+	"ChargerLevelClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Giải cứu: {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, hỗ trợ bởi {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"vi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Giải cứu: {olive}{3}{blue}, hỗ trợ bởi {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"ChargerLevelStatClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"vi"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Giải cứu: {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"vi"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), hỗ trợ bởi {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
+		"vi"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Giải cứu: {olive}{4}{blue}, hỗ trợ bởi {olive}{5}{blue}."
+	}
+
+	"ChargerLevelPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}Hoàn hảo{blue})."
+	}
+
+	"ChargerLevelPerfectClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Giải cứu: {olive}{3}{blue} ({green}Hoàn hảo{blue})."
+	}
+
+	"ChargerBowl"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+	}
+
+	"ChargerBowlPair"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"ChargerBowlTeam"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{olive}{1} {green}Bowl {blue}→ {green}Toàn đội{blue}."
+	}
+
+	"ChargerClawSummary"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"vi"		"{olive}{1} {blue}— Vuốt · Trúng đích: {green}{2} {blue}| {olive}{3}{blue}."
+	}
+
+	"SkillAssistSuffix"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{blue}, hỗ trợ bởi {olive}{1}{blue}."
+	}
+
+	"ChargerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {red}→ {olive}{2} {red}(Đang đu mép)"
+	}
+
+	"ChargerDeathSetupIncap"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+	}
+
+	"TankLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {red}→ {olive}{2} {red}(Đang đu mép)"
+	}
+
+	"CarAlarmTriggered"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{olive}{1} {blue}— {green}Báo động xe{blue}."
+	}
+
+	"CarAlarmHit"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Tác động)."
+	}
+
+	"CarAlarmHitAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Tác động) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmHitIndirect"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Trúng gián tiếp)."
+	}
+
+	"CarAlarmHitForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Trúng gián tiếp) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouched"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Liên hệ)."
+	}
+
+	"CarAlarmTouchedAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Liên hệ) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouchedIndirect"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Liên lạc gián tiếp)."
+	}
+
+	"CarAlarmTouchedForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Liên lạc gián tiếp) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosion"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Explosion)."
+	}
+
+	"CarAlarmExplosionAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Explosion) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosionIndirect"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Vụ nổ gián tiếp)."
+	}
+
+	"CarAlarmExplosionForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}(Vụ nổ gián tiếp) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmBoomer"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}← {olive}Boomer{blue}."
+	}
+
+	"CarAlarmBoomerAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {blue}— {green}Báo động xe {blue}← {olive}{2}{blue}."
+	}
+
+	"BunnyHopStreakSingle"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"vi"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Tốc độ: {green}{3}{blue}."
+	}
+
+	"BunnyHopStreakMulti"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"vi"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Tốc độ: {green}{3}{blue}."
+	}
+
+	"WitchCrown"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+	}
+
+	"WitchCrownPerfect"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}Hoàn hảo{blue})."
+	}
+
+	"WitchCrownAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), hỗ trợ bởi {olive}{3}{blue}."
+	}
+
+	"TankRockSkeet"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{olive}{1} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockSkeetMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockHit"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{olive}{1} {red}— Trúng đá (Tank)."
+	}
+
+	"TankRockHitMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{olive}{1} {red}— Trúng đá (Tank): {green}×{2}{red}."
+	}
+
+	"SpecialInfectedKillLead"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"{olive}{1} {blue}← {olive}{2} {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillLeadHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"{olive}{1} {blue}← {olive}{2} {green}Headshot {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillAssistHead"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{blue}, Hỗ trợ: {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"SpecialInfectedKillAssistTail"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{blue}, {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"BossTankHealthRemaining"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{blue}Tank {default}({olive}{1}{default}) — Máu còn lại: {green}{2}{default} HP."
+	}
+
+	"BossTankHealthRemainingTime"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"vi"		"{blue}Tank {default}({olive}{1}{default}) — Máu còn lại: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+	}
+
+	"BossTankHealthRemainingTimeRocks"
+	{
+		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
+		"vi"		"{blue}Tank {default}({olive}{1}{default}) — Máu còn lại: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Đá {green}{4}/{5}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitle"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{blue}Sát thương {default}→ {blue}Tank {default}({olive}{1}{default}):"
+	}
+
+	"BossTankDamageTitleTime"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{blue}Sát thương {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitleTimeRocks"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"vi"		"{blue}Sát thương {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Đá {green}{3}/{4}{blue}]{default}:"
+	}
+
+	"BossWitchHealthRemaining"
+	{
+		"#format"	"{1:d}"
+		"vi"		"{blue}Witch — Máu còn lại: {green}{1}{blue} HP."
+	}
+
+	"BossWitchHealthRemainingIncap"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{red}Witch → {olive}{1}{red} (Incap) | Máu còn lại: {green}{2}{red} HP."
+	}
+
+	"BossWitchDamageTitle"
+	{
+		"vi"		"{blue}Sát thương → Witch:"
+	}
+
+	"BossDamageEntry"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"vi"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3}"
+	}
+
+	"BossDamageEntryRockSkeet"
+	{
+		"#format"	"{1:d},{2:d},{3:s},{4:d}"
+		"vi"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {blue}[{green}Skeet-Rock {4}{blue}]"
+	}
+
+	"BossDamageEntryCrown"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"vi"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {green}(Crown){default}"
+	}
+
+	"BossWitchDamageCombined"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"vi"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {green}{3}"
+	}
+
+	"BossWitchDamageCombinedName"
+	{
+		"vi"		"Những người sống sót khác"
+	}
+
+	"WitchKilledByTank"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{blue}Tank {default}({olive}{1}{default}) — Hạ gục → {olive}Witch{blue}."
+	}
+
+	"WitchKilledByWorld"
+	{
+		"vi"		"{olive}Witch {blue}— Chết vì thiệt hại môi trường."
+	}
+
+	"SurvivorSkills"
+	{
+		"vi"		"Kỹ năng -- Người sống sót"
+	}
+
+	"InfectedSkills"
+	{
+		"vi"		"Kỹ năng -- Phe nhiễm"
+	}
+
+	"SkillsModeContext"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"Chế độ: {1} | Nội dung: {2}"
+	}
+
+	"SkillsMode"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Chế độ: {1}"
+	}
+
+	"SkillsMetric"
+	{
+		"vi"		"Stat"
+	}
+
+	"SkillsAI"
+	{
+		"vi"		"AI"
+	}
+
+	"MetricSkeets"
+	{
+		"vi"		"Skeets"
+	}
+
+	"MetricSkeetPerfect"
+	{
+		"vi"		"SkeetPerfect"
+	}
+
+	"MetricSkeetMelees"
+	{
+		"vi"		"SkeetMelees"
+	}
+
+	"MetricDeadstops"
+	{
+		"vi"		"Deadstops"
+	}
+
+	"MetricJockeyJumpStops"
+	{
+		"vi"		"JockeyJumpStops"
+	}
+
+	"MetricJockeySkeetMelees"
+	{
+		"vi"		"JockeySkeetMelees"
+	}
+
+	"MetricJockeySkeets"
+	{
+		"vi"		"JockeySkeets"
+	}
+
+	"MetricTongueCuts"
+	{
+		"vi"		"TongueCuts"
+	}
+
+	"MetricSmokerClears"
+	{
+		"vi"		"SmokerClears"
+	}
+
+	"MetricSpecialClears"
+	{
+		"vi"		"SpecialClears"
+	}
+
+	"MetricBoomerPops"
+	{
+		"vi"		"BoomerPops"
+	}
+
+	"MetricChargerLevels"
+	{
+		"vi"		"ChargerLevels"
+	}
+
+	"MetricLevelPerfect"
+	{
+		"vi"		"LevelPerfect"
+	}
+
+	"MetricWitchCrowns"
+	{
+		"vi"		"WitchCrowns"
+	}
+
+	"MetricTankRockSkeets"
+	{
+		"vi"		"TankRockSkeets"
+	}
+
+	"MetricBunnyHopStreaks"
+	{
+		"vi"		"BunnyHopStreaks"
+	}
+
+	"MetricCarAlarms"
+	{
+		"vi"		"Báo động xe"
+	}
+
+	"MetricSpecialInfectedKills"
+	{
+		"vi"		"SI · Hạ gục"
+	}
+
+	"MetricHunterPounces"
+	{
+		"vi"		"HunterPounces"
+	}
+
+	"MetricHunterPounceBest"
+	{
+		"vi"		"Hunter · Best"
+	}
+
+	"MetricJockeyPounces"
+	{
+		"vi"		"JockeyPounces"
+	}
+
+	"MetricJockeyPounceBest"
+	{
+		"vi"		"Jockey · Best"
+	}
+
+	"MetricJockeyLedgeHangs"
+	{
+		"vi"		"Jockey · Mép vực"
+	}
+
+	"MetricSmokerLedgeHangs"
+	{
+		"vi"		"Smoker · Mép vực"
+	}
+
+	"MetricBoomerVomit"
+	{
+		"vi"		"Boomer · Bile"
+	}
+
+	"MetricBoomerVomitTargets"
+	{
+		"vi"		"Boomer · Mục tiêu"
+	}
+
+	"MetricBoomerVomitPerfect"
+	{
+		"vi"		"Hoàn hảo"
+	}
+
+	"MetricBoomerVomitBest"
+	{
+		"vi"		"Boomer · Best"
+	}
+
+	"MetricChargerInstaKills"
+	{
+		"vi"		"ChargerInstaKills"
+	}
+
+	"MetricChargerDeathSetups"
+	{
+		"vi"		"ChargerDeathSetups"
+	}
+
+	"MetricChargerLedgeHangs"
+	{
+		"vi"		"Charger · Mép vực"
+	}
+
+	"MetricChargerBowls"
+	{
+		"vi"		"ChargerBowls"
+	}
+
+	"MetricChargerBowlTargets"
+	{
+		"vi"		"Bowl · Mục tiêu"
+	}
+
+	"MetricChargerBowlBest"
+	{
+		"vi"		"Bowl · Best"
+	}
+
+	"MetricTankRockHits"
+	{
+		"vi"		"Trúng đá"
+	}
+
+	"MetricTankLedgeHangs"
+	{
+		"vi"		"Tank · Mép vực"
+	}
+
+	"GroupBosses"
+	{
+		"vi"		"[Tank / Witch]"
+	}
+
+	"GroupMisc"
+	{
+		"vi"		"[Các loại khác]"
+	}
+
+	"WeaponNone"
+	{
+		"vi"		"Không có"
+	}
+
+	"WeaponPistol"
+	{
+		"vi"		"Pistol"
+	}
+
+	"WeaponUzi"
+	{
+		"vi"		"Uzi"
+	}
+
+	"WeaponPump"
+	{
+		"vi"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"vi"		"Auto Shotgun"
+	}
+
+	"WeaponM16"
+	{
+		"vi"		"M-16"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"vi"		"Hunting Rifle"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"vi"		"Silenced SMG"
+	}
+
+	"WeaponChrome"
+	{
+		"vi"		"Chrome"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"vi"		"Desert Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"vi"		"Military Sniper"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"vi"		"SPAS Shotgun"
+	}
+
+	"WeaponFirstAidKit"
+	{
+		"vi"		"Bộ dụng cụ sơ cứu"
+	}
+
+	"WeaponMolotov"
+	{
+		"vi"		"Molotov"
+	}
+
+	"WeaponPipeBomb"
+	{
+		"vi"		"Pipe Bomb"
+	}
+
+	"WeaponPills"
+	{
+		"vi"		"Thuốc"
+	}
+
+	"WeaponGascan"
+	{
+		"vi"		"Can xăng"
+	}
+
+	"WeaponPropaneTank"
+	{
+		"vi"		"Xăng propan"
+	}
+
+	"WeaponOxygenTank"
+	{
+		"vi"		"Xăng bình"
+	}
+
+	"WeaponMelee"
+	{
+		"vi"		"Melee"
+	}
+
+	"WeaponChainsaw"
+	{
+		"vi"		"Chainsaw"
+	}
+
+	"WeaponGrenadeLauncher"
+	{
+		"vi"		"Máy phóng lựu đạn"
+	}
+
+	"WeaponAmmoPack"
+	{
+		"vi"		"Bao đạn"
+	}
+
+	"WeaponAdrenaline"
+	{
+		"vi"		"Adrenaline"
+	}
+
+	"WeaponDefibrillator"
+	{
+		"vi"		"Defib"
+	}
+
+	"WeaponBileBomb"
+	{
+		"vi"		"Bile Bomb"
+	}
+
+	"WeaponAK47"
+	{
+		"vi"		"AK-47"
+	}
+
+	"WeaponGnome"
+	{
+		"vi"		"Gnome"
+	}
+
+	"WeaponColaBottles"
+	{
+		"vi"		"chai cola"
+	}
+
+	"WeaponFireworks"
+	{
+		"vi"		"Phong trào pháo hoa"
+	}
+
+	"WeaponIncendiaryAmmoPack"
+	{
+		"vi"		"Súng đốt cháy"
+	}
+
+	"WeaponExplosiveAmmoPack"
+	{
+		"vi"		"Súng nổ"
+	}
+
+	"WeaponMagnum"
+	{
+		"vi"		"Magnum"
+	}
+
+	"WeaponMP5"
+	{
+		"vi"		"MP5"
+	}
+
+	"WeaponSG552"
+	{
+		"vi"		"SG552"
+	}
+
+	"WeaponAWP"
+	{
+		"vi"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"vi"		"Scout"
+	}
+
+	"WeaponM60"
+	{
+		"vi"		"M60"
+	}
+
+	"WeaponTankClaw"
+	{
+		"vi"		"Tank · Vuốt"
+	}
+
+	"WeaponHunterClaw"
+	{
+		"vi"		"Hunter · Vuốt"
+	}
+
+	"WeaponChargerClaw"
+	{
+		"vi"		"Charger · Vuốt"
+	}
+
+	"WeaponBoomerClaw"
+	{
+		"vi"		"Boomer · Vuốt"
+	}
+
+	"WeaponSmokerClaw"
+	{
+		"vi"		"Smoker · Vuốt"
+	}
+
+	"WeaponSpitterClaw"
+	{
+		"vi"		"Spitter · Vuốt"
+	}
+
+	"WeaponJockeyClaw"
+	{
+		"vi"		"Jockey · Vuốt"
+	}
+
+	"WeaponMachinegun"
+	{
+		"vi"		"MG"
+	}
+
+	"WeaponVomit"
+	{
+		"vi"		"Bile"
+	}
+
+	"WeaponSplat"
+	{
+		"vi"		"Splat"
+	}
+
+	"WeaponPounce"
+	{
+		"vi"		"Pounce"
+	}
+
+	"WeaponLounge"
+	{
+		"vi"		"Charge"
+	}
+
+	"WeaponPull"
+	{
+		"vi"		"Pull"
+	}
+
+	"WeaponChoke"
+	{
+		"vi"		"Chết nghẹt"
+	}
+
+	"WeaponRock"
+	{
+		"vi"		"Đá"
+	}
+
+	"WeaponPhysics"
+	{
+		"vi"		"Physics"
+	}
+
+	"WeaponAmmo"
+	{
+		"vi"		"Vũ khí"
+	}
+
+	"WeaponUpgradeItem"
+	{
+		"vi"		"Nâng cấp vũ khí"
+	}
+
+	"WeaponUnknown"
+	{
+		"vi"		"Vũ khí"
+	}
+
+	"SkillsInGame"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Sử dụng lệnh này trong trò chơi: {1}."
+	}
+
+	"SkillsDisabled"
+	{
+		"vi"		"{red}Plugin: Tắt.{default}"
+	}
+
+	"SkillsOthers"
+	{
+		"vi"		"Các loại khác"
+	}
+
+	"SkillsDisconnected"
+	{
+		"vi"		"Đã ngắt kết nối"
+	}
+
+	"SkillsMultiple"
+	{
+		"vi"		"Nhiều người chơi"
+	}
+
+	"SkillsCustom"
+	{
+		"vi"		"Nhóm tùy chỉnh"
+	}
+
+	"ChargerImpact"
+	{
+		"vi"		"Tác động"
+	}
+
+	"ChargerSlam"
+	{
+		"vi"		"Slam"
+	}
+
+	"ChargerFall"
+	{
+		"vi"		"Tụi"
+	}
+
+	"ChargerHeight"
+	{
+		"#format"	"{1:.0f}"
+		"vi"		"Chiều cao: {1}"
+	}
+
+	"ChargerInstant"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+	}
+
+	"ChargerInstantAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"vi"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, Hỗ trợ: {olive}{4}{red}."
+	}
+
+	"ModeNameUnknown"
+	{
+		"vi"		"Không rõ"
+	}
+
+	"ModeNameVersus"
+	{
+		"vi"		"Versus"
+	}
+
+	"ModeNameSurvival"
+	{
+		"vi"		"Survival"
+	}
+
+	"ModeNameCoop"
+	{
+		"vi"		"Coop"
+	}
+
+	"ModeNameScavenge"
+	{
+		"vi"		"Scavenge"
+	}
+
+	"Tag2"
+	{
+		"vi"		"[{olive}★★{default}]"
+	}
+
+	"Tag3"
+	{
+		"vi"		"[{olive}★★★{default}]"
+	}
+}

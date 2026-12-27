@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"pt_p"		"[MI] MapInfo indisponível."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"[MI] {1} atualizado."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"[MI] Não foi possível gravar {1}."
+	}
+
+	"PositionInGame"
+	{
+		"pt_p"		"Este comando guarda a tua posição atual e só funciona no jogo."
+	}
+
+	"PointLocation"
+	{
+		"pt_p"		"Vai até aos kits médicos e indica o tipo de ponto (start_point ou end_point)"
+	}
+
+	"StartDistance"
+	{
+		"pt_p"		"Afasta-te alguns passos dos kits e repete o comando para definir start_dist deste ponto"
+	}
+
+	"EndDistance"
+	{
+		"pt_p"		"Vai até ao ponto mais distante da saferoom e repete o comando para definir end_dist deste ponto"
+	}
+
+	"PointType"
+	{
+		"pt_p"		"Indica o tipo de local: start_point, end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"pt_p"		"Vai até ao ponto mais distante da saferoom e repete o comando para definir start_extra_dist deste ponto"
+	}
+}

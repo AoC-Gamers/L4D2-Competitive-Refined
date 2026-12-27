@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ViewChanges"
+	{
+		"#format"	"{1:s}"
+		"pl"		"{blue}[{green}ChangeLog{blue}]{default} Dziennik zmian: {blue}{1}"
+	}
+}

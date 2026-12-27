@@ -1,0 +1,66 @@
+"Phrases"
+{
+	"NotifyKey"
+	{
+		"no"		"Ghost — Endre infisert klasse: %t."
+	}
+
+	"LimitsUp"
+	{
+		"#format"	"{1:d},{2:d}"
+		"no"		"Velg din nåværende klasse eller vent. ({1}/{2})"
+	}
+
+	"CooldownWait"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"no"		"Venter på en ledig plass: {1} ({2}/{3})"
+	}
+
+	"ClassesUpAllow"
+	{
+		"no"		"Ingen klasser tilgjengelig."
+	}
+
+	"ClassesUpDeny"
+	{
+		"no"		"Ingen klasser tilgjengelig. Velg din nåværende klasse eller vent."
+	}
+
+	"NotifyLock"
+	{
+		"#format"	"{1:.0f}"
+		"no"		"Tid igjen for å velge en klasse: {1} s."
+	}
+
+	"SwitchLock"
+	{
+		"#format"	"{1:.0f}"
+		"no"		"Klassevalg låst ({1} s)."
+	}
+
+	"MELEE"
+	{
+		"no"		"MELEE"
+	}
+
+	"RELOAD"
+	{
+		"no"		"Lad om"
+	}
+
+	"ZOOM"
+	{
+		"no"		"ZOOM"
+	}
+
+	"None"
+	{
+		"no"		"Ingen"
+	}
+
+	"InfectedLimits"
+	{
+		"no"		"Infiserte klassegrenser"
+	}
+}

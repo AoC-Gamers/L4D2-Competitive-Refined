@@ -1,0 +1,307 @@
+"Phrases"
+{
+	"Prefix"
+	{
+		"da"		"{blue}[{default}Caster{blue}]{default}"
+	}
+
+	"Use"
+	{
+		"da"		"Brug"
+	}
+
+	"ForbidAddons"
+	{
+		"da"		"Tilsætninger til kommentatorer: {green}Fra{default}."
+	}
+
+	"AllowAddons"
+	{
+		"da"		"Tilsætninger til kommentatorer: {green}Til{default}."
+	}
+
+	"Reconnect"
+	{
+		"da"		"Genforbindelse til serveren i 3 s."
+	}
+
+	"CasterReconnect"
+	{
+		"da"		"Genforbindelse for at anvende de nye indstillinger for kommentatorer."
+	}
+
+	"CasterPlay"
+	{
+		"da"		"Læg op for kommentatortilstanden før afspilning."
+	}
+
+	"UseNoCast"
+	{
+		"da"		"Forlad kommentatortilstand: {green}!uncast{default}"
+	}
+
+	"AuthIdError"
+	{
+		"#format"	"{1:s}"
+		"da"		"Ugyldigt Steam-kontoid ({1}). Vent til spilleren er færdig med at tilslutte."
+	}
+
+	"CasterFound"
+	{
+		"#format"	"{1:s}"
+		"da"		"Allerede registreret som kommentator: {1}"
+	}
+
+	"CasterReg"
+	{
+		"#format"	"{1:s}"
+		"da"		"Registreret som kommentator: {1}"
+	}
+
+	"CasterRegFrom"
+	{
+		"#format"	"{1:N}"
+		"da"		"En administrator har registreret dig som kommentator ({1})."
+	}
+
+	"CasterRegError"
+	{
+		"#format"	"{1:d}"
+		"da"		"Kunne ikke registrere denne kommentator (AccountID: {1})."
+	}
+
+	"WhitelistFound"
+	{
+		"#format"	"{1:s}"
+		"da"		"Jeg har allerede fået tilladelse til at kommentere: {1}"
+	}
+
+	"WhitelistReg"
+	{
+		"#format"	"{1:s}"
+		"da"		"Tilføjede til listen over autoriserede kommentatorer: {1}"
+	}
+
+	"WhitelistRegFrom"
+	{
+		"#format"	"{1:N}"
+		"da"		"En administrator har tilføjet dig til listen over autoriserede kommentatorer ({1})."
+	}
+
+	"WhitelistRegError"
+	{
+		"#format"	"{1:d}"
+		"da"		"Kunne ikke autorisere denne kommentator (AccountID: {1})."
+	}
+
+	"MenuPlayersList"
+	{
+		"da"		"Vælg en spiller til registrering:"
+	}
+
+	"ListPrinted"
+	{
+		"da"		"Listen blev sendt til din konsol."
+	}
+
+	"CasterReset"
+	{
+		"da"		"Listen over kommentatorer er ryddet."
+	}
+
+	"CasterNoFound"
+	{
+		"#format"	"{1:s}"
+		"da"		"Ikke registreret som kommentator: {1}"
+	}
+
+	"CasterRemove"
+	{
+		"#format"	"{1:s}"
+		"da"		"Fjernet fra listen over kommentatorer: {1}"
+	}
+
+	"CasterRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"da"		"En administrator fjernede dig fra listen over kommentatorer ({1})."
+	}
+
+	"CasterRemoveError"
+	{
+		"#format"	"{1:d}"
+		"da"		"Kunne ikke fjerne denne kommentator (AccountID: {1})."
+	}
+
+	"WhitelistNoFound"
+	{
+		"#format"	"{1:s}"
+		"da"		"Ikke på listen over autoriserede kommentatorer: {1}"
+	}
+
+	"WhitelistRemove"
+	{
+		"#format"	"{1:s}"
+		"da"		"Fjernet fra listen over autoriserede kommentatorer: {1}"
+	}
+
+	"WhitelistRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"da"		"En administrator fjernede dig fra listen over autoriserede kommentatorer ({1})."
+	}
+
+	"WhitelistRemoveError"
+	{
+		"#format"	"{1:d}"
+		"da"		"Kunne ikke tilbagekalde tilladelse til at kommentere (AccountID: {1})."
+	}
+
+	"MenuCastersList"
+	{
+		"da"		"Vælg en kommentator til at fjerne:"
+	}
+
+	"MenuWhitelistList"
+	{
+		"da"		"Vælg en spiller til at fjerne fra listen:"
+	}
+
+	"NoTargetsToRemove"
+	{
+		"da"		"Der er ingen spillere at fjerne."
+	}
+
+	"WhitelistReset"
+	{
+		"da"		"Listen over autoriserede kommentatorer er ryddet."
+	}
+
+	"SelfRegNoAdmin"
+	{
+		"da"		"Kun administratorer kan registrere andre spillere som kommentatorer."
+	}
+
+	"SelfRegDisabled"
+	{
+		"da"		"Kommentatorer kan ikke registrere sig."
+	}
+
+	"WhitelistEmpty"
+	{
+		"da"		"Listen over autoriserede kommentatorer er tom. Kontakt en administrator for at registrere."
+	}
+
+	"SelfRegWhitelistNotFound"
+	{
+		"da"		"Kun autoriserede kommentatorer kan tilmelde sig."
+	}
+
+	"SelfRegCasterFound"
+	{
+		"da"		"Du er allerede registreret som kommentator."
+	}
+
+	"SelfRegSuccess"
+	{
+		"da"		"Du er nu registreret som kommentator."
+	}
+
+	"CasterEmpty"
+	{
+		"da"		"Listen over kommentatorer er tom."
+	}
+
+	"UnRegCasterNonAdmin"
+	{
+		"da"		"Kun administratorer kan fjerne andre kommentatorer. Forlad kommentatortilstand: !uncast"
+	}
+
+	"KickSpecsAdmin"
+	{
+		"#format"	"{1:N}"
+		"da"		"Tilskuere fjernet af en administrator: {1}."
+	}
+
+	"KickSpecsConsole"
+	{
+		"da"		"Serveren fjernede seerne."
+	}
+
+	"KickSpecsVoteSpec"
+	{
+		"da"		"Tilskuere kan ikke stemme om at fjerne andre tilskuere."
+	}
+
+	"VoteInProgress"
+	{
+		"da"		"En afstemning er allerede i gang."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"da"		"Tid til næste afstemning: {1} s."
+	}
+
+	"KickSpecsVoteTitle"
+	{
+		"da"		"Fjern alle tilskuere uden admin, kommentator eller tilskuerimmunitet?"
+	}
+
+	"KickSpecsVoteSuccess"
+	{
+		"da"		"Seerne bliver fjernet fra serveren."
+	}
+
+	"KickSpecsReason"
+	{
+		"da"		"En administrator eller en vellykket afstemning fjernede tilskuerne."
+	}
+
+	"MenuActive"
+	{
+		"da"		"Aktive kommentatorer"
+	}
+
+	"MenuAllowed"
+	{
+		"da"		"Autoriserede kommentatorer"
+	}
+
+	"MenuRegister"
+	{
+		"da"		"Registrer"
+	}
+
+	"MenuAllow"
+	{
+		"da"		"Tilføj til listen"
+	}
+
+	"MenuList"
+	{
+		"da"		"Viser liste"
+	}
+
+	"MenuRemove"
+	{
+		"da"		"Fjern"
+	}
+
+	"MenuClear"
+	{
+		"da"		"Ryd liste"
+	}
+
+	"CasterTarget"
+	{
+		"da"		"<#userid|navn|SteamID>"
+	}
+
+	"ListCount"
+	{
+		"#format"	"{1:d}"
+		"da"		"Samlet: {1}"
+	}
+}

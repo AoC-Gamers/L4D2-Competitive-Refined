@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ua"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"ua"		"{blue}Використання{default}"
+	}
+
+	"NoSnoop"
+	{
+		"ua"		"Tank — {red}Не шпигуйте за іншою командою{default}!"
+	}
+
+	"BecomeSpectator"
+	{
+		"ua"		"{teamcolor}%N{default} → Глядачі!"
+	}
+
+	"WhileCapped"
+	{
+		"ua"		"{red}Ви не можете перейти до режиму глядача, коли прикріплені{default}!"
+	}
+
+	"FixBot"
+	{
+		"ua"		"{teamcolor}%N{default} — Регулювання кількості ботів"
+	}
+
+	"FixBotConsole"
+	{
+		"ua"		"Консоль: {red}Регулювання кількості ботів{default}"
+	}
+
+	"ValidTeams"
+	{
+		"ua"		"Команда: %d = Глядачі, %d = Вцілілі, %d = Заражені"
+	}
+
+	"CouldNotSwitched"
+	{
+		"ua"		"{teamcolor}%N{default} — Не можна міняти команди. Команда заповнена або немає бота, щоб замінити."
+	}
+
+	"SwapTargets"
+	{
+		"ua"		"<Гравець1> <Гравець2> ... <ГравецьN>"
+	}
+
+	"SwapTeam"
+	{
+		"ua"		"<Номер команди>"
+	}
+}

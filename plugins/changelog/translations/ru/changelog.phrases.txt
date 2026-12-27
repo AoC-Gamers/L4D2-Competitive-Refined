@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ViewChanges"
+	{
+		"#format"	"{1:s}"
+		"ru"		"{blue}[{green}ChangeLog{blue}]{default} Журнал изменений: {blue}{1}"
+	}
+}

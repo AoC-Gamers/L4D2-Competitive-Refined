@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ro"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"ro"		"{blue}Utilizare{default}"
+	}
+
+	"NoSnoop"
+	{
+		"ro"		"Tank — {red}Nu spionaţi cealaltă echipă{default}!"
+	}
+
+	"BecomeSpectator"
+	{
+		"ro"		"{teamcolor}%N{default} → Spectatori!"
+	}
+
+	"WhileCapped"
+	{
+		"ro"		"{red}Nu poți să treci în modul spectator în timp ce ești fixat{default}!"
+	}
+
+	"FixBot"
+	{
+		"ro"		"{teamcolor}%N{default} — Ajustarea numărului de roboți"
+	}
+
+	"FixBotConsole"
+	{
+		"ro"		"Consola: {red}Ajustarea numărului de roboți{default}"
+	}
+
+	"ValidTeams"
+	{
+		"ro"		"Echipă: %d = Spectatori, %d = Supraviețuitori, %d = Infectați"
+	}
+
+	"CouldNotSwitched"
+	{
+		"ro"		"{teamcolor}%N{default} — Nu se poate schimba echipa. Echipa este plină sau nu există un bot de înlocuit."
+	}
+
+	"SwapTargets"
+	{
+		"ro"		"<Jucător1> <Jucător2> ... <JucătorN>"
+	}
+
+	"SwapTeam"
+	{
+		"ro"		"<Numărul echipei>"
+	}
+}

@@ -1,0 +1,211 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"no"		"[{olive}CallVote{default}]"
+	}
+
+	"ValidClientOnly"
+	{
+		"no"		"Bare spillere kan starte en stemme."
+	}
+
+	"TryAgain"
+	{
+		"#format"	"{1:i}"
+		"no"		"Stemmen er ikke tilgjengelig {1} s."
+	}
+
+	"ChangeDifficulty"
+	{
+		"#format"	"{1:N},{2:s}"
+		"no"		"{green}{1}{default} — Avstemning: {olive}Endre vanskelighetsgrad{default}: {green}{2}{default}"
+	}
+
+	"ChangeMission"
+	{
+		"#format"	"{1:N},{2:s}"
+		"no"		"{green}{1}{default} — Avstemning: {olive}Bytt kampanje{default}: {green}{2}{default}"
+	}
+
+	"ChangeChapter"
+	{
+		"#format"	"{1:N},{2:s}"
+		"no"		"{green}{1}{default} — Avstemning: {olive}Endre kapittel{default}: {green}{2}{default}"
+	}
+
+	"ChangeAllTalk"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"no"		"{green}{1}{default} startet en avstemning for {olive}{2}{default}: {green}{3}{default}"
+	}
+
+	"VoteDisabled"
+	{
+		"no"		"{red}Denne typen avstemning er deaktivert{default}."
+	}
+
+	"SourceTVKick"
+	{
+		"no"		"{olive}SourceTV{default}: {red}Denne boten kan ikke fjernes fra serveren{default}."
+	}
+
+	"BotKick"
+	{
+		"no"		"{red}Du kan ikke fjerne bots fra serveren{default}."
+	}
+
+	"KickSelf"
+	{
+		"no"		"{red}Du kan ikke kaste ut deg selv{default}."
+	}
+
+	"KickDifferentTeam"
+	{
+		"no"		"{red}Du kan bare stemme for å fjerne en spiller fra ditt eget lag{default}."
+	}
+
+	"Immunity"
+	{
+		"no"		"{red}Du kan ikke fjerne denne spilleren fra serveren{default}."
+	}
+
+	"ImmunityTarget"
+	{
+		"#format"	"{1:N}"
+		"no"		"{1} — {red}Forsøkte å fjerne deg fra serveren{default}."
+	}
+
+	"SpecVote"
+	{
+		"no"		"{olive}Tilskuere kan ikke starte en avstemning{default}."
+	}
+
+	"SameDifficulty"
+	{
+		"no"		"Vanskeligheten er allerede satt til dette nivået"
+	}
+
+	"VoteCastAnon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"no"		"{olive}{1}{default}: {2}"
+	}
+
+	"VoteCast"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"no"		"{green}{1}{default} ({olive}{2}{default}): {3}"
+	}
+
+	"InvalidTarget"
+	{
+		"no"		"Ugyldig spiller valgt for fjerning"
+	}
+
+	"VoteNotAllowedInGameMode"
+	{
+		"no"		"Denne avstemningen er deaktivert i denne spillmodusen"
+	}
+
+	"KickVote"
+	{
+		"#format"	"{1:N},{2:N}"
+		"no"		"{green}{1}{default} — Avstemning: {olive}Kast ut:{default} {green}{2}{default}"
+	}
+
+	"RestartVote"
+	{
+		"#format"	"{1:N},{2:s}"
+		"no"		"{green}{1}{default} — Avstemning: {olive}{2}{default}"
+	}
+
+	"LobbyVote"
+	{
+		"#format"	"{1:N}"
+		"no"		"{green}{1}{default} — Avstemning: {olive}Tilbake til lobbyen{default}"
+	}
+
+	"AllTalkLabel"
+	{
+		"no"		"AllTalk (På / Av)"
+	}
+
+	"StateEnabled"
+	{
+		"no"		"På"
+	}
+
+	"StateDisabled"
+	{
+		"no"		"Av"
+	}
+
+	"RestartCampaignLabel"
+	{
+		"no"		"Oppstart av kampanjen"
+	}
+
+	"RestartRoundLabel"
+	{
+		"no"		"Begynn omgangen på nytt"
+	}
+
+	"RestartChapterLabel"
+	{
+		"no"		"Å starte igjen kapittel"
+	}
+
+	"RestartGameLabel"
+	{
+		"no"		"Start spillet på nytt"
+	}
+
+	"TeamSurvivor"
+	{
+		"no"		"Overlevende"
+	}
+
+	"TeamInfected"
+	{
+		"no"		"Smittede"
+	}
+
+	"TeamSpectator"
+	{
+		"no"		"Tilskuer"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"no"		"{1} | Installasjonsmodus: {2} | API-versjon: {3}"
+	}
+
+	"LocalizerStart"
+	{
+		"no"		"Konvertere språkfiler…"
+	}
+
+	"LocalizerWait"
+	{
+		"no"		"Serveren kan fryse kortvarig."
+	}
+
+	"LocalizerOnce"
+	{
+		"no"		"Dette skjer bare en gang."
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"no"		"Filer som skal behandles: {1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"no"		"Dekodert [{1}/{2}]: {3}"
+	}
+}

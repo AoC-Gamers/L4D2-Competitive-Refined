@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"no"		"[{olive}!{default}]"
+	}
+
+	"WrongTeamDuringOrganization"
+	{
+		"no"		"{green}Lag blir dannet{default}. Hold deg i tilskuermodus."
+	}
+
+	"TeamsOrganizationFinished"
+	{
+		"no"		"{green}Tiden for å organisere lag er ute{default}."
+	}
+
+	"WaitingForSurvivorsList"
+	{
+		"no"		"Manglende spillere ({blue}Overlevende{default}): {blue}%s{default}."
+	}
+
+	"WaitingForInfectedList"
+	{
+		"no"		"Manglende spillere ({red}Smittede{default}): {red}%s{default}."
+	}
+
+	"MissingSurvivorsAfterOrganization"
+	{
+		"no"		"Spillerne mangler fortsatt ({blue}Overlevende{default}): {blue}%s{default}."
+	}
+
+	"MissingInfectedAfterOrganization"
+	{
+		"no"		"Spillerne mangler fortsatt ({red}Smittede{default}): {red}%s{default}."
+	}
+}

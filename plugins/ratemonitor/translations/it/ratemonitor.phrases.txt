@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"RateChange"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:s}"
+		"it"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Impostazioni di rete modificate: {teamcolor}{2}/{3}/{4} {default}→ {teamcolor}{5}/{6}/{7} {olive}{8}"
+	}
+
+	"RateInitial"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d}"
+		"it"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Impostazioni della rete {teamcolor}{2}/{3}/{4}"
+	}
+
+	"RestoreRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"it"		"{default}<{olive}Rates{default}> Ripristina le impostazioni di rete: {teamcolor}{1}/{2}/{3}"
+	}
+
+	"RestoreKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"it"		"Ripristina i tassi precedenti: {1}/{2}/{3}"
+	}
+
+	"RateList"
+	{
+		"it"		"Impostazioni della rete"
+	}
+
+	"InvalidRates"
+	{
+		"it"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Impostazioni di rete non valide: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"InvalidChange"
+	{
+		"it"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Modifica non autorizzata delle impostazioni della rete durante il gioco: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateSpectator"
+	{
+		"it"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Spettatori (Impostazioni di rete non valide): {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateKick"
+	{
+		"it"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Eliminato per impostazioni di rete non valide: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateChangeKick"
+	{
+		"it"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Eliminato per modificare le impostazioni di rete: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"BadDigits"
+	{
+		"it"		"[Invalido cmd/upd]"
+	}
+
+	"LowRates"
+	{
+		"it"		"[Troppo basso cmd/update/rate]"
+	}
+
+	"ChangeCount"
+	{
+		"#format"	"{1:d},{2:d}"
+		"it"		"[{1}/{2}]"
+	}
+
+	"AdjustRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"it"		"{default}<{olive}Rates{default}> Impostare le tariffe di rete al di sopra {olive}{1}/{2}/{3}"
+	}
+
+	"AdjustRatesDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"it"		"{default}<{olive}Rates{default}> Impostare le tariffe di rete al di sopra {olive}{1}/{2}/{3} (Utilizzare solo cifre)"
+	}
+
+	"AdjustKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"it"		"Impostare le tariffe di rete al di sopra {1}/{2}/{3}"
+	}
+
+	"AdjustKickDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"it"		"Impostare le tariffe di rete al di sopra {1}/{2}/{3} (Utilizzare solo cifre)"
+	}
+}

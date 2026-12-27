@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"RateChange"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:s}"
+		"lt"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Perkelti tinklo nustatymai: {teamcolor}{2}/{3}/{4} {default}→ {teamcolor}{5}/{6}/{7} {olive}{8}"
+	}
+
+	"RateInitial"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d}"
+		"lt"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Tinklo nustatymai {teamcolor}{2}/{3}/{4}"
+	}
+
+	"RestoreRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lt"		"{default}<{olive}Rates{default}> Atkurti tinklo nustatymus: {teamcolor}{1}/{2}/{3}"
+	}
+
+	"RestoreKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lt"		"Atkurkite ankstesnius tarifus. Naudokite tik skaitmenis: {1}/{2}/{3}"
+	}
+
+	"RateList"
+	{
+		"lt"		"Tinklo nustatymai"
+	}
+
+	"InvalidRates"
+	{
+		"lt"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Neįgalios tinklo nustatymai: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"InvalidChange"
+	{
+		"lt"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Neįgaliotas tinklo nustatymų pakeitimas žaidimo metu: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateSpectator"
+	{
+		"lt"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Žiūrovai (Neįgalios tinklo nustatymai): {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateKick"
+	{
+		"lt"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Ištrintas dėl neteisingų tinklo nustatymų: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateChangeKick"
+	{
+		"lt"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Ištrintas dėl tinklo nustatymų keitimo: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"BadDigits"
+	{
+		"lt"		"[Negaliojantis cmd/upd]"
+	}
+
+	"LowRates"
+	{
+		"lt"		"[Per mažai cmd/update/rate]"
+	}
+
+	"ChangeCount"
+	{
+		"#format"	"{1:d},{2:d}"
+		"lt"		"[{1}/{2}]"
+	}
+
+	"AdjustRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lt"		"{default}<{olive}Rates{default}> Nustatykite tinklo tarifus aukščiau {olive}{1}/{2}/{3}"
+	}
+
+	"AdjustRatesDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lt"		"{default}<{olive}Rates{default}> Nustatykite tinklo tarifus aukščiau {olive}{1}/{2}/{3} (Naudokite tik skaitmenis)"
+	}
+
+	"AdjustKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lt"		"Nustatykite tinklo tarifus aukščiau {1}/{2}/{3}"
+	}
+
+	"AdjustKickDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lt"		"Nustatykite tinklo tarifus aukščiau {1}/{2}/{3} (Naudokite tik skaitmenis)"
+	}
+}

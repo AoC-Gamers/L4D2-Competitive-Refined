@@ -1,5 +1,9 @@
 # L4D2 - Fix team shuffle changelog
 
+## 1.1.9 — 2026-12-26
+
+- Add 27 languages for all 7 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 1.1.8 — 2026-12-26
 
 - Clarify messages about where players should wait while teams are being arranged. Install the updated Brazilian Portuguese phrase file with the plugin.

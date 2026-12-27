@@ -1,4 +1,4 @@
-#define PLUGIN_VERSION "1.3.4"
+#define PLUGIN_VERSION "1.3.5"
 
 #pragma semicolon 1
 #pragma newdecls required

@@ -1,0 +1,34 @@
+"Phrases"
+{
+	"CoopSlot"
+	{
+		"#format"	"{1:d},{2:d}"
+		"pl"		"[Tankifier] Coop · Tank #{1} | Wartość progowa: {2}"
+	}
+
+	"NoCoopDecision"
+	{
+		"pl"		"[Tankifier] Coop · Tank — Nie podjęta decyzja"
+	}
+
+	"ProfilerUsage"
+	{
+		"pl"		"[SM] Użycie: sm_tank_witch_debug_profiler <Powtórzenia>"
+	}
+
+	"RulesReloaded"
+	{
+		"pl"		"[Tankifier] Zasady przeładowane do następnej korekty (flow)."
+	}
+
+	"RulesMissing"
+	{
+		"pl"		"[Tankifier] Versus — Nie załadowano niestandardowych reguł."
+	}
+
+	"CoopRoster"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:d},{9:d}"
+		"pl"		"[Tankifier] Gracze {1}, Wskaźnik {2}. Następny: {3}{4}{5} (Po tym Tank {6}{7}{8}), Wartość progowa: {9}"
+	}
+}

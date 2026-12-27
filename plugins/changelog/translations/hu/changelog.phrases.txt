@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ViewChanges"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{blue}[{green}ChangeLog{blue}]{default} Változási napló: {blue}{1}"
+	}
+}

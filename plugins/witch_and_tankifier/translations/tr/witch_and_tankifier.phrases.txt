@@ -1,0 +1,34 @@
+"Phrases"
+{
+	"CoopSlot"
+	{
+		"#format"	"{1:d},{2:d}"
+		"tr"		"[Tankifier] Coop · Tank #{1} | Sınır: {2}"
+	}
+
+	"NoCoopDecision"
+	{
+		"tr"		"[Tankifier] Coop · Tank — Karar beklemiyor"
+	}
+
+	"ProfilerUsage"
+	{
+		"tr"		"[SM] Kullanım: sm_tank_witch_debug_profiler <Tekrarlar>"
+	}
+
+	"RulesReloaded"
+	{
+		"tr"		"[Tankifier] Bir sonraki ayarlama için yeniden yüklenen kurallar (flow)."
+	}
+
+	"RulesMissing"
+	{
+		"tr"		"[Tankifier] Versus — Özel kurallar yüklenmedi. Yol ve sunucu günlüğünü kontrol edin."
+	}
+
+	"CoopRoster"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:d},{9:d}"
+		"tr"		"[Tankifier] Oyuncular {1}, İndeks {2}. Sıradaki: {3}{4}{5} (Sonra Tank {6}{7}{8}), Sınır: {9}"
+	}
+}

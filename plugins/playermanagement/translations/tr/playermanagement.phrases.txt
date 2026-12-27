@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"tr"		"{blue}Kullanım{default}"
+	}
+
+	"NoSnoop"
+	{
+		"tr"		"Tank — {red}Diğer takımı gözetleme{default}!"
+	}
+
+	"BecomeSpectator"
+	{
+		"tr"		"{teamcolor}%N{default} → İzleyiciler!"
+	}
+
+	"WhileCapped"
+	{
+		"tr"		"{red}Sıkıştırılmışken izleyici moduna geçemezsiniz{default}!"
+	}
+
+	"FixBot"
+	{
+		"tr"		"{teamcolor}%N{default} — Bot sayısını ayarlamak"
+	}
+
+	"FixBotConsole"
+	{
+		"tr"		"Konsol: {red}Bot sayısını ayarlamak{default}"
+	}
+
+	"ValidTeams"
+	{
+		"tr"		"Takım: %d = İzleyiciler, %d = Hayatta Kalanlar, %d = Enfekteler"
+	}
+
+	"CouldNotSwitched"
+	{
+		"tr"		"{teamcolor}%N{default} — Takım değiştirilemiyor. Takım dolu ya da değiştirmek için bot yok."
+	}
+
+	"SwapTargets"
+	{
+		"tr"		"<Oyuncu1> <Oyuncu2> ... <OyuncuN>"
+	}
+
+	"SwapTeam"
+	{
+		"tr"		"<Takım numarası>"
+	}
+}

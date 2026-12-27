@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"de"		"Sie haben keinen Zugriff auf diesen Befehl."
+	}
+
+	"AttributesUsage"
+	{
+		"de"		"Syntax: sm_weapon_attributes [Waffe]."
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"de"		"{blue}[{default}Melee · {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"de"		"{blue}[{default}Waffe · {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"de"		"Ungültiger Waffenname: {1}."
+	}
+
+	"Damage"
+	{
+		"de"		"Schaden"
+	}
+
+	"Bullets"
+	{
+		"de"		"Kugeln"
+	}
+
+	"Clip Size"
+	{
+		"de"		"Magazingröße"
+	}
+
+	"Default Clip"
+	{
+		"de"		"Standardmaß der Magazine"
+	}
+
+	"Bucket"
+	{
+		"de"		"Waffenplatz"
+	}
+
+	"Tier"
+	{
+		"de"		"Waffe (Tier)"
+	}
+
+	"Max player speed"
+	{
+		"de"		"Höchstgeschwindigkeit des Spielers"
+	}
+
+	"Spread per shot"
+	{
+		"de"		"Streuung / Schuss"
+	}
+
+	"Max spread"
+	{
+		"de"		"Streuung (max)"
+	}
+
+	"Spread decay"
+	{
+		"de"		"Streuung ↓ / s"
+	}
+
+	"Min ducking spread"
+	{
+		"de"		"Streuung (min, geduckt)"
+	}
+
+	"Min standing spread"
+	{
+		"de"		"Streuung (min, stehend)"
+	}
+
+	"Min in air spread"
+	{
+		"de"		"Streuung (min, in der Luft)"
+	}
+
+	"Max movement spread"
+	{
+		"de"		"Streuung (max, in Bewegung)"
+	}
+
+	"Penetration num layers"
+	{
+		"de"		"Anzahl der durchdrungenen Schichten"
+	}
+
+	"Penetration power"
+	{
+		"de"		"Durchdringungskraft"
+	}
+
+	"Penetration max dist"
+	{
+		"de"		"Höchstdurchdringungsdistanz"
+	}
+
+	"Char penetration max dist"
+	{
+		"de"		"Höchstdurchdringende Entfernung durch Zeichen"
+	}
+
+	"Range"
+	{
+		"de"		"Reichweite"
+	}
+
+	"Range modifier"
+	{
+		"de"		"Reichweite (×)"
+	}
+
+	"Cycle time"
+	{
+		"de"		"Zeit zwischen den Schüssen"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"de"		"Streuung ↕"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"de"		"Streuung ↔"
+	}
+
+	"Vertical punch"
+	{
+		"de"		"Rückstoß ↕"
+	}
+
+	"Horizontal punch"
+	{
+		"de"		"Rückstoß ↔"
+	}
+
+	"Gain range"
+	{
+		"de"		"Reichweite (+)"
+	}
+
+	"Reload duration"
+	{
+		"de"		"Nachladen · Zeit"
+	}
+
+	"Tank damage multiplier"
+	{
+		"de"		"Tank · Schadensmultiplikator"
+	}
+
+	"Reload duration multiplier"
+	{
+		"de"		"Multiplikator für die Neuladenzeit"
+	}
+
+	"Damage flags"
+	{
+		"de"		"Schaden (flags)"
+	}
+
+	"Rumble effect"
+	{
+		"de"		"Schwingungseffekt"
+	}
+
+	"Decapitates"
+	{
+		"de"		"Kann enthaupten"
+	}
+
+	"Refire delay"
+	{
+		"de"		"Verzögerung zwischen den Schüssen"
+	}
+
+	"Weapon idle time"
+	{
+		"de"		"Waffenstillstand"
+	}
+
+	"AttrTrue"
+	{
+		"de"		"Ja"
+	}
+
+	"AttrFalse"
+	{
+		"de"		"Nein"
+	}
+}

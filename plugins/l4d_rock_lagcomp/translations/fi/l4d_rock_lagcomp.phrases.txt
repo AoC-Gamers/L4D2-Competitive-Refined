@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"RockRange"
+	{
+		"#format"	"{1:s},{2:.2f}"
+		"fi"		"Ase: {1} | Kantama: {2}"
+	}
+
+	"RockHealth"
+	{
+		"#format"	"{1:d}"
+		"fi"		"Kivi HP: {1}%%"
+	}
+}

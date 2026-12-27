@@ -1,0 +1,307 @@
+"Phrases"
+{
+	"Prefix"
+	{
+		"lt"		"{blue}[{default}Caster{blue}]{default}"
+	}
+
+	"Use"
+	{
+		"lt"		"Naudojimas"
+	}
+
+	"ForbidAddons"
+	{
+		"lt"		"Komentatorių priedai: {green}Išjungta{default}."
+	}
+
+	"AllowAddons"
+	{
+		"lt"		"Komentatorių priedai: {green}Įjungta{default}."
+	}
+
+	"Reconnect"
+	{
+		"lt"		"Susijungimas su serveriu 3 s."
+	}
+
+	"CasterReconnect"
+	{
+		"lt"		"Atnaujinti ryšį, kad būtų galima taikyti naujus komentatorių nustatymus."
+	}
+
+	"CasterPlay"
+	{
+		"lt"		"Pasitraukite iš komentatorių režimo prieš pradėdami žaisti."
+	}
+
+	"UseNoCast"
+	{
+		"lt"		"Palikite komentatorių režimą: {green}!uncast{default}"
+	}
+
+	"AuthIdError"
+	{
+		"#format"	"{1:s}"
+		"lt"		"Neteisingas Steam paskyros ID ({1}). Palaukite, kol žaidėjas baigia prisijungti."
+	}
+
+	"CasterFound"
+	{
+		"#format"	"{1:s}"
+		"lt"		"Jau užsiregistravęs komentatoriumi: {1}"
+	}
+
+	"CasterReg"
+	{
+		"#format"	"{1:s}"
+		"lt"		"Užregistruotas kaip komentatorius: {1}"
+	}
+
+	"CasterRegFrom"
+	{
+		"#format"	"{1:N}"
+		"lt"		"Administratorius užregistravo jus kaip komentatorių ({1})."
+	}
+
+	"CasterRegError"
+	{
+		"#format"	"{1:d}"
+		"lt"		"Negalėta užregistruoti šio komentatoriaus (AccountID: {1})."
+	}
+
+	"WhitelistFound"
+	{
+		"#format"	"{1:s}"
+		"lt"		"Jau įgaliota pateikti pastabas: {1}"
+	}
+
+	"WhitelistReg"
+	{
+		"#format"	"{1:s}"
+		"lt"		"Pridėta prie įgaliotų komentatorių sąrašo: {1}"
+	}
+
+	"WhitelistRegFrom"
+	{
+		"#format"	"{1:N}"
+		"lt"		"Administratorius pridėjo jus į autorizuotų komentatorių sąrašą ({1})."
+	}
+
+	"WhitelistRegError"
+	{
+		"#format"	"{1:d}"
+		"lt"		"Negaliu leisti šio komentatoriaus (AccountID: {1})."
+	}
+
+	"MenuPlayersList"
+	{
+		"lt"		"Pasirinkite registracijos žaidėją:"
+	}
+
+	"ListPrinted"
+	{
+		"lt"		"Sąrašas buvo išsiųstas į jūsų konsolę."
+	}
+
+	"CasterReset"
+	{
+		"lt"		"Komentatorių sąrašas išvalytas."
+	}
+
+	"CasterNoFound"
+	{
+		"#format"	"{1:s}"
+		"lt"		"Neįregistruotas kaip komentatorius: {1}"
+	}
+
+	"CasterRemove"
+	{
+		"#format"	"{1:s}"
+		"lt"		"Išbrauktas iš komentatorių sąrašo: {1}"
+	}
+
+	"CasterRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"lt"		"Administratorius pašalino jus iš komentatorių sąrašo ({1})."
+	}
+
+	"CasterRemoveError"
+	{
+		"#format"	"{1:d}"
+		"lt"		"Negalima pašalinti šio komentatoriaus (AccountID: {1})."
+	}
+
+	"WhitelistNoFound"
+	{
+		"#format"	"{1:s}"
+		"lt"		"Nėra įgaliotų komentatorių sąraše: {1}"
+	}
+
+	"WhitelistRemove"
+	{
+		"#format"	"{1:s}"
+		"lt"		"Išbrauktas iš įgaliotų komentatorių sąrašo: {1}"
+	}
+
+	"WhitelistRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"lt"		"Administratorius pašalino jus iš autorizuotų komentatorių sąrašo ({1})."
+	}
+
+	"WhitelistRemoveError"
+	{
+		"#format"	"{1:d}"
+		"lt"		"Negalėjo atšaukti leidimo komentuoti (AccountID: {1})."
+	}
+
+	"MenuCastersList"
+	{
+		"lt"		"Pasirinkite komentatorių ištrinti:"
+	}
+
+	"MenuWhitelistList"
+	{
+		"lt"		"Pasirinkite žaidėją iš sąrašo:"
+	}
+
+	"NoTargetsToRemove"
+	{
+		"lt"		"Nėra žaidėjų pašalinti."
+	}
+
+	"WhitelistReset"
+	{
+		"lt"		"Autorizuotų komentatorių sąrašas išvalytas."
+	}
+
+	"SelfRegNoAdmin"
+	{
+		"lt"		"Tik administratoriai gali užregistruoti kitus žaidėjus kaip komentatorius."
+	}
+
+	"SelfRegDisabled"
+	{
+		"lt"		"Komentatoriai negali registruotis."
+	}
+
+	"WhitelistEmpty"
+	{
+		"lt"		"Autorizuotų komentatorių sąrašas tuščias. Registruotis kreipkitės į administratorių."
+	}
+
+	"SelfRegWhitelistNotFound"
+	{
+		"lt"		"Galite užsiregistruoti tik įgalioti komentatoriai."
+	}
+
+	"SelfRegCasterFound"
+	{
+		"lt"		"Jūs jau užsiregistravote kaip komentatorius."
+	}
+
+	"SelfRegSuccess"
+	{
+		"lt"		"Jūs jau užsiregistravę komentatoriumi."
+	}
+
+	"CasterEmpty"
+	{
+		"lt"		"Komentatorių sąrašas tuščias."
+	}
+
+	"UnRegCasterNonAdmin"
+	{
+		"lt"		"Tik administratoriai gali pašalinti kitus komentatorius. Palikite komentatorių režimą: !uncast"
+	}
+
+	"KickSpecsAdmin"
+	{
+		"#format"	"{1:N}"
+		"lt"		"Stebėtojai, kuriuos pašalino administratorius: {1}."
+	}
+
+	"KickSpecsConsole"
+	{
+		"lt"		"Serverius pašalino žiūrovus."
+	}
+
+	"KickSpecsVoteSpec"
+	{
+		"lt"		"Žiūrovai negali balsuoti dėl kitų žiūrovų pašalinimo."
+	}
+
+	"VoteInProgress"
+	{
+		"lt"		"Balsavimas jau vyksta."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"lt"		"Laikas iki kito balsavimo: {1} s."
+	}
+
+	"KickSpecsVoteTitle"
+	{
+		"lt"		"Išbraukti visus žiūrovus be admin, komentatorių ar žiūrovų imunitetą?"
+	}
+
+	"KickSpecsVoteSuccess"
+	{
+		"lt"		"Žiūrovai bus pašalinti iš serverio."
+	}
+
+	"KickSpecsReason"
+	{
+		"lt"		"Administratorius arba sėkmingas balsavimas pašalino žiūrovus."
+	}
+
+	"MenuActive"
+	{
+		"lt"		"Aktyvūs komentatoriai"
+	}
+
+	"MenuAllowed"
+	{
+		"lt"		"Autorizuoti komentatoriai"
+	}
+
+	"MenuRegister"
+	{
+		"lt"		"Registruoti"
+	}
+
+	"MenuAllow"
+	{
+		"lt"		"Pridėti į sąrašą"
+	}
+
+	"MenuList"
+	{
+		"lt"		"Parodyti sąrašą"
+	}
+
+	"MenuRemove"
+	{
+		"lt"		"Ištrinti"
+	}
+
+	"MenuClear"
+	{
+		"lt"		"Išvalyti sąrašą"
+	}
+
+	"CasterTarget"
+	{
+		"lt"		"<#userid|Pavadinimas|SteamID>"
+	}
+
+	"ListCount"
+	{
+		"#format"	"{1:d}"
+		"lt"		"Bendra: {1}"
+	}
+}

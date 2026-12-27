@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"SetSpeedUsage"
+	{
+		"tr"		"Kullanım: sm_set_specspeed_multi # (Öntanımlı değer: 1.0)"
+	}
+
+	"IncrementUsage"
+	{
+		"tr"		"Kullanım: sm_set_specspeed_increment # (Öntanımlı değer: 0.1)"
+	}
+
+	"VerticalUsage"
+	{
+		"tr"		"Kullanım: sm_set_vertical_increment # (Öntanımlı değer: 450.0)"
+	}
+}

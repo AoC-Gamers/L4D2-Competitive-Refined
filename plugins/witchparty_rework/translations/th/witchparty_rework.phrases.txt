@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"[{olive}WitchParty{default}]"
+	}
+
+	"HealthLimitReached"
+	{
+		"th"		"คุณถึงขีดความแข็งแรง."
+	}
+
+	"Health"
+	{
+		"th"		"โบนัสสุขภาพ: [{blue}+%d{default}] ถาวร + [{blue}+%d{default}] ชั่วคราว"
+	}
+
+	"Incapacitated"
+	{
+		"th"		"{red}Incap{default} → Witch ×{red}%d{default}"
+	}
+
+	"AllWitchesKilled"
+	{
+		"th"		"Witch — ได้หมดแล้ว."
+	}
+
+	"WitchSpawned"
+	{
+		"th"		"Witch — ปรากฏตัวแล้ว."
+	}
+
+	"TankSpawned"
+	{
+		"th"		"Tank — ปรากฏตัวแล้ว. Witch — {red}ได้หมดแล้ว{default}."
+	}
+}

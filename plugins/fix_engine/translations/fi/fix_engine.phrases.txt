@@ -1,0 +1,26 @@
+"Phrases"
+{
+	"LadderSpeed"
+	{
+		"#format"	"{1:N},{2:s}"
+		"fi"		"{1} ({2}) — Yritys hyödyntää tikkaiden nopeusvirhettä."
+	}
+
+	"FallDamage"
+	{
+		"#format"	"{1:N},{2:s}"
+		"fi"		"{1} ({2}) — Epäillään ötökän käyttöä putoamisvaurioiden välttämiseksi."
+	}
+
+	"HealthBoost"
+	{
+		"#format"	"{1:N},{2:s}"
+		"fi"		"{1} ({2}) — Yritys hyödyntää virhettä terveyden saamiseksi."
+	}
+
+	"LadderReload"
+	{
+		"#format"	"{1:N},{2:s}"
+		"fi"		"{1} ({2}) — Yritys käyttää vikoja ladatakseen tikkaat uudelleen."
+	}
+}

@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"vi"		"[MI] MapInfo: Không có sẵn."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"vi"		"[MI] Được cập nhật: {1}."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"vi"		"[MI] Không thể lưu: {1}."
+	}
+
+	"PositionInGame"
+	{
+		"vi"		"Lệnh này sẽ lưu vị trí của bạn."
+	}
+
+	"PointLocation"
+	{
+		"vi"		"[MI] Đi đến các bộ dụng cụ sơ cứu và chỉ định loại vị trí: start_point / end_point"
+	}
+
+	"StartDistance"
+	{
+		"vi"		"[MI] Di chuyển một vài bước ra khỏi bộ dụng cụ sơ cứu và lặp lại lệnh để thiết lập khoảng cách (start_dist)."
+	}
+
+	"EndDistance"
+	{
+		"vi"		"[MI] Đi đến điểm xa nhất trong phòng an toàn và lặp lại lệnh để thiết lập khoảng cách (end_dist)."
+	}
+
+	"PointType"
+	{
+		"vi"		"Xác định loại vị trí: start_point, end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"vi"		"[MI] Đi đến điểm xa nhất trong phòng an toàn và lặp lại lệnh để thiết lập khoảng cách (start_extra_dist)."
+	}
+}

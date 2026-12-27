@@ -1,0 +1,39 @@
+"Phrases"
+{
+	"WelcomeServer"
+	{
+		"#format"	"{1:s}"
+		"lt"		"/| --> Sveiki atvykę {1} <--"
+	}
+
+	"SoundsChecked"
+	{
+		"lt"		"| Jūsų garso failai buvo patikrinti."
+	}
+
+	"FairPlay"
+	{
+		"lt"		"| Žaisk sąžiningai."
+	}
+
+	"EnjoyStay"
+	{
+		"lt"		"| Mėgink žaidimą!"
+	}
+
+	"CheckEveryone"
+	{
+		"lt"		"Patikrinu visų žaidėjų failus!"
+	}
+
+	"CheckPlayer"
+	{
+		"#format"	"{1:N},{2:d}"
+		"lt"		"Žaidėjo failų tikrinimas: {1} ({2})"
+	}
+
+	"SoundMServer"
+	{
+		"lt"		"Serverius, apsaugotas SoundM"
+	}
+}

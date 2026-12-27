@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"sv"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}Felet{default} — Kan inte identifiera närstridsvapenskriptet."
+	}
+}

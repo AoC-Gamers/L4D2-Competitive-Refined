@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"el"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"el"		"Κουτί καυσίμου έξω από την περιοχή παιχνιδιού: {orange}Καίγεται{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"el"		"Κουτί καυσίμου έξω από την περιοχή παιχνιδιού: {orange}Καίγεται{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"el"		"{orange}Επιτεύχθηκε όριο{default}. Δεν θα καίγονται πια κουτιά καυσίμου."
+	}
+}

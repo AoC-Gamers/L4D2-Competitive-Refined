@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"no"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— Fjernet for svindel (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"no"		"Fjernet for svindel."
+	}
+
+	"TextureMissing"
+	{
+		"no"		"Manglende klientvariabel: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"no"		"Ugyldig verdi returnert for mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"no"		"Din klient blokkerer forespørsler for mat_texture_list."
+	}
+}

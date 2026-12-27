@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"no"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"no"		"Brensel kan utenfor spilleområdet: {orange}I brann{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"no"		"Brensel kan utenfor spilleområdet: {orange}I brann{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"no"		"{orange}Grensen er nådd{default}. Ingen mer brensel kanner vil bli satt i brann."
+	}
+}

@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"RateChange"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:s}"
+		"el"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Αλλαγμένες ρυθμίσεις δικτύου: {teamcolor}{2}/{3}/{4} {default}→ {teamcolor}{5}/{6}/{7} {olive}{8}"
+	}
+
+	"RateInitial"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d}"
+		"el"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Ρυθμίσεις δικτύου {teamcolor}{2}/{3}/{4}"
+	}
+
+	"RestoreRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"el"		"{default}<{olive}Rates{default}> Επαναφορά των ρυθμίσεων δικτύου: {teamcolor}{1}/{2}/{3}"
+	}
+
+	"RestoreKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"el"		"Επαναφέρει τις προηγούμενες τιμές: {1}/{2}/{3}"
+	}
+
+	"RateList"
+	{
+		"el"		"Ρυθμίσεις δικτύου"
+	}
+
+	"InvalidRates"
+	{
+		"el"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Μη έγκυρες ρυθμίσεις δικτύου: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"InvalidChange"
+	{
+		"el"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Μη εξουσιοδοτημένη αλλαγή στις ρυθμίσεις δικτύου κατά τη διάρκεια του παιχνιδιού: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateSpectator"
+	{
+		"el"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Θεατές (Μη έγκυρες ρυθμίσεις δικτύου): {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateKick"
+	{
+		"el"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Εξαλείφθηκε για άκυρες ρυθμίσεις δικτύου: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateChangeKick"
+	{
+		"el"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Αφαίρεση για αλλαγή ρυθμίσεων δικτύου: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"BadDigits"
+	{
+		"el"		"[Αδυναμία cmd/upd]"
+	}
+
+	"LowRates"
+	{
+		"el"		"[Πολύ χαμηλά cmd/update/rate]"
+	}
+
+	"ChangeCount"
+	{
+		"#format"	"{1:d},{2:d}"
+		"el"		"[{1}/{2}]"
+	}
+
+	"AdjustRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"el"		"{default}<{olive}Rates{default}> Καθορίστε τις τιμές δικτύου πάνω {olive}{1}/{2}/{3}"
+	}
+
+	"AdjustRatesDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"el"		"{default}<{olive}Rates{default}> Καθορίστε τις τιμές δικτύου πάνω {olive}{1}/{2}/{3} (Χρησιμοποιήστε μόνο ψηφία)"
+	}
+
+	"AdjustKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"el"		"Καθορίστε τις τιμές δικτύου πάνω {1}/{2}/{3}"
+	}
+
+	"AdjustKickDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"el"		"Καθορίστε τις τιμές δικτύου πάνω {1}/{2}/{3} (Χρησιμοποιήστε μόνο ψηφία)"
+	}
+}

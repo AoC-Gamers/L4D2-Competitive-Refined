@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fr"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"fr"		"Boîte à carburant en dehors de la zone de jeu: {orange}En feu{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"fr"		"Boîte à carburant en dehors de la zone de jeu: {orange}En feu{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"fr"		"{orange}Limite atteinte{default}. On ne mettra plus le feu aux canettes de carburant."
+	}
+}

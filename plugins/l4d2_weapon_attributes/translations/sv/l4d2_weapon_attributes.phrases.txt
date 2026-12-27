@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"sv"		"Du har inte åtkomst till detta kommando."
+	}
+
+	"AttributesUsage"
+	{
+		"sv"		"Användning: sm_weapon_attributes [Vapen]."
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"sv"		"{blue}[{default}Melee · {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"sv"		"{blue}[{default}Vapen · {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"sv"		"Invalid vapennamn: {1}."
+	}
+
+	"Damage"
+	{
+		"sv"		"Skada"
+	}
+
+	"Bullets"
+	{
+		"sv"		"Skjutvapen"
+	}
+
+	"Clip Size"
+	{
+		"sv"		"Magasinstorlek"
+	}
+
+	"Default Clip"
+	{
+		"sv"		"Standardstorlek för magasinet"
+	}
+
+	"Bucket"
+	{
+		"sv"		"Vapenplats"
+	}
+
+	"Tier"
+	{
+		"sv"		"Vapen (Tier)"
+	}
+
+	"Max player speed"
+	{
+		"sv"		"Högsta spelarhastighet"
+	}
+
+	"Spread per shot"
+	{
+		"sv"		"Spridning / Skott"
+	}
+
+	"Max spread"
+	{
+		"sv"		"Spridning (max)"
+	}
+
+	"Spread decay"
+	{
+		"sv"		"Spridning ↓ / s"
+	}
+
+	"Min ducking spread"
+	{
+		"sv"		"Spridning (min, på huk)"
+	}
+
+	"Min standing spread"
+	{
+		"sv"		"Spridning (min, stående)"
+	}
+
+	"Min in air spread"
+	{
+		"sv"		"Spridning (min, i luften)"
+	}
+
+	"Max movement spread"
+	{
+		"sv"		"Spridning (max, i rörelse)"
+	}
+
+	"Penetration num layers"
+	{
+		"sv"		"Antal genomträngda lager"
+	}
+
+	"Penetration power"
+	{
+		"sv"		"Penetrationskraft"
+	}
+
+	"Penetration max dist"
+	{
+		"sv"		"Maximal penetrationsavstånd"
+	}
+
+	"Char penetration max dist"
+	{
+		"sv"		"Maximal genomträngningssträcka genom tecken"
+	}
+
+	"Range"
+	{
+		"sv"		"Räckvidd"
+	}
+
+	"Range modifier"
+	{
+		"sv"		"Räckvidd (×)"
+	}
+
+	"Cycle time"
+	{
+		"sv"		"Tiden mellan skotten"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"sv"		"Spridning ↕"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"sv"		"Spridning ↔"
+	}
+
+	"Vertical punch"
+	{
+		"sv"		"Rekyl ↕"
+	}
+
+	"Horizontal punch"
+	{
+		"sv"		"Rekyl ↔"
+	}
+
+	"Gain range"
+	{
+		"sv"		"Räckvidd (+)"
+	}
+
+	"Reload duration"
+	{
+		"sv"		"Ladda om · Tid"
+	}
+
+	"Tank damage multiplier"
+	{
+		"sv"		"Tank · Skador multiplikator"
+	}
+
+	"Reload duration multiplier"
+	{
+		"sv"		"Multiplikator för omladdningstider"
+	}
+
+	"Damage flags"
+	{
+		"sv"		"Skada (flags)"
+	}
+
+	"Rumble effect"
+	{
+		"sv"		"Vibrationseffekt"
+	}
+
+	"Decapitates"
+	{
+		"sv"		"Kan halshugga"
+	}
+
+	"Refire delay"
+	{
+		"sv"		"Försening mellan skotten"
+	}
+
+	"Weapon idle time"
+	{
+		"sv"		"Vapens tomgångstid"
+	}
+
+	"AttrTrue"
+	{
+		"sv"		"Ja"
+	}
+
+	"AttrFalse"
+	{
+		"sv"		"Nej"
+	}
+}

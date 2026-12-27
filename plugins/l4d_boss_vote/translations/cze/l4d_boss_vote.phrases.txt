@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"cze"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"cze"		"Tank/Witch — Hlasování není na této mapě k dispozici."
+	}
+
+	"Available"
+	{
+		"cze"		"Tank/Witch — Hlasování je možné pouze před začátkem kola (ReadyUp)."
+	}
+
+	"FirstRound"
+	{
+		"cze"		"Tank/Witch — Hlasování je možné pouze v prvním kole mapy."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"cze"		"Tank/Witch — Diváci nemohou hlasovat."
+	}
+
+	"CannotBeCalled"
+	{
+		"cze"		"Tank/Witch — Hlasování momentálně není k dispozici."
+	}
+
+	"Usage"
+	{
+		"cze"		"Použití: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"cze"		"{default}\"{blue}0{default}\" = {olive}Vypnuto{default}, \"{blue}-1{default}\" = {olive}Beze změny{default}."
+	}
+
+	"Invalid"
+	{
+		"cze"		"{olive}Neplatná procenta{default}."
+	}
+
+	"TankStatic"
+	{
+		"cze"		"Tank — Na této mapě je místo spawnu pevné."
+	}
+
+	"WitchStatic"
+	{
+		"cze"		"Witch — Na této mapě je místo spawnu pevné."
+	}
+
+	"TankBanned"
+	{
+		"cze"		"Tank — {blue}Toto procento není povoleno{default}."
+	}
+
+	"WitchBanned"
+	{
+		"cze"		"Witch — {blue}Toto procento není povoleno{default}."
+	}
+
+	"SetBosses"
+	{
+		"cze"		"Místa spawnu — Tank: %s, Witch: %s?"
+	}
+
+	"SetTank"
+	{
+		"cze"		"Místa spawnu — Tank: %s, Witch: Vypnuto?"
+	}
+
+	"SetOnlyTank"
+	{
+		"cze"		"Místo spawnu — Tank: %s?"
+	}
+
+	"SetWitch"
+	{
+		"cze"		"Místa spawnu — Tank: Vypnuto, Witch: %s?"
+	}
+
+	"SetOnlyWitch"
+	{
+		"cze"		"Místo spawnu — Witch: %s?"
+	}
+
+	"SetBossesDisabled"
+	{
+		"cze"		"Vypnout (Tank/Witch)?"
+	}
+
+	"SetTankDisabled"
+	{
+		"cze"		"Vypnout (Tank)?"
+	}
+
+	"SetWitchDisabled"
+	{
+		"cze"		"Vypnout (Witch)?"
+	}
+
+	"OnlyReadyUp"
+	{
+		"cze"		"Hlasování je možné pouze před začátkem kola (ReadyUp)."
+	}
+
+	"SettingBoss"
+	{
+		"cze"		"Tank/Witch — Místa spawnu…"
+	}
+
+	"SettingTank"
+	{
+		"cze"		"Tank — Místo spawnu…"
+	}
+
+	"SettingWitch"
+	{
+		"cze"		"Witch — Místo spawnu…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"cze"		"Tank/Witch — Vypnuto…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"cze"		"Příkaz není k dispozici na této mapě."
+	}
+
+	"TankSpawnStatic"
+	{
+		"cze"		"Tank — Na této mapě je místo spawnu pevné."
+	}
+
+	"PercentageInvalid"
+	{
+		"cze"		"{blue}Neplatné procento{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"cze"		"{blue}Toto procento není povoleno{default}."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"cze"		"Tank — Místo spawnu: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"cze"		"Witch — Na této mapě je místo spawnu pevné."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"cze"		"Witch — Místo spawnu: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"VoteInGame"
+	{
+		"cze"		"[Boss Vote] Použijte tento příkaz ve hře."
+	}
+}

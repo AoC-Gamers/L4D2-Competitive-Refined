@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"{blue}[{default}Slots{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"hu"		"[Slots] Biztos benne vagy a játékban."
+	}
+
+	"LimitSlotsAbove"
+	{
+		"hu"		"Játékoskorlát (max): {olive}%i{default}."
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"hu"		"{olive}{1}{default} — Játékoskorlát: {blue}{2}{default}"
+	}
+
+	"RequiredPlayers"
+	{
+		"hu"		"A férőhelyek száma nem lehet kevesebb a szükséges játékosok számánál."
+	}
+
+	"SlotsUsage"
+	{
+		"hu"		"Használat: {olive}!slots{default} <{olive}Szám{default}> {blue}|{default} Példaként: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"hu"		"A nézők nem szavazhatnak."
+	}
+
+	"LimitSlots"
+	{
+		"hu"		"Játékoskorlát → %s?"
+	}
+
+	"CannotBeStarted"
+	{
+		"hu"		"A szavazás jelenleg nem elérhető."
+	}
+
+	"LimitingSlots"
+	{
+		"hu"		"Játékoskorlát…"
+	}
+}

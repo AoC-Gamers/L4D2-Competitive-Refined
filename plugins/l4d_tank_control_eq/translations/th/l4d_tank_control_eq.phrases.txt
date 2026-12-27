@@ -1,0 +1,52 @@
+"Phrases"
+{
+	"TagRage"
+	{
+		"th"		"{red}<{default}Tank Rage{red}>"
+	}
+
+	"Refilled"
+	{
+		"th"		"{default}({green}%N{default}) {olive}การควบคุม {red}100％"
+	}
+
+	"RefilledBot"
+	{
+		"th"		"{olive}การควบคุม {red}100％"
+	}
+
+	"TagSelection"
+	{
+		"th"		"{red}<{default}Tank · การคัดเลือก{red}>"
+	}
+
+	"YouBecomeTank"
+	{
+		"th"		"{green}ต่อไป {default}({red}Tank{default}): คุณ!"
+	}
+
+	"BecomeTank"
+	{
+		"th"		"{red}Tank {default}— ต่อไป: {olive}%N{default}!"
+	}
+
+	"TagControl"
+	{
+		"th"		"{green}[{olive}Tank Control{green}]"
+	}
+
+	"InvalidTarget"
+	{
+		"th"		"{default}Tank — การโอนพนันล้มเหลว นักเตะอ่อนแอ"
+	}
+
+	"NoInfected"
+	{
+		"th"		"{olive}%N {default}— ส่งต่อ ✗ (ต้องการทีมงาน: ผู้ติดเชื้อ) (Tank)."
+	}
+
+	"HintText"
+	{
+		"th"		"การควบคุม: 100％"
+	}
+}

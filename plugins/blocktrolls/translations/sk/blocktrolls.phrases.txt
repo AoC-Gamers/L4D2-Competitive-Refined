@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sk"		"[{green}!{default}]"
+	}
+
+	"VotingNotEnabled"
+	{
+		"sk"		"Hlasovanie sa otvára po {olive}40 s{default}."
+	}
+
+	"NotConsoleVote"
+	{
+		"sk"		"[!] Pridajte sa k hre a hlasujte."
+	}
+
+	"NotSpectatorVote"
+	{
+		"sk"		"{olive}Diváci nemôžu hlasovať{default}."
+	}
+}

@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"it"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"it"		"Scavenge — Selezione modalità disabilitata"
+	}
+
+	"GameMode"
+	{
+		"it"		"Questo comando è disponibile solo in Scavenge."
+	}
+
+	"MenuTitle"
+	{
+		"it"		"Modalità di gioco:"
+	}
+
+	"ModeNoSupported"
+	{
+		"it"		"Modalità di gioco non supportata"
+	}
+
+	"Error_InvalidMode"
+	{
+		"it"		"Errore: Modalità di gioco invalida"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"it"		"Modalità cambiata a: {blue}{1}{default}"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"it"		"Cambiare la modalità di gioco → {1}?"
+	}
+
+	"VoteSpect"
+	{
+		"it"		"Gli spettatori non possono votare sul numero di round."
+	}
+
+	"VoteInProgress"
+	{
+		"it"		"La votazione è già in corso."
+	}
+
+	"MatchInProgress"
+	{
+		"it"		"Non puoi iniziare un voto durante la partita."
+	}
+
+	"Usage"
+	{
+		"it"		"Uso:"
+	}
+
+	"NoAccess"
+	{
+		"it"		"Non hai accesso a questo comando."
+	}
+
+	"VotePassed"
+	{
+		"it"		"Cambiare la modalità di gioco…"
+	}
+}

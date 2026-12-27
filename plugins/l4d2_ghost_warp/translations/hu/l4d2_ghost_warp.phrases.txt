@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{1} Ez a parancs nem használható a szerverkonzolról."
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{1} {green}Ez a parancs le van tiltva{default}."
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"hu"		"{1} Kérem, várjon: {green}{2}{default} s."
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{1} {green}Nincs túlélő{default}."
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"hu"		"{1} Használat: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{1} Használat: {green}{2}{default} <Túlélő> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{1} {green}Nem találtak túlélőt{default}."
+	}
+
+	"InvalidIndex"
+	{
+		"hu"		"{green}Invalid túlélőszám{default}."
+	}
+
+	"InvalidName"
+	{
+		"hu"		"{green}A sérült túlélő neve{default}."
+	}
+
+	"RandomWarp"
+	{
+		"hu"		"{green}Teleportálj egy véletlenszerű túlélőhöz{default}!"
+	}
+}

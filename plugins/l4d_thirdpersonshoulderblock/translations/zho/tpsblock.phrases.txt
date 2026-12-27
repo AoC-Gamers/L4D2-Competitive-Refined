@@ -1,0 +1,27 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"[{green}!{default}]"
+	}
+
+	"Cvar_Invalid"
+	{
+		"zho"		"命令 {olive}c_thirdpersonshoulder{default} 無效或受保護。"
+	}
+
+	"Cvar_Value1"
+	{
+		"zho"		"請在主控台輸入 {olive}c_thirdpersonshoulder 0{default} 後再進入遊戲。"
+	}
+
+	"Cvar_Invalid_Nocolor"
+	{
+		"zho"		"命令 c_thirdpersonshoulder 無效或受保護。"
+	}
+
+	"Cvar_Value1_Nocolor"
+	{
+		"zho"		"要繼續遊戲，請在主控台輸入 c_thirdpersonshoulder 0。"
+	}
+}

@@ -1,0 +1,1063 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ru"		"[{olive}Stats{default}]"
+	}
+
+	"PinDamageReport"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"ru"		"Урон → {red}{1}{default} ({2}): {green}{3}{default}."
+	}
+
+	"StatsUnavailable"
+	{
+		"ru"		"Статистики за раунд пока нет."
+	}
+
+	"CompetitiveCommandOnly"
+	{
+		"ru"		"Доступно только в этих режимах: Versus / Scavenge."
+	}
+
+	"RoundSnapshotUnavailable"
+	{
+		"ru"		"Нет сохранённых данных за раунд."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"ru"		"Информация была отправлена на вашу консоль."
+	}
+
+	"HelpHeader"
+	{
+		"ru"		"==== L4D2 Player Stats — Помощь ===="
+	}
+
+	"HelpCoreOnly"
+	{
+		"ru"		"PlayerStats — Основные команды:"
+	}
+
+	"HelpCommandMVPCurrent"
+	{
+		"ru"		"sm_stats_mvp - MVP · Раунд."
+	}
+
+	"HelpCommandMVPRank"
+	{
+		"ru"		"sm_stats_rank - Ваш рейтинг и глобальная таблица лидеров."
+	}
+
+	"HelpCommandMVPAcc"
+	{
+		"ru"		"sm_stats_acc - Точность (Раунд)."
+	}
+
+	"HelpCommandMVPUtils"
+	{
+		"ru"		"sm_stats_utils - Molotov / Bile / Pipe."
+	}
+
+	"HelpCommandMVPItems"
+	{
+		"ru"		"sm_stats_items - Раунд · Предмет."
+	}
+
+	"HelpCommandMVPSupport"
+	{
+		"ru"		"sm_stats_support - Поддержка команды в этом раунде."
+	}
+
+	"HelpCommandMVPScavenge"
+	{
+		"ru"		"sm_stats_scavenge - Scavenge · Раунд (Счёт, Время)."
+	}
+
+	"HelpCommandMVPInfect"
+	{
+		"ru"		"sm_stats_infect - SI · Pins / Support."
+	}
+
+	"HelpCommandMVPTank"
+	{
+		"ru"		"sm_stats_tank - Tank · Урон, Время."
+	}
+
+	"HelpCommandMVPHelp"
+	{
+		"ru"		"sm_stats_help - Покажите эту помощь на консоли."
+	}
+
+	"HelpOptionalSeries"
+	{
+		"ru"		"Факультативный плагин: l4d2_player_stats_series (sm_stats_series)."
+	}
+
+	"ModeNameUnknown"
+	{
+		"ru"		"Неизвестно"
+	}
+
+	"ModeNameCoop"
+	{
+		"ru"		"Coop"
+	}
+
+	"ModeNameVersus"
+	{
+		"ru"		"Versus"
+	}
+
+	"ModeNameScavenge"
+	{
+		"ru"		"Scavenge"
+	}
+
+	"ModeNameSurvival"
+	{
+		"ru"		"Survival"
+	}
+
+	"RoundMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ru"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Урон → SI [{green}{3}%%{blue}]"
+	}
+
+	"RoundMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ru"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Убийства) [{green}{3}%%{blue}]."
+	}
+
+	"RoundLVPFF"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ru"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"RoundNoFF"
+	{
+		"ru"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+	}
+
+	"RoundMVPInfected"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ru"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+	}
+
+	"RoundSupportInfected"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ru"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Повреждение кислотой."
+	}
+
+	"YourRankDamage"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ru"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Урон [{green}{3}%%{blue}]."
+	}
+
+	"YourRankCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ru"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Убийства) [{green}{3}%%{blue}]."
+	}
+
+	"YourRankFF"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ru"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"HistoryTitleCampaignMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ru"		"{1} - Campaign -- Попытки {2} -- {3}"
+	}
+
+	"HistoryTitleCampaignAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ru"		"{1} - Campaign -- Попытки {2} -- Все карты"
+	}
+
+	"HistoryTitleSeriesMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ru"		"{1} - Раунд · Умения -- Серия {2} -- {3}"
+	}
+
+	"HistoryTitleSeriesAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ru"		"{1} - Раунд · Умения -- Серия {2} -- Все карты"
+	}
+
+	"HistoryTitleScavengeMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ru"		"{1} - Scavenge · Время -- Match {2} -- {3}"
+	}
+
+	"HistoryTitleScavengeAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ru"		"{1} - Scavenge · Время -- Match {2} -- Все карты"
+	}
+
+	"HistoryTitleSurvivalMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ru"		"{1} - Survival · Попытки · Умения -- Set {2} -- {3}"
+	}
+
+	"HistoryTitleSurvivalAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ru"		"{1} - Survival · Попытки · Умения -- Set {2} -- Все карты"
+	}
+
+	"HistoryTitleSessionMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ru"		"{1} - Раунд · Умения -- Сессия {2} -- {3}"
+	}
+
+	"HistoryTitleSessionAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ru"		"{1} - Раунд · Умения -- Сессия {2} -- Все карты"
+	}
+
+	"HistorySummaryCampaign"
+	{
+		"#format"	"{1:d}"
+		"ru"		"Записи кампании: {1}"
+	}
+
+	"HistorySummarySeries"
+	{
+		"#format"	"{1:d}"
+		"ru"		"Серия · Раунд: {1}"
+	}
+
+	"HistorySummaryScavenge"
+	{
+		"#format"	"{1:d}"
+		"ru"		"Scavenge · Половины сыграны: {1}"
+	}
+
+	"HistorySummarySurvival"
+	{
+		"#format"	"{1:d},{2:s}"
+		"ru"		"Survival · Попытки: {1} | Лучшее время: {2}"
+	}
+
+	"HistorySummaryGeneric"
+	{
+		"#format"	"{1:d}"
+		"ru"		"Записи в истории: {1}"
+	}
+
+	"HistoryCampaignScore"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ru"		"Оценка кампании A/B: {1} / {2}"
+	}
+
+	"PanelTitleAccuracyStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ru"		"{1} - Точность -- Раунд {2}"
+	}
+
+	"PanelLegendAccuracyHitsShotsPercent"
+	{
+		"ru"		"Помощь: Попадания/Выстрелы %"
+	}
+
+	"PanelTitleMolotovStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ru"		"{1} - Molotov -- Раунд {2}"
+	}
+
+	"PanelTitleBileStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ru"		"{1} - Bile -- Раунд {2}"
+	}
+
+	"PanelTitlePipeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ru"		"{1} - Pipe Bomb -- Раунд {2}"
+	}
+
+	"PanelTitleInfectedGrab"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ru"		"{1} - SI · Pins -- Раунд {2}"
+	}
+
+	"PanelTotalsInfectedGrab"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ru"		"Общее количество: DMG {1} | Языки {2} | Pins {3}"
+	}
+
+	"PanelTitleInfectedSupport"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ru"		"{1} - SI · Поддержка -- Раунд {2}"
+	}
+
+	"PanelTitleSiKillAssistBreakdown"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ru"		"{1} - SI · Убийства/Помощь -- Раунд {2}"
+	}
+
+	"PanelTitleBossDamageDetail"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ru"		"{1} - Урон → Tank/Witch -- Раунд {2}"
+	}
+
+	"PanelTotalsInfectedSupport"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ru"		"Общее количество: Boomer · Попадания {1} | Повреждение кислотой {2}"
+	}
+
+	"PanelTitleTankStats"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ru"		"{1} - Tank · Сессия {3} -- Раунд {2}"
+	}
+
+	"PanelTotalsTank"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ru"		"Общее количество: DMG {1} | Incaps {2} | Смерти {3}"
+	}
+
+	"PanelTitleConsumableStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ru"		"{1} - Расходные материалы -- Раунд {2}"
+	}
+
+	"PanelTitleSupportStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ru"		"{1} - Поддержка -- Раунд {2}"
+	}
+
+	"PanelTitleScavengeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ru"		"{1} - Scavenge -- Раунд {2}"
+	}
+
+	"PanelTitleGlobalRank"
+	{
+		"#format"	"{1:s}"
+		"ru"		"{1} - Глобальный рейтинг"
+	}
+
+	"PanelGlobalRankPlayer"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ru"		"Игрок: {1} | Раунд {2}"
+	}
+
+	"PanelTitleRound"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ru"		"{1} - Раунд {2}"
+	}
+
+	"PanelTitleRoundTank"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ru"		"{1} - Раунд {2} | Tank x{3}"
+	}
+
+	"PanelTitleRoundWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ru"		"{1} - Раунд {2} | Witch x{3}"
+	}
+
+	"PanelTitleRoundTankWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:d}"
+		"ru"		"{1} - Раунд {2} | Tank x{3} | Witch x{4}"
+	}
+
+	"PanelTotalsCombat"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"ru"		"Общее количество: Dmg {1} | SI K# {2} | CI# {3} | FF dmg {4}"
+	}
+
+	"PanelTotalsMolotov"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ru"		"Общее количество: Бросает {1} | Подожжённые зомби {2}"
+	}
+
+	"PanelTotalsBile"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ru"		"Общее количество: Бросает {1} | Игроки · Bile {2} | Tank · Bile {3}"
+	}
+
+	"PanelTotalsPipe"
+	{
+		"#format"	"{1:d}"
+		"ru"		"Общее количество: Бросает {1}"
+	}
+
+	"PanelTotalsConsumables"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"ru"		"Общее количество: Таблетки# {1} | Adr# {2} | Kits# {3} | Defib# {4}"
+	}
+
+	"PanelTotalsSupport"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ru"		"Общее количество: Лечение# {1} | Поднятия# {2} | Спасение# {3}"
+	}
+
+	"PanelTotalsScavenge"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ru"		"Общее количество: Залито {1} | Брошено {2} | Уничтожено {3}"
+	}
+
+	"PanelScavengeGoal"
+	{
+		"#format"	"{1:d}"
+		"ru"		"Цель: {1}"
+	}
+
+	"PanelScavengeHalfFirst"
+	{
+		"ru"		"Первая половина"
+	}
+
+	"PanelScavengeHalfSecond"
+	{
+		"ru"		"Вторая половина"
+	}
+
+	"PanelScavengeOvertimeYes"
+	{
+		"ru"		"Дополнительное время: Да"
+	}
+
+	"PanelScavengeOvertimeNo"
+	{
+		"ru"		"Дополнительное время: Нет"
+	}
+
+	"PanelScavengeScoreTiedYes"
+	{
+		"ru"		"Ничья: Да"
+	}
+
+	"PanelScavengeScoreTiedNo"
+	{
+		"ru"		"Ничья: Нет"
+	}
+
+	"PanelSupportHeals"
+	{
+		"ru"		"Лечение"
+	}
+
+	"PanelSupportRevives"
+	{
+		"ru"		"Поднятия"
+	}
+
+	"PanelSupportRescues"
+	{
+		"ru"		"Спасение"
+	}
+
+	"PanelRoundDuration"
+	{
+		"#format"	"{1:s}"
+		"ru"		"Раунд · Время: {1}"
+	}
+
+	"PanelMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ru"		"CI MVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelFFLVPNone"
+	{
+		"ru"		"FF LVP: Нет"
+	}
+
+	"PanelFFLVP"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ru"		"FF LVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ru"		"MVP SI: {1} — {2} Урон → SI [{3}%%]"
+	}
+
+	"ColumnRound"
+	{
+		"ru"		"Раунд"
+	}
+
+	"ColumnRun"
+	{
+		"ru"		"Попытки"
+	}
+
+	"ColumnMap"
+	{
+		"ru"		"Карта"
+	}
+
+	"ColumnTime"
+	{
+		"ru"		"Время"
+	}
+
+	"ColumnSIKills"
+	{
+		"ru"		"SI K"
+	}
+
+	"ColumnCommon"
+	{
+		"ru"		"CI · Убийства"
+	}
+
+	"ColumnSpecialInfected"
+	{
+		"ru"		"Особые заражённые"
+	}
+
+	"ColumnCommonInfected"
+	{
+		"ru"		"Обычные заражённые"
+	}
+
+	"ColumnFriendlyFire"
+	{
+		"ru"		"Дружеский огонь"
+	}
+
+	"PanelLegendDamageKill"
+	{
+		"ru"		"Помощь: DMG/Убийства"
+	}
+
+	"PanelLegendSiDamageKillBossDamageShots"
+	{
+		"ru"		"Помощь: SI=DMG/Убийства, Tank/Witch=DMG/Выстрелы"
+	}
+
+	"PanelLegendBossDamageHit"
+	{
+		"ru"		"Помощь: Tank/Witch=DMG/Попадания"
+	}
+
+	"PanelLegendDamageShots"
+	{
+		"ru"		"Помощь: DMG/Выстрелы"
+	}
+
+	"PanelLegendDamageKillAssistDamage"
+	{
+		"ru"		"Помощь: DMG/Убийства/Помощь·DMG"
+	}
+
+	"ColumnDeaths"
+	{
+		"ru"		"Смерти"
+	}
+
+	"ColumnIncaps"
+	{
+		"ru"		"Incaps"
+	}
+
+	"ColumnKits"
+	{
+		"ru"		"Комплект первой помощи"
+	}
+
+	"ColumnPills"
+	{
+		"ru"		"Таблетки"
+	}
+
+	"ColumnRestarts"
+	{
+		"ru"		"Перезагрузка"
+	}
+
+	"ColumnPlayer"
+	{
+		"ru"		"Игрок"
+	}
+
+	"ColumnAI"
+	{
+		"ru"		"AI"
+	}
+
+	"ColumnMetric"
+	{
+		"ru"		"Stat"
+	}
+
+	"ColumnCount"
+	{
+		"ru"		"Бросает"
+	}
+
+	"ColumnTotal"
+	{
+		"ru"		"Всего"
+	}
+
+	"ColumnPoured"
+	{
+		"ru"		"Залито"
+	}
+
+	"ColumnDropped"
+	{
+		"ru"		"Брошено"
+	}
+
+	"ColumnDestroyed"
+	{
+		"ru"		"Уничтожено"
+	}
+
+	"ColumnIgnited"
+	{
+		"ru"		"Подожжённые зомби"
+	}
+
+	"ColumnSmoker"
+	{
+		"ru"		"Smoker"
+	}
+
+	"ColumnHunter"
+	{
+		"ru"		"Hunter"
+	}
+
+	"ColumnJockey"
+	{
+		"ru"		"Jockey"
+	}
+
+	"ColumnCharger"
+	{
+		"ru"		"Charger"
+	}
+
+	"ColumnTongues"
+	{
+		"ru"		"Smoker · Pull"
+	}
+
+	"ColumnPounces"
+	{
+		"ru"		"Pounces"
+	}
+
+	"ColumnRides"
+	{
+		"ru"		"Jockey · Ride"
+	}
+
+	"ColumnBoomerHits"
+	{
+		"ru"		"Boomer Попадания"
+	}
+
+	"ColumnSpit"
+	{
+		"ru"		"Spit"
+	}
+
+	"ColumnShotgun"
+	{
+		"ru"		"Shotgun"
+	}
+
+	"ColumnSmgRifle"
+	{
+		"ru"		"SMG/Rf"
+	}
+
+	"ColumnSmgGroup"
+	{
+		"ru"		"SMGs"
+	}
+
+	"ColumnRifleGroup"
+	{
+		"ru"		"Rifles"
+	}
+
+	"ColumnSniper"
+	{
+		"ru"		"Sniper"
+	}
+
+	"ColumnPistol"
+	{
+		"ru"		"Pistol"
+	}
+
+	"ColumnShotgunTotal"
+	{
+		"ru"		"Всего · Shotgun"
+	}
+
+	"ColumnSmgTotal"
+	{
+		"ru"		"Всего · SMG"
+	}
+
+	"ColumnRifleTotal"
+	{
+		"ru"		"Всего · Rifles"
+	}
+
+	"ColumnSniperTotal"
+	{
+		"ru"		"Всего · Sniper"
+	}
+
+	"ColumnPistolTotal"
+	{
+		"ru"		"Всего · Pistol"
+	}
+
+	"ColumnMolo"
+	{
+		"ru"		"Molo"
+	}
+
+	"ColumnPipe"
+	{
+		"ru"		"Pipe"
+	}
+
+	"ColumnBile"
+	{
+		"ru"		"Bile"
+	}
+
+	"ColumnIgn"
+	{
+		"ru"		"Ign"
+	}
+
+	"ColumnPlayers"
+	{
+		"ru"		"Игроки · Bile"
+	}
+
+	"ColumnTank"
+	{
+		"ru"		"Tank"
+	}
+
+	"ColumnTanksBiled"
+	{
+		"ru"		"Tank · Bile"
+	}
+
+	"ColumnAdr"
+	{
+		"ru"		"Adr"
+	}
+
+	"ColumnDefib"
+	{
+		"ru"		"Defib"
+	}
+
+	"ColumnHeals"
+	{
+		"ru"		"Лечение"
+	}
+
+	"ColumnRev"
+	{
+		"ru"		"Поднятия"
+	}
+
+	"ColumnResc"
+	{
+		"ru"		"Спасение"
+	}
+
+	"ColumnDamage"
+	{
+		"ru"		"DMG"
+	}
+
+	"ColumnDamageShort"
+	{
+		"ru"		"Dmg"
+	}
+
+	"ColumnSI"
+	{
+		"ru"		"SI"
+	}
+
+	"ColumnWitch"
+	{
+		"ru"		"Witch"
+	}
+
+	"ColumnCI"
+	{
+		"ru"		"CI"
+	}
+
+	"ColumnFF"
+	{
+		"ru"		"FF"
+	}
+
+	"ColumnWipe"
+	{
+		"ru"		"Wipe"
+	}
+
+	"ColumnPunches"
+	{
+		"ru"		"Punch"
+	}
+
+	"ColumnRocks"
+	{
+		"ru"		"Камни"
+	}
+
+	"ColumnHittables"
+	{
+		"ru"		"Hittables"
+	}
+
+	"ColumnSIRank"
+	{
+		"ru"		"SI Rank"
+	}
+
+	"ColumnCIRank"
+	{
+		"ru"		"CI Rank"
+	}
+
+	"ColumnFFRank"
+	{
+		"ru"		"FF Rank"
+	}
+
+	"DuelOnly"
+	{
+		"ru"		"1v1 — Отчеты отключены в этом режиме."
+	}
+
+	"DuelHelp"
+	{
+		"ru"		"!skeets - 1v1: Убийства, Skeets, Deadstops, Точность."
+	}
+
+	"DuelTagKills"
+	{
+		"ru"		"{green}Убийства{default}:"
+	}
+
+	"DuelTagSkeet"
+	{
+		"ru"		"{green}Skeet{default}:"
+	}
+
+	"DuelTagAcc"
+	{
+		"ru"		"{green}Точность{default}:"
+	}
+
+	"DuelDamageKillsCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ru"		"{olive}{1}{default} Урон | {olive}{2}{default} Убийства | {olive}{3}{default} CI"
+	}
+
+	"DuelDamageKills"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ru"		"{olive}{1}{default} Урон | {olive}{2}{default} Убийства"
+	}
+
+	"DuelKillsCommon"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ru"		"{olive}{1}{default} Убийства | {olive}{2}{default} CI"
+	}
+
+	"DuelKills"
+	{
+		"#format"	"{1:d}"
+		"ru"		"{olive}{1}{default} Убийства"
+	}
+
+	"DuelSkeets"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ru"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+	}
+
+	"DuelShots"
+	{
+		"#format"	"{1:d}"
+		"ru"		"Все выстрелы ({blue}{1}%%{default})"
+	}
+
+	"DuelPellets"
+	{
+		"#format"	"{1:d}"
+		"ru"		" | Shotgun ({blue}{1}%%{default})"
+	}
+
+	"DuelMelee"
+	{
+		"#format"	"{1:d}"
+		"ru"		" | melee ({blue}{1}%%{default})"
+	}
+
+	"DuelNoShots"
+	{
+		"ru"		"Нет выстрелов"
+	}
+
+	"WeaponUnknown"
+	{
+		"ru"		"Неизвестно"
+	}
+
+	"WeaponPump"
+	{
+		"ru"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"ru"		"Auto Shotgun"
+	}
+
+	"WeaponChrome"
+	{
+		"ru"		"Chrome"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"ru"		"SPAS Shotgun"
+	}
+
+	"WeaponUzi"
+	{
+		"ru"		"Uzi"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"ru"		"Silenced SMG"
+	}
+
+	"WeaponMP5"
+	{
+		"ru"		"MP5"
+	}
+
+	"WeaponM16"
+	{
+		"ru"		"M-16"
+	}
+
+	"WeaponAK47"
+	{
+		"ru"		"AK-47"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"ru"		"Desert Rifle"
+	}
+
+	"WeaponSG552"
+	{
+		"ru"		"SG552"
+	}
+
+	"WeaponM60"
+	{
+		"ru"		"M60"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"ru"		"Hunting Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"ru"		"Military Sniper"
+	}
+
+	"WeaponAWP"
+	{
+		"ru"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"ru"		"Scout"
+	}
+
+	"WeaponPistol"
+	{
+		"ru"		"Pistol"
+	}
+
+	"WeaponMagnum"
+	{
+		"ru"		"Magnum"
+	}
+}

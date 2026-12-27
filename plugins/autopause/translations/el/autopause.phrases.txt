@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"Unpausing"
+	{
+		"el"		"{blue}[{default}AutoPause{blue}] {default}Όλοι οι παίκτες επέστρεψαν. {blue}Συνέχιση παιχνιδιού{default}."
+	}
+
+	"Waiting"
+	{
+		"#format"	"{1:i},{2:t}"
+		"el"		"{blue}[{default}AutoPause{blue}] {default}Περιμένουμε τους παίκτες: {olive}{1} {default}{2}"
+	}
+
+	"PlayerDisconnected"
+	{
+		"#format"	"{1:N}"
+		"el"		"{blue}[{default}AutoPause{blue}] {olive}{1} {default}— Αποσυνδέθηκε."
+	}
+
+	"players"
+	{
+		"el"		"Παίκτες"
+	}
+
+	"player"
+	{
+		"el"		"Παίκτης"
+	}
+
+	"PanelInfected"
+	{
+		"el"		"Μολυσμένοι"
+	}
+
+	"PanelSurvivors"
+	{
+		"el"		"Επιζώντες"
+	}
+
+	"PanelTrigger"
+	{
+		"el"		"▸ Αυτόματη παύση\nΠαίκτης: %s (%s)"
+	}
+
+	"PanelWaitingPlayer"
+	{
+		"el"		"Επανασύνδεση: %s"
+	}
+
+	"PanelWaitingTeam"
+	{
+		"el"		"Περιμένουμε την ομάδα: %s"
+	}
+
+	"PanelPending"
+	{
+		"el"		"Περιμένουμε τους παίκτες: %d"
+	}
+}

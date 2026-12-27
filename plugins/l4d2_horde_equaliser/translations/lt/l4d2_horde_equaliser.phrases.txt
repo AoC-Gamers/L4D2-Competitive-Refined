@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"<{olive}Orda{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"lt"		"{red}Nėra užkrėstų žmonių{default}!"
+	}
+
+	"CommonRemaining"
+	{
+		"lt"		"Paprastieji užkrėstieji: {red}%i{default}"
+	}
+
+	"FiniteEventStarted"
+	{
+		"lt"		"{blue}Apribota horda{default}: {olive}%i{default} CI. Spauskite į priekį arba palaukite, kol jis baigsis!"
+	}
+}

@@ -1,0 +1,43 @@
+"Phrases"
+{
+	"HoldoutStart"
+	{
+		"#format"	"{1:i},{2:i}"
+		"el"		"{default}Holdout — Ξεκίνησε η εκδήλωση (Μπόνους: {green}{1}{default} / {olive}{2}{default} s)"
+	}
+
+	"HoldoutTotal"
+	{
+		"#format"	"{1:i},{2:i}"
+		"el"		"{default}Holdout — Μπόνους: {green}{1}{default}/{olive}{2}{default}."
+	}
+
+	"NoHoldout"
+	{
+		"el"		"Holdout: Κανένα γεγονός σε αυτόν τον γύρο."
+	}
+
+	"HoldoutRunning"
+	{
+		"#format"	"{1:i},{2:i},{3:i},{4:i}"
+		"el"		"{green}{1}{default}/{olive}{2}{default} [{green}{3}{default}/{olive}{4}{default} s]."
+	}
+
+	"HoldoutOver"
+	{
+		"#format"	"{1:i},{2:i}"
+		"el"		"{green}{1}{default}/{olive}{2}{default} [Η εκδήλωση τελείωσε]."
+	}
+
+	"HoldoutPending"
+	{
+		"#format"	"{1:i},{2:i}"
+		"el"		"{green}{1}{default}/{olive}{2}{default} [Δεν ξεκίνησε ακόμα]."
+	}
+
+	"HoldoutStatus"
+	{
+		"#format"	"{1:s}"
+		"el"		"Holdout — Μπόνους: {1}"
+	}
+}

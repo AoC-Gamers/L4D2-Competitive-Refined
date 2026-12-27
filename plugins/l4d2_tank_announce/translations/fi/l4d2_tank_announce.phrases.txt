@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"{red}[{default}!{red}]"
+	}
+
+	"Spawned"
+	{
+		"fi"		"{olive}Tank {default}— Pelissä ({red}Hallinta: %s{default})!"
+	}
+
+	"Spawned2"
+	{
+		"fi"		"{olive}Tank {default}— Pelissä ({red}Hallinta: %N{default})!"
+	}
+}

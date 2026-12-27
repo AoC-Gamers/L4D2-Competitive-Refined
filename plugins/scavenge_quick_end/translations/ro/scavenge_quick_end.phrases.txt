@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ro"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"ro"		"Rundă {orange}{1}{default} ({blue}Prima repriză{default}): {orange}{2} Canistre {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"ro"		"Rundă {orange}{1}{default} ({red}A doua repriză{default}): {orange}{2} Canistre {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"ro"		"Rundă {orange}{1}{default} ({blue}Prima repriză{default}): {orange}{2} Canistre {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"ro"		"Rundă {orange}{1}{default} ({red}A doua repriză{default}): {orange}{2} Canistre {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"ro"		"Sfârșitul rundei: {blue}Supravieţuitorii au egalat scorul echipei adversare în mai puţin timp{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"ro"		"Sfârșitul rundei: {blue}Supravieţuitorii nu au reuşit să echivaleze în timp cu echipa adversă{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"ro"		"Sfârșitul rundei: {blue}Supravieţuitorii au rezistat mai mult sau cei infectaţi nu au marcat în runda anterioară{default}."
+	}
+}

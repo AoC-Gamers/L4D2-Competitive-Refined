@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pl"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"pl"		"{red}Plugin: Wyłączone{default}"
+	}
+
+	"NoConsole"
+	{
+		"pl"		"To polecenie nie może być użyte z konsoli serwera."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"pl"		"Confogl: {red}Nie dostępne{default}."
+	}
+
+	"CedaGame"
+	{
+		"pl"		"To polecenie jest wyłączone podczas meczu ({red}cedapug{default})."
+	}
+
+	"Title_Match"
+	{
+		"pl"		"Wybierz tryb gry:"
+	}
+
+	"Title_Config"
+	{
+		"pl"		"Wybór %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"pl"		"Brak konfiguracji dla tego trybu."
+	}
+
+	"NoSpec"
+	{
+		"pl"		"Widowni nie mogą rozpocząć głosowania."
+	}
+
+	"MatchLoaded"
+	{
+		"pl"		"Tryb gry jest już wczytany!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"pl"		"Nie mogę rozpocząć głosowania. {red}Nie ma wystarczającej liczby graczy{default} ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"pl"		"Confogl — Wczytać konfigurację '%s'?"
+	}
+
+	"VoteInProgress"
+	{
+		"pl"		"{red}Głosowanie już trwa{default}. Proszę zaczekać: {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"pl"		"Tryb gry — Wczytywanie…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"pl"		"{red}Nie wczytano żadnego trybu gry{default}."
+	}
+
+	"PlayersConnecting"
+	{
+		"pl"		"Nie mogę rozpocząć głosowania."
+	}
+
+	"Title_OffConfogl"
+	{
+		"pl"		"Wyłączyć Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"pl"		"Confogl — Wyłączanie konfiguracji…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"pl"		"Confogl — Zmiana konfiguracji → '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"pl"		"Zmieniono tryb gry…"
+	}
+
+	"VIPOnly"
+	{
+		"pl"		"{green}1v1{default} — Rezerwowane dla graczy VIP"
+	}
+
+	"MatchVoteDesc"
+	{
+		"pl"		"Głosowanie\n{blue}Tryb gry{default}: {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"pl"		"Wstecz"
+	}
+
+	"PanelClose"
+	{
+		"pl"		"Wyjdź"
+	}
+
+	"VIPNotAvailable"
+	{
+		"pl"		"VIP: {red}Tryb niedostępny{default}."
+	}
+}

@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"cze"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"cze"		"{blue}Použití{default}"
+	}
+
+	"NoSnoop"
+	{
+		"cze"		"Tank — {red}Nesledujte druhou skupinu{default}!"
+	}
+
+	"BecomeSpectator"
+	{
+		"cze"		"{teamcolor}%N{default} → Diváci!"
+	}
+
+	"WhileCapped"
+	{
+		"cze"		"{red}Nemůžete přepnout na režim diváků, když jste připevněni{default}!"
+	}
+
+	"FixBot"
+	{
+		"cze"		"{teamcolor}%N{default} — Nastavení počtu botů"
+	}
+
+	"FixBotConsole"
+	{
+		"cze"		"Konzole: {red}Nastavení počtu botů{default}"
+	}
+
+	"ValidTeams"
+	{
+		"cze"		"Tým: %d = Diváci, %d = Přeživší, %d = Nakažení"
+	}
+
+	"CouldNotSwitched"
+	{
+		"cze"		"{teamcolor}%N{default} — Nemohu vyměnit tým. Tým je plný nebo není bot k nahrazení."
+	}
+
+	"SwapTargets"
+	{
+		"cze"		"<Hráč1> <Hráč2> ... <HráčN>"
+	}
+
+	"SwapTeam"
+	{
+		"cze"		"<Číslo týmu>"
+	}
+}

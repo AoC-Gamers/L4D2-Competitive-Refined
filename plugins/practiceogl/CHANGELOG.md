@@ -1,5 +1,9 @@
 # Practice Commands changelog
 
+## 2.0.5 — 2026-12-26
+
+- Add 27 languages for all 18 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 2.0.4 — 2026-12-26
 
 - Translate the item and infected arguments in command hints. Install the updated translations with the plugin.

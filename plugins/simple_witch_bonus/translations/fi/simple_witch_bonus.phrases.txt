@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"WitchBonus"
+	{
+		"#format"	"{1:d}"
+		"fi"		"Witch — Pisteet, jotka myönnetään tappamisesta: {olive}{1}{default}!"
+	}
+}

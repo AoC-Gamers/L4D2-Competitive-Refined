@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"BhopAll"
+	{
+		"ro"		"BHop: Permis pentru toată lumea!"
+	}
+
+	"SurvivorsAllowed"
+	{
+		"ro"		"BHop (Supraviețuitori): Activat"
+	}
+
+	"SurvivorsBlocked"
+	{
+		"ro"		"BHop (Supraviețuitori): Dezactivat"
+	}
+
+	"InfectedAllowed"
+	{
+		"#format"	"{1:s}"
+		"ro"		"[Infectați] BHop ({1}): Activat"
+	}
+
+	"InfectedBlocked"
+	{
+		"#format"	"{1:s}"
+		"ro"		"[Infectați] BHop ({1}): Dezactivat"
+	}
+}

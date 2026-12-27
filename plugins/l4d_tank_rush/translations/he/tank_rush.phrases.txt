@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"he"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"he"		"{red}Tank {default}— הופיע. {olive}סקר המרחק נעצר{default}!"
+	}
+
+	"unfreeze"
+	{
+		"he"		"{red}Tank {default}— מת. {olive}ניקוד המרחק נמשך{default}!"
+	}
+
+	"saferoom"
+	{
+		"he"		"{red}הניצולים הגיעו לחדר הבטחה{default}. {olive}ניקוד המרחק נמשך{default}!"
+	}
+}

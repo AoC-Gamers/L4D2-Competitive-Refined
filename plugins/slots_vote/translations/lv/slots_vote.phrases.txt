@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lv"		"{blue}[{default}Slots{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"lv"		"[Slots] Tev jābūt spēlē."
+	}
+
+	"LimitSlotsAbove"
+	{
+		"lv"		"Spēlētāju limits (max): {olive}%i{default}."
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"lv"		"{olive}{1}{default} — Spēlētāju limits: {blue}{2}{default}"
+	}
+
+	"RequiredPlayers"
+	{
+		"lv"		"Vietu skaits nedrīkst būt mazāks par nepieciešamo spēlētāju skaitu."
+	}
+
+	"SlotsUsage"
+	{
+		"lv"		"Lietošana: {olive}!slots{default} <{olive}numurs{default}> {blue}|{default} Paraugs: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"lv"		"Skatītāji nevar balsot."
+	}
+
+	"LimitSlots"
+	{
+		"lv"		"Spēlētāju limits → %s?"
+	}
+
+	"CannotBeStarted"
+	{
+		"lv"		"Balsošana šobrīd nav pieejama."
+	}
+
+	"LimitingSlots"
+	{
+		"lv"		"Spēlētāju limits…"
+	}
+}

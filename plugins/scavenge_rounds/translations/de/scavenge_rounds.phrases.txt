@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"de"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"de"		"Scavenge — Abstimmung (Runde): Aus"
+	}
+
+	"IsScavengeMode"
+	{
+		"de"		"Dieser Befehl ist nur in Scavenge."
+	}
+
+	"RoundsEquals"
+	{
+		"de"		"Runde ×: %d"
+	}
+
+	"GameMode"
+	{
+		"de"		"Dieser Befehl ist nur in Scavenge."
+	}
+
+	"InvalidRounds"
+	{
+		"de"		"Ungültige Anzahl von Schüssen (1, 3, 5)."
+	}
+
+	"VoteSpect"
+	{
+		"de"		"Die Zuschauer können nicht über die Anzahl der Runden abstimmen."
+	}
+
+	"VoteInProgress"
+	{
+		"de"		"Die Abstimmung ist bereits im Gange."
+	}
+
+	"MatchInProgress"
+	{
+		"de"		"Sie dürfen während des Spiels nicht abstimmen."
+	}
+
+	"Question"
+	{
+		"de"		"Ändern Sie die Anzahl der Runden → %d?"
+	}
+
+	"VotePassed"
+	{
+		"de"		"Änderung der Anzahl der Runden…"
+	}
+
+	"MatchRestarted"
+	{
+		"de"		"Das Spiel beginnt in: {blue}%d{default}"
+	}
+}

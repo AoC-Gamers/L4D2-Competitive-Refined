@@ -1,0 +1,112 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"[{olive}CVar Tracking{default}]"
+	}
+
+	"ForbiddenValue"
+	{
+		"th"		"{olive}%N{default} — กําจัดจากเซอร์เวอร์: {green}%s{default} = %s (%t)."
+	}
+
+	"UnavailableConVar"
+	{
+		"th"		"{olive}%N{default} — กําจัดจากเซอร์เวอร์ ไม่มีค่ากลับมาสําหรับ %s."
+	}
+
+	"KickForbiddenValue"
+	{
+		"th"		"การตั้งค่าไม่ถูกต้อง %s = %s"
+	}
+
+	"ExpectedValue"
+	{
+		"th"		"มูลค่าคาด: %s"
+	}
+
+	"AllowedRange"
+	{
+		"th"		"ระยะที่อนุญาต: %s – %s"
+	}
+
+	"MinimumValue"
+	{
+		"th"		"ขั้นต่ํา %s"
+	}
+
+	"MaximumValue"
+	{
+		"th"		"ขนาดสูงสุด %s"
+	}
+
+	"KickMissing"
+	{
+		"th"		"ตัวแปรลูกค้าที่หายไป: %s"
+	}
+
+	"KickProtected"
+	{
+		"th"		"ตัวแปรลูกค้าที่คุ้มครอง: %s"
+	}
+
+	"KickNotConVar"
+	{
+		"th"		"ลูกค้ารายงานคําสั่งแทนตัวแปร: %s"
+	}
+
+	"RuleSummary"
+	{
+		"th"		"กติกา: %d, %t. ดูคอนโซลสําหรับรายละเอียด."
+	}
+
+	"Enabled"
+	{
+		"th"		"เปิด"
+	}
+
+	"Disabled"
+	{
+		"th"		"ปิด"
+	}
+
+	"RuleDetails"
+	{
+		"th"		"%s%s การกระทํา: %s"
+	}
+
+	"AddUsage"
+	{
+		"th"		"วิธีใช้: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+	}
+
+	"RemoveUsage"
+	{
+		"th"		"วิธีใช้: sm_cvar_tracking_remove <cvar>"
+	}
+
+	"RuleExists"
+	{
+		"th"		"%s — มีอยู่แล้ว."
+	}
+
+	"InvalidRule"
+	{
+		"th"		"ขั้นต่ําหรือการกระทําที่ไม่ใช้: %s."
+	}
+
+	"RuleAdded"
+	{
+		"th"		"เพิ่มจนกระทั่งโปรแกรมลดใหม่: %s."
+	}
+
+	"RuleMissing"
+	{
+		"th"		"ไม่พบกฎ: %s."
+	}
+
+	"RuleRemoved"
+	{
+		"th"		"ถอดไปจนกว่าโปรแกรมจะอัพโหลดใหม่: %s."
+	}
+}

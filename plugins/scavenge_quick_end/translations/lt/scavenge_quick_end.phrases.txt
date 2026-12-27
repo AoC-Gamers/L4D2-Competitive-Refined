@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"lt"		"Raundas {orange}{1}{default} ({blue}Pirma pusė{default}): {orange}{2} Kanistrai {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"lt"		"Raundas {orange}{1}{default} ({red}Antra pusė{default}): {orange}{2} Kanistrai {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"lt"		"Raundas {orange}{1}{default} ({blue}Pirma pusė{default}): {orange}{2} Kanistrai {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"lt"		"Raundas {orange}{1}{default} ({red}Antra pusė{default}): {orange}{2} Kanistrai {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"lt"		"Raundo pabaiga: {blue}Išgyvenę per trumpesnį laiką prilygino priešingos komandos rezultatą{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"lt"		"Raundo pabaiga: {blue}Išgyvenusiesiems nepavyko laiku prilyginti priešingos komandos rezultato{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"lt"		"Raundo pabaiga: {blue}Išgyvenę išgyveno ilgiau arba užsikrėtėliai nepasiekė rezultato ankstesniame raunde{default}."
+	}
+}

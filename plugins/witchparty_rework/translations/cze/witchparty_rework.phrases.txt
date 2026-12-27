@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"cze"		"[{olive}WitchParty{default}]"
+	}
+
+	"HealthLimitReached"
+	{
+		"cze"		"Dosáhl jsi zdravotního limitu."
+	}
+
+	"Health"
+	{
+		"cze"		"Bonus zdraví: [{blue}+%d{default}] Trvalé + [{blue}+%d{default}] Dočasné"
+	}
+
+	"Incapacitated"
+	{
+		"cze"		"{red}Incap{default} → Witch ×{red}%d{default}"
+	}
+
+	"AllWitchesKilled"
+	{
+		"cze"		"Witch — Vše vyřazeno."
+	}
+
+	"WitchSpawned"
+	{
+		"cze"		"Witch — Ve hře."
+	}
+
+	"TankSpawned"
+	{
+		"cze"		"Tank — Ve hře. Witch — {red}Vše vyřazeno{default}."
+	}
+}

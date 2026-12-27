@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"pl"		"Liczby mogą być zmieniane tylko przed rozpoczęciem rundy (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"pl"		"Użycie: sm_setscores <Ocalali> <Zarażeni>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"pl"		"Widowni nie mogą głosować na wyniki."
+	}
+
+	"TooFewPlayers"
+	{
+		"pl"		"Nie mogę rozpocząć głosowania."
+	}
+
+	"VoteUnavailable"
+	{
+		"pl"		"Wynik — Głosowanie jest niedostępne."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"pl"		"{default}Wynik: {olive}{1} {default}({green}Ocalali{default}) - {olive}{2} {default}({green}Zarażeni{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"pl"		"{default}Głosowanie · Wynik: {olive}{1} {default}({green}Ocalali{default}) - {olive}{2} {default}({green}Zarażeni{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"pl"		"Zmień wynik: {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"pl"		"Aktualizacja wyników…"
+	}
+}

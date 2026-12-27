@@ -1,5 +1,9 @@
 # sv_consistency fixes changelog
 
+## 1.4.9 — 2026-12-26
+
+- Add 27 languages for all 7 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 1.4.8 — 2026-12-26
 
 - Translate the default SoundM welcome message while preserving custom server text. Install the updated translations with the plugin.

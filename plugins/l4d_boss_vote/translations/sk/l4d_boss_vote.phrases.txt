@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sk"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"sk"		"Tank/Witch — Hlasovanie nie je dostupné na tejto mape."
+	}
+
+	"Available"
+	{
+		"sk"		"Tank/Witch — Hlasovanie je možné iba pred začiatkom kola (ReadyUp)."
+	}
+
+	"FirstRound"
+	{
+		"sk"		"Tank/Witch — Hlasovanie je možné iba v prvom kole mapy."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"sk"		"Tank/Witch — Diváci nemôžu hlasovať."
+	}
+
+	"CannotBeCalled"
+	{
+		"sk"		"Tank/Witch — Hlasovanie momentálne nedostupné."
+	}
+
+	"Usage"
+	{
+		"sk"		"Použitie: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"sk"		"{default}\"{blue}0{default}\" = {olive}Vypnuté{default}, \"{blue}-1{default}\" = {olive}Bez zmeny{default}."
+	}
+
+	"Invalid"
+	{
+		"sk"		"{olive}Neplatné percentuálne hodnoty{default}."
+	}
+
+	"TankStatic"
+	{
+		"sk"		"Tank — Na tejto mape je miesto spawnu pevné."
+	}
+
+	"WitchStatic"
+	{
+		"sk"		"Witch — Na tejto mape je miesto spawnu pevné."
+	}
+
+	"TankBanned"
+	{
+		"sk"		"Tank — {blue}Toto percento nie je povolené{default}."
+	}
+
+	"WitchBanned"
+	{
+		"sk"		"Witch — {blue}Toto percento nie je povolené{default}."
+	}
+
+	"SetBosses"
+	{
+		"sk"		"Miesta spawnu — Tank: %s, Witch: %s?"
+	}
+
+	"SetTank"
+	{
+		"sk"		"Miesta spawnu — Tank: %s, Witch: Vypnuté?"
+	}
+
+	"SetOnlyTank"
+	{
+		"sk"		"Miesto spawnu — Tank: %s?"
+	}
+
+	"SetWitch"
+	{
+		"sk"		"Miesta spawnu — Tank: Vypnuté, Witch: %s?"
+	}
+
+	"SetOnlyWitch"
+	{
+		"sk"		"Miesto spawnu — Witch: %s?"
+	}
+
+	"SetBossesDisabled"
+	{
+		"sk"		"Vypnúť (Tank/Witch)?"
+	}
+
+	"SetTankDisabled"
+	{
+		"sk"		"Vypnúť (Tank)?"
+	}
+
+	"SetWitchDisabled"
+	{
+		"sk"		"Vypnúť (Witch)?"
+	}
+
+	"OnlyReadyUp"
+	{
+		"sk"		"Hlasovanie je možné iba pred začiatkom kola (ReadyUp)."
+	}
+
+	"SettingBoss"
+	{
+		"sk"		"Tank/Witch — Miesta spawnu…"
+	}
+
+	"SettingTank"
+	{
+		"sk"		"Tank — Miesto spawnu…"
+	}
+
+	"SettingWitch"
+	{
+		"sk"		"Witch — Miesto spawnu…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"sk"		"Tank/Witch — Vypnuté…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"sk"		"Príkaz nie je k dispozícii na tejto mape."
+	}
+
+	"TankSpawnStatic"
+	{
+		"sk"		"Tank — Na tejto mape je miesto spawnu pevné."
+	}
+
+	"PercentageInvalid"
+	{
+		"sk"		"{blue}Neplatné percento{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"sk"		"{blue}Toto percento nie je povolené{default}."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"sk"		"Tank — Miesto spawnu: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"sk"		"Witch — Na tejto mape je miesto spawnu pevné."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"sk"		"Witch — Miesto spawnu: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"VoteInGame"
+	{
+		"sk"		"[Boss Vote] Použite tento príkaz v hre."
+	}
+}

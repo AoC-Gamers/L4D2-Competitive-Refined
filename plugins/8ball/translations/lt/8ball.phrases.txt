@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"{default}[{green}8Ball{default}]"
+	}
+
+	"Usage"
+	{
+		"lt"		"Naudojimas: !8ball <Klausimas>"
+	}
+
+	"Asked"
+	{
+		"lt"		"{teamcolor}%N{default} — Klausimas: {olive}%s{default}"
+	}
+
+	"WithYes"
+	{
+		"lt"		"{olive}Taip{default}!"
+	}
+
+	"WithNo"
+	{
+		"lt"		"{red}Ne{default}!"
+	}
+
+	"Yikes"
+	{
+		"lt"		"{red}Nieko tokio{default}!"
+	}
+
+	"Sure"
+	{
+		"lt"		"Hmm… {olive}Galbūt{default}?"
+	}
+
+	"AbsolutelyNot"
+	{
+		"lt"		"LOL, {red}Ne, tikrai ne{default}!"
+	}
+
+	"Yeah"
+	{
+		"lt"		"{olive}Žinoma{default}!"
+	}
+}

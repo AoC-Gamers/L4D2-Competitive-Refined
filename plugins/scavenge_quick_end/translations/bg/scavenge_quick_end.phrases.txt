@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"bg"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"bg"		"Рунд {orange}{1}{default} ({blue}Първо полувреме{default}): {orange}{2} Туби с гориво {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"bg"		"Рунд {orange}{1}{default} ({red}Второ полувреме{default}): {orange}{2} Туби с гориво {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"bg"		"Рунд {orange}{1}{default} ({blue}Първо полувреме{default}): {orange}{2} Туби с гориво {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"bg"		"Рунд {orange}{1}{default} ({red}Второ полувреме{default}): {orange}{2} Туби с гориво {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"bg"		"Край на рунда: {blue}Оцелелите съвпаднаха с резултата на противника си за по-малко време{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"bg"		"Край на рунда: {blue}Оцелелите не успяха да сравнят резултата на противника си навреме{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"bg"		"Край на рунда: {blue}Оцелелите са издържали по-дълго или заразените не са постигнали резултат в предишния кръг{default}."
+	}
+}

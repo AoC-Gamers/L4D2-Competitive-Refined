@@ -35,7 +35,7 @@ public Plugin:myinfo =
     name = "Simple Witch Kill Bonus",
     author = "Tabun",
     description = "Gives bonus for witches getting killed without doing damage to survivors (uses pbonus).",
-    version = "0.9.6",
+    version = "0.9.7",
     url = "none"
 }
 

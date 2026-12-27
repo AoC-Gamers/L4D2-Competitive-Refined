@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"no"		"[{green}!{default}]"
+	}
+
+	"VotingNotEnabled"
+	{
+		"no"		"Stemmen åpnes etter {olive}40 s{default}."
+	}
+
+	"NotConsoleVote"
+	{
+		"no"		"[!] Bli med i spillet for å stemme."
+	}
+
+	"NotSpectatorVote"
+	{
+		"no"		"{olive}Tilskuere kan ikke stemme{default}."
+	}
+}

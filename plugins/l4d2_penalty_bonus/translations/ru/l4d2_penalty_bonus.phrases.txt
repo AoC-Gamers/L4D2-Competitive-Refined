@@ -1,0 +1,31 @@
+"Phrases"
+{
+	"RoundExtra"
+	{
+		"#format"	"{1:i}"
+		"ru"		"Раунд {olive}{1}{default} — Дополнительный бонус"
+	}
+
+	"CurrentExtra"
+	{
+		"ru"		"Бонус (+)"
+	}
+
+	"DefibPenalty"
+	{
+		"#format"	"{1:d}"
+		"ru"		" (- {green}{1}{default} Наказание за использование дефибриллятора)"
+	}
+
+	"ExtraSet"
+	{
+		"#format"	"{1:i}"
+		"ru"		"Дополнительный бонус: {green}{1}{default}"
+	}
+
+	"ExtraChange"
+	{
+		"#format"	"{1:s},{2:i}"
+		"ru"		"Дополнительный бонус: {1}{green}{2}{default}"
+	}
+}

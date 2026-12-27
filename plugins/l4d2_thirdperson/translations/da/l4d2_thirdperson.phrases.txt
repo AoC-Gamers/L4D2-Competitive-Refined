@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"Camera"
+	{
+		"da"		"Tredjepersonssyn"
+	}
+}

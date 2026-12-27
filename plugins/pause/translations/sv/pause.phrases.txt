@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sv"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"sv"		"{olive}%N {default}— Laddning slutförd"
+	}
+
+	"PauseCommand"
+	{
+		"sv"		"{olive}%N {blue}— PAUS{default}."
+	}
+
+	"PauseAction"
+	{
+		"sv"		"{red}PAUS"
+	}
+
+	"PauseDelay"
+	{
+		"sv"		"{blue}PAUS{default}: {olive}%d"
+	}
+
+	"ServerPaused"
+	{
+		"sv"		"{default}Servern stoppade spelet."
+	}
+
+	"ForcePause"
+	{
+		"sv"		"{green}Tvingad paus {default}— {blue}Admin {default}({olive}%N{default})"
+	}
+
+	"UnpauseSurvivors"
+	{
+		"sv"		"{olive}%N%s{default} — {blue}%s{default}: Redo."
+	}
+
+	"UnpauseInfected"
+	{
+		"sv"		"{olive}%N%s{default} — {red}%s{default}: Redo."
+	}
+
+	"UnpauseInitiator"
+	{
+		"sv"		"{olive}%N {default}(Paus begärd av): {green}Redo{default}."
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"sv"		"{olive}Båda lagen är redo{default}. {green}Väntar på adminbekräftelse{default}."
+	}
+
+	"UnreadySurvivors"
+	{
+		"sv"		"{olive}%N%s{default} — {blue}%s{default}: Inte redo."
+	}
+
+	"UnreadyInfected"
+	{
+		"sv"		"{olive}%N%s{default} — {red}%s{default}: Inte redo."
+	}
+
+	"UnreadyInitiator"
+	{
+		"sv"		"{olive}%N {default}(Paus begärd av): {green}Inte redo{default}."
+	}
+
+	"AsInitiator"
+	{
+		"sv"		" {default}({green}Paus begärd av{default})"
+	}
+
+	"ServerResume"
+	{
+		"sv"		"{default}Server — Spelet återupptas."
+	}
+
+	"ForceUnpause"
+	{
+		"sv"		"{olive}%N {default}— Spelet återupptas."
+	}
+
+	"PauseLimit"
+	{
+		"sv"		"Du har använt alla dina pauser."
+	}
+
+	"PauseDeferred"
+	{
+		"sv"		"{red}Pausen börjar när överlevaren har fått hjälp upp."
+	}
+
+	"PausePreventSpawn"
+	{
+		"sv"		"{red}PAUS{default} — Spawn: Av."
+	}
+
+	"PanelShow"
+	{
+		"sv"		"{blue}Panel aktiverat.{default}"
+	}
+
+	"PanelHide"
+	{
+		"sv"		"{red}Panelen inaktiverad.{default}"
+	}
+
+	"PanelSlots"
+	{
+		"sv"		"▸ Server: %s\n▸ Platser: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"sv"		"▸ %Y-%m-%d - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"sv"		"▸ Lagstatus"
+	}
+
+	"RequireAdmin"
+	{
+		"sv"		"->0. Endast en administratör kan fortsätta spela"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"sv"		"->1. Överlevande: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"sv"		"->1. Överlevande: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"sv"		"->2. Smittade: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"sv"		"->2. Smittade: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"sv"		"->0. Paus begärd av: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"sv"		"->0. Paus begärd av: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"sv"		"▸ Server · PAUS"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"sv"		"▸ Tvingad paus → %s (Admin)"
+	}
+
+	"InitiatorPause"
+	{
+		"sv"		"▸ Paus begärd av → %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"sv"		"▸ Varaktighet: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"sv"		"Avbryt: {olive}!unready{default}"
+	}
+
+	"GameisLive"
+	{
+		"sv"		"Spelet är igång igen!"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"sv"		"{blue}Fortsätter om{default}: {olive}%d{default}…"
+	}
+
+	"CountdownCancelled"
+	{
+		"sv"		"{olive}%N{default} — Nedräkningen avbröts!"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"sv"		"Tittare får inte rösta."
+	}
+
+	"CallvoteNoExploit"
+	{
+		"sv"		"Vänta några sekunder innan ni röstar."
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"sv"		"Du kan inte ta bort administratörer från servern."
+	}
+
+	"PanelPlayers"
+	{
+		"sv"		"▸ Server: %s\n▸ Spelare: %d"
+	}
+
+	"PanelConfig"
+	{
+		"sv"		"▸ Config: %s"
+	}
+
+	"PanelResuming"
+	{
+		"sv"		"▸ Fortsätter om: %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"sv"		"Överlevande"
+	}
+
+	"SideInfected"
+	{
+		"sv"		"Smittade"
+	}
+
+	"SideSpectator"
+	{
+		"sv"		"Åskådare"
+	}
+
+	"SideUnassigned"
+	{
+		"sv"		"Otilldelad"
+	}
+}

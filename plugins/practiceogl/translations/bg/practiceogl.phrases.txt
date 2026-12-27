@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"bg"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"bg"		"Употреба"
+	}
+
+	"ShowItems"
+	{
+		"bg"		"Проверете конзолата си за списъка с елементи"
+	}
+
+	"ItemsInfo"
+	{
+		"bg"		"Предмет:\nМожете да пропуснете префикса 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"bg"		"Проверете конзолата си за списъка на заразените класове"
+	}
+
+	"InfectedInfo"
+	{
+		"bg"		"Налични заразени класове:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"bg"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"bg"		"Трябва да си в играта."
+	}
+
+	"ClientNotInTeam"
+	{
+		"bg"		"Необходим екип: Оцелели."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"bg"		"Получихте: {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"bg"		"Не можете да изберете конзолата като цел."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"bg"		"Играчът трябва да е в играта."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"bg"		"Необходим екип: Оцелели."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"bg"		"Приет от конзолата: {olive}{1}{default}."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"bg"		"Необходим екип: Оцелели."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"bg"		"Появи се: {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"bg"		"<Предмет>"
+	}
+
+	"SpawnClass"
+	{
+		"bg"		"<Заразени>"
+	}
+}

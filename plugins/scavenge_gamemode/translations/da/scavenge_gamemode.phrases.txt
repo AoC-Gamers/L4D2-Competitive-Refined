@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"da"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"da"		"Scavenge — Modevalg deaktiveret"
+	}
+
+	"GameMode"
+	{
+		"da"		"Denne kommando er kun tilgængelig i Scavenge."
+	}
+
+	"MenuTitle"
+	{
+		"da"		"Spiltilstand:"
+	}
+
+	"ModeNoSupported"
+	{
+		"da"		"Spiltilstand understøttes ikke"
+	}
+
+	"Error_InvalidMode"
+	{
+		"da"		"Fejl: Ugyldig spiltilstand"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"da"		"Modus ændret til: {blue}{1}{default}"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"da"		"Ændre spiltilstand → {1}?"
+	}
+
+	"VoteSpect"
+	{
+		"da"		"Tilskuerne kan ikke stemme på antallet af runder."
+	}
+
+	"VoteInProgress"
+	{
+		"da"		"En afstemning er allerede i gang."
+	}
+
+	"MatchInProgress"
+	{
+		"da"		"Du kan ikke starte en afstemning under kampen."
+	}
+
+	"Usage"
+	{
+		"da"		"Brug:"
+	}
+
+	"NoAccess"
+	{
+		"da"		"Du har ikke adgang til denne kommando."
+	}
+
+	"VotePassed"
+	{
+		"da"		"Ændring af spiltilstand…"
+	}
+}

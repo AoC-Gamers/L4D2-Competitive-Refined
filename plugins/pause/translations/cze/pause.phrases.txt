@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"cze"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"cze"		"{olive}%N {default}— Nakládka dokončena"
+	}
+
+	"PauseCommand"
+	{
+		"cze"		"{olive}%N {blue}— PAUZA{default}."
+	}
+
+	"PauseAction"
+	{
+		"cze"		"{red}PAUZA"
+	}
+
+	"PauseDelay"
+	{
+		"cze"		"{blue}PAUZA{default}: {olive}%d"
+	}
+
+	"ServerPaused"
+	{
+		"cze"		"{default}Server přerušil hru."
+	}
+
+	"ForcePause"
+	{
+		"cze"		"{green}Nutná pauza {default}— {blue}Admin {default}({olive}%N{default})"
+	}
+
+	"UnpauseSurvivors"
+	{
+		"cze"		"{olive}%N%s{default} — {blue}%s{default}: Připraven."
+	}
+
+	"UnpauseInfected"
+	{
+		"cze"		"{olive}%N%s{default} — {red}%s{default}: Připraven."
+	}
+
+	"UnpauseInitiator"
+	{
+		"cze"		"{olive}%N {default}(Vyžádal pauzu): {green}Připraven{default}."
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"cze"		"{olive}Oba týmy jsou připraveny{default}. {green}Čeká na potvrzení správce{default}."
+	}
+
+	"UnreadySurvivors"
+	{
+		"cze"		"{olive}%N%s{default} — {blue}%s{default}: Nepřipraven."
+	}
+
+	"UnreadyInfected"
+	{
+		"cze"		"{olive}%N%s{default} — {red}%s{default}: Nepřipraven."
+	}
+
+	"UnreadyInitiator"
+	{
+		"cze"		"{olive}%N {default}(Vyžádal pauzu): {green}Nepřipraven{default}."
+	}
+
+	"AsInitiator"
+	{
+		"cze"		" {default}({green}Vyžádal pauzu{default})"
+	}
+
+	"ServerResume"
+	{
+		"cze"		"{default}Server — Pokračování hry."
+	}
+
+	"ForceUnpause"
+	{
+		"cze"		"{olive}%N {default}— Pokračování hry."
+	}
+
+	"PauseLimit"
+	{
+		"cze"		"Už jsi použil všechny své pauzy."
+	}
+
+	"PauseDeferred"
+	{
+		"cze"		"{red}Pauza začne, až spoluhráči pomohou přeživšímu na nohy."
+	}
+
+	"PausePreventSpawn"
+	{
+		"cze"		"{red}PAUZA{default} — Spawn: Vypnuto."
+	}
+
+	"PanelShow"
+	{
+		"cze"		"{blue}Panel aktivován.{default}"
+	}
+
+	"PanelHide"
+	{
+		"cze"		"{red}Panel je vypnutý.{default}"
+	}
+
+	"PanelSlots"
+	{
+		"cze"		"▸ Server: %s\n▸ Sloty: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"cze"		"▸ %d.%m.%Y - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"cze"		"▸ Připravenost týmů"
+	}
+
+	"RequireAdmin"
+	{
+		"cze"		"->0. Pouze správce může pokračovat ve hraní"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"cze"		"->1. Přeživší: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"cze"		"->1. Přeživší: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"cze"		"->2. Nakažení: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"cze"		"->2. Nakažení: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"cze"		"->0. Vyžádal pauzu: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"cze"		"->0. Vyžádal pauzu: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"cze"		"▸ Server · PAUZA"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"cze"		"▸ Nutná pauza → %s (Admin)"
+	}
+
+	"InitiatorPause"
+	{
+		"cze"		"▸ Vyžádal pauzu → %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"cze"		"▸ Doba trvání: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"cze"		"Zrušit: {olive}!unready{default}"
+	}
+
+	"GameisLive"
+	{
+		"cze"		"Hra pokračuje!"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"cze"		"{blue}Pokračování za{default}: {olive}%d{default}…"
+	}
+
+	"CountdownCancelled"
+	{
+		"cze"		"{olive}%N{default} — Odpočet zrušen!"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"cze"		"Diváci nemohou začít hlasovat."
+	}
+
+	"CallvoteNoExploit"
+	{
+		"cze"		"Právě jste si vyměnili tým."
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"cze"		"Nemůžete odstranit správce ze serveru."
+	}
+
+	"PanelPlayers"
+	{
+		"cze"		"▸ Server: %s\n▸ Hráči: %d"
+	}
+
+	"PanelConfig"
+	{
+		"cze"		"▸ Config: %s"
+	}
+
+	"PanelResuming"
+	{
+		"cze"		"▸ Pokračování za: %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"cze"		"Přeživší"
+	}
+
+	"SideInfected"
+	{
+		"cze"		"Nakažení"
+	}
+
+	"SideSpectator"
+	{
+		"cze"		"Divák"
+	}
+
+	"SideUnassigned"
+	{
+		"cze"		"Nepřidělený"
+	}
+}

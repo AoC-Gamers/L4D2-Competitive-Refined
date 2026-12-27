@@ -1,5 +1,9 @@
 # L4D2 Pick-up Changes changelog
 
+## 1.2.8 — 2026-12-26
+
+- Add 27 languages for all 2 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 1.2.7 — 2026-12-26
 
 - Clarify messages about automatic switching to a melee weapon on pickup. Install the updated Brazilian Portuguese phrase file with the plugin.

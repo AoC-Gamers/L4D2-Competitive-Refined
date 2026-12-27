@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"LagCompPrinted"
+	{
+		"#format"	"{1:s}"
+		"ua"		"[{1}] Lagcomp: Перевірте консоль сервера для деталей."
+	}
+}

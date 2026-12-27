@@ -1,0 +1,90 @@
+"Phrases"
+{
+	"ModeLoading"
+	{
+		"fr"		"Confogl: Mode de jeu — Chargement. Reconnectez-vous dans quelques secondes."
+	}
+
+	"MatchLoaded"
+	{
+		"fr"		"{blue}[{default}Confogl{blue}]{default} Mode de jeu chargé!"
+	}
+
+	"ChangingMap"
+	{
+		"#format"	"{1:s}"
+		"fr"		"{blue}[{default}Confogl{blue}]{default} Carte: {green}{1}{default}!"
+	}
+
+	"RestartingMap"
+	{
+		"fr"		"{blue}[{default}Confogl{blue}]{default} Redémarrage de la carte!"
+	}
+
+	"ManagerRequired"
+	{
+		"fr"		"{blue}[{default}Confogl{blue}]{default} Nécessaire pour charger ou changer le mode de jeu: {olive}plugin_manager.smx{default}."
+	}
+
+	"MatchUnloaded"
+	{
+		"fr"		"{blue}[{default}Confogl{blue}]{default} Mode de jeu désactivé!"
+	}
+
+	"LoadingProfile"
+	{
+		"#format"	"{1:s}"
+		"fr"		"{blue}[{default}Confogl{blue}]{default} Chargement '{olive}{1}{default}'."
+	}
+
+	"ProfileUsage"
+	{
+		"fr"		"[Confogl] Spécifiez une configuration et éventuellement une carte."
+	}
+
+	"ProfileNotFound"
+	{
+		"#format"	"{1:s}"
+		"fr"		"[Confogl] Configuration non trouvée: {1}"
+	}
+
+	"MapNotFound"
+	{
+		"#format"	"{1:s}"
+		"fr"		"[Confogl] Carte non trouvée: {1}"
+	}
+
+	"LobbyUnreserved"
+	{
+		"fr"		"[Confogl] Réservation annulée."
+	}
+
+	"TrackingInactive"
+	{
+		"fr"		"[Confogl] La surveillance des variables du serveur est désactivée."
+	}
+
+	"TrackedCount"
+	{
+		"#format"	"{1:d}"
+		"fr"		"[Confogl] Paramètres obligatoires du serveur (CVars: {1})"
+	}
+
+	"TrackedValues"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fr"		"[Confogl] CVar: {1} | Valeur requise: {2} | Valeur courante: {3}"
+	}
+
+	"MoreCVars"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fr"		"[Confogl] Afficher plus de paramètres de serveur: {1} {2}"
+	}
+
+	"TrackedChanged"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fr"		"{blue}[{default}Confogl{blue}]{default} Les paramètres du serveur ont été modifiés: {green}{1}{default} ({blue}{2}{default} → {blue}{3}{default})"
+	}
+}

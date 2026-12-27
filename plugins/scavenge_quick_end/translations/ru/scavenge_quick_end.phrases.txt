@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ru"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"ru"		"Раунд {orange}{1}{default} ({blue}Первая половина{default}): {orange}{2} Канистры {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"ru"		"Раунд {orange}{1}{default} ({red}Вторая половина{default}): {orange}{2} Канистры {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"ru"		"Раунд {orange}{1}{default} ({blue}Первая половина{default}): {orange}{2} Канистры {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"ru"		"Раунд {orange}{1}{default} ({red}Вторая половина{default}): {orange}{2} Канистры {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"ru"		"Конец раунда: {blue}Выжившие набрали столько же очков, что и соперники, за меньшее время{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"ru"		"Конец раунда: {blue}Выжившие не успели сравнять счёт{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"ru"		"Конец раунда: {blue}Выжившие продержались дольше или заражённые не набрали очков в прошлом раунде{default}."
+	}
+}

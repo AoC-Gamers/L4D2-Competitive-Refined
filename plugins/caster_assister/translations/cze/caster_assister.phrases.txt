@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"SetSpeedUsage"
+	{
+		"cze"		"Použití: sm_set_specspeed_multi # (Předvolená hodnota: 1.0)"
+	}
+
+	"IncrementUsage"
+	{
+		"cze"		"Použití: sm_set_specspeed_increment # (Předvolená hodnota: 0.1)"
+	}
+
+	"VerticalUsage"
+	{
+		"cze"		"Použití: sm_set_vertical_increment # (Předvolená hodnota: 450.0)"
+	}
+}

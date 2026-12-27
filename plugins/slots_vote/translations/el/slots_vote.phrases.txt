@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"el"		"{blue}[{default}Slots{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"el"		"[Slots] Πρέπει να είσαι στο παιχνίδι."
+	}
+
+	"LimitSlotsAbove"
+	{
+		"el"		"Όριο παικτών (max): {olive}%i{default}."
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"el"		"{olive}{1}{default} — Όριο παικτών: {blue}{2}{default}"
+	}
+
+	"RequiredPlayers"
+	{
+		"el"		"Οι θέσεις δεν μπορούν να είναι λιγότερες από τους απαιτούμενους παίκτες."
+	}
+
+	"SlotsUsage"
+	{
+		"el"		"Χρήση: {olive}!slots{default} <{olive}αριθμός{default}> {blue}|{default} Παράδειγμα: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"el"		"Οι θεατές δεν μπορούν να ψηφίσουν."
+	}
+
+	"LimitSlots"
+	{
+		"el"		"Όριο παικτών → %s?"
+	}
+
+	"CannotBeStarted"
+	{
+		"el"		"Η ψηφοφορία δεν είναι διαθέσιμη αυτή τη στιγμή."
+	}
+
+	"LimitingSlots"
+	{
+		"el"		"Όριο παικτών…"
+	}
+}

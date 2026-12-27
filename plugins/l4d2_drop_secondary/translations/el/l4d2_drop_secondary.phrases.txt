@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"el"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}Λάθος{default} — Δεν μπόρεσα να εντοπίσω το σενάριο του όπλου."
+	}
+}

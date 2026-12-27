@@ -1,0 +1,1063 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"no"		"[{olive}Stats{default}]"
+	}
+
+	"PinDamageReport"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"no"		"Skade → {red}{1}{default} ({2}): {green}{3}{default}."
+	}
+
+	"StatsUnavailable"
+	{
+		"no"		"Det finnes ingen statistikk for runden ennå."
+	}
+
+	"CompetitiveCommandOnly"
+	{
+		"no"		"Kun tilgjengelig i disse modusene: Versus / Scavenge."
+	}
+
+	"RoundSnapshotUnavailable"
+	{
+		"no"		"Ingen lagrede data for runden."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"no"		"Informasjonen ble sendt til konsollen din."
+	}
+
+	"HelpHeader"
+	{
+		"no"		"==== L4D2 Player Stats — Hjelp ===="
+	}
+
+	"HelpCoreOnly"
+	{
+		"no"		"PlayerStats — Hovedkommandoer:"
+	}
+
+	"HelpCommandMVPCurrent"
+	{
+		"no"		"sm_stats_mvp - MVP · Runde."
+	}
+
+	"HelpCommandMVPRank"
+	{
+		"no"		"sm_stats_rank - Din rangering og den globale rangeringen."
+	}
+
+	"HelpCommandMVPAcc"
+	{
+		"no"		"sm_stats_acc - Treffsikkerhet (Runde)."
+	}
+
+	"HelpCommandMVPUtils"
+	{
+		"no"		"sm_stats_utils - Molotov / Bile / Pipe."
+	}
+
+	"HelpCommandMVPItems"
+	{
+		"no"		"sm_stats_items - Runde · Gjenstand."
+	}
+
+	"HelpCommandMVPSupport"
+	{
+		"no"		"sm_stats_support - Lagstøtte denne runden."
+	}
+
+	"HelpCommandMVPScavenge"
+	{
+		"no"		"sm_stats_scavenge - Scavenge · Runde (Poeng, Tid)."
+	}
+
+	"HelpCommandMVPInfect"
+	{
+		"no"		"sm_stats_infect - SI · Pins / Support."
+	}
+
+	"HelpCommandMVPTank"
+	{
+		"no"		"sm_stats_tank - Tank · Skade, Tid."
+	}
+
+	"HelpCommandMVPHelp"
+	{
+		"no"		"sm_stats_help - Vis denne hjelpen i konsollen."
+	}
+
+	"HelpOptionalSeries"
+	{
+		"no"		"Valgfritt plugin: l4d2_player_stats_series (sm_stats_series)."
+	}
+
+	"ModeNameUnknown"
+	{
+		"no"		"Ukjent"
+	}
+
+	"ModeNameCoop"
+	{
+		"no"		"Coop"
+	}
+
+	"ModeNameVersus"
+	{
+		"no"		"Versus"
+	}
+
+	"ModeNameScavenge"
+	{
+		"no"		"Scavenge"
+	}
+
+	"ModeNameSurvival"
+	{
+		"no"		"Survival"
+	}
+
+	"RoundMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"no"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Skade → SI [{green}{3}%%{blue}]"
+	}
+
+	"RoundMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"no"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Drap) [{green}{3}%%{blue}]."
+	}
+
+	"RoundLVPFF"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"no"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"RoundNoFF"
+	{
+		"no"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+	}
+
+	"RoundMVPInfected"
+	{
+		"#format"	"{1:s},{2:d}"
+		"no"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+	}
+
+	"RoundSupportInfected"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"no"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Syreskade."
+	}
+
+	"YourRankDamage"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"no"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Skade [{green}{3}%%{blue}]."
+	}
+
+	"YourRankCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"no"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Drap) [{green}{3}%%{blue}]."
+	}
+
+	"YourRankFF"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"no"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"HistoryTitleCampaignMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"no"		"{1} - Campaign -- Forsøk {2} -- {3}"
+	}
+
+	"HistoryTitleCampaignAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"no"		"{1} - Campaign -- Forsøk {2} -- Alle kart"
+	}
+
+	"HistoryTitleSeriesMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"no"		"{1} - Runde · Ferdigheter -- Serier {2} -- {3}"
+	}
+
+	"HistoryTitleSeriesAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"no"		"{1} - Runde · Ferdigheter -- Serier {2} -- Alle kart"
+	}
+
+	"HistoryTitleScavengeMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"no"		"{1} - Scavenge · Tid -- Match {2} -- {3}"
+	}
+
+	"HistoryTitleScavengeAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"no"		"{1} - Scavenge · Tid -- Match {2} -- Alle kart"
+	}
+
+	"HistoryTitleSurvivalMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"no"		"{1} - Survival · Forsøk · Ferdigheter -- Set {2} -- {3}"
+	}
+
+	"HistoryTitleSurvivalAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"no"		"{1} - Survival · Forsøk · Ferdigheter -- Set {2} -- Alle kart"
+	}
+
+	"HistoryTitleSessionMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"no"		"{1} - Runde · Ferdigheter -- Økt {2} -- {3}"
+	}
+
+	"HistoryTitleSessionAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"no"		"{1} - Runde · Ferdigheter -- Økt {2} -- Alle kart"
+	}
+
+	"HistorySummaryCampaign"
+	{
+		"#format"	"{1:d}"
+		"no"		"Kampanjeinnlegg: {1}"
+	}
+
+	"HistorySummarySeries"
+	{
+		"#format"	"{1:d}"
+		"no"		"Serier · Runde: {1}"
+	}
+
+	"HistorySummaryScavenge"
+	{
+		"#format"	"{1:d}"
+		"no"		"Scavenge · Halver spilt: {1}"
+	}
+
+	"HistorySummarySurvival"
+	{
+		"#format"	"{1:d},{2:s}"
+		"no"		"Survival · Forsøk: {1} | Beste tid: {2}"
+	}
+
+	"HistorySummaryGeneric"
+	{
+		"#format"	"{1:d}"
+		"no"		"Historieinnlegg: {1}"
+	}
+
+	"HistoryCampaignScore"
+	{
+		"#format"	"{1:d},{2:d}"
+		"no"		"Kampanjescore A/B: {1} / {2}"
+	}
+
+	"PanelTitleAccuracyStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"no"		"{1} - Treffsikkerhet -- Runde {2}"
+	}
+
+	"PanelLegendAccuracyHitsShotsPercent"
+	{
+		"no"		"Hjelp: Treff/Skudd %"
+	}
+
+	"PanelTitleMolotovStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"no"		"{1} - Molotov -- Runde {2}"
+	}
+
+	"PanelTitleBileStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"no"		"{1} - Bile -- Runde {2}"
+	}
+
+	"PanelTitlePipeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"no"		"{1} - Pipe Bomb -- Runde {2}"
+	}
+
+	"PanelTitleInfectedGrab"
+	{
+		"#format"	"{1:s},{2:d}"
+		"no"		"{1} - SI · Pins -- Runde {2}"
+	}
+
+	"PanelTotalsInfectedGrab"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"no"		"Totalt: DMG {1} | Språk {2} | Pins {3}"
+	}
+
+	"PanelTitleInfectedSupport"
+	{
+		"#format"	"{1:s},{2:d}"
+		"no"		"{1} - SI · Støtte -- Runde {2}"
+	}
+
+	"PanelTitleSiKillAssistBreakdown"
+	{
+		"#format"	"{1:s},{2:d}"
+		"no"		"{1} - SI · Drap/Assist -- Runde {2}"
+	}
+
+	"PanelTitleBossDamageDetail"
+	{
+		"#format"	"{1:s},{2:d}"
+		"no"		"{1} - Skade → Tank/Witch -- Runde {2}"
+	}
+
+	"PanelTotalsInfectedSupport"
+	{
+		"#format"	"{1:d},{2:d}"
+		"no"		"Totalt: Boomer · Treff {1} | Syreskade {2}"
+	}
+
+	"PanelTitleTankStats"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"no"		"{1} - Tank · Økt {3} -- Runde {2}"
+	}
+
+	"PanelTotalsTank"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"no"		"Totalt: DMG {1} | Incaps {2} | Dødsfall {3}"
+	}
+
+	"PanelTitleConsumableStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"no"		"{1} - Forbruksmaterialer -- Runde {2}"
+	}
+
+	"PanelTitleSupportStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"no"		"{1} - Støtte -- Runde {2}"
+	}
+
+	"PanelTitleScavengeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"no"		"{1} - Scavenge -- Runde {2}"
+	}
+
+	"PanelTitleGlobalRank"
+	{
+		"#format"	"{1:s}"
+		"no"		"{1} - Global rangering"
+	}
+
+	"PanelGlobalRankPlayer"
+	{
+		"#format"	"{1:s},{2:d}"
+		"no"		"Spiller: {1} | Runde {2}"
+	}
+
+	"PanelTitleRound"
+	{
+		"#format"	"{1:s},{2:d}"
+		"no"		"{1} - Runde {2}"
+	}
+
+	"PanelTitleRoundTank"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"no"		"{1} - Runde {2} | Tank x{3}"
+	}
+
+	"PanelTitleRoundWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"no"		"{1} - Runde {2} | Witch x{3}"
+	}
+
+	"PanelTitleRoundTankWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:d}"
+		"no"		"{1} - Runde {2} | Tank x{3} | Witch x{4}"
+	}
+
+	"PanelTotalsCombat"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"no"		"Totalt: Dmg {1} | SI K# {2} | CI# {3} | FF dmg {4}"
+	}
+
+	"PanelTotalsMolotov"
+	{
+		"#format"	"{1:d},{2:d}"
+		"no"		"Totalt: Kasting {1} | Zombier satt i brann {2}"
+	}
+
+	"PanelTotalsBile"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"no"		"Totalt: Kasting {1} | Spillere · Bile {2} | Tank · Bile {3}"
+	}
+
+	"PanelTotalsPipe"
+	{
+		"#format"	"{1:d}"
+		"no"		"Totalt: Kasting {1}"
+	}
+
+	"PanelTotalsConsumables"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"no"		"Totalt: Piller# {1} | Adr# {2} | Kits# {3} | Defib# {4}"
+	}
+
+	"PanelTotalsSupport"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"no"		"Totalt: Helbredelser# {1} | Hjulpet opp# {2} | Redning# {3}"
+	}
+
+	"PanelTotalsScavenge"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"no"		"Totalt: Fylt på {1} | Mistet {2} | Ødelagt {3}"
+	}
+
+	"PanelScavengeGoal"
+	{
+		"#format"	"{1:d}"
+		"no"		"Mål: {1}"
+	}
+
+	"PanelScavengeHalfFirst"
+	{
+		"no"		"Første omgang"
+	}
+
+	"PanelScavengeHalfSecond"
+	{
+		"no"		"Andre omgang"
+	}
+
+	"PanelScavengeOvertimeYes"
+	{
+		"no"		"Overtid: Ja"
+	}
+
+	"PanelScavengeOvertimeNo"
+	{
+		"no"		"Overtid: Nei"
+	}
+
+	"PanelScavengeScoreTiedYes"
+	{
+		"no"		"Uavgjort: Ja"
+	}
+
+	"PanelScavengeScoreTiedNo"
+	{
+		"no"		"Uavgjort: Nei"
+	}
+
+	"PanelSupportHeals"
+	{
+		"no"		"Helbredelser"
+	}
+
+	"PanelSupportRevives"
+	{
+		"no"		"Hjulpet opp"
+	}
+
+	"PanelSupportRescues"
+	{
+		"no"		"Redning"
+	}
+
+	"PanelRoundDuration"
+	{
+		"#format"	"{1:s}"
+		"no"		"Runde · Tid: {1}"
+	}
+
+	"PanelMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"no"		"CI MVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelFFLVPNone"
+	{
+		"no"		"FF LVP: Ingen"
+	}
+
+	"PanelFFLVP"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"no"		"FF LVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"no"		"MVP SI: {1} — {2} Skade → SI [{3}%%]"
+	}
+
+	"ColumnRound"
+	{
+		"no"		"Runde"
+	}
+
+	"ColumnRun"
+	{
+		"no"		"Forsøk"
+	}
+
+	"ColumnMap"
+	{
+		"no"		"Kart"
+	}
+
+	"ColumnTime"
+	{
+		"no"		"Tid"
+	}
+
+	"ColumnSIKills"
+	{
+		"no"		"SI K"
+	}
+
+	"ColumnCommon"
+	{
+		"no"		"CI · Drap"
+	}
+
+	"ColumnSpecialInfected"
+	{
+		"no"		"Spesialsmittede"
+	}
+
+	"ColumnCommonInfected"
+	{
+		"no"		"Vanlige smittede"
+	}
+
+	"ColumnFriendlyFire"
+	{
+		"no"		"Vennlig ild"
+	}
+
+	"PanelLegendDamageKill"
+	{
+		"no"		"Hjelp: DMG/Drap"
+	}
+
+	"PanelLegendSiDamageKillBossDamageShots"
+	{
+		"no"		"Hjelp: SI=DMG/Drap, Tank/Witch=DMG/Skudd"
+	}
+
+	"PanelLegendBossDamageHit"
+	{
+		"no"		"Hjelp: Tank/Witch=DMG/Treff"
+	}
+
+	"PanelLegendDamageShots"
+	{
+		"no"		"Hjelp: DMG/Skudd"
+	}
+
+	"PanelLegendDamageKillAssistDamage"
+	{
+		"no"		"Hjelp: DMG/Drap/Assist·DMG"
+	}
+
+	"ColumnDeaths"
+	{
+		"no"		"Dødsfall"
+	}
+
+	"ColumnIncaps"
+	{
+		"no"		"Incaps"
+	}
+
+	"ColumnKits"
+	{
+		"no"		"Førstehjelpsutstyr"
+	}
+
+	"ColumnPills"
+	{
+		"no"		"Piller"
+	}
+
+	"ColumnRestarts"
+	{
+		"no"		"Omstart"
+	}
+
+	"ColumnPlayer"
+	{
+		"no"		"Spiller"
+	}
+
+	"ColumnAI"
+	{
+		"no"		"AI"
+	}
+
+	"ColumnMetric"
+	{
+		"no"		"Stat"
+	}
+
+	"ColumnCount"
+	{
+		"no"		"Kasting"
+	}
+
+	"ColumnTotal"
+	{
+		"no"		"Totalt"
+	}
+
+	"ColumnPoured"
+	{
+		"no"		"Fylt på"
+	}
+
+	"ColumnDropped"
+	{
+		"no"		"Mistet"
+	}
+
+	"ColumnDestroyed"
+	{
+		"no"		"Ødelagt"
+	}
+
+	"ColumnIgnited"
+	{
+		"no"		"Zombier satt i brann"
+	}
+
+	"ColumnSmoker"
+	{
+		"no"		"Smoker"
+	}
+
+	"ColumnHunter"
+	{
+		"no"		"Hunter"
+	}
+
+	"ColumnJockey"
+	{
+		"no"		"Jockey"
+	}
+
+	"ColumnCharger"
+	{
+		"no"		"Charger"
+	}
+
+	"ColumnTongues"
+	{
+		"no"		"Smoker · Pull"
+	}
+
+	"ColumnPounces"
+	{
+		"no"		"Pounces"
+	}
+
+	"ColumnRides"
+	{
+		"no"		"Jockey · Ride"
+	}
+
+	"ColumnBoomerHits"
+	{
+		"no"		"Boomer Treff"
+	}
+
+	"ColumnSpit"
+	{
+		"no"		"Spit"
+	}
+
+	"ColumnShotgun"
+	{
+		"no"		"Shotgun"
+	}
+
+	"ColumnSmgRifle"
+	{
+		"no"		"SMG/Rf"
+	}
+
+	"ColumnSmgGroup"
+	{
+		"no"		"SMGs"
+	}
+
+	"ColumnRifleGroup"
+	{
+		"no"		"Rifles"
+	}
+
+	"ColumnSniper"
+	{
+		"no"		"Sniper"
+	}
+
+	"ColumnPistol"
+	{
+		"no"		"Pistol"
+	}
+
+	"ColumnShotgunTotal"
+	{
+		"no"		"Totalt · Shotgun"
+	}
+
+	"ColumnSmgTotal"
+	{
+		"no"		"Totalt · SMG"
+	}
+
+	"ColumnRifleTotal"
+	{
+		"no"		"Totalt · Rifles"
+	}
+
+	"ColumnSniperTotal"
+	{
+		"no"		"Totalt · Sniper"
+	}
+
+	"ColumnPistolTotal"
+	{
+		"no"		"Totalt · Pistol"
+	}
+
+	"ColumnMolo"
+	{
+		"no"		"Molo"
+	}
+
+	"ColumnPipe"
+	{
+		"no"		"Pipe"
+	}
+
+	"ColumnBile"
+	{
+		"no"		"Bile"
+	}
+
+	"ColumnIgn"
+	{
+		"no"		"Ign"
+	}
+
+	"ColumnPlayers"
+	{
+		"no"		"Spillere · Bile"
+	}
+
+	"ColumnTank"
+	{
+		"no"		"Tank"
+	}
+
+	"ColumnTanksBiled"
+	{
+		"no"		"Tank · Bile"
+	}
+
+	"ColumnAdr"
+	{
+		"no"		"Adr"
+	}
+
+	"ColumnDefib"
+	{
+		"no"		"Defib"
+	}
+
+	"ColumnHeals"
+	{
+		"no"		"Helbredelser"
+	}
+
+	"ColumnRev"
+	{
+		"no"		"Hjulpet opp"
+	}
+
+	"ColumnResc"
+	{
+		"no"		"Redning"
+	}
+
+	"ColumnDamage"
+	{
+		"no"		"DMG"
+	}
+
+	"ColumnDamageShort"
+	{
+		"no"		"Dmg"
+	}
+
+	"ColumnSI"
+	{
+		"no"		"SI"
+	}
+
+	"ColumnWitch"
+	{
+		"no"		"Witch"
+	}
+
+	"ColumnCI"
+	{
+		"no"		"CI"
+	}
+
+	"ColumnFF"
+	{
+		"no"		"FF"
+	}
+
+	"ColumnWipe"
+	{
+		"no"		"Wipe"
+	}
+
+	"ColumnPunches"
+	{
+		"no"		"Punch"
+	}
+
+	"ColumnRocks"
+	{
+		"no"		"Steiner"
+	}
+
+	"ColumnHittables"
+	{
+		"no"		"Hittables"
+	}
+
+	"ColumnSIRank"
+	{
+		"no"		"SI Rank"
+	}
+
+	"ColumnCIRank"
+	{
+		"no"		"CI Rank"
+	}
+
+	"ColumnFFRank"
+	{
+		"no"		"FF Rank"
+	}
+
+	"DuelOnly"
+	{
+		"no"		"1v1 — Rapporter er deaktivert i denne modusen."
+	}
+
+	"DuelHelp"
+	{
+		"no"		"!skeets - 1v1: Drap, Skeets, Deadstops, Treffsikkerhet."
+	}
+
+	"DuelTagKills"
+	{
+		"no"		"{green}Drap{default}:"
+	}
+
+	"DuelTagSkeet"
+	{
+		"no"		"{green}Skeet{default}:"
+	}
+
+	"DuelTagAcc"
+	{
+		"no"		"{green}Treffsikkerhet{default}:"
+	}
+
+	"DuelDamageKillsCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"no"		"{olive}{1}{default} Skade | {olive}{2}{default} Drap | {olive}{3}{default} CI"
+	}
+
+	"DuelDamageKills"
+	{
+		"#format"	"{1:d},{2:d}"
+		"no"		"{olive}{1}{default} Skade | {olive}{2}{default} Drap"
+	}
+
+	"DuelKillsCommon"
+	{
+		"#format"	"{1:d},{2:d}"
+		"no"		"{olive}{1}{default} Drap | {olive}{2}{default} CI"
+	}
+
+	"DuelKills"
+	{
+		"#format"	"{1:d}"
+		"no"		"{olive}{1}{default} Drap"
+	}
+
+	"DuelSkeets"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"no"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+	}
+
+	"DuelShots"
+	{
+		"#format"	"{1:d}"
+		"no"		"alle skudd ({blue}{1}%%{default})"
+	}
+
+	"DuelPellets"
+	{
+		"#format"	"{1:d}"
+		"no"		" | Shotgun ({blue}{1}%%{default})"
+	}
+
+	"DuelMelee"
+	{
+		"#format"	"{1:d}"
+		"no"		" | melee ({blue}{1}%%{default})"
+	}
+
+	"DuelNoShots"
+	{
+		"no"		"Ingen skudd"
+	}
+
+	"WeaponUnknown"
+	{
+		"no"		"Ukjent"
+	}
+
+	"WeaponPump"
+	{
+		"no"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"no"		"Auto Shotgun"
+	}
+
+	"WeaponChrome"
+	{
+		"no"		"Chrome"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"no"		"SPAS Shotgun"
+	}
+
+	"WeaponUzi"
+	{
+		"no"		"Uzi"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"no"		"Silenced SMG"
+	}
+
+	"WeaponMP5"
+	{
+		"no"		"MP5"
+	}
+
+	"WeaponM16"
+	{
+		"no"		"M-16"
+	}
+
+	"WeaponAK47"
+	{
+		"no"		"AK-47"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"no"		"Desert Rifle"
+	}
+
+	"WeaponSG552"
+	{
+		"no"		"SG552"
+	}
+
+	"WeaponM60"
+	{
+		"no"		"M60"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"no"		"Hunting Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"no"		"Military Sniper"
+	}
+
+	"WeaponAWP"
+	{
+		"no"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"no"		"Scout"
+	}
+
+	"WeaponPistol"
+	{
+		"no"		"Pistol"
+	}
+
+	"WeaponMagnum"
+	{
+		"no"		"Magnum"
+	}
+}

@@ -1,0 +1,211 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"[{olive}CallVote{default}]"
+	}
+
+	"ValidClientOnly"
+	{
+		"th"		"เพียงผู้เล่นเท่านั้นที่สามารถเริ่มการลงคะแนน."
+	}
+
+	"TryAgain"
+	{
+		"#format"	"{1:i}"
+		"th"		"การลงคะแนนไม่ได้ ลองอีกครั้งใน {1} s."
+	}
+
+	"ChangeDifficulty"
+	{
+		"#format"	"{1:N},{2:s}"
+		"th"		"{green}{1}{default} — โหวต: {olive}เปลี่ยนระดับความยาก{default}: {green}{2}{default}"
+	}
+
+	"ChangeMission"
+	{
+		"#format"	"{1:N},{2:s}"
+		"th"		"{green}{1}{default} — โหวต: {olive}เปลี่ยนแคมเปญ{default}: {green}{2}{default}"
+	}
+
+	"ChangeChapter"
+	{
+		"#format"	"{1:N},{2:s}"
+		"th"		"{green}{1}{default} — โหวต: {olive}เปลี่ยนหัวข้อ{default}: {green}{2}{default}"
+	}
+
+	"ChangeAllTalk"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"th"		"{green}{1}{default} เริ่มการลงคะแนน {olive}{2}{default}: {green}{3}{default}"
+	}
+
+	"VoteDisabled"
+	{
+		"th"		"{red}ประเภทการลงคะแนนนี้ถูกปิด{default}."
+	}
+
+	"SourceTVKick"
+	{
+		"th"		"{olive}SourceTV{default}: {red}โบตนี้ไม่สามารถถอนจากเซอร์เวอร์ได้{default}."
+	}
+
+	"BotKick"
+	{
+		"th"		"{red}คุณไม่สามารถลบบอทจากเซอร์เวอร์{default}."
+	}
+
+	"KickSelf"
+	{
+		"th"		"{red}คุณเตะตัวเองไม่ได้{default}."
+	}
+
+	"KickDifferentTeam"
+	{
+		"th"		"{red}คุณสามารถลงคะแนนเพื่อไล่ออกนักเตะจากทีมของตัวเองเท่านั้น{default}."
+	}
+
+	"Immunity"
+	{
+		"th"		"{red}คุณไม่สามารถถอดตัวเล่นนี้ออกจากเซอร์เวอร์{default}."
+	}
+
+	"ImmunityTarget"
+	{
+		"#format"	"{1:N}"
+		"th"		"{1} — {red}พยายามที่จะลบคุณออกจากเซอร์เวอร์{default}."
+	}
+
+	"SpecVote"
+	{
+		"th"		"{olive}ผู้ชมไม่สามารถเริ่มการลงคะแนน{default}."
+	}
+
+	"SameDifficulty"
+	{
+		"th"		"ความยากลําบากก็ถูกตั้งไว้ในระดับนี้แล้ว"
+	}
+
+	"VoteCastAnon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1}{default}: {2}"
+	}
+
+	"VoteCast"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"th"		"{green}{1}{default} ({olive}{2}{default}): {3}"
+	}
+
+	"InvalidTarget"
+	{
+		"th"		"นักเตะอ่อนแอถูกเลือกให้ถอน"
+	}
+
+	"VoteNotAllowedInGameMode"
+	{
+		"th"		"การโหวตนี้ถูกปิดในโหมดเกมส์นี้"
+	}
+
+	"KickVote"
+	{
+		"#format"	"{1:N},{2:N}"
+		"th"		"{green}{1}{default} — โหวต: {olive}เตะผู้เล่น:{default} {green}{2}{default}"
+	}
+
+	"RestartVote"
+	{
+		"#format"	"{1:N},{2:s}"
+		"th"		"{green}{1}{default} — โหวต: {olive}{2}{default}"
+	}
+
+	"LobbyVote"
+	{
+		"#format"	"{1:N}"
+		"th"		"{green}{1}{default} — โหวต: {olive}กลับไปที่ล็อบบี้{default}"
+	}
+
+	"AllTalkLabel"
+	{
+		"th"		"AllTalk (เปิด / ปิด)"
+	}
+
+	"StateEnabled"
+	{
+		"th"		"เปิด"
+	}
+
+	"StateDisabled"
+	{
+		"th"		"ปิด"
+	}
+
+	"RestartCampaignLabel"
+	{
+		"th"		"เริ่มใหม่แคมเปญ"
+	}
+
+	"RestartRoundLabel"
+	{
+		"th"		"เริ่มรอบใหม่"
+	}
+
+	"RestartChapterLabel"
+	{
+		"th"		"เปิดบทใหม่"
+	}
+
+	"RestartGameLabel"
+	{
+		"th"		"เริ่มเกมใหม่"
+	}
+
+	"TeamSurvivor"
+	{
+		"th"		"ผู้รอดชีวิต"
+	}
+
+	"TeamInfected"
+	{
+		"th"		"ผู้ติดเชื้อ"
+	}
+
+	"TeamSpectator"
+	{
+		"th"		"ผู้ชม"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"{1} | โหมดการติดตั้ง: {2} | เวอร์ชั่น API: {3}"
+	}
+
+	"LocalizerStart"
+	{
+		"th"		"การแปลงไฟล์ภาษา…"
+	}
+
+	"LocalizerWait"
+	{
+		"th"		"เซอร์เวอร์อาจแช่ลงชั่วคราว."
+	}
+
+	"LocalizerOnce"
+	{
+		"th"		"มันเกิดขึ้นครั้งเดียว."
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"th"		"ไฟล์ที่ต้องประมวลผล: {1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"th"		"กรอกรหัส [{1}/{2}]: {3}"
+	}
+}

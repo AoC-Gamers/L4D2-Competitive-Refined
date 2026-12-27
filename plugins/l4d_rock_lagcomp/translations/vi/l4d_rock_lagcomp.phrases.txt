@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"RockRange"
+	{
+		"#format"	"{1:s},{2:.2f}"
+		"vi"		"Vũ khí: {1} | Tầm bắn: {2}"
+	}
+
+	"RockHealth"
+	{
+		"#format"	"{1:d}"
+		"vi"		"Đá HP: {1}%%"
+	}
+}

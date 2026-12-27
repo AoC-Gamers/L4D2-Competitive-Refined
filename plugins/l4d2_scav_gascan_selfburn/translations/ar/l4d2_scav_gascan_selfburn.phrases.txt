@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ar"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"ar"		"علبة الوقود خارج منطقة اللعب: {orange}يحترق{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ar"		"علبة الوقود خارج منطقة اللعب: {orange}يحترق{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"ar"		"{orange}تم الوصول إلى الحد{default}. لن يتم إطلاق النار على علب الوقود بعد الآن."
+	}
+}

@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ro"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"ro"		"{olive}%N {default}— Încărcare completă"
+	}
+
+	"PauseCommand"
+	{
+		"ro"		"{olive}%N {blue}— PAUZĂ{default}."
+	}
+
+	"PauseAction"
+	{
+		"ro"		"{red}PAUZĂ"
+	}
+
+	"PauseDelay"
+	{
+		"ro"		"{blue}PAUZĂ{default}: {olive}%d"
+	}
+
+	"ServerPaused"
+	{
+		"ro"		"{default}Serverul a oprit jocul."
+	}
+
+	"ForcePause"
+	{
+		"ro"		"{green}Pauză forţată {default}— {blue}Admin {default}({olive}%N{default})"
+	}
+
+	"UnpauseSurvivors"
+	{
+		"ro"		"{olive}%N%s{default} — {blue}%s{default}: Gata."
+	}
+
+	"UnpauseInfected"
+	{
+		"ro"		"{olive}%N%s{default} — {red}%s{default}: Gata."
+	}
+
+	"UnpauseInitiator"
+	{
+		"ro"		"{olive}%N {default}(Pauză cerută de): {green}Gata{default}."
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"ro"		"{olive}Ambele echipe sunt gata{default}. {green}Aştept confirmarea administratorului{default}."
+	}
+
+	"UnreadySurvivors"
+	{
+		"ro"		"{olive}%N%s{default} — {blue}%s{default}: Nu e gata."
+	}
+
+	"UnreadyInfected"
+	{
+		"ro"		"{olive}%N%s{default} — {red}%s{default}: Nu e gata."
+	}
+
+	"UnreadyInitiator"
+	{
+		"ro"		"{olive}%N {default}(Pauză cerută de): {green}Nu e gata{default}."
+	}
+
+	"AsInitiator"
+	{
+		"ro"		" {default}({green}Pauză cerută de{default})"
+	}
+
+	"ServerResume"
+	{
+		"ro"		"{default}Server — Reluarea jocului."
+	}
+
+	"ForceUnpause"
+	{
+		"ro"		"{olive}%N {default}— Reluarea jocului."
+	}
+
+	"PauseLimit"
+	{
+		"ro"		"Ţi-ai folosit toate pauzele."
+	}
+
+	"PauseDeferred"
+	{
+		"ro"		"{red}Pauza va începe după ce supraviețuitorul este ridicat."
+	}
+
+	"PausePreventSpawn"
+	{
+		"ro"		"{red}PAUZĂ{default} — Spawn: Dezactivat."
+	}
+
+	"PanelShow"
+	{
+		"ro"		"{blue}Panel activat.{default}"
+	}
+
+	"PanelHide"
+	{
+		"ro"		"{red}Panoul dezactivat.{default}"
+	}
+
+	"PanelSlots"
+	{
+		"ro"		"▸ Server: %s\n▸ Locuri: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"ro"		"▸ %d/%m/%Y - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"ro"		"▸ Starea echipelor"
+	}
+
+	"RequireAdmin"
+	{
+		"ro"		"->0. Numai un administrator poate reîncepe jocul"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"ro"		"->1. Supraviețuitori: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"ro"		"->1. Supraviețuitori: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"ro"		"->2. Infectați: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"ro"		"->2. Infectați: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"ro"		"->0. Pauză cerută de: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"ro"		"->0. Pauză cerută de: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"ro"		"▸ Server · PAUZĂ"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"ro"		"▸ Pauză forţată → %s (Admin)"
+	}
+
+	"InitiatorPause"
+	{
+		"ro"		"▸ Pauză cerută de → %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"ro"		"▸ Durată: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"ro"		"Anulează: {olive}!unready{default}"
+	}
+
+	"GameisLive"
+	{
+		"ro"		"Jocul continuă!"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"ro"		"{blue}Reluare în{default}: {olive}%d{default}…"
+	}
+
+	"CountdownCancelled"
+	{
+		"ro"		"{olive}%N{default} — Numărătoare anulată!"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"ro"		"Spectatorii nu pot începe votul."
+	}
+
+	"CallvoteNoExploit"
+	{
+		"ro"		"Abia ai schimbat echipa."
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"ro"		"Nu puteți elimina administratorii de pe server."
+	}
+
+	"PanelPlayers"
+	{
+		"ro"		"▸ Server: %s\n▸ Jucători: %d"
+	}
+
+	"PanelConfig"
+	{
+		"ro"		"▸ Config: %s"
+	}
+
+	"PanelResuming"
+	{
+		"ro"		"▸ Reluare în: %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"ro"		"Supraviețuitori"
+	}
+
+	"SideInfected"
+	{
+		"ro"		"Infectați"
+	}
+
+	"SideSpectator"
+	{
+		"ro"		"Spectator"
+	}
+
+	"SideUnassigned"
+	{
+		"ro"		"Neasegurată"
+	}
+}

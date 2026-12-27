@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"[{olive}!{default}]"
+	}
+
+	"WrongTeamDuringOrganization"
+	{
+		"tr"		"{green}Takımlar kuruluyor{default}. İzleyici modunda kal."
+	}
+
+	"TeamsOrganizationFinished"
+	{
+		"tr"		"{green}Takımları düzenleme zamanı doldu{default}."
+	}
+
+	"WaitingForSurvivorsList"
+	{
+		"tr"		"Kayıp oyuncular ({blue}Hayatta Kalanlar{default}): {blue}%s{default}."
+	}
+
+	"WaitingForInfectedList"
+	{
+		"tr"		"Kayıp oyuncular ({red}Enfekteler{default}): {red}%s{default}."
+	}
+
+	"MissingSurvivorsAfterOrganization"
+	{
+		"tr"		"Oyuncular hala kayıp ({blue}Hayatta Kalanlar{default}): {blue}%s{default}."
+	}
+
+	"MissingInfectedAfterOrganization"
+	{
+		"tr"		"Oyuncular hala kayıp ({red}Enfekteler{default}): {red}%s{default}."
+	}
+}

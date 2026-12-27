@@ -18,7 +18,12 @@ from scripts.package import base, clean_base, publication, runtime
 from scripts.package.artifact import GAME, check_runtime, permissions, source_notices
 
 
-TRANSLATION_LANGUAGES = ("chi", "es", "jp", "ko", "pt")
+TRANSLATION_LANGUAGES = (
+    "ar", "bg", "chi", "cze", "da", "de", "el", "es",
+    "fi", "fr", "he", "hu", "it", "jp", "ko", "las",
+    "lt", "lv", "nl", "no", "pl", "pt", "pt_p", "ro",
+    "ru", "sk", "sv", "th", "tr", "ua", "vi", "zho",
+)
 
 
 class PackageTests(unittest.TestCase):

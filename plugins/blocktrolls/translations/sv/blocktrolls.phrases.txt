@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sv"		"[{green}!{default}]"
+	}
+
+	"VotingNotEnabled"
+	{
+		"sv"		"Omröstningen inleds {olive}40 s{default}."
+	}
+
+	"NotConsoleVote"
+	{
+		"sv"		"[!] Gå med i spelet och rösta."
+	}
+
+	"NotSpectatorVote"
+	{
+		"sv"		"{olive}Tittarna får inte rösta{default}."
+	}
+}

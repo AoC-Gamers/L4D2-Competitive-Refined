@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"hu"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}Tévedés{default} — Nem sikerült azonosítani a közelgő fegyver forgatókönyvét."
+	}
+}

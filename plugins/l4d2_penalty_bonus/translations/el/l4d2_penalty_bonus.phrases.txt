@@ -1,0 +1,31 @@
+"Phrases"
+{
+	"RoundExtra"
+	{
+		"#format"	"{1:i}"
+		"el"		"Γύρος {olive}{1}{default} — Επιπλέον μπόνους"
+	}
+
+	"CurrentExtra"
+	{
+		"el"		"Μπόνους (+)"
+	}
+
+	"DefibPenalty"
+	{
+		"#format"	"{1:d}"
+		"el"		" (- {green}{1}{default} Τιμωρία από απινιδωτή)"
+	}
+
+	"ExtraSet"
+	{
+		"#format"	"{1:i}"
+		"el"		"Επιπλέον μπόνους: {green}{1}{default}"
+	}
+
+	"ExtraChange"
+	{
+		"#format"	"{1:s},{2:i}"
+		"el"		"Επιπλέον μπόνους: {1}{green}{2}{default}"
+	}
+}

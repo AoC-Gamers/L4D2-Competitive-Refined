@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"zho"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}錯誤{default} - 無法確定副武器的近戰指令碼，請報告給{olive}插件作者{default}。"
+	}
+}

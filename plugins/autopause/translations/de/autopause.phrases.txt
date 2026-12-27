@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"Unpausing"
+	{
+		"de"		"{blue}[{default}AutoPause{blue}] {default}Alle Spieler sind zurück. {blue}Spiel wird fortgesetzt{default}."
+	}
+
+	"Waiting"
+	{
+		"#format"	"{1:i},{2:t}"
+		"de"		"{blue}[{default}AutoPause{blue}] {default}Wir warten auf die Spieler: {olive}{1} {default}{2}"
+	}
+
+	"PlayerDisconnected"
+	{
+		"#format"	"{1:N}"
+		"de"		"{blue}[{default}AutoPause{blue}] {olive}{1} {default}— Verbindung getrennt."
+	}
+
+	"players"
+	{
+		"de"		"Spieler"
+	}
+
+	"player"
+	{
+		"de"		"Spieler"
+	}
+
+	"PanelInfected"
+	{
+		"de"		"Infizierte"
+	}
+
+	"PanelSurvivors"
+	{
+		"de"		"Überlebende"
+	}
+
+	"PanelTrigger"
+	{
+		"de"		"▸ Automatische Pause\nSpieler: %s (%s)"
+	}
+
+	"PanelWaitingPlayer"
+	{
+		"de"		"Wiederherstellung der Verbindung: %s"
+	}
+
+	"PanelWaitingTeam"
+	{
+		"de"		"Warten auf das Team: %s"
+	}
+
+	"PanelPending"
+	{
+		"de"		"Wir warten auf die Spieler: %d"
+	}
+}

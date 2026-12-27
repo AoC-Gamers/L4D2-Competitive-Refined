@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"nl"		"U heeft geen toegang tot dit commando."
+	}
+
+	"AttributesUsage"
+	{
+		"nl"		"Gebruik: sm_weapon_attributes [Wapen]."
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"nl"		"{blue}[{default}Melee · {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"nl"		"{blue}[{default}Wapen · {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"nl"		"Ongeldige wapennaam: {1}."
+	}
+
+	"Damage"
+	{
+		"nl"		"Schade"
+	}
+
+	"Bullets"
+	{
+		"nl"		"Koelen"
+	}
+
+	"Clip Size"
+	{
+		"nl"		"Magazijngrootte"
+	}
+
+	"Default Clip"
+	{
+		"nl"		"De standaardgrootte van het magazijn"
+	}
+
+	"Bucket"
+	{
+		"nl"		"Wapenvak"
+	}
+
+	"Tier"
+	{
+		"nl"		"Wapen (Tier)"
+	}
+
+	"Max player speed"
+	{
+		"nl"		"Maximale snelheid van speler"
+	}
+
+	"Spread per shot"
+	{
+		"nl"		"Spreiding / Schot"
+	}
+
+	"Max spread"
+	{
+		"nl"		"Spreiding (max)"
+	}
+
+	"Spread decay"
+	{
+		"nl"		"Spreiding ↓ / s"
+	}
+
+	"Min ducking spread"
+	{
+		"nl"		"Spreiding (min, gehurkt)"
+	}
+
+	"Min standing spread"
+	{
+		"nl"		"Spreiding (min, staand)"
+	}
+
+	"Min in air spread"
+	{
+		"nl"		"Spreiding (min, in de lucht)"
+	}
+
+	"Max movement spread"
+	{
+		"nl"		"Spreiding (max, in beweging)"
+	}
+
+	"Penetration num layers"
+	{
+		"nl"		"Aantal gepenetreerde lagen"
+	}
+
+	"Penetration power"
+	{
+		"nl"		"Penetratievermogen"
+	}
+
+	"Penetration max dist"
+	{
+		"nl"		"Maximale penetratieafstand"
+	}
+
+	"Char penetration max dist"
+	{
+		"nl"		"Maximale doordringingsafstand door tekens"
+	}
+
+	"Range"
+	{
+		"nl"		"Bereik"
+	}
+
+	"Range modifier"
+	{
+		"nl"		"Bereik (×)"
+	}
+
+	"Cycle time"
+	{
+		"nl"		"Tijd tussen de opnames"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"nl"		"Spreiding ↕"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"nl"		"Spreiding ↔"
+	}
+
+	"Vertical punch"
+	{
+		"nl"		"Terugslag ↕"
+	}
+
+	"Horizontal punch"
+	{
+		"nl"		"Terugslag ↔"
+	}
+
+	"Gain range"
+	{
+		"nl"		"Bereik (+)"
+	}
+
+	"Reload duration"
+	{
+		"nl"		"Herladen · Tijd"
+	}
+
+	"Tank damage multiplier"
+	{
+		"nl"		"Tank · Schadevermenigvuldiger"
+	}
+
+	"Reload duration multiplier"
+	{
+		"nl"		"Vermenigvuldiger van de herlaadtijd"
+	}
+
+	"Damage flags"
+	{
+		"nl"		"Schade (flags)"
+	}
+
+	"Rumble effect"
+	{
+		"nl"		"Vibratie-effect"
+	}
+
+	"Decapitates"
+	{
+		"nl"		"Kan onthoofden"
+	}
+
+	"Refire delay"
+	{
+		"nl"		"Vertraging tussen de schoten"
+	}
+
+	"Weapon idle time"
+	{
+		"nl"		"Weerstandstijd"
+	}
+
+	"AttrTrue"
+	{
+		"nl"		"Ja"
+	}
+
+	"AttrFalse"
+	{
+		"nl"		"Nee"
+	}
+}

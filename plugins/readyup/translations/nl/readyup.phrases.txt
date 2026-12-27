@@ -1,0 +1,179 @@
+"Phrases"
+{
+	"PanelHide"
+	{
+		"nl"		"[{olive}Readyup{default}] {red}Paneel uitgeschakeld{default}"
+	}
+
+	"PanelShow"
+	{
+		"nl"		"[{olive}Readyup{default}] {blue}Paneel ingeschakeld{default}"
+	}
+
+	"ForceStartAdmin"
+	{
+		"#format"	"{1:N}"
+		"nl"		"[{green}!{default}] {green}Gedwongen starten{default} — {blue}Admin{default} ({olive}{1}{default})"
+	}
+
+	"VoteInProgress"
+	{
+		"nl"		"[{olive}Readyup{default}] {green}De stemming is al aan de gang{default}."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"nl"		"[{olive}Readyup{default}] Tot de volgende stemming: {blue}{1} s{default}."
+	}
+
+	"Player marked unready"
+	{
+		"#format"	"{1:N}"
+		"nl"		"{default}[{green}!{default}] {green}Aftellen geannuleerd! {default}({teamcolor}{1} {default}— Niet klaar)"
+	}
+
+	"Player switched team"
+	{
+		"#format"	"{1:N}"
+		"nl"		"{default}[{green}!{default}] {green}Aftellen geannuleerd! {default}({teamcolor}{1} {default}— Van team gewisseld)"
+	}
+
+	"Player disconnected"
+	{
+		"#format"	"{1:N}"
+		"nl"		"{default}[{green}!{default}] {green}Aftellen geannuleerd! {default}({teamcolor}{1} {default}— Verbinding verbroken)"
+	}
+
+	"Admin aborted"
+	{
+		"#format"	"{1:N}"
+		"nl"		"{default}[{green}!{default}] {green}Dwangstart afgezegd! {default}({olive}{1}{default})"
+	}
+
+	"HintReady"
+	{
+		"nl"		"Je bent klaar.\nNiet klaar: !unready / F2"
+	}
+
+	"HintUnready"
+	{
+		"nl"		"Je bent nog niet klaar.\nKlaar: !ready / F1"
+	}
+
+	"LiveCountdownBegin"
+	{
+		"nl"		"Het spel begint!\nAnnuleren: !unready / F2"
+	}
+
+	"LiveCountdown"
+	{
+		"#format"	"{1:d}"
+		"nl"		"Start over: {1}\nAnnuleren: !unready / F2"
+	}
+
+	"LiveCountdownCancelled"
+	{
+		"nl"		"Aftellen geannuleerd!"
+	}
+
+	"RoundIsLive"
+	{
+		"nl"		"De ronde is begonnen!"
+	}
+
+	"InitiateAutoStart"
+	{
+		"nl"		"Het spel begint automatisch!"
+	}
+
+	"AutoStartCountdown"
+	{
+		"#format"	"{1:d}"
+		"nl"		"Start over: {1}"
+	}
+
+	"AutoStartWaiting"
+	{
+		"nl"		"Wachten tot de spelers klaar zijn met laden…"
+	}
+
+	"AutoStartNotEnoughPlayers"
+	{
+		"nl"		"Er zijn meer spelers nodig…"
+	}
+
+	"ReadySlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:s}"
+		"nl"		"▸ Server: {1} \n▸ Plaatsen: {2}/{3}\n▸ Config: {4}"
+	}
+
+	"ReadyPlayers"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"nl"		"▸ Server: {1} \n▸ Spelers: {2}\n▸ Config: {3}"
+	}
+
+	"ReadyCommands"
+	{
+		"nl"		"▸ Bevels:"
+	}
+
+	"ReadySurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"nl"		"->{1}. Overlevenden{2}"
+	}
+
+	"ReadyInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"nl"		"->{1}. Geïnfecteerden{2}"
+	}
+
+	"ManySpectators"
+	{
+		"#format"	"{1:d}"
+		"nl"		"**Totaal: {1}**"
+	}
+
+	"ReadyCaster"
+	{
+		"#format"	"{1:d}"
+		"nl"		"->{1}. Caster"
+	}
+
+	"ReadyCasters"
+	{
+		"#format"	"{1:d}"
+		"nl"		"->{1}. Casters"
+	}
+
+	"ReadySpectator"
+	{
+		"#format"	"{1:d}"
+		"nl"		"->{1}. Toeschouwer"
+	}
+
+	"ReadySpectators"
+	{
+		"#format"	"{1:d}"
+		"nl"		"->{1}. Toeschouwers"
+	}
+
+	"BonesawReady"
+	{
+		"nl"		"BONESAW — Klaar!"
+	}
+
+	"ReadyBossHint"
+	{
+		"nl"		"->3. !voteboss <Tank> <Witch>"
+	}
+
+	"ReadyScoresHint"
+	{
+		"nl"		"->6. !setscores <Overlevenden> <Geïnfecteerden>"
+	}
+}

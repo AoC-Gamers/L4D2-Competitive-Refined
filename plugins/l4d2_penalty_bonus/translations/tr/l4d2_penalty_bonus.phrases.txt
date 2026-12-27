@@ -1,0 +1,31 @@
+"Phrases"
+{
+	"RoundExtra"
+	{
+		"#format"	"{1:i}"
+		"tr"		"Tur {olive}{1}{default} — Ekstra bonus"
+	}
+
+	"CurrentExtra"
+	{
+		"tr"		"Bonus (+)"
+	}
+
+	"DefibPenalty"
+	{
+		"#format"	"{1:d}"
+		"tr"		" (- {green}{1}{default} Defibrilyatör cezası)"
+	}
+
+	"ExtraSet"
+	{
+		"#format"	"{1:i}"
+		"tr"		"Ekstra bonus: {green}{1}{default}"
+	}
+
+	"ExtraChange"
+	{
+		"#format"	"{1:s},{2:i}"
+		"tr"		"Ekstra bonus: {1}{green}{2}{default}"
+	}
+}

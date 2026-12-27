@@ -1,0 +1,34 @@
+"Phrases"
+{
+	"CoopSlot"
+	{
+		"#format"	"{1:d},{2:d}"
+		"sk"		"[Tankifier] Coop · Tank #{1} | Prahová hodnota: {2}"
+	}
+
+	"NoCoopDecision"
+	{
+		"sk"		"[Tankifier] Coop · Tank — Žiadne predbežné rozhodnutie"
+	}
+
+	"ProfilerUsage"
+	{
+		"sk"		"[SM] Použitie: sm_tank_witch_debug_profiler <Opätovné>"
+	}
+
+	"RulesReloaded"
+	{
+		"sk"		"[Tankifier] Pravidlá preplnené na ďalšiu úpravu (flow)."
+	}
+
+	"RulesMissing"
+	{
+		"sk"		"[Tankifier] Versus — Nie sú načítané vlastné pravidlá. Skontrolujte cestu a protokol servera."
+	}
+
+	"CoopRoster"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:d},{9:d}"
+		"sk"		"[Tankifier] Hráči {1}, Index {2}. Nasledujúci: {3}{4}{5} (Po tom Tank {6}{7}{8}), Prahová hodnota: {9}"
+	}
+}

@@ -1,0 +1,128 @@
+"Phrases"
+{
+	"FirstReadyOnly"
+	{
+		"sv"		"{blue}[{green}Zone{blue}]{default}: Du kan bara starta en omröstning under rundans första ReadyUp."
+	}
+
+	"VoteBusy"
+	{
+		"sv"		"Röstning är för närvarande inte tillgänglig."
+	}
+
+	"FullTeams"
+	{
+		"sv"		"{blue}[{green}Zone{blue}]{default}: Båda lagen måste vara fulla."
+	}
+
+	"VoteExpired"
+	{
+		"sv"		"{blue}[{green}Zone{blue}]{default}: Förslaget gick inte igenom innan ReadyUp tog slut."
+	}
+
+	"WelcomeHunters"
+	{
+		"sv"		"{blue}[{green}Zone{blue}]{default}: Välkommen till {blue}Zone{green}Hunters{default}."
+	}
+
+	"ModeHint"
+	{
+		"sv"		"{blue}[{green}Zone{blue}]{default}: Omröstning om vapen i chatt: {olive}!mode{default}"
+	}
+
+	"HuntersTitle"
+	{
+		"sv"		"Hunters vs ???"
+	}
+
+	"WeaponQuestion"
+	{
+		"#format"	"{1:s}"
+		"sv"		"Ge dessa vapen till de överlevande: {1}?"
+	}
+
+	"WeaponsSet"
+	{
+		"sv"		"Välj överlevande vapen!"
+	}
+
+	"MenuPump"
+	{
+		"sv"		"Pump Shotgun"
+	}
+
+	"VotePump"
+	{
+		"sv"		"Pump Shotguns"
+	}
+
+	"MenuChrome"
+	{
+		"sv"		"Chrome Shotgun"
+	}
+
+	"VoteChrome"
+	{
+		"sv"		"Chrome Shotguns"
+	}
+
+	"MenuUzi"
+	{
+		"sv"		"Uzi"
+	}
+
+	"VoteUzi"
+	{
+		"sv"		"Uzis"
+	}
+
+	"MenuSilenced"
+	{
+		"sv"		"Silenced Uzi"
+	}
+
+	"VoteSilenced"
+	{
+		"sv"		"Silenced Uzis"
+	}
+
+	"MenuScout"
+	{
+		"sv"		"Scout"
+	}
+
+	"VoteScout"
+	{
+		"sv"		"Scouts"
+	}
+
+	"MenuAWP"
+	{
+		"sv"		"AWP"
+	}
+
+	"VoteAWP"
+	{
+		"sv"		"AWPs"
+	}
+
+	"MenuGrenade"
+	{
+		"sv"		"Granatkastare"
+	}
+
+	"VoteGrenade"
+	{
+		"sv"		"Granatkastare"
+	}
+
+	"MenuDeagle"
+	{
+		"sv"		"Deagle"
+	}
+
+	"VoteDeagle"
+	{
+		"sv"		"Deagles"
+	}
+}

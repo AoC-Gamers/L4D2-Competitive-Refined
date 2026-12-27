@@ -1,0 +1,34 @@
+"Phrases"
+{
+	"CoopSlot"
+	{
+		"#format"	"{1:d},{2:d}"
+		"lt"		"[Tankifier] Coop · Tank #{1} | Slenksčio vertė: {2}"
+	}
+
+	"NoCoopDecision"
+	{
+		"lt"		"[Tankifier] Coop · Tank — Nėra sprendimo"
+	}
+
+	"ProfilerUsage"
+	{
+		"lt"		"[SM] Naudojimas: sm_tank_witch_debug_profiler <Kartojimai>"
+	}
+
+	"RulesReloaded"
+	{
+		"lt"		"[Tankifier] Dar kartą įkrautos taisyklės kitam koregavimui (flow)."
+	}
+
+	"RulesMissing"
+	{
+		"lt"		"[Tankifier] Versus — Neprivalomos taisyklės įkrautos. Patikrinkite maršrutą ir serverio žurnalą."
+	}
+
+	"CoopRoster"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:d},{9:d}"
+		"lt"		"[Tankifier] Žaidėjai {1}, Indeksas {2}. Kitas: {3}{4}{5} (Po to Tank {6}{7}{8}), Slenksčio vertė: {9}"
+	}
+}

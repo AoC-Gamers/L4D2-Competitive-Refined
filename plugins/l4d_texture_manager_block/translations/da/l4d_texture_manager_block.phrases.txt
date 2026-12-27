@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"da"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— Fjernet for snyd (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"da"		"Fjernet for snyd."
+	}
+
+	"TextureMissing"
+	{
+		"da"		"Manglende klientvariabel: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"da"		"Ugyldig returneret værdi for mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"da"		"Din klient blokerer forespørgsler for mat_texture_list."
+	}
+}

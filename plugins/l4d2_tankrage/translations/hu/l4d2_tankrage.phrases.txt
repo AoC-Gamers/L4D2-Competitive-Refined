@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"{red}[{default}Tank Rage{red}]{default}"
+	}
+
+	"SurvivorsRunBack"
+	{
+		"hu"		"Tank — A túlélők visszavonulnak: {olive}%i{green}%%{default} → Irányítás ⏸: {olive}%0.1f {green}s{default}."
+	}
+}

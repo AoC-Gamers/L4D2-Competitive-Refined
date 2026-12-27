@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"RateChange"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:s}"
+		"ua"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Змінили налаштування мережі: {teamcolor}{2}/{3}/{4} {default}→ {teamcolor}{5}/{6}/{7} {olive}{8}"
+	}
+
+	"RateInitial"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d}"
+		"ua"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Налаштування мережі {teamcolor}{2}/{3}/{4}"
+	}
+
+	"RestoreRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ua"		"{default}<{olive}Rates{default}> Відновлення налаштувань мережі: {teamcolor}{1}/{2}/{3}"
+	}
+
+	"RestoreKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ua"		"Відновлення попередніх ставок. Використовуйте лише цифри: {1}/{2}/{3}"
+	}
+
+	"RateList"
+	{
+		"ua"		"Налаштування мережі"
+	}
+
+	"InvalidRates"
+	{
+		"ua"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Недійсні налаштування мережі: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"InvalidChange"
+	{
+		"ua"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Несанкціонована зміна налаштувань мережі під час гри: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateSpectator"
+	{
+		"ua"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Глядачі (Недійсні налаштування мережі): {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateKick"
+	{
+		"ua"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Вилучено для недійсних налаштувань мережі: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateChangeKick"
+	{
+		"ua"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Вилучено для зміни налаштувань мережі: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"BadDigits"
+	{
+		"ua"		"[Недійсний cmd/upd]"
+	}
+
+	"LowRates"
+	{
+		"ua"		"[Занадто низька cmd/update/rate]"
+	}
+
+	"ChangeCount"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ua"		"[{1}/{2}]"
+	}
+
+	"AdjustRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ua"		"{default}<{olive}Rates{default}> Встановлення тарифів мережі вище {olive}{1}/{2}/{3}"
+	}
+
+	"AdjustRatesDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ua"		"{default}<{olive}Rates{default}> Встановлення тарифів мережі вище {olive}{1}/{2}/{3} (Використовуйте лише цифри)"
+	}
+
+	"AdjustKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ua"		"Встановлення тарифів мережі вище {1}/{2}/{3}"
+	}
+
+	"AdjustKickDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ua"		"Встановлення тарифів мережі вище {1}/{2}/{3} (Використовуйте лише цифри)"
+	}
+}

@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"el"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"el"		"{blue}Χρήση{default}"
+	}
+
+	"NoSnoop"
+	{
+		"el"		"Tank — {red}Μην κατασκοπεύεις την άλλη ομάδα{default}!"
+	}
+
+	"BecomeSpectator"
+	{
+		"el"		"{teamcolor}%N{default} → Θεατές!"
+	}
+
+	"WhileCapped"
+	{
+		"el"		"{red}Δεν μπορείτε να αλλάξετε στη λειτουργία θεατή ενώ είστε κολλημένοι{default}!"
+	}
+
+	"FixBot"
+	{
+		"el"		"{teamcolor}%N{default} — Ρυθμίζοντας τον αριθμό των bots"
+	}
+
+	"FixBotConsole"
+	{
+		"el"		"Κόνσολα: {red}Ρυθμίζοντας τον αριθμό των bots{default}"
+	}
+
+	"ValidTeams"
+	{
+		"el"		"Ομάδα: %d = Θεατές, %d = Επιζώντες, %d = Μολυσμένοι"
+	}
+
+	"CouldNotSwitched"
+	{
+		"el"		"{teamcolor}%N{default} — Δεν μπορώ να αλλάξω ομάδα. Η ομάδα είναι γεμάτη ή δεν υπάρχει ρομπότ για αντικατάσταση."
+	}
+
+	"SwapTargets"
+	{
+		"el"		"<Παίκτης1> <Παίκτης2> ... <ΠαίκτηςN>"
+	}
+
+	"SwapTeam"
+	{
+		"el"		"<Αριθμός ομάδας>"
+	}
+}

@@ -1,0 +1,211 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"it"		"[{olive}CallVote{default}]"
+	}
+
+	"ValidClientOnly"
+	{
+		"it"		"Solo i giocatori possono iniziare a votare."
+	}
+
+	"TryAgain"
+	{
+		"#format"	"{1:i}"
+		"it"		"Non è possibile votare {1} s."
+	}
+
+	"ChangeDifficulty"
+	{
+		"#format"	"{1:N},{2:s}"
+		"it"		"{green}{1}{default} — Votazione: {olive}Cambia difficoltà{default}: {green}{2}{default}"
+	}
+
+	"ChangeMission"
+	{
+		"#format"	"{1:N},{2:s}"
+		"it"		"{green}{1}{default} — Votazione: {olive}Cambia campagna{default}: {green}{2}{default}"
+	}
+
+	"ChangeChapter"
+	{
+		"#format"	"{1:N},{2:s}"
+		"it"		"{green}{1}{default} — Votazione: {olive}Modificare il capitolo{default}: {green}{2}{default}"
+	}
+
+	"ChangeAllTalk"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"it"		"{green}{1}{default} ha avviato una votazione per {olive}{2}{default}: {green}{3}{default}"
+	}
+
+	"VoteDisabled"
+	{
+		"it"		"{red}Questo tipo di voto è disabilitato{default}."
+	}
+
+	"SourceTVKick"
+	{
+		"it"		"{olive}SourceTV{default}: {red}Questo bot non può essere rimosso dal server{default}."
+	}
+
+	"BotKick"
+	{
+		"it"		"{red}Non è possibile rimuovere i bot dal server{default}."
+	}
+
+	"KickSelf"
+	{
+		"it"		"{red}Non puoi espellere te stesso{default}."
+	}
+
+	"KickDifferentTeam"
+	{
+		"it"		"{red}Puoi solo votare per rimuovere un giocatore dalla tua squadra{default}."
+	}
+
+	"Immunity"
+	{
+		"it"		"{red}Non è possibile rimuovere questo giocatore dal server{default}."
+	}
+
+	"ImmunityTarget"
+	{
+		"#format"	"{1:N}"
+		"it"		"{1} — {red}Ha cercato di rimuoverti dal server{default}."
+	}
+
+	"SpecVote"
+	{
+		"it"		"{olive}Gli spettatori non possono iniziare il voto{default}."
+	}
+
+	"SameDifficulty"
+	{
+		"it"		"La difficoltà è già fissata a questo livello"
+	}
+
+	"VoteCastAnon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"it"		"{olive}{1}{default}: {2}"
+	}
+
+	"VoteCast"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"it"		"{green}{1}{default} ({olive}{2}{default}): {3}"
+	}
+
+	"InvalidTarget"
+	{
+		"it"		"Giocatore invalido selezionato per la rimozione"
+	}
+
+	"VoteNotAllowedInGameMode"
+	{
+		"it"		"Questo voto è disabilitato in questa modalità di gioco"
+	}
+
+	"KickVote"
+	{
+		"#format"	"{1:N},{2:N}"
+		"it"		"{green}{1}{default} — Votazione: {olive}Espelli:{default} {green}{2}{default}"
+	}
+
+	"RestartVote"
+	{
+		"#format"	"{1:N},{2:s}"
+		"it"		"{green}{1}{default} — Votazione: {olive}{2}{default}"
+	}
+
+	"LobbyVote"
+	{
+		"#format"	"{1:N}"
+		"it"		"{green}{1}{default} — Votazione: {olive}Torna nella hall{default}"
+	}
+
+	"AllTalkLabel"
+	{
+		"it"		"AllTalk (Attivo / Disattivato)"
+	}
+
+	"StateEnabled"
+	{
+		"it"		"Attivo"
+	}
+
+	"StateDisabled"
+	{
+		"it"		"Disattivato"
+	}
+
+	"RestartCampaignLabel"
+	{
+		"it"		"Ricominciare la campagna"
+	}
+
+	"RestartRoundLabel"
+	{
+		"it"		"Riavviare il giro"
+	}
+
+	"RestartChapterLabel"
+	{
+		"it"		"Riavviare il capitolo"
+	}
+
+	"RestartGameLabel"
+	{
+		"it"		"Riavviare il gioco"
+	}
+
+	"TeamSurvivor"
+	{
+		"it"		"Sopravvissuto"
+	}
+
+	"TeamInfected"
+	{
+		"it"		"Infetti"
+	}
+
+	"TeamSpectator"
+	{
+		"it"		"Spettatore"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"it"		"{1} | Modalità di installazione: {2} | Versione API: {3}"
+	}
+
+	"LocalizerStart"
+	{
+		"it"		"Convertire file linguistici…"
+	}
+
+	"LocalizerWait"
+	{
+		"it"		"Il server potrebbe bloccarsi brevemente."
+	}
+
+	"LocalizerOnce"
+	{
+		"it"		"Questo accade una sola volta."
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"it"		"File da elaborare: {1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"it"		"Decodificato [{1}/{2}]: {3}"
+	}
+}

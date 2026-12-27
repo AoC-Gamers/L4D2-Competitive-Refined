@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"LagCompPrinted"
+	{
+		"#format"	"{1:s}"
+		"sk"		"[{1}] Lagcomp: Prečítajte si podrobnosti v konzole servera."
+	}
+}

@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"LastLife"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{blue}[{default}!{blue}]{default} {olive}{1}{default} — Paskutinis gyvenimas (B&W)."
+	}
+
+	"LastLifeHint"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"lt"		"{1} ({2}{3}{4}) — Paskutinis gyvenimas (B&W)."
+	}
+}

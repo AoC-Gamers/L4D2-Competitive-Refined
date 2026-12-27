@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ViewChanges"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{blue}[{green}ChangeLog{blue}]{default} Pakeitimo žurnalas: {blue}{1}"
+	}
+}

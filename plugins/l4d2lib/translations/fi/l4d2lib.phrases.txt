@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"fi"		"[MI] MapInfo: Ei käytettävissä."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"fi"		"[MI] Päivitetty: {1}."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"fi"		"[MI] Ei pelastettavissa: {1}."
+	}
+
+	"PositionInGame"
+	{
+		"fi"		"Tämä komento tallentaa sijaintisi."
+	}
+
+	"PointLocation"
+	{
+		"fi"		"[MI] Mene ensiapulaukkuihin ja määritä sijainti: start_point / end_point"
+	}
+
+	"StartDistance"
+	{
+		"fi"		"[MI] Siirry muutaman askeleen etäisyydelle ensiapulaatikot ja toistaa komento asettaa etäisyys (start_dist)."
+	}
+
+	"EndDistance"
+	{
+		"fi"		"[MI] Mene turvallisen huoneen kauimmalle pisteelle ja toista käsky asettaa etäisyys (end_dist)."
+	}
+
+	"PointType"
+	{
+		"fi"		"Määritä sijaintityyppi: start_point, end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"fi"		"[MI] Mene turvallisen huoneen kauimmalle pisteelle ja toista käsky asettaa etäisyys (start_extra_dist)."
+	}
+}

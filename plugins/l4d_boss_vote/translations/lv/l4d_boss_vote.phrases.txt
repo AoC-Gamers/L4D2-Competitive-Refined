@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lv"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"lv"		"Tank/Witch — Balsošana šajā kartē nav pieejama."
+	}
+
+	"Available"
+	{
+		"lv"		"Tank/Witch — Balsošana ir pieejama tikai pirms kārtas sākuma (ReadyUp)."
+	}
+
+	"FirstRound"
+	{
+		"lv"		"Tank/Witch — Balsošana ir pieejama tikai pirmajā kārtā."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"lv"		"Tank/Witch — Skatītāji nevar balsot."
+	}
+
+	"CannotBeCalled"
+	{
+		"lv"		"Tank/Witch — Balsošana šobrīd nav pieejama."
+	}
+
+	"Usage"
+	{
+		"lv"		"Lietošana: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"lv"		"{default}\"{blue}0{default}\" = {olive}Izslēgts{default}, \"{blue}-1{default}\" = {olive}Nemainīt{default}."
+	}
+
+	"Invalid"
+	{
+		"lv"		"{olive}Nevajadzīgas procentu likmes{default}."
+	}
+
+	"TankStatic"
+	{
+		"lv"		"Tank — Šajā kartē parādīšanās vieta ir fiksēta."
+	}
+
+	"WitchStatic"
+	{
+		"lv"		"Witch — Šajā kartē parādīšanās vieta ir fiksēta."
+	}
+
+	"TankBanned"
+	{
+		"lv"		"Tank — {blue}Šī procentuālā daļa nav atļauta{default}."
+	}
+
+	"WitchBanned"
+	{
+		"lv"		"Witch — {blue}Šī procentuālā daļa nav atļauta{default}."
+	}
+
+	"SetBosses"
+	{
+		"lv"		"Parādīšanās vietas — Tank: %s, Witch: %s?"
+	}
+
+	"SetTank"
+	{
+		"lv"		"Parādīšanās vietas — Tank: %s, Witch: Izslēgts?"
+	}
+
+	"SetOnlyTank"
+	{
+		"lv"		"Parādīšanās vieta — Tank: %s?"
+	}
+
+	"SetWitch"
+	{
+		"lv"		"Parādīšanās vietas — Tank: Izslēgts, Witch: %s?"
+	}
+
+	"SetOnlyWitch"
+	{
+		"lv"		"Parādīšanās vieta — Witch: %s?"
+	}
+
+	"SetBossesDisabled"
+	{
+		"lv"		"Neaktivizēt (Tank/Witch)?"
+	}
+
+	"SetTankDisabled"
+	{
+		"lv"		"Neaktivizēt (Tank)?"
+	}
+
+	"SetWitchDisabled"
+	{
+		"lv"		"Neaktivizēt (Witch)?"
+	}
+
+	"OnlyReadyUp"
+	{
+		"lv"		"Balsošana ir pieejama tikai pirms kārtas sākuma (ReadyUp)."
+	}
+
+	"SettingBoss"
+	{
+		"lv"		"Tank/Witch — Parādīšanās vietas…"
+	}
+
+	"SettingTank"
+	{
+		"lv"		"Tank — Parādīšanās vieta…"
+	}
+
+	"SettingWitch"
+	{
+		"lv"		"Witch — Parādīšanās vieta…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"lv"		"Tank/Witch — Izslēgts…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"lv"		"Uzvara nav pieejama šajā kartē."
+	}
+
+	"TankSpawnStatic"
+	{
+		"lv"		"Tank — Šajā kartē parādīšanās vieta ir fiksēta."
+	}
+
+	"PercentageInvalid"
+	{
+		"lv"		"{blue}Nevajadzīga procentuālā daļa{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"lv"		"{blue}Šī procentuālā daļa nav atļauta{default}."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"lv"		"Tank — Parādīšanās vieta: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"lv"		"Witch — Šajā kartē parādīšanās vieta ir fiksēta."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"lv"		"Witch — Parādīšanās vieta: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"VoteInGame"
+	{
+		"lv"		"[Boss Vote] Izmantojiet šo komandu spēlē."
+	}
+}

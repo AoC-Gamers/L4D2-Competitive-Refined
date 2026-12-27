@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"Unpausing"
+	{
+		"ru"		"{blue}[{default}AutoPause{blue}] {default}Все игроки вернулись. {blue}Возобновление игры{default}."
+	}
+
+	"Waiting"
+	{
+		"#format"	"{1:i},{2:t}"
+		"ru"		"{blue}[{default}AutoPause{blue}] {default}Ждем игроков: {olive}{1} {default}{2}"
+	}
+
+	"PlayerDisconnected"
+	{
+		"#format"	"{1:N}"
+		"ru"		"{blue}[{default}AutoPause{blue}] {olive}{1} {default}— Отключился."
+	}
+
+	"players"
+	{
+		"ru"		"Игроки"
+	}
+
+	"player"
+	{
+		"ru"		"Игрок"
+	}
+
+	"PanelInfected"
+	{
+		"ru"		"Заражённые"
+	}
+
+	"PanelSurvivors"
+	{
+		"ru"		"Выжившие"
+	}
+
+	"PanelTrigger"
+	{
+		"ru"		"▸ Автоматическая пауза\nИгрок: %s (%s)"
+	}
+
+	"PanelWaitingPlayer"
+	{
+		"ru"		"Восстановление связи: %s"
+	}
+
+	"PanelWaitingTeam"
+	{
+		"ru"		"Ждем команды: %s"
+	}
+
+	"PanelPending"
+	{
+		"ru"		"Ждем игроков: %d"
+	}
+}

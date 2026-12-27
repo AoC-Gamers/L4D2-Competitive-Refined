@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Title"
+	{
+		"de"		"{blue}[{default}Tank · Felsen{blue}]"
+	}
+
+	"Reload"
+	{
+		"de"		"{olive}Nachladen{default}/{olive}!overhand{default} = {blue}Overhand ×2{default}"
+	}
+
+	"Use"
+	{
+		"de"		"{olive}Verwendung{default}/{olive}!underhand{default} = {blue}Underhand{default}"
+	}
+
+	"M2"
+	{
+		"de"		"{olive}M2{default}/{olive}!overonehand{default} = {blue}Overhand ×1{default}"
+	}
+}

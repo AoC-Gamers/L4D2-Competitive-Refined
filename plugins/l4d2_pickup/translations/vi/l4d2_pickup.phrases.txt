@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"vi"		"{blue}[{default}ItemSwitch{blue}] {default}Chuyển sang vũ khí cận chiến: {blue}Tắt"
+	}
+
+	"SwitchOn"
+	{
+		"vi"		"{blue}[{default}ItemSwitch{blue}] {default}Chuyển sang vũ khí cận chiến: {blue}Bật"
+	}
+}

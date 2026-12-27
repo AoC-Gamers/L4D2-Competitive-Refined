@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"las"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"las"		"{olive}%N {default}terminó de cargar."
+	}
+
+	"PauseCommand"
+	{
+		"las"		"{olive}%N {default}pausó la {blue}partida{default}."
+	}
+
+	"PauseAction"
+	{
+		"las"		"{red}PAUSA"
+	}
+
+	"PauseDelay"
+	{
+		"las"		"{blue}Pausa en {olive}%d{default} s."
+	}
+
+	"ServerPaused"
+	{
+		"las"		"{default}El servidor {green}pausó la partida{default}."
+	}
+
+	"ForcePause"
+	{
+		"las"		"El {blue}admin {olive}%N {default}forzó una {green}pausa{default}."
+	}
+
+	"UnpauseSurvivors"
+	{
+		"las"		"{olive}%N%s{default} confirmó que los {blue}%s{default} ya están listos."
+	}
+
+	"UnpauseInfected"
+	{
+		"las"		"{olive}%N%s{default} confirmó que los {red}%s{default} ya están listos."
+	}
+
+	"UnpauseInitiator"
+	{
+		"las"		"{olive}%N{default}, quien {green}pidió la pausa{default}, ya está listo."
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"las"		"{olive}Ambos equipos{default} están listos. Falta que un {blue}admin{default} {green}confirme{default}."
+	}
+
+	"UnreadySurvivors"
+	{
+		"las"		"{olive}%N%s{default} avisó que los {blue}%s{default} todavía no están listos."
+	}
+
+	"UnreadyInfected"
+	{
+		"las"		"{olive}%N%s{default} avisó que los {red}%s{default} todavía no están listos."
+	}
+
+	"UnreadyInitiator"
+	{
+		"las"		"{olive}%N{default}, quien {green}pidió la pausa{default}, ya no está listo."
+	}
+
+	"AsInitiator"
+	{
+		"las"		" {default}({green}pidió la pausa{default})"
+	}
+
+	"ServerResume"
+	{
+		"las"		"{default}El servidor ordenó {green}reanudar la partida{default}."
+	}
+
+	"ForceUnpause"
+	{
+		"las"		"{olive}%N {default}ordenó {green}reanudar la partida{default}."
+	}
+
+	"PauseLimit"
+	{
+		"las"		"Ya usaste todas tus pausas."
+	}
+
+	"PauseDeferred"
+	{
+		"las"		"{red}La partida se pausará cuando terminen de levantar al superviviente.{default}"
+	}
+
+	"PausePreventSpawn"
+	{
+		"las"		"{default}No puedes {red}aparecer{default} mientras la partida esté en pausa."
+	}
+
+	"PanelShow"
+	{
+		"las"		"Panel {blue}visible{default}."
+	}
+
+	"PanelHide"
+	{
+		"las"		"Panel {red}oculto{default}."
+	}
+
+	"PanelSlots"
+	{
+		"las"		"▸ Servidor: %s\n▸ Slots: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"las"		"▸ %d/%m/%Y - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"las"		"▸ Estado de los equipos"
+	}
+
+	"RequireAdmin"
+	{
+		"las"		"->0. Solo un admin puede reanudar"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"las"		"->1. Supervivientes: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"las"		"->1. Supervivientes: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"las"		"->2. Infectados: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"las"		"->2. Infectados: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"las"		"->0. Quien pidió la pausa: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"las"		"->0. Quien pidió la pausa: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"las"		"▸ Pausa del servidor"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"las"		"▸ Pausa forzada por %s (admin)"
+	}
+
+	"InitiatorPause"
+	{
+		"las"		"▸ Pausa de %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"las"		"▸ Duración: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"las"		"Escribe {olive}!unready {default}para cancelar la cuenta regresiva."
+	}
+
+	"GameisLive"
+	{
+		"las"		"¡Volvemos al juego!"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"las"		"{blue}Se reanuda en {olive}%d{default} s..."
+	}
+
+	"CountdownCancelled"
+	{
+		"las"		"¡{olive}%N {default}canceló la cuenta regresiva!"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"las"		"Los espectadores no pueden iniciar votaciones."
+	}
+
+	"CallvoteNoExploit"
+	{
+		"las"		"Acabas de cambiar de equipo. Espera unos segundos para votar."
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"las"		"No puedes expulsar a un admin."
+	}
+
+	"PanelPlayers"
+	{
+		"las"		"▸ Servidor: %s\n▸ Jugadores: %d"
+	}
+
+	"PanelConfig"
+	{
+		"las"		"▸ Config: %s"
+	}
+
+	"PanelResuming"
+	{
+		"las"		"▸ Se reanuda en %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"las"		"Supervivientes"
+	}
+
+	"SideInfected"
+	{
+		"las"		"Infectados"
+	}
+
+	"SideSpectator"
+	{
+		"las"		"Espectador"
+	}
+
+	"SideUnassigned"
+	{
+		"las"		"Sin equipo"
+	}
+}

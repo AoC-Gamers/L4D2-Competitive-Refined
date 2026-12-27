@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"th"		"{red}Tank {default}— ปรากฏตัวแล้ว. {olive}การทําคะแนนระยะทางหยุด{default}!"
+	}
+
+	"unfreeze"
+	{
+		"th"		"{red}Tank {default}— ตาย. {olive}การเก็บคะแนนระยะทางต่อ{default}!"
+	}
+
+	"saferoom"
+	{
+		"th"		"{red}ผู้รอดชีวิตถึงห้องปลอดภัย{default}. {olive}การเก็บคะแนนระยะทางต่อ{default}!"
+	}
+}

@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Title"
+	{
+		"nl"		"{blue}[{default}Tank · Stenen{blue}]"
+	}
+
+	"Reload"
+	{
+		"nl"		"{olive}Herladen{default}/{olive}!overhand{default} = {blue}Overhand ×2{default}"
+	}
+
+	"Use"
+	{
+		"nl"		"{olive}Gebruik{default}/{olive}!underhand{default} = {blue}Underhand{default}"
+	}
+
+	"M2"
+	{
+		"nl"		"{olive}M2{default}/{olive}!overonehand{default} = {blue}Overhand ×1{default}"
+	}
+}

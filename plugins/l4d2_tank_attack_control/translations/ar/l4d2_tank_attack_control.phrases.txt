@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Title"
+	{
+		"ar"		"{blue}[{default}Tank · الصخور{blue}]"
+	}
+
+	"Reload"
+	{
+		"ar"		"{olive}إعادة التلقيم{default}/{olive}!overhand{default} = {blue}Overhand ×2{default}"
+	}
+
+	"Use"
+	{
+		"ar"		"{olive}الاستخدام{default}/{olive}!underhand{default} = {blue}Underhand{default}"
+	}
+
+	"M2"
+	{
+		"ar"		"{olive}M2{default}/{olive}!overonehand{default} = {blue}Overhand ×1{default}"
+	}
+}

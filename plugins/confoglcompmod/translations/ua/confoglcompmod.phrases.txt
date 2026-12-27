@@ -1,0 +1,90 @@
+"Phrases"
+{
+	"ModeLoading"
+	{
+		"ua"		"Confogl: Режим гри — Завантаження. Підключіться знову за кілька секунд."
+	}
+
+	"MatchLoaded"
+	{
+		"ua"		"{blue}[{default}Confogl{blue}]{default} Режим гри завантажено!"
+	}
+
+	"ChangingMap"
+	{
+		"#format"	"{1:s}"
+		"ua"		"{blue}[{default}Confogl{blue}]{default} Мапа: {green}{1}{default}!"
+	}
+
+	"RestartingMap"
+	{
+		"ua"		"{blue}[{default}Confogl{blue}]{default} Перезапуск мапи!"
+	}
+
+	"ManagerRequired"
+	{
+		"ua"		"{blue}[{default}Confogl{blue}]{default} Необхідно завантажити або змінити режим гри: {olive}plugin_manager.smx{default}."
+	}
+
+	"MatchUnloaded"
+	{
+		"ua"		"{blue}[{default}Confogl{blue}]{default} Режим гри вимкнено!"
+	}
+
+	"LoadingProfile"
+	{
+		"#format"	"{1:s}"
+		"ua"		"{blue}[{default}Confogl{blue}]{default} Завантаження '{olive}{1}{default}'."
+	}
+
+	"ProfileUsage"
+	{
+		"ua"		"[Confogl] Укажіть конфігурацію та, можливо, карту."
+	}
+
+	"ProfileNotFound"
+	{
+		"#format"	"{1:s}"
+		"ua"		"[Confogl] Конфігурація не знайдена: {1}"
+	}
+
+	"MapNotFound"
+	{
+		"#format"	"{1:s}"
+		"ua"		"[Confogl] Карта не знайдена: {1}"
+	}
+
+	"LobbyUnreserved"
+	{
+		"ua"		"[Confogl] Резервація у вестибюлі скасована."
+	}
+
+	"TrackingInactive"
+	{
+		"ua"		"[Confogl] Моніторинг змінних сервера відключений."
+	}
+
+	"TrackedCount"
+	{
+		"#format"	"{1:d}"
+		"ua"		"[Confogl] Примусові налаштування сервера (CVars: {1})"
+	}
+
+	"TrackedValues"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ua"		"[Confogl] CVar: {1} | Необхідна вартість: {2} | Текуча вартість: {3}"
+	}
+
+	"MoreCVars"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ua"		"[Confogl] Показати більше налаштувань сервера: {1} {2}"
+	}
+
+	"TrackedChanged"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ua"		"{blue}[{default}Confogl{blue}]{default} Змінили налаштування сервера: {green}{1}{default} ({blue}{2}{default} → {blue}{3}{default})"
+	}
+}

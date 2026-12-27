@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"ua"		"{blue}[{default}ItemSwitch{blue}] {default}Перемикайте на зброю ближнього бою: {blue}Вимк"
+	}
+
+	"SwitchOn"
+	{
+		"ua"		"{blue}[{default}ItemSwitch{blue}] {default}Перемикайте на зброю ближнього бою: {blue}Увімк"
+	}
+}

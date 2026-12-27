@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"cze"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}Chyby{default} — Nemohl jsem identifikovat skript pro zbrojní zbraně."
+	}
+}

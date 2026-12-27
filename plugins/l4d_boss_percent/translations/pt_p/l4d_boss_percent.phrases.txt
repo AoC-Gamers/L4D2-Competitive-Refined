@@ -1,0 +1,107 @@
+"Phrases"
+{
+	"TagTank"
+	{
+		"pt_p"		"{default}<{olive}Tank{default}>"
+	}
+
+	"TagWitch"
+	{
+		"pt_p"		"{default}<{olive}Witch{default}>"
+	}
+
+	"TagCurrent"
+	{
+		"pt_p"		"{default}<{olive}Atual{default}>"
+	}
+
+	"Current"
+	{
+		"pt_p"		"{green}%d%%{default}"
+	}
+
+	"CurrentUnavailable"
+	{
+		"pt_p"		"Indisponível"
+	}
+
+	"NoWitch"
+	{
+		"pt_p"		"Nenhuma"
+	}
+
+	"TrainTankStatic"
+	{
+		"pt_p"		"Spawn fixo"
+	}
+
+	"BrideWitchStatic"
+	{
+		"pt_p"		"Spawn fixo"
+	}
+
+	"WitchValues"
+	{
+		"pt_p"		"Witch: %s"
+	}
+
+	"TankValues"
+	{
+		"pt_p"		"Tank: %s"
+	}
+
+	"TankOn"
+	{
+		"pt_p"		"Tank: %d%%"
+	}
+
+	"WitchOn"
+	{
+		"pt_p"		"Witch: %d%%"
+	}
+
+	"Disabled"
+	{
+		"pt_p"		"Desativado"
+	}
+
+	"StaticSpawn"
+	{
+		"pt_p"		"Spawn fixo"
+	}
+
+	"None"
+	{
+		"pt_p"		"Nenhum"
+	}
+
+	"TankDisabled"
+	{
+		"pt_p"		"Tank: Desativado"
+	}
+
+	"TankStatic"
+	{
+		"pt_p"		"Tank: Spawn fixo"
+	}
+
+	"TankNone"
+	{
+		"pt_p"		"Tank: Nenhum"
+	}
+
+	"WitchDisabled"
+	{
+		"pt_p"		"Witch: Desativada"
+	}
+
+	"WitchStatic"
+	{
+		"pt_p"		"Witch: Spawn fixo"
+	}
+
+	"WitchNone"
+	{
+		"pt_p"		"Witch: Nenhuma"
+	}
+}

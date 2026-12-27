@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"<{olive}Bầy xác sống{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"vi"		"{red}Không còn người bị nhiễm bệnh chung{default}!"
+	}
+
+	"CommonRemaining"
+	{
+		"vi"		"Nhiễm thường: {red}%i{default}"
+	}
+
+	"FiniteEventStarted"
+	{
+		"vi"		"{blue}Horde hạn chế{default}: {olive}%i{default} CI. Đẩy về phía trước hoặc chờ cho nó kết thúc!"
+	}
+}

@@ -1,0 +1,112 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"[{olive}CVar Tracking{default}]"
+	}
+
+	"ForbiddenValue"
+	{
+		"lt"		"{olive}%N{default} — Ištrintas iš serverio: {green}%s{default} = %s (%t)."
+	}
+
+	"UnavailableConVar"
+	{
+		"lt"		"{olive}%N{default} — Ištrintas iš serverio %s."
+	}
+
+	"KickForbiddenValue"
+	{
+		"lt"		"Negaliojantis nustatymas %s = %s"
+	}
+
+	"ExpectedValue"
+	{
+		"lt"		"Laukiama vertė: %s"
+	}
+
+	"AllowedRange"
+	{
+		"lt"		"Leidžiamas diapazonas: %s – %s"
+	}
+
+	"MinimumValue"
+	{
+		"lt"		"Minimalus %s"
+	}
+
+	"MaximumValue"
+	{
+		"lt"		"Didžiausia %s"
+	}
+
+	"KickMissing"
+	{
+		"lt"		"Kliento kintamasis trūksta: %s"
+	}
+
+	"KickProtected"
+	{
+		"lt"		"Apsaugotas kliento kintamasis: %s"
+	}
+
+	"KickNotConVar"
+	{
+		"lt"		"Klientas pranešė komandą vietoj kintamojo: %s"
+	}
+
+	"RuleSummary"
+	{
+		"lt"		"Taisyklės: %d, %t. Išsami informacija pateikiama konsolėje."
+	}
+
+	"Enabled"
+	{
+		"lt"		"Įjungta"
+	}
+
+	"Disabled"
+	{
+		"lt"		"Išjungta"
+	}
+
+	"RuleDetails"
+	{
+		"lt"		"%s%s Veiksmai: %s"
+	}
+
+	"AddUsage"
+	{
+		"lt"		"Naudojimas: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+	}
+
+	"RemoveUsage"
+	{
+		"lt"		"Naudojimas: sm_cvar_tracking_remove <cvar>"
+	}
+
+	"RuleExists"
+	{
+		"lt"		"%s — Jau egzistuoja."
+	}
+
+	"InvalidRule"
+	{
+		"lt"		"Nereikalingi apribojimai arba veiksmai: %s."
+	}
+
+	"RuleAdded"
+	{
+		"lt"		"Pridėta iki papildomo įkrovimo: %s."
+	}
+
+	"RuleMissing"
+	{
+		"lt"		"Rekomendacijos nenustatytos: %s."
+	}
+
+	"RuleRemoved"
+	{
+		"lt"		"Ištrintas iki įskiepių perkrovimo: %s."
+	}
+}

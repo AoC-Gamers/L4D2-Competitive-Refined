@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fr"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"fr"		"Scavenge — Vote (Manche): Désactivé"
+	}
+
+	"IsScavengeMode"
+	{
+		"fr"		"Cette commande n'est disponible qu'en Scavenge."
+	}
+
+	"RoundsEquals"
+	{
+		"fr"		"Manche ×: %d"
+	}
+
+	"GameMode"
+	{
+		"fr"		"Cette commande n'est disponible qu'en Scavenge."
+	}
+
+	"InvalidRounds"
+	{
+		"fr"		"Nombre invalide de tirs (1, 3, 5)."
+	}
+
+	"VoteSpect"
+	{
+		"fr"		"Les spectateurs ne peuvent pas voter sur le nombre de tours."
+	}
+
+	"VoteInProgress"
+	{
+		"fr"		"Un vote est déjà en cours."
+	}
+
+	"MatchInProgress"
+	{
+		"fr"		"Vous ne pouvez pas commencer un vote pendant le match."
+	}
+
+	"Question"
+	{
+		"fr"		"Changer le nombre de balles → %d?"
+	}
+
+	"VotePassed"
+	{
+		"fr"		"Changer le nombre de rounds…"
+	}
+
+	"MatchRestarted"
+	{
+		"fr"		"Le match reprend dans: {blue}%d{default}"
+	}
+}

@@ -98,7 +98,7 @@ public Plugin myinfo =
 	name = "Holdout Bonus",
 	author = "Tabun",
 	description = "Gives bonus for (partially) surviving holdout/camping events. (Requires penalty_bonus.)",
-	version = "0.1.8",
+	version = "0.1.9",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 

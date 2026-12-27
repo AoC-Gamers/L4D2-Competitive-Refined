@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lv"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"lv"		"Raunds {orange}{1}{default} ({blue}Pirmais puslaiks{default}): {orange}{2} Degvielas kannas {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"lv"		"Raunds {orange}{1}{default} ({red}Otrais puslaiks{default}): {orange}{2} Degvielas kannas {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"lv"		"Raunds {orange}{1}{default} ({blue}Pirmais puslaiks{default}): {orange}{2} Degvielas kannas {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"lv"		"Raunds {orange}{1}{default} ({red}Otrais puslaiks{default}): {orange}{2} Degvielas kannas {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"lv"		"Raunda beigas: {blue}Izdzīvojošie mazāk laika laikā līdzināja pretējā komandas rezultātu{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"lv"		"Raunda beigas: {blue}Izdzīvojošie nespēja savlaicīgi līdzināties pretējā komandas rezultātiem{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"lv"		"Raunda beigas: {blue}Izdzīvojošie izturējās ilgāk vai inficētie iepriekšējā kārtā neizspēlēja{default}."
+	}
+}

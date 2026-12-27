@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"[{olive}WitchParty{default}]"
+	}
+
+	"HealthLimitReached"
+	{
+		"tr"		"Sağlığın sınırına ulaştın."
+	}
+
+	"Health"
+	{
+		"tr"		"Bonus sağlık: [{blue}+%d{default}] Kalıcı + [{blue}+%d{default}] Geçici"
+	}
+
+	"Incapacitated"
+	{
+		"tr"		"{red}Incap{default} → Witch ×{red}%d{default}"
+	}
+
+	"AllWitchesKilled"
+	{
+		"tr"		"Witch — Hepsi ortadan kaldırıldı."
+	}
+
+	"WitchSpawned"
+	{
+		"tr"		"Witch — Oyunda."
+	}
+
+	"TankSpawned"
+	{
+		"tr"		"Tank — Oyunda. Witch — {red}Hepsi ortadan kaldırıldı{default}."
+	}
+}

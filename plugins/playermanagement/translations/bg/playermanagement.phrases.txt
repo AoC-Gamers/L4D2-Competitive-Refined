@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"bg"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"bg"		"{blue}Употреба{default}"
+	}
+
+	"NoSnoop"
+	{
+		"bg"		"Tank — {red}Не шпионирай другия отбор{default}!"
+	}
+
+	"BecomeSpectator"
+	{
+		"bg"		"{teamcolor}%N{default} → Зрители!"
+	}
+
+	"WhileCapped"
+	{
+		"bg"		"{red}Не можете да превключите в режим на зрител, докато сте заковани{default}!"
+	}
+
+	"FixBot"
+	{
+		"bg"		"{teamcolor}%N{default} — Настройка на броя на ботовете"
+	}
+
+	"FixBotConsole"
+	{
+		"bg"		"Конзола: {red}Настройка на броя на ботовете{default}"
+	}
+
+	"ValidTeams"
+	{
+		"bg"		"Отбор: %d = Зрители, %d = Оцелели, %d = Заразени"
+	}
+
+	"CouldNotSwitched"
+	{
+		"bg"		"{teamcolor}%N{default} — Екипът е пълен или няма бот, който да замени."
+	}
+
+	"SwapTargets"
+	{
+		"bg"		"<Играч1> <Играч2> ... <ИграчN>"
+	}
+
+	"SwapTeam"
+	{
+		"bg"		"<Номер на отбора>"
+	}
+}

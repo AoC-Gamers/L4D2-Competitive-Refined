@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"nl"		"{1} Dit commando kan niet worden gebruikt vanaf de serverconsole."
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"nl"		"{1} {green}Dit commando is uitgeschakeld{default}."
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"nl"		"{1} Wacht alsjeblieft: {green}{2}{default} s."
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"nl"		"{1} {green}Geen overlevenden gevonden{default}."
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"nl"		"{1} Gebruik: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"nl"		"{1} Gebruik: {green}{2}{default} <Overlevende> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"nl"		"{1} {green}Overlevende niet gevonden{default}."
+	}
+
+	"InvalidIndex"
+	{
+		"nl"		"{green}Invalide overlevingsnummer{default}."
+	}
+
+	"InvalidName"
+	{
+		"nl"		"{green}Naam van de ongeldige overlevende{default}."
+	}
+
+	"RandomWarp"
+	{
+		"nl"		"{green}Teleporteer naar een willekeurige overlevende{default}!"
+	}
+}

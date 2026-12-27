@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"RockRange"
+	{
+		"#format"	"{1:s},{2:.2f}"
+		"no"		"Våpen: {1} | Rekkevidde: {2}"
+	}
+
+	"RockHealth"
+	{
+		"#format"	"{1:d}"
+		"no"		"Stein HP: {1}%%"
+	}
+}

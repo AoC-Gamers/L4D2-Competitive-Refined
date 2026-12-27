@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"vi"		"Tank/Witch — Không thể bỏ phiếu trên bản đồ này."
+	}
+
+	"Available"
+	{
+		"vi"		"Tank/Witch — Việc bỏ phiếu chỉ có sẵn trước khi vòng bắt đầu (ReadyUp)."
+	}
+
+	"FirstRound"
+	{
+		"vi"		"Tank/Witch — Việc bỏ phiếu chỉ có sẵn trong vòng đầu tiên của bản đồ."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"vi"		"Tank/Witch — Người xem không thể bỏ phiếu."
+	}
+
+	"CannotBeCalled"
+	{
+		"vi"		"Tank/Witch — Việc bỏ phiếu hiện tại không có sẵn."
+	}
+
+	"Usage"
+	{
+		"vi"		"Cách dùng: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"vi"		"{default}\"{blue}0{default}\" = {olive}Tắt{default}, \"{blue}-1{default}\" = {olive}Giữ nguyên{default}."
+	}
+
+	"Invalid"
+	{
+		"vi"		"{olive}Tỷ lệ phần trăm không hợp lệ{default}."
+	}
+
+	"TankStatic"
+	{
+		"vi"		"Tank — Vị trí xuất hiện trên bản đồ này là cố định."
+	}
+
+	"WitchStatic"
+	{
+		"vi"		"Witch — Vị trí xuất hiện trên bản đồ này là cố định."
+	}
+
+	"TankBanned"
+	{
+		"vi"		"Tank — {blue}Tỷ lệ này không được phép{default}."
+	}
+
+	"WitchBanned"
+	{
+		"vi"		"Witch — {blue}Tỷ lệ này không được phép{default}."
+	}
+
+	"SetBosses"
+	{
+		"vi"		"Vị trí xuất hiện — Tank: %s, Witch: %s?"
+	}
+
+	"SetTank"
+	{
+		"vi"		"Vị trí xuất hiện — Tank: %s, Witch: Tắt?"
+	}
+
+	"SetOnlyTank"
+	{
+		"vi"		"Vị trí xuất hiện — Tank: %s?"
+	}
+
+	"SetWitch"
+	{
+		"vi"		"Vị trí xuất hiện — Tank: Tắt, Witch: %s?"
+	}
+
+	"SetOnlyWitch"
+	{
+		"vi"		"Vị trí xuất hiện — Witch: %s?"
+	}
+
+	"SetBossesDisabled"
+	{
+		"vi"		"Khóa (Tank/Witch)?"
+	}
+
+	"SetTankDisabled"
+	{
+		"vi"		"Khóa (Tank)?"
+	}
+
+	"SetWitchDisabled"
+	{
+		"vi"		"Khóa (Witch)?"
+	}
+
+	"OnlyReadyUp"
+	{
+		"vi"		"Việc bỏ phiếu chỉ có sẵn trước khi vòng bắt đầu (ReadyUp)."
+	}
+
+	"SettingBoss"
+	{
+		"vi"		"Tank/Witch — Vị trí xuất hiện…"
+	}
+
+	"SettingTank"
+	{
+		"vi"		"Tank — Vị trí xuất hiện…"
+	}
+
+	"SettingWitch"
+	{
+		"vi"		"Witch — Vị trí xuất hiện…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"vi"		"Tank/Witch — Tắt…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"vi"		"Lệnh không có sẵn trên bản đồ này."
+	}
+
+	"TankSpawnStatic"
+	{
+		"vi"		"Tank — Vị trí xuất hiện trên bản đồ này là cố định."
+	}
+
+	"PercentageInvalid"
+	{
+		"vi"		"{blue}Tỷ lệ không hợp lệ{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"vi"		"{blue}Tỷ lệ này không được phép{default}."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"vi"		"Tank — Vị trí xuất hiện: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"vi"		"Witch — Vị trí xuất hiện trên bản đồ này là cố định."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"vi"		"Witch — Vị trí xuất hiện: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"VoteInGame"
+	{
+		"vi"		"[Boss Vote] Sử dụng lệnh này trong trò chơi."
+	}
+}

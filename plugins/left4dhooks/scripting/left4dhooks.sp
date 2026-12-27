@@ -18,7 +18,7 @@
 
 
 
-#define PLUGIN_VERSION		"1.174.2"
+#define PLUGIN_VERSION		"1.174.3"
 #define PLUGIN_VERLONG		1174
 
 #define DEBUG				0

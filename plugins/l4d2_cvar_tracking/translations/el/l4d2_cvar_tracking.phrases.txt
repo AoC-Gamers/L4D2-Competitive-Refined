@@ -1,0 +1,112 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"el"		"[{olive}CVar Tracking{default}]"
+	}
+
+	"ForbiddenValue"
+	{
+		"el"		"{olive}%N{default} — Απομακρύνθηκε από τον διακομιστή: {green}%s{default} = %s (%t)."
+	}
+
+	"UnavailableConVar"
+	{
+		"el"		"{olive}%N{default} — Δεν έχει επιστραφεί καμία τιμή για %s."
+	}
+
+	"KickForbiddenValue"
+	{
+		"el"		"Μη έγκυρη ρύθμιση %s = %s"
+	}
+
+	"ExpectedValue"
+	{
+		"el"		"Αναμενόμενη αξία: %s"
+	}
+
+	"AllowedRange"
+	{
+		"el"		"Επιτρεπόμενο εύρος: %s – %s"
+	}
+
+	"MinimumValue"
+	{
+		"el"		"Ελάχιστο %s"
+	}
+
+	"MaximumValue"
+	{
+		"el"		"Μέγιστο %s"
+	}
+
+	"KickMissing"
+	{
+		"el"		"Αγνοούμενη μεταβλητή πελάτη: %s"
+	}
+
+	"KickProtected"
+	{
+		"el"		"Προστατευόμενη μεταβλητή πελάτη: %s"
+	}
+
+	"KickNotConVar"
+	{
+		"el"		"Ο πελάτης ανέφερε μια εντολή αντί για μια μεταβλητή: %s"
+	}
+
+	"RuleSummary"
+	{
+		"el"		"Κανονισμός: %d, %t. Δείτε την κονσόλα για λεπτομέρειες."
+	}
+
+	"Enabled"
+	{
+		"el"		"Ενεργό"
+	}
+
+	"Disabled"
+	{
+		"el"		"Ανενεργό"
+	}
+
+	"RuleDetails"
+	{
+		"el"		"%s%s Δράση: %s"
+	}
+
+	"AddUsage"
+	{
+		"el"		"Χρήση: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+	}
+
+	"RemoveUsage"
+	{
+		"el"		"Χρήση: sm_cvar_tracking_remove <cvar>"
+	}
+
+	"RuleExists"
+	{
+		"el"		"%s — Ήδη υπάρχει."
+	}
+
+	"InvalidRule"
+	{
+		"el"		"Άκυρα όρια ή ενέργεια: %s."
+	}
+
+	"RuleAdded"
+	{
+		"el"		"Προστέθηκε μέχρι να επαναφορτωθεί το plugin: %s."
+	}
+
+	"RuleMissing"
+	{
+		"el"		"Δεν βρέθηκε κανόνας: %s."
+	}
+
+	"RuleRemoved"
+	{
+		"el"		"Αφαιρείται μέχρι να επαναφορτωθεί το πρόσθετο: %s."
+	}
+}

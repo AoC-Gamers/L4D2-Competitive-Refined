@@ -1,0 +1,26 @@
+"Phrases"
+{
+	"LadderSpeed"
+	{
+		"#format"	"{1:N},{2:s}"
+		"sk"		"{1} ({2}) — Pokúsil sa využiť chybu rýchlosti rebríčka."
+	}
+
+	"FallDamage"
+	{
+		"#format"	"{1:N},{2:s}"
+		"sk"		"{1} ({2}) — Podozrenie na použitie chrobáka na zabránenie poškodeniu pri páde."
+	}
+
+	"HealthBoost"
+	{
+		"#format"	"{1:N},{2:s}"
+		"sk"		"{1} ({2}) — Pokúsil sa využiť chybu na získanie zdravia."
+	}
+
+	"LadderReload"
+	{
+		"#format"	"{1:N},{2:s}"
+		"sk"		"{1} ({2}) — Pokúsil som sa využiť chybu na načítanie rebríka."
+	}
+}

@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"Unpausing"
+	{
+		"nl"		"{blue}[{default}AutoPause{blue}] {default}Alle spelers zijn terug. {blue}Spel wordt hervat{default}."
+	}
+
+	"Waiting"
+	{
+		"#format"	"{1:i},{2:t}"
+		"nl"		"{blue}[{default}AutoPause{blue}] {default}Wachten op spelers: {olive}{1} {default}{2}"
+	}
+
+	"PlayerDisconnected"
+	{
+		"#format"	"{1:N}"
+		"nl"		"{blue}[{default}AutoPause{blue}] {olive}{1} {default}— Verbinding verbroken."
+	}
+
+	"players"
+	{
+		"nl"		"Spelers"
+	}
+
+	"player"
+	{
+		"nl"		"Speler"
+	}
+
+	"PanelInfected"
+	{
+		"nl"		"Geïnfecteerden"
+	}
+
+	"PanelSurvivors"
+	{
+		"nl"		"Overlevenden"
+	}
+
+	"PanelTrigger"
+	{
+		"nl"		"▸ Automatische pauze\nSpeler: %s (%s)"
+	}
+
+	"PanelWaitingPlayer"
+	{
+		"nl"		"Herverbinding: %s"
+	}
+
+	"PanelWaitingTeam"
+	{
+		"nl"		"Wachten op het team: %s"
+	}
+
+	"PanelPending"
+	{
+		"nl"		"Wachten op spelers: %d"
+	}
+}

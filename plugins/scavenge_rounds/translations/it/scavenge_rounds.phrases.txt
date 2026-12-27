@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"it"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"it"		"Scavenge — Votazione (Round): Disattivato"
+	}
+
+	"IsScavengeMode"
+	{
+		"it"		"Questo comando è disponibile solo in Scavenge."
+	}
+
+	"RoundsEquals"
+	{
+		"it"		"Round ×: %d"
+	}
+
+	"GameMode"
+	{
+		"it"		"Questo comando è disponibile solo in Scavenge."
+	}
+
+	"InvalidRounds"
+	{
+		"it"		"Numero di colpi non valido (1, 3, 5)."
+	}
+
+	"VoteSpect"
+	{
+		"it"		"Gli spettatori non possono votare sul numero di round."
+	}
+
+	"VoteInProgress"
+	{
+		"it"		"La votazione è già in corso."
+	}
+
+	"MatchInProgress"
+	{
+		"it"		"Non puoi iniziare un voto durante la partita."
+	}
+
+	"Question"
+	{
+		"it"		"Cambia il numero di colpi → %d?"
+	}
+
+	"VotePassed"
+	{
+		"it"		"Cambiare il numero di colpi…"
+	}
+
+	"MatchRestarted"
+	{
+		"it"		"La partita ricomincia a: {blue}%d{default}"
+	}
+}

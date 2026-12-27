@@ -1,0 +1,66 @@
+"Phrases"
+{
+	"NotifyKey"
+	{
+		"vi"		"Ghost — Thay đổi lớp bị nhiễm: %t."
+	}
+
+	"LimitsUp"
+	{
+		"#format"	"{1:d},{2:d}"
+		"vi"		"Đã đạt đến giới hạn. Chọn lớp hiện tại hoặc chờ. ({1}/{2})"
+	}
+
+	"CooldownWait"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"vi"		"Chờ một khe trống: {1} ({2}/{3})"
+	}
+
+	"ClassesUpAllow"
+	{
+		"vi"		"Bạn có thể sử dụng lớp học trước đây của bạn."
+	}
+
+	"ClassesUpDeny"
+	{
+		"vi"		"Không có lớp học. Chọn lớp học hiện tại hoặc chờ."
+	}
+
+	"NotifyLock"
+	{
+		"#format"	"{1:.0f}"
+		"vi"		"Thời gian còn lại để chọn một lớp: {1} s."
+	}
+
+	"SwitchLock"
+	{
+		"#format"	"{1:.0f}"
+		"vi"		"Chọn lớp khóa ({1} s)."
+	}
+
+	"MELEE"
+	{
+		"vi"		"MELEE"
+	}
+
+	"RELOAD"
+	{
+		"vi"		"Nạp đạn"
+	}
+
+	"ZOOM"
+	{
+		"vi"		"ZOOM"
+	}
+
+	"None"
+	{
+		"vi"		"Không có"
+	}
+
+	"InfectedLimits"
+	{
+		"vi"		"Giới hạn lớp bị nhiễm bệnh"
+	}
+}

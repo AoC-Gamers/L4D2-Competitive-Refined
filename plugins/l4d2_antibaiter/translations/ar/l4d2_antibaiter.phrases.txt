@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"HordeIncoming"
+	{
+		"ar"		"{blue}[{default}Anti-baiter{blue}]{default} إستعدّوا للفصيلة!"
+	}
+}

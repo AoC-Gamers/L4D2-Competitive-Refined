@@ -1,0 +1,90 @@
+"Phrases"
+{
+	"ModeLoading"
+	{
+		"ro"		"Confogl: Mod de joc — Se încarcă. Reconectează-te peste câteva secunde."
+	}
+
+	"MatchLoaded"
+	{
+		"ro"		"{blue}[{default}Confogl{blue}]{default} Modul de joc a fost încărcat!"
+	}
+
+	"ChangingMap"
+	{
+		"#format"	"{1:s}"
+		"ro"		"{blue}[{default}Confogl{blue}]{default} Hartă: {green}{1}{default}!"
+	}
+
+	"RestartingMap"
+	{
+		"ro"		"{blue}[{default}Confogl{blue}]{default} Se repornește harta!"
+	}
+
+	"ManagerRequired"
+	{
+		"ro"		"{blue}[{default}Confogl{blue}]{default} Este necesar pentru încărcarea sau schimbarea modului de joc: {olive}plugin_manager.smx{default}."
+	}
+
+	"MatchUnloaded"
+	{
+		"ro"		"{blue}[{default}Confogl{blue}]{default} Modul de joc a fost dezactivat!"
+	}
+
+	"LoadingProfile"
+	{
+		"#format"	"{1:s}"
+		"ro"		"{blue}[{default}Confogl{blue}]{default} Se încarcă '{olive}{1}{default}'."
+	}
+
+	"ProfileUsage"
+	{
+		"ro"		"[Confogl] Specificați o configurație și, opțional, o hartă."
+	}
+
+	"ProfileNotFound"
+	{
+		"#format"	"{1:s}"
+		"ro"		"[Confogl] Configurația nu a fost găsită: {1}"
+	}
+
+	"MapNotFound"
+	{
+		"#format"	"{1:s}"
+		"ro"		"[Confogl] Harta nu a fost găsită: {1}"
+	}
+
+	"LobbyUnreserved"
+	{
+		"ro"		"[Confogl] Rezervarea de la hol a fost anulată."
+	}
+
+	"TrackingInactive"
+	{
+		"ro"		"[Confogl] Monitorizarea variabilelor serverului este dezactivată."
+	}
+
+	"TrackedCount"
+	{
+		"#format"	"{1:d}"
+		"ro"		"[Confogl] Setări forțate ale serverului (CVars: {1})"
+	}
+
+	"TrackedValues"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ro"		"[Confogl] CVar: {1} | Valoarea necesară: {2} | Valoarea curentă: {3}"
+	}
+
+	"MoreCVars"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ro"		"[Confogl] Arată mai multe setări de server: {1} {2}"
+	}
+
+	"TrackedChanged"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ro"		"{blue}[{default}Confogl{blue}]{default} Setările serverului au fost modificate: {green}{1}{default} ({blue}{2}{default} → {blue}{3}{default})"
+	}
+}

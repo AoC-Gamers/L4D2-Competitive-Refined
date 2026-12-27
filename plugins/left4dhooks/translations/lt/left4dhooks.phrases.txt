@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ReloadTime"
+	{
+		"#format"	"{1:f}"
+		"lt"		"[Left4DHooks] Detours — Įkelta iš naujo ({1} s)."
+	}
+}

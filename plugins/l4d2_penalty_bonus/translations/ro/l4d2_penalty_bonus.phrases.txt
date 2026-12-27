@@ -1,0 +1,31 @@
+"Phrases"
+{
+	"RoundExtra"
+	{
+		"#format"	"{1:i}"
+		"ro"		"Rundă {olive}{1}{default} — Bonus suplimentar"
+	}
+
+	"CurrentExtra"
+	{
+		"ro"		"Bonus (+)"
+	}
+
+	"DefibPenalty"
+	{
+		"#format"	"{1:d}"
+		"ro"		" (- {green}{1}{default} Pedeapsa cu defibrilatorul)"
+	}
+
+	"ExtraSet"
+	{
+		"#format"	"{1:i}"
+		"ro"		"Bonus suplimentar: {green}{1}{default}"
+	}
+
+	"ExtraChange"
+	{
+		"#format"	"{1:s},{2:i}"
+		"ro"		"Bonus suplimentar: {1}{green}{2}{default}"
+	}
+}

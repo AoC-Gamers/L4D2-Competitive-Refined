@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"de"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}Fehler{default} — Ich konnte das Nahkampfwaffen-Skript nicht erkennen."
+	}
+}

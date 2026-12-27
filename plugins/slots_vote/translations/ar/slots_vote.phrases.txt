@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ar"		"{blue}[{default}Slots{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"ar"		"[Slots] يجب أن تكون في اللعبة."
+	}
+
+	"LimitSlotsAbove"
+	{
+		"ar"		"حد اللاعبين (max): {olive}%i{default}."
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"ar"		"{olive}{1}{default} — حد اللاعبين: {blue}{2}{default}"
+	}
+
+	"RequiredPlayers"
+	{
+		"ar"		"لا يمكن تقليل عدد الأماكن عن الحد الأدنى للاعبين."
+	}
+
+	"SlotsUsage"
+	{
+		"ar"		"الاستخدام: {olive}!slots{default} <{olive}الرقم{default}> {blue}|{default} مثال: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"ar"		"المشاهدون لا يستطيعون التصويت."
+	}
+
+	"LimitSlots"
+	{
+		"ar"		"حد اللاعبين → %s؟"
+	}
+
+	"CannotBeStarted"
+	{
+		"ar"		"التصويت غير متاح حالياً."
+	}
+
+	"LimitingSlots"
+	{
+		"ar"		"حد اللاعبين…"
+	}
+}

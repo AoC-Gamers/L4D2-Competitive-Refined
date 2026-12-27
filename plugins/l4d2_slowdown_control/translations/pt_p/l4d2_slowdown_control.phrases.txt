@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"WaterReduced"
+	{
+		"pt_p"		"Com o Tank em jogo, perdes menos velocidade {olive}na água{default}."
+	}
+
+	"WaterRestored"
+	{
+		"pt_p"		"A redução de velocidade {olive}na água{default} voltou ao normal."
+	}
+}

@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ua"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"ua"		"Раунд {orange}{1}{default} ({blue}Перша половина{default}): {orange}{2} Каністри {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"ua"		"Раунд {orange}{1}{default} ({red}Друга половина{default}): {orange}{2} Каністри {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"ua"		"Раунд {orange}{1}{default} ({blue}Перша половина{default}): {orange}{2} Каністри {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"ua"		"Раунд {orange}{1}{default} ({red}Друга половина{default}): {orange}{2} Каністри {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"ua"		"Кінець раунду: {blue}Вцілілі набрали стільки ж очок, що й суперники, за менший час{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"ua"		"Кінець раунду: {blue}Вцілілі не встигли зрівняти рахунок{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"ua"		"Кінець раунду: {blue}Вцілілі протрималися довше або заражені не набрали очок у минулому раунді{default}."
+	}
+}

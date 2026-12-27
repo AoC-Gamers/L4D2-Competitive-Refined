@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"fi"		"[Info] Selvitä vanhat törmäysmerkit konsolista: r_removedecals"
+	}
+}

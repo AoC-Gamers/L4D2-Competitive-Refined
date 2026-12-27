@@ -1,0 +1,34 @@
+"Phrases"
+{
+	"CoopSlot"
+	{
+		"#format"	"{1:d},{2:d}"
+		"he"		"[Tankifier] Coop · Tank #{1} | סף: {2}"
+	}
+
+	"NoCoopDecision"
+	{
+		"he"		"[Tankifier] Coop · Tank — אין החלטה ממוקמת"
+	}
+
+	"ProfilerUsage"
+	{
+		"he"		"[SM] שימוש: sm_tank_witch_debug_profiler <החזרות>"
+	}
+
+	"RulesReloaded"
+	{
+		"he"		"[Tankifier] כללים טעונים מחדש עבור התאמה הבאה (flow)."
+	}
+
+	"RulesMissing"
+	{
+		"he"		"[Tankifier] Versus — אין כללים מותאמים אישית טעונים. בדוק את הנתיב ואת יומן השרת."
+	}
+
+	"CoopRoster"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:d},{9:d}"
+		"he"		"[Tankifier] שחקנים {1}, אינדקס {2}. הבא בתור: {3}{4}{5} (אחרי Tank {6}{7}{8}), סף: {9}"
+	}
+}

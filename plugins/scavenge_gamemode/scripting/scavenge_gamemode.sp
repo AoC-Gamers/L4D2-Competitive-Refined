@@ -100,7 +100,7 @@ public Plugin myinfo =
 	name		= "Scavenge GameMode",
 	author		= "lechuga",
 	description = "Manages cvar related to the game mode and allows changing it",
-	version		= "1.2.9",
+	version		= "1.2.10",
 	url			= "https://github.com/AoC-Gamers/scavogl_rework"
 };
 

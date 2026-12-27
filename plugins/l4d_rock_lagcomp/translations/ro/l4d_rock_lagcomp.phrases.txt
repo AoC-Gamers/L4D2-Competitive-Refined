@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"RockRange"
+	{
+		"#format"	"{1:s},{2:.2f}"
+		"ro"		"Armă: {1} | Rază de acțiune: {2}"
+	}
+
+	"RockHealth"
+	{
+		"#format"	"{1:d}"
+		"ro"		"Bolovan HP: {1}%%"
+	}
+}

@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"nl"		"{blue}[{default}Slots{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"nl"		"[Slots] Je moet in het spel zijn."
+	}
+
+	"LimitSlotsAbove"
+	{
+		"nl"		"Spelerslimiet (max): {olive}%i{default}."
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"nl"		"{olive}{1}{default} — Spelerslimiet: {blue}{2}{default}"
+	}
+
+	"RequiredPlayers"
+	{
+		"nl"		"Er moeten genoeg slots zijn voor het vereiste aantal spelers."
+	}
+
+	"SlotsUsage"
+	{
+		"nl"		"Gebruik: {olive}!slots{default} <{olive}Aantal{default}> {blue}|{default} Voorbeeld: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"nl"		"Toeschouwers mogen niet stemmen."
+	}
+
+	"LimitSlots"
+	{
+		"nl"		"Spelerslimiet → %s?"
+	}
+
+	"CannotBeStarted"
+	{
+		"nl"		"Stemming is momenteel niet beschikbaar."
+	}
+
+	"LimitingSlots"
+	{
+		"nl"		"Spelerslimiet…"
+	}
+}

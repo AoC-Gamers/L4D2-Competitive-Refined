@@ -1,0 +1,32 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"<{olive}Horda{default}>"
+	}
+
+	"TankPlay"
+	{
+		"hu"		"Tank — {blue}A hordát leállították{default}. Távolság, amíg a horda vissza nem tér: {blue}%0.1f%%{default}."
+	}
+
+	"UntilHordeStarts"
+	{
+		"hu"		"A távolság, amíg a horda el nem indul: {blue}%0.1f%%{default}…"
+	}
+
+	"HordeResumed"
+	{
+		"hu"		"{blue}A horda visszatért{default} ({green}%i%%{default}). Az előrehaladás erősíti."
+	}
+
+	"HordeStrength"
+	{
+		"hu"		"A horda ereje: {green}%i%%{default}…"
+	}
+
+	"HordeVeryStrength"
+	{
+		"hu"		"{red}A túlélők túl messzire jutottak{default}. A horda ereje: {green}100%%{default}!"
+	}
+}

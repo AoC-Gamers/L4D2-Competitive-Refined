@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lv"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"lv"		"{red}Plugin: Izslēgts{default}"
+	}
+
+	"NoConsole"
+	{
+		"lv"		"Šo komandu nevar izmantot no serveris konsols."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"lv"		"Confogl: {red}Nav pieejams{default}."
+	}
+
+	"CedaGame"
+	{
+		"lv"		"Šī komanda ir izslēgta spēles laikā ({red}cedapug{default})."
+	}
+
+	"Title_Match"
+	{
+		"lv"		"Izvēlieties spēles režīmu:"
+	}
+
+	"Title_Config"
+	{
+		"lv"		"Izvēle %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"lv"		"Šim režīmam nav atrodamas konfigurācijas."
+	}
+
+	"NoSpec"
+	{
+		"lv"		"Skatītāji nevar sākt balsošanu."
+	}
+
+	"MatchLoaded"
+	{
+		"lv"		"Spēles režīms jau ielādēts!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"lv"		"Nevar sākt balsošanu. {red}Nav pietiekami daudz spēlētāju{default} ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"lv"		"Confogl — Ielādēt konfigurāciju '%s'?"
+	}
+
+	"VoteInProgress"
+	{
+		"lv"		"{red}Balsošana jau notiek{default}. Lūdzu, pagaidiet: {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"lv"		"Spēles režīms — Ielādē…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"lv"		"{red}Nav ielādēts neviens spēles režīms{default}."
+	}
+
+	"PlayersConnecting"
+	{
+		"lv"		"Nevar sākt balsošanu."
+	}
+
+	"Title_OffConfogl"
+	{
+		"lv"		"Neaktivizēt Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"lv"		"Confogl — Konfigurācijas izslēgšana…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"lv"		"Confogl — Izmainīt konfigurāciju → '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"lv"		"Spēles režīms mainīts…"
+	}
+
+	"VIPOnly"
+	{
+		"lv"		"{green}1v1{default} — Rezervēts VIP spēlētājiem"
+	}
+
+	"MatchVoteDesc"
+	{
+		"lv"		"Balsojums\n{blue}Spēles režīms{default}: {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"lv"		"Atpakaļ"
+	}
+
+	"PanelClose"
+	{
+		"lv"		"Iziet"
+	}
+
+	"VIPNotAvailable"
+	{
+		"lv"		"VIP: {red}Mode nav pieejama{default}."
+	}
+}

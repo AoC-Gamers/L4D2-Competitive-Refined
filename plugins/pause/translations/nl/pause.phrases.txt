@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"nl"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"nl"		"{olive}%N {default}— Laad voltooid"
+	}
+
+	"PauseCommand"
+	{
+		"nl"		"{olive}%N {blue}— PAUZE{default}."
+	}
+
+	"PauseAction"
+	{
+		"nl"		"{red}PAUZE"
+	}
+
+	"PauseDelay"
+	{
+		"nl"		"{blue}PAUZE{default}: {olive}%d"
+	}
+
+	"ServerPaused"
+	{
+		"nl"		"{default}De server heeft het spel gestopt."
+	}
+
+	"ForcePause"
+	{
+		"nl"		"{green}Gedwongen pauze {default}— {blue}Admin {default}({olive}%N{default})"
+	}
+
+	"UnpauseSurvivors"
+	{
+		"nl"		"{olive}%N%s{default} — {blue}%s{default}: Klaar."
+	}
+
+	"UnpauseInfected"
+	{
+		"nl"		"{olive}%N%s{default} — {red}%s{default}: Klaar."
+	}
+
+	"UnpauseInitiator"
+	{
+		"nl"		"{olive}%N {default}(Pauze aangevraagd door): {green}Klaar{default}."
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"nl"		"{olive}Beide teams zijn klaar{default}. {green}Wachtend op administratiebevestiging{default}."
+	}
+
+	"UnreadySurvivors"
+	{
+		"nl"		"{olive}%N%s{default} — {blue}%s{default}: Niet klaar."
+	}
+
+	"UnreadyInfected"
+	{
+		"nl"		"{olive}%N%s{default} — {red}%s{default}: Niet klaar."
+	}
+
+	"UnreadyInitiator"
+	{
+		"nl"		"{olive}%N {default}(Pauze aangevraagd door): {green}Niet klaar{default}."
+	}
+
+	"AsInitiator"
+	{
+		"nl"		" {default}({green}Pauze aangevraagd door{default})"
+	}
+
+	"ServerResume"
+	{
+		"nl"		"{default}Server — Spel wordt hervat."
+	}
+
+	"ForceUnpause"
+	{
+		"nl"		"{olive}%N {default}— Spel wordt hervat."
+	}
+
+	"PauseLimit"
+	{
+		"nl"		"Je hebt al je pauzes gebruikt."
+	}
+
+	"PauseDeferred"
+	{
+		"nl"		"{red}De pauze begint zodra de overlevende overeind is geholpen."
+	}
+
+	"PausePreventSpawn"
+	{
+		"nl"		"{red}PAUZE{default} — Spawn: Uit."
+	}
+
+	"PanelShow"
+	{
+		"nl"		"{blue}Paneel ingeschakeld.{default}"
+	}
+
+	"PanelHide"
+	{
+		"nl"		"{red}Paneel uitgeschakeld.{default}"
+	}
+
+	"PanelSlots"
+	{
+		"nl"		"▸ Server: %s\n▸ Plaatsen: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"nl"		"▸ %d/%m/%Y - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"nl"		"▸ Teamstatus"
+	}
+
+	"RequireAdmin"
+	{
+		"nl"		"->0. Alleen een beheerder kan opnieuw spelen"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"nl"		"->1. Overlevenden: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"nl"		"->1. Overlevenden: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"nl"		"->2. Geïnfecteerden: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"nl"		"->2. Geïnfecteerden: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"nl"		"->0. Pauze aangevraagd door: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"nl"		"->0. Pauze aangevraagd door: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"nl"		"▸ Server · PAUZE"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"nl"		"▸ Gedwongen pauze → %s (Admin)"
+	}
+
+	"InitiatorPause"
+	{
+		"nl"		"▸ Pauze aangevraagd door → %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"nl"		"▸ Duur: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"nl"		"Annuleren: {olive}!unready{default}"
+	}
+
+	"GameisLive"
+	{
+		"nl"		"We spelen verder!"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"nl"		"{blue}Hervatten over{default}: {olive}%d{default}…"
+	}
+
+	"CountdownCancelled"
+	{
+		"nl"		"{olive}%N{default} — Aftellen geannuleerd!"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"nl"		"Toeschouwers kunnen geen stemming beginnen."
+	}
+
+	"CallvoteNoExploit"
+	{
+		"nl"		"Je hebt net van team veranderd."
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"nl"		"U kunt geen beheerders van de server verwijderen."
+	}
+
+	"PanelPlayers"
+	{
+		"nl"		"▸ Server: %s\n▸ Spelers: %d"
+	}
+
+	"PanelConfig"
+	{
+		"nl"		"▸ Config: %s"
+	}
+
+	"PanelResuming"
+	{
+		"nl"		"▸ Hervatten over: %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"nl"		"Overlevenden"
+	}
+
+	"SideInfected"
+	{
+		"nl"		"Geïnfecteerden"
+	}
+
+	"SideSpectator"
+	{
+		"nl"		"Toeschouwer"
+	}
+
+	"SideUnassigned"
+	{
+		"nl"		"Niet toegewezen"
+	}
+}

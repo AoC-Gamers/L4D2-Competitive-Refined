@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"bg"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}Грешка{default} — Не можах да идентифицирам скрипта на оръжието."
+	}
+}

@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"WaterReduced"
+	{
+		"las"		"Mientras el Tank esté en juego, {olive}el agua te frenará menos{default}."
+	}
+
+	"WaterRestored"
+	{
+		"las"		"{olive}El agua{default} vuelve a frenarte como antes."
+	}
+}

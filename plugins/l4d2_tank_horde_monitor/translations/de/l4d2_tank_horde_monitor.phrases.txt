@@ -1,0 +1,32 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"de"		"<{olive}Horde{default}>"
+	}
+
+	"TankPlay"
+	{
+		"de"		"Tank — {blue}Horde pausiert{default}. Entfernung bis zur Rückkehr der Horde: {blue}%0.1f%%{default}."
+	}
+
+	"UntilHordeStarts"
+	{
+		"de"		"Entfernung bis zur Horde: {blue}%0.1f%%{default}…"
+	}
+
+	"HordeResumed"
+	{
+		"de"		"{blue}Die Horde ist zurück{default} ({green}%i%%{default}). Der Fortschritt macht es stärker."
+	}
+
+	"HordeStrength"
+	{
+		"de"		"Stärke der Horde: {green}%i%%{default}…"
+	}
+
+	"HordeVeryStrength"
+	{
+		"de"		"{red}Die Überlebenden sind zu weit gegangen{default}. Stärke der Horde: {green}100%%{default}!"
+	}
+}

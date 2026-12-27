@@ -1,0 +1,307 @@
+"Phrases"
+{
+	"Prefix"
+	{
+		"fi"		"{blue}[{default}Caster{blue}]{default}"
+	}
+
+	"Use"
+	{
+		"fi"		"Käyttö"
+	}
+
+	"ForbidAddons"
+	{
+		"fi"		"Kommentaattoreiden lisäosat: {green}Pois käytöstä{default}."
+	}
+
+	"AllowAddons"
+	{
+		"fi"		"Kommentaattoreiden lisäosat: {green}Käytössä{default}."
+	}
+
+	"Reconnect"
+	{
+		"fi"		"Yhteys palvelimelle 3 s."
+	}
+
+	"CasterReconnect"
+	{
+		"fi"		"Yhdistä uudestaan, jotta voit soveltaa uusia kommentoijien asetuksia."
+	}
+
+	"CasterPlay"
+	{
+		"fi"		"Poistu kommentoija- tilasta ennen pelaamista."
+	}
+
+	"UseNoCast"
+	{
+		"fi"		"Jätä kommentoijatila: {green}!uncast{default}"
+	}
+
+	"AuthIdError"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Paikallinen Steam-tilin tunnus ({1}). Odottakaa, että pelaaja on saanut yhteyden."
+	}
+
+	"CasterFound"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Jo rekisteröity kommentoijaksi: {1}"
+	}
+
+	"CasterReg"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Rekisteröity kommentoijana: {1}"
+	}
+
+	"CasterRegFrom"
+	{
+		"#format"	"{1:N}"
+		"fi"		"Hallinnoija rekisteröi sinut kommentoijaksi ({1})."
+	}
+
+	"CasterRegError"
+	{
+		"#format"	"{1:d}"
+		"fi"		"Ei voitu rekisteröidä tätä kommentoijaa (AccountID: {1})."
+	}
+
+	"WhitelistFound"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Kommentteja on jo annettu: {1}"
+	}
+
+	"WhitelistReg"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Lisätty valtuutettujen kommentoijien luetteloon: {1}"
+	}
+
+	"WhitelistRegFrom"
+	{
+		"#format"	"{1:N}"
+		"fi"		"Hallinnoija lisäsi sinut valtuutettujen kommentoijien luetteloon ({1})."
+	}
+
+	"WhitelistRegError"
+	{
+		"#format"	"{1:d}"
+		"fi"		"Ei voitu valtuuttaa tätä kommentoijaa (AccountID: {1})."
+	}
+
+	"MenuPlayersList"
+	{
+		"fi"		"Valitse rekisteröityvä pelaaja:"
+	}
+
+	"ListPrinted"
+	{
+		"fi"		"Luettelo lähetettiin ohjaimellesi."
+	}
+
+	"CasterReset"
+	{
+		"fi"		"Kommentaattoreiden lista on tyhjentynyt."
+	}
+
+	"CasterNoFound"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Ei rekisteröity kommentoijaksi: {1}"
+	}
+
+	"CasterRemove"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Poistettu kommentoijien luettelosta: {1}"
+	}
+
+	"CasterRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"fi"		"Hallinnoija poisti sinut kommentoijien luettelosta ({1})."
+	}
+
+	"CasterRemoveError"
+	{
+		"#format"	"{1:d}"
+		"fi"		"Kommentoijaa ei voitu poistaa (AccountID: {1})."
+	}
+
+	"WhitelistNoFound"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Ei ole valtuutettujen kommentoijien luettelossa: {1}"
+	}
+
+	"WhitelistRemove"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Poistettu valtuutettujen kommentoijien luettelosta: {1}"
+	}
+
+	"WhitelistRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"fi"		"Hallinnoija poisti sinut luettelosta ({1})."
+	}
+
+	"WhitelistRemoveError"
+	{
+		"#format"	"{1:d}"
+		"fi"		"Ei voitu peruuttaa kommenttilupaa (AccountID: {1})."
+	}
+
+	"MenuCastersList"
+	{
+		"fi"		"Valitse poistettava kommentoija:"
+	}
+
+	"MenuWhitelistList"
+	{
+		"fi"		"Valitse luettelosta poistettava pelaaja:"
+	}
+
+	"NoTargetsToRemove"
+	{
+		"fi"		"Ei ole pelaajia poistettavana."
+	}
+
+	"WhitelistReset"
+	{
+		"fi"		"Valtuutettujen kommentoijien luettelo on selvitetty."
+	}
+
+	"SelfRegNoAdmin"
+	{
+		"fi"		"Vain ylläpitäjät voivat rekisteröidä muita pelaajia kommentoijoiksi."
+	}
+
+	"SelfRegDisabled"
+	{
+		"fi"		"Kommentoijat eivät voi rekisteröityä itse."
+	}
+
+	"WhitelistEmpty"
+	{
+		"fi"		"Valtuutettujen kommentoijien luettelo on tyhjä."
+	}
+
+	"SelfRegWhitelistNotFound"
+	{
+		"fi"		"Vain valtuutetut kommentoijat voivat rekisteröityä."
+	}
+
+	"SelfRegCasterFound"
+	{
+		"fi"		"Olet jo rekisteröitynyt kommentoijaksi."
+	}
+
+	"SelfRegSuccess"
+	{
+		"fi"		"Olet nyt rekisteröitynyt kommentoijaksi."
+	}
+
+	"CasterEmpty"
+	{
+		"fi"		"Kommentaattoreiden lista on tyhjä."
+	}
+
+	"UnRegCasterNonAdmin"
+	{
+		"fi"		"Vain ylläpitäjät voivat poistaa muut kommentoijat. Jätä kommentoijatila: !uncast"
+	}
+
+	"KickSpecsAdmin"
+	{
+		"#format"	"{1:N}"
+		"fi"		"Hallinnoija poisti katsojat: {1}."
+	}
+
+	"KickSpecsConsole"
+	{
+		"fi"		"Palvelija poisti katsojat."
+	}
+
+	"KickSpecsVoteSpec"
+	{
+		"fi"		"Katsojat eivät voi äänestää muiden katsojien poistamisesta."
+	}
+
+	"VoteInProgress"
+	{
+		"fi"		"Äänestys on jo käynnissä."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"fi"		"Aika seuraavaan äänestykseen: {1} s."
+	}
+
+	"KickSpecsVoteTitle"
+	{
+		"fi"		"Poista kaikki katsojat, joilla ei ole ylläpitäjän, kommentoijan tai katsojan koskemattomuutta?"
+	}
+
+	"KickSpecsVoteSuccess"
+	{
+		"fi"		"Katsojat poistetaan palvelimesta."
+	}
+
+	"KickSpecsReason"
+	{
+		"fi"		"Hallinnoija tai onnistunut äänestys poisti katsojat."
+	}
+
+	"MenuActive"
+	{
+		"fi"		"Aktiiviset kommentoijat"
+	}
+
+	"MenuAllowed"
+	{
+		"fi"		"Valtuutetut kommentoijat"
+	}
+
+	"MenuRegister"
+	{
+		"fi"		"Rekisteröi"
+	}
+
+	"MenuAllow"
+	{
+		"fi"		"Lisää listaan"
+	}
+
+	"MenuList"
+	{
+		"fi"		"Näytä luettelo"
+	}
+
+	"MenuRemove"
+	{
+		"fi"		"Poistetaan"
+	}
+
+	"MenuClear"
+	{
+		"fi"		"Tyhjennä lista"
+	}
+
+	"CasterTarget"
+	{
+		"fi"		"<#userid|nimeksi|SteamID>"
+	}
+
+	"ListCount"
+	{
+		"#format"	"{1:d}"
+		"fi"		"Yhteensä: {1}"
+	}
+}

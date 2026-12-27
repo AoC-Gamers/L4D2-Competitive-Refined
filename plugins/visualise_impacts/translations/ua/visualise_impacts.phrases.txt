@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"ua"		"[Info] Чисті старі сліди удару в консолі: r_removedecals"
+	}
+}

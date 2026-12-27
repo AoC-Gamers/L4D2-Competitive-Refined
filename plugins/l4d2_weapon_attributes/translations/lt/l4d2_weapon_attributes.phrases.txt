@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"lt"		"Jūs negalite naudotis šia komanda."
+	}
+
+	"AttributesUsage"
+	{
+		"lt"		"Naudojimas: sm_weapon_attributes [Ginklas]."
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{blue}[{default}Melee · {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{blue}[{default}Ginklas · {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"lt"		"Negaliojantis ginklo pavadinimas: {1}."
+	}
+
+	"Damage"
+	{
+		"lt"		"Žala"
+	}
+
+	"Bullets"
+	{
+		"lt"		"Ginklai"
+	}
+
+	"Clip Size"
+	{
+		"lt"		"Dėtuvės talpa"
+	}
+
+	"Default Clip"
+	{
+		"lt"		"Įprastas žurnalo dydis"
+	}
+
+	"Bucket"
+	{
+		"lt"		"Ginklo vieta"
+	}
+
+	"Tier"
+	{
+		"lt"		"Ginklas (Tier)"
+	}
+
+	"Max player speed"
+	{
+		"lt"		"Maksimalus žaidėjo greitis"
+	}
+
+	"Spread per shot"
+	{
+		"lt"		"Sklaida / Šūvis"
+	}
+
+	"Max spread"
+	{
+		"lt"		"Sklaida (max)"
+	}
+
+	"Spread decay"
+	{
+		"lt"		"Sklaida ↓ / s"
+	}
+
+	"Min ducking spread"
+	{
+		"lt"		"Sklaida (min, pritūpus)"
+	}
+
+	"Min standing spread"
+	{
+		"lt"		"Sklaida (min, stovint)"
+	}
+
+	"Min in air spread"
+	{
+		"lt"		"Sklaida (min, ore)"
+	}
+
+	"Max movement spread"
+	{
+		"lt"		"Sklaida (max, judant)"
+	}
+
+	"Penetration num layers"
+	{
+		"lt"		"Peržengtų sluoksnių skaičius"
+	}
+
+	"Penetration power"
+	{
+		"lt"		"Penetracijos galia"
+	}
+
+	"Penetration max dist"
+	{
+		"lt"		"Didžiausias prasiskverbimo atstumas"
+	}
+
+	"Char penetration max dist"
+	{
+		"lt"		"Didžiausias prasiskverbimo atstumas per ženklus"
+	}
+
+	"Range"
+	{
+		"lt"		"Nuotolis"
+	}
+
+	"Range modifier"
+	{
+		"lt"		"Nuotolis (×)"
+	}
+
+	"Cycle time"
+	{
+		"lt"		"Laikas tarp šūvių"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"lt"		"Sklaida ↕"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"lt"		"Sklaida ↔"
+	}
+
+	"Vertical punch"
+	{
+		"lt"		"Atatranka ↕"
+	}
+
+	"Horizontal punch"
+	{
+		"lt"		"Atatranka ↔"
+	}
+
+	"Gain range"
+	{
+		"lt"		"Nuotolis (+)"
+	}
+
+	"Reload duration"
+	{
+		"lt"		"Užtaisyti · Laikas"
+	}
+
+	"Tank damage multiplier"
+	{
+		"lt"		"Tank · Žalos daugiklis"
+	}
+
+	"Reload duration multiplier"
+	{
+		"lt"		"Perkrovimo laiko daugiklis"
+	}
+
+	"Damage flags"
+	{
+		"lt"		"Žala (flags)"
+	}
+
+	"Rumble effect"
+	{
+		"lt"		"Vibracijos poveikis"
+	}
+
+	"Decapitates"
+	{
+		"lt"		"Gali nukirsti galvą"
+	}
+
+	"Refire delay"
+	{
+		"lt"		"Vėlavimas tarp šūvių"
+	}
+
+	"Weapon idle time"
+	{
+		"lt"		"Ginklo neveikimo laikas"
+	}
+
+	"AttrTrue"
+	{
+		"lt"		"Taip"
+	}
+
+	"AttrFalse"
+	{
+		"lt"		"Ne"
+	}
+}

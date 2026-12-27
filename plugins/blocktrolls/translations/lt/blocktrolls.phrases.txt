@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"[{green}!{default}]"
+	}
+
+	"VotingNotEnabled"
+	{
+		"lt"		"Balsavimas prasideda po {olive}40 s{default}."
+	}
+
+	"NotConsoleVote"
+	{
+		"lt"		"[!] Prisijunkite prie žaidimo balsuoti."
+	}
+
+	"NotSpectatorVote"
+	{
+		"lt"		"{olive}Žiūrovai negali balsuoti{default}."
+	}
+}

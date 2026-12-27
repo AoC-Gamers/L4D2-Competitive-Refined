@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"ru"		"{blue}[{default}ItemSwitch{blue}] {default}Переключиться на оружие ближнего боя при сборе: {blue}Выкл"
+	}
+
+	"SwitchOn"
+	{
+		"ru"		"{blue}[{default}ItemSwitch{blue}] {default}Переключиться на оружие ближнего боя при сборе: {blue}Вкл"
+	}
+}

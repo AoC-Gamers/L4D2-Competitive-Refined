@@ -1,0 +1,179 @@
+"Phrases"
+{
+	"PanelHide"
+	{
+		"ro"		"[{olive}Readyup{default}] {red}Panoul dezactivat{default}"
+	}
+
+	"PanelShow"
+	{
+		"ro"		"[{olive}Readyup{default}] {blue}Panel activat{default}"
+	}
+
+	"ForceStartAdmin"
+	{
+		"#format"	"{1:N}"
+		"ro"		"[{green}!{default}] {green}Începere forțată{default} — {blue}Admin{default} ({olive}{1}{default})"
+	}
+
+	"VoteInProgress"
+	{
+		"ro"		"[{olive}Readyup{default}] {green}Un vot este deja în desfăşurare{default}."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"ro"		"[{olive}Readyup{default}] Timp până la următorul vot: {blue}{1} s{default}."
+	}
+
+	"Player marked unready"
+	{
+		"#format"	"{1:N}"
+		"ro"		"{default}[{green}!{default}] {green}Numărătoare anulată! {default}({teamcolor}{1} {default}— Nu e gata)"
+	}
+
+	"Player switched team"
+	{
+		"#format"	"{1:N}"
+		"ro"		"{default}[{green}!{default}] {green}Numărătoare anulată! {default}({teamcolor}{1} {default}— A schimbat echipa)"
+	}
+
+	"Player disconnected"
+	{
+		"#format"	"{1:N}"
+		"ro"		"{default}[{green}!{default}] {green}Numărătoare anulată! {default}({teamcolor}{1} {default}— Deconectat)"
+	}
+
+	"Admin aborted"
+	{
+		"#format"	"{1:N}"
+		"ro"		"{default}[{green}!{default}] {green}Începerea forţată anulată! {default}({olive}{1}{default})"
+	}
+
+	"HintReady"
+	{
+		"ro"		"Ești gata.\nNu e gata: !unready / F2"
+	}
+
+	"HintUnready"
+	{
+		"ro"		"Nu ești gata.\nGata: !ready / F1"
+	}
+
+	"LiveCountdownBegin"
+	{
+		"ro"		"Jocul începe!\nAnulează: !unready / F2"
+	}
+
+	"LiveCountdown"
+	{
+		"#format"	"{1:d}"
+		"ro"		"Start în: {1}\nAnulează: !unready / F2"
+	}
+
+	"LiveCountdownCancelled"
+	{
+		"ro"		"Numărătoare anulată!"
+	}
+
+	"RoundIsLive"
+	{
+		"ro"		"Runda a început!"
+	}
+
+	"InitiateAutoStart"
+	{
+		"ro"		"Jocul va începe automat!"
+	}
+
+	"AutoStartCountdown"
+	{
+		"#format"	"{1:d}"
+		"ro"		"Start în: {1}"
+	}
+
+	"AutoStartWaiting"
+	{
+		"ro"		"Aşteptăm ca jucătorii să termine încărcarea…"
+	}
+
+	"AutoStartNotEnoughPlayers"
+	{
+		"ro"		"E nevoie de mai mulţi jucători…"
+	}
+
+	"ReadySlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:s}"
+		"ro"		"▸ Server: {1} \n▸ Locuri: {2}/{3}\n▸ Config: {4}"
+	}
+
+	"ReadyPlayers"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ro"		"▸ Server: {1} \n▸ Jucători: {2}\n▸ Config: {3}"
+	}
+
+	"ReadyCommands"
+	{
+		"ro"		"▸ Comenzi:"
+	}
+
+	"ReadySurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"ro"		"->{1}. Supraviețuitori{2}"
+	}
+
+	"ReadyInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"ro"		"->{1}. Infectați{2}"
+	}
+
+	"ManySpectators"
+	{
+		"#format"	"{1:d}"
+		"ro"		"**În total: {1}**"
+	}
+
+	"ReadyCaster"
+	{
+		"#format"	"{1:d}"
+		"ro"		"->{1}. Caster"
+	}
+
+	"ReadyCasters"
+	{
+		"#format"	"{1:d}"
+		"ro"		"->{1}. Casters"
+	}
+
+	"ReadySpectator"
+	{
+		"#format"	"{1:d}"
+		"ro"		"->{1}. Spectator"
+	}
+
+	"ReadySpectators"
+	{
+		"#format"	"{1:d}"
+		"ro"		"->{1}. Spectatori"
+	}
+
+	"BonesawReady"
+	{
+		"ro"		"BONESAW — Gata!"
+	}
+
+	"ReadyBossHint"
+	{
+		"ro"		"->3. !voteboss <Tank> <Witch>"
+	}
+
+	"ReadyScoresHint"
+	{
+		"ro"		"->6. !setscores <Supraviețuitori> <Infectați>"
+	}
+}

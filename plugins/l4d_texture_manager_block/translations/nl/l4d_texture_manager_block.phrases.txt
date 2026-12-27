@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"nl"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— Verwijderd wegens valsspelen (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"nl"		"Verwijderd wegens valsspelen."
+	}
+
+	"TextureMissing"
+	{
+		"nl"		"Ontbrekende klantenvariabele: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"nl"		"Invalide waarde geretourneerd voor mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"nl"		"Uw cliënt blokkeert vragen voor mat_texture_list."
+	}
+}

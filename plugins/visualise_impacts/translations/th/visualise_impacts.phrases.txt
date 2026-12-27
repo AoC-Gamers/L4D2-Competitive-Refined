@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"th"		"[Info] สะอาดรอยกระทบเก่าในคอนโซล: r_removedecals"
+	}
+}

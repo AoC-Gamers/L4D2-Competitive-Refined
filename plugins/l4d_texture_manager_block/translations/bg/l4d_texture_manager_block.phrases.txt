@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— Отстранен за измама (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"bg"		"Отстранен за измама."
+	}
+
+	"TextureMissing"
+	{
+		"bg"		"Липсваща променлива на клиента: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"bg"		"Недействителна стойност, върната за mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"bg"		"Клиентът ви блокира заявки за mat_texture_list."
+	}
+}

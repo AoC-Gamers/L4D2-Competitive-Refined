@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"RateChange"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:s}"
+		"da"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Netværksindstillinger ændret: {teamcolor}{2}/{3}/{4} {default}→ {teamcolor}{5}/{6}/{7} {olive}{8}"
+	}
+
+	"RateInitial"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d}"
+		"da"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Netværksindstillinger {teamcolor}{2}/{3}/{4}"
+	}
+
+	"RestoreRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"da"		"{default}<{olive}Rates{default}> Genindstil netværksindstillingerne: {teamcolor}{1}/{2}/{3}"
+	}
+
+	"RestoreKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"da"		"Brug kun cifre: {1}/{2}/{3}"
+	}
+
+	"RateList"
+	{
+		"da"		"Netværksindstillinger"
+	}
+
+	"InvalidRates"
+	{
+		"da"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Ugyldige netværksindstillinger: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"InvalidChange"
+	{
+		"da"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Uautoriseret ændring af netværksindstillinger under spil: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateSpectator"
+	{
+		"da"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Tilskuere (Ugyldige netværksindstillinger): {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateKick"
+	{
+		"da"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Fjernet for ugyldige netværksindstillinger: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateChangeKick"
+	{
+		"da"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Fjernet ved ændring af netværksindstillinger: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"BadDigits"
+	{
+		"da"		"[Ugyldig cmd/upd]"
+	}
+
+	"LowRates"
+	{
+		"da"		"[For lavt cmd/update/rate]"
+	}
+
+	"ChangeCount"
+	{
+		"#format"	"{1:d},{2:d}"
+		"da"		"[{1}/{2}]"
+	}
+
+	"AdjustRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"da"		"{default}<{olive}Rates{default}> Sæt netværkspriser over {olive}{1}/{2}/{3}"
+	}
+
+	"AdjustRatesDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"da"		"{default}<{olive}Rates{default}> Sæt netværkspriser over {olive}{1}/{2}/{3} (Brug kun cifre)"
+	}
+
+	"AdjustKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"da"		"Sæt netværkspriser over {1}/{2}/{3}"
+	}
+
+	"AdjustKickDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"da"		"Sæt netværkspriser over {1}/{2}/{3} (Brug kun cifre)"
+	}
+}

@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"th"		"Tank/Witch — การลงคะแนนไม่ได้ในแผนที่นี้."
+	}
+
+	"Available"
+	{
+		"th"		"Tank/Witch — การลงคะแนนได้แค่ก่อนเริ่มรอบ (ReadyUp)."
+	}
+
+	"FirstRound"
+	{
+		"th"		"Tank/Witch — การลงคะแนนได้ในรอบแรกของแผนที่เท่านั้น."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"th"		"Tank/Witch — ผู้ชมไม่สามารถลงคะแนน."
+	}
+
+	"CannotBeCalled"
+	{
+		"th"		"Tank/Witch — การลงคะแนนไม่ได้ในขณะนี้."
+	}
+
+	"Usage"
+	{
+		"th"		"วิธีใช้: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"th"		"{default}\"{blue}0{default}\" = {olive}ปิด{default}, \"{blue}-1{default}\" = {olive}คงค่าเดิม{default}."
+	}
+
+	"Invalid"
+	{
+		"th"		"{olive}เปอร์เซ็นต์ที่ไม่ใช้{default}."
+	}
+
+	"TankStatic"
+	{
+		"th"		"Tank — จุดเกิดในแผนที่นี้เปลี่ยนไม่ได้."
+	}
+
+	"WitchStatic"
+	{
+		"th"		"Witch — จุดเกิดในแผนที่นี้เปลี่ยนไม่ได้."
+	}
+
+	"TankBanned"
+	{
+		"th"		"Tank — {blue}เปอร์เซ็นต์นี้ไม่อนุญาต{default}."
+	}
+
+	"WitchBanned"
+	{
+		"th"		"Witch — {blue}เปอร์เซ็นต์นี้ไม่อนุญาต{default}."
+	}
+
+	"SetBosses"
+	{
+		"th"		"จุดเกิด — Tank: %s, Witch: %s?"
+	}
+
+	"SetTank"
+	{
+		"th"		"จุดเกิด — Tank: %s, Witch: ปิด?"
+	}
+
+	"SetOnlyTank"
+	{
+		"th"		"จุดเกิด — Tank: %s?"
+	}
+
+	"SetWitch"
+	{
+		"th"		"จุดเกิด — Tank: ปิด, Witch: %s?"
+	}
+
+	"SetOnlyWitch"
+	{
+		"th"		"จุดเกิด — Witch: %s?"
+	}
+
+	"SetBossesDisabled"
+	{
+		"th"		"ปิดการทํางาน (Tank/Witch)?"
+	}
+
+	"SetTankDisabled"
+	{
+		"th"		"ปิดการทํางาน (Tank)?"
+	}
+
+	"SetWitchDisabled"
+	{
+		"th"		"ปิดการทํางาน (Witch)?"
+	}
+
+	"OnlyReadyUp"
+	{
+		"th"		"การลงคะแนนได้แค่ก่อนเริ่มรอบ (ReadyUp)."
+	}
+
+	"SettingBoss"
+	{
+		"th"		"Tank/Witch — จุดเกิด…"
+	}
+
+	"SettingTank"
+	{
+		"th"		"Tank — จุดเกิด…"
+	}
+
+	"SettingWitch"
+	{
+		"th"		"Witch — จุดเกิด…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"th"		"Tank/Witch — ปิด…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"th"		"คําสั่งไม่มีบนแผนที่นี้."
+	}
+
+	"TankSpawnStatic"
+	{
+		"th"		"Tank — จุดเกิดในแผนที่นี้เปลี่ยนไม่ได้."
+	}
+
+	"PercentageInvalid"
+	{
+		"th"		"{blue}เปอร์เซ็นต์ที่ไม่ใช้{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"th"		"{blue}เปอร์เซ็นต์นี้ไม่อนุญาต{default}."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"th"		"Tank — จุดเกิด: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"th"		"Witch — จุดเกิดในแผนที่นี้เปลี่ยนไม่ได้."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"th"		"Witch — จุดเกิด: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"VoteInGame"
+	{
+		"th"		"[Boss Vote] ใช้คําสั่งนี้ในเกม."
+	}
+}

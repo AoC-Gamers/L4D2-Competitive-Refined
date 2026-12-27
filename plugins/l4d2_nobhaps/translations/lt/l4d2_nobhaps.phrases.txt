@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"BhopAll"
+	{
+		"lt"		"BHop: Leidžiama visiems!"
+	}
+
+	"SurvivorsAllowed"
+	{
+		"lt"		"BHop (Išgyvenusieji): Įjungta"
+	}
+
+	"SurvivorsBlocked"
+	{
+		"lt"		"BHop (Išgyvenusieji): Išjungta"
+	}
+
+	"InfectedAllowed"
+	{
+		"#format"	"{1:s}"
+		"lt"		"[Užkrėstieji] BHop ({1}): Įjungta"
+	}
+
+	"InfectedBlocked"
+	{
+		"#format"	"{1:s}"
+		"lt"		"[Užkrėstieji] BHop ({1}): Išjungta"
+	}
+}

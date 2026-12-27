@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"el"		"Οι βαθμολογίες μπορούν να αλλάξουν μόνο πριν ξεκινήσει ο γύρος (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"el"		"Χρήση: sm_setscores <Επιζώντες> <Μολυσμένοι>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"el"		"Οι θεατές δεν μπορούν να ψηφίσουν."
+	}
+
+	"TooFewPlayers"
+	{
+		"el"		"Δεν μπορώ να ξεκινήσω την ψηφοφορία."
+	}
+
+	"VoteUnavailable"
+	{
+		"el"		"Σκορ — Η ψηφοφορία δεν είναι διαθέσιμη αυτή τη στιγμή."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"el"		"{default}Σκορ: {olive}{1} {default}({green}Επιζώντες{default}) - {olive}{2} {default}({green}Μολυσμένοι{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"el"		"{default}Ψηφοφορία · Αποτέλεσμα: {olive}{1} {default}({green}Επιζώντες{default}) - {olive}{2} {default}({green}Μολυσμένοι{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"el"		"Άλλαξε το σκορ: {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"el"		"Ενημέρωση βαθμολογιών…"
+	}
+}

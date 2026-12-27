@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sv"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"sv"		"{red}Plugin: Av{default}"
+	}
+
+	"NoConsole"
+	{
+		"sv"		"Det här kommandot kan inte användas från serverkonsolen."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"sv"		"Confogl: {red}Inte tillgänglig{default}."
+	}
+
+	"CedaGame"
+	{
+		"sv"		"Kommandot är inaktiverat under matchen ({red}cedapug{default})."
+	}
+
+	"Title_Match"
+	{
+		"sv"		"Välj spelläge:"
+	}
+
+	"Title_Config"
+	{
+		"sv"		"Urval %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"sv"		"Inga konfigurationer hittades för detta läge."
+	}
+
+	"NoSpec"
+	{
+		"sv"		"Tittare får inte rösta."
+	}
+
+	"MatchLoaded"
+	{
+		"sv"		"Spelläget är redan inläst!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"sv"		"Kan inte starta en omröstning. {red}Inte tillräckligt med spelare{default} ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"sv"		"Confogl — Läs in konfigurationen '%s'?"
+	}
+
+	"VoteInProgress"
+	{
+		"sv"		"{red}En omröstning pågår redan{default}. Vänta: {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"sv"		"Spelläge — Laddar…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"sv"		"{red}Inget spelläge inläst{default}."
+	}
+
+	"PlayersConnecting"
+	{
+		"sv"		"Kan inte starta omröstning."
+	}
+
+	"Title_OffConfogl"
+	{
+		"sv"		"Inaktivera Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"sv"		"Confogl — Stänger av konfigurationen…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"sv"		"Confogl — Ändra konfiguration → '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"sv"		"Spelläge ändrat…"
+	}
+
+	"VIPOnly"
+	{
+		"sv"		"{green}1v1{default} — Reserverad för VIP spelare"
+	}
+
+	"MatchVoteDesc"
+	{
+		"sv"		"Omröstning\n{blue}Spelläge{default}: {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"sv"		"Tillbaka"
+	}
+
+	"PanelClose"
+	{
+		"sv"		"Avsluta"
+	}
+
+	"VIPNotAvailable"
+	{
+		"sv"		"VIP: {red}Mode inte tillgängligt{default}."
+	}
+}

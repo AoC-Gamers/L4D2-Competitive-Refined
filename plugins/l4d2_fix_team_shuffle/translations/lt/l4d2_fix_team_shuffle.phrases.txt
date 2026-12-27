@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"[{olive}!{default}]"
+	}
+
+	"WrongTeamDuringOrganization"
+	{
+		"lt"		"{green}Sukuramos komandos{default}. Laikykitės žiūrovo režimo."
+	}
+
+	"TeamsOrganizationFinished"
+	{
+		"lt"		"{green}Laikas suorganizuoti komandas baigėsi{default}."
+	}
+
+	"WaitingForSurvivorsList"
+	{
+		"lt"		"Neįvykę žaidėjai ({blue}Išgyvenusieji{default}): {blue}%s{default}."
+	}
+
+	"WaitingForInfectedList"
+	{
+		"lt"		"Neįvykę žaidėjai ({red}Užkrėstieji{default}): {red}%s{default}."
+	}
+
+	"MissingSurvivorsAfterOrganization"
+	{
+		"lt"		"Žaidėjai vis dar dingę ({blue}Išgyvenusieji{default}): {blue}%s{default}."
+	}
+
+	"MissingInfectedAfterOrganization"
+	{
+		"lt"		"Žaidėjai vis dar dingę ({red}Užkrėstieji{default}): {red}%s{default}."
+	}
+}

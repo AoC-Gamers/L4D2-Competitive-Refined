@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"LagCompPrinted"
+	{
+		"#format"	"{1:s}"
+		"it"		"[{1}] Lagcomp: Controlla la console del server per i dettagli."
+	}
+}

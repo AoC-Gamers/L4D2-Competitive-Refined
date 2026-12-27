@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"el"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"el"		"{red}Plugin: Ανενεργό{default}"
+	}
+
+	"NoConsole"
+	{
+		"el"		"Αυτή η εντολή δεν μπορεί να χρησιμοποιηθεί από την κονσόλα του διακομιστή."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"el"		"Confogl: {red}Δεν είναι διαθέσιμο{default}."
+	}
+
+	"CedaGame"
+	{
+		"el"		"Αυτή η εντολή είναι απενεργοποιημένη κατά τη διάρκεια του αγώνα ({red}cedapug{default})."
+	}
+
+	"Title_Match"
+	{
+		"el"		"Επιλέξτε λειτουργία παιχνιδιού:"
+	}
+
+	"Title_Config"
+	{
+		"el"		"Επιλογή %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"el"		"Δεν βρέθηκαν ρυθμίσεις για αυτή τη λειτουργία."
+	}
+
+	"NoSpec"
+	{
+		"el"		"Οι θεατές δεν μπορούν να ξεκινήσουν την ψηφοφορία."
+	}
+
+	"MatchLoaded"
+	{
+		"el"		"Η λειτουργία έχει ήδη φορτωθεί!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"el"		"Δεν μπορώ να ξεκινήσω την ψηφοφορία. {red}Δεν υπάρχουν αρκετοί παίκτες{default} ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"el"		"Confogl — Φόρτωση ρυθμίσεων '%s'?"
+	}
+
+	"VoteInProgress"
+	{
+		"el"		"{red}Η ψηφοφορία είναι ήδη σε εξέλιξη{default}. Παρακαλώ περιμένετε: {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"el"		"Λειτουργία παιχνιδιού — Φόρτωση…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"el"		"{red}Δεν έχει φορτωθεί λειτουργία παιχνιδιού{default}."
+	}
+
+	"PlayersConnecting"
+	{
+		"el"		"Δεν μπορώ να ξεκινήσω την ψηφοφορία."
+	}
+
+	"Title_OffConfogl"
+	{
+		"el"		"Απενεργοποίηση Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"el"		"Confogl — Απενεργοποίηση ρυθμίσεων…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"el"		"Confogl — Αλλαγή διαμόρφωσης → '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"el"		"Άλλαξε η λειτουργία παιχνιδιού…"
+	}
+
+	"VIPOnly"
+	{
+		"el"		"{green}1v1{default} — Κρατείται για τους VIP παίκτες"
+	}
+
+	"MatchVoteDesc"
+	{
+		"el"		"Ψηφοφορία\n{blue}Λειτουργία παιχνιδιού{default}: {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"el"		"Πίσω"
+	}
+
+	"PanelClose"
+	{
+		"el"		"Έξοδος"
+	}
+
+	"VIPNotAvailable"
+	{
+		"el"		"VIP: {red}Μη διαθέσιμη λειτουργία{default}."
+	}
+}

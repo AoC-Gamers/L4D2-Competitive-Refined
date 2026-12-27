@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"SetSpeedUsage"
+	{
+		"th"		"วิธีใช้: sm_set_specspeed_multi # (ค่าธรรมเนียม: 1.0)"
+	}
+
+	"IncrementUsage"
+	{
+		"th"		"วิธีใช้: sm_set_specspeed_increment # (ค่าธรรมเนียม: 0.1)"
+	}
+
+	"VerticalUsage"
+	{
+		"th"		"วิธีใช้: sm_set_vertical_increment # (ค่าธรรมเนียม: 450.0)"
+	}
+}

@@ -48,7 +48,7 @@ public Plugin myinfo =
 	name		= "Scavenge Rounds",
 	author		= "lechuga",
 	description = "Allows you to adjust the number of rounds",
-	version		= "1.0.7",
+	version		= "1.0.8",
 	url			= "https://github.com/lechuga16/scavogl_rework"
 };
 

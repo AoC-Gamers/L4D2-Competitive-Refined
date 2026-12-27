@@ -1,0 +1,107 @@
+"Phrases"
+{
+	"TagTank"
+	{
+		"sk"		"<{olive}Tank{default}>"
+	}
+
+	"TagWitch"
+	{
+		"sk"		"<{olive}Witch{default}>"
+	}
+
+	"TagCurrent"
+	{
+		"sk"		"<{olive}Postup{default}>"
+	}
+
+	"Current"
+	{
+		"sk"		"{green}%d%%{default}"
+	}
+
+	"CurrentUnavailable"
+	{
+		"sk"		"Nie je k dispozícii"
+	}
+
+	"NoWitch"
+	{
+		"sk"		"Žiadne"
+	}
+
+	"TrainTankStatic"
+	{
+		"sk"		"Pevné"
+	}
+
+	"BrideWitchStatic"
+	{
+		"sk"		"Pevné"
+	}
+
+	"WitchValues"
+	{
+		"sk"		"Witch: %s"
+	}
+
+	"TankValues"
+	{
+		"sk"		"Tank: %s"
+	}
+
+	"TankOn"
+	{
+		"sk"		"Tank: %d%%"
+	}
+
+	"WitchOn"
+	{
+		"sk"		"Witch: %d%%"
+	}
+
+	"Disabled"
+	{
+		"sk"		"Vypnuté"
+	}
+
+	"StaticSpawn"
+	{
+		"sk"		"Pevné"
+	}
+
+	"None"
+	{
+		"sk"		"Žiadne"
+	}
+
+	"TankDisabled"
+	{
+		"sk"		"Tank: Vypnuté"
+	}
+
+	"TankStatic"
+	{
+		"sk"		"Tank: Pevné"
+	}
+
+	"TankNone"
+	{
+		"sk"		"Tank: Žiadne"
+	}
+
+	"WitchDisabled"
+	{
+		"sk"		"Witch: Vypnuté"
+	}
+
+	"WitchStatic"
+	{
+		"sk"		"Witch: Pevné"
+	}
+
+	"WitchNone"
+	{
+		"sk"		"Witch: Žiadne"
+	}
+}

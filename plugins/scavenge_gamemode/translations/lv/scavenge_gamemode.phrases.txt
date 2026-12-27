@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lv"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"lv"		"Scavenge — Modeļa izvēle izslēgta"
+	}
+
+	"GameMode"
+	{
+		"lv"		"Šī komanda ir pieejama tikai Scavenge."
+	}
+
+	"MenuTitle"
+	{
+		"lv"		"Spēles režīms:"
+	}
+
+	"ModeNoSupported"
+	{
+		"lv"		"Spēles režīms netika atbalstīts"
+	}
+
+	"Error_InvalidMode"
+	{
+		"lv"		"kļūda: Invalids spēles režīms"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Mode pārveidota: {blue}{1}{default}"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Izmainīt spēles režīmu → {1}?"
+	}
+
+	"VoteSpect"
+	{
+		"lv"		"Skatītāji nevar balsot par kārtas skaitu."
+	}
+
+	"VoteInProgress"
+	{
+		"lv"		"Balsošana jau notiek."
+	}
+
+	"MatchInProgress"
+	{
+		"lv"		"Jūs nevarat sākt balsošanu spēles laikā."
+	}
+
+	"Usage"
+	{
+		"lv"		"Lietošana:"
+	}
+
+	"NoAccess"
+	{
+		"lv"		"Jums nav piekļuves šai pavēlei."
+	}
+
+	"VotePassed"
+	{
+		"lv"		"Izmainot spēles režīmu…"
+	}
+}

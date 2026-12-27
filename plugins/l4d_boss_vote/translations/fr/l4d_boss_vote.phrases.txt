@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fr"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"fr"		"Tank/Witch — Le vote n'est pas disponible sur cette carte."
+	}
+
+	"Available"
+	{
+		"fr"		"Tank/Witch — Le vote n'est possible qu'avant le début du tour (ReadyUp)."
+	}
+
+	"FirstRound"
+	{
+		"fr"		"Tank/Witch — Le vote n'est possible qu'au premier tour de la carte."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"fr"		"Tank/Witch — Les spectateurs ne peuvent pas voter."
+	}
+
+	"CannotBeCalled"
+	{
+		"fr"		"Tank/Witch — Le vote n'est pas disponible."
+	}
+
+	"Usage"
+	{
+		"fr"		"Utilisation: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"fr"		"{default}\"{blue}0{default}\" = {olive}Désactivé{default}, \"{blue}-1{default}\" = {olive}Ne pas modifier{default}."
+	}
+
+	"Invalid"
+	{
+		"fr"		"{olive}Pourcentages invalides{default}."
+	}
+
+	"TankStatic"
+	{
+		"fr"		"Tank — Le point d’apparition est fixe sur cette carte."
+	}
+
+	"WitchStatic"
+	{
+		"fr"		"Witch — Le point d’apparition est fixe sur cette carte."
+	}
+
+	"TankBanned"
+	{
+		"fr"		"Tank — {blue}Ce pourcentage n'est pas autorisé{default}."
+	}
+
+	"WitchBanned"
+	{
+		"fr"		"Witch — {blue}Ce pourcentage n'est pas autorisé{default}."
+	}
+
+	"SetBosses"
+	{
+		"fr"		"Points d’apparition — Tank: %s, Witch: %s?"
+	}
+
+	"SetTank"
+	{
+		"fr"		"Points d’apparition — Tank: %s, Witch: Désactivé?"
+	}
+
+	"SetOnlyTank"
+	{
+		"fr"		"Point d’apparition — Tank: %s?"
+	}
+
+	"SetWitch"
+	{
+		"fr"		"Points d’apparition — Tank: Désactivé, Witch: %s?"
+	}
+
+	"SetOnlyWitch"
+	{
+		"fr"		"Point d’apparition — Witch: %s?"
+	}
+
+	"SetBossesDisabled"
+	{
+		"fr"		"Désactiver (Tank/Witch)?"
+	}
+
+	"SetTankDisabled"
+	{
+		"fr"		"Désactiver (Tank)?"
+	}
+
+	"SetWitchDisabled"
+	{
+		"fr"		"Désactiver (Witch)?"
+	}
+
+	"OnlyReadyUp"
+	{
+		"fr"		"Le vote n'est possible qu'avant le début du tour (ReadyUp)."
+	}
+
+	"SettingBoss"
+	{
+		"fr"		"Tank/Witch — Points d’apparition…"
+	}
+
+	"SettingTank"
+	{
+		"fr"		"Tank — Point d’apparition…"
+	}
+
+	"SettingWitch"
+	{
+		"fr"		"Witch — Point d’apparition…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"fr"		"Tank/Witch — Désactivé…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"fr"		"Commandes indisponibles sur cette carte."
+	}
+
+	"TankSpawnStatic"
+	{
+		"fr"		"Tank — Le point d’apparition est fixe sur cette carte."
+	}
+
+	"PercentageInvalid"
+	{
+		"fr"		"{blue}Pourcentage invalide{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"fr"		"{blue}Ce pourcentage n'est pas autorisé{default}."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"fr"		"Tank — Point d’apparition: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"fr"		"Witch — Le point d’apparition est fixe sur cette carte."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"fr"		"Witch — Point d’apparition: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"VoteInGame"
+	{
+		"fr"		"[Boss Vote] Utilise cette commande dans le jeu."
+	}
+}

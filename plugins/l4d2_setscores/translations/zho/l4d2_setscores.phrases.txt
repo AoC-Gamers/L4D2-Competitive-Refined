@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"zho"		"只能在準備階段（ReadyUp）修改比分。"
+	}
+
+	"SetScoresUsage"
+	{
+		"zho"		"用法: sm_setscores <倖存者分數> <感染者分數>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"zho"		"旁觀者不能參與修改比分的投票。"
+	}
+
+	"TooFewPlayers"
+	{
+		"zho"		"人數不足，無法發起修改比分的投票。"
+	}
+
+	"VoteUnavailable"
+	{
+		"zho"		"暫時無法發起修改比分的投票。"
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"zho"		"{default}{lightgreen}{3}{default}將比分設為{olive}{1}{default}（{green}倖存者{default}）- {olive}{2}{default}（{green}感染者{default}）。"
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"zho"		"{default}經投票，比分改為{olive}{1}{default}（{green}倖存者{default}）- {olive}{2}{default}（{green}感染者{default}）。"
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"zho"		"將比分改為{1} - {2}？"
+	}
+
+	"ScorePass"
+	{
+		"zho"		"正在修改比分…"
+	}
+}

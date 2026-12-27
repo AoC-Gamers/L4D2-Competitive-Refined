@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"nl"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"nl"		"{red}Plugin: Uit{default}"
+	}
+
+	"NoConsole"
+	{
+		"nl"		"Dit commando kan niet worden gebruikt vanaf de serverconsole."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"nl"		"Confogl: {red}Niet beschikbaar{default}."
+	}
+
+	"CedaGame"
+	{
+		"nl"		"Dit commando is uitgeschakeld tijdens de wedstrijd ({red}cedapug{default})."
+	}
+
+	"Title_Match"
+	{
+		"nl"		"Kies een spelmodus:"
+	}
+
+	"Title_Config"
+	{
+		"nl"		"Selectie %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"nl"		"Geen configuratie gevonden voor deze modus."
+	}
+
+	"NoSpec"
+	{
+		"nl"		"Toeschouwers kunnen geen stemming beginnen."
+	}
+
+	"MatchLoaded"
+	{
+		"nl"		"Spelmodus al geladen!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"nl"		"Kan geen stemming starten. {red}Niet genoeg spelers{default} ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"nl"		"Confogl — Configuratie laden '%s'?"
+	}
+
+	"VoteInProgress"
+	{
+		"nl"		"{red}De stemming is al aan de gang{default}. Wacht alsjeblieft: {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"nl"		"Spelmodus — Laden…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"nl"		"{red}Geen spelmodus geladen{default}."
+	}
+
+	"PlayersConnecting"
+	{
+		"nl"		"Kan geen stemming starten."
+	}
+
+	"Title_OffConfogl"
+	{
+		"nl"		"Uitschakelen Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"nl"		"Confogl — Configuratie wordt uitgeschakeld…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"nl"		"Confogl — Configuratie wijzigen → '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"nl"		"Spelmodus gewijzigd…"
+	}
+
+	"VIPOnly"
+	{
+		"nl"		"{green}1v1{default} — Gereserveerd voor VIP-spelers"
+	}
+
+	"MatchVoteDesc"
+	{
+		"nl"		"Stemming\n{blue}Spelmodus{default}: {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"nl"		"Terug"
+	}
+
+	"PanelClose"
+	{
+		"nl"		"Sluiten"
+	}
+
+	"VIPNotAvailable"
+	{
+		"nl"		"VIP: {red}Mode niet beschikbaar{default}."
+	}
+}

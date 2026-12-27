@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"it"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"it"		"{red}Tank {default}— In gioco. {olive}Punteggio di distanza in pausa{default}!"
+	}
+
+	"unfreeze"
+	{
+		"it"		"{red}Tank {default}— Morto. {olive}Ricominciato il punteggio della distanza{default}!"
+	}
+
+	"saferoom"
+	{
+		"it"		"{red}I sopravvissuti hanno raggiunto la stanza sicura{default}. {olive}Ricominciato il punteggio della distanza{default}!"
+	}
+}

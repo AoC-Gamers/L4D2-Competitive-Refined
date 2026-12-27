@@ -1,0 +1,39 @@
+"Phrases"
+{
+	"WelcomeServer"
+	{
+		"#format"	"{1:s}"
+		"vi"		"/| --> Chào mừng đến {1} <--"
+	}
+
+	"SoundsChecked"
+	{
+		"vi"		"| Các file âm thanh của anh đã được kiểm tra."
+	}
+
+	"FairPlay"
+	{
+		"vi"		"| Chơi công bằng, đừng gian lận."
+	}
+
+	"EnjoyStay"
+	{
+		"vi"		"| Thưởng thức trò chơi!"
+	}
+
+	"CheckEveryone"
+	{
+		"vi"		"Kiểm tra hồ sơ của tất cả các cầu thủ!"
+	}
+
+	"CheckPlayer"
+	{
+		"#format"	"{1:N},{2:d}"
+		"vi"		"Kiểm tra tệp người chơi: {1} ({2})"
+	}
+
+	"SoundMServer"
+	{
+		"vi"		"Máy chủ được bảo vệ bởi SoundM"
+	}
+}

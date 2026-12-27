@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ViewChanges"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{blue}[{green}ChangeLog{blue}]{default} Izmaiņas žurnāls: {blue}{1}"
+	}
+}

@@ -1,0 +1,27 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"nl"		"[{green}!{default}]"
+	}
+
+	"Cvar_Invalid"
+	{
+		"nl"		"Opdracht (Niet geldig / protected): {olive}c_thirdpersonshoulder{default}."
+	}
+
+	"Cvar_Value1"
+	{
+		"nl"		"Om te spelen, voer dit in de console: {olive}c_thirdpersonshoulder 0{default}."
+	}
+
+	"Cvar_Invalid_Nocolor"
+	{
+		"nl"		"Opdracht (Niet geldig / protected): c_thirdpersonshoulder."
+	}
+
+	"Cvar_Value1_Nocolor"
+	{
+		"nl"		"Om te spelen, voer dit in de console: c_thirdpersonshoulder 0."
+	}
+}

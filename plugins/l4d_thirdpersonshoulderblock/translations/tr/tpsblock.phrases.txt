@@ -1,0 +1,27 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"[{green}!{default}]"
+	}
+
+	"Cvar_Invalid"
+	{
+		"tr"		"Komut (Geçersiz / protected): {olive}c_thirdpersonshoulder{default}."
+	}
+
+	"Cvar_Value1"
+	{
+		"tr"		"Oyun oynamak için, bunu konsolda girin: {olive}c_thirdpersonshoulder 0{default}."
+	}
+
+	"Cvar_Invalid_Nocolor"
+	{
+		"tr"		"Komut (Geçersiz / protected): c_thirdpersonshoulder."
+	}
+
+	"Cvar_Value1_Nocolor"
+	{
+		"tr"		"Oyun oynamak için, bunu konsolda girin: c_thirdpersonshoulder 0."
+	}
+}

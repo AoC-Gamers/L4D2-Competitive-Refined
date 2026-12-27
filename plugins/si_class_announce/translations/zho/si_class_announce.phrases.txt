@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SI"
+	{
+		"zho"		"特感: "
+	}
+
+	"SpecialInfected"
+	{
+		"zho"		"特殊感染者: "
+	}
+}

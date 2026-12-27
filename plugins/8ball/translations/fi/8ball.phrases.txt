@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"{default}[{green}8Ball{default}]"
+	}
+
+	"Usage"
+	{
+		"fi"		"Käyttö: !8ball <Kysymys>"
+	}
+
+	"Asked"
+	{
+		"fi"		"{teamcolor}%N{default} — Kysymys: {olive}%s{default}"
+	}
+
+	"WithYes"
+	{
+		"fi"		"{olive}Kyllä{default}!"
+	}
+
+	"WithNo"
+	{
+		"fi"		"{red}Ei{default}!"
+	}
+
+	"Yikes"
+	{
+		"fi"		"{red}Ei voi olla{default}!"
+	}
+
+	"Sure"
+	{
+		"fi"		"Hmm… {olive}Ehkä{default}?"
+	}
+
+	"AbsolutelyNot"
+	{
+		"fi"		"LOL, {red}Ei suinkaan{default}!"
+	}
+
+	"Yeah"
+	{
+		"fi"		"{olive}Tietenkin{default}!"
+	}
+}

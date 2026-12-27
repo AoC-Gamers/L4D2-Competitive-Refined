@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"pl"		"Nie masz dostępu do tej komendy."
+	}
+
+	"AttributesUsage"
+	{
+		"pl"		"Użycie: sm_weapon_attributes [Broń]."
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"pl"		"{blue}[{default}Melee · {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"pl"		"{blue}[{default}Broń · {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"pl"		"Nieważna nazwa broni: {1}."
+	}
+
+	"Damage"
+	{
+		"pl"		"Obrażenia"
+	}
+
+	"Bullets"
+	{
+		"pl"		"Pociski"
+	}
+
+	"Clip Size"
+	{
+		"pl"		"Pojemność magazynka"
+	}
+
+	"Default Clip"
+	{
+		"pl"		"Domyślny rozmiar magazynu"
+	}
+
+	"Bucket"
+	{
+		"pl"		"Slot broni"
+	}
+
+	"Tier"
+	{
+		"pl"		"Broń (Tier)"
+	}
+
+	"Max player speed"
+	{
+		"pl"		"Maksymalna prędkość gracza"
+	}
+
+	"Spread per shot"
+	{
+		"pl"		"Rozrzut / Strzał"
+	}
+
+	"Max spread"
+	{
+		"pl"		"Rozrzut (max)"
+	}
+
+	"Spread decay"
+	{
+		"pl"		"Rozrzut ↓ / s"
+	}
+
+	"Min ducking spread"
+	{
+		"pl"		"Rozrzut (min, w kucki)"
+	}
+
+	"Min standing spread"
+	{
+		"pl"		"Rozrzut (min, stojąc)"
+	}
+
+	"Min in air spread"
+	{
+		"pl"		"Rozrzut (min, w powietrzu)"
+	}
+
+	"Max movement spread"
+	{
+		"pl"		"Rozrzut (max, w ruchu)"
+	}
+
+	"Penetration num layers"
+	{
+		"pl"		"Liczba wnikniętych warstw"
+	}
+
+	"Penetration power"
+	{
+		"pl"		"Siła penetracji"
+	}
+
+	"Penetration max dist"
+	{
+		"pl"		"Maksymalna odległość penetracji"
+	}
+
+	"Char penetration max dist"
+	{
+		"pl"		"Maksymalna odległość przenikania przez znaki"
+	}
+
+	"Range"
+	{
+		"pl"		"Zasięg"
+	}
+
+	"Range modifier"
+	{
+		"pl"		"Zasięg (×)"
+	}
+
+	"Cycle time"
+	{
+		"pl"		"Czas między strzałami"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"pl"		"Rozrzut ↕"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"pl"		"Rozrzut ↔"
+	}
+
+	"Vertical punch"
+	{
+		"pl"		"Odrzut ↕"
+	}
+
+	"Horizontal punch"
+	{
+		"pl"		"Odrzut ↔"
+	}
+
+	"Gain range"
+	{
+		"pl"		"Zasięg (+)"
+	}
+
+	"Reload duration"
+	{
+		"pl"		"Przeładuj · Czas"
+	}
+
+	"Tank damage multiplier"
+	{
+		"pl"		"Tank · Multiplikator szkód"
+	}
+
+	"Reload duration multiplier"
+	{
+		"pl"		"Wielokrotnik czasu ponownego ładowania"
+	}
+
+	"Damage flags"
+	{
+		"pl"		"Obrażenia (flags)"
+	}
+
+	"Rumble effect"
+	{
+		"pl"		"Wpływ wibracji"
+	}
+
+	"Decapitates"
+	{
+		"pl"		"Może ściąć głowę"
+	}
+
+	"Refire delay"
+	{
+		"pl"		"Opóźnienie między strzałami"
+	}
+
+	"Weapon idle time"
+	{
+		"pl"		"Czas bezczynności broni"
+	}
+
+	"AttrTrue"
+	{
+		"pl"		"Tak"
+	}
+
+	"AttrFalse"
+	{
+		"pl"		"Nie"
+	}
+}

@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{1} لا يمكن استخدام هذه الأوامر من وحدة تحكم الخادم."
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{1} {green}تم تعطيل هذه الأوامر{default}."
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"ar"		"{1} من فضلك انتظر: {green}{2}{default} s."
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{1} {green}لم يتم العثور على ناجين{default}."
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"ar"		"{1} الاستخدام: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{1} الاستخدام: {green}{2}{default} <ناجية> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{1} {green}لم يتم العثور على أحد{default}."
+	}
+
+	"InvalidIndex"
+	{
+		"ar"		"{green}رقم الناجين المعاقين{default}."
+	}
+
+	"InvalidName"
+	{
+		"ar"		"{green}اسم الناجين المعاقين{default}."
+	}
+
+	"RandomWarp"
+	{
+		"ar"		"{green}التنقل إلى ناجٍ عشوائي{default}!"
+	}
+}

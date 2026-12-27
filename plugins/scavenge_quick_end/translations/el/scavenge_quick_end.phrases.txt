@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"el"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"el"		"Γύρος {orange}{1}{default} ({blue}Πρώτο ημίχρονο{default}): {orange}{2} Μπιτόνια {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"el"		"Γύρος {orange}{1}{default} ({red}Δεύτερο ημίχρονο{default}): {orange}{2} Μπιτόνια {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"el"		"Γύρος {orange}{1}{default} ({blue}Πρώτο ημίχρονο{default}): {orange}{2} Μπιτόνια {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"el"		"Γύρος {orange}{1}{default} ({red}Δεύτερο ημίχρονο{default}): {orange}{2} Μπιτόνια {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"el"		"Τέλος γύρου: {blue}Οι επιζώντες ταίριαξαν το σκορ της αντίπαλης ομάδας σε λιγότερο χρόνο{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"el"		"Τέλος γύρου: {blue}Οι επιζώντες δεν μπόρεσαν να φτάσουν εγκαίρως στο σκορ της αντίπαλης ομάδας{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"el"		"Τέλος γύρου: {blue}Οι επιζώντες κράτησαν περισσότερο ή οι μολυσμένοι δεν σημείωσαν στο προηγούμενο γύρο{default}."
+	}
+}

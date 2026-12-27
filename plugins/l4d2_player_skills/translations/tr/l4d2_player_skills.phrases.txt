@@ -1,0 +1,1479 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"[{olive}Skill{default}]"
+	}
+
+	"Tag1"
+	{
+		"tr"		"[{olive}★{default}]"
+	}
+
+	"SkillsSummaryHeader"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Bu haritada yetenekler — {olive}{1}{default}:"
+	}
+
+	"SkillsSummaryEmpty"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Bu haritada hiçbir yetenek kaydedilmedi — {olive}{1}{default}."
+	}
+
+	"SkillsComparableTableUnavailable"
+	{
+		"tr"		"Bu takım için karşılaştırma mevcut değil."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"tr"		"Bilgi konsoluna gönderildi."
+	}
+
+	"SkillsStatsUsage"
+	{
+		"tr"		"Kullanım: sm_skills_stats <surv|infect|all>"
+	}
+
+	"SkillsLabelSkeet"
+	{
+		"tr"		"Skeet"
+	}
+
+	"SkillsLabelSkeetMelee"
+	{
+		"tr"		"Skeet-Melee"
+	}
+
+	"SkillsLabelDeadstop"
+	{
+		"tr"		"Deadstop"
+	}
+
+	"SkillsLabelPop"
+	{
+		"tr"		"Pop"
+	}
+
+	"SkillsLabelLevel"
+	{
+		"tr"		"Level"
+	}
+
+	"SkillsLabelCrown"
+	{
+		"tr"		"Crown"
+	}
+
+	"SkillsLabelTongueCut"
+	{
+		"tr"		"TongueCut"
+	}
+
+	"SkillsLabelSelfClear"
+	{
+		"tr"		"SelfClear"
+	}
+
+	"SkillsLabelInstaKill"
+	{
+		"tr"		"InstaKill"
+	}
+
+	"SkillsLabelDeathSetup"
+	{
+		"tr"		"DeathSetup"
+	}
+
+	"SkillsLabelPinClear"
+	{
+		"tr"		"PinClear"
+	}
+
+	"SkillsLabelBHop"
+	{
+		"tr"		"BHop"
+	}
+
+	"SkillsLabelHunterHighPounce"
+	{
+		"tr"		"HunterHP"
+	}
+
+	"SkillsLabelJockeyHighLeap"
+	{
+		"tr"		"JockeyHL"
+	}
+
+	"SkillsLabelVomit"
+	{
+		"tr"		"Vomit"
+	}
+
+	"SkillsLabelCarAlarm"
+	{
+		"tr"		"CarAlarm"
+	}
+
+	"SkillsLabelRockSkeet"
+	{
+		"tr"		"Skeet-Rock"
+	}
+
+	"SkillsLabelBowl"
+	{
+		"tr"		"Bowl"
+	}
+
+	"SkillsLabelJumpStop"
+	{
+		"tr"		"JumpStop"
+	}
+
+	"SkillsLabelJockeySkeetMelee"
+	{
+		"tr"		"JockeySM"
+	}
+
+	"SkillsLabelJockeySkeet"
+	{
+		"tr"		"JockeySkeet"
+	}
+
+	"ShoveAttempt"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+	}
+
+	"SkeetSingleShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"tr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), yardım eden {olive}{5}{blue}."
+	}
+
+	"SkeetMultiShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"tr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), yardım eden {olive}{5}{blue}."
+	}
+
+	"SkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"tr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"tr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"SkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Kusursuz{blue})."
+	}
+
+	"SkeetMeleeStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"SkeetMeleeStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"tr"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), yardım eden {olive}{4}{blue}."
+	}
+
+	"HunterSkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"tr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"tr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Kusursuz{blue})."
+	}
+
+	"HunterSkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"tr"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"tr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), yardım eden {olive}{5}{blue}."
+	}
+
+	"HunterSkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"tr"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), yardım eden {olive}{5}{blue}."
+	}
+
+	"PerfectSkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Kusursuz{blue})."
+	}
+
+	"PerfectSkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Kusursuz{blue})."
+	}
+
+	"HunterDeadstop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+	}
+
+	"HunterHighPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"tr"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, Yükseklik: {green}{4}{red})."
+	}
+
+	"HunterIncapPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"tr"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — Hedef vuruldu {red}({green}{3} Dmg{red}, Yükseklik: {green}{4}{red})."
+	}
+
+	"JockeyHighLeap"
+	{
+		"#format"	"{1:s},{2:s},{3:.0f}"
+		"tr"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(Yükseklik: {green}{3}{red})."
+	}
+
+	"SmokerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {red}→ {olive}{2} {red}(Kenarda asılı)"
+	}
+
+	"JockeyLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {red}→ {olive}{2} {red}(Kenarda asılı)"
+	}
+
+	"JockeyJumpStop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Kusursuz{blue})."
+	}
+
+	"JockeySkeet"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Kusursuz{blue})."
+	}
+
+	"JockeySkeetAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"tr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), yardım eden {olive}{4}{blue}."
+	}
+
+	"JockeySkeetHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"tr"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), yardım eden {olive}{4}{blue}."
+	}
+
+	"JockeySkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"tr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"tr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Kusursuz{blue})."
+	}
+
+	"JockeySkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"tr"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), yardım eden {olive}{5}{blue}."
+	}
+
+	"JockeySkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"tr"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"tr"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), yardım eden {olive}{5}{blue}."
+	}
+
+	"SpecialPinClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, Kurtarma: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearShove"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, Kurtarma: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"tr"		"{olive}{1} {blue}Öldürme → {olive}{2} {blue}({green}{3}{blue}), Kurtarma: {olive}{4}{blue}."
+	}
+
+	"SpecialPinClearKillHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"tr"		"{olive}{1} {blue}Öldürme → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), Kurtarma: {olive}{4}{blue}."
+	}
+
+	"SmokerSpecialPinClearShot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"{olive}{1} {blue}→ {green}Clear {blue}(Atış) → {olive}{2} {blue}| Kurtarma: {olive}{3}{blue}."
+	}
+
+	"SmokerSpecialPinClearCut"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"{olive}{1} {blue}→ {green}Clear {blue}(Kesin) → {olive}{2} {blue}| Kurtarma: {olive}{3}{blue}."
+	}
+
+	"SmokerTongueCut"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerTongueCutShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(Atış)."
+	}
+
+	"SmokerTongueCutWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"tr"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"SmokerSelfClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"tr"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearKillAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"tr"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), yardım eden {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"tr"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"tr"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), yardım eden {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearShove"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerSelfClearShoveAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, yardım eden {olive}{3}{blue}."
+	}
+
+	"BoomerPopBot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, yardım eden {olive}{3}{blue}."
+	}
+
+	"BoomerPopBotHeadshot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, yardım eden {olive}{3}{blue}."
+	}
+
+	"BoomerPopPlayer"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"tr"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, yardım eden {olive}{4}{blue}."
+	}
+
+	"BoomerPopPlayerHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"tr"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, yardım eden {olive}{4}{blue}."
+	}
+
+	"BoomerVomitLandedSingle"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{olive}{1} {red}— Hayatta Kalanlar · Bile: {green}{2}{red}."
+	}
+
+	"BoomerVomitLandedMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{olive}{1} {red}— Hayatta Kalanlar · Bile: {green}{2}{red}."
+	}
+
+	"ChargerLevel"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+	}
+
+	"ChargerLevelClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Kurtarma: {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, yardım eden {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"tr"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Kurtarma: {olive}{3}{blue}, yardım eden {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"ChargerLevelStatClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"tr"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Kurtarma: {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"tr"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), yardım eden {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
+		"tr"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Kurtarma: {olive}{4}{blue}, yardım eden {olive}{5}{blue}."
+	}
+
+	"ChargerLevelPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}Kusursuz{blue})."
+	}
+
+	"ChargerLevelPerfectClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Kurtarma: {olive}{3}{blue} ({green}Kusursuz{blue})."
+	}
+
+	"ChargerBowl"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+	}
+
+	"ChargerBowlPair"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"ChargerBowlTeam"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{olive}{1} {green}Bowl {blue}→ {green}Tüm takım{blue}."
+	}
+
+	"ChargerClawSummary"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"tr"		"{olive}{1} {blue}— Pençe · İsabet: {green}{2} {blue}| {olive}{3}{blue}."
+	}
+
+	"SkillAssistSuffix"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{blue}, yardım eden {olive}{1}{blue}."
+	}
+
+	"ChargerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {red}→ {olive}{2} {red}(Kenarda asılı)"
+	}
+
+	"ChargerDeathSetupIncap"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+	}
+
+	"TankLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {red}→ {olive}{2} {red}(Kenarda asılı)"
+	}
+
+	"CarAlarmTriggered"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{olive}{1} {blue}— {green}Araba alarmı{blue}."
+	}
+
+	"CarAlarmHit"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{olive}{1} {blue}— {green}Araba alarmı {blue}(Etkisi)."
+	}
+
+	"CarAlarmHitAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {blue}— {green}Araba alarmı {blue}(Etkisi) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmHitIndirect"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{olive}{1} {blue}— {green}Araba alarmı {blue}(Doğrudan bir darbe)."
+	}
+
+	"CarAlarmHitForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {blue}— {green}Araba alarmı {blue}(Doğrudan bir darbe) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouched"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{olive}{1} {blue}— {green}Araba alarmı {blue}(İletişim)."
+	}
+
+	"CarAlarmTouchedAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {blue}— {green}Araba alarmı {blue}(İletişim) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouchedIndirect"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{olive}{1} {blue}— {green}Araba alarmı {blue}(Doğrudan temas)."
+	}
+
+	"CarAlarmTouchedForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {blue}— {green}Araba alarmı {blue}(Doğrudan temas) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosion"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{olive}{1} {blue}— {green}Araba alarmı {blue}(Explosion)."
+	}
+
+	"CarAlarmExplosionAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {blue}— {green}Araba alarmı {blue}(Explosion) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosionIndirect"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{olive}{1} {blue}— {green}Araba alarmı {blue}(Doğrudan patlama)."
+	}
+
+	"CarAlarmExplosionForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {blue}— {green}Araba alarmı {blue}(Doğrudan patlama) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmBoomer"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{olive}{1} {blue}— {green}Araba alarmı {blue}← {olive}Boomer{blue}."
+	}
+
+	"CarAlarmBoomerAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {blue}— {green}Araba alarmı {blue}← {olive}{2}{blue}."
+	}
+
+	"BunnyHopStreakSingle"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"tr"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Hız: {green}{3}{blue}."
+	}
+
+	"BunnyHopStreakMulti"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"tr"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Hız: {green}{3}{blue}."
+	}
+
+	"WitchCrown"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+	}
+
+	"WitchCrownPerfect"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}Kusursuz{blue})."
+	}
+
+	"WitchCrownAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), yardım eden {olive}{3}{blue}."
+	}
+
+	"TankRockSkeet"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{olive}{1} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockSkeetMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockHit"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{olive}{1} {red}— Kaya isabeti (Tank)."
+	}
+
+	"TankRockHitMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{olive}{1} {red}— Kaya isabeti (Tank): {green}×{2}{red}."
+	}
+
+	"SpecialInfectedKillLead"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"{olive}{1} {blue}← {olive}{2} {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillLeadHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"{olive}{1} {blue}← {olive}{2} {green}Headshot {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillAssistHead"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{blue}, Asist: {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"SpecialInfectedKillAssistTail"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{blue}, {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"BossTankHealthRemaining"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{blue}Tank {default}({olive}{1}{default}) — Kalan can: {green}{2}{default} HP."
+	}
+
+	"BossTankHealthRemainingTime"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"tr"		"{blue}Tank {default}({olive}{1}{default}) — Kalan can: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+	}
+
+	"BossTankHealthRemainingTimeRocks"
+	{
+		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
+		"tr"		"{blue}Tank {default}({olive}{1}{default}) — Kalan can: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Kayalar {green}{4}/{5}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitle"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{blue}Hasar {default}→ {blue}Tank {default}({olive}{1}{default}):"
+	}
+
+	"BossTankDamageTitleTime"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{blue}Hasar {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitleTimeRocks"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"tr"		"{blue}Hasar {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Kayalar {green}{3}/{4}{blue}]{default}:"
+	}
+
+	"BossWitchHealthRemaining"
+	{
+		"#format"	"{1:d}"
+		"tr"		"{blue}Witch — Kalan can: {green}{1}{blue} HP."
+	}
+
+	"BossWitchHealthRemainingIncap"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{red}Witch → {olive}{1}{red} (Incap) | Kalan can: {green}{2}{red} HP."
+	}
+
+	"BossWitchDamageTitle"
+	{
+		"tr"		"{blue}Hasar → Witch:"
+	}
+
+	"BossDamageEntry"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"tr"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3}"
+	}
+
+	"BossDamageEntryRockSkeet"
+	{
+		"#format"	"{1:d},{2:d},{3:s},{4:d}"
+		"tr"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {blue}[{green}Skeet-Rock {4}{blue}]"
+	}
+
+	"BossDamageEntryCrown"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"tr"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {green}(Crown){default}"
+	}
+
+	"BossWitchDamageCombined"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"tr"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {green}{3}"
+	}
+
+	"BossWitchDamageCombinedName"
+	{
+		"tr"		"Diğer kurtulanlar"
+	}
+
+	"WitchKilledByTank"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{blue}Tank {default}({olive}{1}{default}) — Öldürme → {olive}Witch{blue}."
+	}
+
+	"WitchKilledByWorld"
+	{
+		"tr"		"{olive}Witch {blue}— Çevre hasarı yüzünden öldürüldü."
+	}
+
+	"SurvivorSkills"
+	{
+		"tr"		"Yetenekler -- Hayatta Kalanlar"
+	}
+
+	"InfectedSkills"
+	{
+		"tr"		"Yetenekler -- Enfekteler"
+	}
+
+	"SkillsModeContext"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"Mod: {1} | Çevre: {2}"
+	}
+
+	"SkillsMode"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Mod: {1}"
+	}
+
+	"SkillsMetric"
+	{
+		"tr"		"Stat"
+	}
+
+	"SkillsAI"
+	{
+		"tr"		"AI"
+	}
+
+	"MetricSkeets"
+	{
+		"tr"		"Skeets"
+	}
+
+	"MetricSkeetPerfect"
+	{
+		"tr"		"SkeetPerfect"
+	}
+
+	"MetricSkeetMelees"
+	{
+		"tr"		"SkeetMelees"
+	}
+
+	"MetricDeadstops"
+	{
+		"tr"		"Deadstops"
+	}
+
+	"MetricJockeyJumpStops"
+	{
+		"tr"		"JockeyJumpStops"
+	}
+
+	"MetricJockeySkeetMelees"
+	{
+		"tr"		"JockeySkeetMelees"
+	}
+
+	"MetricJockeySkeets"
+	{
+		"tr"		"JockeySkeets"
+	}
+
+	"MetricTongueCuts"
+	{
+		"tr"		"TongueCuts"
+	}
+
+	"MetricSmokerClears"
+	{
+		"tr"		"SmokerClears"
+	}
+
+	"MetricSpecialClears"
+	{
+		"tr"		"SpecialClears"
+	}
+
+	"MetricBoomerPops"
+	{
+		"tr"		"BoomerPops"
+	}
+
+	"MetricChargerLevels"
+	{
+		"tr"		"ChargerLevels"
+	}
+
+	"MetricLevelPerfect"
+	{
+		"tr"		"LevelPerfect"
+	}
+
+	"MetricWitchCrowns"
+	{
+		"tr"		"WitchCrowns"
+	}
+
+	"MetricTankRockSkeets"
+	{
+		"tr"		"TankRockSkeets"
+	}
+
+	"MetricBunnyHopStreaks"
+	{
+		"tr"		"BunnyHopStreaks"
+	}
+
+	"MetricCarAlarms"
+	{
+		"tr"		"Araba alarmı"
+	}
+
+	"MetricSpecialInfectedKills"
+	{
+		"tr"		"SI · Öldürme"
+	}
+
+	"MetricHunterPounces"
+	{
+		"tr"		"HunterPounces"
+	}
+
+	"MetricHunterPounceBest"
+	{
+		"tr"		"Hunter · Best"
+	}
+
+	"MetricJockeyPounces"
+	{
+		"tr"		"JockeyPounces"
+	}
+
+	"MetricJockeyPounceBest"
+	{
+		"tr"		"Jockey · Best"
+	}
+
+	"MetricJockeyLedgeHangs"
+	{
+		"tr"		"Jockey · Kenar"
+	}
+
+	"MetricSmokerLedgeHangs"
+	{
+		"tr"		"Smoker · Kenar"
+	}
+
+	"MetricBoomerVomit"
+	{
+		"tr"		"Boomer · Bile"
+	}
+
+	"MetricBoomerVomitTargets"
+	{
+		"tr"		"Boomer · Hedefler"
+	}
+
+	"MetricBoomerVomitPerfect"
+	{
+		"tr"		"Kusursuz"
+	}
+
+	"MetricBoomerVomitBest"
+	{
+		"tr"		"Boomer · Best"
+	}
+
+	"MetricChargerInstaKills"
+	{
+		"tr"		"ChargerInstaKills"
+	}
+
+	"MetricChargerDeathSetups"
+	{
+		"tr"		"ChargerDeathSetups"
+	}
+
+	"MetricChargerLedgeHangs"
+	{
+		"tr"		"Charger · Kenar"
+	}
+
+	"MetricChargerBowls"
+	{
+		"tr"		"ChargerBowls"
+	}
+
+	"MetricChargerBowlTargets"
+	{
+		"tr"		"Bowl · Hedefler"
+	}
+
+	"MetricChargerBowlBest"
+	{
+		"tr"		"Bowl · Best"
+	}
+
+	"MetricTankRockHits"
+	{
+		"tr"		"Kaya isabeti"
+	}
+
+	"MetricTankLedgeHangs"
+	{
+		"tr"		"Tank · Kenar"
+	}
+
+	"GroupBosses"
+	{
+		"tr"		"[Tank / Witch]"
+	}
+
+	"GroupMisc"
+	{
+		"tr"		"[Diğerleri]"
+	}
+
+	"WeaponNone"
+	{
+		"tr"		"Yok"
+	}
+
+	"WeaponPistol"
+	{
+		"tr"		"Pistol"
+	}
+
+	"WeaponUzi"
+	{
+		"tr"		"Uzi"
+	}
+
+	"WeaponPump"
+	{
+		"tr"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"tr"		"Auto Shotgun"
+	}
+
+	"WeaponM16"
+	{
+		"tr"		"M-16"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"tr"		"Hunting Rifle"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"tr"		"Silenced SMG"
+	}
+
+	"WeaponChrome"
+	{
+		"tr"		"Chrome"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"tr"		"Desert Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"tr"		"Military Sniper"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"tr"		"SPAS Shotgun"
+	}
+
+	"WeaponFirstAidKit"
+	{
+		"tr"		"İlk yardım çantası"
+	}
+
+	"WeaponMolotov"
+	{
+		"tr"		"Molotov"
+	}
+
+	"WeaponPipeBomb"
+	{
+		"tr"		"Pipe Bomb"
+	}
+
+	"WeaponPills"
+	{
+		"tr"		"Haplar"
+	}
+
+	"WeaponGascan"
+	{
+		"tr"		"Benzin bidonları"
+	}
+
+	"WeaponPropaneTank"
+	{
+		"tr"		"Propan silindir"
+	}
+
+	"WeaponOxygenTank"
+	{
+		"tr"		"Oksijen silindir"
+	}
+
+	"WeaponMelee"
+	{
+		"tr"		"Melee"
+	}
+
+	"WeaponChainsaw"
+	{
+		"tr"		"Chainsaw"
+	}
+
+	"WeaponGrenadeLauncher"
+	{
+		"tr"		"El bombası fırlatıcı"
+	}
+
+	"WeaponAmmoPack"
+	{
+		"tr"		"Cephane paketi"
+	}
+
+	"WeaponAdrenaline"
+	{
+		"tr"		"Adrenalin"
+	}
+
+	"WeaponDefibrillator"
+	{
+		"tr"		"Defib"
+	}
+
+	"WeaponBileBomb"
+	{
+		"tr"		"Bile Bomb"
+	}
+
+	"WeaponAK47"
+	{
+		"tr"		"AK-47"
+	}
+
+	"WeaponGnome"
+	{
+		"tr"		"Gnome"
+	}
+
+	"WeaponColaBottles"
+	{
+		"tr"		"Cola şişeleri"
+	}
+
+	"WeaponFireworks"
+	{
+		"tr"		"Havai fişekleri"
+	}
+
+	"WeaponIncendiaryAmmoPack"
+	{
+		"tr"		"Yangın çıkarıcı mühimmat"
+	}
+
+	"WeaponExplosiveAmmoPack"
+	{
+		"tr"		"Patlayıcı mühimmat"
+	}
+
+	"WeaponMagnum"
+	{
+		"tr"		"Magnum"
+	}
+
+	"WeaponMP5"
+	{
+		"tr"		"MP5"
+	}
+
+	"WeaponSG552"
+	{
+		"tr"		"SG552"
+	}
+
+	"WeaponAWP"
+	{
+		"tr"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"tr"		"Scout"
+	}
+
+	"WeaponM60"
+	{
+		"tr"		"M60"
+	}
+
+	"WeaponTankClaw"
+	{
+		"tr"		"Tank · Pençe"
+	}
+
+	"WeaponHunterClaw"
+	{
+		"tr"		"Hunter · Pençe"
+	}
+
+	"WeaponChargerClaw"
+	{
+		"tr"		"Charger · Pençe"
+	}
+
+	"WeaponBoomerClaw"
+	{
+		"tr"		"Boomer · Pençe"
+	}
+
+	"WeaponSmokerClaw"
+	{
+		"tr"		"Smoker · Pençe"
+	}
+
+	"WeaponSpitterClaw"
+	{
+		"tr"		"Spitter · Pençe"
+	}
+
+	"WeaponJockeyClaw"
+	{
+		"tr"		"Jockey · Pençe"
+	}
+
+	"WeaponMachinegun"
+	{
+		"tr"		"MG"
+	}
+
+	"WeaponVomit"
+	{
+		"tr"		"Bile"
+	}
+
+	"WeaponSplat"
+	{
+		"tr"		"Splat"
+	}
+
+	"WeaponPounce"
+	{
+		"tr"		"Pounce"
+	}
+
+	"WeaponLounge"
+	{
+		"tr"		"Charge"
+	}
+
+	"WeaponPull"
+	{
+		"tr"		"Pull"
+	}
+
+	"WeaponChoke"
+	{
+		"tr"		"Boğulma"
+	}
+
+	"WeaponRock"
+	{
+		"tr"		"Kaya"
+	}
+
+	"WeaponPhysics"
+	{
+		"tr"		"Physics"
+	}
+
+	"WeaponAmmo"
+	{
+		"tr"		"Cephane"
+	}
+
+	"WeaponUpgradeItem"
+	{
+		"tr"		"Silah yükseltmesi"
+	}
+
+	"WeaponUnknown"
+	{
+		"tr"		"Silah"
+	}
+
+	"SkillsInGame"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Bu komutu oyunda kullan: {1}."
+	}
+
+	"SkillsDisabled"
+	{
+		"tr"		"{red}Plugin: Kapalı.{default}"
+	}
+
+	"SkillsOthers"
+	{
+		"tr"		"Diğerleri"
+	}
+
+	"SkillsDisconnected"
+	{
+		"tr"		"Bağlantı kesildi"
+	}
+
+	"SkillsMultiple"
+	{
+		"tr"		"Çoklu oyuncu"
+	}
+
+	"SkillsCustom"
+	{
+		"tr"		"Özel ekipler"
+	}
+
+	"ChargerImpact"
+	{
+		"tr"		"Etkisi"
+	}
+
+	"ChargerSlam"
+	{
+		"tr"		"Slam"
+	}
+
+	"ChargerFall"
+	{
+		"tr"		"Düşmek"
+	}
+
+	"ChargerHeight"
+	{
+		"#format"	"{1:.0f}"
+		"tr"		"Yükseklik: {1}"
+	}
+
+	"ChargerInstant"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+	}
+
+	"ChargerInstantAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"tr"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, Asist: {olive}{4}{red}."
+	}
+
+	"ModeNameUnknown"
+	{
+		"tr"		"Bilinmiyor"
+	}
+
+	"ModeNameVersus"
+	{
+		"tr"		"Versus"
+	}
+
+	"ModeNameSurvival"
+	{
+		"tr"		"Survival"
+	}
+
+	"ModeNameCoop"
+	{
+		"tr"		"Coop"
+	}
+
+	"ModeNameScavenge"
+	{
+		"tr"		"Scavenge"
+	}
+
+	"Tag2"
+	{
+		"tr"		"[{olive}★★{default}]"
+	}
+
+	"Tag3"
+	{
+		"tr"		"[{olive}★★★{default}]"
+	}
+}

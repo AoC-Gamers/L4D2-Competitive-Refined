@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"hu"		"Scavenge — Módválasztás letiltva"
+	}
+
+	"GameMode"
+	{
+		"hu"		"Ez a parancs csak Scavenge."
+	}
+
+	"MenuTitle"
+	{
+		"hu"		"Játékmód:"
+	}
+
+	"ModeNoSupported"
+	{
+		"hu"		"Játék mód nem támogatott"
+	}
+
+	"Error_InvalidMode"
+	{
+		"hu"		"Tévedés: Nem érvényes játékmód"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"hu"		"Mód megváltozott: {blue}{1}{default}"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"hu"		"Játszmód megváltoztatása → {1}?"
+	}
+
+	"VoteSpect"
+	{
+		"hu"		"A nézők nem szavazhatnak a menetek számára."
+	}
+
+	"VoteInProgress"
+	{
+		"hu"		"A szavazás már folyik."
+	}
+
+	"MatchInProgress"
+	{
+		"hu"		"A meccs alatt nem lehet szavazni."
+	}
+
+	"Usage"
+	{
+		"hu"		"Használat:"
+	}
+
+	"NoAccess"
+	{
+		"hu"		"Nincs hozzáférése ehhez a parancshoz."
+	}
+
+	"VotePassed"
+	{
+		"hu"		"Játékmód megváltoztatása…"
+	}
+}

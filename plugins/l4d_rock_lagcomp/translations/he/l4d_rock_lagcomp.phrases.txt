@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"RockRange"
+	{
+		"#format"	"{1:s},{2:.2f}"
+		"he"		"נשק: {1} | טווח: {2}"
+	}
+
+	"RockHealth"
+	{
+		"#format"	"{1:d}"
+		"he"		"סלע HP: {1}%%"
+	}
+}

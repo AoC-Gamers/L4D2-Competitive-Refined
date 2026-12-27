@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"pl"		"{1} To polecenie nie może być użyte z konsoli serwera."
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"pl"		"{1} {green}Ta komenda jest wyłączona{default}."
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"pl"		"{1} Proszę zaczekać: {green}{2}{default} s."
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"pl"		"{1} {green}Nie znaleziono ocalałych{default}."
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"pl"		"{1} Użycie: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pl"		"{1} Użycie: {green}{2}{default} <Ocalały> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"pl"		"{1} {green}Nie znaleziono ocalałego{default}."
+	}
+
+	"InvalidIndex"
+	{
+		"pl"		"{green}Numer nieprawidłowego pozostawionego przy życiu{default}."
+	}
+
+	"InvalidName"
+	{
+		"pl"		"{green}Nieprawidłowe nazwisko ocalałego{default}."
+	}
+
+	"RandomWarp"
+	{
+		"pl"		"{green}Teleportuj się do przypadkowego ocalałego{default}!"
+	}
+}

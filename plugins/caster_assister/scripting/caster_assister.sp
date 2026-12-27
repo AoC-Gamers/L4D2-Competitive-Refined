@@ -16,7 +16,7 @@ public Plugin myinfo =
 	name = "Caster Assister",
 	author = "CanadaRox, Sir, Forgetest",
 	description = "Allows spectators to control their own specspeed and move vertically",
-	version = "2.3.5",
+	version = "2.3.6",
 	url = "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 };
 

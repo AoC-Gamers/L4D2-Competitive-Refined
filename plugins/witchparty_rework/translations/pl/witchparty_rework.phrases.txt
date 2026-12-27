@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pl"		"[{olive}WitchParty{default}]"
+	}
+
+	"HealthLimitReached"
+	{
+		"pl"		"Dotarłeś do granicy zdrowia."
+	}
+
+	"Health"
+	{
+		"pl"		"Zdrowie dodatkowe: [{blue}+%d{default}] Stałe + [{blue}+%d{default}] Tymczasowe"
+	}
+
+	"Incapacitated"
+	{
+		"pl"		"{red}Incap{default} → Witch ×{red}%d{default}"
+	}
+
+	"AllWitchesKilled"
+	{
+		"pl"		"Witch — Wszystkie eliminowane."
+	}
+
+	"WitchSpawned"
+	{
+		"pl"		"Witch — W grze."
+	}
+
+	"TankSpawned"
+	{
+		"pl"		"Tank — W grze. Witch — {red}Wszystkie eliminowane{default}."
+	}
+}

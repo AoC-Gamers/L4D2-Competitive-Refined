@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"el"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— Απομακρύνθηκε για απάτη (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"el"		"Απομακρύνθηκε για απάτη."
+	}
+
+	"TextureMissing"
+	{
+		"el"		"Αγνοούμενη μεταβλητή πελάτη: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"el"		"Ανεπίσημη αξία που επιστρέφεται για mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"el"		"Ο πελάτης σας μπλοκάρει ερωτήσεις για mat_texture_list."
+	}
+}

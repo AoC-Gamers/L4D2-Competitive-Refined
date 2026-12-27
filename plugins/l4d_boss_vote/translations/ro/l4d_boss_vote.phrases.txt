@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ro"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"ro"		"Tank/Witch — Nu se poate vota pe această hartă."
+	}
+
+	"Available"
+	{
+		"ro"		"Tank/Witch — Votul este disponibil doar înainte de începerea rundei (ReadyUp)."
+	}
+
+	"FirstRound"
+	{
+		"ro"		"Tank/Witch — Votul este disponibil doar în prima rundă a hărţii."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"ro"		"Tank/Witch — Spectatorii nu pot vota."
+	}
+
+	"CannotBeCalled"
+	{
+		"ro"		"Tank/Witch — Votul nu este disponibil în acest moment."
+	}
+
+	"Usage"
+	{
+		"ro"		"Utilizare: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"ro"		"{default}\"{blue}0{default}\" = {olive}Dezactivat{default}, \"{blue}-1{default}\" = {olive}Fără modificări{default}."
+	}
+
+	"Invalid"
+	{
+		"ro"		"{olive}Procenturi nevalide{default}."
+	}
+
+	"TankStatic"
+	{
+		"ro"		"Tank — Punctul de spawn este fix pe această hartă."
+	}
+
+	"WitchStatic"
+	{
+		"ro"		"Witch — Punctul de spawn este fix pe această hartă."
+	}
+
+	"TankBanned"
+	{
+		"ro"		"Tank — {blue}Acest procent nu este permis{default}."
+	}
+
+	"WitchBanned"
+	{
+		"ro"		"Witch — {blue}Acest procent nu este permis{default}."
+	}
+
+	"SetBosses"
+	{
+		"ro"		"Puncte de spawn — Tank: %s, Witch: %s?"
+	}
+
+	"SetTank"
+	{
+		"ro"		"Puncte de spawn — Tank: %s, Witch: Dezactivat?"
+	}
+
+	"SetOnlyTank"
+	{
+		"ro"		"Punct de spawn — Tank: %s?"
+	}
+
+	"SetWitch"
+	{
+		"ro"		"Puncte de spawn — Tank: Dezactivat, Witch: %s?"
+	}
+
+	"SetOnlyWitch"
+	{
+		"ro"		"Punct de spawn — Witch: %s?"
+	}
+
+	"SetBossesDisabled"
+	{
+		"ro"		"Dezactivare (Tank/Witch)?"
+	}
+
+	"SetTankDisabled"
+	{
+		"ro"		"Dezactivare (Tank)?"
+	}
+
+	"SetWitchDisabled"
+	{
+		"ro"		"Dezactivare (Witch)?"
+	}
+
+	"OnlyReadyUp"
+	{
+		"ro"		"Votul este disponibil doar înainte de începerea rundei (ReadyUp)."
+	}
+
+	"SettingBoss"
+	{
+		"ro"		"Tank/Witch — Puncte de spawn…"
+	}
+
+	"SettingTank"
+	{
+		"ro"		"Tank — Punct de spawn…"
+	}
+
+	"SettingWitch"
+	{
+		"ro"		"Witch — Punct de spawn…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"ro"		"Tank/Witch — Dezactivat…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"ro"		"Comanda nu este disponibilă pe această hartă."
+	}
+
+	"TankSpawnStatic"
+	{
+		"ro"		"Tank — Punctul de spawn este fix pe această hartă."
+	}
+
+	"PercentageInvalid"
+	{
+		"ro"		"{blue}Procentul invalid{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"ro"		"{blue}Acest procent nu este permis{default}."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"ro"		"Tank — Punct de spawn: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"ro"		"Witch — Punctul de spawn este fix pe această hartă."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"ro"		"Witch — Punct de spawn: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"VoteInGame"
+	{
+		"ro"		"[Boss Vote] Foloseşte această comandă în joc."
+	}
+}

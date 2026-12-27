@@ -1,0 +1,43 @@
+"Phrases"
+{
+	"HoldoutStart"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ro"		"{default}Holdout — Evenimentul a început (Bonus: {green}{1}{default} / {olive}{2}{default} s)"
+	}
+
+	"HoldoutTotal"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ro"		"{default}Holdout — Bonus: {green}{1}{default}/{olive}{2}{default}."
+	}
+
+	"NoHoldout"
+	{
+		"ro"		"Holdout: Nici un eveniment în runda asta."
+	}
+
+	"HoldoutRunning"
+	{
+		"#format"	"{1:i},{2:i},{3:i},{4:i}"
+		"ro"		"{green}{1}{default}/{olive}{2}{default} [{green}{3}{default}/{olive}{4}{default} s]."
+	}
+
+	"HoldoutOver"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ro"		"{green}{1}{default}/{olive}{2}{default} [Eveniment încheiat]."
+	}
+
+	"HoldoutPending"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ro"		"{green}{1}{default}/{olive}{2}{default} [Nu a început încă]."
+	}
+
+	"HoldoutStatus"
+	{
+		"#format"	"{1:s}"
+		"ro"		"Holdout — Bonus: {1}"
+	}
+}

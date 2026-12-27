@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"Camera"
+	{
+		"lv"		"Trešās personas viedoklis"
+	}
+}

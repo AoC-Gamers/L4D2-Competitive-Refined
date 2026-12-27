@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"nl"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"nl"		"Ronde {orange}{1}{default} ({blue}Eerste helft{default}): {orange}{2} Benzineblikken {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"nl"		"Ronde {orange}{1}{default} ({red}Tweede helft{default}): {orange}{2} Benzineblikken {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"nl"		"Ronde {orange}{1}{default} ({blue}Eerste helft{default}): {orange}{2} Benzineblikken {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"nl"		"Ronde {orange}{1}{default} ({red}Tweede helft{default}): {orange}{2} Benzineblikken {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"nl"		"Einde ronde: {blue}Overlevenden matchten de score van het andere team in minder tijd{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"nl"		"Einde ronde: {blue}Overlevenden slaagden er niet in om de score van het andere team op tijd te halen{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"nl"		"Einde ronde: {blue}De overlevenden hielden langer of de geïnfecteerden scoorden niet in de vorige ronde{default}."
+	}
+}

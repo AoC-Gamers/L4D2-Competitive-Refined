@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"RockRange"
+	{
+		"#format"	"{1:s},{2:.2f}"
+		"bg"		"Оръжие: {1} | Обсег: {2}"
+	}
+
+	"RockHealth"
+	{
+		"#format"	"{1:d}"
+		"bg"		"Камък HP: {1}%%"
+	}
+}

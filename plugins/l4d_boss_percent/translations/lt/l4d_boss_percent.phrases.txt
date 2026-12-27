@@ -1,0 +1,107 @@
+"Phrases"
+{
+	"TagTank"
+	{
+		"lt"		"<{olive}Tank{default}>"
+	}
+
+	"TagWitch"
+	{
+		"lt"		"<{olive}Witch{default}>"
+	}
+
+	"TagCurrent"
+	{
+		"lt"		"<{olive}Pažanga{default}>"
+	}
+
+	"Current"
+	{
+		"lt"		"{green}%d%%{default}"
+	}
+
+	"CurrentUnavailable"
+	{
+		"lt"		"Neįmanoma"
+	}
+
+	"NoWitch"
+	{
+		"lt"		"Nėra"
+	}
+
+	"TrainTankStatic"
+	{
+		"lt"		"Fiksuota"
+	}
+
+	"BrideWitchStatic"
+	{
+		"lt"		"Fiksuota"
+	}
+
+	"WitchValues"
+	{
+		"lt"		"Witch: %s"
+	}
+
+	"TankValues"
+	{
+		"lt"		"Tank: %s"
+	}
+
+	"TankOn"
+	{
+		"lt"		"Tank: %d%%"
+	}
+
+	"WitchOn"
+	{
+		"lt"		"Witch: %d%%"
+	}
+
+	"Disabled"
+	{
+		"lt"		"Išjungta"
+	}
+
+	"StaticSpawn"
+	{
+		"lt"		"Fiksuota"
+	}
+
+	"None"
+	{
+		"lt"		"Nėra"
+	}
+
+	"TankDisabled"
+	{
+		"lt"		"Tank: Išjungta"
+	}
+
+	"TankStatic"
+	{
+		"lt"		"Tank: Fiksuota"
+	}
+
+	"TankNone"
+	{
+		"lt"		"Tank: Nėra"
+	}
+
+	"WitchDisabled"
+	{
+		"lt"		"Witch: Išjungta"
+	}
+
+	"WitchStatic"
+	{
+		"lt"		"Witch: Fiksuota"
+	}
+
+	"WitchNone"
+	{
+		"lt"		"Witch: Nėra"
+	}
+}

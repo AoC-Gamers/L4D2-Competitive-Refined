@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sv"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"sv"		"Runda {orange}{1}{default} ({blue}Första halvlek{default}): {orange}{2} Bensindunkar {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"sv"		"Runda {orange}{1}{default} ({red}Andra halvlek{default}): {orange}{2} Bensindunkar {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"sv"		"Runda {orange}{1}{default} ({blue}Första halvlek{default}): {orange}{2} Bensindunkar {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"sv"		"Runda {orange}{1}{default} ({red}Andra halvlek{default}): {orange}{2} Bensindunkar {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"sv"		"Rundan är slut: {blue}Överlevande matchar motståndarens poäng på kortare tid{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"sv"		"Rundan är slut: {blue}Överlevande lyckades inte matcha motståndarens poäng i tid{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"sv"		"Rundan är slut: {blue}De som överlevde varade längre eller de smittade gjorde inte poäng i föregående omgång{default}."
+	}
+}

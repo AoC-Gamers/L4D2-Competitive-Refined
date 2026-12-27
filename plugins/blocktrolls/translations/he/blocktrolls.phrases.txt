@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"he"		"[{green}!{default}]"
+	}
+
+	"VotingNotEnabled"
+	{
+		"he"		"ההצבעה נפתחת לאחר {olive}40 s{default}."
+	}
+
+	"NotConsoleVote"
+	{
+		"he"		"[!] הצטרפו למשחק להצביע."
+	}
+
+	"NotSpectatorVote"
+	{
+		"he"		"{olive}צופים לא יכולים להצביע{default}."
+	}
+}

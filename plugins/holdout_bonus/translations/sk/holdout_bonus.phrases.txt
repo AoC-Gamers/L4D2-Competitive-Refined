@@ -1,0 +1,43 @@
+"Phrases"
+{
+	"HoldoutStart"
+	{
+		"#format"	"{1:i},{2:i}"
+		"sk"		"{default}Holdout — Podujatie začalo (Bonus: {green}{1}{default} / {olive}{2}{default} s)"
+	}
+
+	"HoldoutTotal"
+	{
+		"#format"	"{1:i},{2:i}"
+		"sk"		"{default}Holdout — Bonus: {green}{1}{default}/{olive}{2}{default}."
+	}
+
+	"NoHoldout"
+	{
+		"sk"		"Holdout: V tomto kole žiadna udalosť."
+	}
+
+	"HoldoutRunning"
+	{
+		"#format"	"{1:i},{2:i},{3:i},{4:i}"
+		"sk"		"{green}{1}{default}/{olive}{2}{default} [{green}{3}{default}/{olive}{4}{default} s]."
+	}
+
+	"HoldoutOver"
+	{
+		"#format"	"{1:i},{2:i}"
+		"sk"		"{green}{1}{default}/{olive}{2}{default} [Udalosť ukončená]."
+	}
+
+	"HoldoutPending"
+	{
+		"#format"	"{1:i},{2:i}"
+		"sk"		"{green}{1}{default}/{olive}{2}{default} [Ešte som nezačal]."
+	}
+
+	"HoldoutStatus"
+	{
+		"#format"	"{1:s}"
+		"sk"		"Holdout — Bonus: {1}"
+	}
+}

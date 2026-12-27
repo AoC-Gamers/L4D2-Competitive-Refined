@@ -1,5 +1,9 @@
 # L4D2 Tank Announcer changelog
 
+## 1.4.6 — 2026-12-26
+
+- Add 27 languages for all 3 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 1.4.5 — 2026-12-26
 
 - Clarify messages about who controls the Tank at spawn. Install the updated Simplified Chinese and Brazilian Portuguese phrase files with the plugin.

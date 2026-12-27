@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"{blue}[{default}Slots{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"zho"		"[Slots] 請在遊戲內使用此命令。"
+	}
+
+	"LimitSlotsAbove"
+	{
+		"zho"		"本服最多允許 {olive}%i{default} 人。"
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"zho"		"{olive}{1}{default} 將人數上限設為 {blue}{2}{default} 人。"
+	}
+
+	"RequiredPlayers"
+	{
+		"zho"		"人數上限不能低於目前模式所需的玩家數。"
+	}
+
+	"SlotsUsage"
+	{
+		"zho"		"用法：{olive}!slots{default} <{olive}人數上限{default}> {blue}|{default} 示例：{olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"zho"		"旁觀者不能參與人數上限投票。"
+	}
+
+	"LimitSlots"
+	{
+		"zho"		"將人數上限設為 %s 人？"
+	}
+
+	"CannotBeStarted"
+	{
+		"zho"		"暫時無法發起投票。"
+	}
+
+	"LimitingSlots"
+	{
+		"zho"		"正在修改人數上限……"
+	}
+}

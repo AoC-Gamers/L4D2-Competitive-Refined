@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SI"
+	{
+		"bg"		"SI: "
+	}
+
+	"SpecialInfected"
+	{
+		"bg"		"Специални заразени: "
+	}
+}

@@ -1,0 +1,1063 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"[{olive}Stats{default}]"
+	}
+
+	"PinDamageReport"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"tr"		"Hasar → {red}{1}{default} ({2}): {green}{3}{default}."
+	}
+
+	"StatsUnavailable"
+	{
+		"tr"		"Henüz bu turun istatistikleri yok."
+	}
+
+	"CompetitiveCommandOnly"
+	{
+		"tr"		"Sadece bu modlarda kullanılabilir: Versus / Scavenge."
+	}
+
+	"RoundSnapshotUnavailable"
+	{
+		"tr"		"Bu tur için kayıtlı veri yok."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"tr"		"Bilgi konsoluna gönderildi."
+	}
+
+	"HelpHeader"
+	{
+		"tr"		"==== L4D2 Player Stats — Yardım edin ===="
+	}
+
+	"HelpCoreOnly"
+	{
+		"tr"		"PlayerStats — Ana komutlar:"
+	}
+
+	"HelpCommandMVPCurrent"
+	{
+		"tr"		"sm_stats_mvp - MVP · Tur."
+	}
+
+	"HelpCommandMVPRank"
+	{
+		"tr"		"sm_stats_rank - Senin sıralaman ve küresel lider listesi."
+	}
+
+	"HelpCommandMVPAcc"
+	{
+		"tr"		"sm_stats_acc - İsabet oranı (Tur)."
+	}
+
+	"HelpCommandMVPUtils"
+	{
+		"tr"		"sm_stats_utils - Molotov / Bile / Pipe."
+	}
+
+	"HelpCommandMVPItems"
+	{
+		"tr"		"sm_stats_items - Tur · Eşya."
+	}
+
+	"HelpCommandMVPSupport"
+	{
+		"tr"		"sm_stats_support - Bu turda takım desteği."
+	}
+
+	"HelpCommandMVPScavenge"
+	{
+		"tr"		"sm_stats_scavenge - Scavenge · Tur (Skor, Süre)."
+	}
+
+	"HelpCommandMVPInfect"
+	{
+		"tr"		"sm_stats_infect - SI · Pins / Support."
+	}
+
+	"HelpCommandMVPTank"
+	{
+		"tr"		"sm_stats_tank - Tank · Hasar, Süre."
+	}
+
+	"HelpCommandMVPHelp"
+	{
+		"tr"		"sm_stats_help - Bu yardımı konsolda göster."
+	}
+
+	"HelpOptionalSeries"
+	{
+		"tr"		"İstenen eklenti: l4d2_player_stats_series (sm_stats_series)."
+	}
+
+	"ModeNameUnknown"
+	{
+		"tr"		"Bilinmiyor"
+	}
+
+	"ModeNameCoop"
+	{
+		"tr"		"Coop"
+	}
+
+	"ModeNameVersus"
+	{
+		"tr"		"Versus"
+	}
+
+	"ModeNameScavenge"
+	{
+		"tr"		"Scavenge"
+	}
+
+	"ModeNameSurvival"
+	{
+		"tr"		"Survival"
+	}
+
+	"RoundMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"tr"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Hasar → SI [{green}{3}%%{blue}]"
+	}
+
+	"RoundMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"tr"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Öldürme) [{green}{3}%%{blue}]."
+	}
+
+	"RoundLVPFF"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"tr"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"RoundNoFF"
+	{
+		"tr"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+	}
+
+	"RoundMVPInfected"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+	}
+
+	"RoundSupportInfected"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"tr"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Asit hasarı."
+	}
+
+	"YourRankDamage"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"tr"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Hasar [{green}{3}%%{blue}]."
+	}
+
+	"YourRankCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"tr"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Öldürme) [{green}{3}%%{blue}]."
+	}
+
+	"YourRankFF"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"tr"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"HistoryTitleCampaignMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"tr"		"{1} - Campaign -- Denemeler {2} -- {3}"
+	}
+
+	"HistoryTitleCampaignAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{1} - Campaign -- Denemeler {2} -- Tüm haritalar"
+	}
+
+	"HistoryTitleSeriesMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"tr"		"{1} - Tur · Yetenekler -- Seriler {2} -- {3}"
+	}
+
+	"HistoryTitleSeriesAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{1} - Tur · Yetenekler -- Seriler {2} -- Tüm haritalar"
+	}
+
+	"HistoryTitleScavengeMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"tr"		"{1} - Scavenge · Süre -- Match {2} -- {3}"
+	}
+
+	"HistoryTitleScavengeAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{1} - Scavenge · Süre -- Match {2} -- Tüm haritalar"
+	}
+
+	"HistoryTitleSurvivalMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"tr"		"{1} - Survival · Denemeler · Yetenekler -- Set {2} -- {3}"
+	}
+
+	"HistoryTitleSurvivalAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{1} - Survival · Denemeler · Yetenekler -- Set {2} -- Tüm haritalar"
+	}
+
+	"HistoryTitleSessionMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"tr"		"{1} - Tur · Yetenekler -- Oturum {2} -- {3}"
+	}
+
+	"HistoryTitleSessionAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{1} - Tur · Yetenekler -- Oturum {2} -- Tüm haritalar"
+	}
+
+	"HistorySummaryCampaign"
+	{
+		"#format"	"{1:d}"
+		"tr"		"Kampanyaya girilenler: {1}"
+	}
+
+	"HistorySummarySeries"
+	{
+		"#format"	"{1:d}"
+		"tr"		"Seriler · Tur: {1}"
+	}
+
+	"HistorySummaryScavenge"
+	{
+		"#format"	"{1:d}"
+		"tr"		"Scavenge · Yarılar oynandı: {1}"
+	}
+
+	"HistorySummarySurvival"
+	{
+		"#format"	"{1:d},{2:s}"
+		"tr"		"Survival · Denemeler: {1} | En iyi zaman: {2}"
+	}
+
+	"HistorySummaryGeneric"
+	{
+		"#format"	"{1:d}"
+		"tr"		"Tarih girişleri: {1}"
+	}
+
+	"HistoryCampaignScore"
+	{
+		"#format"	"{1:d},{2:d}"
+		"tr"		"Kampanya puanı A/B: {1} / {2}"
+	}
+
+	"PanelTitleAccuracyStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{1} - İsabet oranı -- Tur {2}"
+	}
+
+	"PanelLegendAccuracyHitsShotsPercent"
+	{
+		"tr"		"Yardım edin: İsabet/Atış %"
+	}
+
+	"PanelTitleMolotovStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{1} - Molotov -- Tur {2}"
+	}
+
+	"PanelTitleBileStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{1} - Bile -- Tur {2}"
+	}
+
+	"PanelTitlePipeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{1} - Pipe Bomb -- Tur {2}"
+	}
+
+	"PanelTitleInfectedGrab"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{1} - SI · Pins -- Tur {2}"
+	}
+
+	"PanelTotalsInfectedGrab"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"tr"		"Toplam: DMG {1} | Diller {2} | Pins {3}"
+	}
+
+	"PanelTitleInfectedSupport"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{1} - SI · Destek -- Tur {2}"
+	}
+
+	"PanelTitleSiKillAssistBreakdown"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{1} - SI · Öldürme/Asist -- Tur {2}"
+	}
+
+	"PanelTitleBossDamageDetail"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{1} - Hasar → Tank/Witch -- Tur {2}"
+	}
+
+	"PanelTotalsInfectedSupport"
+	{
+		"#format"	"{1:d},{2:d}"
+		"tr"		"Toplam: Boomer · İsabet {1} | Asit hasarı {2}"
+	}
+
+	"PanelTitleTankStats"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"tr"		"{1} - Tank · Oturum {3} -- Tur {2}"
+	}
+
+	"PanelTotalsTank"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"tr"		"Toplam: DMG {1} | Incaps {2} | Ölüm {3}"
+	}
+
+	"PanelTitleConsumableStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{1} - Tüketim malzemeleri -- Tur {2}"
+	}
+
+	"PanelTitleSupportStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{1} - Destek -- Tur {2}"
+	}
+
+	"PanelTitleScavengeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{1} - Scavenge -- Tur {2}"
+	}
+
+	"PanelTitleGlobalRank"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{1} - Küresel sıralama"
+	}
+
+	"PanelGlobalRankPlayer"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"Oyuncu: {1} | Tur {2}"
+	}
+
+	"PanelTitleRound"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"{1} - Tur {2}"
+	}
+
+	"PanelTitleRoundTank"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"tr"		"{1} - Tur {2} | Tank x{3}"
+	}
+
+	"PanelTitleRoundWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"tr"		"{1} - Tur {2} | Witch x{3}"
+	}
+
+	"PanelTitleRoundTankWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:d}"
+		"tr"		"{1} - Tur {2} | Tank x{3} | Witch x{4}"
+	}
+
+	"PanelTotalsCombat"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"tr"		"Toplam: Dmg {1} | SI K# {2} | CI# {3} | FF dmg {4}"
+	}
+
+	"PanelTotalsMolotov"
+	{
+		"#format"	"{1:d},{2:d}"
+		"tr"		"Toplam: Atışlar {1} | Yakılan zombiler {2}"
+	}
+
+	"PanelTotalsBile"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"tr"		"Toplam: Atışlar {1} | Oyuncular · Bile {2} | Tank · Bile {3}"
+	}
+
+	"PanelTotalsPipe"
+	{
+		"#format"	"{1:d}"
+		"tr"		"Toplam: Atışlar {1}"
+	}
+
+	"PanelTotalsConsumables"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"tr"		"Toplam: Haplar# {1} | Adr# {2} | Kits# {3} | Defib# {4}"
+	}
+
+	"PanelTotalsSupport"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"tr"		"Toplam: İyileştirme# {1} | Kaldırma# {2} | Kurtarma# {3}"
+	}
+
+	"PanelTotalsScavenge"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"tr"		"Toplam: Dökülen {1} | Düşürülen {2} | Yok edilen {3}"
+	}
+
+	"PanelScavengeGoal"
+	{
+		"#format"	"{1:d}"
+		"tr"		"Hedef: {1}"
+	}
+
+	"PanelScavengeHalfFirst"
+	{
+		"tr"		"İlk yarı"
+	}
+
+	"PanelScavengeHalfSecond"
+	{
+		"tr"		"İkinci yarı"
+	}
+
+	"PanelScavengeOvertimeYes"
+	{
+		"tr"		"Uzatma: Evet"
+	}
+
+	"PanelScavengeOvertimeNo"
+	{
+		"tr"		"Uzatma: Hayır"
+	}
+
+	"PanelScavengeScoreTiedYes"
+	{
+		"tr"		"Beraberlik: Evet"
+	}
+
+	"PanelScavengeScoreTiedNo"
+	{
+		"tr"		"Beraberlik: Hayır"
+	}
+
+	"PanelSupportHeals"
+	{
+		"tr"		"İyileştirme"
+	}
+
+	"PanelSupportRevives"
+	{
+		"tr"		"Kaldırma"
+	}
+
+	"PanelSupportRescues"
+	{
+		"tr"		"Kurtarma"
+	}
+
+	"PanelRoundDuration"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Tur · Süre: {1}"
+	}
+
+	"PanelMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"tr"		"CI MVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelFFLVPNone"
+	{
+		"tr"		"FF LVP: Yok"
+	}
+
+	"PanelFFLVP"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"tr"		"FF LVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"tr"		"MVP SI: {1} — {2} Hasar → SI [{3}%%]"
+	}
+
+	"ColumnRound"
+	{
+		"tr"		"Tur"
+	}
+
+	"ColumnRun"
+	{
+		"tr"		"Denemeler"
+	}
+
+	"ColumnMap"
+	{
+		"tr"		"Harita"
+	}
+
+	"ColumnTime"
+	{
+		"tr"		"Süre"
+	}
+
+	"ColumnSIKills"
+	{
+		"tr"		"SI K"
+	}
+
+	"ColumnCommon"
+	{
+		"tr"		"CI · Öldürme"
+	}
+
+	"ColumnSpecialInfected"
+	{
+		"tr"		"Özel Enfekteler"
+	}
+
+	"ColumnCommonInfected"
+	{
+		"tr"		"Sıradan Enfekteler"
+	}
+
+	"ColumnFriendlyFire"
+	{
+		"tr"		"Arkadaş Ateşi"
+	}
+
+	"PanelLegendDamageKill"
+	{
+		"tr"		"Yardım edin: DMG/Öldürme"
+	}
+
+	"PanelLegendSiDamageKillBossDamageShots"
+	{
+		"tr"		"Yardım edin: SI=DMG/Öldürme, Tank/Witch=DMG/Atış"
+	}
+
+	"PanelLegendBossDamageHit"
+	{
+		"tr"		"Yardım edin: Tank/Witch=DMG/İsabet"
+	}
+
+	"PanelLegendDamageShots"
+	{
+		"tr"		"Yardım edin: DMG/Atış"
+	}
+
+	"PanelLegendDamageKillAssistDamage"
+	{
+		"tr"		"Yardım edin: DMG/Öldürme/Asist·DMG"
+	}
+
+	"ColumnDeaths"
+	{
+		"tr"		"Ölüm"
+	}
+
+	"ColumnIncaps"
+	{
+		"tr"		"Incaps"
+	}
+
+	"ColumnKits"
+	{
+		"tr"		"İlk yardım çantası"
+	}
+
+	"ColumnPills"
+	{
+		"tr"		"Haplar"
+	}
+
+	"ColumnRestarts"
+	{
+		"tr"		"Yeniden başlatılıyor"
+	}
+
+	"ColumnPlayer"
+	{
+		"tr"		"Oyuncu"
+	}
+
+	"ColumnAI"
+	{
+		"tr"		"AI"
+	}
+
+	"ColumnMetric"
+	{
+		"tr"		"Stat"
+	}
+
+	"ColumnCount"
+	{
+		"tr"		"Atışlar"
+	}
+
+	"ColumnTotal"
+	{
+		"tr"		"Toplam"
+	}
+
+	"ColumnPoured"
+	{
+		"tr"		"Dökülen"
+	}
+
+	"ColumnDropped"
+	{
+		"tr"		"Düşürülen"
+	}
+
+	"ColumnDestroyed"
+	{
+		"tr"		"Yok edilen"
+	}
+
+	"ColumnIgnited"
+	{
+		"tr"		"Yakılan zombiler"
+	}
+
+	"ColumnSmoker"
+	{
+		"tr"		"Smoker"
+	}
+
+	"ColumnHunter"
+	{
+		"tr"		"Hunter"
+	}
+
+	"ColumnJockey"
+	{
+		"tr"		"Jockey"
+	}
+
+	"ColumnCharger"
+	{
+		"tr"		"Charger"
+	}
+
+	"ColumnTongues"
+	{
+		"tr"		"Smoker · Pull"
+	}
+
+	"ColumnPounces"
+	{
+		"tr"		"Pounces"
+	}
+
+	"ColumnRides"
+	{
+		"tr"		"Jockey · Ride"
+	}
+
+	"ColumnBoomerHits"
+	{
+		"tr"		"Boomer İsabet"
+	}
+
+	"ColumnSpit"
+	{
+		"tr"		"Spit"
+	}
+
+	"ColumnShotgun"
+	{
+		"tr"		"Shotgun"
+	}
+
+	"ColumnSmgRifle"
+	{
+		"tr"		"SMG/Rf"
+	}
+
+	"ColumnSmgGroup"
+	{
+		"tr"		"SMGs"
+	}
+
+	"ColumnRifleGroup"
+	{
+		"tr"		"Rifles"
+	}
+
+	"ColumnSniper"
+	{
+		"tr"		"Sniper"
+	}
+
+	"ColumnPistol"
+	{
+		"tr"		"Pistol"
+	}
+
+	"ColumnShotgunTotal"
+	{
+		"tr"		"Toplam · Shotgun"
+	}
+
+	"ColumnSmgTotal"
+	{
+		"tr"		"Toplam · SMG"
+	}
+
+	"ColumnRifleTotal"
+	{
+		"tr"		"Toplam · Rifles"
+	}
+
+	"ColumnSniperTotal"
+	{
+		"tr"		"Toplam · Sniper"
+	}
+
+	"ColumnPistolTotal"
+	{
+		"tr"		"Toplam · Pistol"
+	}
+
+	"ColumnMolo"
+	{
+		"tr"		"Molo"
+	}
+
+	"ColumnPipe"
+	{
+		"tr"		"Pipe"
+	}
+
+	"ColumnBile"
+	{
+		"tr"		"Bile"
+	}
+
+	"ColumnIgn"
+	{
+		"tr"		"Ign"
+	}
+
+	"ColumnPlayers"
+	{
+		"tr"		"Oyuncular · Bile"
+	}
+
+	"ColumnTank"
+	{
+		"tr"		"Tank"
+	}
+
+	"ColumnTanksBiled"
+	{
+		"tr"		"Tank · Bile"
+	}
+
+	"ColumnAdr"
+	{
+		"tr"		"Adr"
+	}
+
+	"ColumnDefib"
+	{
+		"tr"		"Defib"
+	}
+
+	"ColumnHeals"
+	{
+		"tr"		"İyileştirme"
+	}
+
+	"ColumnRev"
+	{
+		"tr"		"Kaldırma"
+	}
+
+	"ColumnResc"
+	{
+		"tr"		"Kurtarma"
+	}
+
+	"ColumnDamage"
+	{
+		"tr"		"DMG"
+	}
+
+	"ColumnDamageShort"
+	{
+		"tr"		"Dmg"
+	}
+
+	"ColumnSI"
+	{
+		"tr"		"SI"
+	}
+
+	"ColumnWitch"
+	{
+		"tr"		"Witch"
+	}
+
+	"ColumnCI"
+	{
+		"tr"		"CI"
+	}
+
+	"ColumnFF"
+	{
+		"tr"		"FF"
+	}
+
+	"ColumnWipe"
+	{
+		"tr"		"Wipe"
+	}
+
+	"ColumnPunches"
+	{
+		"tr"		"Punch"
+	}
+
+	"ColumnRocks"
+	{
+		"tr"		"Kayalar"
+	}
+
+	"ColumnHittables"
+	{
+		"tr"		"Hittables"
+	}
+
+	"ColumnSIRank"
+	{
+		"tr"		"SI Rank"
+	}
+
+	"ColumnCIRank"
+	{
+		"tr"		"CI Rank"
+	}
+
+	"ColumnFFRank"
+	{
+		"tr"		"FF Rank"
+	}
+
+	"DuelOnly"
+	{
+		"tr"		"1v1 — Bu modda raporlar devre dışı bırakılıyor."
+	}
+
+	"DuelHelp"
+	{
+		"tr"		"!skeets - 1v1: Öldürme, Skeets, Deadstops, İsabet oranı."
+	}
+
+	"DuelTagKills"
+	{
+		"tr"		"{green}Öldürme{default}:"
+	}
+
+	"DuelTagSkeet"
+	{
+		"tr"		"{green}Skeet{default}:"
+	}
+
+	"DuelTagAcc"
+	{
+		"tr"		"{green}İsabet oranı{default}:"
+	}
+
+	"DuelDamageKillsCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"tr"		"{olive}{1}{default} Hasar | {olive}{2}{default} Öldürme | {olive}{3}{default} CI"
+	}
+
+	"DuelDamageKills"
+	{
+		"#format"	"{1:d},{2:d}"
+		"tr"		"{olive}{1}{default} Hasar | {olive}{2}{default} Öldürme"
+	}
+
+	"DuelKillsCommon"
+	{
+		"#format"	"{1:d},{2:d}"
+		"tr"		"{olive}{1}{default} Öldürme | {olive}{2}{default} CI"
+	}
+
+	"DuelKills"
+	{
+		"#format"	"{1:d}"
+		"tr"		"{olive}{1}{default} Öldürme"
+	}
+
+	"DuelSkeets"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"tr"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+	}
+
+	"DuelShots"
+	{
+		"#format"	"{1:d}"
+		"tr"		"Tüm çekimler ({blue}{1}%%{default})"
+	}
+
+	"DuelPellets"
+	{
+		"#format"	"{1:d}"
+		"tr"		" | Shotgun ({blue}{1}%%{default})"
+	}
+
+	"DuelMelee"
+	{
+		"#format"	"{1:d}"
+		"tr"		" | melee ({blue}{1}%%{default})"
+	}
+
+	"DuelNoShots"
+	{
+		"tr"		"Ateş edilmedi"
+	}
+
+	"WeaponUnknown"
+	{
+		"tr"		"Bilinmiyor"
+	}
+
+	"WeaponPump"
+	{
+		"tr"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"tr"		"Auto Shotgun"
+	}
+
+	"WeaponChrome"
+	{
+		"tr"		"Chrome"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"tr"		"SPAS Shotgun"
+	}
+
+	"WeaponUzi"
+	{
+		"tr"		"Uzi"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"tr"		"Silenced SMG"
+	}
+
+	"WeaponMP5"
+	{
+		"tr"		"MP5"
+	}
+
+	"WeaponM16"
+	{
+		"tr"		"M-16"
+	}
+
+	"WeaponAK47"
+	{
+		"tr"		"AK-47"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"tr"		"Desert Rifle"
+	}
+
+	"WeaponSG552"
+	{
+		"tr"		"SG552"
+	}
+
+	"WeaponM60"
+	{
+		"tr"		"M60"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"tr"		"Hunting Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"tr"		"Military Sniper"
+	}
+
+	"WeaponAWP"
+	{
+		"tr"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"tr"		"Scout"
+	}
+
+	"WeaponPistol"
+	{
+		"tr"		"Pistol"
+	}
+
+	"WeaponMagnum"
+	{
+		"tr"		"Magnum"
+	}
+}

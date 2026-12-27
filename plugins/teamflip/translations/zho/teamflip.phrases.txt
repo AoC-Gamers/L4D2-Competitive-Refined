@@ -1,0 +1,20 @@
+"Phrases"
+{
+	"SurvivorTeam"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default}隨機分到了{lightgreen}倖存者{default}陣營！"
+	}
+
+	"InfectedTeam"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default}隨機分到了{lightgreen}感染者{default}陣營！"
+	}
+
+	"TeamDelay"
+	{
+		"#format"	"{1:d}"
+		"zho"		"[Teamflip] 別急，請至少等待{1}秒。"
+	}
+}

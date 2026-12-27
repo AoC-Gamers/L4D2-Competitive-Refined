@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"WitchBonus"
+	{
+		"#format"	"{1:d}"
+		"sv"		"Witch — Poäng tilldelas för slakt: {olive}{1}{default}!"
+	}
+}

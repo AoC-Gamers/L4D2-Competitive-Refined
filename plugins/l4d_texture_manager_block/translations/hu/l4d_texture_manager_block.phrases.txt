@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— Csalás miatt eltávolították (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"hu"		"Csalás miatt eltávolították."
+	}
+
+	"TextureMissing"
+	{
+		"hu"		"Hiányzó ügyfélváltozó: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"hu"		"A visszaküldött érték nem érvényes mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"hu"		"Az ügyfele blokkolja a lekérdezéseket mat_texture_list."
+	}
+}

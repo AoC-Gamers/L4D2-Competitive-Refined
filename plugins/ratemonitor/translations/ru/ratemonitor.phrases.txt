@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"RateChange"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:s}"
+		"ru"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Изменены настройки сети: {teamcolor}{2}/{3}/{4} {default}→ {teamcolor}{5}/{6}/{7} {olive}{8}"
+	}
+
+	"RateInitial"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d}"
+		"ru"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Настройки сети {teamcolor}{2}/{3}/{4}"
+	}
+
+	"RestoreRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ru"		"{default}<{olive}Rates{default}> Восстановить настройки сети: {teamcolor}{1}/{2}/{3}"
+	}
+
+	"RestoreKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ru"		"Восстановить предыдущие ставки. Используйте только цифры: {1}/{2}/{3}"
+	}
+
+	"RateList"
+	{
+		"ru"		"Настройки сети"
+	}
+
+	"InvalidRates"
+	{
+		"ru"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Недействительные настройки сети: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"InvalidChange"
+	{
+		"ru"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Несанкционированное изменение настроек сети во время игры: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateSpectator"
+	{
+		"ru"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Зрители (Недействительные настройки сети): {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateKick"
+	{
+		"ru"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Удалён для недействительных сетевых настроек: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateChangeKick"
+	{
+		"ru"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Удалён при изменении сетевых настроек: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"BadDigits"
+	{
+		"ru"		"[Недействительный cmd/upd]"
+	}
+
+	"LowRates"
+	{
+		"ru"		"[Слишком низко cmd/update/rate]"
+	}
+
+	"ChangeCount"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ru"		"[{1}/{2}]"
+	}
+
+	"AdjustRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ru"		"{default}<{olive}Rates{default}> Установите сетевые тарифы выше {olive}{1}/{2}/{3}"
+	}
+
+	"AdjustRatesDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ru"		"{default}<{olive}Rates{default}> Установите сетевые тарифы выше {olive}{1}/{2}/{3} (Используйте только цифры)"
+	}
+
+	"AdjustKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ru"		"Установите сетевые тарифы выше {1}/{2}/{3}"
+	}
+
+	"AdjustKickDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ru"		"Установите сетевые тарифы выше {1}/{2}/{3} (Используйте только цифры)"
+	}
+}

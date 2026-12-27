@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ro"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"ro"		"Cisterna de combustibil în afara zonei de joc: {orange}În flăcări{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ro"		"Cisterna de combustibil în afara zonei de joc: {orange}În flăcări{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"ro"		"{orange}Limită atinsă{default}. Nu vor mai fi aprinse cutii de combustibil."
+	}
+}

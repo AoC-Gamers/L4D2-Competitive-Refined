@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"Camera"
+	{
+		"lt"		"Trečiojo asmens vaizdas"
+	}
+}

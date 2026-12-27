@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"WitchBonus"
+	{
+		"#format"	"{1:d}"
+		"lv"		"Witch — Punkti, kas piešķirti par nokaušanu: {olive}{1}{default}!"
+	}
+}

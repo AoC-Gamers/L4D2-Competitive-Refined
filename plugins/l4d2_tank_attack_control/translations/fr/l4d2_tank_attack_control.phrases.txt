@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Title"
+	{
+		"fr"		"{blue}[{default}Tank · Rochers{blue}]"
+	}
+
+	"Reload"
+	{
+		"fr"		"{olive}Recharger{default}/{olive}!overhand{default} = {blue}Overhand ×2{default}"
+	}
+
+	"Use"
+	{
+		"fr"		"{olive}Utilisation{default}/{olive}!underhand{default} = {blue}Underhand{default}"
+	}
+
+	"M2"
+	{
+		"fr"		"{olive}M2{default}/{olive}!overonehand{default} = {blue}Overhand ×1{default}"
+	}
+}

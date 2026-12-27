@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"vi"		"Bạn không có quyền truy cập vào lệnh này."
+	}
+
+	"AttributesUsage"
+	{
+		"vi"		"Cách dùng: sm_weapon_attributes [Vũ khí]."
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{blue}[{default}Melee · {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{blue}[{default}Vũ khí · {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Tên vũ khí không hợp lệ: {1}."
+	}
+
+	"Damage"
+	{
+		"vi"		"Sát thương"
+	}
+
+	"Bullets"
+	{
+		"vi"		"Viên đạn"
+	}
+
+	"Clip Size"
+	{
+		"vi"		"Sức chứa băng đạn"
+	}
+
+	"Default Clip"
+	{
+		"vi"		"Kích thước tạp chí mặc định"
+	}
+
+	"Bucket"
+	{
+		"vi"		"Ô vũ khí"
+	}
+
+	"Tier"
+	{
+		"vi"		"Vũ khí (Tier)"
+	}
+
+	"Max player speed"
+	{
+		"vi"		"Tốc độ tối đa của người chơi"
+	}
+
+	"Spread per shot"
+	{
+		"vi"		"Độ tản đạn / Bắn"
+	}
+
+	"Max spread"
+	{
+		"vi"		"Độ tản đạn (max)"
+	}
+
+	"Spread decay"
+	{
+		"vi"		"Độ tản đạn ↓ / s"
+	}
+
+	"Min ducking spread"
+	{
+		"vi"		"Độ tản đạn (min, ngồi)"
+	}
+
+	"Min standing spread"
+	{
+		"vi"		"Độ tản đạn (min, đứng)"
+	}
+
+	"Min in air spread"
+	{
+		"vi"		"Độ tản đạn (min, trên không)"
+	}
+
+	"Max movement spread"
+	{
+		"vi"		"Độ tản đạn (max, di chuyển)"
+	}
+
+	"Penetration num layers"
+	{
+		"vi"		"Số lớp được thâm nhập"
+	}
+
+	"Penetration power"
+	{
+		"vi"		"Khả năng thâm nhập"
+	}
+
+	"Penetration max dist"
+	{
+		"vi"		"Khoảng cách thâm nhập tối đa"
+	}
+
+	"Char penetration max dist"
+	{
+		"vi"		"Khoảng cách thâm nhập tối đa qua các ký tự"
+	}
+
+	"Range"
+	{
+		"vi"		"Tầm bắn"
+	}
+
+	"Range modifier"
+	{
+		"vi"		"Tầm bắn (×)"
+	}
+
+	"Cycle time"
+	{
+		"vi"		"Thời gian giữa các bức ảnh"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"vi"		"Độ tản đạn ↕"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"vi"		"Độ tản đạn ↔"
+	}
+
+	"Vertical punch"
+	{
+		"vi"		"Độ giật ↕"
+	}
+
+	"Horizontal punch"
+	{
+		"vi"		"Độ giật ↔"
+	}
+
+	"Gain range"
+	{
+		"vi"		"Tầm bắn (+)"
+	}
+
+	"Reload duration"
+	{
+		"vi"		"Nạp đạn · Thời gian"
+	}
+
+	"Tank damage multiplier"
+	{
+		"vi"		"Tank · Tỷ lệ nhân thiệt hại"
+	}
+
+	"Reload duration multiplier"
+	{
+		"vi"		"Tỷ lệ nhân thời gian tải lại"
+	}
+
+	"Damage flags"
+	{
+		"vi"		"Sát thương (flags)"
+	}
+
+	"Rumble effect"
+	{
+		"vi"		"Hiệu ứng rung động"
+	}
+
+	"Decapitates"
+	{
+		"vi"		"Có thể chặt đầu"
+	}
+
+	"Refire delay"
+	{
+		"vi"		"Sự chậm trễ giữa các lần chụp"
+	}
+
+	"Weapon idle time"
+	{
+		"vi"		"Thời gian không sử dụng vũ khí"
+	}
+
+	"AttrTrue"
+	{
+		"vi"		"Có"
+	}
+
+	"AttrFalse"
+	{
+		"vi"		"Không"
+	}
+}

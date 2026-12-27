@@ -1,0 +1,31 @@
+"Phrases"
+{
+	"RoundExtra"
+	{
+		"#format"	"{1:i}"
+		"he"		"סיבוב {olive}{1}{default} — בונוס נוסף"
+	}
+
+	"CurrentExtra"
+	{
+		"he"		"בונוס (+)"
+	}
+
+	"DefibPenalty"
+	{
+		"#format"	"{1:d}"
+		"he"		" (- {green}{1}{default} עונש על דפיברילטור)"
+	}
+
+	"ExtraSet"
+	{
+		"#format"	"{1:i}"
+		"he"		"בונוס נוסף: {green}{1}{default}"
+	}
+
+	"ExtraChange"
+	{
+		"#format"	"{1:s},{2:i}"
+		"he"		"בונוס נוסף: {1}{green}{2}{default}"
+	}
+}

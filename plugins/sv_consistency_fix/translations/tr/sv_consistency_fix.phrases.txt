@@ -1,0 +1,39 @@
+"Phrases"
+{
+	"WelcomeServer"
+	{
+		"#format"	"{1:s}"
+		"tr"		"/| --> Hoş geldiniz {1} <--"
+	}
+
+	"SoundsChecked"
+	{
+		"tr"		"| Ses dosyalarınız kontrol edildi."
+	}
+
+	"FairPlay"
+	{
+		"tr"		"| Dürüst ol, hile yapma."
+	}
+
+	"EnjoyStay"
+	{
+		"tr"		"| Oyunun tadını çıkarın!"
+	}
+
+	"CheckEveryone"
+	{
+		"tr"		"Tüm oyuncuların dosyalarını kontrol ediyorum!"
+	}
+
+	"CheckPlayer"
+	{
+		"#format"	"{1:N},{2:d}"
+		"tr"		"Oyuncu dosyalarını kontrol et: {1} ({2})"
+	}
+
+	"SoundMServer"
+	{
+		"tr"		"Sunucu tarafından korunmaktadır SoundM"
+	}
+}

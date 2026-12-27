@@ -1,0 +1,179 @@
+"Phrases"
+{
+	"PanelHide"
+	{
+		"th"		"[{olive}Readyup{default}] {red}พานิลปิด{default}"
+	}
+
+	"PanelShow"
+	{
+		"th"		"[{olive}Readyup{default}] {blue}แผนที่เปิด{default}"
+	}
+
+	"ForceStartAdmin"
+	{
+		"#format"	"{1:N}"
+		"th"		"[{green}!{default}] {green}การเริ่มต้นแบบบังคับ{default} — {blue}Admin{default} ({olive}{1}{default})"
+	}
+
+	"VoteInProgress"
+	{
+		"th"		"[{olive}Readyup{default}] {green}การโหวตกําลังดําเนินอยู่{default}."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"th"		"[{olive}Readyup{default}] เวลาจนถึงการโหวตครั้งต่อไป: {blue}{1} s{default}."
+	}
+
+	"Player marked unready"
+	{
+		"#format"	"{1:N}"
+		"th"		"{default}[{green}!{default}] {green}ยกเลิกการนับถอยหลังแล้ว! {default}({teamcolor}{1} {default}— ยังไม่พร้อม)"
+	}
+
+	"Player switched team"
+	{
+		"#format"	"{1:N}"
+		"th"		"{default}[{green}!{default}] {green}ยกเลิกการนับถอยหลังแล้ว! {default}({teamcolor}{1} {default}— เปลี่ยนทีม)"
+	}
+
+	"Player disconnected"
+	{
+		"#format"	"{1:N}"
+		"th"		"{default}[{green}!{default}] {green}ยกเลิกการนับถอยหลังแล้ว! {default}({teamcolor}{1} {default}— ตัดการเชื่อมต่อ)"
+	}
+
+	"Admin aborted"
+	{
+		"#format"	"{1:N}"
+		"th"		"{default}[{green}!{default}] {green}การเริ่มต้นที่บังคับต้องยกเลิก! {default}({olive}{1}{default})"
+	}
+
+	"HintReady"
+	{
+		"th"		"คุณพร้อมแล้ว.\nยังไม่พร้อม: !unready / F2"
+	}
+
+	"HintUnready"
+	{
+		"th"		"คุณยังไม่พร้อม.\nพร้อม: !ready / F1"
+	}
+
+	"LiveCountdownBegin"
+	{
+		"th"		"เกมจะเริ่ม!\nยกเลิก: !unready / F2"
+	}
+
+	"LiveCountdown"
+	{
+		"#format"	"{1:d}"
+		"th"		"เกมเริ่มใน: {1}\nยกเลิก: !unready / F2"
+	}
+
+	"LiveCountdownCancelled"
+	{
+		"th"		"ยกเลิกการนับถอยหลังแล้ว!"
+	}
+
+	"RoundIsLive"
+	{
+		"th"		"เริ่มรอบแล้ว!"
+	}
+
+	"InitiateAutoStart"
+	{
+		"th"		"เกมจะเริ่มโดยอัตโนมัติ!"
+	}
+
+	"AutoStartCountdown"
+	{
+		"#format"	"{1:d}"
+		"th"		"เกมเริ่มใน: {1}"
+	}
+
+	"AutoStartWaiting"
+	{
+		"th"		"รอให้ผู้เล่นเสร็จการล็อด…"
+	}
+
+	"AutoStartNotEnoughPlayers"
+	{
+		"th"		"จําเป็นต้องมีนักเตะเพิ่ม…"
+	}
+
+	"ReadySlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:s}"
+		"th"		"▸ เซิร์ฟเวอร์: {1} \n▸ ช่องผู้เล่น: {2}/{3}\n▸ Config: {4}"
+	}
+
+	"ReadyPlayers"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"th"		"▸ เซิร์ฟเวอร์: {1} \n▸ ผู้เล่น: {2}\n▸ Config: {3}"
+	}
+
+	"ReadyCommands"
+	{
+		"th"		"▸ คําสั่ง:"
+	}
+
+	"ReadySurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"th"		"->{1}. ผู้รอดชีวิต{2}"
+	}
+
+	"ReadyInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"th"		"->{1}. ผู้ติดเชื้อ{2}"
+	}
+
+	"ManySpectators"
+	{
+		"#format"	"{1:d}"
+		"th"		"**รวม: {1}**"
+	}
+
+	"ReadyCaster"
+	{
+		"#format"	"{1:d}"
+		"th"		"->{1}. Caster"
+	}
+
+	"ReadyCasters"
+	{
+		"#format"	"{1:d}"
+		"th"		"->{1}. Casters"
+	}
+
+	"ReadySpectator"
+	{
+		"#format"	"{1:d}"
+		"th"		"->{1}. ผู้ชม"
+	}
+
+	"ReadySpectators"
+	{
+		"#format"	"{1:d}"
+		"th"		"->{1}. ผู้ชม"
+	}
+
+	"BonesawReady"
+	{
+		"th"		"BONESAW — พร้อม!"
+	}
+
+	"ReadyBossHint"
+	{
+		"th"		"->3. !voteboss <Tank> <Witch>"
+	}
+
+	"ReadyScoresHint"
+	{
+		"th"		"->6. !setscores <ผู้รอดชีวิต> <ผู้ติดเชื้อ>"
+	}
+}

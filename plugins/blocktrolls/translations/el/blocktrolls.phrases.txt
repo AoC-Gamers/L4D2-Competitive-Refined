@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"el"		"[{green}!{default}]"
+	}
+
+	"VotingNotEnabled"
+	{
+		"el"		"Η ψηφοφορία ξεκινάει μετά {olive}40 s{default}."
+	}
+
+	"NotConsoleVote"
+	{
+		"el"		"[!] Συμμετέχετε στο παιχνίδι για να ψηφίσετε."
+	}
+
+	"NotSpectatorVote"
+	{
+		"el"		"{olive}Οι θεατές δεν μπορούν να ψηφίσουν{default}."
+	}
+}

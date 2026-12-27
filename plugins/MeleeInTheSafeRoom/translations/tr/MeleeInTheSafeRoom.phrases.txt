@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"MeleeCount"
+	{
+		"#format"	"{1:d}"
+		"tr"		"[MITSR] Melee · Toplam: {1}"
+	}
+}

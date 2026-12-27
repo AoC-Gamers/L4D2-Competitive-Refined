@@ -1,5 +1,9 @@
 # L4D2 Antibaiter changelog
 
+## 1.4.5 — 2026-12-26
+
+- Add 27 languages for the plugin message. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 1.4.4 — 2026-12-26
 
 - Clarify messages about the incoming horde warning. Install the updated Japanese and Korean phrase files with the plugin.

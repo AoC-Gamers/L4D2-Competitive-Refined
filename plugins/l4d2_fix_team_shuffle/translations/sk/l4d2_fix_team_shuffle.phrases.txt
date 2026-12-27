@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sk"		"[{olive}!{default}]"
+	}
+
+	"WrongTeamDuringOrganization"
+	{
+		"sk"		"{green}Vytvárajú sa tímy{default}. Zostaňte v režime diváka."
+	}
+
+	"TeamsOrganizationFinished"
+	{
+		"sk"		"{green}Čas na organizovanie tímov vypršal{default}."
+	}
+
+	"WaitingForSurvivorsList"
+	{
+		"sk"		"Chýbajúci hráči ({blue}Preživší{default}): {blue}%s{default}."
+	}
+
+	"WaitingForInfectedList"
+	{
+		"sk"		"Chýbajúci hráči ({red}Nakazení{default}): {red}%s{default}."
+	}
+
+	"MissingSurvivorsAfterOrganization"
+	{
+		"sk"		"Hráči stále chýbajú ({blue}Preživší{default}): {blue}%s{default}."
+	}
+
+	"MissingInfectedAfterOrganization"
+	{
+		"sk"		"Hráči stále chýbajú ({red}Nakazení{default}): {red}%s{default}."
+	}
+}

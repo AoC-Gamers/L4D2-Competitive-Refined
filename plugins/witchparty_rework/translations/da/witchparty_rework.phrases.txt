@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"da"		"[{olive}WitchParty{default}]"
+	}
+
+	"HealthLimitReached"
+	{
+		"da"		"Du er nået til sundhedsgrænsen."
+	}
+
+	"Health"
+	{
+		"da"		"Bonus sundhed: [{blue}+%d{default}] Permanent + [{blue}+%d{default}] Midlertidig"
+	}
+
+	"Incapacitated"
+	{
+		"da"		"{red}Incap{default} → Witch ×{red}%d{default}"
+	}
+
+	"AllWitchesKilled"
+	{
+		"da"		"Witch — Alle elimineret."
+	}
+
+	"WitchSpawned"
+	{
+		"da"		"Witch — Er dukket op."
+	}
+
+	"TankSpawned"
+	{
+		"da"		"Tank — Er dukket op. Witch — {red}Alle elimineret{default}."
+	}
+}

@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"cze"		"{1} Tento příkaz nelze použít z konzole serveru."
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"cze"		"{1} {green}Tento příkaz je zakázaný{default}."
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"cze"		"{1} Prosím, počkejte: {green}{2}{default} s."
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"cze"		"{1} {green}Nikdo nepřežil{default}."
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"cze"		"{1} Použití: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{1} Použití: {green}{2}{default} <Přeživší> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"cze"		"{1} {green}Přeživší nebyl nalezen{default}."
+	}
+
+	"InvalidIndex"
+	{
+		"cze"		"{green}Číslo neplatného pozůstalého{default}."
+	}
+
+	"InvalidName"
+	{
+		"cze"		"{green}Jméno neplatného pozůstalého{default}."
+	}
+
+	"RandomWarp"
+	{
+		"cze"		"{green}Teleport na náhodného přeživšího{default}!"
+	}
+}

@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"RollDie"
+	{
+		"#format"	"{1:N},{2:d},{3:d}"
+		"fr"		"{default}[{olive}Coinflip{default}] {lightgreen}{1}{default} — D{lightgreen}{2}{default}\nRésultat: {green}{3}{default}!"
+	}
+
+	"FlipDelay"
+	{
+		"#format"	"{1:d}"
+		"fr"		"[Coinflip] S'il vous plaît, attendez: {1} s."
+	}
+
+	"FlipCoin"
+	{
+		"fr"		"{default}[{olive}Coinflip{default}] {lightgreen}%N{default} — Coinflip\nRésultat: {green}%t{default}!"
+	}
+
+	"Tails"
+	{
+		"fr"		"Pile"
+	}
+
+	"Heads"
+	{
+		"fr"		"Face"
+	}
+}

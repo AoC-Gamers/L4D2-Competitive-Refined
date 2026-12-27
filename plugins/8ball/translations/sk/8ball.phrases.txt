@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sk"		"{default}[{green}8Ball{default}]"
+	}
+
+	"Usage"
+	{
+		"sk"		"Použitie: !8ball <Otázka>"
+	}
+
+	"Asked"
+	{
+		"sk"		"{teamcolor}%N{default} — Otázka: {olive}%s{default}"
+	}
+
+	"WithYes"
+	{
+		"sk"		"{olive}Áno{default}!"
+	}
+
+	"WithNo"
+	{
+		"sk"		"{red}Nie{default}!"
+	}
+
+	"Yikes"
+	{
+		"sk"		"{red}V žiadnom prípade{default}!"
+	}
+
+	"Sure"
+	{
+		"sk"		"Hmm… {olive}Možno{default}?"
+	}
+
+	"AbsolutelyNot"
+	{
+		"sk"		"LOL, {red}V žiadnom prípade{default}!"
+	}
+
+	"Yeah"
+	{
+		"sk"		"{olive}Samozrejme{default}!"
+	}
+}

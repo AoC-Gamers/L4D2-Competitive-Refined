@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"da"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"da"		"{olive}%N {default}— Ladning fuldført"
+	}
+
+	"PauseCommand"
+	{
+		"da"		"{olive}%N {blue}— PAUSE{default}."
+	}
+
+	"PauseAction"
+	{
+		"da"		"{red}PAUSE"
+	}
+
+	"PauseDelay"
+	{
+		"da"		"{blue}PAUSE{default}: {olive}%d"
+	}
+
+	"ServerPaused"
+	{
+		"da"		"{default}Serveren stoppede spillet."
+	}
+
+	"ForcePause"
+	{
+		"da"		"{green}Tvinget pause {default}— {blue}Admin {default}({olive}%N{default})"
+	}
+
+	"UnpauseSurvivors"
+	{
+		"da"		"{olive}%N%s{default} — {blue}%s{default}: Klar."
+	}
+
+	"UnpauseInfected"
+	{
+		"da"		"{olive}%N%s{default} — {red}%s{default}: Klar."
+	}
+
+	"UnpauseInitiator"
+	{
+		"da"		"{olive}%N {default}(Pause anmodet af): {green}Klar{default}."
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"da"		"{olive}Begge hold er klar{default}. {green}Venter på administratorbekræftelse{default}."
+	}
+
+	"UnreadySurvivors"
+	{
+		"da"		"{olive}%N%s{default} — {blue}%s{default}: Ikke klar."
+	}
+
+	"UnreadyInfected"
+	{
+		"da"		"{olive}%N%s{default} — {red}%s{default}: Ikke klar."
+	}
+
+	"UnreadyInitiator"
+	{
+		"da"		"{olive}%N {default}(Pause anmodet af): {green}Ikke klar{default}."
+	}
+
+	"AsInitiator"
+	{
+		"da"		" {default}({green}Pause anmodet af{default})"
+	}
+
+	"ServerResume"
+	{
+		"da"		"{default}Server — Spillet genoptages."
+	}
+
+	"ForceUnpause"
+	{
+		"da"		"{olive}%N {default}— Spillet genoptages."
+	}
+
+	"PauseLimit"
+	{
+		"da"		"Du har brugt alle dine pauser."
+	}
+
+	"PauseDeferred"
+	{
+		"da"		"{red}Pausen starter, når den overlevende er hjulpet op."
+	}
+
+	"PausePreventSpawn"
+	{
+		"da"		"{red}PAUSE{default} — Spawn: Fra."
+	}
+
+	"PanelShow"
+	{
+		"da"		"{blue}Panel aktiveret.{default}"
+	}
+
+	"PanelHide"
+	{
+		"da"		"{red}Panel deaktiveret.{default}"
+	}
+
+	"PanelSlots"
+	{
+		"da"		"▸ Server: %s\n▸ Pladser: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"da"		"▸ %d/%m/%Y - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"da"		"▸ Holdstatus"
+	}
+
+	"RequireAdmin"
+	{
+		"da"		"->0. Kun en administrator kan genoptage spillet"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"da"		"->1. Overlevende: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"da"		"->1. Overlevende: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"da"		"->2. Smittede: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"da"		"->2. Smittede: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"da"		"->0. Pause anmodet af: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"da"		"->0. Pause anmodet af: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"da"		"▸ Server · PAUSE"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"da"		"▸ Tvinget pause → %s (Admin)"
+	}
+
+	"InitiatorPause"
+	{
+		"da"		"▸ Pause anmodet af → %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"da"		"▸ Varighed: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"da"		"Annuller: {olive}!unready{default}"
+	}
+
+	"GameisLive"
+	{
+		"da"		"Spillet er i gang igen!"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"da"		"{blue}Spillet fortsætter om{default}: {olive}%d{default}…"
+	}
+
+	"CountdownCancelled"
+	{
+		"da"		"{olive}%N{default} — Nedtælling annulleret!"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"da"		"Seerne kan ikke starte en afstemning."
+	}
+
+	"CallvoteNoExploit"
+	{
+		"da"		"Du har lige skiftet hold."
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"da"		"Du kan ikke fjerne administratorer fra serveren."
+	}
+
+	"PanelPlayers"
+	{
+		"da"		"▸ Server: %s\n▸ Spillere: %d"
+	}
+
+	"PanelConfig"
+	{
+		"da"		"▸ Config: %s"
+	}
+
+	"PanelResuming"
+	{
+		"da"		"▸ Spillet fortsætter om: %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"da"		"Overlevende"
+	}
+
+	"SideInfected"
+	{
+		"da"		"Smittede"
+	}
+
+	"SideSpectator"
+	{
+		"da"		"Tilskuer"
+	}
+
+	"SideUnassigned"
+	{
+		"da"		"Utildelte"
+	}
+}

@@ -1,0 +1,107 @@
+"Phrases"
+{
+	"TagTank"
+	{
+		"las"		"<{olive}Tank{default}>"
+	}
+
+	"TagWitch"
+	{
+		"las"		"<{olive}Witch{default}>"
+	}
+
+	"TagCurrent"
+	{
+		"las"		"<{olive}Progreso{default}>"
+	}
+
+	"Current"
+	{
+		"las"		"{green}%d%%{default}"
+	}
+
+	"CurrentUnavailable"
+	{
+		"las"		"No disponible"
+	}
+
+	"NoWitch"
+	{
+		"las"		"Ninguna"
+	}
+
+	"TrainTankStatic"
+	{
+		"las"		"Spawn fijo"
+	}
+
+	"BrideWitchStatic"
+	{
+		"las"		"Spawn fijo"
+	}
+
+	"WitchValues"
+	{
+		"las"		"Witch: %s"
+	}
+
+	"TankValues"
+	{
+		"las"		"Tank: %s"
+	}
+
+	"TankOn"
+	{
+		"las"		"Tank: %d%%"
+	}
+
+	"WitchOn"
+	{
+		"las"		"Witch: %d%%"
+	}
+
+	"Disabled"
+	{
+		"las"		"Desactivado"
+	}
+
+	"StaticSpawn"
+	{
+		"las"		"Spawn fijo"
+	}
+
+	"None"
+	{
+		"las"		"Ninguno"
+	}
+
+	"TankDisabled"
+	{
+		"las"		"Tank: desactivado"
+	}
+
+	"TankStatic"
+	{
+		"las"		"Tank: spawn fijo"
+	}
+
+	"TankNone"
+	{
+		"las"		"Sin Tank"
+	}
+
+	"WitchDisabled"
+	{
+		"las"		"Witch: desactivada"
+	}
+
+	"WitchStatic"
+	{
+		"las"		"Witch: spawn fijo"
+	}
+
+	"WitchNone"
+	{
+		"las"		"Sin Witch"
+	}
+}

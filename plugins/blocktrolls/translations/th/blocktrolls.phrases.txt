@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"[{green}!{default}]"
+	}
+
+	"VotingNotEnabled"
+	{
+		"th"		"การลงคะแนนจะเริ่มหลังจาก {olive}40 s{default}."
+	}
+
+	"NotConsoleVote"
+	{
+		"th"		"[!] เข้าร่วมเกมเพื่อลงคะแนน."
+	}
+
+	"NotSpectatorVote"
+	{
+		"th"		"{olive}ผู้ชมไม่สามารถลงคะแนน{default}."
+	}
+}

@@ -42,7 +42,7 @@ public Plugin myinfo =
 	name = "L4D2 Lag Compensation Manager",
 	author = "ProdigySim, A1m`, Forgetest",
 	description = "Provides lag compensation for entities in left 4 dead 2 (required enable sv_unlag).",
-	version = "1.3.5",
+	version = "1.3.6",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 

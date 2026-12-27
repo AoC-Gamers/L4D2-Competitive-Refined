@@ -1,0 +1,112 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"[{olive}CVar Tracking{default}]"
+	}
+
+	"ForbiddenValue"
+	{
+		"hu"		"{olive}%N{default} — A szervertől eltávolítva: {green}%s{default} = %s (%t)."
+	}
+
+	"UnavailableConVar"
+	{
+		"hu"		"{olive}%N{default} — A kiszolgáló eltávolította %s."
+	}
+
+	"KickForbiddenValue"
+	{
+		"hu"		"Nem érvényes beállítás %s = %s"
+	}
+
+	"ExpectedValue"
+	{
+		"hu"		"Várható érték: %s"
+	}
+
+	"AllowedRange"
+	{
+		"hu"		"Megengedett tartomány: %s – %s"
+	}
+
+	"MinimumValue"
+	{
+		"hu"		"Minimális %s"
+	}
+
+	"MaximumValue"
+	{
+		"hu"		"Legfeljebb %s"
+	}
+
+	"KickMissing"
+	{
+		"hu"		"Hiányzó ügyfélváltozó: %s"
+	}
+
+	"KickProtected"
+	{
+		"hu"		"Védett ügyfélváltozó: %s"
+	}
+
+	"KickNotConVar"
+	{
+		"hu"		"A kliens egy változó helyett parancsot jelentett: %s"
+	}
+
+	"RuleSummary"
+	{
+		"hu"		"Szabályok: %d, %t. Részletesebben lásd a konzolt."
+	}
+
+	"Enabled"
+	{
+		"hu"		"Bekapcsolva"
+	}
+
+	"Disabled"
+	{
+		"hu"		"Kikapcsolva"
+	}
+
+	"RuleDetails"
+	{
+		"hu"		"%s%s Cselekvés: %s"
+	}
+
+	"AddUsage"
+	{
+		"hu"		"Használat: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+	}
+
+	"RemoveUsage"
+	{
+		"hu"		"Használat: sm_cvar_tracking_remove <cvar>"
+	}
+
+	"RuleExists"
+	{
+		"hu"		"%s — Már létezik."
+	}
+
+	"InvalidRule"
+	{
+		"hu"		"Hiábavaló korlátozások vagy intézkedések: %s."
+	}
+
+	"RuleAdded"
+	{
+		"hu"		"Adott, amíg a plugin újra nem töltődik: %s."
+	}
+
+	"RuleMissing"
+	{
+		"hu"		"Nincs szabály: %s."
+	}
+
+	"RuleRemoved"
+	{
+		"hu"		"Eltávolítva, amíg a kiegészítő újra nem töltődik: %s."
+	}
+}

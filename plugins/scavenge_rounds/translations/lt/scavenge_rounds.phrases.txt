@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"lt"		"Scavenge — Balsavimas (Raundas): Išjungta"
+	}
+
+	"IsScavengeMode"
+	{
+		"lt"		"Ši komanda yra prieinama tik Scavenge."
+	}
+
+	"RoundsEquals"
+	{
+		"lt"		"Raundas ×: %d"
+	}
+
+	"GameMode"
+	{
+		"lt"		"Ši komanda yra prieinama tik Scavenge."
+	}
+
+	"InvalidRounds"
+	{
+		"lt"		"Nepagrįstas šūvių skaičius (1, 3, 5)."
+	}
+
+	"VoteSpect"
+	{
+		"lt"		"Žiūrovai negali balsuoti dėl raundų skaičiaus."
+	}
+
+	"VoteInProgress"
+	{
+		"lt"		"Balsavimas jau vyksta."
+	}
+
+	"MatchInProgress"
+	{
+		"lt"		"Jūs negalite pradėti balsuoti per rungtynes."
+	}
+
+	"Question"
+	{
+		"lt"		"Pakeiskite kulkų skaičių → %d?"
+	}
+
+	"VotePassed"
+	{
+		"lt"		"Keitimasis kulkų skaičiumi…"
+	}
+
+	"MatchRestarted"
+	{
+		"lt"		"Žaidimas prasidės: {blue}%d{default}"
+	}
+}

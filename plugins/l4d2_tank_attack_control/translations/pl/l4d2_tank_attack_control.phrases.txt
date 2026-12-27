@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Title"
+	{
+		"pl"		"{blue}[{default}Tank · Kamienie{blue}]"
+	}
+
+	"Reload"
+	{
+		"pl"		"{olive}Przeładuj{default}/{olive}!overhand{default} = {blue}Overhand ×2{default}"
+	}
+
+	"Use"
+	{
+		"pl"		"{olive}Wykorzystanie{default}/{olive}!underhand{default} = {blue}Underhand{default}"
+	}
+
+	"M2"
+	{
+		"pl"		"{olive}M2{default}/{olive}!overonehand{default} = {blue}Overhand ×1{default}"
+	}
+}

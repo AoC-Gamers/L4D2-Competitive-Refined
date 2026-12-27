@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"bg"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"bg"		"Tank/Witch — Гласуването не е налично на тази карта."
+	}
+
+	"Available"
+	{
+		"bg"		"Tank/Witch — Гласуването е възможно само преди началото на кръга (ReadyUp)."
+	}
+
+	"FirstRound"
+	{
+		"bg"		"Tank/Witch — Гласуването е налично само в първия кръг на картата."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"bg"		"Tank/Witch — Зрителите не могат да гласуват."
+	}
+
+	"CannotBeCalled"
+	{
+		"bg"		"Tank/Witch — Гласуването в момента не е достъпно."
+	}
+
+	"Usage"
+	{
+		"bg"		"Употреба: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"bg"		"{default}\"{blue}0{default}\" = {olive}Изключено{default}, \"{blue}-1{default}\" = {olive}Без промяна{default}."
+	}
+
+	"Invalid"
+	{
+		"bg"		"{olive}Недействителни проценти{default}."
+	}
+
+	"TankStatic"
+	{
+		"bg"		"Tank — Мястото на поява е фиксирано на тази карта."
+	}
+
+	"WitchStatic"
+	{
+		"bg"		"Witch — Мястото на поява е фиксирано на тази карта."
+	}
+
+	"TankBanned"
+	{
+		"bg"		"Tank — {blue}Този процент не е разрешен{default}."
+	}
+
+	"WitchBanned"
+	{
+		"bg"		"Witch — {blue}Този процент не е разрешен{default}."
+	}
+
+	"SetBosses"
+	{
+		"bg"		"Места на поява — Tank: %s, Witch: %s?"
+	}
+
+	"SetTank"
+	{
+		"bg"		"Места на поява — Tank: %s, Witch: Изключено?"
+	}
+
+	"SetOnlyTank"
+	{
+		"bg"		"Място на поява — Tank: %s?"
+	}
+
+	"SetWitch"
+	{
+		"bg"		"Места на поява — Tank: Изключено, Witch: %s?"
+	}
+
+	"SetOnlyWitch"
+	{
+		"bg"		"Място на поява — Witch: %s?"
+	}
+
+	"SetBossesDisabled"
+	{
+		"bg"		"Отключване (Tank/Witch)?"
+	}
+
+	"SetTankDisabled"
+	{
+		"bg"		"Отключване (Tank)?"
+	}
+
+	"SetWitchDisabled"
+	{
+		"bg"		"Отключване (Witch)?"
+	}
+
+	"OnlyReadyUp"
+	{
+		"bg"		"Гласуването е възможно само преди началото на кръга (ReadyUp)."
+	}
+
+	"SettingBoss"
+	{
+		"bg"		"Tank/Witch — Места на поява…"
+	}
+
+	"SettingTank"
+	{
+		"bg"		"Tank — Място на поява…"
+	}
+
+	"SettingWitch"
+	{
+		"bg"		"Witch — Място на поява…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"bg"		"Tank/Witch — Изключено…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"bg"		"Команда недостъпна на тази карта."
+	}
+
+	"TankSpawnStatic"
+	{
+		"bg"		"Tank — Мястото на поява е фиксирано на тази карта."
+	}
+
+	"PercentageInvalid"
+	{
+		"bg"		"{blue}Недействителен процент{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"bg"		"{blue}Този процент не е разрешен{default}."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"bg"		"Tank — Място на поява: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"bg"		"Witch — Мястото на поява е фиксирано на тази карта."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"bg"		"Witch — Място на поява: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"VoteInGame"
+	{
+		"bg"		"[Boss Vote] Използвай тази команда в играта."
+	}
+}

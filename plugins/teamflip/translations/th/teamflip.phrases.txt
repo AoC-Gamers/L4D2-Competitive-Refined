@@ -1,0 +1,20 @@
+"Phrases"
+{
+	"SurvivorTeam"
+	{
+		"#format"	"{1:s}"
+		"th"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default} — ทีมสุ่ม: {lightgreen}ผู้รอดชีวิต{default}!"
+	}
+
+	"InfectedTeam"
+	{
+		"#format"	"{1:s}"
+		"th"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default} — ทีมสุ่ม: {lightgreen}ผู้ติดเชื้อ{default}!"
+	}
+
+	"TeamDelay"
+	{
+		"#format"	"{1:d}"
+		"th"		"[Teamflip] กรุณารอ: {1} s."
+	}
+}

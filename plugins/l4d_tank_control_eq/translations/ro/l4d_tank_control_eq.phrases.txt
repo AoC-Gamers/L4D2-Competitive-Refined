@@ -1,0 +1,52 @@
+"Phrases"
+{
+	"TagRage"
+	{
+		"ro"		"{red}<{default}Tank Rage{red}>"
+	}
+
+	"Refilled"
+	{
+		"ro"		"{default}({green}%N{default}) {olive}Control {red}100％"
+	}
+
+	"RefilledBot"
+	{
+		"ro"		"{olive}Control {red}100％"
+	}
+
+	"TagSelection"
+	{
+		"ro"		"{red}<{default}Tank · Selecție{red}>"
+	}
+
+	"YouBecomeTank"
+	{
+		"ro"		"{green}Următorul {default}({red}Tank{default}): Tu!"
+	}
+
+	"BecomeTank"
+	{
+		"ro"		"{red}Tank {default}— Următorul: {olive}%N{default}!"
+	}
+
+	"TagControl"
+	{
+		"ro"		"{green}[{olive}Tank Control{green}]"
+	}
+
+	"InvalidTarget"
+	{
+		"ro"		"{default}Tank — Transferul a eşuat"
+	}
+
+	"NoInfected"
+	{
+		"ro"		"{olive}%N {default}— Transfer ✗ (Echipa necesară: Infectați) (Tank)."
+	}
+
+	"HintText"
+	{
+		"ro"		"Control: 100％"
+	}
+}

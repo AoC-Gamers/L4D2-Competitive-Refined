@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"RockRange"
+	{
+		"#format"	"{1:s},{2:.2f}"
+		"el"		"Όπλο: {1} | Εμβέλεια: {2}"
+	}
+
+	"RockHealth"
+	{
+		"#format"	"{1:d}"
+		"el"		"Βράχος HP: {1}%%"
+	}
+}

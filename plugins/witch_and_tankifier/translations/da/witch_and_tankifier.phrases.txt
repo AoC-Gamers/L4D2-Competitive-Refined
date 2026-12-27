@@ -1,0 +1,34 @@
+"Phrases"
+{
+	"CoopSlot"
+	{
+		"#format"	"{1:d},{2:d}"
+		"da"		"[Tankifier] Coop · Tank #{1} | Tærskelværdi: {2}"
+	}
+
+	"NoCoopDecision"
+	{
+		"da"		"[Tankifier] Coop · Tank — Ingen afventende afgørelse"
+	}
+
+	"ProfilerUsage"
+	{
+		"da"		"[SM] Brug: sm_tank_witch_debug_profiler <Gentagelser>"
+	}
+
+	"RulesReloaded"
+	{
+		"da"		"[Tankifier] Regler genindlæst til næste tilpasning (flow)."
+	}
+
+	"RulesMissing"
+	{
+		"da"		"[Tankifier] Versus — Ingen brugerdefinerede regler indlæst."
+	}
+
+	"CoopRoster"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:d},{9:d}"
+		"da"		"[Tankifier] Spillere {1}, Indeks {2}. Næste: {3}{4}{5} (Efter Tank {6}{7}{8}), Tærskelværdi: {9}"
+	}
+}

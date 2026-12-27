@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"cze"		"{default}[{green}8Ball{default}]"
+	}
+
+	"Usage"
+	{
+		"cze"		"Použití: !8ball <Otázka>"
+	}
+
+	"Asked"
+	{
+		"cze"		"{teamcolor}%N{default} — Otázka: {olive}%s{default}"
+	}
+
+	"WithYes"
+	{
+		"cze"		"{olive}Ano{default}!"
+	}
+
+	"WithNo"
+	{
+		"cze"		"{red}Ne{default}!"
+	}
+
+	"Yikes"
+	{
+		"cze"		"{red}V žádném případě{default}!"
+	}
+
+	"Sure"
+	{
+		"cze"		"Hmm… {olive}Možná{default}?"
+	}
+
+	"AbsolutelyNot"
+	{
+		"cze"		"LOL, {red}V žádném případě{default}!"
+	}
+
+	"Yeah"
+	{
+		"cze"		"{olive}Samozřejmě{default}!"
+	}
+}

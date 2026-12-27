@@ -1,0 +1,34 @@
+"Phrases"
+{
+	"CoopSlot"
+	{
+		"#format"	"{1:d},{2:d}"
+		"de"		"[Tankifier] Coop · Tank #{1} | Grenzwerte: {2}"
+	}
+
+	"NoCoopDecision"
+	{
+		"de"		"[Tankifier] Coop · Tank — Keine ausstehende Entscheidung"
+	}
+
+	"ProfilerUsage"
+	{
+		"de"		"[SM] Syntax: sm_tank_witch_debug_profiler <Wiederholungen>"
+	}
+
+	"RulesReloaded"
+	{
+		"de"		"[Tankifier] Regeln für die nächste Anpassung neu ausgefüllt (flow)."
+	}
+
+	"RulesMissing"
+	{
+		"de"		"[Tankifier] Versus — Keine benutzerdefinierten Regeln geladen."
+	}
+
+	"CoopRoster"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:d},{9:d}"
+		"de"		"[Tankifier] Spieler {1}, Index {2}. Der Nächste: {3}{4}{5} (Nach Tank {6}{7}{8}), Grenzwerte: {9}"
+	}
+}

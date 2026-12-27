@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt_p"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"pt_p"		"O {red}Tank{default} spawnou! Pontos de distância {olive}congelados{default}."
+	}
+
+	"unfreeze"
+	{
+		"pt_p"		"O {red}Tank{default} morreu! A distância {olive}voltou a valer pontos{default}."
+	}
+
+	"saferoom"
+	{
+		"pt_p"		"Os {red}sobreviventes{default} chegaram à saferoom! A distância {olive}voltou a valer pontos{default}."
+	}
+}

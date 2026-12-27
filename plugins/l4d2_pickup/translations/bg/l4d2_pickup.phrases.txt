@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"bg"		"{blue}[{default}ItemSwitch{blue}] {default}Превключете на близко оръжие при изтегляне: {blue}Изключено"
+	}
+
+	"SwitchOn"
+	{
+		"bg"		"{blue}[{default}ItemSwitch{blue}] {default}Превключете на близко оръжие при изтегляне: {blue}Включено"
+	}
+}

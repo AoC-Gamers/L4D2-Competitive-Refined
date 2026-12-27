@@ -1,0 +1,179 @@
+"Phrases"
+{
+	"PanelHide"
+	{
+		"ru"		"[{olive}Readyup{default}] {red}Панель отключена{default}"
+	}
+
+	"PanelShow"
+	{
+		"ru"		"[{olive}Readyup{default}] {blue}Панель включена{default}"
+	}
+
+	"ForceStartAdmin"
+	{
+		"#format"	"{1:N}"
+		"ru"		"[{green}!{default}] {green}Принудительное запуск{default} — {blue}Admin{default} ({olive}{1}{default})"
+	}
+
+	"VoteInProgress"
+	{
+		"ru"		"[{olive}Readyup{default}] {green}Голосование уже идет{default}."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"ru"		"[{olive}Readyup{default}] Время до следующего голосования: {blue}{1} s{default}."
+	}
+
+	"Player marked unready"
+	{
+		"#format"	"{1:N}"
+		"ru"		"{default}[{green}!{default}] {green}Отсчёт отменён! {default}({teamcolor}{1} {default}— Не готов)"
+	}
+
+	"Player switched team"
+	{
+		"#format"	"{1:N}"
+		"ru"		"{default}[{green}!{default}] {green}Отсчёт отменён! {default}({teamcolor}{1} {default}— Сменил команду)"
+	}
+
+	"Player disconnected"
+	{
+		"#format"	"{1:N}"
+		"ru"		"{default}[{green}!{default}] {green}Отсчёт отменён! {default}({teamcolor}{1} {default}— Отключился)"
+	}
+
+	"Admin aborted"
+	{
+		"#format"	"{1:N}"
+		"ru"		"{default}[{green}!{default}] {green}Принудительный старт отменен! {default}({olive}{1}{default})"
+	}
+
+	"HintReady"
+	{
+		"ru"		"Вы готовы.\nНе готов: !unready / F2"
+	}
+
+	"HintUnready"
+	{
+		"ru"		"Вы не готовы.\nГотов: !ready / F1"
+	}
+
+	"LiveCountdownBegin"
+	{
+		"ru"		"Игра начинается!\nОтмена: !unready / F2"
+	}
+
+	"LiveCountdown"
+	{
+		"#format"	"{1:d}"
+		"ru"		"Начало через: {1}\nОтмена: !unready / F2"
+	}
+
+	"LiveCountdownCancelled"
+	{
+		"ru"		"Отсчёт отменён!"
+	}
+
+	"RoundIsLive"
+	{
+		"ru"		"Раунд начался!"
+	}
+
+	"InitiateAutoStart"
+	{
+		"ru"		"Игра начнётся автоматически!"
+	}
+
+	"AutoStartCountdown"
+	{
+		"#format"	"{1:d}"
+		"ru"		"Начало через: {1}"
+	}
+
+	"AutoStartWaiting"
+	{
+		"ru"		"Ждем, когда игроки закончат загрузку…"
+	}
+
+	"AutoStartNotEnoughPlayers"
+	{
+		"ru"		"Нужно больше игроков…"
+	}
+
+	"ReadySlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:s}"
+		"ru"		"▸ Сервер: {1} \n▸ Слоты: {2}/{3}\n▸ Config: {4}"
+	}
+
+	"ReadyPlayers"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ru"		"▸ Сервер: {1} \n▸ Игроки: {2}\n▸ Config: {3}"
+	}
+
+	"ReadyCommands"
+	{
+		"ru"		"▸ Команды:"
+	}
+
+	"ReadySurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"ru"		"->{1}. Выжившие{2}"
+	}
+
+	"ReadyInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"ru"		"->{1}. Заражённые{2}"
+	}
+
+	"ManySpectators"
+	{
+		"#format"	"{1:d}"
+		"ru"		"**Всего: {1}**"
+	}
+
+	"ReadyCaster"
+	{
+		"#format"	"{1:d}"
+		"ru"		"->{1}. Caster"
+	}
+
+	"ReadyCasters"
+	{
+		"#format"	"{1:d}"
+		"ru"		"->{1}. Casters"
+	}
+
+	"ReadySpectator"
+	{
+		"#format"	"{1:d}"
+		"ru"		"->{1}. Зритель"
+	}
+
+	"ReadySpectators"
+	{
+		"#format"	"{1:d}"
+		"ru"		"->{1}. Зрители"
+	}
+
+	"BonesawReady"
+	{
+		"ru"		"BONESAW — Готов!"
+	}
+
+	"ReadyBossHint"
+	{
+		"ru"		"->3. !voteboss <Tank> <Witch>"
+	}
+
+	"ReadyScoresHint"
+	{
+		"ru"		"->6. !setscores <Выжившие> <Заражённые>"
+	}
+}

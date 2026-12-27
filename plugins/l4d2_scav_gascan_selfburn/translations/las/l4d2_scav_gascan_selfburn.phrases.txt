@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"las"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"las"		"¡Se {orange}incendió{default} un bidón fuera de la zona de juego!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"las"		"¡Se {orange}incendió{default} un bidón fuera de la zona de juego! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"las"		"Se alcanzó el límite. {orange}Ya no{default} se incendiarán los bidones que queden fuera de la zona de juego."
+	}
+}

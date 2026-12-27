@@ -1,5 +1,9 @@
 # [L4D & L4D2] Engine Fix changelog
 
+## 1.3.5 — 2026-12-26
+
+- Add 27 languages for all 4 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 1.3.4 — 2026-12-26
 
 - Clarify messages about warnings about ladder, fall damage and health exploits. Install the updated Brazilian Portuguese and Japanese phrase files with the plugin.

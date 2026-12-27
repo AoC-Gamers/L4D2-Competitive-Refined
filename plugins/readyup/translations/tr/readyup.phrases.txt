@@ -1,0 +1,179 @@
+"Phrases"
+{
+	"PanelHide"
+	{
+		"tr"		"[{olive}Readyup{default}] {red}Panel devre dışı bırakıldı{default}"
+	}
+
+	"PanelShow"
+	{
+		"tr"		"[{olive}Readyup{default}] {blue}Panel etkinleştirildi{default}"
+	}
+
+	"ForceStartAdmin"
+	{
+		"#format"	"{1:N}"
+		"tr"		"[{green}!{default}] {green}Zorla çalıştırmak{default} — {blue}Admin{default} ({olive}{1}{default})"
+	}
+
+	"VoteInProgress"
+	{
+		"tr"		"[{olive}Readyup{default}] {green}Oylama zaten devam ediyor{default}."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"tr"		"[{olive}Readyup{default}] Bir sonraki oylamaya kadar süre: {blue}{1} s{default}."
+	}
+
+	"Player marked unready"
+	{
+		"#format"	"{1:N}"
+		"tr"		"{default}[{green}!{default}] {green}Geri sayım iptal edildi! {default}({teamcolor}{1} {default}— Hazır değil)"
+	}
+
+	"Player switched team"
+	{
+		"#format"	"{1:N}"
+		"tr"		"{default}[{green}!{default}] {green}Geri sayım iptal edildi! {default}({teamcolor}{1} {default}— Takım değiştirdi)"
+	}
+
+	"Player disconnected"
+	{
+		"#format"	"{1:N}"
+		"tr"		"{default}[{green}!{default}] {green}Geri sayım iptal edildi! {default}({teamcolor}{1} {default}— Bağlantı kesildi)"
+	}
+
+	"Admin aborted"
+	{
+		"#format"	"{1:N}"
+		"tr"		"{default}[{green}!{default}] {green}Zorla çalıştırma iptal edildi! {default}({olive}{1}{default})"
+	}
+
+	"HintReady"
+	{
+		"tr"		"Hazırsın.\nHazır değil: !unready / F2"
+	}
+
+	"HintUnready"
+	{
+		"tr"		"Hazır değilsin.\nHazır: !ready / F1"
+	}
+
+	"LiveCountdownBegin"
+	{
+		"tr"		"Oyun başlıyor!\nİptal: !unready / F2"
+	}
+
+	"LiveCountdown"
+	{
+		"#format"	"{1:d}"
+		"tr"		"Başlamasına kalan: {1}\nİptal: !unready / F2"
+	}
+
+	"LiveCountdownCancelled"
+	{
+		"tr"		"Geri sayım iptal edildi!"
+	}
+
+	"RoundIsLive"
+	{
+		"tr"		"Tur başladı!"
+	}
+
+	"InitiateAutoStart"
+	{
+		"tr"		"Oyun otomatik olarak başlayacak!"
+	}
+
+	"AutoStartCountdown"
+	{
+		"#format"	"{1:d}"
+		"tr"		"Başlamasına kalan: {1}"
+	}
+
+	"AutoStartWaiting"
+	{
+		"tr"		"Oyuncuların yüklemeyi bitirmesini bekliyorum…"
+	}
+
+	"AutoStartNotEnoughPlayers"
+	{
+		"tr"		"Daha fazla oyuncaya ihtiyacımız var…"
+	}
+
+	"ReadySlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:s}"
+		"tr"		"▸ Sunucu: {1} \n▸ Yerler: {2}/{3}\n▸ Config: {4}"
+	}
+
+	"ReadyPlayers"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"tr"		"▸ Sunucu: {1} \n▸ Oyuncular: {2}\n▸ Config: {3}"
+	}
+
+	"ReadyCommands"
+	{
+		"tr"		"▸ Komutlar:"
+	}
+
+	"ReadySurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"tr"		"->{1}. Hayatta Kalanlar{2}"
+	}
+
+	"ReadyInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"tr"		"->{1}. Enfekteler{2}"
+	}
+
+	"ManySpectators"
+	{
+		"#format"	"{1:d}"
+		"tr"		"**Toplam: {1}**"
+	}
+
+	"ReadyCaster"
+	{
+		"#format"	"{1:d}"
+		"tr"		"->{1}. Caster"
+	}
+
+	"ReadyCasters"
+	{
+		"#format"	"{1:d}"
+		"tr"		"->{1}. Casters"
+	}
+
+	"ReadySpectator"
+	{
+		"#format"	"{1:d}"
+		"tr"		"->{1}. İzleyici"
+	}
+
+	"ReadySpectators"
+	{
+		"#format"	"{1:d}"
+		"tr"		"->{1}. İzleyiciler"
+	}
+
+	"BonesawReady"
+	{
+		"tr"		"BONESAW — Hazır!"
+	}
+
+	"ReadyBossHint"
+	{
+		"tr"		"->3. !voteboss <Tank> <Witch>"
+	}
+
+	"ReadyScoresHint"
+	{
+		"tr"		"->6. !setscores <Hayatta Kalanlar> <Enfekteler>"
+	}
+}

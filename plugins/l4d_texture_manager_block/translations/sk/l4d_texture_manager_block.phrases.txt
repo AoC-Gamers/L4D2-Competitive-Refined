@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"sk"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— Odstránený za podvádzanie (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"sk"		"Odstránený za podvádzanie."
+	}
+
+	"TextureMissing"
+	{
+		"sk"		"Chýbajúca klientská premenná: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"sk"		"Neplatná hodnota vrátená za mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"sk"		"Váš klient blokuje dotazy pre mat_texture_list."
+	}
+}

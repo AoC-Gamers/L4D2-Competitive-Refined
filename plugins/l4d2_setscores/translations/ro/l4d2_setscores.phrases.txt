@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"ro"		"Scorul poate fi schimbat doar înainte de începerea rundei (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"ro"		"Utilizare: sm_setscores <Supraviețuitori> <Infectați>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"ro"		"Spectatorii nu pot vota pe scoruri."
+	}
+
+	"TooFewPlayers"
+	{
+		"ro"		"Nu pot începe votul, nu sunt destui jucători."
+	}
+
+	"VoteUnavailable"
+	{
+		"ro"		"Scor — Votul nu este disponibil în acest moment."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"ro"		"{default}Scor: {olive}{1} {default}({green}Supraviețuitori{default}) - {olive}{2} {default}({green}Infectați{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ro"		"{default}Vot · Rezultat: {olive}{1} {default}({green}Supraviețuitori{default}) - {olive}{2} {default}({green}Infectați{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ro"		"Schimbă scorul: {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"ro"		"Actualizarea scorurilor…"
+	}
+}

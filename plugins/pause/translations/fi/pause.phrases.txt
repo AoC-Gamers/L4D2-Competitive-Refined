@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"fi"		"{olive}%N {default}— Lataus suoritettu"
+	}
+
+	"PauseCommand"
+	{
+		"fi"		"{olive}%N {blue}— TAUKO{default}."
+	}
+
+	"PauseAction"
+	{
+		"fi"		"{red}TAUKO"
+	}
+
+	"PauseDelay"
+	{
+		"fi"		"{blue}TAUKO{default}: {olive}%d"
+	}
+
+	"ServerPaused"
+	{
+		"fi"		"{default}Palvelija keskeytti pelin."
+	}
+
+	"ForcePause"
+	{
+		"fi"		"{green}Pakotettu tauko {default}— {blue}Admin {default}({olive}%N{default})"
+	}
+
+	"UnpauseSurvivors"
+	{
+		"fi"		"{olive}%N%s{default} — {blue}%s{default}: Valmis."
+	}
+
+	"UnpauseInfected"
+	{
+		"fi"		"{olive}%N%s{default} — {red}%s{default}: Valmis."
+	}
+
+	"UnpauseInitiator"
+	{
+		"fi"		"{olive}%N {default}(Tauon pyytäjä): {green}Valmis{default}."
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"fi"		"{olive}Molemmat joukkueet ovat valmiina{default}. {green}Odotetaan ylläpitäjän vahvistusta{default}."
+	}
+
+	"UnreadySurvivors"
+	{
+		"fi"		"{olive}%N%s{default} — {blue}%s{default}: Ei valmis."
+	}
+
+	"UnreadyInfected"
+	{
+		"fi"		"{olive}%N%s{default} — {red}%s{default}: Ei valmis."
+	}
+
+	"UnreadyInitiator"
+	{
+		"fi"		"{olive}%N {default}(Tauon pyytäjä): {green}Ei valmis{default}."
+	}
+
+	"AsInitiator"
+	{
+		"fi"		" {default}({green}Tauon pyytäjä{default})"
+	}
+
+	"ServerResume"
+	{
+		"fi"		"{default}Palvelin — Peli jatkuu."
+	}
+
+	"ForceUnpause"
+	{
+		"fi"		"{olive}%N {default}— Peli jatkuu."
+	}
+
+	"PauseLimit"
+	{
+		"fi"		"Olet käyttänyt kaikki tauot."
+	}
+
+	"PauseDeferred"
+	{
+		"fi"		"{red}Tauko alkaa, kun selviytyjä on autettu ylös."
+	}
+
+	"PausePreventSpawn"
+	{
+		"fi"		"{red}TAUKO{default} — Spawn: Pois käytöstä."
+	}
+
+	"PanelShow"
+	{
+		"fi"		"{blue}Paneeli aktivoitu.{default}"
+	}
+
+	"PanelHide"
+	{
+		"fi"		"{red}Paneeli pois päältä.{default}"
+	}
+
+	"PanelSlots"
+	{
+		"fi"		"▸ Palvelin: %s\n▸ Paikat: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"fi"		"▸ %d.%m.%Y - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"fi"		"▸ Joukkueiden valmius"
+	}
+
+	"RequireAdmin"
+	{
+		"fi"		"->0. Vain ylläpitäjä voi jatkaa peliä"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"fi"		"->1. Selviytyjät: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"fi"		"->1. Selviytyjät: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"fi"		"->2. Tartunnan saaneet: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"fi"		"->2. Tartunnan saaneet: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"fi"		"->0. Tauon pyytäjä: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"fi"		"->0. Tauon pyytäjä: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"fi"		"▸ Palvelin · TAUKO"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"fi"		"▸ Pakotettu tauko → %s (Admin)"
+	}
+
+	"InitiatorPause"
+	{
+		"fi"		"▸ Tauon pyytäjä → %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"fi"		"▸ Kesto: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"fi"		"Peruuta: {olive}!unready{default}"
+	}
+
+	"GameisLive"
+	{
+		"fi"		"Peli jatkuu!"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"fi"		"{blue}Peli jatkuu{default}: {olive}%d{default}…"
+	}
+
+	"CountdownCancelled"
+	{
+		"fi"		"{olive}%N{default} — Lähtölaskenta peruttu!"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"fi"		"Katsojat eivät voi aloittaa äänestystä."
+	}
+
+	"CallvoteNoExploit"
+	{
+		"fi"		"Odottakaa pari sekuntia ennen äänestystä."
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"fi"		"Et voi poistaa ylläpitäjiä palvelimesta."
+	}
+
+	"PanelPlayers"
+	{
+		"fi"		"▸ Palvelin: %s\n▸ Pelaajat: %d"
+	}
+
+	"PanelConfig"
+	{
+		"fi"		"▸ Config: %s"
+	}
+
+	"PanelResuming"
+	{
+		"fi"		"▸ Peli jatkuu: %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"fi"		"Selviytyjät"
+	}
+
+	"SideInfected"
+	{
+		"fi"		"Tartunnan saaneet"
+	}
+
+	"SideSpectator"
+	{
+		"fi"		"Katsoja"
+	}
+
+	"SideUnassigned"
+	{
+		"fi"		"Ei ole määrätty"
+	}
+}

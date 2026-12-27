@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"{red}[{default}Tank Rage{red}]{default}"
+	}
+
+	"SurvivorsRunBack"
+	{
+		"fi"		"Tank — Selviytyjät perääntyvät: {olive}%i{green}%%{default} → Hallinta ⏸: {olive}%0.1f {green}s{default}."
+	}
+}

@@ -1,0 +1,34 @@
+"Phrases"
+{
+	"CoopSlot"
+	{
+		"#format"	"{1:d},{2:d}"
+		"fi"		"[Tankifier] Coop · Tank #{1} | Rajoitusvaatimus: {2}"
+	}
+
+	"NoCoopDecision"
+	{
+		"fi"		"[Tankifier] Coop · Tank — Päätöstä ei ole vielä tehty"
+	}
+
+	"ProfilerUsage"
+	{
+		"fi"		"[SM] Käyttö: sm_tank_witch_debug_profiler <Toistukset>"
+	}
+
+	"RulesReloaded"
+	{
+		"fi"		"[Tankifier] Säännöt uudistetaan seuraavalle mukautukselle (flow)."
+	}
+
+	"RulesMissing"
+	{
+		"fi"		"[Tankifier] Versus — Ei ladattu mukautettuja sääntöjä."
+	}
+
+	"CoopRoster"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:d},{9:d}"
+		"fi"		"[Tankifier] Pelaajat {1}, Indeksi {2}. Seuraava: {3}{4}{5} (Sen jälkeen Tank {6}{7}{8}), Rajoitusvaatimus: {9}"
+	}
+}

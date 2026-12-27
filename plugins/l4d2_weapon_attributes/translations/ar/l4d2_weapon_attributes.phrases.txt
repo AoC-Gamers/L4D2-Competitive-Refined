@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"ar"		"ليس لديك حق الوصول إلى هذه الأوامر."
+	}
+
+	"AttributesUsage"
+	{
+		"ar"		"الاستخدام: sm_weapon_attributes [السلاح]."
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{blue}[{default}Melee · {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{blue}[{default}السلاح · {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"ar"		"اسم سلاح غير صالح: {1}."
+	}
+
+	"Damage"
+	{
+		"ar"		"الضرر"
+	}
+
+	"Bullets"
+	{
+		"ar"		"رصاصات"
+	}
+
+	"Clip Size"
+	{
+		"ar"		"سعة المخزن"
+	}
+
+	"Default Clip"
+	{
+		"ar"		"الحجم الافتراضي للمجلة"
+	}
+
+	"Bucket"
+	{
+		"ar"		"خانة السلاح"
+	}
+
+	"Tier"
+	{
+		"ar"		"السلاح (Tier)"
+	}
+
+	"Max player speed"
+	{
+		"ar"		"السرعة القصوى للاعب"
+	}
+
+	"Spread per shot"
+	{
+		"ar"		"تشتت الرصاص / طلقة"
+	}
+
+	"Max spread"
+	{
+		"ar"		"تشتت الرصاص (max)"
+	}
+
+	"Spread decay"
+	{
+		"ar"		"تشتت الرصاص ↓ / s"
+	}
+
+	"Min ducking spread"
+	{
+		"ar"		"تشتت الرصاص (min, قرفصاء)"
+	}
+
+	"Min standing spread"
+	{
+		"ar"		"تشتت الرصاص (min, وقوف)"
+	}
+
+	"Min in air spread"
+	{
+		"ar"		"تشتت الرصاص (min, في الهواء)"
+	}
+
+	"Max movement spread"
+	{
+		"ar"		"تشتت الرصاص (max, أثناء الحركة)"
+	}
+
+	"Penetration num layers"
+	{
+		"ar"		"عدد الطبقات التي تم اختراقها"
+	}
+
+	"Penetration power"
+	{
+		"ar"		"قوة الاختراق"
+	}
+
+	"Penetration max dist"
+	{
+		"ar"		"أقصى مسافة اختراق"
+	}
+
+	"Char penetration max dist"
+	{
+		"ar"		"أقصى مسافة اختراق من خلال الحروف"
+	}
+
+	"Range"
+	{
+		"ar"		"المدى"
+	}
+
+	"Range modifier"
+	{
+		"ar"		"المدى (×)"
+	}
+
+	"Cycle time"
+	{
+		"ar"		"الوقت بين اللقطات"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"ar"		"تشتت الرصاص ↕"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"ar"		"تشتت الرصاص ↔"
+	}
+
+	"Vertical punch"
+	{
+		"ar"		"الارتداد ↕"
+	}
+
+	"Horizontal punch"
+	{
+		"ar"		"الارتداد ↔"
+	}
+
+	"Gain range"
+	{
+		"ar"		"المدى (+)"
+	}
+
+	"Reload duration"
+	{
+		"ar"		"إعادة التلقيم · الوقت"
+	}
+
+	"Tank damage multiplier"
+	{
+		"ar"		"Tank · مضاعف الضرر"
+	}
+
+	"Reload duration multiplier"
+	{
+		"ar"		"مضاعف وقت إعادة التحميل"
+	}
+
+	"Damage flags"
+	{
+		"ar"		"الضرر (flags)"
+	}
+
+	"Rumble effect"
+	{
+		"ar"		"تأثير الهزات"
+	}
+
+	"Decapitates"
+	{
+		"ar"		"يمكن أن يقطع رأسه"
+	}
+
+	"Refire delay"
+	{
+		"ar"		"التأخير بين اللقطات"
+	}
+
+	"Weapon idle time"
+	{
+		"ar"		"وقت التوقف عن استخدام السلاح"
+	}
+
+	"AttrTrue"
+	{
+		"ar"		"نعم"
+	}
+
+	"AttrFalse"
+	{
+		"ar"		"لا"
+	}
+}

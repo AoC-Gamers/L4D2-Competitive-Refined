@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"BhopAll"
+	{
+		"fi"		"BHop: Kaikki saavat!"
+	}
+
+	"SurvivorsAllowed"
+	{
+		"fi"		"BHop (Selviytyjät): Käytössä"
+	}
+
+	"SurvivorsBlocked"
+	{
+		"fi"		"BHop (Selviytyjät): Pois käytöstä"
+	}
+
+	"InfectedAllowed"
+	{
+		"#format"	"{1:s}"
+		"fi"		"[Tartunnan saaneet] BHop ({1}): Käytössä"
+	}
+
+	"InfectedBlocked"
+	{
+		"#format"	"{1:s}"
+		"fi"		"[Tartunnan saaneet] BHop ({1}): Pois käytöstä"
+	}
+}

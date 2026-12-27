@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"ua"		"Оцінки можуть бути змінені тільки до початку раунду (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"ua"		"Використання: sm_setscores <Вцілілі> <Заражені>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"ua"		"Глядачі не можуть голосувати за результат."
+	}
+
+	"TooFewPlayers"
+	{
+		"ua"		"Не можна почати голосування."
+	}
+
+	"VoteUnavailable"
+	{
+		"ua"		"Рахунок — Голосування наразі недоступно."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"ua"		"{default}Рахунок: {olive}{1} {default}({green}Вцілілі{default}) - {olive}{2} {default}({green}Заражені{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ua"		"{default}Голосування · Результат: {olive}{1} {default}({green}Вцілілі{default}) - {olive}{2} {default}({green}Заражені{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ua"		"Змінить результат: {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"ua"		"Оновлення результатів…"
+	}
+}

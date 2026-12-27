@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"{red}[{default}Tank 控制條{red}]{default}"
+	}
+
+	"SurvivorsRunBack"
+	{
+		"zho"		"倖存者每後退 {olive}%i{green}%%{default}，Tank 的控制條就會凍結 {olive}%0.1f{green} 秒{default}。"
+	}
+}

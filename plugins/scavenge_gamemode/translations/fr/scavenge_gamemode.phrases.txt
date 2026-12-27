@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fr"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"fr"		"Scavenge — Sélection de mode désactivée"
+	}
+
+	"GameMode"
+	{
+		"fr"		"Cette commande n'est disponible qu'en Scavenge."
+	}
+
+	"MenuTitle"
+	{
+		"fr"		"Mode de jeu:"
+	}
+
+	"ModeNoSupported"
+	{
+		"fr"		"Mode de jeu non pris en charge"
+	}
+
+	"Error_InvalidMode"
+	{
+		"fr"		"Erreur: Mode de jeu invalide"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"fr"		"Mode modifié à: {blue}{1}{default}"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"fr"		"Modifier le mode de jeu → {1}?"
+	}
+
+	"VoteSpect"
+	{
+		"fr"		"Les spectateurs ne peuvent pas voter sur le nombre de tours."
+	}
+
+	"VoteInProgress"
+	{
+		"fr"		"Un vote est déjà en cours."
+	}
+
+	"MatchInProgress"
+	{
+		"fr"		"Vous ne pouvez pas commencer un vote pendant le match."
+	}
+
+	"Usage"
+	{
+		"fr"		"Utilisation:"
+	}
+
+	"NoAccess"
+	{
+		"fr"		"Vous n'avez pas accès à cette commande."
+	}
+
+	"VotePassed"
+	{
+		"fr"		"Modifier le mode de jeu…"
+	}
+}

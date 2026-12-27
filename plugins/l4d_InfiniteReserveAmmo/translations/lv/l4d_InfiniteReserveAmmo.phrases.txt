@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"ReloadM60"
+	{
+		"lv"		"M60 — Jūs varat to paņemt un pārkraut."
+	}
+}

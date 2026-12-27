@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.10 — 2026-12-26
+
+- Add 27 languages for all 270 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 1.2.9 — 2026-12-26
 
 - Localize command replies, skill events, mode names and damage summaries for each recipient. Install the updated translations with the plugin.

@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"las"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"las"		"{red}Apareció el Tank.{default} Se {olive}congelan{default} los puntos de distancia."
+	}
+
+	"unfreeze"
+	{
+		"las"		"{red}Murió el Tank.{default} Se {olive}reactiva{default} el puntaje por distancia."
+	}
+
+	"saferoom"
+	{
+		"las"		"{red}Los supervivientes{default} llegaron al refugio. Se {olive}reactiva{default} el puntaje por distancia."
+	}
+}

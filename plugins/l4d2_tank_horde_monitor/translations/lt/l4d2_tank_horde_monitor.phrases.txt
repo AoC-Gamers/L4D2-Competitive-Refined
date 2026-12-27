@@ -1,0 +1,32 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"<{olive}Orda{default}>"
+	}
+
+	"TankPlay"
+	{
+		"lt"		"Tank — {blue}Orda sustojo{default}. Atstumas iki būrio sugrįžimo: {blue}%0.1f%%{default}."
+	}
+
+	"UntilHordeStarts"
+	{
+		"lt"		"Atstumas iki ordos pradžios: {blue}%0.1f%%{default}…"
+	}
+
+	"HordeResumed"
+	{
+		"lt"		"{blue}Hordos sugrįžo{default} ({green}%i%%{default}). Prasidedant jis stipresnis."
+	}
+
+	"HordeStrength"
+	{
+		"lt"		"Hordos stiprumas: {green}%i%%{default}…"
+	}
+
+	"HordeVeryStrength"
+	{
+		"lt"		"{red}Išgyvenę per toli nuėjo{default}. Hordos stiprumas: {green}100%%{default}!"
+	}
+}

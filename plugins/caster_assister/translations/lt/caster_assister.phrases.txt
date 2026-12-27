@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"SetSpeedUsage"
+	{
+		"lt"		"Naudojimas: sm_set_specspeed_multi # (Savarankiška vertė: 1.0)"
+	}
+
+	"IncrementUsage"
+	{
+		"lt"		"Naudojimas: sm_set_specspeed_increment # (Savarankiška vertė: 0.1)"
+	}
+
+	"VerticalUsage"
+	{
+		"lt"		"Naudojimas: sm_set_vertical_increment # (Savarankiška vertė: 450.0)"
+	}
+}

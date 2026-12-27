@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"LagCompPrinted"
+	{
+		"#format"	"{1:s}"
+		"tr"		"[{1}] Lagcomp: Ayrıntılar için sunucu konsolunu kontrol edin."
+	}
+}

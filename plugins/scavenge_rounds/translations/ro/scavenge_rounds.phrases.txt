@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ro"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"ro"		"Scavenge — Vot (Rundă): Dezactivat"
+	}
+
+	"IsScavengeMode"
+	{
+		"ro"		"Această comandă este disponibilă doar în Scavenge."
+	}
+
+	"RoundsEquals"
+	{
+		"ro"		"Rundă ×: %d"
+	}
+
+	"GameMode"
+	{
+		"ro"		"Această comandă este disponibilă doar în Scavenge."
+	}
+
+	"InvalidRounds"
+	{
+		"ro"		"Numărul de gloanţe invalide (1, 3, 5)."
+	}
+
+	"VoteSpect"
+	{
+		"ro"		"Spectatorii nu pot vota pentru numărul de runde."
+	}
+
+	"VoteInProgress"
+	{
+		"ro"		"Un vot este deja în desfăşurare."
+	}
+
+	"MatchInProgress"
+	{
+		"ro"		"Nu puteţi începe votul în timpul meciului."
+	}
+
+	"Question"
+	{
+		"ro"		"Schimbă numărul de gloanţe → %d?"
+	}
+
+	"VotePassed"
+	{
+		"ro"		"Schimbarea numărului de runde…"
+	}
+
+	"MatchRestarted"
+	{
+		"ro"		"Meciul reîncepe în: {blue}%d{default}"
+	}
+}

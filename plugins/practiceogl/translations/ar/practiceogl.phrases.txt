@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ar"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"ar"		"الاستخدام"
+	}
+
+	"ShowItems"
+	{
+		"ar"		"تحقق من جهاز التحكم الخاص بك لقائمة العناصر"
+	}
+
+	"ItemsInfo"
+	{
+		"ar"		"عنصر:\nيمكنك حذف البديل 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"ar"		"تحقق من وحدة التحكم الخاصة بك لقائمة الطبقات المصابة"
+	}
+
+	"InfectedInfo"
+	{
+		"ar"		"فئات المصابين المتاحة:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"ar"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"ar"		"يجب أن تكون في اللعبة."
+	}
+
+	"ClientNotInTeam"
+	{
+		"ar"		"فريق مطلوب: الناجون."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"ar"		"لقد تلقيت: {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"ar"		"لا يمكنك تحديد وحدة التحكم كهدف."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"ar"		"اللاعب يجب أن يكون في اللعبة."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"ar"		"فريق مطلوب: الناجون."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"ar"		"تم استلامها من وحدة التحكم: {olive}{1}{default}."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"ar"		"فريق مطلوب: الناجون."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"ar"		"ظهر: {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"ar"		"<عنصر>"
+	}
+
+	"SpawnClass"
+	{
+		"ar"		"<المصابون>"
+	}
+}

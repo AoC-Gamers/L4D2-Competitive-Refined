@@ -1,0 +1,90 @@
+"Phrases"
+{
+	"ModeLoading"
+	{
+		"el"		"Confogl: Λειτουργία παιχνιδιού — Φόρτωση. Συνδεθείτε ξανά σε λίγα δευτερόλεπτα."
+	}
+
+	"MatchLoaded"
+	{
+		"el"		"{blue}[{default}Confogl{blue}]{default} Η λειτουργία φορτώθηκε!"
+	}
+
+	"ChangingMap"
+	{
+		"#format"	"{1:s}"
+		"el"		"{blue}[{default}Confogl{blue}]{default} Χάρτης: {green}{1}{default}!"
+	}
+
+	"RestartingMap"
+	{
+		"el"		"{blue}[{default}Confogl{blue}]{default} Επανεκκίνηση χάρτη!"
+	}
+
+	"ManagerRequired"
+	{
+		"el"		"{blue}[{default}Confogl{blue}]{default} Απαιτείται για να φορτώσετε ή να αλλάξετε τη λειτουργία παιχνιδιού: {olive}plugin_manager.smx{default}."
+	}
+
+	"MatchUnloaded"
+	{
+		"el"		"{blue}[{default}Confogl{blue}]{default} Η λειτουργία απενεργοποιήθηκε!"
+	}
+
+	"LoadingProfile"
+	{
+		"#format"	"{1:s}"
+		"el"		"{blue}[{default}Confogl{blue}]{default} Φόρτωση '{olive}{1}{default}'."
+	}
+
+	"ProfileUsage"
+	{
+		"el"		"[Confogl] Προσδιορίστε μια διαμόρφωση και προαιρετικά ένα χάρτη."
+	}
+
+	"ProfileNotFound"
+	{
+		"#format"	"{1:s}"
+		"el"		"[Confogl] Δεν βρέθηκε διαμόρφωση: {1}"
+	}
+
+	"MapNotFound"
+	{
+		"#format"	"{1:s}"
+		"el"		"[Confogl] Χάρτης δεν βρέθηκε: {1}"
+	}
+
+	"LobbyUnreserved"
+	{
+		"el"		"[Confogl] Ακυρώνεται η κράτηση στην είσοδο."
+	}
+
+	"TrackingInactive"
+	{
+		"el"		"[Confogl] Η παρακολούθηση των μεταβλητών του διακομιστή απενεργοποιήθηκε."
+	}
+
+	"TrackedCount"
+	{
+		"#format"	"{1:d}"
+		"el"		"[Confogl] Εξαναγκαστικές ρυθμίσεις διακομιστή (CVars: {1})"
+	}
+
+	"TrackedValues"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"[Confogl] CVar: {1} | Απαιτούμενη τιμή: {2} | Τρέχουσα αξία: {3}"
+	}
+
+	"MoreCVars"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"[Confogl] Δείξε περισσότερες ρυθμίσεις διακομιστή: {1} {2}"
+	}
+
+	"TrackedChanged"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"{blue}[{default}Confogl{blue}]{default} Αλλαγή ρυθμίσεων διακομιστή: {green}{1}{default} ({blue}{2}{default} → {blue}{3}{default})"
+	}
+}

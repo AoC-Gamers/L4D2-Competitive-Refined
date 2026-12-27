@@ -1,0 +1,373 @@
+"Phrases"
+{
+	"on"
+	{
+		"tr"		"{blue}Açık{default}"
+	}
+
+	"off"
+	{
+		"tr"		"{red}Kapalı{default}"
+	}
+
+	"Tag"
+	{
+		"tr"		"[{olive}HUD{default}]"
+	}
+
+	"Notify_SpechudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"tr"		"{1} HUD (İzleyiciler): {2}"
+	}
+
+	"Notify_SpechudStateOn"
+	{
+		"tr"		"[{olive}HUD{default}] İzleyiciler: {blue}Açık{default}"
+	}
+
+	"Notify_SpechudStateOff"
+	{
+		"tr"		"[{olive}HUD{default}] İzleyiciler: {red}Kapalı{default}"
+	}
+
+	"Notify_TankhudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"tr"		"{1} Tank HUD: {2}"
+	}
+
+	"Notify_TankhudStateOn"
+	{
+		"tr"		"[{olive}HUD{default}] Tank: {blue}Açık{default}"
+	}
+
+	"Notify_TankhudStateOff"
+	{
+		"tr"		"[{olive}HUD{default}] Tank: {red}Kapalı{default}"
+	}
+
+	"Notify_SpechudUsage"
+	{
+		"tr"		"[{olive}HUD{default}] İzleyiciler (Açık / Kapalı): {green}!spechud{default}"
+	}
+
+	"Notify_TankhudUsage"
+	{
+		"tr"		"[{olive}HUD{default}] Tank (Açık / Kapalı): {green}!tankhud{default}"
+	}
+
+	"Spechud_SurvivorsScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"tr"		"->1. Hayatta Kalanlar [{1}/{2}]"
+	}
+
+	"Spechud_SurvivorsVersusLive"
+	{
+		"#format"	"{1:i}"
+		"tr"		"->1. Hayatta Kalanlar [{1}]"
+	}
+
+	"Spechud_SurvivorsVersus"
+	{
+		"#format"	"{1:i}"
+		"tr"		"->1. Hayatta Kalanlar [{1}]"
+	}
+
+	"Spechud_InfectedScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"tr"		"->2. Enfekteler [{1}/{2}]"
+	}
+
+	"Spechud_InfectedVersus"
+	{
+		"#format"	"{1:i}"
+		"tr"		"->2. Enfekteler [{1}]"
+	}
+
+	"Spechud_TankHeader"
+	{
+		"tr"		"->3. Tank"
+	}
+
+	"Spechud_GameRoundScavenge"
+	{
+		"#format"	"{1:s},{2:i}"
+		"tr"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_GameRoundVersus"
+	{
+		"#format"	"{1:s},{2:i}"
+		"tr"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_BestOf"
+	{
+		"#format"	"{1:i}"
+		"tr"		"BO{1}"
+	}
+
+	"Spechud_NoSI"
+	{
+		"tr"		"SI — Aktif değil"
+	}
+
+	"Spechud_ServerHeader"
+	{
+		"#format"	"{1:s},{2:i},{3:i},{4:i}"
+		"tr"		"Sunucu: {1} [Yerler {2}/{3} | {4}T]"
+	}
+
+	"Spechud_AccumulatedTime"
+	{
+		"tr"		"> Toplanan Zaman"
+	}
+
+	"Spechud_OpponentDuration"
+	{
+		"tr"		"> Muhalif Süre"
+	}
+
+	"Spechud_TankHudTitle"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{1} :: Tank HUD"
+	}
+
+	"Spechud_ControlPlayer"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"Kontrol : {1} ({2})"
+	}
+
+	"Spechud_ControlAI"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Kontrol : AI ({1})"
+	}
+
+	"Spechud_HealthDead"
+	{
+		"tr"		"Can  : Ölü"
+	}
+
+	"Spechud_HealthValue"
+	{
+		"#format"	"{1:i},{2:i}"
+		"tr"		"Can  : {1} / {2}%"
+	}
+
+	"Spechud_FrustrationValue"
+	{
+		"#format"	"{1:i}"
+		"tr"		"Kontrol : {1}%"
+	}
+
+	"Spechud_FrustrationAI"
+	{
+		"tr"		"Kontrol : AI"
+	}
+
+	"Spechud_NetworkValue"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"tr"		"Ağ: {1}ms / lerp {2:.0f}"
+	}
+
+	"Spechud_NetworkValueNoLerp"
+	{
+		"#format"	"{1:i}"
+		"tr"		"Ağ: {1}ms"
+	}
+
+	"Spechud_NetworkAI"
+	{
+		"tr"		"Ağ: AI"
+	}
+
+	"Spechud_OnFireValue"
+	{
+		"#format"	"{1:i}"
+		"tr"		"Yanıyor : {1}s"
+	}
+
+	"Spechud_SurvivorHanging"
+	{
+		"#format"	"{1:s},{2:i}"
+		"tr"		"{1}: <{2}HP@Kenarda asılı>"
+	}
+
+	"Spechud_SurvivorIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s},{5:i}"
+		"tr"		"{1}: <{2}HP@{3}> [{4} {5}]"
+	}
+
+	"Spechud_SurvivorBleeding"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"tr"		"{1}: {2}HP{3} [{4}]"
+	}
+
+	"Spechud_SurvivorBleedingIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"tr"		"{1}: {2}HP ({3}) [{4}]"
+	}
+
+	"Spechud_InfectedDead"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{1}: Ölü"
+	}
+
+	"Spechud_InfectedDeadSpawn"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{1}: Ölü ({2})"
+	}
+
+	"Spechud_InfectedGhostHealth"
+	{
+		"#format"	"{1:s},{2:s},{3:i}"
+		"tr"		"{1}: {2} (Ghost@{3}HP)"
+	}
+
+	"Spechud_InfectedGhost"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{1}: {2} (Ghost)"
+	}
+
+	"Spechud_CooldownSuffix"
+	{
+		"#format"	"{1:i}"
+		"tr"		"{1}s"
+	}
+
+	"Spechud_InfectedOnFire"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"tr"		"{1}: {2} ({3}HP) [Yanıyor]{4}"
+	}
+
+	"Spechud_InfectedAlive"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"tr"		"{1}: {2} ({3}HP){4}"
+	}
+
+	"Spechud_HybridStats"
+	{
+		"#format"	"{1:d},{2:.0f},{3:d},{4:.0f},{5:d},{6:.0f}"
+		"tr"		"> HB: {1} <{2:.0f}%%> | DB: {3} <{4:.0f}%%> | Haplar: {5} <{6:.0f}%%>"
+	}
+
+	"Spechud_HybridLegacyStats"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"tr"		"> HB: {1} <{2:.0f}%%>"
+	}
+
+	"Spechud_BonusValue"
+	{
+		"#format"	"{1:d},{2:.1f}"
+		"tr"		"> Bonus: {1} <{2:.1f}%%>"
+	}
+
+	"Spechud_DistanceValue"
+	{
+		"#format"	"{1:d}"
+		"tr"		"> Uzaklık: {1}"
+	}
+
+	"Spechud_BossFlowTank"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Tank: {1}"
+	}
+
+	"Spechud_BossFlowWitch"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Witch: {1}"
+	}
+
+	"Spechud_BossFlowCurrent"
+	{
+		"#format"	"{1:i}"
+		"tr"		"İlerleme: {1}%"
+	}
+
+	"Spechud_BossFlowStatic"
+	{
+		"tr"		"Sabit"
+	}
+
+	"Spechud_BossFlowEvent"
+	{
+		"tr"		"Etkinlik"
+	}
+
+	"Spechud_TankSelection"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Tank: {1}"
+	}
+
+	"Spechud_NextStats"
+	{
+		"#format"	"{1:i},{2:i},{3:i}"
+		"tr"		"> Kalıcı: {1} | Geçici: {2} | Haplar: {3}"
+	}
+
+	"Spechud_SurvivorDead"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{1}: Ölü"
+	}
+
+	"Spechud_Spawning"
+	{
+		"tr"		"Doğuyor…"
+	}
+
+	"Spechud_TankPassNative"
+	{
+		"tr"		"Devredilmedi"
+	}
+
+	"Spechud_TankPass1"
+	{
+		"tr"		"Devir #1"
+	}
+
+	"Spechud_TankPass2"
+	{
+		"tr"		"Devir #2"
+	}
+
+	"Spechud_TankPass3"
+	{
+		"tr"		"Devir #3"
+	}
+
+	"Spechud_TankPassN"
+	{
+		"#format"	"{1:i}"
+		"tr"		"Devir #{1}"
+	}
+
+	"Spechud_Ordinal1"
+	{
+		"tr"		"Incap 1"
+	}
+
+	"Spechud_Ordinal2"
+	{
+		"tr"		"Incap 2"
+	}
+}

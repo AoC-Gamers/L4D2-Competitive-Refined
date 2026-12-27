@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ua"		"{default}[{olive}Зброя · Максимальна{default}]"
+	}
+
+	"Full"
+	{
+		"ua"		"Досягнуто ліміт групи зброї: {green}%d{default}!"
+	}
+}

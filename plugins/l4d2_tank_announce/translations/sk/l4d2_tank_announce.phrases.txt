@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sk"		"{red}[{default}!{red}]"
+	}
+
+	"Spawned"
+	{
+		"sk"		"{olive}Tank {default}— V hre ({red}Ovládanie: %s{default})!"
+	}
+
+	"Spawned2"
+	{
+		"sk"		"{olive}Tank {default}— V hre ({red}Ovládanie: %N{default})!"
+	}
+}

@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ar"		"[{olive}!{default}]"
+	}
+
+	"WrongTeamDuringOrganization"
+	{
+		"ar"		"{green}يتم تشكيل فرق{default}. ابق في وضع المشاهد."
+	}
+
+	"TeamsOrganizationFinished"
+	{
+		"ar"		"{green}لقد انتهى وقت تنظيم الفرق{default}."
+	}
+
+	"WaitingForSurvivorsList"
+	{
+		"ar"		"لاعبون مفقودون ({blue}الناجون{default}): {blue}%s{default}."
+	}
+
+	"WaitingForInfectedList"
+	{
+		"ar"		"لاعبون مفقودون ({red}المصابون{default}): {red}%s{default}."
+	}
+
+	"MissingSurvivorsAfterOrganization"
+	{
+		"ar"		"لا يزال اللاعبون مفقودين ({blue}الناجون{default}): {blue}%s{default}."
+	}
+
+	"MissingInfectedAfterOrganization"
+	{
+		"ar"		"لا يزال اللاعبون مفقودين ({red}المصابون{default}): {red}%s{default}."
+	}
+}

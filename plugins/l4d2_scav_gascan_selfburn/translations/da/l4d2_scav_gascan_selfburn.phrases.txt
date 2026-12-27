@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"da"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"da"		"Brændstofbeholder uden for spilleområdet: {orange}I brand{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"da"		"Brændstofbeholder uden for spilleområdet: {orange}I brand{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"da"		"{orange}Grænseværdi nået{default}. Ingen brændstofbeholdere vil blive sat i brand."
+	}
+}

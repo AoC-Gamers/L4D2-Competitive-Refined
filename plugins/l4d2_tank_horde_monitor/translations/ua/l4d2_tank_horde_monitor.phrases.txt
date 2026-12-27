@@ -1,0 +1,32 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ua"		"<{olive}Орда{default}>"
+	}
+
+	"TankPlay"
+	{
+		"ua"		"Tank — {blue}Орда зупинилася{default}. Відстань до повернення орди: {blue}%0.1f%%{default}."
+	}
+
+	"UntilHordeStarts"
+	{
+		"ua"		"Відстань до початку орди: {blue}%0.1f%%{default}…"
+	}
+
+	"HordeResumed"
+	{
+		"ua"		"{blue}Орда повернулася{default} ({green}%i%%{default}). Просування робить його сильнішим."
+	}
+
+	"HordeStrength"
+	{
+		"ua"		"Сила орди: {green}%i%%{default}…"
+	}
+
+	"HordeVeryStrength"
+	{
+		"ua"		"{red}Останні затягнулися{default}. Сила орди: {green}100%%{default}!"
+	}
+}

@@ -28,7 +28,7 @@ public Plugin myinfo =
 	name = "Coinflip",
 	author = "purpletreefactory, epilimic",
 	description = "purpletreefactory's version of coinflip",
-	version = "1.1.3",
+	version = "1.1.4",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 

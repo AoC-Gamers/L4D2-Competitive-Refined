@@ -1,0 +1,52 @@
+"Phrases"
+{
+	"TagRage"
+	{
+		"zho"		"{red}<{default}Tank 控制條{red}>"
+	}
+
+	"Refilled"
+	{
+		"zho"		"{green}%N{default} 的{olive}控制條{red}已回滿{default}"
+	}
+
+	"RefilledBot"
+	{
+		"zho"		"{olive}控制條{red}已回滿{default}"
+	}
+
+	"TagSelection"
+	{
+		"zho"		"{red}<{default}Tank 選擇{red}>"
+	}
+
+	"YouBecomeTank"
+	{
+		"zho"		"{green}你{default}將操控 {red}Tank{default}！"
+	}
+
+	"BecomeTank"
+	{
+		"zho"		"{olive}%N {default}將成為 {red}Tank！"
+	}
+
+	"TagControl"
+	{
+		"zho"		"{green}[{olive}Tank 控制{green}]"
+	}
+
+	"InvalidTarget"
+	{
+		"zho"		"{default}目標無效，無法傳遞 Tank。"
+	}
+
+	"NoInfected"
+	{
+		"zho"		"{olive}%N{default} 不在感染者隊，無法傳遞 Tank。"
+	}
+
+	"HintText"
+	{
+		"zho"		"{olive}控制條{red}已回滿{default}"
+	}
+}

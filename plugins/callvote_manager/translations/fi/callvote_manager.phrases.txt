@@ -1,0 +1,211 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"[{olive}CallVote{default}]"
+	}
+
+	"ValidClientOnly"
+	{
+		"fi"		"Vain pelaajat voivat aloittaa äänestyksen."
+	}
+
+	"TryAgain"
+	{
+		"#format"	"{1:i}"
+		"fi"		"Äänestys ei ole käytettävissä {1} s."
+	}
+
+	"ChangeDifficulty"
+	{
+		"#format"	"{1:N},{2:s}"
+		"fi"		"{green}{1}{default} — Äänestys: {olive}Vaihda vaikeustasoa{default}: {green}{2}{default}"
+	}
+
+	"ChangeMission"
+	{
+		"#format"	"{1:N},{2:s}"
+		"fi"		"{green}{1}{default} — Äänestys: {olive}Vaihda kampanja{default}: {green}{2}{default}"
+	}
+
+	"ChangeChapter"
+	{
+		"#format"	"{1:N},{2:s}"
+		"fi"		"{green}{1}{default} — Äänestys: {olive}Muutetaan lukua{default}: {green}{2}{default}"
+	}
+
+	"ChangeAllTalk"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"fi"		"{green}{1}{default} Äänestys aloitettiin {olive}{2}{default}: {green}{3}{default}"
+	}
+
+	"VoteDisabled"
+	{
+		"fi"		"{red}Tämän tyyppinen äänestys on suljettu{default}."
+	}
+
+	"SourceTVKick"
+	{
+		"fi"		"{olive}SourceTV{default}: {red}Tätä robottia ei voi poistaa palvelimesta{default}."
+	}
+
+	"BotKick"
+	{
+		"fi"		"{red}Et voi poistaa robotteja palvelimesta{default}."
+	}
+
+	"KickSelf"
+	{
+		"fi"		"{red}Et voi poistaa itseäsi{default}."
+	}
+
+	"KickDifferentTeam"
+	{
+		"fi"		"{red}Voit äänestää vain pelaajan poistamiseksi omasta joukkueestasi{default}."
+	}
+
+	"Immunity"
+	{
+		"fi"		"{red}Et voi poistaa tätä pelaajaa palvelimesta{default}."
+	}
+
+	"ImmunityTarget"
+	{
+		"#format"	"{1:N}"
+		"fi"		"{1} — {red}Yritin poistaa sinut palvelimesta{default}."
+	}
+
+	"SpecVote"
+	{
+		"fi"		"{olive}Katsojat eivät voi aloittaa äänestystä{default}."
+	}
+
+	"SameDifficulty"
+	{
+		"fi"		"Vaikeus on jo tällä tasolla"
+	}
+
+	"VoteCastAnon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1}{default}: {2}"
+	}
+
+	"VoteCast"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"fi"		"{green}{1}{default} ({olive}{2}{default}): {3}"
+	}
+
+	"InvalidTarget"
+	{
+		"fi"		"Poistettavaksi valittu epäkuntoinen pelaaja"
+	}
+
+	"VoteNotAllowedInGameMode"
+	{
+		"fi"		"Äänestys on kielletty tässä pelitilassa"
+	}
+
+	"KickVote"
+	{
+		"#format"	"{1:N},{2:N}"
+		"fi"		"{green}{1}{default} — Äänestys: {olive}Poista pelaaja:{default} {green}{2}{default}"
+	}
+
+	"RestartVote"
+	{
+		"#format"	"{1:N},{2:s}"
+		"fi"		"{green}{1}{default} — Äänestys: {olive}{2}{default}"
+	}
+
+	"LobbyVote"
+	{
+		"#format"	"{1:N}"
+		"fi"		"{green}{1}{default} — Äänestys: {olive}Takaisin aulaan{default}"
+	}
+
+	"AllTalkLabel"
+	{
+		"fi"		"AllTalk (Käytössä / Pois käytöstä)"
+	}
+
+	"StateEnabled"
+	{
+		"fi"		"Käytössä"
+	}
+
+	"StateDisabled"
+	{
+		"fi"		"Pois käytöstä"
+	}
+
+	"RestartCampaignLabel"
+	{
+		"fi"		"Kampanjan käynnistäminen uudelleen"
+	}
+
+	"RestartRoundLabel"
+	{
+		"fi"		"Aloita kierros uudestaan"
+	}
+
+	"RestartChapterLabel"
+	{
+		"fi"		"Lukua aloitetaan uudelleen"
+	}
+
+	"RestartGameLabel"
+	{
+		"fi"		"Aloita peli uudelleen"
+	}
+
+	"TeamSurvivor"
+	{
+		"fi"		"Selviytyjä"
+	}
+
+	"TeamInfected"
+	{
+		"fi"		"Tartunnan saaneet"
+	}
+
+	"TeamSpectator"
+	{
+		"fi"		"Katsoja"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"{1} | Asennustila: {2} | API-versio: {3}"
+	}
+
+	"LocalizerStart"
+	{
+		"fi"		"Kielitiedostojen muuntaminen…"
+	}
+
+	"LocalizerWait"
+	{
+		"fi"		"Palvelija voi jäätyä hetkeksi."
+	}
+
+	"LocalizerOnce"
+	{
+		"fi"		"Tämä tapahtuu vain kerran."
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"fi"		"Käsiteltävät tiedostot: {1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"fi"		"Se on purettu [{1}/{2}]: {3}"
+	}
+}

@@ -1,0 +1,27 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt_p"		"{default}[{green}!{default}]"
+	}
+
+	"Cvar_Invalid"
+	{
+		"pt_p"		"{default}O comando {olive}c_thirdpersonshoulder{default} pode estar inválido ou protegido."
+	}
+
+	"Cvar_Value1"
+	{
+		"pt_p"		"{default}Para jogar, escreve {olive}c_thirdpersonshoulder 0{default} na tua consola."
+	}
+
+	"Cvar_Invalid_Nocolor"
+	{
+		"pt_p"		"O comando c_thirdpersonshoulder pode estar inválido ou protegido."
+	}
+
+	"Cvar_Value1_Nocolor"
+	{
+		"pt_p"		"Para jogar, escreve c_thirdpersonshoulder 0 na tua consola."
+	}
+}

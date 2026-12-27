@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ua"		"{default}[{green}8Ball{default}]"
+	}
+
+	"Usage"
+	{
+		"ua"		"Використання: !8ball <Питання>"
+	}
+
+	"Asked"
+	{
+		"ua"		"{teamcolor}%N{default} — Питання: {olive}%s{default}"
+	}
+
+	"WithYes"
+	{
+		"ua"		"{olive}Так{default}!"
+	}
+
+	"WithNo"
+	{
+		"ua"		"{red}Ні{default}!"
+	}
+
+	"Yikes"
+	{
+		"ua"		"{red}Ніяк{default}!"
+	}
+
+	"Sure"
+	{
+		"ua"		"Hmm… {olive}Можливо{default}?"
+	}
+
+	"AbsolutelyNot"
+	{
+		"ua"		"LOL, {red}Абсолютно ні{default}!"
+	}
+
+	"Yeah"
+	{
+		"ua"		"{olive}Звичайно{default}!"
+	}
+}

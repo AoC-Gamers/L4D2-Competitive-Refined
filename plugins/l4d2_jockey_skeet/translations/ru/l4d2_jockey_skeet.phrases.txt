@@ -1,0 +1,20 @@
+"Phrases"
+{
+	"JockeyVictim"
+	{
+		"#format"	"{1:N}"
+		"ru"		"{green}★★{default} {olive}{1}{default} → {blue}Skeet{default} → Ты"
+	}
+
+	"JockeyAttacker"
+	{
+		"#format"	"{1:N}"
+		"ru"		"{green}★★{default} Ты → {blue}Skeet{default} → Jockey ({olive}{1}{default})"
+	}
+
+	"JockeyWitness"
+	{
+		"#format"	"{1:N},{2:N}"
+		"ru"		"{green}★★{default} Jockey ({olive}{1}{default}) ← {blue}Skeet{default} ← {olive}{2}{default}"
+	}
+}

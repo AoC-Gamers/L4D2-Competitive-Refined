@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"bg"		"{default}[{olive}Оръжие · Максимум{default}]"
+	}
+
+	"Full"
+	{
+		"bg"		"Достигнат е лимитът на групата оръжия: {green}%d{default}!"
+	}
+}

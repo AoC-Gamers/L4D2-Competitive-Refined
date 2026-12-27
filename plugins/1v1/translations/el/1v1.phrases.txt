@@ -1,0 +1,24 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"el"		"[{olive}1v1{default}]"
+	}
+
+	"HealthRemaining"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"el"		"{red}{1}{default} ({green}{2}{default}) — Υπόλοιπη ζωή: {olive}{3}{default} HP"
+	}
+
+	"HealthRemainingAI"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{blue}[{default}BOT{blue}]{default} {green}{1}{default} — Υπόλοιπη ζωή: {olive}{2}{default} HP"
+	}
+
+	"UMad"
+	{
+		"el"		"Μην ταράζεσαι…"
+	}
+}

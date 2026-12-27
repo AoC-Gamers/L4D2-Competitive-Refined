@@ -1,0 +1,211 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ua"		"[{olive}CallVote{default}]"
+	}
+
+	"ValidClientOnly"
+	{
+		"ua"		"Тільки гравці можуть почати голосування."
+	}
+
+	"TryAgain"
+	{
+		"#format"	"{1:i}"
+		"ua"		"Голосування недоступне {1} s."
+	}
+
+	"ChangeDifficulty"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ua"		"{green}{1}{default} — Голосування: {olive}Змінити складність{default}: {green}{2}{default}"
+	}
+
+	"ChangeMission"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ua"		"{green}{1}{default} — Голосування: {olive}Змінити кампанію{default}: {green}{2}{default}"
+	}
+
+	"ChangeChapter"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ua"		"{green}{1}{default} — Голосування: {olive}Зміна розділу{default}: {green}{2}{default}"
+	}
+
+	"ChangeAllTalk"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"ua"		"{green}{1}{default} розпочалося голосування за {olive}{2}{default}: {green}{3}{default}"
+	}
+
+	"VoteDisabled"
+	{
+		"ua"		"{red}Цей тип голосування відключений{default}."
+	}
+
+	"SourceTVKick"
+	{
+		"ua"		"{olive}SourceTV{default}: {red}Цей бот не може бути видалений з сервера{default}."
+	}
+
+	"BotKick"
+	{
+		"ua"		"{red}Ви не можете видалити ботів з сервера{default}."
+	}
+
+	"KickSelf"
+	{
+		"ua"		"{red}Не можна вигнати самого себе{default}."
+	}
+
+	"KickDifferentTeam"
+	{
+		"ua"		"{red}Ви можете голосувати тільки за вилучення гравця зі своєї команди{default}."
+	}
+
+	"Immunity"
+	{
+		"ua"		"{red}Ви не можете видалити цього гравця з сервера{default}."
+	}
+
+	"ImmunityTarget"
+	{
+		"#format"	"{1:N}"
+		"ua"		"{1} — {red}Спробував видалити вас з сервера{default}."
+	}
+
+	"SpecVote"
+	{
+		"ua"		"{olive}Глядачі не можуть почати голосування{default}."
+	}
+
+	"SameDifficulty"
+	{
+		"ua"		"Важкість вже встановлена на цьому рівні"
+	}
+
+	"VoteCastAnon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ua"		"{olive}{1}{default}: {2}"
+	}
+
+	"VoteCast"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"ua"		"{green}{1}{default} ({olive}{2}{default}): {3}"
+	}
+
+	"InvalidTarget"
+	{
+		"ua"		"Недійсний гравець, обраний для виведення"
+	}
+
+	"VoteNotAllowedInGameMode"
+	{
+		"ua"		"Це голосування відключено в цьому режимі гри"
+	}
+
+	"KickVote"
+	{
+		"#format"	"{1:N},{2:N}"
+		"ua"		"{green}{1}{default} — Голосування: {olive}Вигнати:{default} {green}{2}{default}"
+	}
+
+	"RestartVote"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ua"		"{green}{1}{default} — Голосування: {olive}{2}{default}"
+	}
+
+	"LobbyVote"
+	{
+		"#format"	"{1:N}"
+		"ua"		"{green}{1}{default} — Голосування: {olive}Поверніться до вестибюлю{default}"
+	}
+
+	"AllTalkLabel"
+	{
+		"ua"		"AllTalk (Увімк / Вимк)"
+	}
+
+	"StateEnabled"
+	{
+		"ua"		"Увімк"
+	}
+
+	"StateDisabled"
+	{
+		"ua"		"Вимк"
+	}
+
+	"RestartCampaignLabel"
+	{
+		"ua"		"Відновлення кампанії"
+	}
+
+	"RestartRoundLabel"
+	{
+		"ua"		"Відновити раунд"
+	}
+
+	"RestartChapterLabel"
+	{
+		"ua"		"Відновлення розділу"
+	}
+
+	"RestartGameLabel"
+	{
+		"ua"		"Відновлення гри"
+	}
+
+	"TeamSurvivor"
+	{
+		"ua"		"Виживший"
+	}
+
+	"TeamInfected"
+	{
+		"ua"		"Заражені"
+	}
+
+	"TeamSpectator"
+	{
+		"ua"		"Глядач"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ua"		"{1} | Режим установки: {2} | Версія API: {3}"
+	}
+
+	"LocalizerStart"
+	{
+		"ua"		"Конвертування мовних файлів…"
+	}
+
+	"LocalizerWait"
+	{
+		"ua"		"Сервер може коротко замерзнути."
+	}
+
+	"LocalizerOnce"
+	{
+		"ua"		"Це трапляється тільки один раз."
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"ua"		"Файли для обробки: {1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"ua"		"Розшифровано [{1}/{2}]: {3}"
+	}
+}

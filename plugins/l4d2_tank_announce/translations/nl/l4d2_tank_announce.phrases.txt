@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"nl"		"{red}[{default}!{red}]"
+	}
+
+	"Spawned"
+	{
+		"nl"		"{olive}Tank {default}— In het spel ({red}Besturing: %s{default})!"
+	}
+
+	"Spawned2"
+	{
+		"nl"		"{olive}Tank {default}— In het spel ({red}Besturing: %N{default})!"
+	}
+}

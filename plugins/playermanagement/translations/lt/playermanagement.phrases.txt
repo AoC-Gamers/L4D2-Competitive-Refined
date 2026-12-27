@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"lt"		"{blue}Naudojimas{default}"
+	}
+
+	"NoSnoop"
+	{
+		"lt"		"Tank — {red}Nešnipinėkite kitos komandos{default}!"
+	}
+
+	"BecomeSpectator"
+	{
+		"lt"		"{teamcolor}%N{default} → Žiūrovai!"
+	}
+
+	"WhileCapped"
+	{
+		"lt"		"{red}Negalima pereiti į žiūrovo režimą, kai yra pritvirtintas{default}!"
+	}
+
+	"FixBot"
+	{
+		"lt"		"{teamcolor}%N{default} — Botų skaičiaus reglamentavimas"
+	}
+
+	"FixBotConsole"
+	{
+		"lt"		"Konsolė: {red}Botų skaičiaus reglamentavimas{default}"
+	}
+
+	"ValidTeams"
+	{
+		"lt"		"Komanda: %d = Žiūrovai, %d = Išgyvenusieji, %d = Užkrėstieji"
+	}
+
+	"CouldNotSwitched"
+	{
+		"lt"		"{teamcolor}%N{default} — Negalima pakeisti komandos. Komanda užpildyta arba nėra botų, kuriuos galima pakeisti."
+	}
+
+	"SwapTargets"
+	{
+		"lt"		"<Žaidėjas1> <Žaidėjas2> ... <ŽaidėjasN>"
+	}
+
+	"SwapTeam"
+	{
+		"lt"		"<Komandos numeris>"
+	}
+}

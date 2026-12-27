@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ReloadTime"
+	{
+		"#format"	"{1:f}"
+		"pl"		"[Left4DHooks] Detours — Wczytano ponownie ({1} s)."
+	}
+}

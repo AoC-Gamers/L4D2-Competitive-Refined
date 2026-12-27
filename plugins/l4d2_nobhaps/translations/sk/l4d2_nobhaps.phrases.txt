@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"BhopAll"
+	{
+		"sk"		"BHop: Povolené pre všetkých!"
+	}
+
+	"SurvivorsAllowed"
+	{
+		"sk"		"BHop (Preživší): Zapnuté"
+	}
+
+	"SurvivorsBlocked"
+	{
+		"sk"		"BHop (Preživší): Vypnuté"
+	}
+
+	"InfectedAllowed"
+	{
+		"#format"	"{1:s}"
+		"sk"		"[Nakazení] BHop ({1}): Zapnuté"
+	}
+
+	"InfectedBlocked"
+	{
+		"#format"	"{1:s}"
+		"sk"		"[Nakazení] BHop ({1}): Vypnuté"
+	}
+}

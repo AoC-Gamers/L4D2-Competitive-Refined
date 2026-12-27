@@ -1,0 +1,373 @@
+"Phrases"
+{
+	"on"
+	{
+		"fi"		"{blue}Käytössä{default}"
+	}
+
+	"off"
+	{
+		"fi"		"{red}Pois käytöstä{default}"
+	}
+
+	"Tag"
+	{
+		"fi"		"[{olive}HUD{default}]"
+	}
+
+	"Notify_SpechudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"fi"		"{1} HUD (Katsojat): {2}"
+	}
+
+	"Notify_SpechudStateOn"
+	{
+		"fi"		"[{olive}HUD{default}] Katsojat: {blue}Käytössä{default}"
+	}
+
+	"Notify_SpechudStateOff"
+	{
+		"fi"		"[{olive}HUD{default}] Katsojat: {red}Pois käytöstä{default}"
+	}
+
+	"Notify_TankhudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"fi"		"{1} Tank HUD: {2}"
+	}
+
+	"Notify_TankhudStateOn"
+	{
+		"fi"		"[{olive}HUD{default}] Tank: {blue}Käytössä{default}"
+	}
+
+	"Notify_TankhudStateOff"
+	{
+		"fi"		"[{olive}HUD{default}] Tank: {red}Pois käytöstä{default}"
+	}
+
+	"Notify_SpechudUsage"
+	{
+		"fi"		"[{olive}HUD{default}] Katsojat (Käytössä / Pois käytöstä): {green}!spechud{default}"
+	}
+
+	"Notify_TankhudUsage"
+	{
+		"fi"		"[{olive}HUD{default}] Tank (Käytössä / Pois käytöstä): {green}!tankhud{default}"
+	}
+
+	"Spechud_SurvivorsScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"fi"		"->1. Selviytyjät [{1}/{2}]"
+	}
+
+	"Spechud_SurvivorsVersusLive"
+	{
+		"#format"	"{1:i}"
+		"fi"		"->1. Selviytyjät [{1}]"
+	}
+
+	"Spechud_SurvivorsVersus"
+	{
+		"#format"	"{1:i}"
+		"fi"		"->1. Selviytyjät [{1}]"
+	}
+
+	"Spechud_InfectedScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"fi"		"->2. Tartunnan saaneet [{1}/{2}]"
+	}
+
+	"Spechud_InfectedVersus"
+	{
+		"#format"	"{1:i}"
+		"fi"		"->2. Tartunnan saaneet [{1}]"
+	}
+
+	"Spechud_TankHeader"
+	{
+		"fi"		"->3. Tank"
+	}
+
+	"Spechud_GameRoundScavenge"
+	{
+		"#format"	"{1:s},{2:i}"
+		"fi"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_GameRoundVersus"
+	{
+		"#format"	"{1:s},{2:i}"
+		"fi"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_BestOf"
+	{
+		"#format"	"{1:i}"
+		"fi"		"BO{1}"
+	}
+
+	"Spechud_NoSI"
+	{
+		"fi"		"SI — Ei aktiivisia"
+	}
+
+	"Spechud_ServerHeader"
+	{
+		"#format"	"{1:s},{2:i},{3:i},{4:i}"
+		"fi"		"Palvelin: {1} [Paikat {2}/{3} | {4}T]"
+	}
+
+	"Spechud_AccumulatedTime"
+	{
+		"fi"		"> Kerätty aika"
+	}
+
+	"Spechud_OpponentDuration"
+	{
+		"fi"		"> Vastustajan kesto"
+	}
+
+	"Spechud_TankHudTitle"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{1} :: Tank HUD"
+	}
+
+	"Spechud_ControlPlayer"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"Hallinta : {1} ({2})"
+	}
+
+	"Spechud_ControlAI"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Hallinta : AI ({1})"
+	}
+
+	"Spechud_HealthDead"
+	{
+		"fi"		"Terveys  : Kuollut"
+	}
+
+	"Spechud_HealthValue"
+	{
+		"#format"	"{1:i},{2:i}"
+		"fi"		"Terveys  : {1} / {2}%"
+	}
+
+	"Spechud_FrustrationValue"
+	{
+		"#format"	"{1:i}"
+		"fi"		"Hallinta : {1}%"
+	}
+
+	"Spechud_FrustrationAI"
+	{
+		"fi"		"Hallinta : AI"
+	}
+
+	"Spechud_NetworkValue"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"fi"		"Verkko: {1}ms / lerp {2:.0f}"
+	}
+
+	"Spechud_NetworkValueNoLerp"
+	{
+		"#format"	"{1:i}"
+		"fi"		"Verkko: {1}ms"
+	}
+
+	"Spechud_NetworkAI"
+	{
+		"fi"		"Verkko: AI"
+	}
+
+	"Spechud_OnFireValue"
+	{
+		"#format"	"{1:i}"
+		"fi"		"Tulessa : {1}s"
+	}
+
+	"Spechud_SurvivorHanging"
+	{
+		"#format"	"{1:s},{2:i}"
+		"fi"		"{1}: <{2}HP@Roikkuu reunalla>"
+	}
+
+	"Spechud_SurvivorIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s},{5:i}"
+		"fi"		"{1}: <{2}HP@{3}> [{4} {5}]"
+	}
+
+	"Spechud_SurvivorBleeding"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"fi"		"{1}: {2}HP{3} [{4}]"
+	}
+
+	"Spechud_SurvivorBleedingIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"fi"		"{1}: {2}HP ({3}) [{4}]"
+	}
+
+	"Spechud_InfectedDead"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{1}: Kuollut"
+	}
+
+	"Spechud_InfectedDeadSpawn"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{1}: Kuollut ({2})"
+	}
+
+	"Spechud_InfectedGhostHealth"
+	{
+		"#format"	"{1:s},{2:s},{3:i}"
+		"fi"		"{1}: {2} (Ghost@{3}HP)"
+	}
+
+	"Spechud_InfectedGhost"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{1}: {2} (Ghost)"
+	}
+
+	"Spechud_CooldownSuffix"
+	{
+		"#format"	"{1:i}"
+		"fi"		"{1}s"
+	}
+
+	"Spechud_InfectedOnFire"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"fi"		"{1}: {2} ({3}HP) [Tulessa]{4}"
+	}
+
+	"Spechud_InfectedAlive"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"fi"		"{1}: {2} ({3}HP){4}"
+	}
+
+	"Spechud_HybridStats"
+	{
+		"#format"	"{1:d},{2:.0f},{3:d},{4:.0f},{5:d},{6:.0f}"
+		"fi"		"> HB: {1} <{2:.0f}%%> | DB: {3} <{4:.0f}%%> | Pillerit: {5} <{6:.0f}%%>"
+	}
+
+	"Spechud_HybridLegacyStats"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"fi"		"> HB: {1} <{2:.0f}%%>"
+	}
+
+	"Spechud_BonusValue"
+	{
+		"#format"	"{1:d},{2:.1f}"
+		"fi"		"> Palkinto: {1} <{2:.1f}%%>"
+	}
+
+	"Spechud_DistanceValue"
+	{
+		"#format"	"{1:d}"
+		"fi"		"> Etäisyys: {1}"
+	}
+
+	"Spechud_BossFlowTank"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Tank: {1}"
+	}
+
+	"Spechud_BossFlowWitch"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Witch: {1}"
+	}
+
+	"Spechud_BossFlowCurrent"
+	{
+		"#format"	"{1:i}"
+		"fi"		"Edistyminen: {1}%"
+	}
+
+	"Spechud_BossFlowStatic"
+	{
+		"fi"		"Kiinteä"
+	}
+
+	"Spechud_BossFlowEvent"
+	{
+		"fi"		"Tapahtuma"
+	}
+
+	"Spechud_TankSelection"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Tank: {1}"
+	}
+
+	"Spechud_NextStats"
+	{
+		"#format"	"{1:i},{2:i},{3:i}"
+		"fi"		"> Pysyvä: {1} | Tilapäinen: {2} | Pillerit: {3}"
+	}
+
+	"Spechud_SurvivorDead"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{1}: Kuollut"
+	}
+
+	"Spechud_Spawning"
+	{
+		"fi"		"Ilmestyy…"
+	}
+
+	"Spechud_TankPassNative"
+	{
+		"fi"		"Ei siirtoa"
+	}
+
+	"Spechud_TankPass1"
+	{
+		"fi"		"Siirto #1"
+	}
+
+	"Spechud_TankPass2"
+	{
+		"fi"		"Siirto #2"
+	}
+
+	"Spechud_TankPass3"
+	{
+		"fi"		"Siirto #3"
+	}
+
+	"Spechud_TankPassN"
+	{
+		"#format"	"{1:i}"
+		"fi"		"Siirto #{1}"
+	}
+
+	"Spechud_Ordinal1"
+	{
+		"fi"		"Incap 1"
+	}
+
+	"Spechud_Ordinal2"
+	{
+		"fi"		"Incap 2"
+	}
+}

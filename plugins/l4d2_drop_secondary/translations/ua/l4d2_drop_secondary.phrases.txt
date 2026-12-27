@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"ua"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}Помилка{default} — Не змогли ідентифікувати скрипт зброї ближнього бою."
+	}
+}

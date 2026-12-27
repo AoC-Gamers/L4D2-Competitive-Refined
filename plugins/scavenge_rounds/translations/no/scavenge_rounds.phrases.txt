@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"no"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"no"		"Scavenge — Avstemning (Runde): Av"
+	}
+
+	"IsScavengeMode"
+	{
+		"no"		"Denne kommandoen er bare tilgjengelig i Scavenge."
+	}
+
+	"RoundsEquals"
+	{
+		"no"		"Runde ×: %d"
+	}
+
+	"GameMode"
+	{
+		"no"		"Denne kommandoen er bare tilgjengelig i Scavenge."
+	}
+
+	"InvalidRounds"
+	{
+		"no"		"Ugyldig antall runder (1, 3, 5)."
+	}
+
+	"VoteSpect"
+	{
+		"no"		"Tilskuerne kan ikke stemme på antall runder."
+	}
+
+	"VoteInProgress"
+	{
+		"no"		"En avstemning er allerede i gang."
+	}
+
+	"MatchInProgress"
+	{
+		"no"		"Du kan ikke starte en avstemning under kampen."
+	}
+
+	"Question"
+	{
+		"no"		"Endre antall runder → %d?"
+	}
+
+	"VotePassed"
+	{
+		"no"		"Endring av antall runder…"
+	}
+
+	"MatchRestarted"
+	{
+		"no"		"Kampen gjenopptas i: {blue}%d{default}"
+	}
+}

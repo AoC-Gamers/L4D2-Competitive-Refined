@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"HordeIncoming"
+	{
+		"vi"		"{blue}[{default}Anti-baiter{blue}]{default} Chuẩn bị cho đám đông!"
+	}
+}

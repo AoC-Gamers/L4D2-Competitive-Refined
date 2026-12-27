@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lv"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"lv"		"Scavenge — Balsojums (Raunds): Izslēgts"
+	}
+
+	"IsScavengeMode"
+	{
+		"lv"		"Šī komanda ir pieejama tikai Scavenge."
+	}
+
+	"RoundsEquals"
+	{
+		"lv"		"Raunds ×: %d"
+	}
+
+	"GameMode"
+	{
+		"lv"		"Šī komanda ir pieejama tikai Scavenge."
+	}
+
+	"InvalidRounds"
+	{
+		"lv"		"Nevajadzīgs kārtu skaits (1, 3, 5)."
+	}
+
+	"VoteSpect"
+	{
+		"lv"		"Skatītāji nevar balsot par kārtas skaitu."
+	}
+
+	"VoteInProgress"
+	{
+		"lv"		"Balsošana jau notiek."
+	}
+
+	"MatchInProgress"
+	{
+		"lv"		"Jūs nevarat sākt balsošanu spēles laikā."
+	}
+
+	"Question"
+	{
+		"lv"		"Izmainīt šūnu skaitu → %d?"
+	}
+
+	"VotePassed"
+	{
+		"lv"		"Izmainot aploksnes skaitu…"
+	}
+
+	"MatchRestarted"
+	{
+		"lv"		"Atjaunojot spēli: {blue}%d{default}"
+	}
+}

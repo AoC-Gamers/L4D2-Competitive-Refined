@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"WaterReduced"
+	{
+		"zho"		"Tank 在場時，{olive}在水中移動{default}受到的減速懲罰降低。"
+	}
+
+	"WaterRestored"
+	{
+		"zho"		"{olive}水中減速{default}已恢復正常。"
+	}
+}

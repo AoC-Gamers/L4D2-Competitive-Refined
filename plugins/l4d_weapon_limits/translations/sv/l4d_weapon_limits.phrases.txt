@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sv"		"{default}[{olive}Vapen · Högsta{default}]"
+	}
+
+	"Full"
+	{
+		"sv"		"Gränsen för vapengruppen uppnådd: {green}%d{default}!"
+	}
+}

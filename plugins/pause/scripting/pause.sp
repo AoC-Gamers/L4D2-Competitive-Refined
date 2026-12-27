@@ -39,7 +39,7 @@ public Plugin myinfo =
     name = "Pause plugin",
     author = "CanadaRox, Sir, Forgetest, A1m`",
     description = "Adds pause functionality without breaking pauses, also prevents SI from spawning because of the Pause.",
-    version = "6.12.11",
+    version = "6.12.12",
     url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 

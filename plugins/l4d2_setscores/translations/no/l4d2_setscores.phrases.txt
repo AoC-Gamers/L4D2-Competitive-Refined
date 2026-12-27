@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"no"		"Resultatene kan bare endres før runden starter (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"no"		"Bruk: sm_setscores <Overlevende> <Smittede>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"no"		"Tilskuerne kan ikke stemme på poengsummen."
+	}
+
+	"TooFewPlayers"
+	{
+		"no"		"Kan ikke starte en avstemning."
+	}
+
+	"VoteUnavailable"
+	{
+		"no"		"Poeng — Stemmer for øyeblikket ikke tilgjengelig."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"no"		"{default}Poeng: {olive}{1} {default}({green}Overlevende{default}) - {olive}{2} {default}({green}Smittede{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"no"		"{default}Avstemning · Resultat: {olive}{1} {default}({green}Overlevende{default}) - {olive}{2} {default}({green}Smittede{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"no"		"Endre poengsum: {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"no"		"Oppdatering av score…"
+	}
+}

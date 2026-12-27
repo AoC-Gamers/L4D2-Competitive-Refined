@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"SurvivorSay"
+	{
+		"#format"	"{1:N},{2:s}"
+		"tr"		"{default}(Hayatta kalmış) {blue}{1} {default}: {2}"
+	}
+
+	"InfectedSay"
+	{
+		"#format"	"{1:N},{2:s}"
+		"tr"		"{default}(Enfekteler) {red}{1} {default}: {2}"
+	}
+}

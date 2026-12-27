@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"he"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"he"		"Tank/Witch — ההצבעה אינה זמינה על המפה."
+	}
+
+	"Available"
+	{
+		"he"		"Tank/Witch — ההצבעה זמינה רק לפני תחילת הסיבוב (ReadyUp)."
+	}
+
+	"FirstRound"
+	{
+		"he"		"Tank/Witch — ההצבעה זמינה רק בסיבוב הראשון של המפה."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"he"		"Tank/Witch — צופים לא יכולים להצביע."
+	}
+
+	"CannotBeCalled"
+	{
+		"he"		"Tank/Witch — ההצבעה אינה זמינה כרגע."
+	}
+
+	"Usage"
+	{
+		"he"		"שימוש: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"he"		"{default}\"{blue}0{default}\" = {olive}כבוי{default}, \"{blue}-1{default}\" = {olive}ללא שינוי{default}."
+	}
+
+	"Invalid"
+	{
+		"he"		"{olive}אחוזים לא תקפים{default}."
+	}
+
+	"TankStatic"
+	{
+		"he"		"Tank — נקודת ההופעה קבועה במפה זו."
+	}
+
+	"WitchStatic"
+	{
+		"he"		"Witch — נקודת ההופעה קבועה במפה זו."
+	}
+
+	"TankBanned"
+	{
+		"he"		"Tank — {blue}אחוז זה לא מותר{default}."
+	}
+
+	"WitchBanned"
+	{
+		"he"		"Witch — {blue}אחוז זה לא מותר{default}."
+	}
+
+	"SetBosses"
+	{
+		"he"		"נקודות הופעה — Tank: %s, Witch: %s?"
+	}
+
+	"SetTank"
+	{
+		"he"		"נקודות הופעה — Tank: %s, Witch: כבוי?"
+	}
+
+	"SetOnlyTank"
+	{
+		"he"		"נקודת הופעה — Tank: %s?"
+	}
+
+	"SetWitch"
+	{
+		"he"		"נקודות הופעה — Tank: כבוי, Witch: %s?"
+	}
+
+	"SetOnlyWitch"
+	{
+		"he"		"נקודת הופעה — Witch: %s?"
+	}
+
+	"SetBossesDisabled"
+	{
+		"he"		"מנע (Tank/Witch)?"
+	}
+
+	"SetTankDisabled"
+	{
+		"he"		"מנע (Tank)?"
+	}
+
+	"SetWitchDisabled"
+	{
+		"he"		"מנע (Witch)?"
+	}
+
+	"OnlyReadyUp"
+	{
+		"he"		"ההצבעה זמינה רק לפני תחילת הסיבוב (ReadyUp)."
+	}
+
+	"SettingBoss"
+	{
+		"he"		"Tank/Witch — נקודות הופעה…"
+	}
+
+	"SettingTank"
+	{
+		"he"		"Tank — נקודת הופעה…"
+	}
+
+	"SettingWitch"
+	{
+		"he"		"Witch — נקודת הופעה…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"he"		"Tank/Witch — כבוי…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"he"		"פקודה אינה זמינה על המפה."
+	}
+
+	"TankSpawnStatic"
+	{
+		"he"		"Tank — נקודת ההופעה קבועה במפה זו."
+	}
+
+	"PercentageInvalid"
+	{
+		"he"		"{blue}אחוז לא חוקי{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"he"		"{blue}אחוז זה לא מותר{default}."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"he"		"Tank — נקודת הופעה: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"he"		"Witch — נקודת ההופעה קבועה במפה זו."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"he"		"Witch — נקודת הופעה: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"VoteInGame"
+	{
+		"he"		"[Boss Vote] השתמש בפקודה זו במשחק."
+	}
+}

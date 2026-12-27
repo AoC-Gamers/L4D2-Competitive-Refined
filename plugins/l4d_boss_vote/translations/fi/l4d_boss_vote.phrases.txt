@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"fi"		"Tank/Witch — Äänestys ei ole käytettävissä tällä kartalla."
+	}
+
+	"Available"
+	{
+		"fi"		"Tank/Witch — Äänestys on mahdollista vain ennen kierroksen alkua (ReadyUp)."
+	}
+
+	"FirstRound"
+	{
+		"fi"		"Tank/Witch — Äänestys on mahdollista vain kartan ensimmäisellä kierroksella."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"fi"		"Tank/Witch — Katsojat eivät voi äänestää."
+	}
+
+	"CannotBeCalled"
+	{
+		"fi"		"Tank/Witch — Äänestys ei ole tällä hetkellä saatavilla."
+	}
+
+	"Usage"
+	{
+		"fi"		"Käyttö: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"fi"		"{default}\"{blue}0{default}\" = {olive}Pois käytöstä{default}, \"{blue}-1{default}\" = {olive}Ei muutosta{default}."
+	}
+
+	"Invalid"
+	{
+		"fi"		"{olive}Väärät prosenttiosuudet{default}."
+	}
+
+	"TankStatic"
+	{
+		"fi"		"Tank — Ilmestymispaikka on kiinteä tällä kartalla."
+	}
+
+	"WitchStatic"
+	{
+		"fi"		"Witch — Ilmestymispaikka on kiinteä tällä kartalla."
+	}
+
+	"TankBanned"
+	{
+		"fi"		"Tank — {blue}Tämä prosenttiosuus ei ole sallittua{default}."
+	}
+
+	"WitchBanned"
+	{
+		"fi"		"Witch — {blue}Tämä prosenttiosuus ei ole sallittua{default}."
+	}
+
+	"SetBosses"
+	{
+		"fi"		"Ilmestymispaikat — Tank: %s, Witch: %s?"
+	}
+
+	"SetTank"
+	{
+		"fi"		"Ilmestymispaikat — Tank: %s, Witch: Pois käytöstä?"
+	}
+
+	"SetOnlyTank"
+	{
+		"fi"		"Ilmestymispaikka — Tank: %s?"
+	}
+
+	"SetWitch"
+	{
+		"fi"		"Ilmestymispaikat — Tank: Pois käytöstä, Witch: %s?"
+	}
+
+	"SetOnlyWitch"
+	{
+		"fi"		"Ilmestymispaikka — Witch: %s?"
+	}
+
+	"SetBossesDisabled"
+	{
+		"fi"		"Vapauttaa (Tank/Witch)?"
+	}
+
+	"SetTankDisabled"
+	{
+		"fi"		"Vapauttaa (Tank)?"
+	}
+
+	"SetWitchDisabled"
+	{
+		"fi"		"Vapauttaa (Witch)?"
+	}
+
+	"OnlyReadyUp"
+	{
+		"fi"		"Äänestys on mahdollista vain ennen kierroksen alkua (ReadyUp)."
+	}
+
+	"SettingBoss"
+	{
+		"fi"		"Tank/Witch — Ilmestymispaikat…"
+	}
+
+	"SettingTank"
+	{
+		"fi"		"Tank — Ilmestymispaikka…"
+	}
+
+	"SettingWitch"
+	{
+		"fi"		"Witch — Ilmestymispaikka…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"fi"		"Tank/Witch — Pois käytöstä…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"fi"		"Käsky ei ole käytettävissä tässä kartassa."
+	}
+
+	"TankSpawnStatic"
+	{
+		"fi"		"Tank — Ilmestymispaikka on kiinteä tällä kartalla."
+	}
+
+	"PercentageInvalid"
+	{
+		"fi"		"{blue}Työttömyysprosentti{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"fi"		"{blue}Tämä prosenttiosuus ei ole sallittua{default}."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"fi"		"Tank — Ilmestymispaikka: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"fi"		"Witch — Ilmestymispaikka on kiinteä tällä kartalla."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"fi"		"Witch — Ilmestymispaikka: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"VoteInGame"
+	{
+		"fi"		"[Boss Vote] Käytä tätä komentoa pelissä."
+	}
+}

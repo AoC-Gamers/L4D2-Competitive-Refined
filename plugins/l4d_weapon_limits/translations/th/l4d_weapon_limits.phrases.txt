@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"{default}[{olive}อาวุธ · ขนาดสูงสุด{default}]"
+	}
+
+	"Full"
+	{
+		"th"		"ขั้นต่ําของกลุ่มอาวุธ: {green}%d{default}!"
+	}
+}

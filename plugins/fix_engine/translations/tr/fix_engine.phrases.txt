@@ -1,0 +1,26 @@
+"Phrases"
+{
+	"LadderSpeed"
+	{
+		"#format"	"{1:N},{2:s}"
+		"tr"		"{1} ({2}) — Merdiven hızı hatasını kullanmaya çalışılıyor."
+	}
+
+	"FallDamage"
+	{
+		"#format"	"{1:N},{2:s}"
+		"tr"		"{1} ({2}) — Düşme hasarını önlemek için böcek kullanıldığı şüphesi."
+	}
+
+	"HealthBoost"
+	{
+		"#format"	"{1:N},{2:s}"
+		"tr"		"{1} ({2}) — Sağlık kazanmak için bir hatayı kullanmaya çalış."
+	}
+
+	"LadderReload"
+	{
+		"#format"	"{1:N},{2:s}"
+		"tr"		"{1} ({2}) — Bir merdivenin yeniden yüklenmesi için bir hata kullanmaya çalışılıyor."
+	}
+}

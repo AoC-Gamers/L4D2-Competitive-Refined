@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"RollDie"
+	{
+		"#format"	"{1:N},{2:d},{3:d}"
+		"pt_p"		"{default}[{olive}Coinflip{default}] {lightgreen}{1}{default} lançou um dado de {lightgreen}{2}{default} lados!\nSaiu {green}{3}{default}!"
+	}
+
+	"FlipDelay"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"[Coinflip] Calma! Espera pelo menos {1} s."
+	}
+
+	"FlipCoin"
+	{
+		"pt_p"		"{default}[{olive}Coinflip{default}] {lightgreen}%N{default} lançou uma moeda ao ar!\nDeu {green}%t{default}!"
+	}
+
+	"Tails"
+	{
+		"pt_p"		"Coroa"
+	}
+
+	"Heads"
+	{
+		"pt_p"		"Cara"
+	}
+}

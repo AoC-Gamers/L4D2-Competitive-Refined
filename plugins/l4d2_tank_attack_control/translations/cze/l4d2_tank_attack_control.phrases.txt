@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Title"
+	{
+		"cze"		"{blue}[{default}Tank · Kameny{blue}]"
+	}
+
+	"Reload"
+	{
+		"cze"		"{olive}Přebít{default}/{olive}!overhand{default} = {blue}Overhand ×2{default}"
+	}
+
+	"Use"
+	{
+		"cze"		"{olive}Použití{default}/{olive}!underhand{default} = {blue}Underhand{default}"
+	}
+
+	"M2"
+	{
+		"cze"		"{olive}M2{default}/{olive}!overonehand{default} = {blue}Overhand ×1{default}"
+	}
+}

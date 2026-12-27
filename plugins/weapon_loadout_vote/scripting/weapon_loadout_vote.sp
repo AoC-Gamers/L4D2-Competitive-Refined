@@ -70,7 +70,7 @@ public Plugin myinfo =
 	name = "Weapon Loadout",
 	author = "Sir, A1m`",
 	description = "Allows the Players to choose which weapons to play the mode in.",
-	version = "2.3.6",
+	version = "2.3.7",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 

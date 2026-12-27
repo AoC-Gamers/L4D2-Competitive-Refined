@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sk"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"sk"		"Použitie"
+	}
+
+	"ShowItems"
+	{
+		"sk"		"Skontrolujte konzolu pre zoznam položiek"
+	}
+
+	"ItemsInfo"
+	{
+		"sk"		"Predmet:\nMôžete vynechať prefix 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"sk"		"Skontrolujte konzolu na zoznam infikovaných tried"
+	}
+
+	"InfectedInfo"
+	{
+		"sk"		"Dostupné infikované triedy:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"sk"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"sk"		"Musíš byť v hre."
+	}
+
+	"ClientNotInTeam"
+	{
+		"sk"		"Požadovaný tím: Preživší."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"sk"		"Dostali ste: {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"sk"		"Nemôžete vybrať konzol ako cieľ."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"sk"		"Hráč musí byť v hre."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"sk"		"Požadovaný tím: Preživší."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"sk"		"Prijaté z konzole: {olive}{1}{default}."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"sk"		"Požadovaný tím: Preživší."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"sk"		"V hre: {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"sk"		"<Predmet>"
+	}
+
+	"SpawnClass"
+	{
+		"sk"		"<Nakazení>"
+	}
+}

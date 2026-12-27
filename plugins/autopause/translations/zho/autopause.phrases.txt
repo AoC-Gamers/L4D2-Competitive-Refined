@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"Unpausing"
+	{
+		"zho"		"{blue}[{default}自動暫停{blue}] {default}所有玩家已歸隊，{blue}即將繼續遊戲{default}。"
+	}
+
+	"Waiting"
+	{
+		"#format"	"{1:i},{2:t}"
+		"zho"		"{blue}[{default}自動暫停{blue}]{default} 還差 {olive}{1}{default} 名{2}歸隊。"
+	}
+
+	"PlayerDisconnected"
+	{
+		"#format"	"{1:N}"
+		"zho"		"{blue}[{default}自動暫停{blue}] {olive}{1} {default}已斷開連線。"
+	}
+
+	"players"
+	{
+		"zho"		"玩家"
+	}
+
+	"player"
+	{
+		"zho"		"玩家"
+	}
+
+	"PanelInfected"
+	{
+		"zho"		"感染者"
+	}
+
+	"PanelSurvivors"
+	{
+		"zho"		"倖存者"
+	}
+
+	"PanelTrigger"
+	{
+		"zho"		"▸ 自動暫停\n玩家: %s (%s)"
+	}
+
+	"PanelWaitingPlayer"
+	{
+		"zho"		"等待重連: %s"
+	}
+
+	"PanelWaitingTeam"
+	{
+		"zho"		"等待歸隊: %s"
+	}
+
+	"PanelPending"
+	{
+		"zho"		"還差 %d 人"
+	}
+}

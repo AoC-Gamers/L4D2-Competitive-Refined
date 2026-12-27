@@ -1,0 +1,32 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"<{olive}Sürü{default}>"
+	}
+
+	"TankPlay"
+	{
+		"tr"		"Tank — {blue}Orda durdu{default}. Sürünün geri dönmesine kadar mesafe: {blue}%0.1f%%{default}."
+	}
+
+	"UntilHordeStarts"
+	{
+		"tr"		"Orda başlayıncaya kadar mesafe: {blue}%0.1f%%{default}…"
+	}
+
+	"HordeResumed"
+	{
+		"tr"		"{blue}Sürü geri döndü{default} ({green}%i%%{default}). İlerlemek onu güçlendirir."
+	}
+
+	"HordeStrength"
+	{
+		"tr"		"Ordu gücü: {green}%i%%{default}…"
+	}
+
+	"HordeVeryStrength"
+	{
+		"tr"		"{red}Hayatta kalanlar çok ileri gittiler{default}. Ordu gücü: {green}100%%{default}!"
+	}
+}

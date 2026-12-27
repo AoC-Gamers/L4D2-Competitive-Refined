@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"HordeIncoming"
+	{
+		"pt_p"		"{blue}[{default}Anti-baiter{blue}]{default} Prepare-se para a horda!"
+	}
+}

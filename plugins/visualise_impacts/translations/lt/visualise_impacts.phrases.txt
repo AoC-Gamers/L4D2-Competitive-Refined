@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"lt"		"[Info] Išvalykite senus smūgio ženklus konsolėje: r_removedecals"
+	}
+}

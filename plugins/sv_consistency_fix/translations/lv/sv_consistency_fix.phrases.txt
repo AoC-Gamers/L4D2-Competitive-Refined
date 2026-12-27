@@ -1,0 +1,39 @@
+"Phrases"
+{
+	"WelcomeServer"
+	{
+		"#format"	"{1:s}"
+		"lv"		"/| --> Laipni {1} <--"
+	}
+
+	"SoundsChecked"
+	{
+		"lv"		"| Jūsu skaņas faili ir pārbaudīti."
+	}
+
+	"FairPlay"
+	{
+		"lv"		"| Izdarīt godīgi."
+	}
+
+	"EnjoyStay"
+	{
+		"lv"		"| Gribēsiet spēlēt!"
+	}
+
+	"CheckEveryone"
+	{
+		"lv"		"Pārbaudot visu spēlētāju dokumentus!"
+	}
+
+	"CheckPlayer"
+	{
+		"#format"	"{1:N},{2:d}"
+		"lv"		"Pārbaudot spēlētāja datumus: {1} ({2})"
+	}
+
+	"SoundMServer"
+	{
+		"lv"		"Serveris aizsargāts ar SoundM"
+	}
+}

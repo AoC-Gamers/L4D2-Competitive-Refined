@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"{blue}[{default}Slots{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"lt"		"[Slots] Tu turi būti žaidime."
+	}
+
+	"LimitSlotsAbove"
+	{
+		"lt"		"Žaidėjų limitas (max): {olive}%i{default}."
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"lt"		"{olive}{1}{default} — Žaidėjų limitas: {blue}{2}{default}"
+	}
+
+	"RequiredPlayers"
+	{
+		"lt"		"Vietų negali būti mažiau nei reikia žaidėjų."
+	}
+
+	"SlotsUsage"
+	{
+		"lt"		"Naudojimas: {olive}!slots{default} <{olive}numeris{default}> {blue}|{default} Pavyzdys: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"lt"		"Žiūrovai negali balsuoti."
+	}
+
+	"LimitSlots"
+	{
+		"lt"		"Žaidėjų limitas → %s?"
+	}
+
+	"CannotBeStarted"
+	{
+		"lt"		"Balsavimas šiuo metu nėra prieinamas."
+	}
+
+	"LimitingSlots"
+	{
+		"lt"		"Žaidėjų limitas…"
+	}
+}

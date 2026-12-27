@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"nl"		"[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"nl"		"{red}Tank{default} — Besturing (schuilplaats): {green}↓{default}."
+	}
+
+	"KeepFrustration"
+	{
+		"nl"		"{red}Tank{default} — Besturing (schuilplaats): {green}⏸{default}."
+	}
+}

@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lv"		"{default}[{green}8Ball{default}]"
+	}
+
+	"Usage"
+	{
+		"lv"		"Lietošana: !8ball <Jautājums>"
+	}
+
+	"Asked"
+	{
+		"lv"		"{teamcolor}%N{default} — Jautājums: {olive}%s{default}"
+	}
+
+	"WithYes"
+	{
+		"lv"		"{olive}Jā{default}!"
+	}
+
+	"WithNo"
+	{
+		"lv"		"{red}Nē{default}!"
+	}
+
+	"Yikes"
+	{
+		"lv"		"{red}Nē{default}!"
+	}
+
+	"Sure"
+	{
+		"lv"		"Hmm… {olive}Varbūt{default}?"
+	}
+
+	"AbsolutelyNot"
+	{
+		"lv"		"LOL, {red}Absolūti ne{default}!"
+	}
+
+	"Yeah"
+	{
+		"lv"		"{olive}Protams{default}!"
+	}
+}

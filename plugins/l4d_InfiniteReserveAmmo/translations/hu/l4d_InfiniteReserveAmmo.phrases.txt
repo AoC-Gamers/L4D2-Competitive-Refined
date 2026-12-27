@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"ReloadM60"
+	{
+		"hu"		"M60 — Újra felveheted és feltöltheted."
+	}
+}

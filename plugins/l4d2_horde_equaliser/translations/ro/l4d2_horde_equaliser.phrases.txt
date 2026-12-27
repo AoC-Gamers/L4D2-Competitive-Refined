@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ro"		"<{olive}Hoardă{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"ro"		"{red}Nu au mai rămas infectaţi{default}!"
+	}
+
+	"CommonRemaining"
+	{
+		"ro"		"Infectați obișnuiți: {red}%i{default}"
+	}
+
+	"FiniteEventStarted"
+	{
+		"ro"		"{blue}Horda limitată{default}: {olive}%i{default} CI. Împinge înainte sau aşteaptă să se termine!"
+	}
+}

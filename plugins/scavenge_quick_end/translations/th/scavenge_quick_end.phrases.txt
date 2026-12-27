@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"th"		"รอบ {orange}{1}{default} ({blue}ครึ่งแรก{default}): {orange}{2} ถังน้ำมัน {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"th"		"รอบ {orange}{1}{default} ({red}ครึ่งหลัง{default}): {orange}{2} ถังน้ำมัน {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"th"		"รอบ {orange}{1}{default} ({blue}ครึ่งแรก{default}): {orange}{2} ถังน้ำมัน {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"th"		"รอบ {orange}{1}{default} ({red}ครึ่งหลัง{default}): {orange}{2} ถังน้ำมัน {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"th"		"จบรอบ: {blue}คนที่รอดชีวิตได้เทียบกับสกอร์ของทีมตรงข้ามในเวลาน้อยกว่า{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"th"		"จบรอบ: {blue}ผู้รอดชีวิตไม่สามารถเทียบกับสกอร์ของทีมตรงข้ามในเวลา{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"th"		"จบรอบ: {blue}คนที่รอดชีวิตได้นานขึ้น หรือคนที่ติดเชื้อไม่ได้ทําคะแนนในรอบก่อนหน้านี้{default}."
+	}
+}

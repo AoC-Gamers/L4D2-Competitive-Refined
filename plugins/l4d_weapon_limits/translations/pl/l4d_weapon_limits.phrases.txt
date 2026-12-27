@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pl"		"{default}[{olive}Broń · Maksymalny{default}]"
+	}
+
+	"Full"
+	{
+		"pl"		"Ograniczenie grupy broni osiągnięte: {green}%d{default}!"
+	}
+}

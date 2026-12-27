@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ViewChanges"
+	{
+		"#format"	"{1:s}"
+		"he"		"{blue}[{green}ChangeLog{blue}]{default} יומן השינויים: {blue}{1}"
+	}
+}

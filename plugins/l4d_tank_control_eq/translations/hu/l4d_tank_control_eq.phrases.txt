@@ -1,0 +1,52 @@
+"Phrases"
+{
+	"TagRage"
+	{
+		"hu"		"{red}<{default}Tank Rage{red}>"
+	}
+
+	"Refilled"
+	{
+		"hu"		"{default}({green}%N{default}) {olive}Irányítás {red}100％"
+	}
+
+	"RefilledBot"
+	{
+		"hu"		"{olive}Irányítás {red}100％"
+	}
+
+	"TagSelection"
+	{
+		"hu"		"{red}<{default}Tank · Kiválasztás{red}>"
+	}
+
+	"YouBecomeTank"
+	{
+		"hu"		"{green}Következő {default}({red}Tank{default}): Te!"
+	}
+
+	"BecomeTank"
+	{
+		"hu"		"{red}Tank {default}— Következő: {olive}%N{default}!"
+	}
+
+	"TagControl"
+	{
+		"hu"		"{green}[{olive}Tank Control{green}]"
+	}
+
+	"InvalidTarget"
+	{
+		"hu"		"{default}Tank — Nem sikerült a transzfer"
+	}
+
+	"NoInfected"
+	{
+		"hu"		"{olive}%N {default}— Átadás ✗ (Szükséges csapat: Fertőzöttek) (Tank)."
+	}
+
+	"HintText"
+	{
+		"hu"		"Irányítás: 100％"
+	}
+}

@@ -1,0 +1,27 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"[{green}!{default}]"
+	}
+
+	"Cvar_Invalid"
+	{
+		"th"		"คำสั่ง (ไม่ใช้งาน / protected): {olive}c_thirdpersonshoulder{default}."
+	}
+
+	"Cvar_Value1"
+	{
+		"th"		"เพื่อเล่น กรอกนี่เข้าไปในคอนโซล: {olive}c_thirdpersonshoulder 0{default}."
+	}
+
+	"Cvar_Invalid_Nocolor"
+	{
+		"th"		"คำสั่ง (ไม่ใช้งาน / protected): c_thirdpersonshoulder."
+	}
+
+	"Cvar_Value1_Nocolor"
+	{
+		"th"		"เพื่อเล่น กรอกนี่เข้าไปในคอนโซล: c_thirdpersonshoulder 0."
+	}
+}

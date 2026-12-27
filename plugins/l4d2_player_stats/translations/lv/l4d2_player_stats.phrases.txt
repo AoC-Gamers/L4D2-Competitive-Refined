@@ -1,0 +1,1063 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lv"		"[{olive}Stats{default}]"
+	}
+
+	"PinDamageReport"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"lv"		"Bojājumi → {red}{1}{default} ({2}): {green}{3}{default}."
+	}
+
+	"StatsUnavailable"
+	{
+		"lv"		"Raunda statistika vēl nav pieejama."
+	}
+
+	"CompetitiveCommandOnly"
+	{
+		"lv"		"Tikai šajos režīmos: Versus / Scavenge."
+	}
+
+	"RoundSnapshotUnavailable"
+	{
+		"lv"		"Nav saglabātu raunda datu."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"lv"		"Informācija tika nosūtīta uz jūsu konsolu."
+	}
+
+	"HelpHeader"
+	{
+		"lv"		"==== L4D2 Player Stats — Palīdzība ===="
+	}
+
+	"HelpCoreOnly"
+	{
+		"lv"		"PlayerStats — Galvenās komandas:"
+	}
+
+	"HelpCommandMVPCurrent"
+	{
+		"lv"		"sm_stats_mvp - MVP · Raunds."
+	}
+
+	"HelpCommandMVPRank"
+	{
+		"lv"		"sm_stats_rank - Jūsu reitings un pasaules līderi."
+	}
+
+	"HelpCommandMVPAcc"
+	{
+		"lv"		"sm_stats_acc - Precizitāte (Raunds)."
+	}
+
+	"HelpCommandMVPUtils"
+	{
+		"lv"		"sm_stats_utils - Molotov / Bile / Pipe."
+	}
+
+	"HelpCommandMVPItems"
+	{
+		"lv"		"sm_stats_items - Raunds · Priekšmets."
+	}
+
+	"HelpCommandMVPSupport"
+	{
+		"lv"		"sm_stats_support - Šoreiz komanda atbalstīs."
+	}
+
+	"HelpCommandMVPScavenge"
+	{
+		"lv"		"sm_stats_scavenge - Scavenge · Raunds (Rezultāts, Laiks)."
+	}
+
+	"HelpCommandMVPInfect"
+	{
+		"lv"		"sm_stats_infect - SI · Pins / Support."
+	}
+
+	"HelpCommandMVPTank"
+	{
+		"lv"		"sm_stats_tank - Tank · Bojājumi, Laiks."
+	}
+
+	"HelpCommandMVPHelp"
+	{
+		"lv"		"sm_stats_help - Parādiet šo palīdzību konsolē."
+	}
+
+	"HelpOptionalSeries"
+	{
+		"lv"		"Nepieciešams papildinājums: l4d2_player_stats_series (sm_stats_series)."
+	}
+
+	"ModeNameUnknown"
+	{
+		"lv"		"Nezināms"
+	}
+
+	"ModeNameCoop"
+	{
+		"lv"		"Coop"
+	}
+
+	"ModeNameVersus"
+	{
+		"lv"		"Versus"
+	}
+
+	"ModeNameScavenge"
+	{
+		"lv"		"Scavenge"
+	}
+
+	"ModeNameSurvival"
+	{
+		"lv"		"Survival"
+	}
+
+	"RoundMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"lv"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Bojājumi → SI [{green}{3}%%{blue}]"
+	}
+
+	"RoundMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"lv"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Nogalinātie) [{green}{3}%%{blue}]."
+	}
+
+	"RoundLVPFF"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"lv"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"RoundNoFF"
+	{
+		"lv"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+	}
+
+	"RoundMVPInfected"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+	}
+
+	"RoundSupportInfected"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"lv"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Skābes bojājums."
+	}
+
+	"YourRankDamage"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lv"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Bojājumi [{green}{3}%%{blue}]."
+	}
+
+	"YourRankCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lv"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Nogalinātie) [{green}{3}%%{blue}]."
+	}
+
+	"YourRankFF"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lv"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"HistoryTitleCampaignMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"lv"		"{1} - Campaign -- Cīņas {2} -- {3}"
+	}
+
+	"HistoryTitleCampaignAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{1} - Campaign -- Cīņas {2} -- Visas kartes"
+	}
+
+	"HistoryTitleSeriesMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"lv"		"{1} - Raunds · Spēks -- Sērija {2} -- {3}"
+	}
+
+	"HistoryTitleSeriesAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{1} - Raunds · Spēks -- Sērija {2} -- Visas kartes"
+	}
+
+	"HistoryTitleScavengeMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"lv"		"{1} - Scavenge · Laiks -- Match {2} -- {3}"
+	}
+
+	"HistoryTitleScavengeAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{1} - Scavenge · Laiks -- Match {2} -- Visas kartes"
+	}
+
+	"HistoryTitleSurvivalMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"lv"		"{1} - Survival · Cīņas · Spēks -- Set {2} -- {3}"
+	}
+
+	"HistoryTitleSurvivalAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{1} - Survival · Cīņas · Spēks -- Set {2} -- Visas kartes"
+	}
+
+	"HistoryTitleSessionMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"lv"		"{1} - Raunds · Spēks -- Sesija {2} -- {3}"
+	}
+
+	"HistoryTitleSessionAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{1} - Raunds · Spēks -- Sesija {2} -- Visas kartes"
+	}
+
+	"HistorySummaryCampaign"
+	{
+		"#format"	"{1:d}"
+		"lv"		"Kampaņas ieraksti: {1}"
+	}
+
+	"HistorySummarySeries"
+	{
+		"#format"	"{1:d}"
+		"lv"		"Sērija · Raunds: {1}"
+	}
+
+	"HistorySummaryScavenge"
+	{
+		"#format"	"{1:d}"
+		"lv"		"Scavenge · Izspēlēta puse: {1}"
+	}
+
+	"HistorySummarySurvival"
+	{
+		"#format"	"{1:d},{2:s}"
+		"lv"		"Survival · Cīņas: {1} | Labākais laiks: {2}"
+	}
+
+	"HistorySummaryGeneric"
+	{
+		"#format"	"{1:d}"
+		"lv"		"Istorijas ieraksti: {1}"
+	}
+
+	"HistoryCampaignScore"
+	{
+		"#format"	"{1:d},{2:d}"
+		"lv"		"Kampaņas rezultāts A/B: {1} / {2}"
+	}
+
+	"PanelTitleAccuracyStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{1} - Precizitāte -- Raunds {2}"
+	}
+
+	"PanelLegendAccuracyHitsShotsPercent"
+	{
+		"lv"		"Palīdzība: Trāpījumi/Šāvieni %"
+	}
+
+	"PanelTitleMolotovStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{1} - Molotov -- Raunds {2}"
+	}
+
+	"PanelTitleBileStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{1} - Bile -- Raunds {2}"
+	}
+
+	"PanelTitlePipeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{1} - Pipe Bomb -- Raunds {2}"
+	}
+
+	"PanelTitleInfectedGrab"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{1} - SI · Pins -- Raunds {2}"
+	}
+
+	"PanelTotalsInfectedGrab"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lv"		"Kopsumma: DMG {1} | Zāles {2} | Pins {3}"
+	}
+
+	"PanelTitleInfectedSupport"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{1} - SI · Atbalsts -- Raunds {2}"
+	}
+
+	"PanelTitleSiKillAssistBreakdown"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{1} - SI · Nogalinātie/Palīdzība -- Raunds {2}"
+	}
+
+	"PanelTitleBossDamageDetail"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{1} - Bojājumi → Tank/Witch -- Raunds {2}"
+	}
+
+	"PanelTotalsInfectedSupport"
+	{
+		"#format"	"{1:d},{2:d}"
+		"lv"		"Kopsumma: Boomer · Trāpījumi {1} | Skābes bojājums {2}"
+	}
+
+	"PanelTitleTankStats"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"lv"		"{1} - Tank · Sesija {3} -- Raunds {2}"
+	}
+
+	"PanelTotalsTank"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lv"		"Kopsumma: DMG {1} | Incaps {2} | Nāves {3}"
+	}
+
+	"PanelTitleConsumableStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{1} - Izmantojamie materiāli -- Raunds {2}"
+	}
+
+	"PanelTitleSupportStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{1} - Atbalsts -- Raunds {2}"
+	}
+
+	"PanelTitleScavengeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{1} - Scavenge -- Raunds {2}"
+	}
+
+	"PanelTitleGlobalRank"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{1} - Globālais reitings"
+	}
+
+	"PanelGlobalRankPlayer"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"Spēlētājs: {1} | Raunds {2}"
+	}
+
+	"PanelTitleRound"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{1} - Raunds {2}"
+	}
+
+	"PanelTitleRoundTank"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"lv"		"{1} - Raunds {2} | Tank x{3}"
+	}
+
+	"PanelTitleRoundWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"lv"		"{1} - Raunds {2} | Witch x{3}"
+	}
+
+	"PanelTitleRoundTankWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:d}"
+		"lv"		"{1} - Raunds {2} | Tank x{3} | Witch x{4}"
+	}
+
+	"PanelTotalsCombat"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"lv"		"Kopsumma: Dmg {1} | SI K# {2} | CI# {3} | FF dmg {4}"
+	}
+
+	"PanelTotalsMolotov"
+	{
+		"#format"	"{1:d},{2:d}"
+		"lv"		"Kopsumma: Šķiet {1} | Aizdedzinātie zombiji {2}"
+	}
+
+	"PanelTotalsBile"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lv"		"Kopsumma: Šķiet {1} | Spēlētāji · Bile {2} | Tank · Bile {3}"
+	}
+
+	"PanelTotalsPipe"
+	{
+		"#format"	"{1:d}"
+		"lv"		"Kopsumma: Šķiet {1}"
+	}
+
+	"PanelTotalsConsumables"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"lv"		"Kopsumma: Tabletes# {1} | Adr# {2} | Kits# {3} | Defib# {4}"
+	}
+
+	"PanelTotalsSupport"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lv"		"Kopsumma: Ārstēšanas# {1} | Piecelšanas# {2} | Izglābts# {3}"
+	}
+
+	"PanelTotalsScavenge"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lv"		"Kopsumma: Ielietas {1} | Nomestas {2} | Iznīcinātas {3}"
+	}
+
+	"PanelScavengeGoal"
+	{
+		"#format"	"{1:d}"
+		"lv"		"Mērķis: {1}"
+	}
+
+	"PanelScavengeHalfFirst"
+	{
+		"lv"		"Pirmais puslaiks"
+	}
+
+	"PanelScavengeHalfSecond"
+	{
+		"lv"		"Otrais puslaiks"
+	}
+
+	"PanelScavengeOvertimeYes"
+	{
+		"lv"		"Papildlaiks: Jā"
+	}
+
+	"PanelScavengeOvertimeNo"
+	{
+		"lv"		"Papildlaiks: Nē"
+	}
+
+	"PanelScavengeScoreTiedYes"
+	{
+		"lv"		"Neizšķirts: Jā"
+	}
+
+	"PanelScavengeScoreTiedNo"
+	{
+		"lv"		"Neizšķirts: Nē"
+	}
+
+	"PanelSupportHeals"
+	{
+		"lv"		"Ārstēšanas"
+	}
+
+	"PanelSupportRevives"
+	{
+		"lv"		"Piecelšanas"
+	}
+
+	"PanelSupportRescues"
+	{
+		"lv"		"Izglābts"
+	}
+
+	"PanelRoundDuration"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Raunds · Laiks: {1}"
+	}
+
+	"PanelMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"lv"		"CI MVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelFFLVPNone"
+	{
+		"lv"		"FF LVP: Nav"
+	}
+
+	"PanelFFLVP"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"lv"		"FF LVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"lv"		"MVP SI: {1} — {2} Bojājumi → SI [{3}%%]"
+	}
+
+	"ColumnRound"
+	{
+		"lv"		"Raunds"
+	}
+
+	"ColumnRun"
+	{
+		"lv"		"Cīņas"
+	}
+
+	"ColumnMap"
+	{
+		"lv"		"Karte"
+	}
+
+	"ColumnTime"
+	{
+		"lv"		"Laiks"
+	}
+
+	"ColumnSIKills"
+	{
+		"lv"		"SI K"
+	}
+
+	"ColumnCommon"
+	{
+		"lv"		"CI · Nogalinātie"
+	}
+
+	"ColumnSpecialInfected"
+	{
+		"lv"		"Īpašie inficētie"
+	}
+
+	"ColumnCommonInfected"
+	{
+		"lv"		"Parastie inficētie"
+	}
+
+	"ColumnFriendlyFire"
+	{
+		"lv"		"Draudzīgā uguns"
+	}
+
+	"PanelLegendDamageKill"
+	{
+		"lv"		"Palīdzība: DMG/Nogalinātie"
+	}
+
+	"PanelLegendSiDamageKillBossDamageShots"
+	{
+		"lv"		"Palīdzība: SI=DMG/Nogalinātie, Tank/Witch=DMG/Šāvieni"
+	}
+
+	"PanelLegendBossDamageHit"
+	{
+		"lv"		"Palīdzība: Tank/Witch=DMG/Trāpījumi"
+	}
+
+	"PanelLegendDamageShots"
+	{
+		"lv"		"Palīdzība: DMG/Šāvieni"
+	}
+
+	"PanelLegendDamageKillAssistDamage"
+	{
+		"lv"		"Palīdzība: DMG/Nogalinātie/Palīdzība·DMG"
+	}
+
+	"ColumnDeaths"
+	{
+		"lv"		"Nāves"
+	}
+
+	"ColumnIncaps"
+	{
+		"lv"		"Incaps"
+	}
+
+	"ColumnKits"
+	{
+		"lv"		"Pirmās palīdzības komplekti"
+	}
+
+	"ColumnPills"
+	{
+		"lv"		"Tabletes"
+	}
+
+	"ColumnRestarts"
+	{
+		"lv"		"Atkārtošanas"
+	}
+
+	"ColumnPlayer"
+	{
+		"lv"		"Spēlētājs"
+	}
+
+	"ColumnAI"
+	{
+		"lv"		"AI"
+	}
+
+	"ColumnMetric"
+	{
+		"lv"		"Stat"
+	}
+
+	"ColumnCount"
+	{
+		"lv"		"Šķiet"
+	}
+
+	"ColumnTotal"
+	{
+		"lv"		"Kopējais"
+	}
+
+	"ColumnPoured"
+	{
+		"lv"		"Ielietas"
+	}
+
+	"ColumnDropped"
+	{
+		"lv"		"Nomestas"
+	}
+
+	"ColumnDestroyed"
+	{
+		"lv"		"Iznīcinātas"
+	}
+
+	"ColumnIgnited"
+	{
+		"lv"		"Aizdedzinātie zombiji"
+	}
+
+	"ColumnSmoker"
+	{
+		"lv"		"Smoker"
+	}
+
+	"ColumnHunter"
+	{
+		"lv"		"Hunter"
+	}
+
+	"ColumnJockey"
+	{
+		"lv"		"Jockey"
+	}
+
+	"ColumnCharger"
+	{
+		"lv"		"Charger"
+	}
+
+	"ColumnTongues"
+	{
+		"lv"		"Smoker · Pull"
+	}
+
+	"ColumnPounces"
+	{
+		"lv"		"Pounces"
+	}
+
+	"ColumnRides"
+	{
+		"lv"		"Jockey · Ride"
+	}
+
+	"ColumnBoomerHits"
+	{
+		"lv"		"Boomer Trāpījumi"
+	}
+
+	"ColumnSpit"
+	{
+		"lv"		"Spit"
+	}
+
+	"ColumnShotgun"
+	{
+		"lv"		"Shotgun"
+	}
+
+	"ColumnSmgRifle"
+	{
+		"lv"		"SMG/Rf"
+	}
+
+	"ColumnSmgGroup"
+	{
+		"lv"		"SMGs"
+	}
+
+	"ColumnRifleGroup"
+	{
+		"lv"		"Rifles"
+	}
+
+	"ColumnSniper"
+	{
+		"lv"		"Sniper"
+	}
+
+	"ColumnPistol"
+	{
+		"lv"		"Pistol"
+	}
+
+	"ColumnShotgunTotal"
+	{
+		"lv"		"Kopējais · Shotgun"
+	}
+
+	"ColumnSmgTotal"
+	{
+		"lv"		"Kopējais · SMG"
+	}
+
+	"ColumnRifleTotal"
+	{
+		"lv"		"Kopējais · Rifles"
+	}
+
+	"ColumnSniperTotal"
+	{
+		"lv"		"Kopējais · Sniper"
+	}
+
+	"ColumnPistolTotal"
+	{
+		"lv"		"Kopējais · Pistol"
+	}
+
+	"ColumnMolo"
+	{
+		"lv"		"Molo"
+	}
+
+	"ColumnPipe"
+	{
+		"lv"		"Pipe"
+	}
+
+	"ColumnBile"
+	{
+		"lv"		"Bile"
+	}
+
+	"ColumnIgn"
+	{
+		"lv"		"Ign"
+	}
+
+	"ColumnPlayers"
+	{
+		"lv"		"Spēlētāji · Bile"
+	}
+
+	"ColumnTank"
+	{
+		"lv"		"Tank"
+	}
+
+	"ColumnTanksBiled"
+	{
+		"lv"		"Tank · Bile"
+	}
+
+	"ColumnAdr"
+	{
+		"lv"		"Adr"
+	}
+
+	"ColumnDefib"
+	{
+		"lv"		"Defib"
+	}
+
+	"ColumnHeals"
+	{
+		"lv"		"Ārstēšanas"
+	}
+
+	"ColumnRev"
+	{
+		"lv"		"Piecelšanas"
+	}
+
+	"ColumnResc"
+	{
+		"lv"		"Izglābts"
+	}
+
+	"ColumnDamage"
+	{
+		"lv"		"DMG"
+	}
+
+	"ColumnDamageShort"
+	{
+		"lv"		"Dmg"
+	}
+
+	"ColumnSI"
+	{
+		"lv"		"SI"
+	}
+
+	"ColumnWitch"
+	{
+		"lv"		"Witch"
+	}
+
+	"ColumnCI"
+	{
+		"lv"		"CI"
+	}
+
+	"ColumnFF"
+	{
+		"lv"		"FF"
+	}
+
+	"ColumnWipe"
+	{
+		"lv"		"Wipe"
+	}
+
+	"ColumnPunches"
+	{
+		"lv"		"Punch"
+	}
+
+	"ColumnRocks"
+	{
+		"lv"		"Akmeņi"
+	}
+
+	"ColumnHittables"
+	{
+		"lv"		"Hittables"
+	}
+
+	"ColumnSIRank"
+	{
+		"lv"		"SI Rank"
+	}
+
+	"ColumnCIRank"
+	{
+		"lv"		"CI Rank"
+	}
+
+	"ColumnFFRank"
+	{
+		"lv"		"FF Rank"
+	}
+
+	"DuelOnly"
+	{
+		"lv"		"1v1 — Šajā režīmā ziņojumi ir izslēgti."
+	}
+
+	"DuelHelp"
+	{
+		"lv"		"!skeets - 1v1: Nogalinātie, Skeets, Deadstops, Precizitāte."
+	}
+
+	"DuelTagKills"
+	{
+		"lv"		"{green}Nogalinātie{default}:"
+	}
+
+	"DuelTagSkeet"
+	{
+		"lv"		"{green}Skeet{default}:"
+	}
+
+	"DuelTagAcc"
+	{
+		"lv"		"{green}Precizitāte{default}:"
+	}
+
+	"DuelDamageKillsCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lv"		"{olive}{1}{default} Bojājumi | {olive}{2}{default} Nogalinātie | {olive}{3}{default} CI"
+	}
+
+	"DuelDamageKills"
+	{
+		"#format"	"{1:d},{2:d}"
+		"lv"		"{olive}{1}{default} Bojājumi | {olive}{2}{default} Nogalinātie"
+	}
+
+	"DuelKillsCommon"
+	{
+		"#format"	"{1:d},{2:d}"
+		"lv"		"{olive}{1}{default} Nogalinātie | {olive}{2}{default} CI"
+	}
+
+	"DuelKills"
+	{
+		"#format"	"{1:d}"
+		"lv"		"{olive}{1}{default} Nogalinātie"
+	}
+
+	"DuelSkeets"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lv"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+	}
+
+	"DuelShots"
+	{
+		"#format"	"{1:d}"
+		"lv"		"visi izskati ({blue}{1}%%{default})"
+	}
+
+	"DuelPellets"
+	{
+		"#format"	"{1:d}"
+		"lv"		" | Shotgun ({blue}{1}%%{default})"
+	}
+
+	"DuelMelee"
+	{
+		"#format"	"{1:d}"
+		"lv"		" | melee ({blue}{1}%%{default})"
+	}
+
+	"DuelNoShots"
+	{
+		"lv"		"Nav izšauta šaujamiera"
+	}
+
+	"WeaponUnknown"
+	{
+		"lv"		"Nezināms"
+	}
+
+	"WeaponPump"
+	{
+		"lv"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"lv"		"Auto Shotgun"
+	}
+
+	"WeaponChrome"
+	{
+		"lv"		"Chrome"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"lv"		"SPAS Shotgun"
+	}
+
+	"WeaponUzi"
+	{
+		"lv"		"Uzi"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"lv"		"Silenced SMG"
+	}
+
+	"WeaponMP5"
+	{
+		"lv"		"MP5"
+	}
+
+	"WeaponM16"
+	{
+		"lv"		"M-16"
+	}
+
+	"WeaponAK47"
+	{
+		"lv"		"AK-47"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"lv"		"Desert Rifle"
+	}
+
+	"WeaponSG552"
+	{
+		"lv"		"SG552"
+	}
+
+	"WeaponM60"
+	{
+		"lv"		"M60"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"lv"		"Hunting Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"lv"		"Military Sniper"
+	}
+
+	"WeaponAWP"
+	{
+		"lv"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"lv"		"Scout"
+	}
+
+	"WeaponPistol"
+	{
+		"lv"		"Pistol"
+	}
+
+	"WeaponMagnum"
+	{
+		"lv"		"Magnum"
+	}
+}

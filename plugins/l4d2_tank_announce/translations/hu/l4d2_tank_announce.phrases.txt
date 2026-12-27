@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"{red}[{default}!{red}]"
+	}
+
+	"Spawned"
+	{
+		"hu"		"{olive}Tank {default}— Megjelent ({red}Irányítás: %s{default})!"
+	}
+
+	"Spawned2"
+	{
+		"hu"		"{olive}Tank {default}— Megjelent ({red}Irányítás: %N{default})!"
+	}
+}

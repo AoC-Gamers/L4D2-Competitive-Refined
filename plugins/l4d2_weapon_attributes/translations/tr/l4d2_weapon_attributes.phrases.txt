@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"tr"		"Bu komutaya erişim izniniz yok."
+	}
+
+	"AttributesUsage"
+	{
+		"tr"		"Kullanım: sm_weapon_attributes [Silah]."
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{blue}[{default}Melee · {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{blue}[{default}Silah · {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Geçersiz silah adı: {1}."
+	}
+
+	"Damage"
+	{
+		"tr"		"Hasar"
+	}
+
+	"Bullets"
+	{
+		"tr"		"Mermiler"
+	}
+
+	"Clip Size"
+	{
+		"tr"		"Şarjör kapasitesi"
+	}
+
+	"Default Clip"
+	{
+		"tr"		"Öntanımlı dergi boyutu"
+	}
+
+	"Bucket"
+	{
+		"tr"		"Silah yuvası"
+	}
+
+	"Tier"
+	{
+		"tr"		"Silah (Tier)"
+	}
+
+	"Max player speed"
+	{
+		"tr"		"Oyuncunun maksimum hızı"
+	}
+
+	"Spread per shot"
+	{
+		"tr"		"Saçılma / Atış"
+	}
+
+	"Max spread"
+	{
+		"tr"		"Saçılma (max)"
+	}
+
+	"Spread decay"
+	{
+		"tr"		"Saçılma ↓ / s"
+	}
+
+	"Min ducking spread"
+	{
+		"tr"		"Saçılma (min, çömelirken)"
+	}
+
+	"Min standing spread"
+	{
+		"tr"		"Saçılma (min, ayakta)"
+	}
+
+	"Min in air spread"
+	{
+		"tr"		"Saçılma (min, havada)"
+	}
+
+	"Max movement spread"
+	{
+		"tr"		"Saçılma (max, hareket halinde)"
+	}
+
+	"Penetration num layers"
+	{
+		"tr"		"Penetrasyon katman sayısı"
+	}
+
+	"Penetration power"
+	{
+		"tr"		"Penetrasyon gücü"
+	}
+
+	"Penetration max dist"
+	{
+		"tr"		"Maksimum nüfuz mesafesi"
+	}
+
+	"Char penetration max dist"
+	{
+		"tr"		"Karakterler arası en yüksek nüfuz mesafesi"
+	}
+
+	"Range"
+	{
+		"tr"		"Menzil"
+	}
+
+	"Range modifier"
+	{
+		"tr"		"Menzil (×)"
+	}
+
+	"Cycle time"
+	{
+		"tr"		"Çekimler arasındaki zaman"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"tr"		"Saçılma ↕"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"tr"		"Saçılma ↔"
+	}
+
+	"Vertical punch"
+	{
+		"tr"		"Geri tepme ↕"
+	}
+
+	"Horizontal punch"
+	{
+		"tr"		"Geri tepme ↔"
+	}
+
+	"Gain range"
+	{
+		"tr"		"Menzil (+)"
+	}
+
+	"Reload duration"
+	{
+		"tr"		"Şarjör değiştir · Süre"
+	}
+
+	"Tank damage multiplier"
+	{
+		"tr"		"Tank · Hasar çarpanı"
+	}
+
+	"Reload duration multiplier"
+	{
+		"tr"		"Tekrar yükleme süresi katlayıcısı"
+	}
+
+	"Damage flags"
+	{
+		"tr"		"Hasar (flags)"
+	}
+
+	"Rumble effect"
+	{
+		"tr"		"titreşim etkisi"
+	}
+
+	"Decapitates"
+	{
+		"tr"		"Kafasını koparabilir"
+	}
+
+	"Refire delay"
+	{
+		"tr"		"Atışlar arasındaki gecikme"
+	}
+
+	"Weapon idle time"
+	{
+		"tr"		"Silah boşluk süresi"
+	}
+
+	"AttrTrue"
+	{
+		"tr"		"Evet"
+	}
+
+	"AttrFalse"
+	{
+		"tr"		"Hayır"
+	}
+}

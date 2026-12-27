@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt_p"		"{default}<{olive}Horda{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"pt_p"		"{red}Acabaram{default} os infectados comuns!"
+	}
+
+	"CommonRemaining"
+	{
+		"pt_p"		"Comuns restantes: {red}%i{default}…"
+	}
+
+	"FiniteEventStarted"
+	{
+		"pt_p"		"Começou a {blue}horda{default}! São {olive}%i{default} comuns. Vão rushar ou esperar passar?"
+	}
+}

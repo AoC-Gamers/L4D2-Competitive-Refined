@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"fi"		"Scavenge — Äänestys (Kierros): Pois käytöstä"
+	}
+
+	"IsScavengeMode"
+	{
+		"fi"		"Tämä komento on käytettävissä vain Scavenge."
+	}
+
+	"RoundsEquals"
+	{
+		"fi"		"Kierros ×: %d"
+	}
+
+	"GameMode"
+	{
+		"fi"		"Tämä komento on käytettävissä vain Scavenge."
+	}
+
+	"InvalidRounds"
+	{
+		"fi"		"Ei-toivottu kierroksen lukumäärä (1, 3, 5)."
+	}
+
+	"VoteSpect"
+	{
+		"fi"		"Katsojat eivät voi äänestää kierrosten määrästä."
+	}
+
+	"VoteInProgress"
+	{
+		"fi"		"Äänestys on jo käynnissä."
+	}
+
+	"MatchInProgress"
+	{
+		"fi"		"Äänestys ei saa alkaa ottelun aikana."
+	}
+
+	"Question"
+	{
+		"fi"		"Muutetaan luotien määrää → %d?"
+	}
+
+	"VotePassed"
+	{
+		"fi"		"Laukausten määrän muuttaminen…"
+	}
+
+	"MatchRestarted"
+	{
+		"fi"		"Ottelu jatkuu: {blue}%d{default}"
+	}
+}

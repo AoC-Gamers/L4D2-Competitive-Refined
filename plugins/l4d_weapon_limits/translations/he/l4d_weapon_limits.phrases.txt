@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"he"		"{default}[{olive}נשק · מקסימום{default}]"
+	}
+
+	"Full"
+	{
+		"he"		"הגבול של קבוצת הנשק הגיע: {green}%d{default}!"
+	}
+}

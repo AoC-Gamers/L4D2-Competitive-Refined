@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"SetSpeedUsage"
+	{
+		"ua"		"Використання: sm_set_specspeed_multi # (Значення за замовчуванням: 1.0)"
+	}
+
+	"IncrementUsage"
+	{
+		"ua"		"Використання: sm_set_specspeed_increment # (Значення за замовчуванням: 0.1)"
+	}
+
+	"VerticalUsage"
+	{
+		"ua"		"Використання: sm_set_vertical_increment # (Значення за замовчуванням: 450.0)"
+	}
+}

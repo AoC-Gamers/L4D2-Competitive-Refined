@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"WarnExploiting"
+	{
+		"#format"	"{1:N}"
+		"ru"		"{red}[{default}Exploit{red}] {olive}{1} {default}— Попытка пропустить время ожидания после смерти."
+	}
+}

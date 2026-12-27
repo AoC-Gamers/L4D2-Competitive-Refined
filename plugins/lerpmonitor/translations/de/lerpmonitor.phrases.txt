@@ -1,0 +1,54 @@
+"Phrases"
+{
+	"LerpList"
+	{
+		"de"		"[!] Lerp — Spieler:"
+	}
+
+	"EmptyList"
+	{
+		"de"		"Die Liste ist leer!"
+	}
+
+	"LerpKick"
+	{
+		"#format"	"{1:.01f},{2:.01f}"
+		"de"		"Lerp: Ungültiger Wert (min: {1}, max: {2})"
+	}
+
+	"MovedForLerp"
+	{
+		"#format"	"{1:N},{2:.01f}"
+		"de"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}→ Zuschauer (lerp {teamcolor}{2}{default})"
+	}
+
+	"LerpRange"
+	{
+		"#format"	"{1:.01f},{2:.01f}"
+		"de"		"{default}<{olive}Lerp{default}> Ungültiger Wert (min: {teamcolor}{1}{default}, max: {teamcolor}{2}{default})"
+	}
+
+	"KickedForLerp"
+	{
+		"#format"	"{1:N},{2:.01f}"
+		"de"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}— Vom Server entfernt (lerp {teamcolor}{2}{default})"
+	}
+
+	"LerpChanges"
+	{
+		"#format"	"{1:N},{2:.01f},{3:.01f},{4:s},{5:d},{6:d}"
+		"de"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}@ {teamcolor}{2} {default}<== {green}{3} {default}[{4}{5}{default}/{6} {olive}Veränderungen]"
+	}
+
+	"MovedForChange"
+	{
+		"#format"	"{1:N}"
+		"de"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}→ Zuschauer (Nicht autorisierte Änderung)!"
+	}
+
+	"RestoreLerp"
+	{
+		"#format"	"{1:.01f}"
+		"de"		"{default}<{olive}Lerp{default}> Sie können dies während des Spiels nicht ändern: {teamcolor}{1}"
+	}
+}

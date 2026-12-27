@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"RateChange"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:s}"
+		"lv"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Pārveidoti tīkla iestatījumi: {teamcolor}{2}/{3}/{4} {default}→ {teamcolor}{5}/{6}/{7} {olive}{8}"
+	}
+
+	"RateInitial"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d}"
+		"lv"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Sistēmas iestatījumi {teamcolor}{2}/{3}/{4}"
+	}
+
+	"RestoreRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lv"		"{default}<{olive}Rates{default}> Atjaunot tīkla iestatījumus: {teamcolor}{1}/{2}/{3}"
+	}
+
+	"RestoreKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lv"		"Atgriežot iepriekšējās likmes, izmantojot tikai ciparus: {1}/{2}/{3}"
+	}
+
+	"RateList"
+	{
+		"lv"		"Sistēmas iestatījumi"
+	}
+
+	"InvalidRates"
+	{
+		"lv"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Nepilnīgi tīkla iestatījumi: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"InvalidChange"
+	{
+		"lv"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Neatļautas izmaiņas tīkla iestatījumos spēles laikā: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateSpectator"
+	{
+		"lv"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Skatītāji (Nepilnīgi tīkla iestatījumi): {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateKick"
+	{
+		"lv"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Izņemts par nepareizām tīkla iestatījumiem: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateChangeKick"
+	{
+		"lv"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Izņemts, lai mainītu tīkla iestatījumus: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"BadDigits"
+	{
+		"lv"		"[Invalids cmd/upd]"
+	}
+
+	"LowRates"
+	{
+		"lv"		"[Liels lems cmd/update/rate]"
+	}
+
+	"ChangeCount"
+	{
+		"#format"	"{1:d},{2:d}"
+		"lv"		"[{1}/{2}]"
+	}
+
+	"AdjustRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lv"		"{default}<{olive}Rates{default}> Nosaukums {olive}{1}/{2}/{3}"
+	}
+
+	"AdjustRatesDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lv"		"{default}<{olive}Rates{default}> Nosaukums {olive}{1}/{2}/{3} (Izmantojiet tikai ciparus)"
+	}
+
+	"AdjustKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lv"		"Nosaukums {1}/{2}/{3}"
+	}
+
+	"AdjustKickDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lv"		"Nosaukums {1}/{2}/{3} (Izmantojiet tikai ciparus)"
+	}
+}

@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"vi"		"{blue}Cách dùng{default}"
+	}
+
+	"NoSnoop"
+	{
+		"vi"		"Tank — {red}Đừng theo dõi đội khác{default}!"
+	}
+
+	"BecomeSpectator"
+	{
+		"vi"		"{teamcolor}%N{default} → Khán giả!"
+	}
+
+	"WhileCapped"
+	{
+		"vi"		"{red}Bạn không thể chuyển sang chế độ khán giả trong khi pin{default}!"
+	}
+
+	"FixBot"
+	{
+		"vi"		"{teamcolor}%N{default} — Điều chỉnh số lượng bot"
+	}
+
+	"FixBotConsole"
+	{
+		"vi"		"Bộ điều khiển: {red}Điều chỉnh số lượng bot{default}"
+	}
+
+	"ValidTeams"
+	{
+		"vi"		"Đội: %d = Khán giả, %d = Người sống sót, %d = Phe nhiễm"
+	}
+
+	"CouldNotSwitched"
+	{
+		"vi"		"{teamcolor}%N{default} — Không thể thay đổi đội. Đội đã đầy hoặc không có bot để thay thế."
+	}
+
+	"SwapTargets"
+	{
+		"vi"		"<Người chơi1> <Người chơi2> ... <Người chơiN>"
+	}
+
+	"SwapTeam"
+	{
+		"vi"		"<Số đội>"
+	}
+}

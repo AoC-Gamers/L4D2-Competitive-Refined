@@ -1,0 +1,128 @@
+"Phrases"
+{
+	"FirstReadyOnly"
+	{
+		"pt_p"		"{blue}[{green}Zone{blue}]{default} Só é possível iniciar a votação no primeiro ReadyUp da ronda."
+	}
+
+	"VoteBusy"
+	{
+		"pt_p"		"Não é possível votar agora. Tenta novamente em alguns segundos."
+	}
+
+	"FullTeams"
+	{
+		"pt_p"		"{blue}[{green}Zone{blue}]{default}: As duas equipas têm de estar completas."
+	}
+
+	"VoteExpired"
+	{
+		"pt_p"		"{blue}[{green}Zone{blue}]{default} O ReadyUp terminou antes de a votação passar."
+	}
+
+	"WelcomeHunters"
+	{
+		"pt_p"		"{blue}[{green}Zone{blue}]{default}: Boas-vindas ao {blue}Zone{green}Hunters{default}."
+	}
+
+	"ModeHint"
+	{
+		"pt_p"		"{blue}[{green}Zone{blue}]{default}: Escreve {olive}!mode{default} no chat para votar nas armas."
+	}
+
+	"HuntersTitle"
+	{
+		"pt_p"		"Hunters contra ???"
+	}
+
+	"WeaponQuestion"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"Dar {1} aos sobreviventes?"
+	}
+
+	"WeaponsSet"
+	{
+		"pt_p"		"Armas dos sobreviventes definidas!"
+	}
+
+	"MenuPump"
+	{
+		"pt_p"		"Pump"
+	}
+
+	"VotePump"
+	{
+		"pt_p"		"Pumps"
+	}
+
+	"MenuChrome"
+	{
+		"pt_p"		"Chrome"
+	}
+
+	"VoteChrome"
+	{
+		"pt_p"		"Chromes"
+	}
+
+	"MenuUzi"
+	{
+		"pt_p"		"Uzi"
+	}
+
+	"VoteUzi"
+	{
+		"pt_p"		"Uzis"
+	}
+
+	"MenuSilenced"
+	{
+		"pt_p"		"Uzi silenciada"
+	}
+
+	"VoteSilenced"
+	{
+		"pt_p"		"Uzis silenciadas"
+	}
+
+	"MenuScout"
+	{
+		"pt_p"		"Scout"
+	}
+
+	"VoteScout"
+	{
+		"pt_p"		"Scouts"
+	}
+
+	"MenuAWP"
+	{
+		"pt_p"		"AWP"
+	}
+
+	"VoteAWP"
+	{
+		"pt_p"		"AWPs"
+	}
+
+	"MenuGrenade"
+	{
+		"pt_p"		"Lança-granadas"
+	}
+
+	"VoteGrenade"
+	{
+		"pt_p"		"Lança-granadas"
+	}
+
+	"MenuDeagle"
+	{
+		"pt_p"		"Deagle"
+	}
+
+	"VoteDeagle"
+	{
+		"pt_p"		"Deagles"
+	}
+}

@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"bg"		"{blue}[{default}Slots{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"bg"		"[Slots] Трябва да си в играта."
+	}
+
+	"LimitSlotsAbove"
+	{
+		"bg"		"Лимит на играчите (max): {olive}%i{default}."
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"bg"		"{olive}{1}{default} — Лимит на играчите: {blue}{2}{default}"
+	}
+
+	"RequiredPlayers"
+	{
+		"bg"		"Броят слотове не може да е под минималния брой играчи."
+	}
+
+	"SlotsUsage"
+	{
+		"bg"		"Употреба: {olive}!slots{default} <{olive}брой{default}> {blue}|{default} Пример: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"bg"		"Зрителите не могат да гласуват."
+	}
+
+	"LimitSlots"
+	{
+		"bg"		"Лимит на играчите → %s?"
+	}
+
+	"CannotBeStarted"
+	{
+		"bg"		"Гласуването в момента не е достъпно."
+	}
+
+	"LimitingSlots"
+	{
+		"bg"		"Лимит на играчите…"
+	}
+}

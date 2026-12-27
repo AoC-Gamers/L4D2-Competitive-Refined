@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pl"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"pl"		"Scavenge — Głosowanie (Runda): Wyłączone"
+	}
+
+	"IsScavengeMode"
+	{
+		"pl"		"To polecenie jest dostępne tylko w Scavenge."
+	}
+
+	"RoundsEquals"
+	{
+		"pl"		"Runda ×: %d"
+	}
+
+	"GameMode"
+	{
+		"pl"		"To polecenie jest dostępne tylko w Scavenge."
+	}
+
+	"InvalidRounds"
+	{
+		"pl"		"Nieważna liczba strzałów (1, 3, 5)."
+	}
+
+	"VoteSpect"
+	{
+		"pl"		"Wybór rundy nie może być dokonywany przez widzów."
+	}
+
+	"VoteInProgress"
+	{
+		"pl"		"Głosowanie już trwa."
+	}
+
+	"MatchInProgress"
+	{
+		"pl"		"Nie możesz rozpocząć głosowania podczas meczu."
+	}
+
+	"Question"
+	{
+		"pl"		"Zmień liczbę pocisków → %d?"
+	}
+
+	"VotePassed"
+	{
+		"pl"		"Zmiana liczby pocisków…"
+	}
+
+	"MatchRestarted"
+	{
+		"pl"		"Mecz rozpocznie się ponownie w: {blue}%d{default}"
+	}
+}

@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"las"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"las"		"{blue}Uso{default}"
+	}
+
+	"NoSnoop"
+	{
+		"las"		"{red}No puedes pasar a espectador{default} mientras el Tank esté en juego."
+	}
+
+	"BecomeSpectator"
+	{
+		"las"		"{teamcolor}%N{default} pasó a espectador."
+	}
+
+	"WhileCapped"
+	{
+		"las"		"{red}No puedes pasar a espectador{default} mientras te tenga atrapado un infectado."
+	}
+
+	"FixBot"
+	{
+		"las"		"{teamcolor}%N{default} está ajustando la cantidad de bots."
+	}
+
+	"FixBotConsole"
+	{
+		"las"		"La consola está ajustando la {red}cantidad de bots{default}."
+	}
+
+	"ValidTeams"
+	{
+		"las"		"Equipos válidos: %d = Espectadores, %d = Supervivientes, %d = Infectados"
+	}
+
+	"CouldNotSwitched"
+	{
+		"las"		"{teamcolor}%N{default} no pudo cambiar de equipo. El otro equipo está lleno o no tiene bots disponibles."
+	}
+
+	"SwapTargets"
+	{
+		"las"		"<jugador1> <jugador2> ... <jugadorN>"
+	}
+
+	"SwapTeam"
+	{
+		"las"		"<número de equipo>"
+	}
+}

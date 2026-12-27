@@ -1,0 +1,90 @@
+"Phrases"
+{
+	"ModeLoading"
+	{
+		"da"		"Confogl: Spiltilstand — Indlæser. Forbind igen om et par sekunder."
+	}
+
+	"MatchLoaded"
+	{
+		"da"		"{blue}[{default}Confogl{blue}]{default} Spiltilstand indlæst!"
+	}
+
+	"ChangingMap"
+	{
+		"#format"	"{1:s}"
+		"da"		"{blue}[{default}Confogl{blue}]{default} Bane: {green}{1}{default}!"
+	}
+
+	"RestartingMap"
+	{
+		"da"		"{blue}[{default}Confogl{blue}]{default} Genstarter banen!"
+	}
+
+	"ManagerRequired"
+	{
+		"da"		"{blue}[{default}Confogl{blue}]{default} Nødvendig til at indlæse eller ændre spiltilstand: {olive}plugin_manager.smx{default}."
+	}
+
+	"MatchUnloaded"
+	{
+		"da"		"{blue}[{default}Confogl{blue}]{default} Spiltilstand deaktiveret!"
+	}
+
+	"LoadingProfile"
+	{
+		"#format"	"{1:s}"
+		"da"		"{blue}[{default}Confogl{blue}]{default} Indlæser '{olive}{1}{default}'."
+	}
+
+	"ProfileUsage"
+	{
+		"da"		"[Confogl] Angiv en konfiguration og eventuelt et kort."
+	}
+
+	"ProfileNotFound"
+	{
+		"#format"	"{1:s}"
+		"da"		"[Confogl] Konfiguration ikke fundet: {1}"
+	}
+
+	"MapNotFound"
+	{
+		"#format"	"{1:s}"
+		"da"		"[Confogl] Kortet findes ikke: {1}"
+	}
+
+	"LobbyUnreserved"
+	{
+		"da"		"[Confogl] Lobbyreservation aflyst."
+	}
+
+	"TrackingInactive"
+	{
+		"da"		"[Confogl] Overvågning af servervariabler deaktiveret."
+	}
+
+	"TrackedCount"
+	{
+		"#format"	"{1:d}"
+		"da"		"[Confogl] Tvingede serverindstillinger (CVars: {1})"
+	}
+
+	"TrackedValues"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"da"		"[Confogl] CVar: {1} | Kravsværdi: {2} | Aktuel værdi: {3}"
+	}
+
+	"MoreCVars"
+	{
+		"#format"	"{1:s},{2:d}"
+		"da"		"[Confogl] Viser flere serverindstillinger: {1} {2}"
+	}
+
+	"TrackedChanged"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"da"		"{blue}[{default}Confogl{blue}]{default} Serverindstilling ændret: {green}{1}{default} ({blue}{2}{default} → {blue}{3}{default})"
+	}
+}

@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"th"		"{olive}%N {default}— การบรรทุกครบ"
+	}
+
+	"PauseCommand"
+	{
+		"th"		"{olive}%N {blue}— หยุดชั่วคราว{default}."
+	}
+
+	"PauseAction"
+	{
+		"th"		"{red}หยุดชั่วคราว"
+	}
+
+	"PauseDelay"
+	{
+		"th"		"{blue}หยุดชั่วคราว{default}: {olive}%d"
+	}
+
+	"ServerPaused"
+	{
+		"th"		"{default}เซอร์เวอร์หยุดเกม."
+	}
+
+	"ForcePause"
+	{
+		"th"		"{green}สงบบังคับ {default}— {blue}Admin {default}({olive}%N{default})"
+	}
+
+	"UnpauseSurvivors"
+	{
+		"th"		"{olive}%N%s{default} — {blue}%s{default}: พร้อม."
+	}
+
+	"UnpauseInfected"
+	{
+		"th"		"{olive}%N%s{default} — {red}%s{default}: พร้อม."
+	}
+
+	"UnpauseInitiator"
+	{
+		"th"		"{olive}%N {default}(ผู้ขอหยุดเกม): {green}พร้อม{default}."
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"th"		"{olive}ทั้งคู่พร้อมแล้ว{default}. {green}รอการยืนยันจากผู้บริหาร{default}."
+	}
+
+	"UnreadySurvivors"
+	{
+		"th"		"{olive}%N%s{default} — {blue}%s{default}: ยังไม่พร้อม."
+	}
+
+	"UnreadyInfected"
+	{
+		"th"		"{olive}%N%s{default} — {red}%s{default}: ยังไม่พร้อม."
+	}
+
+	"UnreadyInitiator"
+	{
+		"th"		"{olive}%N {default}(ผู้ขอหยุดเกม): {green}ยังไม่พร้อม{default}."
+	}
+
+	"AsInitiator"
+	{
+		"th"		" {default}({green}ผู้ขอหยุดเกม{default})"
+	}
+
+	"ServerResume"
+	{
+		"th"		"{default}เซิร์ฟเวอร์ — กำลังเล่นต่อ."
+	}
+
+	"ForceUnpause"
+	{
+		"th"		"{olive}%N {default}— กำลังเล่นต่อ."
+	}
+
+	"PauseLimit"
+	{
+		"th"		"คุณใช้เวลาพักทั้งหมดแล้ว."
+	}
+
+	"PauseDeferred"
+	{
+		"th"		"{red}เกมจะหยุดชั่วคราวเมื่อช่วยผู้รอดชีวิตลุกขึ้นแล้ว."
+	}
+
+	"PausePreventSpawn"
+	{
+		"th"		"{red}หยุดชั่วคราว{default} — Spawn: ปิด."
+	}
+
+	"PanelShow"
+	{
+		"th"		"{blue}แผนที่เปิด.{default}"
+	}
+
+	"PanelHide"
+	{
+		"th"		"{red}พานิลปิด.{default}"
+	}
+
+	"PanelSlots"
+	{
+		"th"		"▸ เซิร์ฟเวอร์: %s\n▸ ช่องผู้เล่น: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"th"		"▸ %d/%m/%Y - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"th"		"▸ สถานะความพร้อมของทีม"
+	}
+
+	"RequireAdmin"
+	{
+		"th"		"->0. เพียงผู้บริหารเท่านั้นที่สามารถเริ่มต้นการเล่นได้"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"th"		"->1. ผู้รอดชีวิต: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"th"		"->1. ผู้รอดชีวิต: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"th"		"->2. ผู้ติดเชื้อ: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"th"		"->2. ผู้ติดเชื้อ: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"th"		"->0. ผู้ขอหยุดเกม: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"th"		"->0. ผู้ขอหยุดเกม: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"th"		"▸ เซิร์ฟเวอร์ · หยุดชั่วคราว"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"th"		"▸ สงบบังคับ → %s (Admin)"
+	}
+
+	"InitiatorPause"
+	{
+		"th"		"▸ ผู้ขอหยุดเกม → %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"th"		"▸ ระยะเวลา: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"th"		"ยกเลิก: {olive}!unready{default}"
+	}
+
+	"GameisLive"
+	{
+		"th"		"เล่นต่อแล้ว!"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"th"		"{blue}เล่นต่อใน{default}: {olive}%d{default}…"
+	}
+
+	"CountdownCancelled"
+	{
+		"th"		"{olive}%N{default} — ยกเลิกการนับถอยหลังแล้ว!"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"th"		"ผู้ชมไม่สามารถเริ่มการลงคะแนน."
+	}
+
+	"CallvoteNoExploit"
+	{
+		"th"		"คุณเพิ่งเปลี่ยนทีม รอสองสามวินาทีก่อนที่จะลงคะแนน."
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"th"		"คุณไม่สามารถลบผู้บริหารจากเซอร์เวอร์."
+	}
+
+	"PanelPlayers"
+	{
+		"th"		"▸ เซิร์ฟเวอร์: %s\n▸ ผู้เล่น: %d"
+	}
+
+	"PanelConfig"
+	{
+		"th"		"▸ Config: %s"
+	}
+
+	"PanelResuming"
+	{
+		"th"		"▸ เล่นต่อใน: %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"th"		"ผู้รอดชีวิต"
+	}
+
+	"SideInfected"
+	{
+		"th"		"ผู้ติดเชื้อ"
+	}
+
+	"SideSpectator"
+	{
+		"th"		"ผู้ชม"
+	}
+
+	"SideUnassigned"
+	{
+		"th"		"ไม่ได้รับมอบหมาย"
+	}
+}

@@ -1,0 +1,1063 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"nl"		"[{olive}Stats{default}]"
+	}
+
+	"PinDamageReport"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"nl"		"Schade → {red}{1}{default} ({2}): {green}{3}{default}."
+	}
+
+	"StatsUnavailable"
+	{
+		"nl"		"Er zijn nog geen statistieken voor deze ronde."
+	}
+
+	"CompetitiveCommandOnly"
+	{
+		"nl"		"Alleen beschikbaar in deze modi: Versus / Scavenge."
+	}
+
+	"RoundSnapshotUnavailable"
+	{
+		"nl"		"Geen rondegegevens opgeslagen."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"nl"		"De informatie is naar uw console gestuurd."
+	}
+
+	"HelpHeader"
+	{
+		"nl"		"==== L4D2 Player Stats — Hulp ===="
+	}
+
+	"HelpCoreOnly"
+	{
+		"nl"		"PlayerStats — Hoofdcommandos:"
+	}
+
+	"HelpCommandMVPCurrent"
+	{
+		"nl"		"sm_stats_mvp - MVP · Ronde."
+	}
+
+	"HelpCommandMVPRank"
+	{
+		"nl"		"sm_stats_rank - Je rangschikking en de wereldwijde leaderboard."
+	}
+
+	"HelpCommandMVPAcc"
+	{
+		"nl"		"sm_stats_acc - Trefzekerheid (Ronde)."
+	}
+
+	"HelpCommandMVPUtils"
+	{
+		"nl"		"sm_stats_utils - Molotov / Bile / Pipe."
+	}
+
+	"HelpCommandMVPItems"
+	{
+		"nl"		"sm_stats_items - Ronde · Voorwerp."
+	}
+
+	"HelpCommandMVPSupport"
+	{
+		"nl"		"sm_stats_support - Teamondersteuning deze ronde."
+	}
+
+	"HelpCommandMVPScavenge"
+	{
+		"nl"		"sm_stats_scavenge - Scavenge · Ronde (Score, Tijd)."
+	}
+
+	"HelpCommandMVPInfect"
+	{
+		"nl"		"sm_stats_infect - SI · Pins / Support."
+	}
+
+	"HelpCommandMVPTank"
+	{
+		"nl"		"sm_stats_tank - Tank · Schade, Tijd."
+	}
+
+	"HelpCommandMVPHelp"
+	{
+		"nl"		"sm_stats_help - Laat deze hulp in de console zien."
+	}
+
+	"HelpOptionalSeries"
+	{
+		"nl"		"Optioneel plug-in: l4d2_player_stats_series (sm_stats_series)."
+	}
+
+	"ModeNameUnknown"
+	{
+		"nl"		"Onbekend"
+	}
+
+	"ModeNameCoop"
+	{
+		"nl"		"Coop"
+	}
+
+	"ModeNameVersus"
+	{
+		"nl"		"Versus"
+	}
+
+	"ModeNameScavenge"
+	{
+		"nl"		"Scavenge"
+	}
+
+	"ModeNameSurvival"
+	{
+		"nl"		"Survival"
+	}
+
+	"RoundMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"nl"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Schade → SI [{green}{3}%%{blue}]"
+	}
+
+	"RoundMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"nl"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Kills) [{green}{3}%%{blue}]."
+	}
+
+	"RoundLVPFF"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"nl"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"RoundNoFF"
+	{
+		"nl"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+	}
+
+	"RoundMVPInfected"
+	{
+		"#format"	"{1:s},{2:d}"
+		"nl"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+	}
+
+	"RoundSupportInfected"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"nl"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Zuurbeschadiging."
+	}
+
+	"YourRankDamage"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"nl"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Schade [{green}{3}%%{blue}]."
+	}
+
+	"YourRankCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"nl"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Kills) [{green}{3}%%{blue}]."
+	}
+
+	"YourRankFF"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"nl"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"HistoryTitleCampaignMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"nl"		"{1} - Campaign -- Pogingen {2} -- {3}"
+	}
+
+	"HistoryTitleCampaignAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"nl"		"{1} - Campaign -- Pogingen {2} -- Alle maps"
+	}
+
+	"HistoryTitleSeriesMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"nl"		"{1} - Ronde · Vaardigheden -- Reeks {2} -- {3}"
+	}
+
+	"HistoryTitleSeriesAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"nl"		"{1} - Ronde · Vaardigheden -- Reeks {2} -- Alle maps"
+	}
+
+	"HistoryTitleScavengeMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"nl"		"{1} - Scavenge · Tijd -- Match {2} -- {3}"
+	}
+
+	"HistoryTitleScavengeAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"nl"		"{1} - Scavenge · Tijd -- Match {2} -- Alle maps"
+	}
+
+	"HistoryTitleSurvivalMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"nl"		"{1} - Survival · Pogingen · Vaardigheden -- Set {2} -- {3}"
+	}
+
+	"HistoryTitleSurvivalAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"nl"		"{1} - Survival · Pogingen · Vaardigheden -- Set {2} -- Alle maps"
+	}
+
+	"HistoryTitleSessionMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"nl"		"{1} - Ronde · Vaardigheden -- Sessie {2} -- {3}"
+	}
+
+	"HistoryTitleSessionAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"nl"		"{1} - Ronde · Vaardigheden -- Sessie {2} -- Alle maps"
+	}
+
+	"HistorySummaryCampaign"
+	{
+		"#format"	"{1:d}"
+		"nl"		"Inschrijvingen van de campagne: {1}"
+	}
+
+	"HistorySummarySeries"
+	{
+		"#format"	"{1:d}"
+		"nl"		"Reeks · Ronde: {1}"
+	}
+
+	"HistorySummaryScavenge"
+	{
+		"#format"	"{1:d}"
+		"nl"		"Scavenge · De helft gespeeld: {1}"
+	}
+
+	"HistorySummarySurvival"
+	{
+		"#format"	"{1:d},{2:s}"
+		"nl"		"Survival · Pogingen: {1} | Het beste moment: {2}"
+	}
+
+	"HistorySummaryGeneric"
+	{
+		"#format"	"{1:d}"
+		"nl"		"Geschiedenis: {1}"
+	}
+
+	"HistoryCampaignScore"
+	{
+		"#format"	"{1:d},{2:d}"
+		"nl"		"Score van de campagne A/B: {1} / {2}"
+	}
+
+	"PanelTitleAccuracyStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"nl"		"{1} - Trefzekerheid -- Ronde {2}"
+	}
+
+	"PanelLegendAccuracyHitsShotsPercent"
+	{
+		"nl"		"Hulp: Treffers/Schoten %"
+	}
+
+	"PanelTitleMolotovStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"nl"		"{1} - Molotov -- Ronde {2}"
+	}
+
+	"PanelTitleBileStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"nl"		"{1} - Bile -- Ronde {2}"
+	}
+
+	"PanelTitlePipeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"nl"		"{1} - Pipe Bomb -- Ronde {2}"
+	}
+
+	"PanelTitleInfectedGrab"
+	{
+		"#format"	"{1:s},{2:d}"
+		"nl"		"{1} - SI · Pins -- Ronde {2}"
+	}
+
+	"PanelTotalsInfectedGrab"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"nl"		"Totaal: DMG {1} | Tongen {2} | Pins {3}"
+	}
+
+	"PanelTitleInfectedSupport"
+	{
+		"#format"	"{1:s},{2:d}"
+		"nl"		"{1} - SI · Ondersteuning -- Ronde {2}"
+	}
+
+	"PanelTitleSiKillAssistBreakdown"
+	{
+		"#format"	"{1:s},{2:d}"
+		"nl"		"{1} - SI · Kills/Assist -- Ronde {2}"
+	}
+
+	"PanelTitleBossDamageDetail"
+	{
+		"#format"	"{1:s},{2:d}"
+		"nl"		"{1} - Schade → Tank/Witch -- Ronde {2}"
+	}
+
+	"PanelTotalsInfectedSupport"
+	{
+		"#format"	"{1:d},{2:d}"
+		"nl"		"Totaal: Boomer · Treffers {1} | Zuurbeschadiging {2}"
+	}
+
+	"PanelTitleTankStats"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"nl"		"{1} - Tank · Sessie {3} -- Ronde {2}"
+	}
+
+	"PanelTotalsTank"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"nl"		"Totaal: DMG {1} | Incaps {2} | Sterfgevallen {3}"
+	}
+
+	"PanelTitleConsumableStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"nl"		"{1} - Consumptiemateriaal -- Ronde {2}"
+	}
+
+	"PanelTitleSupportStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"nl"		"{1} - Ondersteuning -- Ronde {2}"
+	}
+
+	"PanelTitleScavengeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"nl"		"{1} - Scavenge -- Ronde {2}"
+	}
+
+	"PanelTitleGlobalRank"
+	{
+		"#format"	"{1:s}"
+		"nl"		"{1} - Wereldranglijst"
+	}
+
+	"PanelGlobalRankPlayer"
+	{
+		"#format"	"{1:s},{2:d}"
+		"nl"		"Speler: {1} | Ronde {2}"
+	}
+
+	"PanelTitleRound"
+	{
+		"#format"	"{1:s},{2:d}"
+		"nl"		"{1} - Ronde {2}"
+	}
+
+	"PanelTitleRoundTank"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"nl"		"{1} - Ronde {2} | Tank x{3}"
+	}
+
+	"PanelTitleRoundWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"nl"		"{1} - Ronde {2} | Witch x{3}"
+	}
+
+	"PanelTitleRoundTankWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:d}"
+		"nl"		"{1} - Ronde {2} | Tank x{3} | Witch x{4}"
+	}
+
+	"PanelTotalsCombat"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"nl"		"Totaal: Dmg {1} | SI K# {2} | CI# {3} | FF dmg {4}"
+	}
+
+	"PanelTotalsMolotov"
+	{
+		"#format"	"{1:d},{2:d}"
+		"nl"		"Totaal: Werpen {1} | In brand gestoken zombies {2}"
+	}
+
+	"PanelTotalsBile"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"nl"		"Totaal: Werpen {1} | Spelers · Bile {2} | Tank · Bile {3}"
+	}
+
+	"PanelTotalsPipe"
+	{
+		"#format"	"{1:d}"
+		"nl"		"Totaal: Werpen {1}"
+	}
+
+	"PanelTotalsConsumables"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"nl"		"Totaal: Pillen# {1} | Adr# {2} | Kits# {3} | Defib# {4}"
+	}
+
+	"PanelTotalsSupport"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"nl"		"Totaal: Genezingen# {1} | Overeind geholpen# {2} | Redding# {3}"
+	}
+
+	"PanelTotalsScavenge"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"nl"		"Totaal: Gevuld {1} | Laten vallen {2} | Vernietigd {3}"
+	}
+
+	"PanelScavengeGoal"
+	{
+		"#format"	"{1:d}"
+		"nl"		"Doelstelling: {1}"
+	}
+
+	"PanelScavengeHalfFirst"
+	{
+		"nl"		"Eerste helft"
+	}
+
+	"PanelScavengeHalfSecond"
+	{
+		"nl"		"Tweede helft"
+	}
+
+	"PanelScavengeOvertimeYes"
+	{
+		"nl"		"Verlenging: Ja"
+	}
+
+	"PanelScavengeOvertimeNo"
+	{
+		"nl"		"Verlenging: Nee"
+	}
+
+	"PanelScavengeScoreTiedYes"
+	{
+		"nl"		"Gelijke stand: Ja"
+	}
+
+	"PanelScavengeScoreTiedNo"
+	{
+		"nl"		"Gelijke stand: Nee"
+	}
+
+	"PanelSupportHeals"
+	{
+		"nl"		"Genezingen"
+	}
+
+	"PanelSupportRevives"
+	{
+		"nl"		"Overeind geholpen"
+	}
+
+	"PanelSupportRescues"
+	{
+		"nl"		"Redding"
+	}
+
+	"PanelRoundDuration"
+	{
+		"#format"	"{1:s}"
+		"nl"		"Ronde · Tijd: {1}"
+	}
+
+	"PanelMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"nl"		"CI MVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelFFLVPNone"
+	{
+		"nl"		"FF LVP: Geen"
+	}
+
+	"PanelFFLVP"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"nl"		"FF LVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"nl"		"MVP SI: {1} — {2} Schade → SI [{3}%%]"
+	}
+
+	"ColumnRound"
+	{
+		"nl"		"Ronde"
+	}
+
+	"ColumnRun"
+	{
+		"nl"		"Pogingen"
+	}
+
+	"ColumnMap"
+	{
+		"nl"		"Map"
+	}
+
+	"ColumnTime"
+	{
+		"nl"		"Tijd"
+	}
+
+	"ColumnSIKills"
+	{
+		"nl"		"SI K"
+	}
+
+	"ColumnCommon"
+	{
+		"nl"		"CI · Kills"
+	}
+
+	"ColumnSpecialInfected"
+	{
+		"nl"		"Speciale geïnfecteerden"
+	}
+
+	"ColumnCommonInfected"
+	{
+		"nl"		"Gewone geïnfecteerden"
+	}
+
+	"ColumnFriendlyFire"
+	{
+		"nl"		"Vriendelijk vuur"
+	}
+
+	"PanelLegendDamageKill"
+	{
+		"nl"		"Hulp: DMG/Kills"
+	}
+
+	"PanelLegendSiDamageKillBossDamageShots"
+	{
+		"nl"		"Hulp: SI=DMG/Kills, Tank/Witch=DMG/Schoten"
+	}
+
+	"PanelLegendBossDamageHit"
+	{
+		"nl"		"Hulp: Tank/Witch=DMG/Treffers"
+	}
+
+	"PanelLegendDamageShots"
+	{
+		"nl"		"Hulp: DMG/Schoten"
+	}
+
+	"PanelLegendDamageKillAssistDamage"
+	{
+		"nl"		"Hulp: DMG/Kills/Assist·DMG"
+	}
+
+	"ColumnDeaths"
+	{
+		"nl"		"Sterfgevallen"
+	}
+
+	"ColumnIncaps"
+	{
+		"nl"		"Incaps"
+	}
+
+	"ColumnKits"
+	{
+		"nl"		"Eerste hulppakketten"
+	}
+
+	"ColumnPills"
+	{
+		"nl"		"Pillen"
+	}
+
+	"ColumnRestarts"
+	{
+		"nl"		"Herstart"
+	}
+
+	"ColumnPlayer"
+	{
+		"nl"		"Speler"
+	}
+
+	"ColumnAI"
+	{
+		"nl"		"AI"
+	}
+
+	"ColumnMetric"
+	{
+		"nl"		"Stat"
+	}
+
+	"ColumnCount"
+	{
+		"nl"		"Werpen"
+	}
+
+	"ColumnTotal"
+	{
+		"nl"		"Totaal"
+	}
+
+	"ColumnPoured"
+	{
+		"nl"		"Gevuld"
+	}
+
+	"ColumnDropped"
+	{
+		"nl"		"Laten vallen"
+	}
+
+	"ColumnDestroyed"
+	{
+		"nl"		"Vernietigd"
+	}
+
+	"ColumnIgnited"
+	{
+		"nl"		"In brand gestoken zombies"
+	}
+
+	"ColumnSmoker"
+	{
+		"nl"		"Smoker"
+	}
+
+	"ColumnHunter"
+	{
+		"nl"		"Hunter"
+	}
+
+	"ColumnJockey"
+	{
+		"nl"		"Jockey"
+	}
+
+	"ColumnCharger"
+	{
+		"nl"		"Charger"
+	}
+
+	"ColumnTongues"
+	{
+		"nl"		"Smoker · Pull"
+	}
+
+	"ColumnPounces"
+	{
+		"nl"		"Pounces"
+	}
+
+	"ColumnRides"
+	{
+		"nl"		"Jockey · Ride"
+	}
+
+	"ColumnBoomerHits"
+	{
+		"nl"		"Boomer Treffers"
+	}
+
+	"ColumnSpit"
+	{
+		"nl"		"Spit"
+	}
+
+	"ColumnShotgun"
+	{
+		"nl"		"Shotgun"
+	}
+
+	"ColumnSmgRifle"
+	{
+		"nl"		"SMG/Rf"
+	}
+
+	"ColumnSmgGroup"
+	{
+		"nl"		"SMGs"
+	}
+
+	"ColumnRifleGroup"
+	{
+		"nl"		"Rifles"
+	}
+
+	"ColumnSniper"
+	{
+		"nl"		"Sniper"
+	}
+
+	"ColumnPistol"
+	{
+		"nl"		"Pistol"
+	}
+
+	"ColumnShotgunTotal"
+	{
+		"nl"		"Totaal · Shotgun"
+	}
+
+	"ColumnSmgTotal"
+	{
+		"nl"		"Totaal · SMG"
+	}
+
+	"ColumnRifleTotal"
+	{
+		"nl"		"Totaal · Rifles"
+	}
+
+	"ColumnSniperTotal"
+	{
+		"nl"		"Totaal · Sniper"
+	}
+
+	"ColumnPistolTotal"
+	{
+		"nl"		"Totaal · Pistol"
+	}
+
+	"ColumnMolo"
+	{
+		"nl"		"Molo"
+	}
+
+	"ColumnPipe"
+	{
+		"nl"		"Pipe"
+	}
+
+	"ColumnBile"
+	{
+		"nl"		"Bile"
+	}
+
+	"ColumnIgn"
+	{
+		"nl"		"Ign"
+	}
+
+	"ColumnPlayers"
+	{
+		"nl"		"Spelers · Bile"
+	}
+
+	"ColumnTank"
+	{
+		"nl"		"Tank"
+	}
+
+	"ColumnTanksBiled"
+	{
+		"nl"		"Tank · Bile"
+	}
+
+	"ColumnAdr"
+	{
+		"nl"		"Adr"
+	}
+
+	"ColumnDefib"
+	{
+		"nl"		"Defib"
+	}
+
+	"ColumnHeals"
+	{
+		"nl"		"Genezingen"
+	}
+
+	"ColumnRev"
+	{
+		"nl"		"Overeind geholpen"
+	}
+
+	"ColumnResc"
+	{
+		"nl"		"Redding"
+	}
+
+	"ColumnDamage"
+	{
+		"nl"		"DMG"
+	}
+
+	"ColumnDamageShort"
+	{
+		"nl"		"Dmg"
+	}
+
+	"ColumnSI"
+	{
+		"nl"		"SI"
+	}
+
+	"ColumnWitch"
+	{
+		"nl"		"Witch"
+	}
+
+	"ColumnCI"
+	{
+		"nl"		"CI"
+	}
+
+	"ColumnFF"
+	{
+		"nl"		"FF"
+	}
+
+	"ColumnWipe"
+	{
+		"nl"		"Wipe"
+	}
+
+	"ColumnPunches"
+	{
+		"nl"		"Punch"
+	}
+
+	"ColumnRocks"
+	{
+		"nl"		"Stenen"
+	}
+
+	"ColumnHittables"
+	{
+		"nl"		"Hittables"
+	}
+
+	"ColumnSIRank"
+	{
+		"nl"		"SI Rank"
+	}
+
+	"ColumnCIRank"
+	{
+		"nl"		"CI Rank"
+	}
+
+	"ColumnFFRank"
+	{
+		"nl"		"FF Rank"
+	}
+
+	"DuelOnly"
+	{
+		"nl"		"1v1 — Rapporten zijn uitgeschakeld in deze modus."
+	}
+
+	"DuelHelp"
+	{
+		"nl"		"!skeets - 1v1: Kills, Skeets, Deadstops, Trefzekerheid."
+	}
+
+	"DuelTagKills"
+	{
+		"nl"		"{green}Kills{default}:"
+	}
+
+	"DuelTagSkeet"
+	{
+		"nl"		"{green}Skeet{default}:"
+	}
+
+	"DuelTagAcc"
+	{
+		"nl"		"{green}Trefzekerheid{default}:"
+	}
+
+	"DuelDamageKillsCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"nl"		"{olive}{1}{default} Schade | {olive}{2}{default} Kills | {olive}{3}{default} CI"
+	}
+
+	"DuelDamageKills"
+	{
+		"#format"	"{1:d},{2:d}"
+		"nl"		"{olive}{1}{default} Schade | {olive}{2}{default} Kills"
+	}
+
+	"DuelKillsCommon"
+	{
+		"#format"	"{1:d},{2:d}"
+		"nl"		"{olive}{1}{default} Kills | {olive}{2}{default} CI"
+	}
+
+	"DuelKills"
+	{
+		"#format"	"{1:d}"
+		"nl"		"{olive}{1}{default} Kills"
+	}
+
+	"DuelSkeets"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"nl"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+	}
+
+	"DuelShots"
+	{
+		"#format"	"{1:d}"
+		"nl"		"Alle foto 's ({blue}{1}%%{default})"
+	}
+
+	"DuelPellets"
+	{
+		"#format"	"{1:d}"
+		"nl"		" | Shotgun ({blue}{1}%%{default})"
+	}
+
+	"DuelMelee"
+	{
+		"#format"	"{1:d}"
+		"nl"		" | melee ({blue}{1}%%{default})"
+	}
+
+	"DuelNoShots"
+	{
+		"nl"		"Geen schoten"
+	}
+
+	"WeaponUnknown"
+	{
+		"nl"		"Onbekend"
+	}
+
+	"WeaponPump"
+	{
+		"nl"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"nl"		"Auto Shotgun"
+	}
+
+	"WeaponChrome"
+	{
+		"nl"		"Chrome"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"nl"		"SPAS Shotgun"
+	}
+
+	"WeaponUzi"
+	{
+		"nl"		"Uzi"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"nl"		"Silenced SMG"
+	}
+
+	"WeaponMP5"
+	{
+		"nl"		"MP5"
+	}
+
+	"WeaponM16"
+	{
+		"nl"		"M-16"
+	}
+
+	"WeaponAK47"
+	{
+		"nl"		"AK-47"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"nl"		"Desert Rifle"
+	}
+
+	"WeaponSG552"
+	{
+		"nl"		"SG552"
+	}
+
+	"WeaponM60"
+	{
+		"nl"		"M60"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"nl"		"Hunting Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"nl"		"Military Sniper"
+	}
+
+	"WeaponAWP"
+	{
+		"nl"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"nl"		"Scout"
+	}
+
+	"WeaponPistol"
+	{
+		"nl"		"Pistol"
+	}
+
+	"WeaponMagnum"
+	{
+		"nl"		"Magnum"
+	}
+}

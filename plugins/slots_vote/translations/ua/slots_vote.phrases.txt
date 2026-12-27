@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ua"		"{blue}[{default}Slots{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"ua"		"[Slots] Ти, мабуть, у грі."
+	}
+
+	"LimitSlotsAbove"
+	{
+		"ua"		"Ліміт гравців (max): {olive}%i{default}."
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"ua"		"{olive}{1}{default} — Ліміт гравців: {blue}{2}{default}"
+	}
+
+	"RequiredPlayers"
+	{
+		"ua"		"Кількість слотів не може бути меншою за потрібну кількість гравців."
+	}
+
+	"SlotsUsage"
+	{
+		"ua"		"Використання: {olive}!slots{default} <{olive}номер{default}> {blue}|{default} Приклад: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"ua"		"Глядачі не можуть голосувати."
+	}
+
+	"LimitSlots"
+	{
+		"ua"		"Ліміт гравців → %s?"
+	}
+
+	"CannotBeStarted"
+	{
+		"ua"		"Голосування наразі недоступно."
+	}
+
+	"LimitingSlots"
+	{
+		"ua"		"Ліміт гравців…"
+	}
+}

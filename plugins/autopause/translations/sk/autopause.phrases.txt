@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"Unpausing"
+	{
+		"sk"		"{blue}[{default}AutoPause{blue}] {default}Všetci hráči sú späť. {blue}Pokračovanie hry{default}."
+	}
+
+	"Waiting"
+	{
+		"#format"	"{1:i},{2:t}"
+		"sk"		"{blue}[{default}AutoPause{blue}] {default}Čakajú na hráčov: {olive}{1} {default}{2}"
+	}
+
+	"PlayerDisconnected"
+	{
+		"#format"	"{1:N}"
+		"sk"		"{blue}[{default}AutoPause{blue}] {olive}{1} {default}— Odpojený."
+	}
+
+	"players"
+	{
+		"sk"		"Hráči"
+	}
+
+	"player"
+	{
+		"sk"		"Hráč"
+	}
+
+	"PanelInfected"
+	{
+		"sk"		"Nakazení"
+	}
+
+	"PanelSurvivors"
+	{
+		"sk"		"Preživší"
+	}
+
+	"PanelTrigger"
+	{
+		"sk"		"▸ Automatická pauza\nHráč: %s (%s)"
+	}
+
+	"PanelWaitingPlayer"
+	{
+		"sk"		"Opätovné pripojenie: %s"
+	}
+
+	"PanelWaitingTeam"
+	{
+		"sk"		"Čakajú na tím: %s"
+	}
+
+	"PanelPending"
+	{
+		"sk"		"Čakajú na hráčov: %d"
+	}
+}

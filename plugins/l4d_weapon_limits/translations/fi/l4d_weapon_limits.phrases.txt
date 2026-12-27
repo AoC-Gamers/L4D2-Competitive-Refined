@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"{default}[{olive}Ase · Suurin määrä{default}]"
+	}
+
+	"Full"
+	{
+		"fi"		"Aseryhmäraja saavutettu: {green}%d{default}!"
+	}
+}

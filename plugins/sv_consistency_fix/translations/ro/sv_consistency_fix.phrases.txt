@@ -1,0 +1,39 @@
+"Phrases"
+{
+	"WelcomeServer"
+	{
+		"#format"	"{1:s}"
+		"ro"		"/| --> Bine ai venit la {1} <--"
+	}
+
+	"SoundsChecked"
+	{
+		"ro"		"| Fişierele voastre au fost verificate."
+	}
+
+	"FairPlay"
+	{
+		"ro"		"| Joacă corect, nu trişa."
+	}
+
+	"EnjoyStay"
+	{
+		"ro"		"| Bucură-te de joc!"
+	}
+
+	"CheckEveryone"
+	{
+		"ro"		"Verific dosarele tuturor jucătorilor!"
+	}
+
+	"CheckPlayer"
+	{
+		"#format"	"{1:N},{2:d}"
+		"ro"		"Verificarea fişierelor jucătorului: {1} ({2})"
+	}
+
+	"SoundMServer"
+	{
+		"ro"		"Server protejat de SoundM"
+	}
+}

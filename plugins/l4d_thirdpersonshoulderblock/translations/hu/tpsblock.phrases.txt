@@ -1,0 +1,27 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"[{green}!{default}]"
+	}
+
+	"Cvar_Invalid"
+	{
+		"hu"		"Parancs (Nem érvényes / protected): {olive}c_thirdpersonshoulder{default}."
+	}
+
+	"Cvar_Value1"
+	{
+		"hu"		"Hogy játsszon, tegye ezt be a konzolba: {olive}c_thirdpersonshoulder 0{default}."
+	}
+
+	"Cvar_Invalid_Nocolor"
+	{
+		"hu"		"Parancs (Nem érvényes / protected): c_thirdpersonshoulder."
+	}
+
+	"Cvar_Value1_Nocolor"
+	{
+		"hu"		"Hogy játsszon, tegye ezt be a konzolba: c_thirdpersonshoulder 0."
+	}
+}

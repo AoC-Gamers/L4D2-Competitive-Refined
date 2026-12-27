@@ -1,0 +1,107 @@
+"Phrases"
+{
+	"TagTank"
+	{
+		"bg"		"<{olive}Tank{default}>"
+	}
+
+	"TagWitch"
+	{
+		"bg"		"<{olive}Witch{default}>"
+	}
+
+	"TagCurrent"
+	{
+		"bg"		"<{olive}Напредък{default}>"
+	}
+
+	"Current"
+	{
+		"bg"		"{green}%d%%{default}"
+	}
+
+	"CurrentUnavailable"
+	{
+		"bg"		"Недостъпно"
+	}
+
+	"NoWitch"
+	{
+		"bg"		"Няма"
+	}
+
+	"TrainTankStatic"
+	{
+		"bg"		"Фиксирано"
+	}
+
+	"BrideWitchStatic"
+	{
+		"bg"		"Фиксирано"
+	}
+
+	"WitchValues"
+	{
+		"bg"		"Witch: %s"
+	}
+
+	"TankValues"
+	{
+		"bg"		"Tank: %s"
+	}
+
+	"TankOn"
+	{
+		"bg"		"Tank: %d%%"
+	}
+
+	"WitchOn"
+	{
+		"bg"		"Witch: %d%%"
+	}
+
+	"Disabled"
+	{
+		"bg"		"Изключено"
+	}
+
+	"StaticSpawn"
+	{
+		"bg"		"Фиксирано"
+	}
+
+	"None"
+	{
+		"bg"		"Няма"
+	}
+
+	"TankDisabled"
+	{
+		"bg"		"Tank: Изключено"
+	}
+
+	"TankStatic"
+	{
+		"bg"		"Tank: Фиксирано"
+	}
+
+	"TankNone"
+	{
+		"bg"		"Tank: Няма"
+	}
+
+	"WitchDisabled"
+	{
+		"bg"		"Witch: Изключено"
+	}
+
+	"WitchStatic"
+	{
+		"bg"		"Witch: Фиксирано"
+	}
+
+	"WitchNone"
+	{
+		"bg"		"Witch: Няма"
+	}
+}

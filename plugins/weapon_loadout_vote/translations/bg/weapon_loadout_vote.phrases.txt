@@ -1,0 +1,128 @@
+"Phrases"
+{
+	"FirstReadyOnly"
+	{
+		"bg"		"{blue}[{green}Zone{blue}]{default}: Гласуване може да се започне само по време на първия ReadyUp за рунда."
+	}
+
+	"VoteBusy"
+	{
+		"bg"		"Гласуването не е достъпно. Опитайте отново след няколко секунди."
+	}
+
+	"FullTeams"
+	{
+		"bg"		"{blue}[{green}Zone{blue}]{default}: И двата отбора трябва да са пълни."
+	}
+
+	"VoteExpired"
+	{
+		"bg"		"{blue}[{green}Zone{blue}]{default}: ReadyUp приключи, преди гласуването да мине."
+	}
+
+	"WelcomeHunters"
+	{
+		"bg"		"{blue}[{green}Zone{blue}]{default}: Добре дошли в {blue}Zone{green}Hunters{default}."
+	}
+
+	"ModeHint"
+	{
+		"bg"		"{blue}[{green}Zone{blue}]{default}: Гласуване за оръжия в чат: {olive}!mode{default}"
+	}
+
+	"HuntersTitle"
+	{
+		"bg"		"Hunters vs ???"
+	}
+
+	"WeaponQuestion"
+	{
+		"#format"	"{1:s}"
+		"bg"		"Дайте тези оръжия на оцелелите: {1}?"
+	}
+
+	"WeaponsSet"
+	{
+		"bg"		"Избрани оръжия за оцелели!"
+	}
+
+	"MenuPump"
+	{
+		"bg"		"Pump Shotgun"
+	}
+
+	"VotePump"
+	{
+		"bg"		"Pump Shotguns"
+	}
+
+	"MenuChrome"
+	{
+		"bg"		"Chrome Shotgun"
+	}
+
+	"VoteChrome"
+	{
+		"bg"		"Chrome Shotguns"
+	}
+
+	"MenuUzi"
+	{
+		"bg"		"Uzi"
+	}
+
+	"VoteUzi"
+	{
+		"bg"		"Uzis"
+	}
+
+	"MenuSilenced"
+	{
+		"bg"		"Silenced Uzi"
+	}
+
+	"VoteSilenced"
+	{
+		"bg"		"Silenced Uzis"
+	}
+
+	"MenuScout"
+	{
+		"bg"		"Scout"
+	}
+
+	"VoteScout"
+	{
+		"bg"		"Scouts"
+	}
+
+	"MenuAWP"
+	{
+		"bg"		"AWP"
+	}
+
+	"VoteAWP"
+	{
+		"bg"		"AWPs"
+	}
+
+	"MenuGrenade"
+	{
+		"bg"		"Гранатомет"
+	}
+
+	"VoteGrenade"
+	{
+		"bg"		"Гранатомет"
+	}
+
+	"MenuDeagle"
+	{
+		"bg"		"Deagle"
+	}
+
+	"VoteDeagle"
+	{
+		"bg"		"Deagles"
+	}
+}

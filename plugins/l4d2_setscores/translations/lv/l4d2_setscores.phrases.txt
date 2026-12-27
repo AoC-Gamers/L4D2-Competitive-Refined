@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"lv"		"Rezultātus var mainīt tikai pirms kārtas sākuma (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"lv"		"Lietošana: sm_setscores <Izdzīvojušie> <Inficētie>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"lv"		"Skatītāji nevar balsot par rezultātiem."
+	}
+
+	"TooFewPlayers"
+	{
+		"lv"		"Nevar sākt balsošanu."
+	}
+
+	"VoteUnavailable"
+	{
+		"lv"		"Rezultāts — Balsošana šobrīd nav pieejama."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"lv"		"{default}Rezultāts: {olive}{1} {default}({green}Izdzīvojušie{default}) - {olive}{2} {default}({green}Inficētie{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"lv"		"{default}Balsojums · Rezultāts: {olive}{1} {default}({green}Izdzīvojušie{default}) - {olive}{2} {default}({green}Inficētie{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"lv"		"Izmainīt rezultātu: {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"lv"		"Skaitļu atjaunināšana…"
+	}
+}

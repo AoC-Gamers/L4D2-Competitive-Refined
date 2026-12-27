@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"UncommonBlocked"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"Nem gyakori fertőzött osztály blokkolva: {1}. Flag: {2}."
+	}
+
+	"UncommonUnblocked"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"Nem gyakori fertőzött osztály blokkolásmentes: {1}. Flag: {2}."
+	}
+}

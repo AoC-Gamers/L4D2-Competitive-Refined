@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"th"		"{red}Tank{default} — การควบคุม (ห้องปลอดภัย): {green}↓{default}."
+	}
+
+	"KeepFrustration"
+	{
+		"th"		"{red}Tank{default} — การควบคุม (ห้องปลอดภัย): {green}⏸{default}."
+	}
+}

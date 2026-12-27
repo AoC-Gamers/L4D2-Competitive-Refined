@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"it"		"I punteggi possono essere modificati solo prima dell'inizio del round (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"it"		"Uso: sm_setscores <Sopravvissuti> <Infetti>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"it"		"Gli spettatori non possono votare sui punteggi."
+	}
+
+	"TooFewPlayers"
+	{
+		"it"		"Non posso iniziare una votazione."
+	}
+
+	"VoteUnavailable"
+	{
+		"it"		"Punteggio — Votazione attualmente non disponibile."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"it"		"{default}Punteggio: {olive}{1} {default}({green}Sopravvissuti{default}) - {olive}{2} {default}({green}Infetti{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"it"		"{default}Votazione · Risultato: {olive}{1} {default}({green}Sopravvissuti{default}) - {olive}{2} {default}({green}Infetti{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"it"		"Cambia il punteggio: {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"it"		"Aggiornamento dei punteggi…"
+	}
+}

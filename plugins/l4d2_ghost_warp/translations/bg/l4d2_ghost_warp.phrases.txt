@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{1} Тази команда не може да се използва от конзолата на сървъра."
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{1} {green}Тази команда е изключена{default}."
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"bg"		"{1} Моля, изчакайте: {green}{2}{default} s."
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{1} {green}Няма оцелели{default}."
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"bg"		"{1} Употреба: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{1} Употреба: {green}{2}{default} <Оцелела> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{1} {green}Не е намерен оцелял{default}."
+	}
+
+	"InvalidIndex"
+	{
+		"bg"		"{green}Номер на невалиден оцелял{default}."
+	}
+
+	"InvalidName"
+	{
+		"bg"		"{green}Име на невалиден оцелял{default}."
+	}
+
+	"RandomWarp"
+	{
+		"bg"		"{green}Телепортирайте се към случаен оцелял{default}!"
+	}
+}

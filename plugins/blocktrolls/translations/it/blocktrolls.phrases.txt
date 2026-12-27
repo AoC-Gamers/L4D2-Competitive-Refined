@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"it"		"[{green}!{default}]"
+	}
+
+	"VotingNotEnabled"
+	{
+		"it"		"La votazione si apre dopo {olive}40 s{default}."
+	}
+
+	"NotConsoleVote"
+	{
+		"it"		"[!] Unisciti al gioco per votare."
+	}
+
+	"NotSpectatorVote"
+	{
+		"it"		"{olive}Gli spettatori non possono votare{default}."
+	}
+}

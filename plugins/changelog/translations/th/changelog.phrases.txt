@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ViewChanges"
+	{
+		"#format"	"{1:s}"
+		"th"		"{blue}[{green}ChangeLog{blue}]{default} ล็อกการเปลี่ยนแปลง: {blue}{1}"
+	}
+}

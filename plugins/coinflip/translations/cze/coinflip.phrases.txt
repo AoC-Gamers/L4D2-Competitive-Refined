@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"RollDie"
+	{
+		"#format"	"{1:N},{2:d},{3:d}"
+		"cze"		"{default}[{olive}Coinflip{default}] {lightgreen}{1}{default} — D{lightgreen}{2}{default}\nVýsledek: {green}{3}{default}!"
+	}
+
+	"FlipDelay"
+	{
+		"#format"	"{1:d}"
+		"cze"		"[Coinflip] Prosím, počkejte: {1} s."
+	}
+
+	"FlipCoin"
+	{
+		"cze"		"{default}[{olive}Coinflip{default}] {lightgreen}%N{default} — Coinflip\nVýsledek: {green}%t{default}!"
+	}
+
+	"Tails"
+	{
+		"cze"		"Orel"
+	}
+
+	"Heads"
+	{
+		"cze"		"Hlava"
+	}
+}

@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ViewChanges"
+	{
+		"#format"	"{1:s}"
+		"ua"		"{blue}[{green}ChangeLog{blue}]{default} Журнал змін: {blue}{1}"
+	}
+}

@@ -31,7 +31,7 @@ public Plugin myinfo =
 	name = "Map Transitions",
 	author = "Derpduck, Forgetest",
 	description = "Define map transitions to combine campaigns",
-	version = "3.3.3",
+	version = "3.3.4",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 

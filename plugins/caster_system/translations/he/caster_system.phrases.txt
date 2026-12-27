@@ -1,0 +1,307 @@
+"Phrases"
+{
+	"Prefix"
+	{
+		"he"		"{blue}[{default}Caster{blue}]{default}"
+	}
+
+	"Use"
+	{
+		"he"		"שימוש"
+	}
+
+	"ForbidAddons"
+	{
+		"he"		"תוספים לתגובות: {green}כבוי{default}."
+	}
+
+	"AllowAddons"
+	{
+		"he"		"תוספים לתגובות: {green}פעיל{default}."
+	}
+
+	"Reconnect"
+	{
+		"he"		"חיבור מחדש לשרת ב 3 s."
+	}
+
+	"CasterReconnect"
+	{
+		"he"		"להתחבר מחדש כדי ליישם את ההגדרות החדשות עבור פרשנים."
+	}
+
+	"CasterPlay"
+	{
+		"he"		"עזוב את מצב ההערה לפני המשחק."
+	}
+
+	"UseNoCast"
+	{
+		"he"		"עזוב את מצב ההערה: {green}!uncast{default}"
+	}
+
+	"AuthIdError"
+	{
+		"#format"	"{1:s}"
+		"he"		"מזהה חשבון Steam לא נכון ({1}). חכה שהשחקן יסיים להתחבר."
+	}
+
+	"CasterFound"
+	{
+		"#format"	"{1:s}"
+		"he"		"כבר נרשם כפרשן: {1}"
+	}
+
+	"CasterReg"
+	{
+		"#format"	"{1:s}"
+		"he"		"נרשם כפרשנית: {1}"
+	}
+
+	"CasterRegFrom"
+	{
+		"#format"	"{1:N}"
+		"he"		"מנהל רשום אותך כפרשן ({1})."
+	}
+
+	"CasterRegError"
+	{
+		"#format"	"{1:d}"
+		"he"		"לא ניתן לרשום את המפרט הזה (AccountID: {1})."
+	}
+
+	"WhitelistFound"
+	{
+		"#format"	"{1:s}"
+		"he"		"כבר מורשה להגיב: {1}"
+	}
+
+	"WhitelistReg"
+	{
+		"#format"	"{1:s}"
+		"he"		"הוסף לרשימת המשקיעים המוסמכים: {1}"
+	}
+
+	"WhitelistRegFrom"
+	{
+		"#format"	"{1:N}"
+		"he"		"מנהל הוסיף אותך לרשימת ההערות המוסמכות ({1})."
+	}
+
+	"WhitelistRegError"
+	{
+		"#format"	"{1:d}"
+		"he"		"לא יכול לאשר את המפרש הזה (AccountID: {1})."
+	}
+
+	"MenuPlayersList"
+	{
+		"he"		"בחר שחקן כדי להירשם:"
+	}
+
+	"ListPrinted"
+	{
+		"he"		"הרשימה נשלחה לקונסולה שלך."
+	}
+
+	"CasterReset"
+	{
+		"he"		"רשימת המשקיעים הוסרה."
+	}
+
+	"CasterNoFound"
+	{
+		"#format"	"{1:s}"
+		"he"		"לא רשום כמשקיע: {1}"
+	}
+
+	"CasterRemove"
+	{
+		"#format"	"{1:s}"
+		"he"		"הוסר מרשימת המשקיעים: {1}"
+	}
+
+	"CasterRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"he"		"מנהל הסיר אותך מרשימת ההערות ({1})."
+	}
+
+	"CasterRemoveError"
+	{
+		"#format"	"{1:d}"
+		"he"		"לא ניתן להסיר את המפרט הזה (AccountID: {1})."
+	}
+
+	"WhitelistNoFound"
+	{
+		"#format"	"{1:s}"
+		"he"		"לא ברשימת המשקיעים המוסמכים: {1}"
+	}
+
+	"WhitelistRemove"
+	{
+		"#format"	"{1:s}"
+		"he"		"הוסר מרשימה של פרשנים מורשים: {1}"
+	}
+
+	"WhitelistRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"he"		"מנהל הסיר אותך מרשימת ההערות המוסמכות ({1})."
+	}
+
+	"WhitelistRemoveError"
+	{
+		"#format"	"{1:d}"
+		"he"		"לא ניתן לבטל אישור להערות (AccountID: {1})."
+	}
+
+	"MenuCastersList"
+	{
+		"he"		"בחר מפרש כדי להסיר:"
+	}
+
+	"MenuWhitelistList"
+	{
+		"he"		"בחר שחקן להסיר מהרשימה:"
+	}
+
+	"NoTargetsToRemove"
+	{
+		"he"		"אין שחקנים להסיר."
+	}
+
+	"WhitelistReset"
+	{
+		"he"		"רשימת המשקיעים המוסמכים הוסרה."
+	}
+
+	"SelfRegNoAdmin"
+	{
+		"he"		"רק מנהלים יכולים להירשם שחקנים אחרים כפרשנים."
+	}
+
+	"SelfRegDisabled"
+	{
+		"he"		"פרשנים לא יכולים להירשם בעצמם."
+	}
+
+	"WhitelistEmpty"
+	{
+		"he"		"רשימת המשקיעים המאושרים ריקה. פנה למנהל כדי להירשם."
+	}
+
+	"SelfRegWhitelistNotFound"
+	{
+		"he"		"רק פרשנים מורשים יכולים להירשם. פנה למנהל."
+	}
+
+	"SelfRegCasterFound"
+	{
+		"he"		"אתה כבר רשום כפרשן."
+	}
+
+	"SelfRegSuccess"
+	{
+		"he"		"אתה רשום כפרשן."
+	}
+
+	"CasterEmpty"
+	{
+		"he"		"רשימת המשקיעים ריקה."
+	}
+
+	"UnRegCasterNonAdmin"
+	{
+		"he"		"רק מנהלים יכולים להסיר פרטים אחרים. עזוב את מצב ההערה: !uncast"
+	}
+
+	"KickSpecsAdmin"
+	{
+		"#format"	"{1:N}"
+		"he"		"צופים שנעלמו על ידי מנהל: {1}."
+	}
+
+	"KickSpecsConsole"
+	{
+		"he"		"המשרת הסיר את הצופים."
+	}
+
+	"KickSpecsVoteSpec"
+	{
+		"he"		"צופים לא יכולים להצביע על הסרת צופים אחרים."
+	}
+
+	"VoteInProgress"
+	{
+		"he"		"ההצבעה כבר מתקיימת."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"he"		"זמן עד ההצבעה הבאה: {1} s."
+	}
+
+	"KickSpecsVoteTitle"
+	{
+		"he"		"להסיר את כל הצופים ללא חסינות מנהל, פרשנים או צופים?"
+	}
+
+	"KickSpecsVoteSuccess"
+	{
+		"he"		"הצופים יוסרו מהשרת."
+	}
+
+	"KickSpecsReason"
+	{
+		"he"		"מנהל או הצבעה מוצלחת הסיר את הצופים."
+	}
+
+	"MenuActive"
+	{
+		"he"		"פרשנים פעילים"
+	}
+
+	"MenuAllowed"
+	{
+		"he"		"פרשנים מורשים"
+	}
+
+	"MenuRegister"
+	{
+		"he"		"רישום"
+	}
+
+	"MenuAllow"
+	{
+		"he"		"הוסף לרשימה"
+	}
+
+	"MenuList"
+	{
+		"he"		"להציג רשימה"
+	}
+
+	"MenuRemove"
+	{
+		"he"		"להסיר"
+	}
+
+	"MenuClear"
+	{
+		"he"		"ניקוי רשימה"
+	}
+
+	"CasterTarget"
+	{
+		"he"		"<#userid|שם|SteamID>"
+	}
+
+	"ListCount"
+	{
+		"#format"	"{1:d}"
+		"he"		"סך הכל: {1}"
+	}
+}

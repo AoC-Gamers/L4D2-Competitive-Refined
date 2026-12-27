@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"LastLife"
+	{
+		"#format"	"{1:s}"
+		"las"		"{blue}[{default}!{blue}]{default} {olive}{1}{default} está en blanco y negro."
+	}
+
+	"LastLifeHint"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"las"		"{1} ({2}{3}{4}) está en blanco y negro."
+	}
+}

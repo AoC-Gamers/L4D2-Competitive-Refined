@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"HordeIncoming"
+	{
+		"lt"		"{blue}[{default}Anti-baiter{blue}]{default} Pasiruoškite hordai!"
+	}
+}

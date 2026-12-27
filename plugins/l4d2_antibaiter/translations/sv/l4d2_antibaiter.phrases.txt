@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"HordeIncoming"
+	{
+		"sv"		"{blue}[{default}Anti-baiter{blue}]{default} Gör er redo för hästen!"
+	}
+}

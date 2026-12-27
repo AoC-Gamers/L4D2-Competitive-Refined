@@ -1,0 +1,112 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lv"		"[{olive}CVar Tracking{default}]"
+	}
+
+	"ForbiddenValue"
+	{
+		"lv"		"{olive}%N{default} — Izņemts no servera: {green}%s{default} = %s (%t)."
+	}
+
+	"UnavailableConVar"
+	{
+		"lv"		"{olive}%N{default} — Izņemts no servera %s."
+	}
+
+	"KickForbiddenValue"
+	{
+		"lv"		"Nevajadzīga iestatīšana %s = %s"
+	}
+
+	"ExpectedValue"
+	{
+		"lv"		"Gaidītā vērtība: %s"
+	}
+
+	"AllowedRange"
+	{
+		"lv"		"Pieļaujamais diapazons: %s – %s"
+	}
+
+	"MinimumValue"
+	{
+		"lv"		"Minimālais %s"
+	}
+
+	"MaximumValue"
+	{
+		"lv"		"Maksimālais %s"
+	}
+
+	"KickMissing"
+	{
+		"lv"		"Nepieciešams klienta mainīgais: %s"
+	}
+
+	"KickProtected"
+	{
+		"lv"		"Aizsargāts klienta mainīgais: %s"
+	}
+
+	"KickNotConVar"
+	{
+		"lv"		"Klients ziņoja par komandu, nevis mainīgo: %s"
+	}
+
+	"RuleSummary"
+	{
+		"lv"		"Noteikumi: %d, %t. Detalizētāk skatīt konsolē."
+	}
+
+	"Enabled"
+	{
+		"lv"		"Ieslēgts"
+	}
+
+	"Disabled"
+	{
+		"lv"		"Izslēgts"
+	}
+
+	"RuleDetails"
+	{
+		"lv"		"%s%s Darbība: %s"
+	}
+
+	"AddUsage"
+	{
+		"lv"		"Lietošana: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+	}
+
+	"RemoveUsage"
+	{
+		"lv"		"Lietošana: sm_cvar_tracking_remove <cvar>"
+	}
+
+	"RuleExists"
+	{
+		"lv"		"%s — Jau pastāv."
+	}
+
+	"InvalidRule"
+	{
+		"lv"		"Nelikumīgi ierobežojumi vai pasākumi: %s."
+	}
+
+	"RuleAdded"
+	{
+		"lv"		"Pielikts, līdz papildinājums tiek atslēgts: %s."
+	}
+
+	"RuleMissing"
+	{
+		"lv"		"Nav atrodts noteikums: %s."
+	}
+
+	"RuleRemoved"
+	{
+		"lv"		"Izņemts, līdz papildinājums tiek atjaunots: %s."
+	}
+}

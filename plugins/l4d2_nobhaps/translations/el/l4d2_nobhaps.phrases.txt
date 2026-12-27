@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"BhopAll"
+	{
+		"el"		"BHop: Επιτρέπεται για όλους!"
+	}
+
+	"SurvivorsAllowed"
+	{
+		"el"		"BHop (Επιζώντες): Ενεργό"
+	}
+
+	"SurvivorsBlocked"
+	{
+		"el"		"BHop (Επιζώντες): Ανενεργό"
+	}
+
+	"InfectedAllowed"
+	{
+		"#format"	"{1:s}"
+		"el"		"[Μολυσμένοι] BHop ({1}): Ενεργό"
+	}
+
+	"InfectedBlocked"
+	{
+		"#format"	"{1:s}"
+		"el"		"[Μολυσμένοι] BHop ({1}): Ανενεργό"
+	}
+}

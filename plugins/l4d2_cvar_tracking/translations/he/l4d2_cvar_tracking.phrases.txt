@@ -1,0 +1,112 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"he"		"[{olive}CVar Tracking{default}]"
+	}
+
+	"ForbiddenValue"
+	{
+		"he"		"{olive}%N{default} — הוסר מהשרת: {green}%s{default} = %s (%t)."
+	}
+
+	"UnavailableConVar"
+	{
+		"he"		"{olive}%N{default} — הוסר מהשרת. לא החזירו ערך עבור %s."
+	}
+
+	"KickForbiddenValue"
+	{
+		"he"		"הגדרה לא תקפה %s = %s"
+	}
+
+	"ExpectedValue"
+	{
+		"he"		"ערך צפוי: %s"
+	}
+
+	"AllowedRange"
+	{
+		"he"		"טווח מותר: %s – %s"
+	}
+
+	"MinimumValue"
+	{
+		"he"		"מינימום %s"
+	}
+
+	"MaximumValue"
+	{
+		"he"		"מקסימום %s"
+	}
+
+	"KickMissing"
+	{
+		"he"		"משתנה לקוח חסר: %s"
+	}
+
+	"KickProtected"
+	{
+		"he"		"משתנה לקוח מוגן: %s"
+	}
+
+	"KickNotConVar"
+	{
+		"he"		"הלקוח דיווח על פקודה במקום משתנה: %s"
+	}
+
+	"RuleSummary"
+	{
+		"he"		"תקנות: %d, %t. ראה את הקונסולה לפרטים."
+	}
+
+	"Enabled"
+	{
+		"he"		"פעיל"
+	}
+
+	"Disabled"
+	{
+		"he"		"כבוי"
+	}
+
+	"RuleDetails"
+	{
+		"he"		"%s%s פעולות: %s"
+	}
+
+	"AddUsage"
+	{
+		"he"		"שימוש: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+	}
+
+	"RemoveUsage"
+	{
+		"he"		"שימוש: sm_cvar_tracking_remove <cvar>"
+	}
+
+	"RuleExists"
+	{
+		"he"		"%s — כבר קיים."
+	}
+
+	"InvalidRule"
+	{
+		"he"		"גבולות או פעולה לא תקפים: %s."
+	}
+
+	"RuleAdded"
+	{
+		"he"		"הוסף עד שהפלוגין מתעלה מחדש: %s."
+	}
+
+	"RuleMissing"
+	{
+		"he"		"לא נמצא כלל: %s."
+	}
+
+	"RuleRemoved"
+	{
+		"he"		"הוסר עד שהפלוגין מתעלה מחדש: %s."
+	}
+}

@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"ar"		"{blue}[{default}ItemSwitch{blue}] {default}قم بتبديل السلاح إلى أسلحة مقاتلة مباشرة: {blue}معطّل"
+	}
+
+	"SwitchOn"
+	{
+		"ar"		"{blue}[{default}ItemSwitch{blue}] {default}قم بتبديل السلاح إلى أسلحة مقاتلة مباشرة: {blue}مفعّل"
+	}
+}

@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SI"
+	{
+		"ar"		"SI: "
+	}
+
+	"SpecialInfected"
+	{
+		"ar"		"المصابون الخاصون: "
+	}
+}

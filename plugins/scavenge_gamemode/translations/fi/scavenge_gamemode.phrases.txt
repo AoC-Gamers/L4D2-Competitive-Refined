@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"fi"		"Scavenge — Tilinvalinta pois käytöstä"
+	}
+
+	"GameMode"
+	{
+		"fi"		"Tämä komento on käytettävissä vain Scavenge."
+	}
+
+	"MenuTitle"
+	{
+		"fi"		"Pelimuoto:"
+	}
+
+	"ModeNoSupported"
+	{
+		"fi"		"Pelitilaa ei tueta"
+	}
+
+	"Error_InvalidMode"
+	{
+		"fi"		"Virhe: Ei-kelvollinen pelitila"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Toiminto vaihtui: {blue}{1}{default}"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Vaihda pelitilaa → {1}?"
+	}
+
+	"VoteSpect"
+	{
+		"fi"		"Katsojat eivät voi äänestää kierrosten määrästä."
+	}
+
+	"VoteInProgress"
+	{
+		"fi"		"Äänestys on jo käynnissä."
+	}
+
+	"MatchInProgress"
+	{
+		"fi"		"Äänestys ei saa alkaa ottelun aikana."
+	}
+
+	"Usage"
+	{
+		"fi"		"Käyttö:"
+	}
+
+	"NoAccess"
+	{
+		"fi"		"Sinulla ei ole pääsyä tähän komentoon."
+	}
+
+	"VotePassed"
+	{
+		"fi"		"Pelitilan muuttaminen…"
+	}
+}

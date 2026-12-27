@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"Unpausing"
+	{
+		"lv"		"{blue}[{default}AutoPause{blue}] {default}Visi spēlētāji ir atpakaļ. {blue}Spēle turpinās{default}."
+	}
+
+	"Waiting"
+	{
+		"#format"	"{1:i},{2:t}"
+		"lv"		"{blue}[{default}AutoPause{blue}] {default}Gaida spēlētājus: {olive}{1} {default}{2}"
+	}
+
+	"PlayerDisconnected"
+	{
+		"#format"	"{1:N}"
+		"lv"		"{blue}[{default}AutoPause{blue}] {olive}{1} {default}— Atvienojās."
+	}
+
+	"players"
+	{
+		"lv"		"Spēlētāji"
+	}
+
+	"player"
+	{
+		"lv"		"Spēlētājs"
+	}
+
+	"PanelInfected"
+	{
+		"lv"		"Inficētie"
+	}
+
+	"PanelSurvivors"
+	{
+		"lv"		"Izdzīvojušie"
+	}
+
+	"PanelTrigger"
+	{
+		"lv"		"▸ Automātiska pārtraukšana\nSpēlētājs: %s (%s)"
+	}
+
+	"PanelWaitingPlayer"
+	{
+		"lv"		"Atjaunot savienojumu: %s"
+	}
+
+	"PanelWaitingTeam"
+	{
+		"lv"		"Gaida komandu: %s"
+	}
+
+	"PanelPending"
+	{
+		"lv"		"Gaida spēlētājus: %d"
+	}
+}

@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"he"		"{red}[{default}!{red}]"
+	}
+
+	"Spawned"
+	{
+		"he"		"{olive}Tank {default}— הופיע ({red}שליטה: %s{default})!"
+	}
+
+	"Spawned2"
+	{
+		"he"		"{olive}Tank {default}— הופיע ({red}שליטה: %N{default})!"
+	}
+}

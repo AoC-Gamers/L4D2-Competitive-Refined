@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"{blue}[{default}Slots{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"tr"		"[Slots] Oyunda olmalısın."
+	}
+
+	"LimitSlotsAbove"
+	{
+		"tr"		"Oyuncu sınırı (max): {olive}%i{default}."
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"tr"		"{olive}{1}{default} — Oyuncu sınırı: {blue}{2}{default}"
+	}
+
+	"RequiredPlayers"
+	{
+		"tr"		"Slot sayısı gereken oyuncu sayısından az olamaz."
+	}
+
+	"SlotsUsage"
+	{
+		"tr"		"Kullanım: {olive}!slots{default} <{olive}numara{default}> {blue}|{default} Örnek: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"tr"		"Seyirciler oy kullanamaz."
+	}
+
+	"LimitSlots"
+	{
+		"tr"		"Oyuncu sınırı → %s?"
+	}
+
+	"CannotBeStarted"
+	{
+		"tr"		"Oylama şu anda mümkün değil."
+	}
+
+	"LimitingSlots"
+	{
+		"tr"		"Oyuncu sınırı…"
+	}
+}

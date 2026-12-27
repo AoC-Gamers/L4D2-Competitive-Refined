@@ -1,0 +1,1063 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"[{olive}Stats{default}]"
+	}
+
+	"PinDamageReport"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"hu"		"Sebzés → {red}{1}{default} ({2}): {green}{3}{default}."
+	}
+
+	"StatsUnavailable"
+	{
+		"hu"		"Még nincs statisztika erről a körről."
+	}
+
+	"CompetitiveCommandOnly"
+	{
+		"hu"		"Csak ezekben a módokban: Versus / Scavenge."
+	}
+
+	"RoundSnapshotUnavailable"
+	{
+		"hu"		"Nincsenek mentett adatok a körről."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"hu"		"Az információt elküldték a konzoljára."
+	}
+
+	"HelpHeader"
+	{
+		"hu"		"==== L4D2 Player Stats — Segítség ===="
+	}
+
+	"HelpCoreOnly"
+	{
+		"hu"		"PlayerStats — Fő parancsok:"
+	}
+
+	"HelpCommandMVPCurrent"
+	{
+		"hu"		"sm_stats_mvp - MVP · Kör."
+	}
+
+	"HelpCommandMVPRank"
+	{
+		"hu"		"sm_stats_rank - A rangsorolásod és a globális rangsor."
+	}
+
+	"HelpCommandMVPAcc"
+	{
+		"hu"		"sm_stats_acc - Pontosság (Kör)."
+	}
+
+	"HelpCommandMVPUtils"
+	{
+		"hu"		"sm_stats_utils - Molotov / Bile / Pipe."
+	}
+
+	"HelpCommandMVPItems"
+	{
+		"hu"		"sm_stats_items - Kör · Tárgy."
+	}
+
+	"HelpCommandMVPSupport"
+	{
+		"hu"		"sm_stats_support - A csapat támogatja ezt a fordulatot."
+	}
+
+	"HelpCommandMVPScavenge"
+	{
+		"hu"		"sm_stats_scavenge - Scavenge · Kör (Pontszám, Idő)."
+	}
+
+	"HelpCommandMVPInfect"
+	{
+		"hu"		"sm_stats_infect - SI · Pins / Support."
+	}
+
+	"HelpCommandMVPTank"
+	{
+		"hu"		"sm_stats_tank - Tank · Sebzés, Idő."
+	}
+
+	"HelpCommandMVPHelp"
+	{
+		"hu"		"sm_stats_help - Mutasd ezt a segítőt a konzolban."
+	}
+
+	"HelpOptionalSeries"
+	{
+		"hu"		"Opcionális kiegészítő: l4d2_player_stats_series (sm_stats_series)."
+	}
+
+	"ModeNameUnknown"
+	{
+		"hu"		"Ismeretlen"
+	}
+
+	"ModeNameCoop"
+	{
+		"hu"		"Coop"
+	}
+
+	"ModeNameVersus"
+	{
+		"hu"		"Versus"
+	}
+
+	"ModeNameScavenge"
+	{
+		"hu"		"Scavenge"
+	}
+
+	"ModeNameSurvival"
+	{
+		"hu"		"Survival"
+	}
+
+	"RoundMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"hu"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Sebzés → SI [{green}{3}%%{blue}]"
+	}
+
+	"RoundMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"hu"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Ölések) [{green}{3}%%{blue}]."
+	}
+
+	"RoundLVPFF"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"hu"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"RoundNoFF"
+	{
+		"hu"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+	}
+
+	"RoundMVPInfected"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+	}
+
+	"RoundSupportInfected"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"hu"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Savkárosodás."
+	}
+
+	"YourRankDamage"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"hu"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Sebzés [{green}{3}%%{blue}]."
+	}
+
+	"YourRankCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"hu"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Ölések) [{green}{3}%%{blue}]."
+	}
+
+	"YourRankFF"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"hu"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"HistoryTitleCampaignMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"hu"		"{1} - Campaign -- Megpróbálások {2} -- {3}"
+	}
+
+	"HistoryTitleCampaignAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{1} - Campaign -- Megpróbálások {2} -- Minden pálya"
+	}
+
+	"HistoryTitleSeriesMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"hu"		"{1} - Kör · Képességek -- Sorozat {2} -- {3}"
+	}
+
+	"HistoryTitleSeriesAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{1} - Kör · Képességek -- Sorozat {2} -- Minden pálya"
+	}
+
+	"HistoryTitleScavengeMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"hu"		"{1} - Scavenge · Idő -- Match {2} -- {3}"
+	}
+
+	"HistoryTitleScavengeAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{1} - Scavenge · Idő -- Match {2} -- Minden pálya"
+	}
+
+	"HistoryTitleSurvivalMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"hu"		"{1} - Survival · Megpróbálások · Képességek -- Set {2} -- {3}"
+	}
+
+	"HistoryTitleSurvivalAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{1} - Survival · Megpróbálások · Képességek -- Set {2} -- Minden pálya"
+	}
+
+	"HistoryTitleSessionMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"hu"		"{1} - Kör · Képességek -- Játékmenet {2} -- {3}"
+	}
+
+	"HistoryTitleSessionAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{1} - Kör · Képességek -- Játékmenet {2} -- Minden pálya"
+	}
+
+	"HistorySummaryCampaign"
+	{
+		"#format"	"{1:d}"
+		"hu"		"A kampány bejegyzései: {1}"
+	}
+
+	"HistorySummarySeries"
+	{
+		"#format"	"{1:d}"
+		"hu"		"Sorozat · Kör: {1}"
+	}
+
+	"HistorySummaryScavenge"
+	{
+		"#format"	"{1:d}"
+		"hu"		"Scavenge · Játszott félidők: {1}"
+	}
+
+	"HistorySummarySurvival"
+	{
+		"#format"	"{1:d},{2:s}"
+		"hu"		"Survival · Megpróbálások: {1} | A legjobb pillanat: {2}"
+	}
+
+	"HistorySummaryGeneric"
+	{
+		"#format"	"{1:d}"
+		"hu"		"Történeti bejegyzések: {1}"
+	}
+
+	"HistoryCampaignScore"
+	{
+		"#format"	"{1:d},{2:d}"
+		"hu"		"A kampány eredménye A/B: {1} / {2}"
+	}
+
+	"PanelTitleAccuracyStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{1} - Pontosság -- Kör {2}"
+	}
+
+	"PanelLegendAccuracyHitsShotsPercent"
+	{
+		"hu"		"Segítség: Találatok/Lövések %"
+	}
+
+	"PanelTitleMolotovStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{1} - Molotov -- Kör {2}"
+	}
+
+	"PanelTitleBileStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{1} - Bile -- Kör {2}"
+	}
+
+	"PanelTitlePipeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{1} - Pipe Bomb -- Kör {2}"
+	}
+
+	"PanelTitleInfectedGrab"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{1} - SI · Pins -- Kör {2}"
+	}
+
+	"PanelTotalsInfectedGrab"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"hu"		"Összesség: DMG {1} | Nyelvek {2} | Pins {3}"
+	}
+
+	"PanelTitleInfectedSupport"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{1} - SI · Támogatás -- Kör {2}"
+	}
+
+	"PanelTitleSiKillAssistBreakdown"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{1} - SI · Ölések/Assziszt -- Kör {2}"
+	}
+
+	"PanelTitleBossDamageDetail"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{1} - Sebzés → Tank/Witch -- Kör {2}"
+	}
+
+	"PanelTotalsInfectedSupport"
+	{
+		"#format"	"{1:d},{2:d}"
+		"hu"		"Összesség: Boomer · Találatok {1} | Savkárosodás {2}"
+	}
+
+	"PanelTitleTankStats"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"hu"		"{1} - Tank · Játékmenet {3} -- Kör {2}"
+	}
+
+	"PanelTotalsTank"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"hu"		"Összesség: DMG {1} | Incaps {2} | Halálok {3}"
+	}
+
+	"PanelTitleConsumableStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{1} - Fogyasztási cikkek -- Kör {2}"
+	}
+
+	"PanelTitleSupportStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{1} - Támogatás -- Kör {2}"
+	}
+
+	"PanelTitleScavengeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{1} - Scavenge -- Kör {2}"
+	}
+
+	"PanelTitleGlobalRank"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{1} - Globális rangsorolás"
+	}
+
+	"PanelGlobalRankPlayer"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"Játékos: {1} | Kör {2}"
+	}
+
+	"PanelTitleRound"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{1} - Kör {2}"
+	}
+
+	"PanelTitleRoundTank"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"hu"		"{1} - Kör {2} | Tank x{3}"
+	}
+
+	"PanelTitleRoundWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"hu"		"{1} - Kör {2} | Witch x{3}"
+	}
+
+	"PanelTitleRoundTankWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:d}"
+		"hu"		"{1} - Kör {2} | Tank x{3} | Witch x{4}"
+	}
+
+	"PanelTotalsCombat"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"hu"		"Összesség: Dmg {1} | SI K# {2} | CI# {3} | FF dmg {4}"
+	}
+
+	"PanelTotalsMolotov"
+	{
+		"#format"	"{1:d},{2:d}"
+		"hu"		"Összesség: A dobás {1} | Felgyújtott zombik {2}"
+	}
+
+	"PanelTotalsBile"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"hu"		"Összesség: A dobás {1} | Játékosok · Bile {2} | Tank · Bile {3}"
+	}
+
+	"PanelTotalsPipe"
+	{
+		"#format"	"{1:d}"
+		"hu"		"Összesség: A dobás {1}"
+	}
+
+	"PanelTotalsConsumables"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"hu"		"Összesség: Pirulák# {1} | Adr# {2} | Kits# {3} | Defib# {4}"
+	}
+
+	"PanelTotalsSupport"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"hu"		"Összesség: Gyógyítások# {1} | Felsegítések# {2} | Mentés# {3}"
+	}
+
+	"PanelTotalsScavenge"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"hu"		"Összesség: Betöltve {1} | Elejtve {2} | Megsemmisítve {3}"
+	}
+
+	"PanelScavengeGoal"
+	{
+		"#format"	"{1:d}"
+		"hu"		"Cél: {1}"
+	}
+
+	"PanelScavengeHalfFirst"
+	{
+		"hu"		"Első félidő"
+	}
+
+	"PanelScavengeHalfSecond"
+	{
+		"hu"		"Második félidő"
+	}
+
+	"PanelScavengeOvertimeYes"
+	{
+		"hu"		"Hosszabbítás: Igen"
+	}
+
+	"PanelScavengeOvertimeNo"
+	{
+		"hu"		"Hosszabbítás: Nem"
+	}
+
+	"PanelScavengeScoreTiedYes"
+	{
+		"hu"		"Döntetlen: Igen"
+	}
+
+	"PanelScavengeScoreTiedNo"
+	{
+		"hu"		"Döntetlen: Nem"
+	}
+
+	"PanelSupportHeals"
+	{
+		"hu"		"Gyógyítások"
+	}
+
+	"PanelSupportRevives"
+	{
+		"hu"		"Felsegítések"
+	}
+
+	"PanelSupportRescues"
+	{
+		"hu"		"Mentés"
+	}
+
+	"PanelRoundDuration"
+	{
+		"#format"	"{1:s}"
+		"hu"		"Kör · Idő: {1}"
+	}
+
+	"PanelMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"hu"		"CI MVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelFFLVPNone"
+	{
+		"hu"		"FF LVP: Nincs"
+	}
+
+	"PanelFFLVP"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"hu"		"FF LVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"hu"		"MVP SI: {1} — {2} Sebzés → SI [{3}%%]"
+	}
+
+	"ColumnRound"
+	{
+		"hu"		"Kör"
+	}
+
+	"ColumnRun"
+	{
+		"hu"		"Megpróbálások"
+	}
+
+	"ColumnMap"
+	{
+		"hu"		"Pálya"
+	}
+
+	"ColumnTime"
+	{
+		"hu"		"Idő"
+	}
+
+	"ColumnSIKills"
+	{
+		"hu"		"SI K"
+	}
+
+	"ColumnCommon"
+	{
+		"hu"		"CI · Ölések"
+	}
+
+	"ColumnSpecialInfected"
+	{
+		"hu"		"Speciális fertőzöttek"
+	}
+
+	"ColumnCommonInfected"
+	{
+		"hu"		"Közönséges fertőzöttek"
+	}
+
+	"ColumnFriendlyFire"
+	{
+		"hu"		"Barátságos tűz"
+	}
+
+	"PanelLegendDamageKill"
+	{
+		"hu"		"Segítség: DMG/Ölések"
+	}
+
+	"PanelLegendSiDamageKillBossDamageShots"
+	{
+		"hu"		"Segítség: SI=DMG/Ölések, Tank/Witch=DMG/Lövések"
+	}
+
+	"PanelLegendBossDamageHit"
+	{
+		"hu"		"Segítség: Tank/Witch=DMG/Találatok"
+	}
+
+	"PanelLegendDamageShots"
+	{
+		"hu"		"Segítség: DMG/Lövések"
+	}
+
+	"PanelLegendDamageKillAssistDamage"
+	{
+		"hu"		"Segítség: DMG/Ölések/Assziszt·DMG"
+	}
+
+	"ColumnDeaths"
+	{
+		"hu"		"Halálok"
+	}
+
+	"ColumnIncaps"
+	{
+		"hu"		"Incaps"
+	}
+
+	"ColumnKits"
+	{
+		"hu"		"Elsősegélykészlet"
+	}
+
+	"ColumnPills"
+	{
+		"hu"		"Pirulák"
+	}
+
+	"ColumnRestarts"
+	{
+		"hu"		"Újraindítás"
+	}
+
+	"ColumnPlayer"
+	{
+		"hu"		"Játékos"
+	}
+
+	"ColumnAI"
+	{
+		"hu"		"AI"
+	}
+
+	"ColumnMetric"
+	{
+		"hu"		"Stat"
+	}
+
+	"ColumnCount"
+	{
+		"hu"		"A dobás"
+	}
+
+	"ColumnTotal"
+	{
+		"hu"		"Összesen"
+	}
+
+	"ColumnPoured"
+	{
+		"hu"		"Betöltve"
+	}
+
+	"ColumnDropped"
+	{
+		"hu"		"Elejtve"
+	}
+
+	"ColumnDestroyed"
+	{
+		"hu"		"Megsemmisítve"
+	}
+
+	"ColumnIgnited"
+	{
+		"hu"		"Felgyújtott zombik"
+	}
+
+	"ColumnSmoker"
+	{
+		"hu"		"Smoker"
+	}
+
+	"ColumnHunter"
+	{
+		"hu"		"Hunter"
+	}
+
+	"ColumnJockey"
+	{
+		"hu"		"Jockey"
+	}
+
+	"ColumnCharger"
+	{
+		"hu"		"Charger"
+	}
+
+	"ColumnTongues"
+	{
+		"hu"		"Smoker · Pull"
+	}
+
+	"ColumnPounces"
+	{
+		"hu"		"Pounces"
+	}
+
+	"ColumnRides"
+	{
+		"hu"		"Jockey · Ride"
+	}
+
+	"ColumnBoomerHits"
+	{
+		"hu"		"Boomer Találatok"
+	}
+
+	"ColumnSpit"
+	{
+		"hu"		"Spit"
+	}
+
+	"ColumnShotgun"
+	{
+		"hu"		"Shotgun"
+	}
+
+	"ColumnSmgRifle"
+	{
+		"hu"		"SMG/Rf"
+	}
+
+	"ColumnSmgGroup"
+	{
+		"hu"		"SMGs"
+	}
+
+	"ColumnRifleGroup"
+	{
+		"hu"		"Rifles"
+	}
+
+	"ColumnSniper"
+	{
+		"hu"		"Sniper"
+	}
+
+	"ColumnPistol"
+	{
+		"hu"		"Pistol"
+	}
+
+	"ColumnShotgunTotal"
+	{
+		"hu"		"Összesen · Shotgun"
+	}
+
+	"ColumnSmgTotal"
+	{
+		"hu"		"Összesen · SMG"
+	}
+
+	"ColumnRifleTotal"
+	{
+		"hu"		"Összesen · Rifles"
+	}
+
+	"ColumnSniperTotal"
+	{
+		"hu"		"Összesen · Sniper"
+	}
+
+	"ColumnPistolTotal"
+	{
+		"hu"		"Összesen · Pistol"
+	}
+
+	"ColumnMolo"
+	{
+		"hu"		"Molo"
+	}
+
+	"ColumnPipe"
+	{
+		"hu"		"Pipe"
+	}
+
+	"ColumnBile"
+	{
+		"hu"		"Bile"
+	}
+
+	"ColumnIgn"
+	{
+		"hu"		"Ign"
+	}
+
+	"ColumnPlayers"
+	{
+		"hu"		"Játékosok · Bile"
+	}
+
+	"ColumnTank"
+	{
+		"hu"		"Tank"
+	}
+
+	"ColumnTanksBiled"
+	{
+		"hu"		"Tank · Bile"
+	}
+
+	"ColumnAdr"
+	{
+		"hu"		"Adr"
+	}
+
+	"ColumnDefib"
+	{
+		"hu"		"Defib"
+	}
+
+	"ColumnHeals"
+	{
+		"hu"		"Gyógyítások"
+	}
+
+	"ColumnRev"
+	{
+		"hu"		"Felsegítések"
+	}
+
+	"ColumnResc"
+	{
+		"hu"		"Mentés"
+	}
+
+	"ColumnDamage"
+	{
+		"hu"		"DMG"
+	}
+
+	"ColumnDamageShort"
+	{
+		"hu"		"Dmg"
+	}
+
+	"ColumnSI"
+	{
+		"hu"		"SI"
+	}
+
+	"ColumnWitch"
+	{
+		"hu"		"Witch"
+	}
+
+	"ColumnCI"
+	{
+		"hu"		"CI"
+	}
+
+	"ColumnFF"
+	{
+		"hu"		"FF"
+	}
+
+	"ColumnWipe"
+	{
+		"hu"		"Wipe"
+	}
+
+	"ColumnPunches"
+	{
+		"hu"		"Punch"
+	}
+
+	"ColumnRocks"
+	{
+		"hu"		"Sziklák"
+	}
+
+	"ColumnHittables"
+	{
+		"hu"		"Hittables"
+	}
+
+	"ColumnSIRank"
+	{
+		"hu"		"SI Rank"
+	}
+
+	"ColumnCIRank"
+	{
+		"hu"		"CI Rank"
+	}
+
+	"ColumnFFRank"
+	{
+		"hu"		"FF Rank"
+	}
+
+	"DuelOnly"
+	{
+		"hu"		"1v1 — A jelentések e módban nem működnek."
+	}
+
+	"DuelHelp"
+	{
+		"hu"		"!skeets - 1v1: Ölések, Skeets, Deadstops, Pontosság."
+	}
+
+	"DuelTagKills"
+	{
+		"hu"		"{green}Ölések{default}:"
+	}
+
+	"DuelTagSkeet"
+	{
+		"hu"		"{green}Skeet{default}:"
+	}
+
+	"DuelTagAcc"
+	{
+		"hu"		"{green}Pontosság{default}:"
+	}
+
+	"DuelDamageKillsCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"hu"		"{olive}{1}{default} Sebzés | {olive}{2}{default} Ölések | {olive}{3}{default} CI"
+	}
+
+	"DuelDamageKills"
+	{
+		"#format"	"{1:d},{2:d}"
+		"hu"		"{olive}{1}{default} Sebzés | {olive}{2}{default} Ölések"
+	}
+
+	"DuelKillsCommon"
+	{
+		"#format"	"{1:d},{2:d}"
+		"hu"		"{olive}{1}{default} Ölések | {olive}{2}{default} CI"
+	}
+
+	"DuelKills"
+	{
+		"#format"	"{1:d}"
+		"hu"		"{olive}{1}{default} Ölések"
+	}
+
+	"DuelSkeets"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"hu"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+	}
+
+	"DuelShots"
+	{
+		"#format"	"{1:d}"
+		"hu"		"Minden lövés ({blue}{1}%%{default})"
+	}
+
+	"DuelPellets"
+	{
+		"#format"	"{1:d}"
+		"hu"		" | Shotgun ({blue}{1}%%{default})"
+	}
+
+	"DuelMelee"
+	{
+		"#format"	"{1:d}"
+		"hu"		" | melee ({blue}{1}%%{default})"
+	}
+
+	"DuelNoShots"
+	{
+		"hu"		"Nem lőttek"
+	}
+
+	"WeaponUnknown"
+	{
+		"hu"		"Ismeretlen"
+	}
+
+	"WeaponPump"
+	{
+		"hu"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"hu"		"Auto Shotgun"
+	}
+
+	"WeaponChrome"
+	{
+		"hu"		"Chrome"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"hu"		"SPAS Shotgun"
+	}
+
+	"WeaponUzi"
+	{
+		"hu"		"Uzi"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"hu"		"Silenced SMG"
+	}
+
+	"WeaponMP5"
+	{
+		"hu"		"MP5"
+	}
+
+	"WeaponM16"
+	{
+		"hu"		"M-16"
+	}
+
+	"WeaponAK47"
+	{
+		"hu"		"AK-47"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"hu"		"Desert Rifle"
+	}
+
+	"WeaponSG552"
+	{
+		"hu"		"SG552"
+	}
+
+	"WeaponM60"
+	{
+		"hu"		"M60"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"hu"		"Hunting Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"hu"		"Military Sniper"
+	}
+
+	"WeaponAWP"
+	{
+		"hu"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"hu"		"Scout"
+	}
+
+	"WeaponPistol"
+	{
+		"hu"		"Pistol"
+	}
+
+	"WeaponMagnum"
+	{
+		"hu"		"Magnum"
+	}
+}

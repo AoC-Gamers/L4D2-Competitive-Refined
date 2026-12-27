@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"hu"		"{blue}Használat{default}"
+	}
+
+	"NoSnoop"
+	{
+		"hu"		"Tank — {red}Ne kémkedj a másik csapat után{default}!"
+	}
+
+	"BecomeSpectator"
+	{
+		"hu"		"{teamcolor}%N{default} → Nézők!"
+	}
+
+	"WhileCapped"
+	{
+		"hu"		"{red}Nem kapcsolható a néző módba, amíg rögzítve van{default}!"
+	}
+
+	"FixBot"
+	{
+		"hu"		"{teamcolor}%N{default} — A botok számának beállítása"
+	}
+
+	"FixBotConsole"
+	{
+		"hu"		"Konzol: {red}A botok számának beállítása{default}"
+	}
+
+	"ValidTeams"
+	{
+		"hu"		"Csapat: %d = Nézők, %d = Túlélők, %d = Fertőzöttek"
+	}
+
+	"CouldNotSwitched"
+	{
+		"hu"		"{teamcolor}%N{default} — Nem lehet csapatokat váltani. A csapat tele van, vagy nincs robot helyettesíteni."
+	}
+
+	"SwapTargets"
+	{
+		"hu"		"<Játékos1> <Játékos2> ... <JátékosN>"
+	}
+
+	"SwapTeam"
+	{
+		"hu"		"<Csapatszám>"
+	}
+}

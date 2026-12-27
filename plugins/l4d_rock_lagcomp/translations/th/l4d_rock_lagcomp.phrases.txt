@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"RockRange"
+	{
+		"#format"	"{1:s},{2:.2f}"
+		"th"		"อาวุธ: {1} | ระยะยิง: {2}"
+	}
+
+	"RockHealth"
+	{
+		"#format"	"{1:d}"
+		"th"		"หิน HP: {1}%%"
+	}
+}

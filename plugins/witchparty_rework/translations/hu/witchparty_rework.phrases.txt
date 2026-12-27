@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"[{olive}WitchParty{default}]"
+	}
+
+	"HealthLimitReached"
+	{
+		"hu"		"Elérte az egészséghatárt."
+	}
+
+	"Health"
+	{
+		"hu"		"Bónusz egészség: [{blue}+%d{default}] Állandó + [{blue}+%d{default}] Ideiglenes"
+	}
+
+	"Incapacitated"
+	{
+		"hu"		"{red}Incap{default} → Witch ×{red}%d{default}"
+	}
+
+	"AllWitchesKilled"
+	{
+		"hu"		"Witch — Mindenki eltűnt."
+	}
+
+	"WitchSpawned"
+	{
+		"hu"		"Witch — Megjelent."
+	}
+
+	"TankSpawned"
+	{
+		"hu"		"Tank — Megjelent. Witch — {red}Mindenki eltűnt{default}."
+	}
+}

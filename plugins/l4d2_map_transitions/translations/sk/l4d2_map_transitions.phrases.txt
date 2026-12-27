@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"MapTransition"
+	{
+		"#format"	"{1:s},{2:s}"
+		"sk"		"{olive}[MT]{default} Zmena mapy: {blue}{1}{default} → {blue}{2}"
+	}
+}

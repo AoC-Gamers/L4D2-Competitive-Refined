@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sk"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"sk"		"{red}Tank {default}— V hre. {olive}Odstupové skóre pozastavené{default}!"
+	}
+
+	"unfreeze"
+	{
+		"sk"		"{red}Tank {default}— Mŕtvy. {olive}Odstupové skóre sa obnovilo{default}!"
+	}
+
+	"saferoom"
+	{
+		"sk"		"{red}Preživší sa dostali do bezpečnej miestnosti{default}. {olive}Odstupové skóre sa obnovilo{default}!"
+	}
+}

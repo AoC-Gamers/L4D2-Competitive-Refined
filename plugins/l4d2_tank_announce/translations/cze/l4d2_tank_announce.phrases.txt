@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"cze"		"{red}[{default}!{red}]"
+	}
+
+	"Spawned"
+	{
+		"cze"		"{olive}Tank {default}— Ve hře ({red}Ovládání: %s{default})!"
+	}
+
+	"Spawned2"
+	{
+		"cze"		"{olive}Tank {default}— Ve hře ({red}Ovládání: %N{default})!"
+	}
+}

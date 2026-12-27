@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SI"
+	{
+		"pl"		"SI: "
+	}
+
+	"SpecialInfected"
+	{
+		"pl"		"Specjalni zarażeni: "
+	}
+}

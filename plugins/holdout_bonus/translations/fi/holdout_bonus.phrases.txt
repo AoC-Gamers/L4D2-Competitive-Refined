@@ -1,0 +1,43 @@
+"Phrases"
+{
+	"HoldoutStart"
+	{
+		"#format"	"{1:i},{2:i}"
+		"fi"		"{default}Holdout — Tapahtuma on alkanut (Palkinto: {green}{1}{default} / {olive}{2}{default} s)"
+	}
+
+	"HoldoutTotal"
+	{
+		"#format"	"{1:i},{2:i}"
+		"fi"		"{default}Holdout — Palkinto: {green}{1}{default}/{olive}{2}{default}."
+	}
+
+	"NoHoldout"
+	{
+		"fi"		"Holdout: Ei tapahtumaa tällä kierroksella."
+	}
+
+	"HoldoutRunning"
+	{
+		"#format"	"{1:i},{2:i},{3:i},{4:i}"
+		"fi"		"{green}{1}{default}/{olive}{2}{default} [{green}{3}{default}/{olive}{4}{default} s]."
+	}
+
+	"HoldoutOver"
+	{
+		"#format"	"{1:i},{2:i}"
+		"fi"		"{green}{1}{default}/{olive}{2}{default} [Tapahtuma päättyi]."
+	}
+
+	"HoldoutPending"
+	{
+		"#format"	"{1:i},{2:i}"
+		"fi"		"{green}{1}{default}/{olive}{2}{default} [Ei vielä alkanut]."
+	}
+
+	"HoldoutStatus"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Holdout — Palkinto: {1}"
+	}
+}

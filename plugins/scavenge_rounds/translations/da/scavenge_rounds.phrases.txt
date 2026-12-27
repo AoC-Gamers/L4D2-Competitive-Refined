@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"da"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"da"		"Scavenge — Afstemning (Runde): Fra"
+	}
+
+	"IsScavengeMode"
+	{
+		"da"		"Denne kommando er kun tilgængelig i Scavenge."
+	}
+
+	"RoundsEquals"
+	{
+		"da"		"Runde ×: %d"
+	}
+
+	"GameMode"
+	{
+		"da"		"Denne kommando er kun tilgængelig i Scavenge."
+	}
+
+	"InvalidRounds"
+	{
+		"da"		"Ugyldigt antal skud (1, 3, 5)."
+	}
+
+	"VoteSpect"
+	{
+		"da"		"Tilskuerne kan ikke stemme på antallet af runder."
+	}
+
+	"VoteInProgress"
+	{
+		"da"		"En afstemning er allerede i gang."
+	}
+
+	"MatchInProgress"
+	{
+		"da"		"Du kan ikke starte en afstemning under kampen."
+	}
+
+	"Question"
+	{
+		"da"		"Ændre antallet af skud → %d?"
+	}
+
+	"VotePassed"
+	{
+		"da"		"Ændring af antal skud…"
+	}
+
+	"MatchRestarted"
+	{
+		"da"		"Kampen genoptages i: {blue}%d{default}"
+	}
+}

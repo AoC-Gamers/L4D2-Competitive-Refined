@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"Camera"
+	{
+		"ro"		"Privirea în persoana a treia"
+	}
+}

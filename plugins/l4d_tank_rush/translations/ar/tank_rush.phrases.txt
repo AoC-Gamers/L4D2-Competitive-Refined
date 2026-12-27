@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ar"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"ar"		"{red}Tank {default}— ظهر. {olive}تم إيقاف تسجيل المسافة{default}!"
+	}
+
+	"unfreeze"
+	{
+		"ar"		"{red}Tank {default}— ميت. {olive}استأنفت تسجيل المسافة{default}!"
+	}
+
+	"saferoom"
+	{
+		"ar"		"{red}الناجون وصلوا إلى الغرفة الآمنة{default}. {olive}استأنفت تسجيل المسافة{default}!"
+	}
+}

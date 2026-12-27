@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"vi"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}Lỗi{default} — Không thể xác định kịch bản vũ khí cận chiến. báo cáo điều này cho tác giả plugin."
+	}
+}

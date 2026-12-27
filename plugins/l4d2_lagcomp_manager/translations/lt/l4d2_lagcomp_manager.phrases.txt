@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"LagCompPrinted"
+	{
+		"#format"	"{1:s}"
+		"lt"		"[{1}] Lagcomp: Sužinokite daugiau apie serverio konsolę."
+	}
+}

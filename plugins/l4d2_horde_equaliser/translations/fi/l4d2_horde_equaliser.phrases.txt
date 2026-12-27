@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"<{olive}Lauma{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"fi"		"{red}Ei ole enää yhteisiä tartunnan saaneita{default}!"
+	}
+
+	"CommonRemaining"
+	{
+		"fi"		"Tavalliset tartunnan saaneet: {red}%i{default}"
+	}
+
+	"FiniteEventStarted"
+	{
+		"fi"		"{blue}Rajoitettu joukko{default}: {olive}%i{default} CI. Työnnä eteenpäin tai odota, että se loppuu!"
+	}
+}

@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"fr"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— Enlevé pour tricherie (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"fr"		"Enlevé pour tricherie."
+	}
+
+	"TextureMissing"
+	{
+		"fr"		"Variable client manquante: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"fr"		"Valeur non valide renvoyée pour mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"fr"		"Votre client bloque les requêtes pour mat_texture_list."
+	}
+}

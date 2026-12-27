@@ -1,0 +1,112 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"[{olive}CVar 監控{default}]"
+	}
+
+	"ForbiddenValue"
+	{
+		"zho"		"{olive}%N{default} 因使用 {green}%s{default} = %s（%t）而被踢出。"
+	}
+
+	"UnavailableConVar"
+	{
+		"zho"		"{olive}%N{default} 因客戶端未返回 {green}%s{default} 的值而被踢出。"
+	}
+
+	"KickForbiddenValue"
+	{
+		"zho"		"不允許的設定 %s = %s"
+	}
+
+	"ExpectedValue"
+	{
+		"zho"		"應為 %s"
+	}
+
+	"AllowedRange"
+	{
+		"zho"		"允許範圍為 %s 至 %s"
+	}
+
+	"MinimumValue"
+	{
+		"zho"		"最小值為 %s"
+	}
+
+	"MaximumValue"
+	{
+		"zho"		"最大值為 %s"
+	}
+
+	"KickMissing"
+	{
+		"zho"		"你的客戶端缺少主控台變數 %s"
+	}
+
+	"KickProtected"
+	{
+		"zho"		"你的客戶端上的主控台變數 %s 受保護"
+	}
+
+	"KickNotConVar"
+	{
+		"zho"		"你的客戶端將 %s 識別為主控台命令而非變數"
+	}
+
+	"RuleSummary"
+	{
+		"zho"		"共 %d 條規則，監控%t。詳情見主控台。"
+	}
+
+	"Enabled"
+	{
+		"zho"		"已啟用"
+	}
+
+	"Disabled"
+	{
+		"zho"		"已停用"
+	}
+
+	"RuleDetails"
+	{
+		"zho"		"%s%s 處理方式：%s"
+	}
+
+	"AddUsage"
+	{
+		"zho"		"用法：sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+	}
+
+	"RemoveUsage"
+	{
+		"zho"		"用法：sm_cvar_tracking_remove <cvar>"
+	}
+
+	"RuleExists"
+	{
+		"zho"		"%s 的規則已存在。"
+	}
+
+	"InvalidRule"
+	{
+		"zho"		"%s 的範圍或操作無效。"
+	}
+
+	"RuleAdded"
+	{
+		"zho"		"已新增 %s，重新載入插件後失效。"
+	}
+
+	"RuleMissing"
+	{
+		"zho"		"沒有為 %s 設定規則。"
+	}
+
+	"RuleRemoved"
+	{
+		"zho"		"已移除 %s，重新載入插件後恢復。"
+	}
+}

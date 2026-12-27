@@ -1,0 +1,27 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ru"		"[{green}!{default}]"
+	}
+
+	"Cvar_Invalid"
+	{
+		"ru"		"Команда (Недействительный / protected): {olive}c_thirdpersonshoulder{default}."
+	}
+
+	"Cvar_Value1"
+	{
+		"ru"		"Чтобы играть, введите это в консоль: {olive}c_thirdpersonshoulder 0{default}."
+	}
+
+	"Cvar_Invalid_Nocolor"
+	{
+		"ru"		"Команда (Недействительный / protected): c_thirdpersonshoulder."
+	}
+
+	"Cvar_Value1_Nocolor"
+	{
+		"ru"		"Чтобы играть, введите это в консоль: c_thirdpersonshoulder 0."
+	}
+}

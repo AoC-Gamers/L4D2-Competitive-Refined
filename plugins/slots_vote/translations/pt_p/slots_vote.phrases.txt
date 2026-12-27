@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt_p"		"{blue}[{default}Slots{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"pt_p"		"[Slots] Usa este comando dentro do jogo."
+	}
+
+	"LimitSlotsAbove"
+	{
+		"pt_p"		"Este servidor aceita no máximo {olive}%i{default} slots."
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"pt_p"		"{olive}{1}{default} definiu o limite em {blue}{2}{default} slots."
+	}
+
+	"RequiredPlayers"
+	{
+		"pt_p"		"O número de slots não pode ser menor que o mínimo de jogadores do modo."
+	}
+
+	"SlotsUsage"
+	{
+		"pt_p"		"{default}Uso: {olive}!slots{default} <{olive}número{default}> {blue}|{default} Exemplo: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"pt_p"		"Espectadores não podem votar na mudança de slots."
+	}
+
+	"LimitSlots"
+	{
+		"pt_p"		"Definir o limite em %s slots?"
+	}
+
+	"CannotBeStarted"
+	{
+		"pt_p"		"A votação não pode ser iniciada agora."
+	}
+
+	"LimitingSlots"
+	{
+		"pt_p"		"A alterar o número de slots..."
+	}
+}

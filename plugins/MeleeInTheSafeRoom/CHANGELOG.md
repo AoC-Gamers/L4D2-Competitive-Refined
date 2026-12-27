@@ -1,5 +1,9 @@
 # Melee in the Saferoom changelog
 
+## 3.1.6 — 2026-12-26
+
+- Add 27 languages for the plugin message. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 3.1.5 — 2026-12-26
 
 - Clarify messages about the list of available melee weapon classes. Install the updated Simplified Chinese, Brazilian Portuguese and Japanese phrase files with the plugin.

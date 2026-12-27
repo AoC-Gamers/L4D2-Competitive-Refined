@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fr"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"fr"		"{red}Plugin: Désactivé{default}"
+	}
+
+	"NoConsole"
+	{
+		"fr"		"Cette commande ne peut pas être utilisée depuis la console du serveur."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"fr"		"Confogl: {red}Pas disponible{default}."
+	}
+
+	"CedaGame"
+	{
+		"fr"		"Cette commande est désactivée pendant le match ({red}cedapug{default})."
+	}
+
+	"Title_Match"
+	{
+		"fr"		"Choisissez le mode de jeu:"
+	}
+
+	"Title_Config"
+	{
+		"fr"		"Sélection %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"fr"		"Aucune configuration n'a été trouvée pour ce mode."
+	}
+
+	"NoSpec"
+	{
+		"fr"		"Les spectateurs ne peuvent pas commencer un vote."
+	}
+
+	"MatchLoaded"
+	{
+		"fr"		"Mode de jeu déjà chargé!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"fr"		"Je ne peux pas commencer le vote. {red}Pas assez de joueurs{default} ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"fr"		"Confogl — Charger la configuration '%s'?"
+	}
+
+	"VoteInProgress"
+	{
+		"fr"		"{red}Un vote est déjà en cours{default}. S'il vous plaît, attendez: {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"fr"		"Mode de jeu — Chargement…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"fr"		"{red}Aucun mode de jeu chargé{default}."
+	}
+
+	"PlayersConnecting"
+	{
+		"fr"		"Je n'arrive pas à lancer un vote."
+	}
+
+	"Title_OffConfogl"
+	{
+		"fr"		"Désactiver Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"fr"		"Confogl — Désactivation de la configuration…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"fr"		"Confogl — Modifier la configuration → '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"fr"		"Mode de jeu modifié…"
+	}
+
+	"VIPOnly"
+	{
+		"fr"		"{green}1v1{default} — Réservé aux joueurs VIP"
+	}
+
+	"MatchVoteDesc"
+	{
+		"fr"		"Vote\n{blue}Mode de jeu{default}: {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"fr"		"Retour"
+	}
+
+	"PanelClose"
+	{
+		"fr"		"Quitter"
+	}
+
+	"VIPNotAvailable"
+	{
+		"fr"		"VIP: {red}Mode indisponible{default}."
+	}
+}

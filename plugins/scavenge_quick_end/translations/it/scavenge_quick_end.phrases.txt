@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"it"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"it"		"Round {orange}{1}{default} ({blue}Primo tempo{default}): {orange}{2} Taniche {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"it"		"Round {orange}{1}{default} ({red}Secondo tempo{default}): {orange}{2} Taniche {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"it"		"Round {orange}{1}{default} ({blue}Primo tempo{default}): {orange}{2} Taniche {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"it"		"Round {orange}{1}{default} ({red}Secondo tempo{default}): {orange}{2} Taniche {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"it"		"Fine round: {blue}I sopravvissuti eguagliarono il punteggio della squadra avversaria in meno tempo{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"it"		"Fine round: {blue}I sopravvissuti non riuscirono a raggiungere il punteggio della squadra avversaria in tempo{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"it"		"Fine round: {blue}I sopravvissuti restavano più a lungo o gli infetti non segnavano nel round precedente{default}."
+	}
+}

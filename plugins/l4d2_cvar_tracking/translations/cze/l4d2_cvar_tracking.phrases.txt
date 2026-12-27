@@ -1,0 +1,112 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"cze"		"[{olive}CVar Tracking{default}]"
+	}
+
+	"ForbiddenValue"
+	{
+		"cze"		"{olive}%N{default} — Odstraněno ze serveru: {green}%s{default} = %s (%t)."
+	}
+
+	"UnavailableConVar"
+	{
+		"cze"		"{olive}%N{default} — Žádná hodnota nebyla vrácena %s."
+	}
+
+	"KickForbiddenValue"
+	{
+		"cze"		"Neplatné nastavení %s = %s"
+	}
+
+	"ExpectedValue"
+	{
+		"cze"		"Očekávaná hodnota: %s"
+	}
+
+	"AllowedRange"
+	{
+		"cze"		"Povolený rozsah: %s – %s"
+	}
+
+	"MinimumValue"
+	{
+		"cze"		"Minimální %s"
+	}
+
+	"MaximumValue"
+	{
+		"cze"		"Maximální %s"
+	}
+
+	"KickMissing"
+	{
+		"cze"		"Chybějící klientská proměnná: %s"
+	}
+
+	"KickProtected"
+	{
+		"cze"		"Ochráněná klientská proměnná: %s"
+	}
+
+	"KickNotConVar"
+	{
+		"cze"		"Klient hlásil příkaz místo proměnné: %s"
+	}
+
+	"RuleSummary"
+	{
+		"cze"		"Pravidla: %d, %t. Podrobnosti najdete na konzoli."
+	}
+
+	"Enabled"
+	{
+		"cze"		"Zapnuto"
+	}
+
+	"Disabled"
+	{
+		"cze"		"Vypnuto"
+	}
+
+	"RuleDetails"
+	{
+		"cze"		"%s%s Akce: %s"
+	}
+
+	"AddUsage"
+	{
+		"cze"		"Použití: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+	}
+
+	"RemoveUsage"
+	{
+		"cze"		"Použití: sm_cvar_tracking_remove <cvar>"
+	}
+
+	"RuleExists"
+	{
+		"cze"		"%s — Už existuje."
+	}
+
+	"InvalidRule"
+	{
+		"cze"		"Neplatné omezení nebo opatření: %s."
+	}
+
+	"RuleAdded"
+	{
+		"cze"		"Přidává se až do přeložení pluginu: %s."
+	}
+
+	"RuleMissing"
+	{
+		"cze"		"Není nalezeno žádné pravidlo: %s."
+	}
+
+	"RuleRemoved"
+	{
+		"cze"		"Odstraněno, dokud se plugin neotáhne znovu: %s."
+	}
+}

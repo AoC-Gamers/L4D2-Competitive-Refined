@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"nl"		"{default}[{olive}Wapen · Maximaal{default}]"
+	}
+
+	"Full"
+	{
+		"nl"		"Wapengroep limiet bereikt: {green}%d{default}!"
+	}
+}

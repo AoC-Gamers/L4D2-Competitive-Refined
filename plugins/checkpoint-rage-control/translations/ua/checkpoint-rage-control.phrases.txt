@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ua"		"[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"ua"		"{red}Tank{default} — Керування (сховище): {green}↓{default}."
+	}
+
+	"KeepFrustration"
+	{
+		"ua"		"{red}Tank{default} — Керування (сховище): {green}⏸{default}."
+	}
+}

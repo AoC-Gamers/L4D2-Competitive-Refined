@@ -1,0 +1,179 @@
+"Phrases"
+{
+	"PanelHide"
+	{
+		"vi"		"[{olive}Readyup{default}] {red}Panel bị vô hiệu hóa{default}"
+	}
+
+	"PanelShow"
+	{
+		"vi"		"[{olive}Readyup{default}] {blue}Panel được kích hoạt{default}"
+	}
+
+	"ForceStartAdmin"
+	{
+		"#format"	"{1:N}"
+		"vi"		"[{green}!{default}] {green}Khởi động bắt buộc{default} — {blue}Admin{default} ({olive}{1}{default})"
+	}
+
+	"VoteInProgress"
+	{
+		"vi"		"[{olive}Readyup{default}] {green}Một cuộc bỏ phiếu đã được tiến hành{default}."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"vi"		"[{olive}Readyup{default}] Thời gian cho đến cuộc bỏ phiếu tiếp theo: {blue}{1} s{default}."
+	}
+
+	"Player marked unready"
+	{
+		"#format"	"{1:N}"
+		"vi"		"{default}[{green}!{default}] {green}Đã hủy đếm ngược! {default}({teamcolor}{1} {default}— Chưa sẵn sàng)"
+	}
+
+	"Player switched team"
+	{
+		"#format"	"{1:N}"
+		"vi"		"{default}[{green}!{default}] {green}Đã hủy đếm ngược! {default}({teamcolor}{1} {default}— Đã đổi đội)"
+	}
+
+	"Player disconnected"
+	{
+		"#format"	"{1:N}"
+		"vi"		"{default}[{green}!{default}] {green}Đã hủy đếm ngược! {default}({teamcolor}{1} {default}— Đã ngắt kết nối)"
+	}
+
+	"Admin aborted"
+	{
+		"#format"	"{1:N}"
+		"vi"		"{default}[{green}!{default}] {green}Khởi động bắt buộc bị hủy bỏ! {default}({olive}{1}{default})"
+	}
+
+	"HintReady"
+	{
+		"vi"		"Bạn đã sẵn sàng.\nChưa sẵn sàng: !unready / F2"
+	}
+
+	"HintUnready"
+	{
+		"vi"		"Bạn chưa sẵn sàng.\nSẵn sàng: !ready / F1"
+	}
+
+	"LiveCountdownBegin"
+	{
+		"vi"		"Trò chơi bắt đầu rồi!\nHủy: !unready / F2"
+	}
+
+	"LiveCountdown"
+	{
+		"#format"	"{1:d}"
+		"vi"		"Bắt đầu sau: {1}\nHủy: !unready / F2"
+	}
+
+	"LiveCountdownCancelled"
+	{
+		"vi"		"Đã hủy đếm ngược!"
+	}
+
+	"RoundIsLive"
+	{
+		"vi"		"Vòng đấu đã bắt đầu!"
+	}
+
+	"InitiateAutoStart"
+	{
+		"vi"		"Trò chơi sẽ tự động bắt đầu!"
+	}
+
+	"AutoStartCountdown"
+	{
+		"#format"	"{1:d}"
+		"vi"		"Bắt đầu sau: {1}"
+	}
+
+	"AutoStartWaiting"
+	{
+		"vi"		"Chờ cho người chơi hoàn thành tải…"
+	}
+
+	"AutoStartNotEnoughPlayers"
+	{
+		"vi"		"Cần nhiều cầu thủ hơn…"
+	}
+
+	"ReadySlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:s}"
+		"vi"		"▸ Máy chủ: {1} \n▸ Chỗ: {2}/{3}\n▸ Config: {4}"
+	}
+
+	"ReadyPlayers"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"vi"		"▸ Máy chủ: {1} \n▸ Người chơi: {2}\n▸ Config: {3}"
+	}
+
+	"ReadyCommands"
+	{
+		"vi"		"▸ Các lệnh:"
+	}
+
+	"ReadySurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"vi"		"->{1}. Người sống sót{2}"
+	}
+
+	"ReadyInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"vi"		"->{1}. Phe nhiễm{2}"
+	}
+
+	"ManySpectators"
+	{
+		"#format"	"{1:d}"
+		"vi"		"**Tổng số: {1}**"
+	}
+
+	"ReadyCaster"
+	{
+		"#format"	"{1:d}"
+		"vi"		"->{1}. Caster"
+	}
+
+	"ReadyCasters"
+	{
+		"#format"	"{1:d}"
+		"vi"		"->{1}. Casters"
+	}
+
+	"ReadySpectator"
+	{
+		"#format"	"{1:d}"
+		"vi"		"->{1}. Khán giả"
+	}
+
+	"ReadySpectators"
+	{
+		"#format"	"{1:d}"
+		"vi"		"->{1}. Khán giả"
+	}
+
+	"BonesawReady"
+	{
+		"vi"		"BONESAW — Sẵn sàng!"
+	}
+
+	"ReadyBossHint"
+	{
+		"vi"		"->3. !voteboss <Tank> <Witch>"
+	}
+
+	"ReadyScoresHint"
+	{
+		"vi"		"->6. !setscores <Người sống sót> <Phe nhiễm>"
+	}
+}

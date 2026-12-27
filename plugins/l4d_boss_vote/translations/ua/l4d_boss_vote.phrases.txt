@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ua"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"ua"		"Tank/Witch — Голосування недоступно на цій карті."
+	}
+
+	"Available"
+	{
+		"ua"		"Tank/Witch — Голосування доступне тільки перед початком раунду (ReadyUp)."
+	}
+
+	"FirstRound"
+	{
+		"ua"		"Tank/Witch — Голосування доступне тільки в першому турі карти."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"ua"		"Tank/Witch — Глядачі не можуть голосувати."
+	}
+
+	"CannotBeCalled"
+	{
+		"ua"		"Tank/Witch — Голосування наразі недоступно."
+	}
+
+	"Usage"
+	{
+		"ua"		"Використання: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"ua"		"{default}\"{blue}0{default}\" = {olive}Вимк{default}, \"{blue}-1{default}\" = {olive}Без змін{default}."
+	}
+
+	"Invalid"
+	{
+		"ua"		"{olive}Недійсні відсотки{default}."
+	}
+
+	"TankStatic"
+	{
+		"ua"		"Tank — На цій мапі місце спавну фіксоване."
+	}
+
+	"WitchStatic"
+	{
+		"ua"		"Witch — На цій мапі місце спавну фіксоване."
+	}
+
+	"TankBanned"
+	{
+		"ua"		"Tank — {blue}Цей відсоток не допускається{default}."
+	}
+
+	"WitchBanned"
+	{
+		"ua"		"Witch — {blue}Цей відсоток не допускається{default}."
+	}
+
+	"SetBosses"
+	{
+		"ua"		"Місця спавну — Tank: %s, Witch: %s?"
+	}
+
+	"SetTank"
+	{
+		"ua"		"Місця спавну — Tank: %s, Witch: Вимк?"
+	}
+
+	"SetOnlyTank"
+	{
+		"ua"		"Місце спавну — Tank: %s?"
+	}
+
+	"SetWitch"
+	{
+		"ua"		"Місця спавну — Tank: Вимк, Witch: %s?"
+	}
+
+	"SetOnlyWitch"
+	{
+		"ua"		"Місце спавну — Witch: %s?"
+	}
+
+	"SetBossesDisabled"
+	{
+		"ua"		"Відключити (Tank/Witch)?"
+	}
+
+	"SetTankDisabled"
+	{
+		"ua"		"Відключити (Tank)?"
+	}
+
+	"SetWitchDisabled"
+	{
+		"ua"		"Відключити (Witch)?"
+	}
+
+	"OnlyReadyUp"
+	{
+		"ua"		"Голосування доступне тільки перед початком раунду (ReadyUp)."
+	}
+
+	"SettingBoss"
+	{
+		"ua"		"Tank/Witch — Місця спавну…"
+	}
+
+	"SettingTank"
+	{
+		"ua"		"Tank — Місце спавну…"
+	}
+
+	"SettingWitch"
+	{
+		"ua"		"Witch — Місце спавну…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"ua"		"Tank/Witch — Вимк…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"ua"		"Команда недоступна на цій карті."
+	}
+
+	"TankSpawnStatic"
+	{
+		"ua"		"Tank — На цій мапі місце спавну фіксоване."
+	}
+
+	"PercentageInvalid"
+	{
+		"ua"		"{blue}Недійсний відсоток{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"ua"		"{blue}Цей відсоток не допускається{default}."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"ua"		"Tank — Місце спавну: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"ua"		"Witch — На цій мапі місце спавну фіксоване."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"ua"		"Witch — Місце спавну: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"VoteInGame"
+	{
+		"ua"		"[Boss Vote] Використовуйте цю команду в грі."
+	}
+}

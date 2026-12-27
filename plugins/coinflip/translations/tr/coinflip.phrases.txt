@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"RollDie"
+	{
+		"#format"	"{1:N},{2:d},{3:d}"
+		"tr"		"{default}[{olive}Coinflip{default}] {lightgreen}{1}{default} — D{lightgreen}{2}{default}\nSonuç: {green}{3}{default}!"
+	}
+
+	"FlipDelay"
+	{
+		"#format"	"{1:d}"
+		"tr"		"[Coinflip] Lütfen bekleyin: {1} s."
+	}
+
+	"FlipCoin"
+	{
+		"tr"		"{default}[{olive}Coinflip{default}] {lightgreen}%N{default} — Coinflip\nSonuç: {green}%t{default}!"
+	}
+
+	"Tails"
+	{
+		"tr"		"Yazı"
+	}
+
+	"Heads"
+	{
+		"tr"		"Tura"
+	}
+}

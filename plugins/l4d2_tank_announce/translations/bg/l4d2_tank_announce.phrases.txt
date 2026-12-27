@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"bg"		"{red}[{default}!{red}]"
+	}
+
+	"Spawned"
+	{
+		"bg"		"{olive}Tank {default}— Появи се ({red}Контрол: %s{default})!"
+	}
+
+	"Spawned2"
+	{
+		"bg"		"{olive}Tank {default}— Появи се ({red}Контрол: %N{default})!"
+	}
+}

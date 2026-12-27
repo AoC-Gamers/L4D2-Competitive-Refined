@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"zho"		"{blue}[{default}ItemSwitch{blue}] {default}拾取後切換至近戰武器: {blue}關閉"
+	}
+
+	"SwitchOn"
+	{
+		"zho"		"{blue}[{default}ItemSwitch{blue}] {default}拾取後切換至近戰武器: {blue}開啟"
+	}
+}

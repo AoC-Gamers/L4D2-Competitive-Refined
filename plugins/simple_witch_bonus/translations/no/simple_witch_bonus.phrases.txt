@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"WitchBonus"
+	{
+		"#format"	"{1:d}"
+		"no"		"Witch — Poeng tildelt for slakting: {olive}{1}{default}!"
+	}
+}

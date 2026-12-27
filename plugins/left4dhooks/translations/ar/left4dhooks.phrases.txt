@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ReloadTime"
+	{
+		"#format"	"{1:f}"
+		"ar"		"[Left4DHooks] Detours — تمت إعادة التحميل ({1} s)."
+	}
+}

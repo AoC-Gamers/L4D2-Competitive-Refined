@@ -1,0 +1,27 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"he"		"[{green}!{default}]"
+	}
+
+	"Cvar_Invalid"
+	{
+		"he"		"פקודה (לא תקף / protected): {olive}c_thirdpersonshoulder{default}."
+	}
+
+	"Cvar_Value1"
+	{
+		"he"		"כדי לשחק, הכנס את זה בקונסולה: {olive}c_thirdpersonshoulder 0{default}."
+	}
+
+	"Cvar_Invalid_Nocolor"
+	{
+		"he"		"פקודה (לא תקף / protected): c_thirdpersonshoulder."
+	}
+
+	"Cvar_Value1_Nocolor"
+	{
+		"he"		"כדי לשחק, הכנס את זה בקונסולה: c_thirdpersonshoulder 0."
+	}
+}

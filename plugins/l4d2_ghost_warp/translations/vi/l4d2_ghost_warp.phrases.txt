@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{1} Lệnh này không thể được sử dụng từ máy chủ."
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{1} {green}Lệnh này bị vô hiệu hóa{default}."
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"vi"		"{1} Xin hãy chờ: {green}{2}{default} s."
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{1} {green}Không tìm thấy người sống sót{default}."
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"vi"		"{1} Cách dùng: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{1} Cách dùng: {green}{2}{default} <Người sống sót> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{1} {green}Không tìm thấy người sống sót{default}."
+	}
+
+	"InvalidIndex"
+	{
+		"vi"		"{green}Số người sống sót vô hiệu{default}."
+	}
+
+	"InvalidName"
+	{
+		"vi"		"{green}Tên người sống sót vô hiệu{default}."
+	}
+
+	"RandomWarp"
+	{
+		"vi"		"{green}Chuyển đến một người sống sót ngẫu nhiên{default}!"
+	}
+}

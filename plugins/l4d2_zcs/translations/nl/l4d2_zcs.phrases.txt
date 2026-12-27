@@ -1,0 +1,66 @@
+"Phrases"
+{
+	"NotifyKey"
+	{
+		"nl"		"Ghost — Verander besmette klasse: %t."
+	}
+
+	"LimitsUp"
+	{
+		"#format"	"{1:d},{2:d}"
+		"nl"		"Kies uw huidige klasse of wacht. ({1}/{2})"
+	}
+
+	"CooldownWait"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"nl"		"Wachtend op een vrij slot: {1} ({2}/{3})"
+	}
+
+	"ClassesUpAllow"
+	{
+		"nl"		"Er zijn geen lessen beschikbaar."
+	}
+
+	"ClassesUpDeny"
+	{
+		"nl"		"Er zijn geen klassen beschikbaar."
+	}
+
+	"NotifyLock"
+	{
+		"#format"	"{1:.0f}"
+		"nl"		"Tijd om een klasse te selecteren: {1} s."
+	}
+
+	"SwitchLock"
+	{
+		"#format"	"{1:.0f}"
+		"nl"		"Klasse selectie vergrendeld ({1} s)."
+	}
+
+	"MELEE"
+	{
+		"nl"		"MELEE"
+	}
+
+	"RELOAD"
+	{
+		"nl"		"Herladen"
+	}
+
+	"ZOOM"
+	{
+		"nl"		"ZOOM"
+	}
+
+	"None"
+	{
+		"nl"		"Geen"
+	}
+
+	"InfectedLimits"
+	{
+		"nl"		"Besmette klassgrenzen"
+	}
+}

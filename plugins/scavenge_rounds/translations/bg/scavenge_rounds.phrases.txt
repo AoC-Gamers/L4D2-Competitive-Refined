@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"bg"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"bg"		"Scavenge — Гласуване (Рунд): Изключено"
+	}
+
+	"IsScavengeMode"
+	{
+		"bg"		"Тази команда е налична само в Scavenge."
+	}
+
+	"RoundsEquals"
+	{
+		"bg"		"Рунд ×: %d"
+	}
+
+	"GameMode"
+	{
+		"bg"		"Тази команда е налична само в Scavenge."
+	}
+
+	"InvalidRounds"
+	{
+		"bg"		"Невалиден брой куршуми (1, 3, 5)."
+	}
+
+	"VoteSpect"
+	{
+		"bg"		"Зрителите не могат да гласуват за броя на раундите."
+	}
+
+	"VoteInProgress"
+	{
+		"bg"		"Гласуването вече е в ход."
+	}
+
+	"MatchInProgress"
+	{
+		"bg"		"Не може да започнете гласуване по време на мача."
+	}
+
+	"Question"
+	{
+		"bg"		"Промени броя на куршумите → %d?"
+	}
+
+	"VotePassed"
+	{
+		"bg"		"Промяна на броя на куршумите…"
+	}
+
+	"MatchRestarted"
+	{
+		"bg"		"Мачът започва отново: {blue}%d{default}"
+	}
+}

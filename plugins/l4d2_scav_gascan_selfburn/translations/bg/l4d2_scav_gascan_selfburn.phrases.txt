@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"bg"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"bg"		"Канистър за гориво извън площадката: {orange}Гори{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"bg"		"Канистър за гориво извън площадката: {orange}Гори{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"bg"		"{orange}Достигнат лимит{default}. Повече няма да палят бутилки с гориво."
+	}
+}

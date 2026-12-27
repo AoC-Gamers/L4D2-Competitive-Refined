@@ -1,0 +1,26 @@
+"Phrases"
+{
+	"LadderSpeed"
+	{
+		"#format"	"{1:N},{2:s}"
+		"de"		"{1} ({2}) — Versuch, einen Geschwindigkeitsfehler der Leiter auszunutzen."
+	}
+
+	"FallDamage"
+	{
+		"#format"	"{1:N},{2:s}"
+		"de"		"{1} ({2}) — Verdacht auf Verwendung eines Käfers zur Vermeidung von Sturzschäden."
+	}
+
+	"HealthBoost"
+	{
+		"#format"	"{1:N},{2:s}"
+		"de"		"{1} ({2}) — Versuch, einen Fehler auszunutzen, um Gesundheit zu gewinnen."
+	}
+
+	"LadderReload"
+	{
+		"#format"	"{1:N},{2:s}"
+		"de"		"{1} ({2}) — Versuch, einen Fehler auszunutzen, um eine Leiter neu zu laden."
+	}
+}

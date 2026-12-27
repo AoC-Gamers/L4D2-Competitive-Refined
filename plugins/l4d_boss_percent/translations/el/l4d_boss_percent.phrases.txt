@@ -1,0 +1,107 @@
+"Phrases"
+{
+	"TagTank"
+	{
+		"el"		"<{olive}Tank{default}>"
+	}
+
+	"TagWitch"
+	{
+		"el"		"<{olive}Witch{default}>"
+	}
+
+	"TagCurrent"
+	{
+		"el"		"<{olive}Πρόοδος{default}>"
+	}
+
+	"Current"
+	{
+		"el"		"{green}%d%%{default}"
+	}
+
+	"CurrentUnavailable"
+	{
+		"el"		"Δεν είναι διαθέσιμο"
+	}
+
+	"NoWitch"
+	{
+		"el"		"Κανένα"
+	}
+
+	"TrainTankStatic"
+	{
+		"el"		"Σταθερό"
+	}
+
+	"BrideWitchStatic"
+	{
+		"el"		"Σταθερό"
+	}
+
+	"WitchValues"
+	{
+		"el"		"Witch: %s"
+	}
+
+	"TankValues"
+	{
+		"el"		"Tank: %s"
+	}
+
+	"TankOn"
+	{
+		"el"		"Tank: %d%%"
+	}
+
+	"WitchOn"
+	{
+		"el"		"Witch: %d%%"
+	}
+
+	"Disabled"
+	{
+		"el"		"Ανενεργό"
+	}
+
+	"StaticSpawn"
+	{
+		"el"		"Σταθερό"
+	}
+
+	"None"
+	{
+		"el"		"Κανένα"
+	}
+
+	"TankDisabled"
+	{
+		"el"		"Tank: Ανενεργό"
+	}
+
+	"TankStatic"
+	{
+		"el"		"Tank: Σταθερό"
+	}
+
+	"TankNone"
+	{
+		"el"		"Tank: Κανένα"
+	}
+
+	"WitchDisabled"
+	{
+		"el"		"Witch: Ανενεργό"
+	}
+
+	"WitchStatic"
+	{
+		"el"		"Witch: Σταθερό"
+	}
+
+	"WitchNone"
+	{
+		"el"		"Witch: Κανένα"
+	}
+}

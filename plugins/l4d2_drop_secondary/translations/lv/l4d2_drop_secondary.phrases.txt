@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"lv"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}kļūda{default} — Nav iespējams identificēt tuvāko ieroču skriptus."
+	}
+}

@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lv"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"lv"		"{olive}%N {default}— Uzkraušana pabeigta"
+	}
+
+	"PauseCommand"
+	{
+		"lv"		"{olive}%N {blue}— PAUZE{default}."
+	}
+
+	"PauseAction"
+	{
+		"lv"		"{red}PAUZE"
+	}
+
+	"PauseDelay"
+	{
+		"lv"		"{blue}PAUZE{default}: {olive}%d"
+	}
+
+	"ServerPaused"
+	{
+		"lv"		"{default}Serveri pārtrauca spēli."
+	}
+
+	"ForcePause"
+	{
+		"lv"		"{green}Piespriesta pauze {default}— {blue}Admin {default}({olive}%N{default})"
+	}
+
+	"UnpauseSurvivors"
+	{
+		"lv"		"{olive}%N%s{default} — {blue}%s{default}: Gatavs."
+	}
+
+	"UnpauseInfected"
+	{
+		"lv"		"{olive}%N%s{default} — {red}%s{default}: Gatavs."
+	}
+
+	"UnpauseInitiator"
+	{
+		"lv"		"{olive}%N {default}(Pauzi pieprasīja): {green}Gatavs{default}."
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"lv"		"{olive}Abas komandas ir gatavas{default}. {green}Gaida administratora apstiprinājumu{default}."
+	}
+
+	"UnreadySurvivors"
+	{
+		"lv"		"{olive}%N%s{default} — {blue}%s{default}: Nav gatavs."
+	}
+
+	"UnreadyInfected"
+	{
+		"lv"		"{olive}%N%s{default} — {red}%s{default}: Nav gatavs."
+	}
+
+	"UnreadyInitiator"
+	{
+		"lv"		"{olive}%N {default}(Pauzi pieprasīja): {green}Nav gatavs{default}."
+	}
+
+	"AsInitiator"
+	{
+		"lv"		" {default}({green}Pauzi pieprasīja{default})"
+	}
+
+	"ServerResume"
+	{
+		"lv"		"{default}Serveris — Spēle turpinās."
+	}
+
+	"ForceUnpause"
+	{
+		"lv"		"{olive}%N {default}— Spēle turpinās."
+	}
+
+	"PauseLimit"
+	{
+		"lv"		"Jūs esat izmantojis visas savas pauzes."
+	}
+
+	"PauseDeferred"
+	{
+		"lv"		"{red}Pauze sāksies, kad izdzīvojušais būs piecelts."
+	}
+
+	"PausePreventSpawn"
+	{
+		"lv"		"{red}PAUZE{default} — Spawn: Izslēgts."
+	}
+
+	"PanelShow"
+	{
+		"lv"		"{blue}Paneļa aktivizēta.{default}"
+	}
+
+	"PanelHide"
+	{
+		"lv"		"{red}Paneļa darbības pārtraukšana.{default}"
+	}
+
+	"PanelSlots"
+	{
+		"lv"		"▸ Serveris: %s\n▸ Vietas: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"lv"		"▸ %d.%m.%Y - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"lv"		"▸ Komandu gatavība"
+	}
+
+	"RequireAdmin"
+	{
+		"lv"		"->0. Tikai administrators var turpināt spēlēt"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"lv"		"->1. Izdzīvojušie: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"lv"		"->1. Izdzīvojušie: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"lv"		"->2. Inficētie: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"lv"		"->2. Inficētie: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"lv"		"->0. Pauzi pieprasīja: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"lv"		"->0. Pauzi pieprasīja: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"lv"		"▸ Serveris · PAUZE"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"lv"		"▸ Piespriesta pauze → %s (Admin)"
+	}
+
+	"InitiatorPause"
+	{
+		"lv"		"▸ Pauzi pieprasīja → %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"lv"		"▸ Ilgums: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"lv"		"Atcelt: {olive}!unready{default}"
+	}
+
+	"GameisLive"
+	{
+		"lv"		"Spēle turpinās!"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"lv"		"{blue}Atsāksies pēc{default}: {olive}%d{default}…"
+	}
+
+	"CountdownCancelled"
+	{
+		"lv"		"{olive}%N{default} — Atpakaļskaitīšana atcelta!"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"lv"		"Skatītāji nevar sākt balsošanu."
+	}
+
+	"CallvoteNoExploit"
+	{
+		"lv"		"Jūs tikko mainījāt komandu."
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"lv"		"Jūs nevarat izņemt administratoru no servera."
+	}
+
+	"PanelPlayers"
+	{
+		"lv"		"▸ Serveris: %s\n▸ Spēlētāji: %d"
+	}
+
+	"PanelConfig"
+	{
+		"lv"		"▸ Config: %s"
+	}
+
+	"PanelResuming"
+	{
+		"lv"		"▸ Atsāksies pēc: %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"lv"		"Izdzīvojušie"
+	}
+
+	"SideInfected"
+	{
+		"lv"		"Inficētie"
+	}
+
+	"SideSpectator"
+	{
+		"lv"		"Skatītājs"
+	}
+
+	"SideUnassigned"
+	{
+		"lv"		"Neatvēlēts"
+	}
+}

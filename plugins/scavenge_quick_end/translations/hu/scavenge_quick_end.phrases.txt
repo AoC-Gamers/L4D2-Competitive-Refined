@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"hu"		"Kör {orange}{1}{default} ({blue}Első félidő{default}): {orange}{2} Benzineskannák {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"hu"		"Kör {orange}{1}{default} ({red}Második félidő{default}): {orange}{2} Benzineskannák {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"hu"		"Kör {orange}{1}{default} ({blue}Első félidő{default}): {orange}{2} Benzineskannák {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"hu"		"Kör {orange}{1}{default} ({red}Második félidő{default}): {orange}{2} Benzineskannák {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"hu"		"Kör vége: {blue}A túlélők rövidebb idő alatt megegyeztek az ellenfél pontszámával{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"hu"		"Kör vége: {blue}A túlélők nem tudtak időben megegyezni az ellenfél pontszámával{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"hu"		"Kör vége: {blue}A túlélők hosszabb ideig éltek, vagy a fertőzöttek nem szereztek pontot az előző körben{default}."
+	}
+}

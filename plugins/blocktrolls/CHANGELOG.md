@@ -1,5 +1,9 @@
 # Block Trolls changelog
 
+## 2.0.1.10 — 2026-12-26
+
+- Add 27 languages for all 4 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 2.0.1.9 — 2026-12-26
 
 - Clarify messages about who can vote and when voting opens. Install the updated Simplified Chinese and Brazilian Portuguese phrase files with the plugin.

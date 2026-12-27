@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"cze"		"Hodnoty mohou být změněny pouze před začátkem kola (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"cze"		"Použití: sm_setscores <Přeživší> <Nakažení>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"cze"		"Diváci nemohou hlasovat o výsledcích."
+	}
+
+	"TooFewPlayers"
+	{
+		"cze"		"Nemůžeme začít hlasování, není dost hráčů."
+	}
+
+	"VoteUnavailable"
+	{
+		"cze"		"Skóre — Hlasování momentálně není k dispozici."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"cze"		"{default}Skóre: {olive}{1} {default}({green}Přeživší{default}) - {olive}{2} {default}({green}Nakažení{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"cze"		"{default}Hlasování · Výsledek: {olive}{1} {default}({green}Přeživší{default}) - {olive}{2} {default}({green}Nakažení{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"cze"		"Změňte skóre: {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"cze"		"Aktualizace skóre…"
+	}
+}

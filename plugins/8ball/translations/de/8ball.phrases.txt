@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"de"		"{default}[{green}8Ball{default}]"
+	}
+
+	"Usage"
+	{
+		"de"		"Syntax: !8ball <Die Frage>"
+	}
+
+	"Asked"
+	{
+		"de"		"{teamcolor}%N{default} — Die Frage: {olive}%s{default}"
+	}
+
+	"WithYes"
+	{
+		"de"		"{olive}Ja{default}!"
+	}
+
+	"WithNo"
+	{
+		"de"		"{red}Nein{default}!"
+	}
+
+	"Yikes"
+	{
+		"de"		"{red}Auf keinen Fall{default}!"
+	}
+
+	"Sure"
+	{
+		"de"		"Hmm… {olive}Vielleicht{default}?"
+	}
+
+	"AbsolutelyNot"
+	{
+		"de"		"LOL, {red}Nein, auf keinen Fall{default}!"
+	}
+
+	"Yeah"
+	{
+		"de"		"{olive}Natürlich{default}!"
+	}
+}

@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fr"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"fr"		"Manche {orange}{1}{default} ({blue}1re mi-temps{default}): {orange}{2} Bidons {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"fr"		"Manche {orange}{1}{default} ({red}2e mi-temps{default}): {orange}{2} Bidons {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"fr"		"Manche {orange}{1}{default} ({blue}1re mi-temps{default}): {orange}{2} Bidons {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"fr"		"Manche {orange}{1}{default} ({red}2e mi-temps{default}): {orange}{2} Bidons {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"fr"		"Fin de manche: {blue}Les survivants ont égalé le score de l'équipe adverse en moins de temps{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"fr"		"Fin de manche: {blue}Les survivants n'ont pas pu égaler le score de l'équipe adverse à temps{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"fr"		"Fin de manche: {blue}Les survivants ont duré plus longtemps ou les infectés n'ont pas marqué au tour précédent{default}."
+	}
+}

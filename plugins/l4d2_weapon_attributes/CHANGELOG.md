@@ -1,5 +1,9 @@
 # L4D2 Weapon Attributes changelog
 
+## 3.1.7 — 2026-12-26
+
+- Add 27 languages for all 41 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 3.1.6 — 2026-12-26
 
 - Clarify messages about weapon attribute commands and stat labels. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.

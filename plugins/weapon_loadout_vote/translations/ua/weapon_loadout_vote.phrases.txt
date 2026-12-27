@@ -1,0 +1,128 @@
+"Phrases"
+{
+	"FirstReadyOnly"
+	{
+		"ua"		"{blue}[{green}Zone{blue}]{default}: Голосування можна розпочати лише під час першого ReadyUp у раунді."
+	}
+
+	"VoteBusy"
+	{
+		"ua"		"Голосування наразі недоступне, спробуйте ще раз через кілька секунд."
+	}
+
+	"FullTeams"
+	{
+		"ua"		"{blue}[{green}Zone{blue}]{default}: Обидві команди повинні бути повні."
+	}
+
+	"VoteExpired"
+	{
+		"ua"		"{blue}[{green}Zone{blue}]{default}: До кінця ReadyUp не вистачило голосів за пропозицію."
+	}
+
+	"WelcomeHunters"
+	{
+		"ua"		"{blue}[{green}Zone{blue}]{default}: Вітаю {blue}Zone{green}Hunters{default}."
+	}
+
+	"ModeHint"
+	{
+		"ua"		"{blue}[{green}Zone{blue}]{default}: Голосування за зброю в чаті: {olive}!mode{default}"
+	}
+
+	"HuntersTitle"
+	{
+		"ua"		"Hunters vs ???"
+	}
+
+	"WeaponQuestion"
+	{
+		"#format"	"{1:s}"
+		"ua"		"Дайте цю зброю вижившим: {1}?"
+	}
+
+	"WeaponsSet"
+	{
+		"ua"		"Вибрано зброю для виживших!"
+	}
+
+	"MenuPump"
+	{
+		"ua"		"Pump Shotgun"
+	}
+
+	"VotePump"
+	{
+		"ua"		"Pump Shotguns"
+	}
+
+	"MenuChrome"
+	{
+		"ua"		"Chrome Shotgun"
+	}
+
+	"VoteChrome"
+	{
+		"ua"		"Chrome Shotguns"
+	}
+
+	"MenuUzi"
+	{
+		"ua"		"Uzi"
+	}
+
+	"VoteUzi"
+	{
+		"ua"		"Uzis"
+	}
+
+	"MenuSilenced"
+	{
+		"ua"		"Silenced Uzi"
+	}
+
+	"VoteSilenced"
+	{
+		"ua"		"Silenced Uzis"
+	}
+
+	"MenuScout"
+	{
+		"ua"		"Scout"
+	}
+
+	"VoteScout"
+	{
+		"ua"		"Scouts"
+	}
+
+	"MenuAWP"
+	{
+		"ua"		"AWP"
+	}
+
+	"VoteAWP"
+	{
+		"ua"		"AWPs"
+	}
+
+	"MenuGrenade"
+	{
+		"ua"		"Гранатомет"
+	}
+
+	"VoteGrenade"
+	{
+		"ua"		"Гранатомет"
+	}
+
+	"MenuDeagle"
+	{
+		"ua"		"Deagle"
+	}
+
+	"VoteDeagle"
+	{
+		"ua"		"Deagles"
+	}
+}

@@ -1,0 +1,112 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"[{olive}CVar Tracking{default}]"
+	}
+
+	"ForbiddenValue"
+	{
+		"vi"		"{olive}%N{default} — Loại bỏ từ máy chủ: {green}%s{default} = %s (%t)."
+	}
+
+	"UnavailableConVar"
+	{
+		"vi"		"{olive}%N{default} — Không có giá trị được trả về cho %s."
+	}
+
+	"KickForbiddenValue"
+	{
+		"vi"		"Cài đặt không hợp lệ %s = %s"
+	}
+
+	"ExpectedValue"
+	{
+		"vi"		"Giá trị dự kiến: %s"
+	}
+
+	"AllowedRange"
+	{
+		"vi"		"Phạm vi cho phép: %s – %s"
+	}
+
+	"MinimumValue"
+	{
+		"vi"		"Tiêu chí tối thiểu %s"
+	}
+
+	"MaximumValue"
+	{
+		"vi"		"Tối đa %s"
+	}
+
+	"KickMissing"
+	{
+		"vi"		"Variable khách hàng bị thiếu: %s"
+	}
+
+	"KickProtected"
+	{
+		"vi"		"Tùy biến khách hàng được bảo vệ: %s"
+	}
+
+	"KickNotConVar"
+	{
+		"vi"		"Khách hàng báo cáo một lệnh thay vì một biến: %s"
+	}
+
+	"RuleSummary"
+	{
+		"vi"		"Quy tắc: %d, %t. Xem bảng điều khiển để biết chi tiết."
+	}
+
+	"Enabled"
+	{
+		"vi"		"Bật"
+	}
+
+	"Disabled"
+	{
+		"vi"		"Tắt"
+	}
+
+	"RuleDetails"
+	{
+		"vi"		"%s%s Hành động: %s"
+	}
+
+	"AddUsage"
+	{
+		"vi"		"Cách dùng: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+	}
+
+	"RemoveUsage"
+	{
+		"vi"		"Cách dùng: sm_cvar_tracking_remove <cvar>"
+	}
+
+	"RuleExists"
+	{
+		"vi"		"%s — Đã tồn tại."
+	}
+
+	"InvalidRule"
+	{
+		"vi"		"Giới hạn hoặc hành động không hợp lệ: %s."
+	}
+
+	"RuleAdded"
+	{
+		"vi"		"Thêm cho đến khi plugin tải lại: %s."
+	}
+
+	"RuleMissing"
+	{
+		"vi"		"Không tìm thấy quy tắc: %s."
+	}
+
+	"RuleRemoved"
+	{
+		"vi"		"Loại bỏ cho đến khi plugin tải lại: %s."
+	}
+}

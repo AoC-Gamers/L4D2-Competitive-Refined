@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"fi"		"Polttoainesäiliö kentän ulkopuolella: {orange}Tulessa{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"fi"		"Polttoainesäiliö kentän ulkopuolella: {orange}Tulessa{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"fi"		"{orange}Rajoitus saavutettu{default}. Ei enää polttoainesäiliöitä sytytetä."
+	}
+}

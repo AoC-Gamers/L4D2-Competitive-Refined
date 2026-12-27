@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"el"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"el"		"{olive}%N {default}— Τελειωμένη φόρτωση"
+	}
+
+	"PauseCommand"
+	{
+		"el"		"{olive}%N {blue}— ΠΑΥΣΗ{default}."
+	}
+
+	"PauseAction"
+	{
+		"el"		"{red}ΠΑΥΣΗ"
+	}
+
+	"PauseDelay"
+	{
+		"el"		"{blue}ΠΑΥΣΗ{default}: {olive}%d"
+	}
+
+	"ServerPaused"
+	{
+		"el"		"{default}Ο διακομιστής σταμάτησε το παιχνίδι."
+	}
+
+	"ForcePause"
+	{
+		"el"		"{green}Αναγκαστική παύση {default}— {blue}Admin {default}({olive}%N{default})"
+	}
+
+	"UnpauseSurvivors"
+	{
+		"el"		"{olive}%N%s{default} — {blue}%s{default}: Έτοιμος."
+	}
+
+	"UnpauseInfected"
+	{
+		"el"		"{olive}%N%s{default} — {red}%s{default}: Έτοιμος."
+	}
+
+	"UnpauseInitiator"
+	{
+		"el"		"{olive}%N {default}(Ζήτησε παύση): {green}Έτοιμος{default}."
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"el"		"{olive}Και οι δύο ομάδες είναι έτοιμες{default}. {green}Περιμένει επιβεβαίωση από τον διαχειριστή{default}."
+	}
+
+	"UnreadySurvivors"
+	{
+		"el"		"{olive}%N%s{default} — {blue}%s{default}: Όχι έτοιμος."
+	}
+
+	"UnreadyInfected"
+	{
+		"el"		"{olive}%N%s{default} — {red}%s{default}: Όχι έτοιμος."
+	}
+
+	"UnreadyInitiator"
+	{
+		"el"		"{olive}%N {default}(Ζήτησε παύση): {green}Όχι έτοιμος{default}."
+	}
+
+	"AsInitiator"
+	{
+		"el"		" {default}({green}Ζήτησε παύση{default})"
+	}
+
+	"ServerResume"
+	{
+		"el"		"{default}Διακομιστής — Συνέχιση παιχνιδιού."
+	}
+
+	"ForceUnpause"
+	{
+		"el"		"{olive}%N {default}— Συνέχιση παιχνιδιού."
+	}
+
+	"PauseLimit"
+	{
+		"el"		"Χρησιμοποίησες όλες τις παύσεις σου."
+	}
+
+	"PauseDeferred"
+	{
+		"el"		"{red}Η παύση θα ξεκινήσει μόλις σηκωθεί ο επιζών."
+	}
+
+	"PausePreventSpawn"
+	{
+		"el"		"{red}ΠΑΥΣΗ{default} — Spawn: Ανενεργό."
+	}
+
+	"PanelShow"
+	{
+		"el"		"{blue}Ενεργοποιημένο πάνελ.{default}"
+	}
+
+	"PanelHide"
+	{
+		"el"		"{red}Πίνακα απενεργοποιημένο.{default}"
+	}
+
+	"PanelSlots"
+	{
+		"el"		"▸ Διακομιστής: %s\n▸ Θέσεις: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"el"		"▸ %d/%m/%Y - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"el"		"▸ Ετοιμότητα ομάδων"
+	}
+
+	"RequireAdmin"
+	{
+		"el"		"->0. Μόνο ένας διαχειριστής μπορεί να συνεχίσει το παιχνίδι"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"el"		"->1. Επιζώντες: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"el"		"->1. Επιζώντες: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"el"		"->2. Μολυσμένοι: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"el"		"->2. Μολυσμένοι: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"el"		"->0. Ζήτησε παύση: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"el"		"->0. Ζήτησε παύση: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"el"		"▸ Διακομιστής · ΠΑΥΣΗ"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"el"		"▸ Αναγκαστική παύση → %s (Admin)"
+	}
+
+	"InitiatorPause"
+	{
+		"el"		"▸ Ζήτησε παύση → %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"el"		"▸ Διαρκείας: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"el"		"Ακύρωση: {olive}!unready{default}"
+	}
+
+	"GameisLive"
+	{
+		"el"		"Το παιχνίδι συνεχίζεται!"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"el"		"{blue}Συνέχεια σε{default}: {olive}%d{default}…"
+	}
+
+	"CountdownCancelled"
+	{
+		"el"		"{olive}%N{default} — Ακυρώθηκε η αντίστροφη μέτρηση!"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"el"		"Οι θεατές δεν μπορούν να ξεκινήσουν την ψηφοφορία."
+	}
+
+	"CallvoteNoExploit"
+	{
+		"el"		"Μόλις άλλαξες ομάδα."
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"el"		"Δεν μπορείτε να αφαιρέσετε διαχειριστές από τον διακομιστή."
+	}
+
+	"PanelPlayers"
+	{
+		"el"		"▸ Διακομιστής: %s\n▸ Παίκτες: %d"
+	}
+
+	"PanelConfig"
+	{
+		"el"		"▸ Config: %s"
+	}
+
+	"PanelResuming"
+	{
+		"el"		"▸ Συνέχεια σε: %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"el"		"Επιζώντες"
+	}
+
+	"SideInfected"
+	{
+		"el"		"Μολυσμένοι"
+	}
+
+	"SideSpectator"
+	{
+		"el"		"Θεατής"
+	}
+
+	"SideUnassigned"
+	{
+		"el"		"Ανεξάρτητος"
+	}
+}

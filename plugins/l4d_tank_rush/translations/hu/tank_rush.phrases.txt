@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"hu"		"{red}Tank {default}— Megjelent. {olive}A távolság mérése leállt{default}!"
+	}
+
+	"unfreeze"
+	{
+		"hu"		"{red}Tank {default}— Halott. {olive}Visszatértek a távolsági pontszámokra{default}!"
+	}
+
+	"saferoom"
+	{
+		"hu"		"{red}A túlélők a biztonsági szobába érkeztek{default}. {olive}Visszatértek a távolsági pontszámokra{default}!"
+	}
+}

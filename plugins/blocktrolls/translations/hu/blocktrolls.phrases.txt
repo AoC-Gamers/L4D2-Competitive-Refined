@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"[{green}!{default}]"
+	}
+
+	"VotingNotEnabled"
+	{
+		"hu"		"A szavazás után kezdődik {olive}40 s{default}."
+	}
+
+	"NotConsoleVote"
+	{
+		"hu"		"[!] Csatlakozz a játékhoz, és szavazz."
+	}
+
+	"NotSpectatorVote"
+	{
+		"hu"		"{olive}A nézők nem szavazhatnak{default}."
+	}
+}

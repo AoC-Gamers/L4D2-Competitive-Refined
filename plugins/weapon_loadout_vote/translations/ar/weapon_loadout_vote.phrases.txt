@@ -1,0 +1,128 @@
+"Phrases"
+{
+	"FirstReadyOnly"
+	{
+		"ar"		"{blue}[{green}Zone{blue}]{default}: يمكن بدء التصويت فقط خلال أول ReadyUp من الجولة."
+	}
+
+	"VoteBusy"
+	{
+		"ar"		"التصويت غير متاح حالياً حاول مرة أخرى بعد بضع ثوان."
+	}
+
+	"FullTeams"
+	{
+		"ar"		"{blue}[{green}Zone{blue}]{default}: يجب أن تكون كلتا الفريقين ممتلئة."
+	}
+
+	"VoteExpired"
+	{
+		"ar"		"{blue}[{green}Zone{blue}]{default}: انتهت مرحلة ReadyUp قبل نجاح التصويت."
+	}
+
+	"WelcomeHunters"
+	{
+		"ar"		"{blue}[{green}Zone{blue}]{default}: مرحباً بك في {blue}Zone{green}Hunters{default}."
+	}
+
+	"ModeHint"
+	{
+		"ar"		"{blue}[{green}Zone{blue}]{default}: التصويت على الأسلحة في الدردشة: {olive}!mode{default}"
+	}
+
+	"HuntersTitle"
+	{
+		"ar"		"Hunters vs ؟؟؟"
+	}
+
+	"WeaponQuestion"
+	{
+		"#format"	"{1:s}"
+		"ar"		"أعط هذه الأسلحة للناجين: {1}؟"
+	}
+
+	"WeaponsSet"
+	{
+		"ar"		"أسلحة الناجين المختارة!"
+	}
+
+	"MenuPump"
+	{
+		"ar"		"Pump Shotgun"
+	}
+
+	"VotePump"
+	{
+		"ar"		"Pump Shotguns"
+	}
+
+	"MenuChrome"
+	{
+		"ar"		"Chrome Shotgun"
+	}
+
+	"VoteChrome"
+	{
+		"ar"		"Chrome Shotguns"
+	}
+
+	"MenuUzi"
+	{
+		"ar"		"Uzi"
+	}
+
+	"VoteUzi"
+	{
+		"ar"		"Uzis"
+	}
+
+	"MenuSilenced"
+	{
+		"ar"		"Silenced Uzi"
+	}
+
+	"VoteSilenced"
+	{
+		"ar"		"Silenced Uzis"
+	}
+
+	"MenuScout"
+	{
+		"ar"		"Scout"
+	}
+
+	"VoteScout"
+	{
+		"ar"		"Scouts"
+	}
+
+	"MenuAWP"
+	{
+		"ar"		"AWP"
+	}
+
+	"VoteAWP"
+	{
+		"ar"		"AWPs"
+	}
+
+	"MenuGrenade"
+	{
+		"ar"		"قاذفة القنابل"
+	}
+
+	"VoteGrenade"
+	{
+		"ar"		"قاذفة القنابل"
+	}
+
+	"MenuDeagle"
+	{
+		"ar"		"Deagle"
+	}
+
+	"VoteDeagle"
+	{
+		"ar"		"Deagles"
+	}
+}

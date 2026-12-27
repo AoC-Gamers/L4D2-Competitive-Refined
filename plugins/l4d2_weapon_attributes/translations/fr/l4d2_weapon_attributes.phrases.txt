@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"fr"		"Vous n'avez pas accès à cette commande."
+	}
+
+	"AttributesUsage"
+	{
+		"fr"		"Utilisation: sm_weapon_attributes [Arme]."
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"fr"		"{blue}[{default}Melee · {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"fr"		"{blue}[{default}Arme · {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"fr"		"Nom d'arme invalide: {1}."
+	}
+
+	"Damage"
+	{
+		"fr"		"Dégâts"
+	}
+
+	"Bullets"
+	{
+		"fr"		"Des balles"
+	}
+
+	"Clip Size"
+	{
+		"fr"		"Capacité du chargeur"
+	}
+
+	"Default Clip"
+	{
+		"fr"		"Taille par défaut du chargeur"
+	}
+
+	"Bucket"
+	{
+		"fr"		"Emplacement d’arme"
+	}
+
+	"Tier"
+	{
+		"fr"		"Arme (Tier)"
+	}
+
+	"Max player speed"
+	{
+		"fr"		"Vitesse maximale du joueur"
+	}
+
+	"Spread per shot"
+	{
+		"fr"		"Dispersion / Tir"
+	}
+
+	"Max spread"
+	{
+		"fr"		"Dispersion (max)"
+	}
+
+	"Spread decay"
+	{
+		"fr"		"Dispersion ↓ / s"
+	}
+
+	"Min ducking spread"
+	{
+		"fr"		"Dispersion (min, accroupi)"
+	}
+
+	"Min standing spread"
+	{
+		"fr"		"Dispersion (min, debout)"
+	}
+
+	"Min in air spread"
+	{
+		"fr"		"Dispersion (min, en l’air)"
+	}
+
+	"Max movement spread"
+	{
+		"fr"		"Dispersion (max, en mouvement)"
+	}
+
+	"Penetration num layers"
+	{
+		"fr"		"Nombre de couches pénétrées"
+	}
+
+	"Penetration power"
+	{
+		"fr"		"Puissance de pénétration"
+	}
+
+	"Penetration max dist"
+	{
+		"fr"		"Distance maximale de pénétration"
+	}
+
+	"Char penetration max dist"
+	{
+		"fr"		"Distance maximale de pénétration à travers les caractères"
+	}
+
+	"Range"
+	{
+		"fr"		"Portée"
+	}
+
+	"Range modifier"
+	{
+		"fr"		"Portée (×)"
+	}
+
+	"Cycle time"
+	{
+		"fr"		"Le temps entre les prises de vue"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"fr"		"Dispersion ↕"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"fr"		"Dispersion ↔"
+	}
+
+	"Vertical punch"
+	{
+		"fr"		"Recul ↕"
+	}
+
+	"Horizontal punch"
+	{
+		"fr"		"Recul ↔"
+	}
+
+	"Gain range"
+	{
+		"fr"		"Portée (+)"
+	}
+
+	"Reload duration"
+	{
+		"fr"		"Recharger · Temps"
+	}
+
+	"Tank damage multiplier"
+	{
+		"fr"		"Tank · Multiplicateur de dommages"
+	}
+
+	"Reload duration multiplier"
+	{
+		"fr"		"Multiplicateur de temps de rechargement"
+	}
+
+	"Damage flags"
+	{
+		"fr"		"Dégâts (flags)"
+	}
+
+	"Rumble effect"
+	{
+		"fr"		"Effets des vibrations"
+	}
+
+	"Decapitates"
+	{
+		"fr"		"Il peut décapiter"
+	}
+
+	"Refire delay"
+	{
+		"fr"		"Retard entre les coups"
+	}
+
+	"Weapon idle time"
+	{
+		"fr"		"Temps d'arrêt de l'arme"
+	}
+
+	"AttrTrue"
+	{
+		"fr"		"Oui"
+	}
+
+	"AttrFalse"
+	{
+		"fr"		"Non"
+	}
+}

@@ -1,0 +1,26 @@
+"Phrases"
+{
+	"LadderSpeed"
+	{
+		"#format"	"{1:N},{2:s}"
+		"lv"		"{1} ({2}) — Cīņa izmantot lidojuma ātruma kļūdu."
+	}
+
+	"FallDamage"
+	{
+		"#format"	"{1:N},{2:s}"
+		"lv"		"{1} ({2}) — Izmantojums, lai izvairītos no krituma bojājumiem."
+	}
+
+	"HealthBoost"
+	{
+		"#format"	"{1:N},{2:s}"
+		"lv"		"{1} ({2}) — Cīņa izmantot kļūdu, lai iegūtu veselību."
+	}
+
+	"LadderReload"
+	{
+		"#format"	"{1:N},{2:s}"
+		"lv"		"{1} ({2}) — Cīņa izmantot kļūdu, lai pārkrautu lejuves."
+	}
+}

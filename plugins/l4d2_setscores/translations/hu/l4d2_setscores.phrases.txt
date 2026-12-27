@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"hu"		"A pontszámokat csak a kör kezdete előtt lehet megváltoztatni (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"hu"		"Használat: sm_setscores <Túlélők> <Fertőzöttek>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"hu"		"A nézők nem szavazhatnak a pontszámon."
+	}
+
+	"TooFewPlayers"
+	{
+		"hu"		"Nem lehet szavazást indítani."
+	}
+
+	"VoteUnavailable"
+	{
+		"hu"		"Pontszám — A szavazás jelenleg nem elérhető."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"hu"		"{default}Pontszám: {olive}{1} {default}({green}Túlélők{default}) - {olive}{2} {default}({green}Fertőzöttek{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"hu"		"{default}Szavazás · Eredmény: {olive}{1} {default}({green}Túlélők{default}) - {olive}{2} {default}({green}Fertőzöttek{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"hu"		"Változtass a pontszámon: {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"hu"		"A pontszámok frissítése…"
+	}
+}

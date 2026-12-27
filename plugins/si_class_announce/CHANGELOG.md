@@ -1,5 +1,9 @@
 # Special Infected Class Announce changelog
 
+## 1.0.11 — 2026-12-26
+
+- Add 27 languages for all 2 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 1.0.10 — 2026-12-26
 
 - Render infected class labels in the language of each chat and hint recipient.

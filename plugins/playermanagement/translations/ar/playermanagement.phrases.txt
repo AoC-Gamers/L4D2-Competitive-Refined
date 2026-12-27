@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ar"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"ar"		"{blue}الاستخدام{default}"
+	}
+
+	"NoSnoop"
+	{
+		"ar"		"Tank — {red}لا تتجسس على الفريق الآخر{default}!"
+	}
+
+	"BecomeSpectator"
+	{
+		"ar"		"{teamcolor}%N{default} → المشاهدون!"
+	}
+
+	"WhileCapped"
+	{
+		"ar"		"{red}لا يمكنك التبديل إلى وضع المشاهد أثناء تعليق{default}!"
+	}
+
+	"FixBot"
+	{
+		"ar"		"{teamcolor}%N{default} — ضبط عدد الروبوتات"
+	}
+
+	"FixBotConsole"
+	{
+		"ar"		"وحدة التحكم: {red}ضبط عدد الروبوتات{default}"
+	}
+
+	"ValidTeams"
+	{
+		"ar"		"الفريق: %d = المشاهدون, %d = الناجون, %d = المصابون"
+	}
+
+	"CouldNotSwitched"
+	{
+		"ar"		"{teamcolor}%N{default} — لا يمكن تغيير الفرق الفريق ممتلئ أو لا يوجد روبوت ليحل محله."
+	}
+
+	"SwapTargets"
+	{
+		"ar"		"<لاعب1> <لاعب2> ... <لاعبN>"
+	}
+
+	"SwapTeam"
+	{
+		"ar"		"<رقم الفريق>"
+	}
+}

@@ -1,5 +1,9 @@
 # Simple Anti-Bunnyhop changelog
 
+## 0.5.6 — 2026-12-26
+
+- Add 27 languages for all 5 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 0.5.5 — 2026-12-26
 
 - Clarify messages about which teams can bunnyhop. Install the updated Brazilian Portuguese and Japanese phrase files with the plugin.

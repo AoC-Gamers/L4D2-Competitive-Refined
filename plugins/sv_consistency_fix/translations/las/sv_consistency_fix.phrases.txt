@@ -1,0 +1,39 @@
+"Phrases"
+{
+	"WelcomeServer"
+	{
+		"#format"	"{1:s}"
+		"las"		"/| --> Bienvenido a {1} <--"
+	}
+
+	"SoundsChecked"
+	{
+		"las"		"| Se verificaron tus archivos de sonido."
+	}
+
+	"FairPlay"
+	{
+		"las"		"| No hagas trampas."
+	}
+
+	"EnjoyStay"
+	{
+		"las"		"| ¡Que disfrutes la partida! O no."
+	}
+
+	"CheckEveryone"
+	{
+		"las"		"¡Se inició la verificación de archivos de todos los jugadores!"
+	}
+
+	"CheckPlayer"
+	{
+		"#format"	"{1:N},{2:d}"
+		"las"		"Se inició la verificación de archivos de {1} ({2})."
+	}
+
+	"SoundMServer"
+	{
+		"las"		"un servidor protegido por SoundM"
+	}
+}

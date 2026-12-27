@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"nl"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}Fout{default} — Kon het kruisvecht wapen script niet identificeren."
+	}
+}

@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"WaterReduced"
+	{
+		"fi"		"{olive}Tank{default} — Vesi hidastaa sinua vähemmän taistelun aikana."
+	}
+
+	"WaterRestored"
+	{
+		"fi"		"{olive}Veden liikkeet ovat normaaleja{default}."
+	}
+}

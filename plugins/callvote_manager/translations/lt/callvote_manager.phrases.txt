@@ -1,0 +1,211 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"[{olive}CallVote{default}]"
+	}
+
+	"ValidClientOnly"
+	{
+		"lt"		"Tik žaidėjai gali pradėti balsuoti."
+	}
+
+	"TryAgain"
+	{
+		"#format"	"{1:i}"
+		"lt"		"Balsavimas negali būti atliktas {1} s."
+	}
+
+	"ChangeDifficulty"
+	{
+		"#format"	"{1:N},{2:s}"
+		"lt"		"{green}{1}{default} — Balsavimas: {olive}Keisti sudėtingumą{default}: {green}{2}{default}"
+	}
+
+	"ChangeMission"
+	{
+		"#format"	"{1:N},{2:s}"
+		"lt"		"{green}{1}{default} — Balsavimas: {olive}Keisti kampaniją{default}: {green}{2}{default}"
+	}
+
+	"ChangeChapter"
+	{
+		"#format"	"{1:N},{2:s}"
+		"lt"		"{green}{1}{default} — Balsavimas: {olive}Pakeisti skyrių{default}: {green}{2}{default}"
+	}
+
+	"ChangeAllTalk"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"lt"		"{green}{1}{default} Pradėjo balsuoti už {olive}{2}{default}: {green}{3}{default}"
+	}
+
+	"VoteDisabled"
+	{
+		"lt"		"{red}Šis balsavimo tipas išjungtas{default}."
+	}
+
+	"SourceTVKick"
+	{
+		"lt"		"{olive}SourceTV{default}: {red}Šis botas negali būti pašalintas iš serverio{default}."
+	}
+
+	"BotKick"
+	{
+		"lt"		"{red}Negalima pašalinti botų iš serverio{default}."
+	}
+
+	"KickSelf"
+	{
+		"lt"		"{red}Negalite išmesti savęs{default}."
+	}
+
+	"KickDifferentTeam"
+	{
+		"lt"		"{red}Galite balsuoti tik dėl žaidėjo pašalinimo iš savo komandos{default}."
+	}
+
+	"Immunity"
+	{
+		"lt"		"{red}Jūs negalite pašalinti šio žaidėjo iš serverio{default}."
+	}
+
+	"ImmunityTarget"
+	{
+		"#format"	"{1:N}"
+		"lt"		"{1} — {red}Bandė pašalinti jus iš serverio{default}."
+	}
+
+	"SpecVote"
+	{
+		"lt"		"{olive}Žiūrovai negali pradėti balsuoti{default}."
+	}
+
+	"SameDifficulty"
+	{
+		"lt"		"Sunkumas jau nustatytas iki šio lygio"
+	}
+
+	"VoteCastAnon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1}{default}: {2}"
+	}
+
+	"VoteCast"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"lt"		"{green}{1}{default} ({olive}{2}{default}): {3}"
+	}
+
+	"InvalidTarget"
+	{
+		"lt"		"Neįgalias žaidėjas, pasirinktas pašalinti"
+	}
+
+	"VoteNotAllowedInGameMode"
+	{
+		"lt"		"Šis balsavimas yra išjungtas šiame žaidimo režime"
+	}
+
+	"KickVote"
+	{
+		"#format"	"{1:N},{2:N}"
+		"lt"		"{green}{1}{default} — Balsavimas: {olive}Išmesti:{default} {green}{2}{default}"
+	}
+
+	"RestartVote"
+	{
+		"#format"	"{1:N},{2:s}"
+		"lt"		"{green}{1}{default} — Balsavimas: {olive}{2}{default}"
+	}
+
+	"LobbyVote"
+	{
+		"#format"	"{1:N}"
+		"lt"		"{green}{1}{default} — Balsavimas: {olive}Grįžk į salę{default}"
+	}
+
+	"AllTalkLabel"
+	{
+		"lt"		"AllTalk (Įjungta / Išjungta)"
+	}
+
+	"StateEnabled"
+	{
+		"lt"		"Įjungta"
+	}
+
+	"StateDisabled"
+	{
+		"lt"		"Išjungta"
+	}
+
+	"RestartCampaignLabel"
+	{
+		"lt"		"Atnaujinti kampaniją"
+	}
+
+	"RestartRoundLabel"
+	{
+		"lt"		"Perkurti ratą"
+	}
+
+	"RestartChapterLabel"
+	{
+		"lt"		"Iš naujo pradėti skyrių"
+	}
+
+	"RestartGameLabel"
+	{
+		"lt"		"Grąžinti žaidimą"
+	}
+
+	"TeamSurvivor"
+	{
+		"lt"		"Išgyvenęs"
+	}
+
+	"TeamInfected"
+	{
+		"lt"		"Užkrėstieji"
+	}
+
+	"TeamSpectator"
+	{
+		"lt"		"Žiūrovas"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"{1} | Įrengimo režimas: {2} | API versija: {3}"
+	}
+
+	"LocalizerStart"
+	{
+		"lt"		"Kalbos failų konvertavimas…"
+	}
+
+	"LocalizerWait"
+	{
+		"lt"		"Serverius gali trumpai užšaldyti."
+	}
+
+	"LocalizerOnce"
+	{
+		"lt"		"Tai atsitinka tik vieną kartą."
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"lt"		"Duomenys, kuriuos reikia apdoroti: {1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"lt"		"Iššifruotas [{1}/{2}]: {3}"
+	}
+}

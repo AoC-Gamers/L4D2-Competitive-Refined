@@ -1,0 +1,211 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sv"		"[{olive}CallVote{default}]"
+	}
+
+	"ValidClientOnly"
+	{
+		"sv"		"Endast spelare kan starta en omröstning."
+	}
+
+	"TryAgain"
+	{
+		"#format"	"{1:i}"
+		"sv"		"Röstning är inte tillgänglig {1} s."
+	}
+
+	"ChangeDifficulty"
+	{
+		"#format"	"{1:N},{2:s}"
+		"sv"		"{green}{1}{default} — Omröstning: {olive}Ändra svårighetsgrad{default}: {green}{2}{default}"
+	}
+
+	"ChangeMission"
+	{
+		"#format"	"{1:N},{2:s}"
+		"sv"		"{green}{1}{default} — Omröstning: {olive}Byt kampanj{default}: {green}{2}{default}"
+	}
+
+	"ChangeChapter"
+	{
+		"#format"	"{1:N},{2:s}"
+		"sv"		"{green}{1}{default} — Omröstning: {olive}Ändra kapitel{default}: {green}{2}{default}"
+	}
+
+	"ChangeAllTalk"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"sv"		"{green}{1}{default} Jag har börjat rösta för {olive}{2}{default}: {green}{3}{default}"
+	}
+
+	"VoteDisabled"
+	{
+		"sv"		"{red}Denna typ av omröstning är inaktiverad{default}."
+	}
+
+	"SourceTVKick"
+	{
+		"sv"		"{olive}SourceTV{default}: {red}Denna bot kan inte tas bort från servern{default}."
+	}
+
+	"BotKick"
+	{
+		"sv"		"{red}Du kan inte ta bort bots från servern{default}."
+	}
+
+	"KickSelf"
+	{
+		"sv"		"{red}Du kan inte sparka ut dig själv{default}."
+	}
+
+	"KickDifferentTeam"
+	{
+		"sv"		"{red}Du kan bara rösta för att avlägsna en spelare från ditt eget lag{default}."
+	}
+
+	"Immunity"
+	{
+		"sv"		"{red}Du kan inte ta bort denna spelare från servern{default}."
+	}
+
+	"ImmunityTarget"
+	{
+		"#format"	"{1:N}"
+		"sv"		"{1} — {red}Försökte ta bort dig från servern{default}."
+	}
+
+	"SpecVote"
+	{
+		"sv"		"{olive}Tittare får inte rösta{default}."
+	}
+
+	"SameDifficulty"
+	{
+		"sv"		"Svårighetsgraden är redan inställd på denna nivå"
+	}
+
+	"VoteCastAnon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"sv"		"{olive}{1}{default}: {2}"
+	}
+
+	"VoteCast"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"sv"		"{green}{1}{default} ({olive}{2}{default}): {3}"
+	}
+
+	"InvalidTarget"
+	{
+		"sv"		"Invalid spelare vald för avlägsnande"
+	}
+
+	"VoteNotAllowedInGameMode"
+	{
+		"sv"		"Den här omröstningen är inaktiverad i spelet"
+	}
+
+	"KickVote"
+	{
+		"#format"	"{1:N},{2:N}"
+		"sv"		"{green}{1}{default} — Omröstning: {olive}Sparka ut:{default} {green}{2}{default}"
+	}
+
+	"RestartVote"
+	{
+		"#format"	"{1:N},{2:s}"
+		"sv"		"{green}{1}{default} — Omröstning: {olive}{2}{default}"
+	}
+
+	"LobbyVote"
+	{
+		"#format"	"{1:N}"
+		"sv"		"{green}{1}{default} — Omröstning: {olive}Tillbaka till lobbyn{default}"
+	}
+
+	"AllTalkLabel"
+	{
+		"sv"		"AllTalk (På / Av)"
+	}
+
+	"StateEnabled"
+	{
+		"sv"		"På"
+	}
+
+	"StateDisabled"
+	{
+		"sv"		"Av"
+	}
+
+	"RestartCampaignLabel"
+	{
+		"sv"		"Återuppta kampanjen"
+	}
+
+	"RestartRoundLabel"
+	{
+		"sv"		"Återuppta omgången"
+	}
+
+	"RestartChapterLabel"
+	{
+		"sv"		"Starta om kapitlet"
+	}
+
+	"RestartGameLabel"
+	{
+		"sv"		"Starta om spelet"
+	}
+
+	"TeamSurvivor"
+	{
+		"sv"		"Överlevande"
+	}
+
+	"TeamInfected"
+	{
+		"sv"		"Smittade"
+	}
+
+	"TeamSpectator"
+	{
+		"sv"		"Åskådare"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"sv"		"{1} | Installationsläge: {2} | API-version: {3}"
+	}
+
+	"LocalizerStart"
+	{
+		"sv"		"Konvertera språkfiler…"
+	}
+
+	"LocalizerWait"
+	{
+		"sv"		"Servern kan frysa till en kort stund."
+	}
+
+	"LocalizerOnce"
+	{
+		"sv"		"Det här händer bara en gång."
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"sv"		"Filer som ska behandlas: {1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"sv"		"Dekoderad [{1}/{2}]: {3}"
+	}
+}

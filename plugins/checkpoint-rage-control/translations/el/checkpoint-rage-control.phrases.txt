@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"el"		"[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"el"		"{red}Tank{default} — Έλεγχος (καταφύγιο): {green}↓{default}."
+	}
+
+	"KeepFrustration"
+	{
+		"el"		"{red}Tank{default} — Έλεγχος (καταφύγιο): {green}⏸{default}."
+	}
+}

@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"he"		"{1} לא ניתן להשתמש בפקודה זו מממשכת השרת."
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"he"		"{1} {green}הפקודה הזו לא פועלת{default}."
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"he"		"{1} בבקשה, חכה: {green}{2}{default} s."
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"he"		"{1} {green}לא נמצאו ניצולים{default}."
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"he"		"{1} שימוש: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{1} שימוש: {green}{2}{default} <ניצול> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"he"		"{1} {green}ניצול לא נמצא{default}."
+	}
+
+	"InvalidIndex"
+	{
+		"he"		"{green}מספר הניצולים הנכים{default}."
+	}
+
+	"InvalidName"
+	{
+		"he"		"{green}שם הנורא הבלתי תקף{default}."
+	}
+
+	"RandomWarp"
+	{
+		"he"		"{green}טלפורט אל ניצול אקראי{default}!"
+	}
+}

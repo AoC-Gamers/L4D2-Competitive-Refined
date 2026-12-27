@@ -1,0 +1,107 @@
+"Phrases"
+{
+	"TagTank"
+	{
+		"ru"		"<{olive}Tank{default}>"
+	}
+
+	"TagWitch"
+	{
+		"ru"		"<{olive}Witch{default}>"
+	}
+
+	"TagCurrent"
+	{
+		"ru"		"<{olive}Прогресс{default}>"
+	}
+
+	"Current"
+	{
+		"ru"		"{green}%d%%{default}"
+	}
+
+	"CurrentUnavailable"
+	{
+		"ru"		"Недоступно"
+	}
+
+	"NoWitch"
+	{
+		"ru"		"Нет"
+	}
+
+	"TrainTankStatic"
+	{
+		"ru"		"Фиксировано"
+	}
+
+	"BrideWitchStatic"
+	{
+		"ru"		"Фиксировано"
+	}
+
+	"WitchValues"
+	{
+		"ru"		"Witch: %s"
+	}
+
+	"TankValues"
+	{
+		"ru"		"Tank: %s"
+	}
+
+	"TankOn"
+	{
+		"ru"		"Tank: %d%%"
+	}
+
+	"WitchOn"
+	{
+		"ru"		"Witch: %d%%"
+	}
+
+	"Disabled"
+	{
+		"ru"		"Выкл"
+	}
+
+	"StaticSpawn"
+	{
+		"ru"		"Фиксировано"
+	}
+
+	"None"
+	{
+		"ru"		"Нет"
+	}
+
+	"TankDisabled"
+	{
+		"ru"		"Tank: Выкл"
+	}
+
+	"TankStatic"
+	{
+		"ru"		"Tank: Фиксировано"
+	}
+
+	"TankNone"
+	{
+		"ru"		"Tank: Нет"
+	}
+
+	"WitchDisabled"
+	{
+		"ru"		"Witch: Выкл"
+	}
+
+	"WitchStatic"
+	{
+		"ru"		"Witch: Фиксировано"
+	}
+
+	"WitchNone"
+	{
+		"ru"		"Witch: Нет"
+	}
+}

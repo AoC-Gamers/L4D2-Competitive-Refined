@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"HordeIncoming"
+	{
+		"ua"		"{blue}[{default}Anti-baiter{blue}]{default} Приготуйтеся до орди!"
+	}
+}

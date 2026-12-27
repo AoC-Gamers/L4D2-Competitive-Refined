@@ -1,0 +1,373 @@
+"Phrases"
+{
+	"on"
+	{
+		"bg"		"{blue}Включено{default}"
+	}
+
+	"off"
+	{
+		"bg"		"{red}Изключено{default}"
+	}
+
+	"Tag"
+	{
+		"bg"		"[{olive}HUD{default}]"
+	}
+
+	"Notify_SpechudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"bg"		"{1} HUD (Зрители): {2}"
+	}
+
+	"Notify_SpechudStateOn"
+	{
+		"bg"		"[{olive}HUD{default}] Зрители: {blue}Включено{default}"
+	}
+
+	"Notify_SpechudStateOff"
+	{
+		"bg"		"[{olive}HUD{default}] Зрители: {red}Изключено{default}"
+	}
+
+	"Notify_TankhudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"bg"		"{1} Tank HUD: {2}"
+	}
+
+	"Notify_TankhudStateOn"
+	{
+		"bg"		"[{olive}HUD{default}] Tank: {blue}Включено{default}"
+	}
+
+	"Notify_TankhudStateOff"
+	{
+		"bg"		"[{olive}HUD{default}] Tank: {red}Изключено{default}"
+	}
+
+	"Notify_SpechudUsage"
+	{
+		"bg"		"[{olive}HUD{default}] Зрители (Включено / Изключено): {green}!spechud{default}"
+	}
+
+	"Notify_TankhudUsage"
+	{
+		"bg"		"[{olive}HUD{default}] Tank (Включено / Изключено): {green}!tankhud{default}"
+	}
+
+	"Spechud_SurvivorsScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"bg"		"->1. Оцелели [{1}/{2}]"
+	}
+
+	"Spechud_SurvivorsVersusLive"
+	{
+		"#format"	"{1:i}"
+		"bg"		"->1. Оцелели [{1}]"
+	}
+
+	"Spechud_SurvivorsVersus"
+	{
+		"#format"	"{1:i}"
+		"bg"		"->1. Оцелели [{1}]"
+	}
+
+	"Spechud_InfectedScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"bg"		"->2. Заразени [{1}/{2}]"
+	}
+
+	"Spechud_InfectedVersus"
+	{
+		"#format"	"{1:i}"
+		"bg"		"->2. Заразени [{1}]"
+	}
+
+	"Spechud_TankHeader"
+	{
+		"bg"		"->3. Tank"
+	}
+
+	"Spechud_GameRoundScavenge"
+	{
+		"#format"	"{1:s},{2:i}"
+		"bg"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_GameRoundVersus"
+	{
+		"#format"	"{1:s},{2:i}"
+		"bg"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_BestOf"
+	{
+		"#format"	"{1:i}"
+		"bg"		"BO{1}"
+	}
+
+	"Spechud_NoSI"
+	{
+		"bg"		"SI — Никакви активни"
+	}
+
+	"Spechud_ServerHeader"
+	{
+		"#format"	"{1:s},{2:i},{3:i},{4:i}"
+		"bg"		"Сървър: {1} [Слотове {2}/{3} | {4}T]"
+	}
+
+	"Spechud_AccumulatedTime"
+	{
+		"bg"		"> Натрупано време"
+	}
+
+	"Spechud_OpponentDuration"
+	{
+		"bg"		"> Противник продължителност"
+	}
+
+	"Spechud_TankHudTitle"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{1} :: Tank HUD"
+	}
+
+	"Spechud_ControlPlayer"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"Контрол : {1} ({2})"
+	}
+
+	"Spechud_ControlAI"
+	{
+		"#format"	"{1:s}"
+		"bg"		"Контрол : AI ({1})"
+	}
+
+	"Spechud_HealthDead"
+	{
+		"bg"		"Здраве  : Мъртъв"
+	}
+
+	"Spechud_HealthValue"
+	{
+		"#format"	"{1:i},{2:i}"
+		"bg"		"Здраве  : {1} / {2}%"
+	}
+
+	"Spechud_FrustrationValue"
+	{
+		"#format"	"{1:i}"
+		"bg"		"Контрол : {1}%"
+	}
+
+	"Spechud_FrustrationAI"
+	{
+		"bg"		"Контрол : AI"
+	}
+
+	"Spechud_NetworkValue"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"bg"		"Мрежа: {1}ms / lerp {2:.0f}"
+	}
+
+	"Spechud_NetworkValueNoLerp"
+	{
+		"#format"	"{1:i}"
+		"bg"		"Мрежа: {1}ms"
+	}
+
+	"Spechud_NetworkAI"
+	{
+		"bg"		"Мрежа: AI"
+	}
+
+	"Spechud_OnFireValue"
+	{
+		"#format"	"{1:i}"
+		"bg"		"Гори : {1}s"
+	}
+
+	"Spechud_SurvivorHanging"
+	{
+		"#format"	"{1:s},{2:i}"
+		"bg"		"{1}: <{2}HP@Виси на ръба>"
+	}
+
+	"Spechud_SurvivorIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s},{5:i}"
+		"bg"		"{1}: <{2}HP@{3}> [{4} {5}]"
+	}
+
+	"Spechud_SurvivorBleeding"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"bg"		"{1}: {2}HP{3} [{4}]"
+	}
+
+	"Spechud_SurvivorBleedingIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"bg"		"{1}: {2}HP ({3}) [{4}]"
+	}
+
+	"Spechud_InfectedDead"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{1}: Мъртъв"
+	}
+
+	"Spechud_InfectedDeadSpawn"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{1}: Мъртъв ({2})"
+	}
+
+	"Spechud_InfectedGhostHealth"
+	{
+		"#format"	"{1:s},{2:s},{3:i}"
+		"bg"		"{1}: {2} (Ghost@{3}HP)"
+	}
+
+	"Spechud_InfectedGhost"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{1}: {2} (Ghost)"
+	}
+
+	"Spechud_CooldownSuffix"
+	{
+		"#format"	"{1:i}"
+		"bg"		"{1}s"
+	}
+
+	"Spechud_InfectedOnFire"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"bg"		"{1}: {2} ({3}HP) [Гори]{4}"
+	}
+
+	"Spechud_InfectedAlive"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"bg"		"{1}: {2} ({3}HP){4}"
+	}
+
+	"Spechud_HybridStats"
+	{
+		"#format"	"{1:d},{2:.0f},{3:d},{4:.0f},{5:d},{6:.0f}"
+		"bg"		"> HB: {1} <{2:.0f}%%> | DB: {3} <{4:.0f}%%> | Хапчета: {5} <{6:.0f}%%>"
+	}
+
+	"Spechud_HybridLegacyStats"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"bg"		"> HB: {1} <{2:.0f}%%>"
+	}
+
+	"Spechud_BonusValue"
+	{
+		"#format"	"{1:d},{2:.1f}"
+		"bg"		"> Бонус: {1} <{2:.1f}%%>"
+	}
+
+	"Spechud_DistanceValue"
+	{
+		"#format"	"{1:d}"
+		"bg"		"> Разстояние: {1}"
+	}
+
+	"Spechud_BossFlowTank"
+	{
+		"#format"	"{1:s}"
+		"bg"		"Tank: {1}"
+	}
+
+	"Spechud_BossFlowWitch"
+	{
+		"#format"	"{1:s}"
+		"bg"		"Witch: {1}"
+	}
+
+	"Spechud_BossFlowCurrent"
+	{
+		"#format"	"{1:i}"
+		"bg"		"Напредък: {1}%"
+	}
+
+	"Spechud_BossFlowStatic"
+	{
+		"bg"		"Фиксирано"
+	}
+
+	"Spechud_BossFlowEvent"
+	{
+		"bg"		"Събитие"
+	}
+
+	"Spechud_TankSelection"
+	{
+		"#format"	"{1:s}"
+		"bg"		"Tank: {1}"
+	}
+
+	"Spechud_NextStats"
+	{
+		"#format"	"{1:i},{2:i},{3:i}"
+		"bg"		"> Постоянно: {1} | Временно: {2} | Хапчета: {3}"
+	}
+
+	"Spechud_SurvivorDead"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{1}: Мъртъв"
+	}
+
+	"Spechud_Spawning"
+	{
+		"bg"		"Появяване…"
+	}
+
+	"Spechud_TankPassNative"
+	{
+		"bg"		"Без предаване"
+	}
+
+	"Spechud_TankPass1"
+	{
+		"bg"		"Предаване #1"
+	}
+
+	"Spechud_TankPass2"
+	{
+		"bg"		"Предаване #2"
+	}
+
+	"Spechud_TankPass3"
+	{
+		"bg"		"Предаване #3"
+	}
+
+	"Spechud_TankPassN"
+	{
+		"#format"	"{1:i}"
+		"bg"		"Предаване #{1}"
+	}
+
+	"Spechud_Ordinal1"
+	{
+		"bg"		"Incap 1"
+	}
+
+	"Spechud_Ordinal2"
+	{
+		"bg"		"Incap 2"
+	}
+}

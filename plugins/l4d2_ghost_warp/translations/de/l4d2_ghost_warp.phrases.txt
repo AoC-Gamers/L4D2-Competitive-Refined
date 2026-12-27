@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"de"		"{1} Dieser Befehl kann nicht von der Serverkonsole aus verwendet werden."
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"de"		"{1} {green}Dieser Befehl ist deaktiviert{default}."
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"de"		"{1} Bitte warten Sie: {green}{2}{default} s."
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"de"		"{1} {green}Keine Überlebenden gefunden{default}."
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"de"		"{1} Syntax: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"de"		"{1} Syntax: {green}{2}{default} <Überlebender> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"de"		"{1} {green}Überlebender nicht gefunden{default}."
+	}
+
+	"InvalidIndex"
+	{
+		"de"		"{green}Invalid-Überlebendennummer{default}."
+	}
+
+	"InvalidName"
+	{
+		"de"		"{green}Invalider Überlebender Name{default}."
+	}
+
+	"RandomWarp"
+	{
+		"de"		"{green}Teleportieren Sie sich zu einem zufälligen Überlebenden{default}!"
+	}
+}

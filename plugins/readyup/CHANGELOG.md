@@ -1,5 +1,9 @@
 # L4D2 Ready-Up with convenience fixes changelog
 
+## 10.4.9 — 2026-12-26
+
+- Add 27 languages for all 32 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 10.4.8 — 2026-12-26
 
 - Translate the command argument hints on each player’s ready panel. Install the updated translations with the plugin.

@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"lt"		"Naudojimas"
+	}
+
+	"ShowItems"
+	{
+		"lt"		"Patikrinkite savo konsolę dėl elementų sąrašo"
+	}
+
+	"ItemsInfo"
+	{
+		"lt"		"Daiktas:\nGalite išleisti prefiksą 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"lt"		"Patikrinkite savo konsolę užkrėstų klasių sąrašo"
+	}
+
+	"InfectedInfo"
+	{
+		"lt"		"Turimos užkrėstos klasės:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"lt"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"lt"		"Tu turi būti žaidime."
+	}
+
+	"ClientNotInTeam"
+	{
+		"lt"		"Reikalinga komanda: Išgyvenusieji."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"lt"		"Jūs gavote: {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"lt"		"Negalima pasirinkti konsolės kaip tikslo."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"lt"		"Žaidėjas turi būti žaidime."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"lt"		"Reikalinga komanda: Išgyvenusieji."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"lt"		"Gautas iš konsolės: {olive}{1}{default}."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"lt"		"Reikalinga komanda: Išgyvenusieji."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"lt"		"Pasirodė: {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"lt"		"<Daiktas>"
+	}
+
+	"SpawnClass"
+	{
+		"lt"		"<Užkrėstieji>"
+	}
+}

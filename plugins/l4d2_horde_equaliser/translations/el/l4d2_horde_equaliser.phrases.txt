@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"el"		"<{olive}Ορδή{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"el"		"{red}Δεν έχουν μείνει κοινοί μολυσμένοι{default}!"
+	}
+
+	"CommonRemaining"
+	{
+		"el"		"Κοινοί μολυσμένοι: {red}%i{default}"
+	}
+
+	"FiniteEventStarted"
+	{
+		"el"		"{blue}Περιορισμένη ορδή{default}: {olive}%i{default} CI. Προχωρήστε ή περιμένετε να τελειώσει!"
+	}
+}

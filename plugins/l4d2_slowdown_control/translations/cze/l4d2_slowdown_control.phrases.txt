@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"WaterReduced"
+	{
+		"cze"		"{olive}Tank{default} — Voda tě zpomaluje méně během boje."
+	}
+
+	"WaterRestored"
+	{
+		"cze"		"{olive}Pohyby ve vodě se vrátily do normálu{default}."
+	}
+}

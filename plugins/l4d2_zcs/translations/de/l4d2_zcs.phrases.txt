@@ -1,0 +1,66 @@
+"Phrases"
+{
+	"NotifyKey"
+	{
+		"de"		"Ghost — Infizierte Klasse ändern: %t."
+	}
+
+	"LimitsUp"
+	{
+		"#format"	"{1:d},{2:d}"
+		"de"		"Grenze erreicht. Wählen Sie Ihre aktuelle Klasse oder warten. ({1}/{2})"
+	}
+
+	"CooldownWait"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"de"		"Warten auf eine freie Stelle: {1} ({2}/{3})"
+	}
+
+	"ClassesUpAllow"
+	{
+		"de"		"Es gibt keine verfügbaren Kurse."
+	}
+
+	"ClassesUpDeny"
+	{
+		"de"		"Keine verfügbaren Klassen. Wählen Sie Ihre aktuelle Klasse oder warten."
+	}
+
+	"NotifyLock"
+	{
+		"#format"	"{1:.0f}"
+		"de"		"Zeit zur Auswahl einer Klasse: {1} s."
+	}
+
+	"SwitchLock"
+	{
+		"#format"	"{1:.0f}"
+		"de"		"Auswahl der Klasse gesperrt ({1} s)."
+	}
+
+	"MELEE"
+	{
+		"de"		"MELEE"
+	}
+
+	"RELOAD"
+	{
+		"de"		"Nachladen"
+	}
+
+	"ZOOM"
+	{
+		"de"		"ZOOM"
+	}
+
+	"None"
+	{
+		"de"		"Keine"
+	}
+
+	"InfectedLimits"
+	{
+		"de"		"Infizierte Klassengrenzwerte"
+	}
+}

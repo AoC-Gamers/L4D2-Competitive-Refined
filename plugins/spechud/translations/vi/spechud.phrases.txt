@@ -1,0 +1,373 @@
+"Phrases"
+{
+	"on"
+	{
+		"vi"		"{blue}Bật{default}"
+	}
+
+	"off"
+	{
+		"vi"		"{red}Tắt{default}"
+	}
+
+	"Tag"
+	{
+		"vi"		"[{olive}HUD{default}]"
+	}
+
+	"Notify_SpechudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"vi"		"{1} HUD (Khán giả): {2}"
+	}
+
+	"Notify_SpechudStateOn"
+	{
+		"vi"		"[{olive}HUD{default}] Khán giả: {blue}Bật{default}"
+	}
+
+	"Notify_SpechudStateOff"
+	{
+		"vi"		"[{olive}HUD{default}] Khán giả: {red}Tắt{default}"
+	}
+
+	"Notify_TankhudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"vi"		"{1} Tank HUD: {2}"
+	}
+
+	"Notify_TankhudStateOn"
+	{
+		"vi"		"[{olive}HUD{default}] Tank: {blue}Bật{default}"
+	}
+
+	"Notify_TankhudStateOff"
+	{
+		"vi"		"[{olive}HUD{default}] Tank: {red}Tắt{default}"
+	}
+
+	"Notify_SpechudUsage"
+	{
+		"vi"		"[{olive}HUD{default}] Khán giả (Bật / Tắt): {green}!spechud{default}"
+	}
+
+	"Notify_TankhudUsage"
+	{
+		"vi"		"[{olive}HUD{default}] Tank (Bật / Tắt): {green}!tankhud{default}"
+	}
+
+	"Spechud_SurvivorsScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"vi"		"->1. Người sống sót [{1}/{2}]"
+	}
+
+	"Spechud_SurvivorsVersusLive"
+	{
+		"#format"	"{1:i}"
+		"vi"		"->1. Người sống sót [{1}]"
+	}
+
+	"Spechud_SurvivorsVersus"
+	{
+		"#format"	"{1:i}"
+		"vi"		"->1. Người sống sót [{1}]"
+	}
+
+	"Spechud_InfectedScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"vi"		"->2. Phe nhiễm [{1}/{2}]"
+	}
+
+	"Spechud_InfectedVersus"
+	{
+		"#format"	"{1:i}"
+		"vi"		"->2. Phe nhiễm [{1}]"
+	}
+
+	"Spechud_TankHeader"
+	{
+		"vi"		"->3. Tank"
+	}
+
+	"Spechud_GameRoundScavenge"
+	{
+		"#format"	"{1:s},{2:i}"
+		"vi"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_GameRoundVersus"
+	{
+		"#format"	"{1:s},{2:i}"
+		"vi"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_BestOf"
+	{
+		"#format"	"{1:i}"
+		"vi"		"BO{1}"
+	}
+
+	"Spechud_NoSI"
+	{
+		"vi"		"SI — Không hoạt động"
+	}
+
+	"Spechud_ServerHeader"
+	{
+		"#format"	"{1:s},{2:i},{3:i},{4:i}"
+		"vi"		"Máy chủ: {1} [Chỗ {2}/{3} | {4}T]"
+	}
+
+	"Spechud_AccumulatedTime"
+	{
+		"vi"		"> Thời gian tích lũy"
+	}
+
+	"Spechud_OpponentDuration"
+	{
+		"vi"		"> Thời gian chống đối"
+	}
+
+	"Spechud_TankHudTitle"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{1} :: Tank HUD"
+	}
+
+	"Spechud_ControlPlayer"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"Điều khiển : {1} ({2})"
+	}
+
+	"Spechud_ControlAI"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Điều khiển : AI ({1})"
+	}
+
+	"Spechud_HealthDead"
+	{
+		"vi"		"Máu  : Đã chết"
+	}
+
+	"Spechud_HealthValue"
+	{
+		"#format"	"{1:i},{2:i}"
+		"vi"		"Máu  : {1} / {2}%"
+	}
+
+	"Spechud_FrustrationValue"
+	{
+		"#format"	"{1:i}"
+		"vi"		"Điều khiển : {1}%"
+	}
+
+	"Spechud_FrustrationAI"
+	{
+		"vi"		"Điều khiển : AI"
+	}
+
+	"Spechud_NetworkValue"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"vi"		"Mạng lưới: {1}ms / lerp {2:.0f}"
+	}
+
+	"Spechud_NetworkValueNoLerp"
+	{
+		"#format"	"{1:i}"
+		"vi"		"Mạng lưới: {1}ms"
+	}
+
+	"Spechud_NetworkAI"
+	{
+		"vi"		"Mạng lưới: AI"
+	}
+
+	"Spechud_OnFireValue"
+	{
+		"#format"	"{1:i}"
+		"vi"		"Đang cháy : {1}s"
+	}
+
+	"Spechud_SurvivorHanging"
+	{
+		"#format"	"{1:s},{2:i}"
+		"vi"		"{1}: <{2}HP@Đang đu mép>"
+	}
+
+	"Spechud_SurvivorIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s},{5:i}"
+		"vi"		"{1}: <{2}HP@{3}> [{4} {5}]"
+	}
+
+	"Spechud_SurvivorBleeding"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"vi"		"{1}: {2}HP{3} [{4}]"
+	}
+
+	"Spechud_SurvivorBleedingIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"vi"		"{1}: {2}HP ({3}) [{4}]"
+	}
+
+	"Spechud_InfectedDead"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{1}: Đã chết"
+	}
+
+	"Spechud_InfectedDeadSpawn"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{1}: Đã chết ({2})"
+	}
+
+	"Spechud_InfectedGhostHealth"
+	{
+		"#format"	"{1:s},{2:s},{3:i}"
+		"vi"		"{1}: {2} (Ghost@{3}HP)"
+	}
+
+	"Spechud_InfectedGhost"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{1}: {2} (Ghost)"
+	}
+
+	"Spechud_CooldownSuffix"
+	{
+		"#format"	"{1:i}"
+		"vi"		"{1}s"
+	}
+
+	"Spechud_InfectedOnFire"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"vi"		"{1}: {2} ({3}HP) [Đang cháy]{4}"
+	}
+
+	"Spechud_InfectedAlive"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"vi"		"{1}: {2} ({3}HP){4}"
+	}
+
+	"Spechud_HybridStats"
+	{
+		"#format"	"{1:d},{2:.0f},{3:d},{4:.0f},{5:d},{6:.0f}"
+		"vi"		"> HB: {1} <{2:.0f}%%> | DB: {3} <{4:.0f}%%> | Thuốc: {5} <{6:.0f}%%>"
+	}
+
+	"Spechud_HybridLegacyStats"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"vi"		"> HB: {1} <{2:.0f}%%>"
+	}
+
+	"Spechud_BonusValue"
+	{
+		"#format"	"{1:d},{2:.1f}"
+		"vi"		"> Tiền thưởng: {1} <{2:.1f}%%>"
+	}
+
+	"Spechud_DistanceValue"
+	{
+		"#format"	"{1:d}"
+		"vi"		"> Khoảng cách: {1}"
+	}
+
+	"Spechud_BossFlowTank"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Tank: {1}"
+	}
+
+	"Spechud_BossFlowWitch"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Witch: {1}"
+	}
+
+	"Spechud_BossFlowCurrent"
+	{
+		"#format"	"{1:i}"
+		"vi"		"Tiến độ: {1}%"
+	}
+
+	"Spechud_BossFlowStatic"
+	{
+		"vi"		"Cố định"
+	}
+
+	"Spechud_BossFlowEvent"
+	{
+		"vi"		"Sự kiện"
+	}
+
+	"Spechud_TankSelection"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Tank: {1}"
+	}
+
+	"Spechud_NextStats"
+	{
+		"#format"	"{1:i},{2:i},{3:i}"
+		"vi"		"> Vĩnh viễn: {1} | Tạm thời: {2} | Thuốc: {3}"
+	}
+
+	"Spechud_SurvivorDead"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{1}: Đã chết"
+	}
+
+	"Spechud_Spawning"
+	{
+		"vi"		"Đang xuất hiện…"
+	}
+
+	"Spechud_TankPassNative"
+	{
+		"vi"		"Chưa chuyển"
+	}
+
+	"Spechud_TankPass1"
+	{
+		"vi"		"Chuyển Tank #1"
+	}
+
+	"Spechud_TankPass2"
+	{
+		"vi"		"Chuyển Tank #2"
+	}
+
+	"Spechud_TankPass3"
+	{
+		"vi"		"Chuyển Tank #3"
+	}
+
+	"Spechud_TankPassN"
+	{
+		"#format"	"{1:i}"
+		"vi"		"Chuyển Tank #{1}"
+	}
+
+	"Spechud_Ordinal1"
+	{
+		"vi"		"Incap 1"
+	}
+
+	"Spechud_Ordinal2"
+	{
+		"vi"		"Incap 2"
+	}
+}

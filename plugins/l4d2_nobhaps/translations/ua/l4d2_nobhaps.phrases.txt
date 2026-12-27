@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"BhopAll"
+	{
+		"ua"		"BHop: Дозволено для всіх!"
+	}
+
+	"SurvivorsAllowed"
+	{
+		"ua"		"BHop (Вцілілі): Увімк"
+	}
+
+	"SurvivorsBlocked"
+	{
+		"ua"		"BHop (Вцілілі): Вимк"
+	}
+
+	"InfectedAllowed"
+	{
+		"#format"	"{1:s}"
+		"ua"		"[Заражені] BHop ({1}): Увімк"
+	}
+
+	"InfectedBlocked"
+	{
+		"#format"	"{1:s}"
+		"ua"		"[Заражені] BHop ({1}): Вимк"
+	}
+}

@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"de"		"Die Punkte können nur vor Beginn der Runde geändert werden (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"de"		"Syntax: sm_setscores <Überlebende> <Infizierte>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"de"		"Die Zuschauer können nicht über die Ergebnisse abstimmen."
+	}
+
+	"TooFewPlayers"
+	{
+		"de"		"Es gibt nicht genug Spieler."
+	}
+
+	"VoteUnavailable"
+	{
+		"de"		"Punktestand — Abstimmungen sind derzeit nicht verfügbar."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"de"		"{default}Punktestand: {olive}{1} {default}({green}Überlebende{default}) - {olive}{2} {default}({green}Infizierte{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"de"		"{default}Abstimmung · Ergebnis: {olive}{1} {default}({green}Überlebende{default}) - {olive}{2} {default}({green}Infizierte{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"de"		"Ändern Sie die Punktzahl: {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"de"		"Aktualisierung der Ergebnisse…"
+	}
+}

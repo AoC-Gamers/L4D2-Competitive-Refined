@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"WaterReduced"
+	{
+		"ro"		"{olive}Tank{default} — Apa te încetineşte mai puţin în timpul luptei."
+	}
+
+	"WaterRestored"
+	{
+		"ro"		"{olive}Mişcările în apă s-au întors la normal{default}."
+	}
+}

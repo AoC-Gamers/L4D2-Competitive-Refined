@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ru"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"ru"		"{blue}Использование{default}"
+	}
+
+	"NoSnoop"
+	{
+		"ru"		"Tank — {red}Не шпионить за другой командой{default}!"
+	}
+
+	"BecomeSpectator"
+	{
+		"ru"		"{teamcolor}%N{default} → Зрители!"
+	}
+
+	"WhileCapped"
+	{
+		"ru"		"{red}Нельзя переключаться на режим зрителя, пока прикреплен{default}!"
+	}
+
+	"FixBot"
+	{
+		"ru"		"{teamcolor}%N{default} — Настройка количества ботов"
+	}
+
+	"FixBotConsole"
+	{
+		"ru"		"Консоль: {red}Настройка количества ботов{default}"
+	}
+
+	"ValidTeams"
+	{
+		"ru"		"Команда: %d = Зрители, %d = Выжившие, %d = Заражённые"
+	}
+
+	"CouldNotSwitched"
+	{
+		"ru"		"{teamcolor}%N{default} — Невозможно сменить команду. Команда заполнена или нет бота для замены."
+	}
+
+	"SwapTargets"
+	{
+		"ru"		"<Игрок1> <Игрок2> ... <ИгрокN>"
+	}
+
+	"SwapTeam"
+	{
+		"ru"		"<Номер команды>"
+	}
+}

@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"tr"		"Puanlar sadece tur başlamadan önce değiştirilebilir (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"tr"		"Kullanım: sm_setscores <Hayatta Kalanlar> <Enfekteler>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"tr"		"İzleyiciler puanlara oy veremez."
+	}
+
+	"TooFewPlayers"
+	{
+		"tr"		"Oylamayı başlatamıyorum."
+	}
+
+	"VoteUnavailable"
+	{
+		"tr"		"Skor — Oylama şu anda mümkün değil."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"tr"		"{default}Skor: {olive}{1} {default}({green}Hayatta Kalanlar{default}) - {olive}{2} {default}({green}Enfekteler{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"tr"		"{default}Oylama · Sonuç: {olive}{1} {default}({green}Hayatta Kalanlar{default}) - {olive}{2} {default}({green}Enfekteler{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"tr"		"Puanı değiştir: {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"tr"		"Puan güncelleme…"
+	}
+}

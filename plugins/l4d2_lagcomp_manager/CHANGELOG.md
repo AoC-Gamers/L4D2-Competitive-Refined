@@ -1,5 +1,9 @@
 # L4D2 Lag Compensation Manager changelog
 
+## 1.3.6 — 2026-12-26
+
+- Add 27 languages for the plugin message. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 1.3.5 — 2026-12-26
 
 - Clarify messages about where to find the lag compensation report. Install the updated Simplified Chinese, Brazilian Portuguese and Japanese phrase files with the plugin.

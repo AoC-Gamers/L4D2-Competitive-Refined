@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"HordeIncoming"
+	{
+		"he"		"{blue}[{default}Anti-baiter{blue}]{default} תתכוננו להורדה!"
+	}
+}

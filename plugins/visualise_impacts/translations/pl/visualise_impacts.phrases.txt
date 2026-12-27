@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"pl"		"[Info] Oczywiste stare ślady uderzenia w konsoli: r_removedecals"
+	}
+}

@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"MeleeCount"
+	{
+		"#format"	"{1:d}"
+		"da"		"[MITSR] Melee · Samlet: {1}"
+	}
+}

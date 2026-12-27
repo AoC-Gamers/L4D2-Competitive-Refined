@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"zho"		"油桶越界，已{orange}點燃{default}！"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"zho"		"油桶越界，已{orange}點燃{default}！ [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"zho"		"已達到點燃上限，越界的油桶將{orange}不再自動起火{default}。"
+	}
+}

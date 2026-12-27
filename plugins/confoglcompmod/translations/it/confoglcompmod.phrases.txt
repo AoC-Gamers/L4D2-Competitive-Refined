@@ -1,0 +1,90 @@
+"Phrases"
+{
+	"ModeLoading"
+	{
+		"it"		"Confogl: Modalità di gioco — Caricamento. Riconnettiti tra qualche secondo."
+	}
+
+	"MatchLoaded"
+	{
+		"it"		"{blue}[{default}Confogl{blue}]{default} Modalità di gioco caricata!"
+	}
+
+	"ChangingMap"
+	{
+		"#format"	"{1:s}"
+		"it"		"{blue}[{default}Confogl{blue}]{default} Mappa: {green}{1}{default}!"
+	}
+
+	"RestartingMap"
+	{
+		"it"		"{blue}[{default}Confogl{blue}]{default} Riavvio della mappa!"
+	}
+
+	"ManagerRequired"
+	{
+		"it"		"{blue}[{default}Confogl{blue}]{default} Necessario per caricare o modificare la modalità di gioco: {olive}plugin_manager.smx{default}."
+	}
+
+	"MatchUnloaded"
+	{
+		"it"		"{blue}[{default}Confogl{blue}]{default} Modalità di gioco disattivata!"
+	}
+
+	"LoadingProfile"
+	{
+		"#format"	"{1:s}"
+		"it"		"{blue}[{default}Confogl{blue}]{default} Caricamento '{olive}{1}{default}'."
+	}
+
+	"ProfileUsage"
+	{
+		"it"		"[Confogl] Specificare una configurazione e opzionalmente una mappa."
+	}
+
+	"ProfileNotFound"
+	{
+		"#format"	"{1:s}"
+		"it"		"[Confogl] Configurazione non trovata: {1}"
+	}
+
+	"MapNotFound"
+	{
+		"#format"	"{1:s}"
+		"it"		"[Confogl] Mappa non trovata: {1}"
+	}
+
+	"LobbyUnreserved"
+	{
+		"it"		"[Confogl] La prenotazione della hall è annullata."
+	}
+
+	"TrackingInactive"
+	{
+		"it"		"[Confogl] Monitoraggio delle variabili del server disattivato."
+	}
+
+	"TrackedCount"
+	{
+		"#format"	"{1:d}"
+		"it"		"[Confogl] Impostazioni forzate del server (CVars: {1})"
+	}
+
+	"TrackedValues"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"it"		"[Confogl] CVar: {1} | Valore richiesto: {2} | Valore attuale: {3}"
+	}
+
+	"MoreCVars"
+	{
+		"#format"	"{1:s},{2:d}"
+		"it"		"[Confogl] Mostrare ulteriori impostazioni del server: {1} {2}"
+	}
+
+	"TrackedChanged"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"it"		"{blue}[{default}Confogl{blue}]{default} Impostazione del server modificata: {green}{1}{default} ({blue}{2}{default} → {blue}{3}{default})"
+	}
+}

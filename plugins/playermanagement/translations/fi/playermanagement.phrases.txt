@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"fi"		"{blue}Käyttö{default}"
+	}
+
+	"NoSnoop"
+	{
+		"fi"		"Tank — {red}Älä vakoile toista joukkuetta{default}!"
+	}
+
+	"BecomeSpectator"
+	{
+		"fi"		"{teamcolor}%N{default} → Katsojat!"
+	}
+
+	"WhileCapped"
+	{
+		"fi"		"{red}Et voi siirtyä katsojan tilaan kiinnitettynä{default}!"
+	}
+
+	"FixBot"
+	{
+		"fi"		"{teamcolor}%N{default} — Robottien määrän säätö"
+	}
+
+	"FixBotConsole"
+	{
+		"fi"		"Ohjain: {red}Robottien määrän säätö{default}"
+	}
+
+	"ValidTeams"
+	{
+		"fi"		"Joukkue: %d = Katsojat, %d = Selviytyjät, %d = Tartunnan saaneet"
+	}
+
+	"CouldNotSwitched"
+	{
+		"fi"		"{teamcolor}%N{default} — Ei voi vaihtaa tiimiä."
+	}
+
+	"SwapTargets"
+	{
+		"fi"		"<Pelaaja1> <Pelaaja2> ... <PelaajaN>"
+	}
+
+	"SwapTeam"
+	{
+		"fi"		"<Ryhmänumero>"
+	}
+}

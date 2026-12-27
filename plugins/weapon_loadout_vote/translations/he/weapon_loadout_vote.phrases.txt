@@ -1,0 +1,128 @@
+"Phrases"
+{
+	"FirstReadyOnly"
+	{
+		"he"		"{blue}[{green}Zone{blue}]{default}: אפשר לפתוח הצבעה רק בשלב ReadyUp הראשון בסיבוב."
+	}
+
+	"VoteBusy"
+	{
+		"he"		"ההצבעה אינה זמינה כרגע, נסה שוב בעוד כמה שניות."
+	}
+
+	"FullTeams"
+	{
+		"he"		"{blue}[{green}Zone{blue}]{default}: שתי הקבוצות צריכות להיות מלאות."
+	}
+
+	"VoteExpired"
+	{
+		"he"		"{blue}[{green}Zone{blue}]{default}: ההצבעה לא עברה לפני סיום שלב ReadyUp."
+	}
+
+	"WelcomeHunters"
+	{
+		"he"		"{blue}[{green}Zone{blue}]{default}: ברוכים הבאים {blue}Zone{green}Hunters{default}."
+	}
+
+	"ModeHint"
+	{
+		"he"		"{blue}[{green}Zone{blue}]{default}: הצבעה על נשק בצ'אט: {olive}!mode{default}"
+	}
+
+	"HuntersTitle"
+	{
+		"he"		"Hunters vs ???"
+	}
+
+	"WeaponQuestion"
+	{
+		"#format"	"{1:s}"
+		"he"		"תן את הנשק הזה לניצולים: {1}?"
+	}
+
+	"WeaponsSet"
+	{
+		"he"		"נשק ניצול נבחר!"
+	}
+
+	"MenuPump"
+	{
+		"he"		"Pump Shotgun"
+	}
+
+	"VotePump"
+	{
+		"he"		"Pump Shotguns"
+	}
+
+	"MenuChrome"
+	{
+		"he"		"Chrome Shotgun"
+	}
+
+	"VoteChrome"
+	{
+		"he"		"Chrome Shotguns"
+	}
+
+	"MenuUzi"
+	{
+		"he"		"Uzi"
+	}
+
+	"VoteUzi"
+	{
+		"he"		"Uzis"
+	}
+
+	"MenuSilenced"
+	{
+		"he"		"Silenced Uzi"
+	}
+
+	"VoteSilenced"
+	{
+		"he"		"Silenced Uzis"
+	}
+
+	"MenuScout"
+	{
+		"he"		"Scout"
+	}
+
+	"VoteScout"
+	{
+		"he"		"Scouts"
+	}
+
+	"MenuAWP"
+	{
+		"he"		"AWP"
+	}
+
+	"VoteAWP"
+	{
+		"he"		"AWPs"
+	}
+
+	"MenuGrenade"
+	{
+		"he"		"מטיל רימון"
+	}
+
+	"VoteGrenade"
+	{
+		"he"		"מטיל רימון"
+	}
+
+	"MenuDeagle"
+	{
+		"he"		"Deagle"
+	}
+
+	"VoteDeagle"
+	{
+		"he"		"Deagles"
+	}
+}

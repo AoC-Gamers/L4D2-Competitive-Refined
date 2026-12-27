@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"vi"		"{olive}%N {default}— Lắp đặt hoàn tất"
+	}
+
+	"PauseCommand"
+	{
+		"vi"		"{olive}%N {blue}— TẠM DỪNG{default}."
+	}
+
+	"PauseAction"
+	{
+		"vi"		"{red}TẠM DỪNG"
+	}
+
+	"PauseDelay"
+	{
+		"vi"		"{blue}TẠM DỪNG{default}: {olive}%d"
+	}
+
+	"ServerPaused"
+	{
+		"vi"		"{default}Máy chủ tạm dừng trò chơi."
+	}
+
+	"ForcePause"
+	{
+		"vi"		"{green}Ngừng bắt buộc {default}— {blue}Admin {default}({olive}%N{default})"
+	}
+
+	"UnpauseSurvivors"
+	{
+		"vi"		"{olive}%N%s{default} — {blue}%s{default}: Sẵn sàng."
+	}
+
+	"UnpauseInfected"
+	{
+		"vi"		"{olive}%N%s{default} — {red}%s{default}: Sẵn sàng."
+	}
+
+	"UnpauseInitiator"
+	{
+		"vi"		"{olive}%N {default}(Người tạm dừng): {green}Sẵn sàng{default}."
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"vi"		"{olive}Cả hai đội đều sẵn sàng{default}. {green}Chờ xác nhận quản trị{default}."
+	}
+
+	"UnreadySurvivors"
+	{
+		"vi"		"{olive}%N%s{default} — {blue}%s{default}: Chưa sẵn sàng."
+	}
+
+	"UnreadyInfected"
+	{
+		"vi"		"{olive}%N%s{default} — {red}%s{default}: Chưa sẵn sàng."
+	}
+
+	"UnreadyInitiator"
+	{
+		"vi"		"{olive}%N {default}(Người tạm dừng): {green}Chưa sẵn sàng{default}."
+	}
+
+	"AsInitiator"
+	{
+		"vi"		" {default}({green}Người tạm dừng{default})"
+	}
+
+	"ServerResume"
+	{
+		"vi"		"{default}Máy chủ — Tiếp tục trận đấu."
+	}
+
+	"ForceUnpause"
+	{
+		"vi"		"{olive}%N {default}— Tiếp tục trận đấu."
+	}
+
+	"PauseLimit"
+	{
+		"vi"		"Anh đã dùng hết thời gian nghỉ rồi."
+	}
+
+	"PauseDeferred"
+	{
+		"vi"		"{red}Trận đấu sẽ tạm dừng sau khi đỡ người sống sót dậy."
+	}
+
+	"PausePreventSpawn"
+	{
+		"vi"		"{red}TẠM DỪNG{default} — Spawn: Tắt."
+	}
+
+	"PanelShow"
+	{
+		"vi"		"{blue}Panel được kích hoạt.{default}"
+	}
+
+	"PanelHide"
+	{
+		"vi"		"{red}Panel bị vô hiệu hóa.{default}"
+	}
+
+	"PanelSlots"
+	{
+		"vi"		"▸ Máy chủ: %s\n▸ Chỗ: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"vi"		"▸ %d/%m/%Y - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"vi"		"▸ Trạng thái đội"
+	}
+
+	"RequireAdmin"
+	{
+		"vi"		"->0. Chỉ có người quản trị mới có thể tiếp tục chơi"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"vi"		"->1. Người sống sót: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"vi"		"->1. Người sống sót: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"vi"		"->2. Phe nhiễm: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"vi"		"->2. Phe nhiễm: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"vi"		"->0. Người tạm dừng: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"vi"		"->0. Người tạm dừng: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"vi"		"▸ Máy chủ · TẠM DỪNG"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"vi"		"▸ Ngừng bắt buộc → %s (Admin)"
+	}
+
+	"InitiatorPause"
+	{
+		"vi"		"▸ Người tạm dừng → %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"vi"		"▸ Thời gian: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"vi"		"Hủy: {olive}!unready{default}"
+	}
+
+	"GameisLive"
+	{
+		"vi"		"Trận đấu tiếp tục!"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"vi"		"{blue}Tiếp tục sau{default}: {olive}%d{default}…"
+	}
+
+	"CountdownCancelled"
+	{
+		"vi"		"{olive}%N{default} — Đã hủy đếm ngược!"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"vi"		"Người xem không thể bắt đầu bỏ phiếu."
+	}
+
+	"CallvoteNoExploit"
+	{
+		"vi"		"Chờ vài giây trước khi bỏ phiếu."
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"vi"		"Bạn không thể xóa quản trị viên khỏi máy chủ."
+	}
+
+	"PanelPlayers"
+	{
+		"vi"		"▸ Máy chủ: %s\n▸ Người chơi: %d"
+	}
+
+	"PanelConfig"
+	{
+		"vi"		"▸ Config: %s"
+	}
+
+	"PanelResuming"
+	{
+		"vi"		"▸ Tiếp tục sau: %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"vi"		"Người sống sót"
+	}
+
+	"SideInfected"
+	{
+		"vi"		"Phe nhiễm"
+	}
+
+	"SideSpectator"
+	{
+		"vi"		"Khán giả"
+	}
+
+	"SideUnassigned"
+	{
+		"vi"		"Không được chỉ định"
+	}
+}

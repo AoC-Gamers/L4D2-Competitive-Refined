@@ -1,5 +1,9 @@
 # L4D2 Scoremod+ changelog
 
+## 3.0.7 — 2026-12-26
+
+- Add 27 languages for all 21 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 3.0.6 — 2026-12-26
 
 - Align bonus labels with the spectator HUD. Install the updated Simplified Chinese, Brazilian Portuguese and Korean phrase files with the plugin.

@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"RollDie"
+	{
+		"#format"	"{1:N},{2:d},{3:d}"
+		"ua"		"{default}[{olive}Coinflip{default}] {lightgreen}{1}{default} — D{lightgreen}{2}{default}\nРезультат: {green}{3}{default}!"
+	}
+
+	"FlipDelay"
+	{
+		"#format"	"{1:d}"
+		"ua"		"[Coinflip] Будь ласка, почекайте: {1} s."
+	}
+
+	"FlipCoin"
+	{
+		"ua"		"{default}[{olive}Coinflip{default}] {lightgreen}%N{default} — Coinflip\nРезультат: {green}%t{default}!"
+	}
+
+	"Tails"
+	{
+		"ua"		"Решка"
+	}
+
+	"Heads"
+	{
+		"ua"		"Орел"
+	}
+}

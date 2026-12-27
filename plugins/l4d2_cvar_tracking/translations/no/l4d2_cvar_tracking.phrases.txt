@@ -1,0 +1,112 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"no"		"[{olive}CVar Tracking{default}]"
+	}
+
+	"ForbiddenValue"
+	{
+		"no"		"{olive}%N{default} — Fjernet fra serveren: {green}%s{default} = %s (%t)."
+	}
+
+	"UnavailableConVar"
+	{
+		"no"		"{olive}%N{default} — Ingen verdi returneres for %s."
+	}
+
+	"KickForbiddenValue"
+	{
+		"no"		"Ugyldig innstilling %s = %s"
+	}
+
+	"ExpectedValue"
+	{
+		"no"		"Forventet verdi: %s"
+	}
+
+	"AllowedRange"
+	{
+		"no"		"Tillatt rekkevidde: %s – %s"
+	}
+
+	"MinimumValue"
+	{
+		"no"		"Minimum %s"
+	}
+
+	"MaximumValue"
+	{
+		"no"		"Maksimalt %s"
+	}
+
+	"KickMissing"
+	{
+		"no"		"Manglende klientvariabel: %s"
+	}
+
+	"KickProtected"
+	{
+		"no"		"Beskyttet klientvariabel: %s"
+	}
+
+	"KickNotConVar"
+	{
+		"no"		"Klienten rapportert en kommando i stedet for en variabel: %s"
+	}
+
+	"RuleSummary"
+	{
+		"no"		"Regler: %d, %t. Se konsollen for detaljer."
+	}
+
+	"Enabled"
+	{
+		"no"		"På"
+	}
+
+	"Disabled"
+	{
+		"no"		"Av"
+	}
+
+	"RuleDetails"
+	{
+		"no"		"%s%s Handling: %s"
+	}
+
+	"AddUsage"
+	{
+		"no"		"Bruk: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+	}
+
+	"RemoveUsage"
+	{
+		"no"		"Bruk: sm_cvar_tracking_remove <cvar>"
+	}
+
+	"RuleExists"
+	{
+		"no"		"%s — Den finnes allerede."
+	}
+
+	"InvalidRule"
+	{
+		"no"		"Ugyldige grenser eller tiltak: %s."
+	}
+
+	"RuleAdded"
+	{
+		"no"		"Legges til før plugin opplastes på nytt: %s."
+	}
+
+	"RuleMissing"
+	{
+		"no"		"Ingen regel funnet: %s."
+	}
+
+	"RuleRemoved"
+	{
+		"no"		"Fjernet før plugin opplastes på nytt: %s."
+	}
+}

@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"tr"		"{red}Tank {default}— Oyunda. {olive}Uzaklık puanlaması durduruldu{default}!"
+	}
+
+	"unfreeze"
+	{
+		"tr"		"{red}Tank {default}— Ölü. {olive}Uzaklık puanlaması yeniden başladı{default}!"
+	}
+
+	"saferoom"
+	{
+		"tr"		"{red}Hayatta kalanlar güvenli odaya ulaştı{default}. {olive}Uzaklık puanlaması yeniden başladı{default}!"
+	}
+}

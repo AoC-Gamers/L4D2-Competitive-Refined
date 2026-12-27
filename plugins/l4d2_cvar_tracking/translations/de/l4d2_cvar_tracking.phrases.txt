@@ -1,0 +1,112 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"de"		"[{olive}CVar Tracking{default}]"
+	}
+
+	"ForbiddenValue"
+	{
+		"de"		"{olive}%N{default} — Vom Server entfernt: {green}%s{default} = %s (%t)."
+	}
+
+	"UnavailableConVar"
+	{
+		"de"		"{olive}%N{default} — Von dem Server entfernt %s."
+	}
+
+	"KickForbiddenValue"
+	{
+		"de"		"Ungültige Einstellung %s = %s"
+	}
+
+	"ExpectedValue"
+	{
+		"de"		"Erwarteter Wert: %s"
+	}
+
+	"AllowedRange"
+	{
+		"de"		"Erlaubter Bereich: %s – %s"
+	}
+
+	"MinimumValue"
+	{
+		"de"		"Mindestwert %s"
+	}
+
+	"MaximumValue"
+	{
+		"de"		"Höchstmenge %s"
+	}
+
+	"KickMissing"
+	{
+		"de"		"fehlende Clientvariable: %s"
+	}
+
+	"KickProtected"
+	{
+		"de"		"Geschützte Clientvariable: %s"
+	}
+
+	"KickNotConVar"
+	{
+		"de"		"Der Client meldete einen Befehl anstelle einer Variablen: %s"
+	}
+
+	"RuleSummary"
+	{
+		"de"		"Regeln: %d, %t. Siehe Konsole für Details."
+	}
+
+	"Enabled"
+	{
+		"de"		"An"
+	}
+
+	"Disabled"
+	{
+		"de"		"Aus"
+	}
+
+	"RuleDetails"
+	{
+		"de"		"%s%s Maßnahmen: %s"
+	}
+
+	"AddUsage"
+	{
+		"de"		"Syntax: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+	}
+
+	"RemoveUsage"
+	{
+		"de"		"Syntax: sm_cvar_tracking_remove <cvar>"
+	}
+
+	"RuleExists"
+	{
+		"de"		"%s — Sie existiert bereits."
+	}
+
+	"InvalidRule"
+	{
+		"de"		"Ungültige Grenzwerte oder Maßnahmen: %s."
+	}
+
+	"RuleAdded"
+	{
+		"de"		"Hinzugefügt, bis das Plugin neu geladen wird: %s."
+	}
+
+	"RuleMissing"
+	{
+		"de"		"Keine Regel gefunden: %s."
+	}
+
+	"RuleRemoved"
+	{
+		"de"		"Entfernt, bis das Plugin neu geladen wird: %s."
+	}
+}

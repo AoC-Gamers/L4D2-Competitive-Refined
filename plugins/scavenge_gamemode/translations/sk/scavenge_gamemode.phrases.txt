@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sk"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"sk"		"Scavenge — Výber režimu zakázaný"
+	}
+
+	"GameMode"
+	{
+		"sk"		"Tento príkaz je k dispozícii len v Scavenge."
+	}
+
+	"MenuTitle"
+	{
+		"sk"		"Herný režim:"
+	}
+
+	"ModeNoSupported"
+	{
+		"sk"		"Režim hry nepodporovaný"
+	}
+
+	"Error_InvalidMode"
+	{
+		"sk"		"Chyba: Neplatný herný režim"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"sk"		"Režim zmenený na: {blue}{1}{default}"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"sk"		"Zmena režimu hry → {1}?"
+	}
+
+	"VoteSpect"
+	{
+		"sk"		"Diváci nemôžu hlasovať o počte kol."
+	}
+
+	"VoteInProgress"
+	{
+		"sk"		"Hlasovanie už prebieha."
+	}
+
+	"MatchInProgress"
+	{
+		"sk"		"Počas zápasu nemôžete začať hlasovanie."
+	}
+
+	"Usage"
+	{
+		"sk"		"Použitie:"
+	}
+
+	"NoAccess"
+	{
+		"sk"		"Nemáte prístup k tomuto príkazu."
+	}
+
+	"VotePassed"
+	{
+		"sk"		"Zmena herného režimu…"
+	}
+}

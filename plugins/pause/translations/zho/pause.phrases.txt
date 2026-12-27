@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"zho"		"{olive}%N {default}已載入完畢"
+	}
+
+	"PauseCommand"
+	{
+		"zho"		"{olive}%N{default} {blue}暫停了比賽{default}。"
+	}
+
+	"PauseAction"
+	{
+		"zho"		"{red}遊戲暫停"
+	}
+
+	"PauseDelay"
+	{
+		"zho"		"{olive}%d{default} 秒後{blue}暫停比賽{default}"
+	}
+
+	"ServerPaused"
+	{
+		"zho"		"{default}伺服器已{green}暫停遊戲{default}。"
+	}
+
+	"ForcePause"
+	{
+		"zho"		"{blue}管理員{default} {olive}%N{default} {green}強制暫停了比賽{default}。"
+	}
+
+	"UnpauseSurvivors"
+	{
+		"zho"		"{olive}%N%s{default} 代表{blue}%s{default}確認準備。"
+	}
+
+	"UnpauseInfected"
+	{
+		"zho"		"{olive}%N%s{default} 代表{red}%s{default}確認準備。"
+	}
+
+	"UnpauseInitiator"
+	{
+		"zho"		"{green}暫停發起人{default} {olive}%N{default} 已準備好繼續比賽。"
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"zho"		"{olive}雙方{default}均已準備好，等待{blue}管理員{default}{green}確認{default}。"
+	}
+
+	"UnreadySurvivors"
+	{
+		"zho"		"{olive}%N%s{default} 代表{blue}%s{default}取消準備。"
+	}
+
+	"UnreadyInfected"
+	{
+		"zho"		"{olive}%N%s{default} 代表{red}%s{default}取消準備。"
+	}
+
+	"UnreadyInitiator"
+	{
+		"zho"		"{green}暫停發起人{default} {olive}%N{default} 取消了準備。"
+	}
+
+	"AsInitiator"
+	{
+		"zho"		"{default}（{green}暫停發起人{default}）"
+	}
+
+	"ServerResume"
+	{
+		"zho"		"{default}伺服器已確認{green}繼續比賽{default}。"
+	}
+
+	"ForceUnpause"
+	{
+		"zho"		"{olive}%N{default} 已確認{green}繼續比賽{default}。"
+	}
+
+	"PauseLimit"
+	{
+		"zho"		"你的暫停次數已用完。"
+	}
+
+	"PauseDeferred"
+	{
+		"zho"		"{red}有人正在扶起隊友，暫停已推遲！"
+	}
+
+	"PausePreventSpawn"
+	{
+		"zho"		"{default}暫停期間無法{red}出生{default}。"
+	}
+
+	"PanelShow"
+	{
+		"zho"		"暫停面板已{blue}顯示{default}。"
+	}
+
+	"PanelHide"
+	{
+		"zho"		"暫停面板已{red}隱藏{default}。"
+	}
+
+	"PanelSlots"
+	{
+		"zho"		"▸ 伺服器: %s\n▸ 人數: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"zho"		"▸ %Y/%m/%d - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"zho"		"▸ 準備狀態"
+	}
+
+	"RequireAdmin"
+	{
+		"zho"		"->0. 需管理員確認才能繼續"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"zho"		"->1. 倖存者: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"zho"		"->1. 倖存者: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"zho"		"->2. 感染者: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"zho"		"->2. 感染者: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"zho"		"->0. 暫停發起人: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"zho"		"->0. 暫停發起人: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"zho"		"▸ 伺服器暫停"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"zho"		"▸ 強制暫停 -> %s (管理員)"
+	}
+
+	"InitiatorPause"
+	{
+		"zho"		"▸ 暫停發起人 -> %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"zho"		"▸ 持續時間: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"zho"		"輸入 {olive}!unready{default} 取消恢復倒計時"
+	}
+
+	"GameisLive"
+	{
+		"zho"		"比賽繼續！"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"zho"		"{olive}%d{default} 秒後{blue}繼續比賽{default}……"
+	}
+
+	"CountdownCancelled"
+	{
+		"zho"		"{teamcolor}%N{default} 取消了{green}倒計時{default}！"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"zho"		"旁觀者不能發起投票。"
+	}
+
+	"CallvoteNoExploit"
+	{
+		"zho"		"你剛換隊，請等幾秒再投票。"
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"zho"		"你不能踢出管理員。"
+	}
+
+	"PanelPlayers"
+	{
+		"zho"		"▸ 伺服器: %s\n▸ 玩家: %d"
+	}
+
+	"PanelConfig"
+	{
+		"zho"		"▸ 設定: %s"
+	}
+
+	"PanelResuming"
+	{
+		"zho"		"▸ %d 秒後繼續"
+	}
+
+	"SideSurvivors"
+	{
+		"zho"		"倖存者"
+	}
+
+	"SideInfected"
+	{
+		"zho"		"感染者"
+	}
+
+	"SideSpectator"
+	{
+		"zho"		"旁觀者"
+	}
+
+	"SideUnassigned"
+	{
+		"zho"		"未分配"
+	}
+}

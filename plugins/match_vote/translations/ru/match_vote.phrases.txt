@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ru"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"ru"		"{red}Plugin: Выкл{default}"
+	}
+
+	"NoConsole"
+	{
+		"ru"		"Эта команда не может быть использована с серверной консоли."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"ru"		"Confogl: {red}Недоступно{default}."
+	}
+
+	"CedaGame"
+	{
+		"ru"		"Эта команда отключена во время матча ({red}cedapug{default})."
+	}
+
+	"Title_Match"
+	{
+		"ru"		"Выберите режим игры:"
+	}
+
+	"Title_Config"
+	{
+		"ru"		"Выбор %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"ru"		"Не найдено конфигураций для этого режима."
+	}
+
+	"NoSpec"
+	{
+		"ru"		"Зрители не могут начать голосование."
+	}
+
+	"MatchLoaded"
+	{
+		"ru"		"Режим игры уже загружен!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"ru"		"Не могу начать голосование. {red}Не хватает игроков{default} ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"ru"		"Confogl — Загрузить конфигурацию '%s'?"
+	}
+
+	"VoteInProgress"
+	{
+		"ru"		"{red}Голосование уже идет{default}. Пожалуйста, подождите: {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"ru"		"Режим игры — Загрузка…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"ru"		"{red}Режим игры не загружен{default}."
+	}
+
+	"PlayersConnecting"
+	{
+		"ru"		"Не могу начать голосование. Игроки подключаются."
+	}
+
+	"Title_OffConfogl"
+	{
+		"ru"		"Отключить Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"ru"		"Confogl — Отключение конфигурации…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"ru"		"Confogl — Изменить конфигурацию → '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"ru"		"Режим игры изменён…"
+	}
+
+	"VIPOnly"
+	{
+		"ru"		"{green}1v1{default} — Для VIP-игроков"
+	}
+
+	"MatchVoteDesc"
+	{
+		"ru"		"Голосование\n{blue}Режим игры{default}: {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"ru"		"Назад"
+	}
+
+	"PanelClose"
+	{
+		"ru"		"Выход"
+	}
+
+	"VIPNotAvailable"
+	{
+		"ru"		"VIP: {red}Режим недоступен{default}."
+	}
+}

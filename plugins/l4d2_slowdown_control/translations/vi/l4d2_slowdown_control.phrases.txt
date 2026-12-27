@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"WaterReduced"
+	{
+		"vi"		"{olive}Tank{default} — Nước làm bạn chậm lại ít hơn trong trận đấu."
+	}
+
+	"WaterRestored"
+	{
+		"vi"		"{olive}Chuyển động trong nước trở lại bình thường{default}."
+	}
+}

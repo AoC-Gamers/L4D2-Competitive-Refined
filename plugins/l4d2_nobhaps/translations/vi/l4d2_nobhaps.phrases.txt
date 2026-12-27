@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"BhopAll"
+	{
+		"vi"		"BHop: Cho phép cho tất cả mọi người!"
+	}
+
+	"SurvivorsAllowed"
+	{
+		"vi"		"BHop (Người sống sót): Bật"
+	}
+
+	"SurvivorsBlocked"
+	{
+		"vi"		"BHop (Người sống sót): Tắt"
+	}
+
+	"InfectedAllowed"
+	{
+		"#format"	"{1:s}"
+		"vi"		"[Phe nhiễm] BHop ({1}): Bật"
+	}
+
+	"InfectedBlocked"
+	{
+		"#format"	"{1:s}"
+		"vi"		"[Phe nhiễm] BHop ({1}): Tắt"
+	}
+}

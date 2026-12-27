@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"sk"		"{blue}[{default}ItemSwitch{blue}] {default}Prepínajte na zbroj pri odbere: {blue}Vypnuté"
+	}
+
+	"SwitchOn"
+	{
+		"sk"		"{blue}[{default}ItemSwitch{blue}] {default}Prepínajte na zbroj pri odbere: {blue}Zapnuté"
+	}
+}

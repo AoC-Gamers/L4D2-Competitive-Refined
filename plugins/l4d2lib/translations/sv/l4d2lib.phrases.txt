@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"sv"		"[MI] MapInfo: Inte tillgänglig."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"sv"		"[MI] Uppdaterad: {1}."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"sv"		"[MI] Kan inte spara: {1}."
+	}
+
+	"PositionInGame"
+	{
+		"sv"		"Använd den i spelet."
+	}
+
+	"PointLocation"
+	{
+		"sv"		"[MI] Gå till första hjälpen och ange vilken typ av plats: start_point / end_point"
+	}
+
+	"StartDistance"
+	{
+		"sv"		"[MI] Flytta några steg bort från första hjälpen och upprepa kommandot för att ställa in avståndet (start_dist)."
+	}
+
+	"EndDistance"
+	{
+		"sv"		"[MI] Gå till den mest avlägsna punkten i det säkra rummet och upprepa kommandot att ställa in avståndet (end_dist)."
+	}
+
+	"PointType"
+	{
+		"sv"		"Ange typ av plats: start_point, end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"sv"		"[MI] Gå till den mest avlägsna punkten i det säkra rummet och upprepa kommandot att ställa in avståndet (start_extra_dist)."
+	}
+}

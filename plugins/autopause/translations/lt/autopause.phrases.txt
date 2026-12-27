@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"Unpausing"
+	{
+		"lt"		"{blue}[{default}AutoPause{blue}] {default}Visi žaidėjai grįžo. {blue}Žaidimas tęsiamas{default}."
+	}
+
+	"Waiting"
+	{
+		"#format"	"{1:i},{2:t}"
+		"lt"		"{blue}[{default}AutoPause{blue}] {default}Laukiame žaidėjų: {olive}{1} {default}{2}"
+	}
+
+	"PlayerDisconnected"
+	{
+		"#format"	"{1:N}"
+		"lt"		"{blue}[{default}AutoPause{blue}] {olive}{1} {default}— Atsijungė."
+	}
+
+	"players"
+	{
+		"lt"		"Žaidėjai"
+	}
+
+	"player"
+	{
+		"lt"		"Žaidėjas"
+	}
+
+	"PanelInfected"
+	{
+		"lt"		"Užkrėstieji"
+	}
+
+	"PanelSurvivors"
+	{
+		"lt"		"Išgyvenusieji"
+	}
+
+	"PanelTrigger"
+	{
+		"lt"		"▸ Automatinė pertrauka\nŽaidėjas: %s (%s)"
+	}
+
+	"PanelWaitingPlayer"
+	{
+		"lt"		"Atnaujinti ryšį: %s"
+	}
+
+	"PanelWaitingTeam"
+	{
+		"lt"		"Laukiame komandos: %s"
+	}
+
+	"PanelPending"
+	{
+		"lt"		"Laukiame žaidėjų: %d"
+	}
+}

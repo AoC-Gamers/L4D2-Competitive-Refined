@@ -26,7 +26,7 @@
 public Plugin myinfo = {
 	name = "Tank and Witch ifier!",
 	author = "CanadaRox, Sir, devilesk, Derpduck, Forgetest, AoC-Gamers",
-	version = "2.5.4",
+	version = "2.5.5",
 	description = "Controls Versus boss flow and preselects Coop threat rosters and Tank checks",
 	url = "https://github.com/devilesk/rl4d2l-plugins"
 };

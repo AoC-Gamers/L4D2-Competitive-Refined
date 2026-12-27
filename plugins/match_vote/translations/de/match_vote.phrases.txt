@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"de"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"de"		"{red}Plugin: Aus{default}"
+	}
+
+	"NoConsole"
+	{
+		"de"		"Dieser Befehl kann nicht von der Serverkonsole aus verwendet werden."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"de"		"Confogl: {red}Nicht verfügbar{default}."
+	}
+
+	"CedaGame"
+	{
+		"de"		"Dieser Befehl ist während des Spiels deaktiviert ({red}cedapug{default})."
+	}
+
+	"Title_Match"
+	{
+		"de"		"Spielmodus auswählen:"
+	}
+
+	"Title_Config"
+	{
+		"de"		"Auswahl %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"de"		"Für diesen Modus wurden keine Konfigurationen gefunden."
+	}
+
+	"NoSpec"
+	{
+		"de"		"Die Zuschauer dürfen nicht mit der Abstimmung beginnen."
+	}
+
+	"MatchLoaded"
+	{
+		"de"		"Spielmodus bereits geladen!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"de"		"Stimmabgabe nicht eingeleitet. {red}Nicht genug Spieler{default} ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"de"		"Confogl — Konfiguration laden '%s'?"
+	}
+
+	"VoteInProgress"
+	{
+		"de"		"{red}Die Abstimmung ist bereits im Gange{default}. Bitte warten Sie: {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"de"		"Spielmodus — Lade…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"de"		"{red}Kein Spielmodus geladen{default}."
+	}
+
+	"PlayersConnecting"
+	{
+		"de"		"Stimmabgabe nicht möglich, Spieler verbinden sich."
+	}
+
+	"Title_OffConfogl"
+	{
+		"de"		"Deaktivieren Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"de"		"Confogl — Konfiguration wird deaktiviert…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"de"		"Confogl — Änderung der Konfiguration → '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"de"		"Spielmodus geändert…"
+	}
+
+	"VIPOnly"
+	{
+		"de"		"{green}1v1{default} — Für VIP-Spieler reserviert"
+	}
+
+	"MatchVoteDesc"
+	{
+		"de"		"Abstimmung\n{blue}Spielmodus{default}: {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"de"		"Zurück"
+	}
+
+	"PanelClose"
+	{
+		"de"		"Schließen"
+	}
+
+	"VIPNotAvailable"
+	{
+		"de"		"VIP: {red}Modus nicht verfügbar{default}."
+	}
+}

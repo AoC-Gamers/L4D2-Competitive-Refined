@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"el"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"el"		"{red}Tank {default}— Εμφανίστηκε. {olive}Παύση βαθμολόγησης απόστασης{default}!"
+	}
+
+	"unfreeze"
+	{
+		"el"		"{red}Tank {default}— Νεκρός. {olive}Επαναλαμβάνεται η βαθμολόγηση απόστασης{default}!"
+	}
+
+	"saferoom"
+	{
+		"el"		"{red}Οι επιζώντες έφτασαν στο ασφαλές δωμάτιο{default}. {olive}Επαναλαμβάνεται η βαθμολόγηση απόστασης{default}!"
+	}
+}

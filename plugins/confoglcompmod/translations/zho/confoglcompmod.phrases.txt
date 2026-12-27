@@ -1,0 +1,90 @@
+"Phrases"
+{
+	"ModeLoading"
+	{
+		"zho"		"Confogl 正在載入遊戲模式。請稍後重新連線。"
+	}
+
+	"MatchLoaded"
+	{
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 比賽模式已載入！"
+	}
+
+	"ChangingMap"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 正在切換地圖：{green}{1}{default}！"
+	}
+
+	"RestartingMap"
+	{
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 正在重啟地圖！"
+	}
+
+	"ManagerRequired"
+	{
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 載入或切換比賽模式需要{olive}plugin_manager.smx{default}。"
+	}
+
+	"MatchUnloaded"
+	{
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 比賽模式已停用！"
+	}
+
+	"LoadingProfile"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 正在載入「{olive}{1}{default}」。"
+	}
+
+	"ProfileUsage"
+	{
+		"zho"		"[Confogl] 請輸入比賽設定名，地圖名可選。"
+	}
+
+	"ProfileNotFound"
+	{
+		"#format"	"{1:s}"
+		"zho"		"[Confogl] 找不到比賽設定「{1}」！"
+	}
+
+	"MapNotFound"
+	{
+		"#format"	"{1:s}"
+		"zho"		"[Confogl] 找不到地圖{1}！"
+	}
+
+	"LobbyUnreserved"
+	{
+		"zho"		"[Confogl] 已取消大廳預留。"
+	}
+
+	"TrackingInactive"
+	{
+		"zho"		"[Confogl] 伺服器 CVar 監控未開啟。"
+	}
+
+	"TrackedCount"
+	{
+		"#format"	"{1:d}"
+		"zho"		"[Confogl] 伺服器強制執行的 CVar（共{1}項）"
+	}
+
+	"TrackedValues"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"[Confogl] 伺服器 CVar：{1}，目標值：{2}，目前值：{3}"
+	}
+
+	"MoreCVars"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"[Confogl] 檢視更多 CVar 請使用 {1} {2}"
+	}
+
+	"TrackedChanged"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"{blue}[{default}Confogl{blue}]{default} 監控中的伺服器 CVar 「{green}{1}{default}」已從「{blue}{2}{default}」變為「{blue}{3}{default}」！"
+	}
+}

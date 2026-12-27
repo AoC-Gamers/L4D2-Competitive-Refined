@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sk"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"sk"		"{red}Plugin: Vypnuté{default}"
+	}
+
+	"NoConsole"
+	{
+		"sk"		"Tento príkaz nemožno použiť z serverovej konzole."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"sk"		"Confogl: {red}Nie je k dispozícii{default}."
+	}
+
+	"CedaGame"
+	{
+		"sk"		"Tento príkaz je počas zápasu vypnutý ({red}cedapug{default})."
+	}
+
+	"Title_Match"
+	{
+		"sk"		"Vyberte herný režim:"
+	}
+
+	"Title_Config"
+	{
+		"sk"		"Výber %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"sk"		"Nenašli sa žiadne konfigurácie pre tento režim."
+	}
+
+	"NoSpec"
+	{
+		"sk"		"Diváci nemôžu začať hlasovanie."
+	}
+
+	"MatchLoaded"
+	{
+		"sk"		"Herný režim je už načítaný!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"sk"		"Nemôžem začať hlasovanie. {red}Nedostatočných hráčov{default} ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"sk"		"Confogl — Načítať konfiguráciu '%s'?"
+	}
+
+	"VoteInProgress"
+	{
+		"sk"		"{red}Hlasovanie už prebieha{default}. Počkajte, prosím: {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"sk"		"Herný režim — Načítava sa…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"sk"		"{red}Nie je načítaný žiadny herný režim{default}."
+	}
+
+	"PlayersConnecting"
+	{
+		"sk"		"Nemôžem začať hlasovanie."
+	}
+
+	"Title_OffConfogl"
+	{
+		"sk"		"Vypnúť Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"sk"		"Confogl — Vypína sa konfigurácia…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"sk"		"Confogl — Zmena konfigurácie → '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"sk"		"Herný režim zmenený…"
+	}
+
+	"VIPOnly"
+	{
+		"sk"		"{green}1v1{default} — Rezervované pre VIP hráčov"
+	}
+
+	"MatchVoteDesc"
+	{
+		"sk"		"Hlasovanie\n{blue}Herný režim{default}: {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"sk"		"Späť"
+	}
+
+	"PanelClose"
+	{
+		"sk"		"Zavrieť"
+	}
+
+	"VIPNotAvailable"
+	{
+		"sk"		"VIP: {red}Režim nedostupný{default}."
+	}
+}

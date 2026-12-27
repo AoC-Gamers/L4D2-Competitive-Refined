@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SI"
+	{
+		"el"		"SI: "
+	}
+
+	"SpecialInfected"
+	{
+		"el"		"Ειδικοί μολυσμένοι: "
+	}
+}

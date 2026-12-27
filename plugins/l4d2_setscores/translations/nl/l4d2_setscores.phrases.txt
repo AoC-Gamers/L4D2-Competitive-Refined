@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"nl"		"De scores kunnen alleen worden gewijzigd voordat de ronde begint (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"nl"		"Gebruik: sm_setscores <Overlevenden> <Geïnfecteerden>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"nl"		"Toeschouwers kunnen niet stemmen over de scores."
+	}
+
+	"TooFewPlayers"
+	{
+		"nl"		"Kan geen stemming starten."
+	}
+
+	"VoteUnavailable"
+	{
+		"nl"		"Score — Stemming is momenteel niet beschikbaar."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"nl"		"{default}Score: {olive}{1} {default}({green}Overlevenden{default}) - {olive}{2} {default}({green}Geïnfecteerden{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"nl"		"{default}Stemming · Resultaat: {olive}{1} {default}({green}Overlevenden{default}) - {olive}{2} {default}({green}Geïnfecteerden{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"nl"		"Verander de score: {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"nl"		"Aanpassing van de scores…"
+	}
+}

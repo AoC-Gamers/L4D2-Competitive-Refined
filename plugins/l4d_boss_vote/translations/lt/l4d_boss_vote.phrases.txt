@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"lt"		"Tank/Witch — Balsavimas šioje žemėlapyje neįmanomas."
+	}
+
+	"Available"
+	{
+		"lt"		"Tank/Witch — Balsavimas gali būti atliekamas tik prieš pradedant raundą (ReadyUp)."
+	}
+
+	"FirstRound"
+	{
+		"lt"		"Tank/Witch — Balsavimas gali būti atliekamas tik pirmame karto raunde."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"lt"		"Tank/Witch — Žiūrovai negali balsuoti."
+	}
+
+	"CannotBeCalled"
+	{
+		"lt"		"Tank/Witch — Balsavimas šiuo metu nėra prieinamas."
+	}
+
+	"Usage"
+	{
+		"lt"		"Naudojimas: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"lt"		"{default}\"{blue}0{default}\" = {olive}Išjungta{default}, \"{blue}-1{default}\" = {olive}Nekeisti{default}."
+	}
+
+	"Invalid"
+	{
+		"lt"		"{olive}Nereikšmingi procentai{default}."
+	}
+
+	"TankStatic"
+	{
+		"lt"		"Tank — Šiame žemėlapyje atsiradimo vieta fiksuota."
+	}
+
+	"WitchStatic"
+	{
+		"lt"		"Witch — Šiame žemėlapyje atsiradimo vieta fiksuota."
+	}
+
+	"TankBanned"
+	{
+		"lt"		"Tank — {blue}Šis procentinis dydis neleidžiama{default}."
+	}
+
+	"WitchBanned"
+	{
+		"lt"		"Witch — {blue}Šis procentinis dydis neleidžiama{default}."
+	}
+
+	"SetBosses"
+	{
+		"lt"		"Atsiradimo vietos — Tank: %s, Witch: %s?"
+	}
+
+	"SetTank"
+	{
+		"lt"		"Atsiradimo vietos — Tank: %s, Witch: Išjungta?"
+	}
+
+	"SetOnlyTank"
+	{
+		"lt"		"Atsiradimo vieta — Tank: %s?"
+	}
+
+	"SetWitch"
+	{
+		"lt"		"Atsiradimo vietos — Tank: Išjungta, Witch: %s?"
+	}
+
+	"SetOnlyWitch"
+	{
+		"lt"		"Atsiradimo vieta — Witch: %s?"
+	}
+
+	"SetBossesDisabled"
+	{
+		"lt"		"Išjungti (Tank/Witch)?"
+	}
+
+	"SetTankDisabled"
+	{
+		"lt"		"Išjungti (Tank)?"
+	}
+
+	"SetWitchDisabled"
+	{
+		"lt"		"Išjungti (Witch)?"
+	}
+
+	"OnlyReadyUp"
+	{
+		"lt"		"Balsavimas gali būti atliekamas tik prieš pradedant raundą (ReadyUp)."
+	}
+
+	"SettingBoss"
+	{
+		"lt"		"Tank/Witch — Atsiradimo vietos…"
+	}
+
+	"SettingTank"
+	{
+		"lt"		"Tank — Atsiradimo vieta…"
+	}
+
+	"SettingWitch"
+	{
+		"lt"		"Witch — Atsiradimo vieta…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"lt"		"Tank/Witch — Išjungta…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"lt"		"Šioje žemėlapyje komandos nėra."
+	}
+
+	"TankSpawnStatic"
+	{
+		"lt"		"Tank — Šiame žemėlapyje atsiradimo vieta fiksuota."
+	}
+
+	"PercentageInvalid"
+	{
+		"lt"		"{blue}Negaliojantis procentinis dydis{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"lt"		"{blue}Šis procentinis dydis neleidžiama{default}."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"lt"		"Tank — Atsiradimo vieta: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"lt"		"Witch — Šiame žemėlapyje atsiradimo vieta fiksuota."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"lt"		"Witch — Atsiradimo vieta: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"VoteInGame"
+	{
+		"lt"		"[Boss Vote] Naudokite šią komandą žaidime."
+	}
+}

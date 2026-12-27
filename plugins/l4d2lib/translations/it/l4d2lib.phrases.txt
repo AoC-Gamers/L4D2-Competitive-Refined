@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"it"		"[MI] MapInfo: Non disponibile."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"it"		"[MI] Aggiornato: {1}."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"it"		"[MI] Impossibile salvare: {1}."
+	}
+
+	"PositionInGame"
+	{
+		"it"		"Questo comando salva la tua posizione."
+	}
+
+	"PointLocation"
+	{
+		"it"		"[MI] Andare ai kit di pronto soccorso e specificare il tipo di posizione: start_point / end_point"
+	}
+
+	"StartDistance"
+	{
+		"it"		"[MI] Spostarsi a pochi passi dai kit di pronto soccorso e ripetere il comando per impostare la distanza (start_dist)."
+	}
+
+	"EndDistance"
+	{
+		"it"		"[MI] Vai al punto più lontano della stanza sicura e ripeti il comando per impostare la distanza (end_dist)."
+	}
+
+	"PointType"
+	{
+		"it"		"Indicare il tipo di localizzazione: start_point, end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"it"		"[MI] Vai al punto più lontano della stanza sicura e ripeti il comando per impostare la distanza (start_extra_dist)."
+	}
+}

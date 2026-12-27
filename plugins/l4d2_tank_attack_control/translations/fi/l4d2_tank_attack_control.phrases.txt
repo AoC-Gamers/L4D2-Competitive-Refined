@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Title"
+	{
+		"fi"		"{blue}[{default}Tank · Kivet{blue}]"
+	}
+
+	"Reload"
+	{
+		"fi"		"{olive}Lataa{default}/{olive}!overhand{default} = {blue}Overhand ×2{default}"
+	}
+
+	"Use"
+	{
+		"fi"		"{olive}Käyttö{default}/{olive}!underhand{default} = {blue}Underhand{default}"
+	}
+
+	"M2"
+	{
+		"fi"		"{olive}M2{default}/{olive}!overonehand{default} = {blue}Overhand ×1{default}"
+	}
+}

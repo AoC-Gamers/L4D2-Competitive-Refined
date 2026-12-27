@@ -1,0 +1,1063 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ro"		"[{olive}Stats{default}]"
+	}
+
+	"PinDamageReport"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"ro"		"Daune → {red}{1}{default} ({2}): {green}{3}{default}."
+	}
+
+	"StatsUnavailable"
+	{
+		"ro"		"Statisticile rundei nu sunt încă disponibile."
+	}
+
+	"CompetitiveCommandOnly"
+	{
+		"ro"		"Disponibil numai în aceste moduri: Versus / Scavenge."
+	}
+
+	"RoundSnapshotUnavailable"
+	{
+		"ro"		"Nu există date salvate pentru rundă."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"ro"		"Informaţia a fost trimisă pe consola dvs."
+	}
+
+	"HelpHeader"
+	{
+		"ro"		"==== L4D2 Player Stats — Ajutor ===="
+	}
+
+	"HelpCoreOnly"
+	{
+		"ro"		"PlayerStats — Comenzile principale:"
+	}
+
+	"HelpCommandMVPCurrent"
+	{
+		"ro"		"sm_stats_mvp - MVP · Rundă."
+	}
+
+	"HelpCommandMVPRank"
+	{
+		"ro"		"sm_stats_rank - Clasificarea ta şi clasamentul mondial."
+	}
+
+	"HelpCommandMVPAcc"
+	{
+		"ro"		"sm_stats_acc - Precizie (Rundă)."
+	}
+
+	"HelpCommandMVPUtils"
+	{
+		"ro"		"sm_stats_utils - Molotov / Bile / Pipe."
+	}
+
+	"HelpCommandMVPItems"
+	{
+		"ro"		"sm_stats_items - Rundă · Obiect."
+	}
+
+	"HelpCommandMVPSupport"
+	{
+		"ro"		"sm_stats_support - Echipa de sprijin în această rundă."
+	}
+
+	"HelpCommandMVPScavenge"
+	{
+		"ro"		"sm_stats_scavenge - Scavenge · Rundă (Scor, Timp)."
+	}
+
+	"HelpCommandMVPInfect"
+	{
+		"ro"		"sm_stats_infect - SI · Pins / Support."
+	}
+
+	"HelpCommandMVPTank"
+	{
+		"ro"		"sm_stats_tank - Tank · Daune, Timp."
+	}
+
+	"HelpCommandMVPHelp"
+	{
+		"ro"		"sm_stats_help - Arată acest ajutor în consola."
+	}
+
+	"HelpOptionalSeries"
+	{
+		"ro"		"Plugin opțional: l4d2_player_stats_series (sm_stats_series)."
+	}
+
+	"ModeNameUnknown"
+	{
+		"ro"		"Necunoscut"
+	}
+
+	"ModeNameCoop"
+	{
+		"ro"		"Coop"
+	}
+
+	"ModeNameVersus"
+	{
+		"ro"		"Versus"
+	}
+
+	"ModeNameScavenge"
+	{
+		"ro"		"Scavenge"
+	}
+
+	"ModeNameSurvival"
+	{
+		"ro"		"Survival"
+	}
+
+	"RoundMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ro"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Daune → SI [{green}{3}%%{blue}]"
+	}
+
+	"RoundMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ro"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Eliminări) [{green}{3}%%{blue}]."
+	}
+
+	"RoundLVPFF"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ro"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"RoundNoFF"
+	{
+		"ro"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+	}
+
+	"RoundMVPInfected"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ro"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+	}
+
+	"RoundSupportInfected"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ro"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Deteriorarea prin acid."
+	}
+
+	"YourRankDamage"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ro"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Daune [{green}{3}%%{blue}]."
+	}
+
+	"YourRankCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ro"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Eliminări) [{green}{3}%%{blue}]."
+	}
+
+	"YourRankFF"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ro"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"HistoryTitleCampaignMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ro"		"{1} - Campaign -- Încercări {2} -- {3}"
+	}
+
+	"HistoryTitleCampaignAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ro"		"{1} - Campaign -- Încercări {2} -- Toate hărțile"
+	}
+
+	"HistoryTitleSeriesMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ro"		"{1} - Rundă · Abilități -- Serial {2} -- {3}"
+	}
+
+	"HistoryTitleSeriesAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ro"		"{1} - Rundă · Abilități -- Serial {2} -- Toate hărțile"
+	}
+
+	"HistoryTitleScavengeMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ro"		"{1} - Scavenge · Timp -- Match {2} -- {3}"
+	}
+
+	"HistoryTitleScavengeAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ro"		"{1} - Scavenge · Timp -- Match {2} -- Toate hărțile"
+	}
+
+	"HistoryTitleSurvivalMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ro"		"{1} - Survival · Încercări · Abilități -- Set {2} -- {3}"
+	}
+
+	"HistoryTitleSurvivalAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ro"		"{1} - Survival · Încercări · Abilități -- Set {2} -- Toate hărțile"
+	}
+
+	"HistoryTitleSessionMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ro"		"{1} - Rundă · Abilități -- Sesiune {2} -- {3}"
+	}
+
+	"HistoryTitleSessionAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ro"		"{1} - Rundă · Abilități -- Sesiune {2} -- Toate hărțile"
+	}
+
+	"HistorySummaryCampaign"
+	{
+		"#format"	"{1:d}"
+		"ro"		"Înregistrări din campanie: {1}"
+	}
+
+	"HistorySummarySeries"
+	{
+		"#format"	"{1:d}"
+		"ro"		"Serial · Rundă: {1}"
+	}
+
+	"HistorySummaryScavenge"
+	{
+		"#format"	"{1:d}"
+		"ro"		"Scavenge · Jumătăţile jucate: {1}"
+	}
+
+	"HistorySummarySurvival"
+	{
+		"#format"	"{1:d},{2:s}"
+		"ro"		"Survival · Încercări: {1} | Cel mai bun moment: {2}"
+	}
+
+	"HistorySummaryGeneric"
+	{
+		"#format"	"{1:d}"
+		"ro"		"Intrări în istorie: {1}"
+	}
+
+	"HistoryCampaignScore"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ro"		"Scorul campaniei A/B: {1} / {2}"
+	}
+
+	"PanelTitleAccuracyStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ro"		"{1} - Precizie -- Rundă {2}"
+	}
+
+	"PanelLegendAccuracyHitsShotsPercent"
+	{
+		"ro"		"Ajutor: Lovituri/Focuri %"
+	}
+
+	"PanelTitleMolotovStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ro"		"{1} - Molotov -- Rundă {2}"
+	}
+
+	"PanelTitleBileStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ro"		"{1} - Bile -- Rundă {2}"
+	}
+
+	"PanelTitlePipeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ro"		"{1} - Pipe Bomb -- Rundă {2}"
+	}
+
+	"PanelTitleInfectedGrab"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ro"		"{1} - SI · Pins -- Rundă {2}"
+	}
+
+	"PanelTotalsInfectedGrab"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ro"		"Totalul: DMG {1} | Limbi {2} | Pins {3}"
+	}
+
+	"PanelTitleInfectedSupport"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ro"		"{1} - SI · Sprijin -- Rundă {2}"
+	}
+
+	"PanelTitleSiKillAssistBreakdown"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ro"		"{1} - SI · Eliminări/Asistare -- Rundă {2}"
+	}
+
+	"PanelTitleBossDamageDetail"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ro"		"{1} - Daune → Tank/Witch -- Rundă {2}"
+	}
+
+	"PanelTotalsInfectedSupport"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ro"		"Totalul: Boomer · Lovituri {1} | Deteriorarea prin acid {2}"
+	}
+
+	"PanelTitleTankStats"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ro"		"{1} - Tank · Sesiune {3} -- Rundă {2}"
+	}
+
+	"PanelTotalsTank"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ro"		"Totalul: DMG {1} | Incaps {2} | Decese {3}"
+	}
+
+	"PanelTitleConsumableStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ro"		"{1} - Consumabile -- Rundă {2}"
+	}
+
+	"PanelTitleSupportStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ro"		"{1} - Sprijin -- Rundă {2}"
+	}
+
+	"PanelTitleScavengeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ro"		"{1} - Scavenge -- Rundă {2}"
+	}
+
+	"PanelTitleGlobalRank"
+	{
+		"#format"	"{1:s}"
+		"ro"		"{1} - Clasificarea globală"
+	}
+
+	"PanelGlobalRankPlayer"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ro"		"Jucător: {1} | Rundă {2}"
+	}
+
+	"PanelTitleRound"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ro"		"{1} - Rundă {2}"
+	}
+
+	"PanelTitleRoundTank"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ro"		"{1} - Rundă {2} | Tank x{3}"
+	}
+
+	"PanelTitleRoundWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ro"		"{1} - Rundă {2} | Witch x{3}"
+	}
+
+	"PanelTitleRoundTankWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:d}"
+		"ro"		"{1} - Rundă {2} | Tank x{3} | Witch x{4}"
+	}
+
+	"PanelTotalsCombat"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"ro"		"Totalul: Dmg {1} | SI K# {2} | CI# {3} | FF dmg {4}"
+	}
+
+	"PanelTotalsMolotov"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ro"		"Totalul: Aruncări {1} | Zombi incendiați {2}"
+	}
+
+	"PanelTotalsBile"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ro"		"Totalul: Aruncări {1} | Jucători · Bile {2} | Tank · Bile {3}"
+	}
+
+	"PanelTotalsPipe"
+	{
+		"#format"	"{1:d}"
+		"ro"		"Totalul: Aruncări {1}"
+	}
+
+	"PanelTotalsConsumables"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"ro"		"Totalul: Pastile# {1} | Adr# {2} | Kits# {3} | Defib# {4}"
+	}
+
+	"PanelTotalsSupport"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ro"		"Totalul: Vindecări# {1} | Ridicări# {2} | Salvare# {3}"
+	}
+
+	"PanelTotalsScavenge"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ro"		"Totalul: Turnate {1} | Scăpate {2} | Distruse {3}"
+	}
+
+	"PanelScavengeGoal"
+	{
+		"#format"	"{1:d}"
+		"ro"		"Obiectiv: {1}"
+	}
+
+	"PanelScavengeHalfFirst"
+	{
+		"ro"		"Prima repriză"
+	}
+
+	"PanelScavengeHalfSecond"
+	{
+		"ro"		"A doua repriză"
+	}
+
+	"PanelScavengeOvertimeYes"
+	{
+		"ro"		"Prelungiri: Da"
+	}
+
+	"PanelScavengeOvertimeNo"
+	{
+		"ro"		"Prelungiri: Nu"
+	}
+
+	"PanelScavengeScoreTiedYes"
+	{
+		"ro"		"Egalitate: Da"
+	}
+
+	"PanelScavengeScoreTiedNo"
+	{
+		"ro"		"Egalitate: Nu"
+	}
+
+	"PanelSupportHeals"
+	{
+		"ro"		"Vindecări"
+	}
+
+	"PanelSupportRevives"
+	{
+		"ro"		"Ridicări"
+	}
+
+	"PanelSupportRescues"
+	{
+		"ro"		"Salvare"
+	}
+
+	"PanelRoundDuration"
+	{
+		"#format"	"{1:s}"
+		"ro"		"Rundă · Timp: {1}"
+	}
+
+	"PanelMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ro"		"CI MVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelFFLVPNone"
+	{
+		"ro"		"FF LVP: Niciunul"
+	}
+
+	"PanelFFLVP"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ro"		"FF LVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ro"		"MVP SI: {1} — {2} Daune → SI [{3}%%]"
+	}
+
+	"ColumnRound"
+	{
+		"ro"		"Rundă"
+	}
+
+	"ColumnRun"
+	{
+		"ro"		"Încercări"
+	}
+
+	"ColumnMap"
+	{
+		"ro"		"Hartă"
+	}
+
+	"ColumnTime"
+	{
+		"ro"		"Timp"
+	}
+
+	"ColumnSIKills"
+	{
+		"ro"		"SI K"
+	}
+
+	"ColumnCommon"
+	{
+		"ro"		"CI · Eliminări"
+	}
+
+	"ColumnSpecialInfected"
+	{
+		"ro"		"Infectați speciali"
+	}
+
+	"ColumnCommonInfected"
+	{
+		"ro"		"Infectați obișnuiți"
+	}
+
+	"ColumnFriendlyFire"
+	{
+		"ro"		"Foc prietenos"
+	}
+
+	"PanelLegendDamageKill"
+	{
+		"ro"		"Ajutor: DMG/Eliminări"
+	}
+
+	"PanelLegendSiDamageKillBossDamageShots"
+	{
+		"ro"		"Ajutor: SI=DMG/Eliminări, Tank/Witch=DMG/Focuri"
+	}
+
+	"PanelLegendBossDamageHit"
+	{
+		"ro"		"Ajutor: Tank/Witch=DMG/Lovituri"
+	}
+
+	"PanelLegendDamageShots"
+	{
+		"ro"		"Ajutor: DMG/Focuri"
+	}
+
+	"PanelLegendDamageKillAssistDamage"
+	{
+		"ro"		"Ajutor: DMG/Eliminări/Asistare·DMG"
+	}
+
+	"ColumnDeaths"
+	{
+		"ro"		"Decese"
+	}
+
+	"ColumnIncaps"
+	{
+		"ro"		"Incaps"
+	}
+
+	"ColumnKits"
+	{
+		"ro"		"Seturi de prim ajutor"
+	}
+
+	"ColumnPills"
+	{
+		"ro"		"Pastile"
+	}
+
+	"ColumnRestarts"
+	{
+		"ro"		"Reînceperi"
+	}
+
+	"ColumnPlayer"
+	{
+		"ro"		"Jucător"
+	}
+
+	"ColumnAI"
+	{
+		"ro"		"AI"
+	}
+
+	"ColumnMetric"
+	{
+		"ro"		"Stat"
+	}
+
+	"ColumnCount"
+	{
+		"ro"		"Aruncări"
+	}
+
+	"ColumnTotal"
+	{
+		"ro"		"În total"
+	}
+
+	"ColumnPoured"
+	{
+		"ro"		"Turnate"
+	}
+
+	"ColumnDropped"
+	{
+		"ro"		"Scăpate"
+	}
+
+	"ColumnDestroyed"
+	{
+		"ro"		"Distruse"
+	}
+
+	"ColumnIgnited"
+	{
+		"ro"		"Zombi incendiați"
+	}
+
+	"ColumnSmoker"
+	{
+		"ro"		"Smoker"
+	}
+
+	"ColumnHunter"
+	{
+		"ro"		"Hunter"
+	}
+
+	"ColumnJockey"
+	{
+		"ro"		"Jockey"
+	}
+
+	"ColumnCharger"
+	{
+		"ro"		"Charger"
+	}
+
+	"ColumnTongues"
+	{
+		"ro"		"Smoker · Pull"
+	}
+
+	"ColumnPounces"
+	{
+		"ro"		"Pounces"
+	}
+
+	"ColumnRides"
+	{
+		"ro"		"Jockey · Ride"
+	}
+
+	"ColumnBoomerHits"
+	{
+		"ro"		"Boomer Lovituri"
+	}
+
+	"ColumnSpit"
+	{
+		"ro"		"Spit"
+	}
+
+	"ColumnShotgun"
+	{
+		"ro"		"Shotgun"
+	}
+
+	"ColumnSmgRifle"
+	{
+		"ro"		"SMG/Rf"
+	}
+
+	"ColumnSmgGroup"
+	{
+		"ro"		"SMGs"
+	}
+
+	"ColumnRifleGroup"
+	{
+		"ro"		"Rifles"
+	}
+
+	"ColumnSniper"
+	{
+		"ro"		"Sniper"
+	}
+
+	"ColumnPistol"
+	{
+		"ro"		"Pistol"
+	}
+
+	"ColumnShotgunTotal"
+	{
+		"ro"		"În total · Shotgun"
+	}
+
+	"ColumnSmgTotal"
+	{
+		"ro"		"În total · SMG"
+	}
+
+	"ColumnRifleTotal"
+	{
+		"ro"		"În total · Rifles"
+	}
+
+	"ColumnSniperTotal"
+	{
+		"ro"		"În total · Sniper"
+	}
+
+	"ColumnPistolTotal"
+	{
+		"ro"		"În total · Pistol"
+	}
+
+	"ColumnMolo"
+	{
+		"ro"		"Molo"
+	}
+
+	"ColumnPipe"
+	{
+		"ro"		"Pipe"
+	}
+
+	"ColumnBile"
+	{
+		"ro"		"Bile"
+	}
+
+	"ColumnIgn"
+	{
+		"ro"		"Ign"
+	}
+
+	"ColumnPlayers"
+	{
+		"ro"		"Jucători · Bile"
+	}
+
+	"ColumnTank"
+	{
+		"ro"		"Tank"
+	}
+
+	"ColumnTanksBiled"
+	{
+		"ro"		"Tank · Bile"
+	}
+
+	"ColumnAdr"
+	{
+		"ro"		"Adr"
+	}
+
+	"ColumnDefib"
+	{
+		"ro"		"Defib"
+	}
+
+	"ColumnHeals"
+	{
+		"ro"		"Vindecări"
+	}
+
+	"ColumnRev"
+	{
+		"ro"		"Ridicări"
+	}
+
+	"ColumnResc"
+	{
+		"ro"		"Salvare"
+	}
+
+	"ColumnDamage"
+	{
+		"ro"		"DMG"
+	}
+
+	"ColumnDamageShort"
+	{
+		"ro"		"Dmg"
+	}
+
+	"ColumnSI"
+	{
+		"ro"		"SI"
+	}
+
+	"ColumnWitch"
+	{
+		"ro"		"Witch"
+	}
+
+	"ColumnCI"
+	{
+		"ro"		"CI"
+	}
+
+	"ColumnFF"
+	{
+		"ro"		"FF"
+	}
+
+	"ColumnWipe"
+	{
+		"ro"		"Wipe"
+	}
+
+	"ColumnPunches"
+	{
+		"ro"		"Punch"
+	}
+
+	"ColumnRocks"
+	{
+		"ro"		"Bolovani"
+	}
+
+	"ColumnHittables"
+	{
+		"ro"		"Hittables"
+	}
+
+	"ColumnSIRank"
+	{
+		"ro"		"SI Rank"
+	}
+
+	"ColumnCIRank"
+	{
+		"ro"		"CI Rank"
+	}
+
+	"ColumnFFRank"
+	{
+		"ro"		"FF Rank"
+	}
+
+	"DuelOnly"
+	{
+		"ro"		"1v1 — Rapoartele sunt dezactivate în acest mod."
+	}
+
+	"DuelHelp"
+	{
+		"ro"		"!skeets - 1v1: Eliminări, Skeets, Deadstops, Precizie."
+	}
+
+	"DuelTagKills"
+	{
+		"ro"		"{green}Eliminări{default}:"
+	}
+
+	"DuelTagSkeet"
+	{
+		"ro"		"{green}Skeet{default}:"
+	}
+
+	"DuelTagAcc"
+	{
+		"ro"		"{green}Precizie{default}:"
+	}
+
+	"DuelDamageKillsCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ro"		"{olive}{1}{default} Daune | {olive}{2}{default} Eliminări | {olive}{3}{default} CI"
+	}
+
+	"DuelDamageKills"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ro"		"{olive}{1}{default} Daune | {olive}{2}{default} Eliminări"
+	}
+
+	"DuelKillsCommon"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ro"		"{olive}{1}{default} Eliminări | {olive}{2}{default} CI"
+	}
+
+	"DuelKills"
+	{
+		"#format"	"{1:d}"
+		"ro"		"{olive}{1}{default} Eliminări"
+	}
+
+	"DuelSkeets"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ro"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+	}
+
+	"DuelShots"
+	{
+		"#format"	"{1:d}"
+		"ro"		"toate fotografiile ({blue}{1}%%{default})"
+	}
+
+	"DuelPellets"
+	{
+		"#format"	"{1:d}"
+		"ro"		" | Shotgun ({blue}{1}%%{default})"
+	}
+
+	"DuelMelee"
+	{
+		"#format"	"{1:d}"
+		"ro"		" | melee ({blue}{1}%%{default})"
+	}
+
+	"DuelNoShots"
+	{
+		"ro"		"Fără focuri de armă"
+	}
+
+	"WeaponUnknown"
+	{
+		"ro"		"Necunoscut"
+	}
+
+	"WeaponPump"
+	{
+		"ro"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"ro"		"Auto Shotgun"
+	}
+
+	"WeaponChrome"
+	{
+		"ro"		"Chrome"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"ro"		"SPAS Shotgun"
+	}
+
+	"WeaponUzi"
+	{
+		"ro"		"Uzi"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"ro"		"Silenced SMG"
+	}
+
+	"WeaponMP5"
+	{
+		"ro"		"MP5"
+	}
+
+	"WeaponM16"
+	{
+		"ro"		"M-16"
+	}
+
+	"WeaponAK47"
+	{
+		"ro"		"AK-47"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"ro"		"Desert Rifle"
+	}
+
+	"WeaponSG552"
+	{
+		"ro"		"SG552"
+	}
+
+	"WeaponM60"
+	{
+		"ro"		"M60"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"ro"		"Hunting Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"ro"		"Military Sniper"
+	}
+
+	"WeaponAWP"
+	{
+		"ro"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"ro"		"Scout"
+	}
+
+	"WeaponPistol"
+	{
+		"ro"		"Pistol"
+	}
+
+	"WeaponMagnum"
+	{
+		"ro"		"Magnum"
+	}
+}

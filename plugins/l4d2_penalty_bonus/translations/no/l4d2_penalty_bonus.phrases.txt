@@ -1,0 +1,31 @@
+"Phrases"
+{
+	"RoundExtra"
+	{
+		"#format"	"{1:i}"
+		"no"		"Runde {olive}{1}{default} — Ekstra bonus"
+	}
+
+	"CurrentExtra"
+	{
+		"no"		"Bonus (+)"
+	}
+
+	"DefibPenalty"
+	{
+		"#format"	"{1:d}"
+		"no"		" (- {green}{1}{default} Straff for defibrillator)"
+	}
+
+	"ExtraSet"
+	{
+		"#format"	"{1:i}"
+		"no"		"Ekstra bonus: {green}{1}{default}"
+	}
+
+	"ExtraChange"
+	{
+		"#format"	"{1:s},{2:i}"
+		"no"		"Ekstra bonus: {1}{green}{2}{default}"
+	}
+}

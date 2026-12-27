@@ -1,5 +1,9 @@
 # Scavenge Rounds changelog
 
+## 1.0.8 — 2026-12-26
+
+- Add 27 languages for all 12 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 1.0.7 — 2026-12-26
 
 - Resolve the vote result in the server language before displaying the shared panel.

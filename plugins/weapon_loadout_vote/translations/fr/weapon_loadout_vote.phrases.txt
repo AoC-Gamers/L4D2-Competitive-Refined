@@ -1,0 +1,128 @@
+"Phrases"
+{
+	"FirstReadyOnly"
+	{
+		"fr"		"{blue}[{green}Zone{blue}]{default}: Le vote ne peut être lancé que pendant le premier ReadyUp de la manche."
+	}
+
+	"VoteBusy"
+	{
+		"fr"		"Le vote n'est pas disponible, réessayez dans quelques secondes."
+	}
+
+	"FullTeams"
+	{
+		"fr"		"{blue}[{green}Zone{blue}]{default}: Les deux équipes doivent être pleines."
+	}
+
+	"VoteExpired"
+	{
+		"fr"		"{blue}[{green}Zone{blue}]{default}: Le vote n’a pas abouti avant la fin du ReadyUp."
+	}
+
+	"WelcomeHunters"
+	{
+		"fr"		"{blue}[{green}Zone{blue}]{default}: Bienvenue à {blue}Zone{green}Hunters{default}."
+	}
+
+	"ModeHint"
+	{
+		"fr"		"{blue}[{green}Zone{blue}]{default}: Voter sur les armes dans le chat: {olive}!mode{default}"
+	}
+
+	"HuntersTitle"
+	{
+		"fr"		"Hunters vs ???"
+	}
+
+	"WeaponQuestion"
+	{
+		"#format"	"{1:s}"
+		"fr"		"Donnez ces armes aux survivants: {1}?"
+	}
+
+	"WeaponsSet"
+	{
+		"fr"		"Les armes des survivants sélectionnées!"
+	}
+
+	"MenuPump"
+	{
+		"fr"		"Pump Shotgun"
+	}
+
+	"VotePump"
+	{
+		"fr"		"Pump Shotguns"
+	}
+
+	"MenuChrome"
+	{
+		"fr"		"Chrome Shotgun"
+	}
+
+	"VoteChrome"
+	{
+		"fr"		"Chrome Shotguns"
+	}
+
+	"MenuUzi"
+	{
+		"fr"		"Uzi"
+	}
+
+	"VoteUzi"
+	{
+		"fr"		"Uzis"
+	}
+
+	"MenuSilenced"
+	{
+		"fr"		"Silenced Uzi"
+	}
+
+	"VoteSilenced"
+	{
+		"fr"		"Silenced Uzis"
+	}
+
+	"MenuScout"
+	{
+		"fr"		"Scout"
+	}
+
+	"VoteScout"
+	{
+		"fr"		"Scouts"
+	}
+
+	"MenuAWP"
+	{
+		"fr"		"AWP"
+	}
+
+	"VoteAWP"
+	{
+		"fr"		"AWPs"
+	}
+
+	"MenuGrenade"
+	{
+		"fr"		"Lance-grenades"
+	}
+
+	"VoteGrenade"
+	{
+		"fr"		"Lance-grenades"
+	}
+
+	"MenuDeagle"
+	{
+		"fr"		"Deagle"
+	}
+
+	"VoteDeagle"
+	{
+		"fr"		"Deagles"
+	}
+}

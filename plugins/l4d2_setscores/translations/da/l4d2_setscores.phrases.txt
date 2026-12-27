@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"da"		"Resultaterne kan kun ændres, før runden begynder (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"da"		"Brug: sm_setscores <Overlevende> <Smittede>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"da"		"Tilskuerne kan ikke stemme om resultaterne."
+	}
+
+	"TooFewPlayers"
+	{
+		"da"		"Kan ikke starte en afstemning."
+	}
+
+	"VoteUnavailable"
+	{
+		"da"		"Resultat — Afstemning er ikke tilgængelig."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"da"		"{default}Resultat: {olive}{1} {default}({green}Overlevende{default}) - {olive}{2} {default}({green}Smittede{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"da"		"{default}Afstemning · Resultat: {olive}{1} {default}({green}Overlevende{default}) - {olive}{2} {default}({green}Smittede{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"da"		"Ændre scoren: {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"da"		"Opdatering af score…"
+	}
+}

@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"de"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— Weggeworfen wegen Betrugs (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"de"		"Weggeworfen wegen Betrugs."
+	}
+
+	"TextureMissing"
+	{
+		"de"		"fehlende Clientvariable: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"de"		"Ungültiger zurückgegebener Wert für mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"de"		"Ihr Kunde blockiert Abfragen für mat_texture_list."
+	}
+}

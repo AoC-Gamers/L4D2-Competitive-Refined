@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"th"		"Scavenge — โหวต (รอบ): ปิด"
+	}
+
+	"IsScavengeMode"
+	{
+		"th"		"คําสั่งนี้ใช้ได้ใน Scavenge."
+	}
+
+	"RoundsEquals"
+	{
+		"th"		"รอบ ×: %d"
+	}
+
+	"GameMode"
+	{
+		"th"		"คําสั่งนี้ใช้ได้ใน Scavenge."
+	}
+
+	"InvalidRounds"
+	{
+		"th"		"จํานวนกระสุนที่ไม่ถูกต้อง (1, 3, 5)."
+	}
+
+	"VoteSpect"
+	{
+		"th"		"ผู้ชมไม่สามารถโหวตจํานวนรอบ."
+	}
+
+	"VoteInProgress"
+	{
+		"th"		"การโหวตกําลังดําเนินอยู่."
+	}
+
+	"MatchInProgress"
+	{
+		"th"		"คุณไม่สามารถเริ่มการโหวตระหว่างการแข่งขัน."
+	}
+
+	"Question"
+	{
+		"th"		"เปลี่ยนจํานวนกระสุน → %d?"
+	}
+
+	"VotePassed"
+	{
+		"th"		"เปลี่ยนจํานวนกระสุน…"
+	}
+
+	"MatchRestarted"
+	{
+		"th"		"การแข่งขันจะเริ่มใหม่ใน: {blue}%d{default}"
+	}
+}

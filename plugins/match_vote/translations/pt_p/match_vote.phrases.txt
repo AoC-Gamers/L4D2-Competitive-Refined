@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt_p"		"{default}[{olive}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"pt_p"		"O plugin está {red}desativado{default}."
+	}
+
+	"NoConsole"
+	{
+		"pt_p"		"Este comando não pode ser usado pela consola."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"pt_p"		"{default}O Confogl {red}não está disponível{default}."
+	}
+
+	"CedaGame"
+	{
+		"pt_p"		"Este comando não está disponível em {red}partidas de CedaPug{default}."
+	}
+
+	"Title_Match"
+	{
+		"pt_p"		"Seleciona o modo de partida:"
+	}
+
+	"Title_Config"
+	{
+		"pt_p"		"Seleciona o tipo %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"pt_p"		"Nenhuma config disponível para este modo."
+	}
+
+	"NoSpec"
+	{
+		"pt_p"		"Espectadores não podem iniciar votações."
+	}
+
+	"MatchLoaded"
+	{
+		"pt_p"		"Já há um modo competitivo carregado!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"pt_p"		"{red}Faltam jogadores{default} para iniciar a votação ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"pt_p"		"Carregar a config '%s' do Confogl?"
+	}
+
+	"VoteInProgress"
+	{
+		"pt_p"		"{red}Votação em andamento{default}. Espera {green}%d s{default}."
+	}
+
+	"VotePass_Loading"
+	{
+		"pt_p"		"A carregar o modo competitivo..."
+	}
+
+	"MatchNotLoaded"
+	{
+		"pt_p"		"{red}Nenhum modo competitivo{default} carregado."
+	}
+
+	"PlayersConnecting"
+	{
+		"pt_p"		"Espera que todos se liguem para iniciar a votação."
+	}
+
+	"Title_OffConfogl"
+	{
+		"pt_p"		"Desativar o Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"pt_p"		"A desativar o Confogl..."
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"pt_p"		"Mudar a config do Confogl para '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"pt_p"		"Modo de partida alterado..."
+	}
+
+	"VIPOnly"
+	{
+		"pt_p"		"O modo {green}1v1{default} é exclusivo para {blue}VIPs{default}."
+	}
+
+	"MatchVoteDesc"
+	{
+		"pt_p"		"Podes {blue}iniciar uma votação{default}\npara jogar {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"pt_p"		"Voltar"
+	}
+
+	"PanelClose"
+	{
+		"pt_p"		"Sair"
+	}
+
+	"VIPNotAvailable"
+	{
+		"pt_p"		"Modo VIP {red}indisponível{default}."
+	}
+}

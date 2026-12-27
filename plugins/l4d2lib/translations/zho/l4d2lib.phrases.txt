@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"zho"		"[MI] MapInfo 不可用。"
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"zho"		"[MI] 已更新{1}。"
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"zho"		"[MI] 無法寫入{1}。"
+	}
+
+	"PositionInGame"
+	{
+		"zho"		"此命令會儲存你的目前位置，只能在遊戲中使用。"
+	}
+
+	"PointLocation"
+	{
+		"zho"		"移動到急救包處並輸入點位型別（start_point 或 end_point）"
+	}
+
+	"StartDistance"
+	{
+		"zho"		"離開急救包幾步，再次輸入命令設定此處的 start_dist"
+	}
+
+	"EndDistance"
+	{
+		"zho"		"走到安全室最遠處，再次輸入命令設定此處的 end_dist"
+	}
+
+	"PointType"
+	{
+		"zho"		"請輸入點位型別：start_point、end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"zho"		"走到安全室最遠處，再次輸入命令設定此處的 start_extra_dist"
+	}
+}

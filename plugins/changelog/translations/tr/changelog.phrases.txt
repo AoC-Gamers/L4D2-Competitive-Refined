@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ViewChanges"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{blue}[{green}ChangeLog{blue}]{default} Değişim günlüğü: {blue}{1}"
+	}
+}

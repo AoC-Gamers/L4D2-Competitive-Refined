@@ -1,0 +1,66 @@
+"Phrases"
+{
+	"NotifyKey"
+	{
+		"lv"		"Ghost — Izmainīt inficēto klasi: %t."
+	}
+
+	"LimitsUp"
+	{
+		"#format"	"{1:d},{2:d}"
+		"lv"		"Izvēlieties pašreizējo klasi vai pagaidiet. ({1}/{2})"
+	}
+
+	"CooldownWait"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"lv"		"Gaida brīvu vietu: {1} ({2}/{3})"
+	}
+
+	"ClassesUpAllow"
+	{
+		"lv"		"Jūs varat izmantot savu iepriekšējo klasi."
+	}
+
+	"ClassesUpDeny"
+	{
+		"lv"		"Nav pieejamas klases. Izvēlieties savu pašreizējo klasi vai pagaidiet."
+	}
+
+	"NotifyLock"
+	{
+		"#format"	"{1:.0f}"
+		"lv"		"Atlikušais laiks, lai izvēlētos klasi: {1} s."
+	}
+
+	"SwitchLock"
+	{
+		"#format"	"{1:.0f}"
+		"lv"		"Klases izvēle bloķēta ({1} s)."
+	}
+
+	"MELEE"
+	{
+		"lv"		"MELEE"
+	}
+
+	"RELOAD"
+	{
+		"lv"		"Pārlādēt"
+	}
+
+	"ZOOM"
+	{
+		"lv"		"ZOOM"
+	}
+
+	"None"
+	{
+		"lv"		"Nav"
+	}
+
+	"InfectedLimits"
+	{
+		"lv"		"Inficētas klases robežvērtības"
+	}
+}

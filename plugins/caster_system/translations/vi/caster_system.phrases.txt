@@ -1,0 +1,307 @@
+"Phrases"
+{
+	"Prefix"
+	{
+		"vi"		"{blue}[{default}Caster{blue}]{default}"
+	}
+
+	"Use"
+	{
+		"vi"		"Cách dùng"
+	}
+
+	"ForbidAddons"
+	{
+		"vi"		"Các tiện ích bổ sung cho các nhà bình luận: {green}Tắt{default}."
+	}
+
+	"AllowAddons"
+	{
+		"vi"		"Các tiện ích bổ sung cho các nhà bình luận: {green}Bật{default}."
+	}
+
+	"Reconnect"
+	{
+		"vi"		"Kết nối lại với máy chủ trong 3 s."
+	}
+
+	"CasterReconnect"
+	{
+		"vi"		"Kết nối lại để áp dụng các cài đặt mới cho commentator."
+	}
+
+	"CasterPlay"
+	{
+		"vi"		"Bỏ chế độ bình luận trước khi chơi."
+	}
+
+	"UseNoCast"
+	{
+		"vi"		"Bỏ chế độ bình luận: {green}!uncast{default}"
+	}
+
+	"AuthIdError"
+	{
+		"#format"	"{1:s}"
+		"vi"		"ID tài khoản Steam không hợp lệ ({1}). Chờ cho người chơi kết nối hoàn thành."
+	}
+
+	"CasterFound"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Đã đăng ký làm nhà bình luận: {1}"
+	}
+
+	"CasterReg"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Đăng ký làm nhà bình luận: {1}"
+	}
+
+	"CasterRegFrom"
+	{
+		"#format"	"{1:N}"
+		"vi"		"Một người quản trị đã đăng ký bạn làm bình luận viên ({1})."
+	}
+
+	"CasterRegError"
+	{
+		"#format"	"{1:d}"
+		"vi"		"Không thể đăng ký người bình luận này (AccountID: {1})."
+	}
+
+	"WhitelistFound"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Đã được phép bình luận: {1}"
+	}
+
+	"WhitelistReg"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Thêm vào danh sách các nhà bình luận được ủy quyền: {1}"
+	}
+
+	"WhitelistRegFrom"
+	{
+		"#format"	"{1:N}"
+		"vi"		"Một người quản trị đã thêm bạn vào danh sách các nhà bình luận được ủy quyền ({1})."
+	}
+
+	"WhitelistRegError"
+	{
+		"#format"	"{1:d}"
+		"vi"		"Không thể cho phép người bình luận này (AccountID: {1})."
+	}
+
+	"MenuPlayersList"
+	{
+		"vi"		"Chọn một người chơi để đăng ký:"
+	}
+
+	"ListPrinted"
+	{
+		"vi"		"Danh sách đã được gửi đến bảng điều khiển của bạn."
+	}
+
+	"CasterReset"
+	{
+		"vi"		"Danh sách các nhà bình luận đã được xóa."
+	}
+
+	"CasterNoFound"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Không đăng ký làm nhà bình luận: {1}"
+	}
+
+	"CasterRemove"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Bỏ khỏi danh sách các nhà bình luận: {1}"
+	}
+
+	"CasterRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"vi"		"Một người quản trị đã xóa bạn khỏi danh sách bình luận ({1})."
+	}
+
+	"CasterRemoveError"
+	{
+		"#format"	"{1:d}"
+		"vi"		"Không thể xóa commentator này (AccountID: {1})."
+	}
+
+	"WhitelistNoFound"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Không có trong danh sách các nhà bình luận được ủy quyền: {1}"
+	}
+
+	"WhitelistRemove"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Loại bỏ khỏi danh sách các nhà bình luận được ủy quyền: {1}"
+	}
+
+	"WhitelistRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"vi"		"Một người quản trị đã xóa bạn khỏi danh sách các nhà bình luận được ủy quyền ({1})."
+	}
+
+	"WhitelistRemoveError"
+	{
+		"#format"	"{1:d}"
+		"vi"		"Không thể thu hồi quyền bình luận (AccountID: {1})."
+	}
+
+	"MenuCastersList"
+	{
+		"vi"		"Chọn một commentator để xóa:"
+	}
+
+	"MenuWhitelistList"
+	{
+		"vi"		"Chọn người chơi để xóa khỏi danh sách:"
+	}
+
+	"NoTargetsToRemove"
+	{
+		"vi"		"Không có cầu thủ nào để loại bỏ."
+	}
+
+	"WhitelistReset"
+	{
+		"vi"		"Danh sách các nhà bình luận được ủy quyền đã được xóa."
+	}
+
+	"SelfRegNoAdmin"
+	{
+		"vi"		"Chỉ có quản trị viên có thể đăng ký người chơi khác làm nhà bình luận."
+	}
+
+	"SelfRegDisabled"
+	{
+		"vi"		"Người bình luận không thể tự đăng ký."
+	}
+
+	"WhitelistEmpty"
+	{
+		"vi"		"Danh sách các nhà bình luận được ủy quyền trống. Liên hệ với người quản trị để đăng ký."
+	}
+
+	"SelfRegWhitelistNotFound"
+	{
+		"vi"		"Chỉ có những người bình luận được ủy quyền mới có thể đăng ký."
+	}
+
+	"SelfRegCasterFound"
+	{
+		"vi"		"Bạn đã đăng ký làm nhà bình luận."
+	}
+
+	"SelfRegSuccess"
+	{
+		"vi"		"Bây giờ bạn đã đăng ký làm nhà bình luận."
+	}
+
+	"CasterEmpty"
+	{
+		"vi"		"Danh sách các nhà bình luận trống rỗng."
+	}
+
+	"UnRegCasterNonAdmin"
+	{
+		"vi"		"Chỉ người quản trị mới có thể xóa các bình luận khác. Bỏ chế độ bình luận: !uncast"
+	}
+
+	"KickSpecsAdmin"
+	{
+		"#format"	"{1:N}"
+		"vi"		"Người xem bị xóa bởi người quản trị: {1}."
+	}
+
+	"KickSpecsConsole"
+	{
+		"vi"		"Người phục vụ đã loại bỏ khán giả."
+	}
+
+	"KickSpecsVoteSpec"
+	{
+		"vi"		"Người xem không thể bỏ phiếu để loại bỏ người xem khác."
+	}
+
+	"VoteInProgress"
+	{
+		"vi"		"Một cuộc bỏ phiếu đã được tiến hành."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"vi"		"Thời gian cho đến cuộc bỏ phiếu tiếp theo: {1} s."
+	}
+
+	"KickSpecsVoteTitle"
+	{
+		"vi"		"Loại bỏ tất cả người xem mà không có quyền miễn trừ quản trị viên, bình luận viên hoặc người xem?"
+	}
+
+	"KickSpecsVoteSuccess"
+	{
+		"vi"		"Người xem sẽ bị loại khỏi máy chủ."
+	}
+
+	"KickSpecsReason"
+	{
+		"vi"		"Một quản trị viên hoặc một cuộc bỏ phiếu thành công đã loại bỏ khán giả."
+	}
+
+	"MenuActive"
+	{
+		"vi"		"Những người bình luận tích cực"
+	}
+
+	"MenuAllowed"
+	{
+		"vi"		"Các nhà bình luận được ủy quyền"
+	}
+
+	"MenuRegister"
+	{
+		"vi"		"Đăng ký"
+	}
+
+	"MenuAllow"
+	{
+		"vi"		"Thêm vào danh sách"
+	}
+
+	"MenuList"
+	{
+		"vi"		"Hiển thị danh sách"
+	}
+
+	"MenuRemove"
+	{
+		"vi"		"Loại bỏ"
+	}
+
+	"MenuClear"
+	{
+		"vi"		"Xóa danh sách"
+	}
+
+	"CasterTarget"
+	{
+		"vi"		"<#userid|tên|SteamID>"
+	}
+
+	"ListCount"
+	{
+		"#format"	"{1:d}"
+		"vi"		"Tổng số: {1}"
+	}
+}

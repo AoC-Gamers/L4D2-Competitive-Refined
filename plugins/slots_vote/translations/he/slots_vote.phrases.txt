@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"he"		"{blue}[{default}Slots{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"he"		"[Slots] אתה בטח במשחק."
+	}
+
+	"LimitSlotsAbove"
+	{
+		"he"		"מגבלת שחקנים (max): {olive}%i{default}."
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"he"		"{olive}{1}{default} — מגבלת שחקנים: {blue}{2}{default}"
+	}
+
+	"RequiredPlayers"
+	{
+		"he"		"מספר המקומות לא יכול להיות קטן ממספר השחקנים הנדרש."
+	}
+
+	"SlotsUsage"
+	{
+		"he"		"שימוש: {olive}!slots{default} <{olive}מספר{default}> {blue}|{default} דוגמה: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"he"		"צופים לא יכולים להצביע."
+	}
+
+	"LimitSlots"
+	{
+		"he"		"מגבלת שחקנים → %s?"
+	}
+
+	"CannotBeStarted"
+	{
+		"he"		"ההצבעה אינה זמינה כרגע."
+	}
+
+	"LimitingSlots"
+	{
+		"he"		"מגבלת שחקנים…"
+	}
+}

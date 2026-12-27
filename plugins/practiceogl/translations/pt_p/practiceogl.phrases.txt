@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt_p"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"pt_p"		"Uso"
+	}
+
+	"ShowItems"
+	{
+		"pt_p"		"Consulta a lista de itens na consola"
+	}
+
+	"ItemsInfo"
+	{
+		"pt_p"		"Itens disponíveis:\nPodes omitir o prefixo 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"pt_p"		"Consulta a lista de infectados na consola"
+	}
+
+	"InfectedInfo"
+	{
+		"pt_p"		"Infectados disponíveis:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"pt_p"		"Tens de estar no jogo."
+	}
+
+	"ClientNotInTeam"
+	{
+		"pt_p"		"Tens de ser sobrevivente."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"Recebeste {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"pt_p"		"A consola não pode ser alvo."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"pt_p"		"O jogador tem de estar no jogo."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"pt_p"		"O jogador precisa ser sobrevivente."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"Recebeste {olive}{1}{default} da consola."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"pt_p"		"Tens de ser sobrevivente."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"Criaste {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"pt_p"		"<item>"
+	}
+
+	"SpawnClass"
+	{
+		"pt_p"		"<infectado>"
+	}
+}

@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"vi"		"Cách dùng"
+	}
+
+	"ShowItems"
+	{
+		"vi"		"Kiểm tra bảng điều khiển của bạn cho danh sách các mục"
+	}
+
+	"ItemsInfo"
+	{
+		"vi"		"Vật phẩm:\nBạn có thể bỏ qua tiền tố 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"vi"		"Kiểm tra bảng điều khiển của bạn cho danh sách các lớp bị nhiễm"
+	}
+
+	"InfectedInfo"
+	{
+		"vi"		"Các lớp nhiễm bệnh có sẵn:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"vi"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"vi"		"Chắc anh đang chơi."
+	}
+
+	"ClientNotInTeam"
+	{
+		"vi"		"Nhóm cần thiết: Người sống sót."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Anh đã nhận được: {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"vi"		"Bạn không thể chọn bảng điều khiển làm mục tiêu."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"vi"		"Người chơi phải tham gia vào trò chơi."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"vi"		"Nhóm cần thiết: Người sống sót."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Nhận từ bảng điều khiển: {olive}{1}{default}."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"vi"		"Nhóm cần thiết: Người sống sót."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Đã xuất hiện: {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"vi"		"<Vật phẩm>"
+	}
+
+	"SpawnClass"
+	{
+		"vi"		"<Phe nhiễm>"
+	}
+}

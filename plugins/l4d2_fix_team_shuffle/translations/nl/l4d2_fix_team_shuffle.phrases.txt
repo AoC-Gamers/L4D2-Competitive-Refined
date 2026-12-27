@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"nl"		"[{olive}!{default}]"
+	}
+
+	"WrongTeamDuringOrganization"
+	{
+		"nl"		"{green}Er worden teams gevormd{default}. Blijf in de toeschouwerstand."
+	}
+
+	"TeamsOrganizationFinished"
+	{
+		"nl"		"{green}De tijd om teams te organiseren is verstreken{default}."
+	}
+
+	"WaitingForSurvivorsList"
+	{
+		"nl"		"Vermiste spelers ({blue}Overlevenden{default}): {blue}%s{default}."
+	}
+
+	"WaitingForInfectedList"
+	{
+		"nl"		"Vermiste spelers ({red}Geïnfecteerden{default}): {red}%s{default}."
+	}
+
+	"MissingSurvivorsAfterOrganization"
+	{
+		"nl"		"Spelers vermist ({blue}Overlevenden{default}): {blue}%s{default}."
+	}
+
+	"MissingInfectedAfterOrganization"
+	{
+		"nl"		"Spelers vermist ({red}Geïnfecteerden{default}): {red}%s{default}."
+	}
+}

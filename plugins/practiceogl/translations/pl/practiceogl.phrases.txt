@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pl"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"pl"		"Użycie"
+	}
+
+	"ShowItems"
+	{
+		"pl"		"Sprawdź na konsoli listę elementów"
+	}
+
+	"ItemsInfo"
+	{
+		"pl"		"Przedmiot:\nMożesz pominąć prefiks 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"pl"		"Sprawdź na konsoli listę zainfekowanych klas"
+	}
+
+	"InfectedInfo"
+	{
+		"pl"		"Dostępne klasy zakażonych:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"pl"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"pl"		"Musisz być w grze."
+	}
+
+	"ClientNotInTeam"
+	{
+		"pl"		"Potrzebny zespół: Ocalali."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"pl"		"Otrzymałeś: {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"pl"		"Nie można wybrać konsoli jako celu."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"pl"		"Gracz musi grać."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"pl"		"Potrzebny zespół: Ocalali."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"pl"		"Otrzymane z konsoli: {olive}{1}{default}."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"pl"		"Potrzebny zespół: Ocalali."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"pl"		"W grze: {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"pl"		"<Przedmiot>"
+	}
+
+	"SpawnClass"
+	{
+		"pl"		"<Zarażeni>"
+	}
+}

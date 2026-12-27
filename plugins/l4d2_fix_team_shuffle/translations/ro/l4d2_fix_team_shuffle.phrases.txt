@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ro"		"[{olive}!{default}]"
+	}
+
+	"WrongTeamDuringOrganization"
+	{
+		"ro"		"{green}Se formează echipe{default}. Rămâi în modul spectator."
+	}
+
+	"TeamsOrganizationFinished"
+	{
+		"ro"		"{green}Timpul pentru organizarea echipelor a expirat{default}."
+	}
+
+	"WaitingForSurvivorsList"
+	{
+		"ro"		"Jucători lipsiţi ({blue}Supraviețuitori{default}): {blue}%s{default}."
+	}
+
+	"WaitingForInfectedList"
+	{
+		"ro"		"Jucători lipsiţi ({red}Infectați{default}): {red}%s{default}."
+	}
+
+	"MissingSurvivorsAfterOrganization"
+	{
+		"ro"		"Jucătorii încă lipsesc ({blue}Supraviețuitori{default}): {blue}%s{default}."
+	}
+
+	"MissingInfectedAfterOrganization"
+	{
+		"ro"		"Jucătorii încă lipsesc ({red}Infectați{default}): {red}%s{default}."
+	}
+}

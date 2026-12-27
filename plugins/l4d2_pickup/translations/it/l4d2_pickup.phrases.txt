@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"it"		"{blue}[{default}ItemSwitch{blue}] {default}Passa all'arma da corpo a corpo al ritiro: {blue}Disattivato"
+	}
+
+	"SwitchOn"
+	{
+		"it"		"{blue}[{default}ItemSwitch{blue}] {default}Passa all'arma da corpo a corpo al ritiro: {blue}Attivo"
+	}
+}

@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Title"
+	{
+		"tr"		"{blue}[{default}Tank · Kayalar{blue}]"
+	}
+
+	"Reload"
+	{
+		"tr"		"{olive}Şarjör değiştir{default}/{olive}!overhand{default} = {blue}Overhand ×2{default}"
+	}
+
+	"Use"
+	{
+		"tr"		"{olive}Kullanımı{default}/{olive}!underhand{default} = {blue}Underhand{default}"
+	}
+
+	"M2"
+	{
+		"tr"		"{olive}M2{default}/{olive}!overonehand{default} = {blue}Overhand ×1{default}"
+	}
+}

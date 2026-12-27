@@ -1,0 +1,211 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"[{olive}CallVote{default}]"
+	}
+
+	"ValidClientOnly"
+	{
+		"zho"		"請在遊戲內發起投票。"
+	}
+
+	"TryAgain"
+	{
+		"#format"	"{1:i}"
+		"zho"		"暫時無法發起投票，請在{1}秒後重試！"
+	}
+
+	"ChangeDifficulty"
+	{
+		"#format"	"{1:N},{2:s}"
+		"zho"		"{green}{1}{default}發起投票{olive}更改難度{default}：{green}{2}{default}"
+	}
+
+	"ChangeMission"
+	{
+		"#format"	"{1:N},{2:s}"
+		"zho"		"{green}{1}{default}發起投票{olive}更改戰役{default}：{green}{2}{default}"
+	}
+
+	"ChangeChapter"
+	{
+		"#format"	"{1:N},{2:s}"
+		"zho"		"{green}{1}{default}發起投票{olive}更改章節{default}：{green}{2}{default}"
+	}
+
+	"ChangeAllTalk"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"zho"		"{green}{1}{default}發起投票：{olive}{2}{default}，{green}{3}{default}"
+	}
+
+	"VoteDisabled"
+	{
+		"zho"		"此類投票已{red}停用{default}。"
+	}
+
+	"SourceTVKick"
+	{
+		"zho"		"不能{red}踢出{default} {olive}SourceTV{default} 機器人"
+	}
+
+	"BotKick"
+	{
+		"zho"		"不能{red}踢出{default}機器人"
+	}
+
+	"KickSelf"
+	{
+		"zho"		"不能{red}踢出{default}自己"
+	}
+
+	"KickDifferentTeam"
+	{
+		"zho"		"只能{red}踢出{default}{olive}同隊{default}玩家"
+	}
+
+	"Immunity"
+	{
+		"zho"		"不能{red}踢出{default}該玩家"
+	}
+
+	"ImmunityTarget"
+	{
+		"#format"	"{1:N}"
+		"zho"		"{1}試圖{red}踢出{default}你"
+	}
+
+	"SpecVote"
+	{
+		"zho"		"{olive}旁觀{default}時不能發起投票"
+	}
+
+	"SameDifficulty"
+	{
+		"zho"		"目前已是該難度"
+	}
+
+	"VoteCastAnon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{default}：{2}"
+	}
+
+	"VoteCast"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"zho"		"來自{olive}{2}{default}隊的{green}{1}{default}：{3}"
+	}
+
+	"InvalidTarget"
+	{
+		"zho"		"踢出投票的目標無效"
+	}
+
+	"VoteNotAllowedInGameMode"
+	{
+		"zho"		"此模式未啟用該類投票"
+	}
+
+	"KickVote"
+	{
+		"#format"	"{1:N},{2:N}"
+		"zho"		"{green}{1}{default}發起投票{olive}踢出{default}{green}{2}{default}"
+	}
+
+	"RestartVote"
+	{
+		"#format"	"{1:N},{2:s}"
+		"zho"		"{green}{1}{default}發起投票：{olive}{2}{default}"
+	}
+
+	"LobbyVote"
+	{
+		"#format"	"{1:N}"
+		"zho"		"{green}{1}{default}發起投票{olive}返回大廳{default}"
+	}
+
+	"AllTalkLabel"
+	{
+		"zho"		"切換全員語音"
+	}
+
+	"StateEnabled"
+	{
+		"zho"		"已啟用"
+	}
+
+	"StateDisabled"
+	{
+		"zho"		"已停用"
+	}
+
+	"RestartCampaignLabel"
+	{
+		"zho"		"重新開始戰役"
+	}
+
+	"RestartRoundLabel"
+	{
+		"zho"		"重啟回合"
+	}
+
+	"RestartChapterLabel"
+	{
+		"zho"		"重啟章節"
+	}
+
+	"RestartGameLabel"
+	{
+		"zho"		"重啟遊戲"
+	}
+
+	"TeamSurvivor"
+	{
+		"zho"		"倖存者"
+	}
+
+	"TeamInfected"
+	{
+		"zho"		"感染者"
+	}
+
+	"TeamSpectator"
+	{
+		"zho"		"旁觀者"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"{1} | 安裝模式：{2} | API 版本：{3}"
+	}
+
+	"LocalizerStart"
+	{
+		"zho"		"正在轉換語言檔案……"
+	}
+
+	"LocalizerWait"
+	{
+		"zho"		"伺服器可能會短暫卡頓。"
+	}
+
+	"LocalizerOnce"
+	{
+		"zho"		"此操作只需執行一次。"
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"zho"		"待處理檔案數：{1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"zho"		"已解碼 [{1}/{2}]：{3}"
+	}
+}

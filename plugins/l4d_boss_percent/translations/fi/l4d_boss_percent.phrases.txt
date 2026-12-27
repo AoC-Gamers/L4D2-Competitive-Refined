@@ -1,0 +1,107 @@
+"Phrases"
+{
+	"TagTank"
+	{
+		"fi"		"<{olive}Tank{default}>"
+	}
+
+	"TagWitch"
+	{
+		"fi"		"<{olive}Witch{default}>"
+	}
+
+	"TagCurrent"
+	{
+		"fi"		"<{olive}Edistyminen{default}>"
+	}
+
+	"Current"
+	{
+		"fi"		"{green}%d%%{default}"
+	}
+
+	"CurrentUnavailable"
+	{
+		"fi"		"Ei käytettävissä"
+	}
+
+	"NoWitch"
+	{
+		"fi"		"Ei mitään"
+	}
+
+	"TrainTankStatic"
+	{
+		"fi"		"Kiinteä"
+	}
+
+	"BrideWitchStatic"
+	{
+		"fi"		"Kiinteä"
+	}
+
+	"WitchValues"
+	{
+		"fi"		"Witch: %s"
+	}
+
+	"TankValues"
+	{
+		"fi"		"Tank: %s"
+	}
+
+	"TankOn"
+	{
+		"fi"		"Tank: %d%%"
+	}
+
+	"WitchOn"
+	{
+		"fi"		"Witch: %d%%"
+	}
+
+	"Disabled"
+	{
+		"fi"		"Pois käytöstä"
+	}
+
+	"StaticSpawn"
+	{
+		"fi"		"Kiinteä"
+	}
+
+	"None"
+	{
+		"fi"		"Ei mitään"
+	}
+
+	"TankDisabled"
+	{
+		"fi"		"Tank: Pois käytöstä"
+	}
+
+	"TankStatic"
+	{
+		"fi"		"Tank: Kiinteä"
+	}
+
+	"TankNone"
+	{
+		"fi"		"Tank: Ei mitään"
+	}
+
+	"WitchDisabled"
+	{
+		"fi"		"Witch: Pois käytöstä"
+	}
+
+	"WitchStatic"
+	{
+		"fi"		"Witch: Kiinteä"
+	}
+
+	"WitchNone"
+	{
+		"fi"		"Witch: Ei mitään"
+	}
+}

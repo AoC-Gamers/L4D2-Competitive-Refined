@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"th"		"วิธีใช้"
+	}
+
+	"ShowItems"
+	{
+		"th"		"ตรวจสอบคอนโซลของคุณสําหรับรายการของ"
+	}
+
+	"ItemsInfo"
+	{
+		"th"		"ไอเทม:\nคุณสามารถยกเว้นคําว่า 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"th"		"ตรวจสอบคอนโซลของคุณสําหรับรายการของคลาสที่ติดเชื้อ"
+	}
+
+	"InfectedInfo"
+	{
+		"th"		"ประเภทที่ติดเชื้อ:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"th"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"th"		"คุณต้องอยู่ในเกม."
+	}
+
+	"ClientNotInTeam"
+	{
+		"th"		"ต้องการทีมงาน: ผู้รอดชีวิต."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"th"		"คุณได้รับ: {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"th"		"คุณไม่สามารถเลือกคอนโซลเป็นเป้าหมาย."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"th"		"ผู้เล่นต้องอยู่ในเกม."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"th"		"ต้องการทีมงาน: ผู้รอดชีวิต."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"th"		"รับจากคอนโซล: {olive}{1}{default}."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"th"		"ต้องการทีมงาน: ผู้รอดชีวิต."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"th"		"ปรากฏตัวแล้ว: {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"th"		"<ไอเทม>"
+	}
+
+	"SpawnClass"
+	{
+		"th"		"<ผู้ติดเชื้อ>"
+	}
+}

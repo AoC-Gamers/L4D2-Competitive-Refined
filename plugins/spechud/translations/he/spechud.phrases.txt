@@ -1,0 +1,373 @@
+"Phrases"
+{
+	"on"
+	{
+		"he"		"{blue}פעיל{default}"
+	}
+
+	"off"
+	{
+		"he"		"{red}כבוי{default}"
+	}
+
+	"Tag"
+	{
+		"he"		"[{olive}HUD{default}]"
+	}
+
+	"Notify_SpechudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"he"		"{1} HUD (צופים): {2}"
+	}
+
+	"Notify_SpechudStateOn"
+	{
+		"he"		"[{olive}HUD{default}] צופים: {blue}פעיל{default}"
+	}
+
+	"Notify_SpechudStateOff"
+	{
+		"he"		"[{olive}HUD{default}] צופים: {red}כבוי{default}"
+	}
+
+	"Notify_TankhudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"he"		"{1} Tank HUD: {2}"
+	}
+
+	"Notify_TankhudStateOn"
+	{
+		"he"		"[{olive}HUD{default}] Tank: {blue}פעיל{default}"
+	}
+
+	"Notify_TankhudStateOff"
+	{
+		"he"		"[{olive}HUD{default}] Tank: {red}כבוי{default}"
+	}
+
+	"Notify_SpechudUsage"
+	{
+		"he"		"[{olive}HUD{default}] צופים (פעיל / כבוי): {green}!spechud{default}"
+	}
+
+	"Notify_TankhudUsage"
+	{
+		"he"		"[{olive}HUD{default}] Tank (פעיל / כבוי): {green}!tankhud{default}"
+	}
+
+	"Spechud_SurvivorsScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"he"		"->1. שורדים [{1}/{2}]"
+	}
+
+	"Spechud_SurvivorsVersusLive"
+	{
+		"#format"	"{1:i}"
+		"he"		"->1. שורדים [{1}]"
+	}
+
+	"Spechud_SurvivorsVersus"
+	{
+		"#format"	"{1:i}"
+		"he"		"->1. שורדים [{1}]"
+	}
+
+	"Spechud_InfectedScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"he"		"->2. נגועים [{1}/{2}]"
+	}
+
+	"Spechud_InfectedVersus"
+	{
+		"#format"	"{1:i}"
+		"he"		"->2. נגועים [{1}]"
+	}
+
+	"Spechud_TankHeader"
+	{
+		"he"		"->3. Tank"
+	}
+
+	"Spechud_GameRoundScavenge"
+	{
+		"#format"	"{1:s},{2:i}"
+		"he"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_GameRoundVersus"
+	{
+		"#format"	"{1:s},{2:i}"
+		"he"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_BestOf"
+	{
+		"#format"	"{1:i}"
+		"he"		"BO{1}"
+	}
+
+	"Spechud_NoSI"
+	{
+		"he"		"SI — לא פעיל"
+	}
+
+	"Spechud_ServerHeader"
+	{
+		"#format"	"{1:s},{2:i},{3:i},{4:i}"
+		"he"		"שרת: {1} [מקומות {2}/{3} | {4}T]"
+	}
+
+	"Spechud_AccumulatedTime"
+	{
+		"he"		"> זמן מצטבר"
+	}
+
+	"Spechud_OpponentDuration"
+	{
+		"he"		"> זמן ההתנגדות"
+	}
+
+	"Spechud_TankHudTitle"
+	{
+		"#format"	"{1:s}"
+		"he"		"{1} :: Tank HUD"
+	}
+
+	"Spechud_ControlPlayer"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"שליטה : {1} ({2})"
+	}
+
+	"Spechud_ControlAI"
+	{
+		"#format"	"{1:s}"
+		"he"		"שליטה : AI ({1})"
+	}
+
+	"Spechud_HealthDead"
+	{
+		"he"		"חיים  : מת"
+	}
+
+	"Spechud_HealthValue"
+	{
+		"#format"	"{1:i},{2:i}"
+		"he"		"חיים  : {1} / {2}%"
+	}
+
+	"Spechud_FrustrationValue"
+	{
+		"#format"	"{1:i}"
+		"he"		"שליטה : {1}%"
+	}
+
+	"Spechud_FrustrationAI"
+	{
+		"he"		"שליטה : AI"
+	}
+
+	"Spechud_NetworkValue"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"he"		"רשת: {1}ms / lerp {2:.0f}"
+	}
+
+	"Spechud_NetworkValueNoLerp"
+	{
+		"#format"	"{1:i}"
+		"he"		"רשת: {1}ms"
+	}
+
+	"Spechud_NetworkAI"
+	{
+		"he"		"רשת: AI"
+	}
+
+	"Spechud_OnFireValue"
+	{
+		"#format"	"{1:i}"
+		"he"		"בוער : {1}s"
+	}
+
+	"Spechud_SurvivorHanging"
+	{
+		"#format"	"{1:s},{2:i}"
+		"he"		"{1}: <{2}HP@תלוי בקצה>"
+	}
+
+	"Spechud_SurvivorIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s},{5:i}"
+		"he"		"{1}: <{2}HP@{3}> [{4} {5}]"
+	}
+
+	"Spechud_SurvivorBleeding"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"he"		"{1}: {2}HP{3} [{4}]"
+	}
+
+	"Spechud_SurvivorBleedingIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"he"		"{1}: {2}HP ({3}) [{4}]"
+	}
+
+	"Spechud_InfectedDead"
+	{
+		"#format"	"{1:s}"
+		"he"		"{1}: מת"
+	}
+
+	"Spechud_InfectedDeadSpawn"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{1}: מת ({2})"
+	}
+
+	"Spechud_InfectedGhostHealth"
+	{
+		"#format"	"{1:s},{2:s},{3:i}"
+		"he"		"{1}: {2} (Ghost@{3}HP)"
+	}
+
+	"Spechud_InfectedGhost"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{1}: {2} (Ghost)"
+	}
+
+	"Spechud_CooldownSuffix"
+	{
+		"#format"	"{1:i}"
+		"he"		"{1}s"
+	}
+
+	"Spechud_InfectedOnFire"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"he"		"{1}: {2} ({3}HP) [בוער]{4}"
+	}
+
+	"Spechud_InfectedAlive"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"he"		"{1}: {2} ({3}HP){4}"
+	}
+
+	"Spechud_HybridStats"
+	{
+		"#format"	"{1:d},{2:.0f},{3:d},{4:.0f},{5:d},{6:.0f}"
+		"he"		"> HB: {1} <{2:.0f}%%> | DB: {3} <{4:.0f}%%> | כדורים: {5} <{6:.0f}%%>"
+	}
+
+	"Spechud_HybridLegacyStats"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"he"		"> HB: {1} <{2:.0f}%%>"
+	}
+
+	"Spechud_BonusValue"
+	{
+		"#format"	"{1:d},{2:.1f}"
+		"he"		"> בונוס: {1} <{2:.1f}%%>"
+	}
+
+	"Spechud_DistanceValue"
+	{
+		"#format"	"{1:d}"
+		"he"		"> מרחק: {1}"
+	}
+
+	"Spechud_BossFlowTank"
+	{
+		"#format"	"{1:s}"
+		"he"		"Tank: {1}"
+	}
+
+	"Spechud_BossFlowWitch"
+	{
+		"#format"	"{1:s}"
+		"he"		"Witch: {1}"
+	}
+
+	"Spechud_BossFlowCurrent"
+	{
+		"#format"	"{1:i}"
+		"he"		"התקדמות: {1}%"
+	}
+
+	"Spechud_BossFlowStatic"
+	{
+		"he"		"קבוע"
+	}
+
+	"Spechud_BossFlowEvent"
+	{
+		"he"		"אירוע"
+	}
+
+	"Spechud_TankSelection"
+	{
+		"#format"	"{1:s}"
+		"he"		"Tank: {1}"
+	}
+
+	"Spechud_NextStats"
+	{
+		"#format"	"{1:i},{2:i},{3:i}"
+		"he"		"> קבוע: {1} | זמני: {2} | כדורים: {3}"
+	}
+
+	"Spechud_SurvivorDead"
+	{
+		"#format"	"{1:s}"
+		"he"		"{1}: מת"
+	}
+
+	"Spechud_Spawning"
+	{
+		"he"		"מופיע…"
+	}
+
+	"Spechud_TankPassNative"
+	{
+		"he"		"ללא העברה"
+	}
+
+	"Spechud_TankPass1"
+	{
+		"he"		"העברה #1"
+	}
+
+	"Spechud_TankPass2"
+	{
+		"he"		"העברה #2"
+	}
+
+	"Spechud_TankPass3"
+	{
+		"he"		"העברה #3"
+	}
+
+	"Spechud_TankPassN"
+	{
+		"#format"	"{1:i}"
+		"he"		"העברה #{1}"
+	}
+
+	"Spechud_Ordinal1"
+	{
+		"he"		"Incap 1"
+	}
+
+	"Spechud_Ordinal2"
+	{
+		"he"		"Incap 2"
+	}
+}

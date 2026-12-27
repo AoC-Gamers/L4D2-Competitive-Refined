@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"RockRange"
+	{
+		"#format"	"{1:s},{2:.2f}"
+		"ua"		"Зброя: {1} | Дальність: {2}"
+	}
+
+	"RockHealth"
+	{
+		"#format"	"{1:d}"
+		"ua"		"Камінь HP: {1}%%"
+	}
+}

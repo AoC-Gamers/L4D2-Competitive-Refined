@@ -1,0 +1,128 @@
+"Phrases"
+{
+	"FirstReadyOnly"
+	{
+		"pl"		"{blue}[{green}Zone{blue}]{default}: Głosowanie można rozpocząć tylko podczas pierwszego ReadyUp w rundzie."
+	}
+
+	"VoteBusy"
+	{
+		"pl"		"Głosowanie jest niedostępne. Spróbuj ponownie za kilka sekund."
+	}
+
+	"FullTeams"
+	{
+		"pl"		"{blue}[{green}Zone{blue}]{default}: Obie drużyny muszą być pełne."
+	}
+
+	"VoteExpired"
+	{
+		"pl"		"{blue}[{green}Zone{blue}]{default}: Głosowanie nie przeszło przed końcem ReadyUp."
+	}
+
+	"WelcomeHunters"
+	{
+		"pl"		"{blue}[{green}Zone{blue}]{default}: Witamy na {blue}Zone{green}Hunters{default}."
+	}
+
+	"ModeHint"
+	{
+		"pl"		"{blue}[{green}Zone{blue}]{default}: Głosowanie na broń w czacie: {olive}!mode{default}"
+	}
+
+	"HuntersTitle"
+	{
+		"pl"		"Hunters vs ???"
+	}
+
+	"WeaponQuestion"
+	{
+		"#format"	"{1:s}"
+		"pl"		"Oddajcie te broń ocalałym: {1}?"
+	}
+
+	"WeaponsSet"
+	{
+		"pl"		"Wybór broni dla ocalałych!"
+	}
+
+	"MenuPump"
+	{
+		"pl"		"Pump Shotgun"
+	}
+
+	"VotePump"
+	{
+		"pl"		"Pump Shotguns"
+	}
+
+	"MenuChrome"
+	{
+		"pl"		"Chrome Shotgun"
+	}
+
+	"VoteChrome"
+	{
+		"pl"		"Chrome Shotguns"
+	}
+
+	"MenuUzi"
+	{
+		"pl"		"Uzi"
+	}
+
+	"VoteUzi"
+	{
+		"pl"		"Uzis"
+	}
+
+	"MenuSilenced"
+	{
+		"pl"		"Silenced Uzi"
+	}
+
+	"VoteSilenced"
+	{
+		"pl"		"Silenced Uzis"
+	}
+
+	"MenuScout"
+	{
+		"pl"		"Scout"
+	}
+
+	"VoteScout"
+	{
+		"pl"		"Scouts"
+	}
+
+	"MenuAWP"
+	{
+		"pl"		"AWP"
+	}
+
+	"VoteAWP"
+	{
+		"pl"		"AWPs"
+	}
+
+	"MenuGrenade"
+	{
+		"pl"		"Wyrzutnik granatów"
+	}
+
+	"VoteGrenade"
+	{
+		"pl"		"Wyrzutnik granatów"
+	}
+
+	"MenuDeagle"
+	{
+		"pl"		"Deagle"
+	}
+
+	"VoteDeagle"
+	{
+		"pl"		"Deagles"
+	}
+}

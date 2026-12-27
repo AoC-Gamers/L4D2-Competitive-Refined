@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"LastLife"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{blue}[{default}!{blue}]{default} {olive}{1}{default} — Cuộc đời cuối cùng (B&W)."
+	}
+
+	"LastLifeHint"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"vi"		"{1} ({2}{3}{4}) — Cuộc đời cuối cùng (B&W)."
+	}
+}

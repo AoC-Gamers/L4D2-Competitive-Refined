@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"HordeIncoming"
+	{
+		"tr"		"{blue}[{default}Anti-baiter{blue}]{default} Sürünün karşısına çıkmaya hazır ol!"
+	}
+}

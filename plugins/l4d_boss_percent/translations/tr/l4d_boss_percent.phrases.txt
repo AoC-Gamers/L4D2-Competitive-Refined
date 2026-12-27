@@ -1,0 +1,107 @@
+"Phrases"
+{
+	"TagTank"
+	{
+		"tr"		"<{olive}Tank{default}>"
+	}
+
+	"TagWitch"
+	{
+		"tr"		"<{olive}Witch{default}>"
+	}
+
+	"TagCurrent"
+	{
+		"tr"		"<{olive}İlerleme{default}>"
+	}
+
+	"Current"
+	{
+		"tr"		"{green}%d%%{default}"
+	}
+
+	"CurrentUnavailable"
+	{
+		"tr"		"Kullanılamıyor"
+	}
+
+	"NoWitch"
+	{
+		"tr"		"Yok"
+	}
+
+	"TrainTankStatic"
+	{
+		"tr"		"Sabit"
+	}
+
+	"BrideWitchStatic"
+	{
+		"tr"		"Sabit"
+	}
+
+	"WitchValues"
+	{
+		"tr"		"Witch: %s"
+	}
+
+	"TankValues"
+	{
+		"tr"		"Tank: %s"
+	}
+
+	"TankOn"
+	{
+		"tr"		"Tank: %d%%"
+	}
+
+	"WitchOn"
+	{
+		"tr"		"Witch: %d%%"
+	}
+
+	"Disabled"
+	{
+		"tr"		"Kapalı"
+	}
+
+	"StaticSpawn"
+	{
+		"tr"		"Sabit"
+	}
+
+	"None"
+	{
+		"tr"		"Yok"
+	}
+
+	"TankDisabled"
+	{
+		"tr"		"Tank: Kapalı"
+	}
+
+	"TankStatic"
+	{
+		"tr"		"Tank: Sabit"
+	}
+
+	"TankNone"
+	{
+		"tr"		"Tank: Yok"
+	}
+
+	"WitchDisabled"
+	{
+		"tr"		"Witch: Kapalı"
+	}
+
+	"WitchStatic"
+	{
+		"tr"		"Witch: Sabit"
+	}
+
+	"WitchNone"
+	{
+		"tr"		"Witch: Yok"
+	}
+}

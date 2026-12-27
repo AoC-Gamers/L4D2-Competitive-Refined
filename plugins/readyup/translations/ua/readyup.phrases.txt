@@ -1,0 +1,179 @@
+"Phrases"
+{
+	"PanelHide"
+	{
+		"ua"		"[{olive}Readyup{default}] {red}Панель відключений{default}"
+	}
+
+	"PanelShow"
+	{
+		"ua"		"[{olive}Readyup{default}] {blue}Включена панель{default}"
+	}
+
+	"ForceStartAdmin"
+	{
+		"#format"	"{1:N}"
+		"ua"		"[{green}!{default}] {green}Примусовий старт{default} — {blue}Admin{default} ({olive}{1}{default})"
+	}
+
+	"VoteInProgress"
+	{
+		"ua"		"[{olive}Readyup{default}] {green}Голосування вже триває{default}."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"ua"		"[{olive}Readyup{default}] Час до наступного голосування: {blue}{1} s{default}."
+	}
+
+	"Player marked unready"
+	{
+		"#format"	"{1:N}"
+		"ua"		"{default}[{green}!{default}] {green}Відлік скасовано! {default}({teamcolor}{1} {default}— Не готовий)"
+	}
+
+	"Player switched team"
+	{
+		"#format"	"{1:N}"
+		"ua"		"{default}[{green}!{default}] {green}Відлік скасовано! {default}({teamcolor}{1} {default}— Змінив команду)"
+	}
+
+	"Player disconnected"
+	{
+		"#format"	"{1:N}"
+		"ua"		"{default}[{green}!{default}] {green}Відлік скасовано! {default}({teamcolor}{1} {default}— Від’єднався)"
+	}
+
+	"Admin aborted"
+	{
+		"#format"	"{1:N}"
+		"ua"		"{default}[{green}!{default}] {green}Примусовий старт скасований! {default}({olive}{1}{default})"
+	}
+
+	"HintReady"
+	{
+		"ua"		"Ви готові.\nНе готовий: !unready / F2"
+	}
+
+	"HintUnready"
+	{
+		"ua"		"Ви не готові.\nГотовий: !ready / F1"
+	}
+
+	"LiveCountdownBegin"
+	{
+		"ua"		"Гра починається!\nСкасувати: !unready / F2"
+	}
+
+	"LiveCountdown"
+	{
+		"#format"	"{1:d}"
+		"ua"		"Початок через: {1}\nСкасувати: !unready / F2"
+	}
+
+	"LiveCountdownCancelled"
+	{
+		"ua"		"Відлік скасовано!"
+	}
+
+	"RoundIsLive"
+	{
+		"ua"		"Раунд розпочався!"
+	}
+
+	"InitiateAutoStart"
+	{
+		"ua"		"Гра почнеться автоматично!"
+	}
+
+	"AutoStartCountdown"
+	{
+		"#format"	"{1:d}"
+		"ua"		"Початок через: {1}"
+	}
+
+	"AutoStartWaiting"
+	{
+		"ua"		"Чекаємо, поки гравці закінчать завантаження…"
+	}
+
+	"AutoStartNotEnoughPlayers"
+	{
+		"ua"		"Потрібно більше гравців…"
+	}
+
+	"ReadySlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:s}"
+		"ua"		"▸ Сервер: {1} \n▸ Слоти: {2}/{3}\n▸ Config: {4}"
+	}
+
+	"ReadyPlayers"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ua"		"▸ Сервер: {1} \n▸ Гравці: {2}\n▸ Config: {3}"
+	}
+
+	"ReadyCommands"
+	{
+		"ua"		"▸ Команди:"
+	}
+
+	"ReadySurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"ua"		"->{1}. Вцілілі{2}"
+	}
+
+	"ReadyInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"ua"		"->{1}. Заражені{2}"
+	}
+
+	"ManySpectators"
+	{
+		"#format"	"{1:d}"
+		"ua"		"**Сумарно: {1}**"
+	}
+
+	"ReadyCaster"
+	{
+		"#format"	"{1:d}"
+		"ua"		"->{1}. Caster"
+	}
+
+	"ReadyCasters"
+	{
+		"#format"	"{1:d}"
+		"ua"		"->{1}. Casters"
+	}
+
+	"ReadySpectator"
+	{
+		"#format"	"{1:d}"
+		"ua"		"->{1}. Глядач"
+	}
+
+	"ReadySpectators"
+	{
+		"#format"	"{1:d}"
+		"ua"		"->{1}. Глядачі"
+	}
+
+	"BonesawReady"
+	{
+		"ua"		"BONESAW — Готовий!"
+	}
+
+	"ReadyBossHint"
+	{
+		"ua"		"->3. !voteboss <Tank> <Witch>"
+	}
+
+	"ReadyScoresHint"
+	{
+		"ua"		"->6. !setscores <Вцілілі> <Заражені>"
+	}
+}

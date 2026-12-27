@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"th"		"{blue}[{default}ItemSwitch{blue}] {default}เปลี่ยนเป็นอาวุธใกล้ชิด: {blue}ปิด"
+	}
+
+	"SwitchOn"
+	{
+		"th"		"{blue}[{default}ItemSwitch{blue}] {default}เปลี่ยนเป็นอาวุธใกล้ชิด: {blue}เปิด"
+	}
+}

@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"el"		"[Info] Καθαρά παλιά σημάδια πρόσκρουσης στην κονσόλα: r_removedecals"
+	}
+}

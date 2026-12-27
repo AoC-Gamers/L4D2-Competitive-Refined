@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1}{default}因使用材質作弊被踢出！"
+	}
+
+	"MathackKick"
+	{
+		"zho"		"你因作弊被踢出。作弊者無處藏身。"
+	}
+
+	"TextureMissing"
+	{
+		"zho"		"你的客戶端缺少 mat_texture_list 變數。"
+	}
+
+	"TextureInvalid"
+	{
+		"zho"		"你的客戶端沒有返回有效的 mat_texture_list 值。"
+	}
+
+	"TextureProtected"
+	{
+		"zho"		"你的客戶端禁止查詢 mat_texture_list。"
+	}
+}

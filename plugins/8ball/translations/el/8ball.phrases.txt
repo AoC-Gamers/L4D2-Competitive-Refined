@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"el"		"{default}[{green}8Ball{default}]"
+	}
+
+	"Usage"
+	{
+		"el"		"Χρήση: !8ball <Ερώτηση>"
+	}
+
+	"Asked"
+	{
+		"el"		"{teamcolor}%N{default} — Ερώτηση: {olive}%s{default}"
+	}
+
+	"WithYes"
+	{
+		"el"		"{olive}Ναι{default}!"
+	}
+
+	"WithNo"
+	{
+		"el"		"{red}Όχι{default}!"
+	}
+
+	"Yikes"
+	{
+		"el"		"{red}Αποκλείεται{default}!"
+	}
+
+	"Sure"
+	{
+		"el"		"Hmm… {olive}Ίσως{default}?"
+	}
+
+	"AbsolutelyNot"
+	{
+		"el"		"LOL, {red}Αποκλείεται{default}!"
+	}
+
+	"Yeah"
+	{
+		"el"		"{olive}Φυσικά{default}!"
+	}
+}

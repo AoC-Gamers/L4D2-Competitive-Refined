@@ -44,7 +44,7 @@ public Plugin myinfo =
 {
 	name = "Visualise impacts",
 	author = "A1m`",
-	version = "1.7.2",
+	version = "1.7.3",
 	description = "Shows bullet impacts (based on the original by Jahze, fully rewritten and improved)",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework" 
 };

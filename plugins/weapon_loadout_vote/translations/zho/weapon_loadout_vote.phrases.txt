@@ -1,0 +1,128 @@
+"Phrases"
+{
+	"FirstReadyOnly"
+	{
+		"zho"		"{blue}[{green}Zone{blue}]{default} 只能在本回合第一次準備階段（ReadyUp）發起投票。"
+	}
+
+	"VoteBusy"
+	{
+		"zho"		"暫時無法發起投票，請稍後重試。"
+	}
+
+	"FullTeams"
+	{
+		"zho"		"{blue}[{green}Zone{blue}]{default}: 雙方隊伍都必須滿員。"
+	}
+
+	"VoteExpired"
+	{
+		"zho"		"{blue}[{green}Zone{blue}]{default} 準備階段已結束，投票未透過。"
+	}
+
+	"WelcomeHunters"
+	{
+		"zho"		"{blue}[{green}Zone{blue}]{default}: 歡迎來到 {blue}Zone{green}Hunters{default}。"
+	}
+
+	"ModeHint"
+	{
+		"zho"		"{blue}[{green}Zone{blue}]{default}: 在聊天中輸入 {olive}!mode{default} 投票選擇武器。"
+	}
+
+	"HuntersTitle"
+	{
+		"zho"		"Hunter 對戰 ???"
+	}
+
+	"WeaponQuestion"
+	{
+		"#format"	"{1:s}"
+		"zho"		"給倖存者發放{1}？"
+	}
+
+	"WeaponsSet"
+	{
+		"zho"		"倖存者武器已設定！"
+	}
+
+	"MenuPump"
+	{
+		"zho"		"木噴"
+	}
+
+	"VotePump"
+	{
+		"zho"		"木噴"
+	}
+
+	"MenuChrome"
+	{
+		"zho"		"鐵噴"
+	}
+
+	"VoteChrome"
+	{
+		"zho"		"鐵噴"
+	}
+
+	"MenuUzi"
+	{
+		"zho"		"Uzi"
+	}
+
+	"VoteUzi"
+	{
+		"zho"		"Uzi"
+	}
+
+	"MenuSilenced"
+	{
+		"zho"		"消音 Uzi"
+	}
+
+	"VoteSilenced"
+	{
+		"zho"		"消音 Uzi"
+	}
+
+	"MenuScout"
+	{
+		"zho"		"Scout"
+	}
+
+	"VoteScout"
+	{
+		"zho"		"Scout"
+	}
+
+	"MenuAWP"
+	{
+		"zho"		"AWP"
+	}
+
+	"VoteAWP"
+	{
+		"zho"		"AWP"
+	}
+
+	"MenuGrenade"
+	{
+		"zho"		"榴彈發射器"
+	}
+
+	"VoteGrenade"
+	{
+		"zho"		"榴彈發射器"
+	}
+
+	"MenuDeagle"
+	{
+		"zho"		"Deagle"
+	}
+
+	"VoteDeagle"
+	{
+		"zho"		"Deagle"
+	}
+}

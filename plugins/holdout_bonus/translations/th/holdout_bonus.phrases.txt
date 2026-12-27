@@ -1,0 +1,43 @@
+"Phrases"
+{
+	"HoldoutStart"
+	{
+		"#format"	"{1:i},{2:i}"
+		"th"		"{default}Holdout — กิจกรรมเริ่ม (โบนัส: {green}{1}{default} / {olive}{2}{default} s)"
+	}
+
+	"HoldoutTotal"
+	{
+		"#format"	"{1:i},{2:i}"
+		"th"		"{default}Holdout — โบนัส: {green}{1}{default}/{olive}{2}{default}."
+	}
+
+	"NoHoldout"
+	{
+		"th"		"Holdout: ไม่มีรายการในรอบนี้."
+	}
+
+	"HoldoutRunning"
+	{
+		"#format"	"{1:i},{2:i},{3:i},{4:i}"
+		"th"		"{green}{1}{default}/{olive}{2}{default} [{green}{3}{default}/{olive}{4}{default} s]."
+	}
+
+	"HoldoutOver"
+	{
+		"#format"	"{1:i},{2:i}"
+		"th"		"{green}{1}{default}/{olive}{2}{default} [กิจกรรมจบ]."
+	}
+
+	"HoldoutPending"
+	{
+		"#format"	"{1:i},{2:i}"
+		"th"		"{green}{1}{default}/{olive}{2}{default} [ยังไม่เริ่ม]."
+	}
+
+	"HoldoutStatus"
+	{
+		"#format"	"{1:s}"
+		"th"		"Holdout — โบนัส: {1}"
+	}
+}

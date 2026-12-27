@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"MapTransition"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}[MT]{default} Pályaváltás: {blue}{1}{default} → {blue}{2}"
+	}
+}

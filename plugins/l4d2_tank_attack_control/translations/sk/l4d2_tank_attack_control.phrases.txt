@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Title"
+	{
+		"sk"		"{blue}[{default}Tank · Kamene{blue}]"
+	}
+
+	"Reload"
+	{
+		"sk"		"{olive}Prebiť{default}/{olive}!overhand{default} = {blue}Overhand ×2{default}"
+	}
+
+	"Use"
+	{
+		"sk"		"{olive}Použitie{default}/{olive}!underhand{default} = {blue}Underhand{default}"
+	}
+
+	"M2"
+	{
+		"sk"		"{olive}M2{default}/{olive}!overonehand{default} = {blue}Overhand ×1{default}"
+	}
+}

@@ -17,7 +17,7 @@ public Plugin myinfo =
 	name = "sv_consistency fixes",
 	author = "step, Sir, A1m`",
 	description = "Fixes multiple sv_consistency issues.",
-	version = "1.4.8",
+	version = "1.4.9",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework/"
 };
 

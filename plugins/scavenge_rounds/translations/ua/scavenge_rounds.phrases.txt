@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ua"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"ua"		"Scavenge — Голосування (Раунд): Вимк"
+	}
+
+	"IsScavengeMode"
+	{
+		"ua"		"Ця команда доступна тільки в Scavenge."
+	}
+
+	"RoundsEquals"
+	{
+		"ua"		"Раунд ×: %d"
+	}
+
+	"GameMode"
+	{
+		"ua"		"Ця команда доступна тільки в Scavenge."
+	}
+
+	"InvalidRounds"
+	{
+		"ua"		"Недійсна кількість раундів (1, 3, 5)."
+	}
+
+	"VoteSpect"
+	{
+		"ua"		"Глядачі не можуть голосувати за кількість раундів."
+	}
+
+	"VoteInProgress"
+	{
+		"ua"		"Голосування вже триває."
+	}
+
+	"MatchInProgress"
+	{
+		"ua"		"Ви не можете почати голосування під час матчу."
+	}
+
+	"Question"
+	{
+		"ua"		"Змінить кількість пострілів → %d?"
+	}
+
+	"VotePassed"
+	{
+		"ua"		"Зміна кількості пострілів…"
+	}
+
+	"MatchRestarted"
+	{
+		"ua"		"Матч відновлюється в: {blue}%d{default}"
+	}
+}

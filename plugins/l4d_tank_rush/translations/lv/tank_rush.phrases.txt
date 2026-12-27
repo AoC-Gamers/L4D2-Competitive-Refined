@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lv"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"lv"		"{red}Tank {default}— Parādījās. {olive}Distance scoring pausta{default}!"
+	}
+
+	"unfreeze"
+	{
+		"lv"		"{red}Tank {default}— Miris. {olive}Atkārtotas distances vērtēšanas{default}!"
+	}
+
+	"saferoom"
+	{
+		"lv"		"{red}Izdzīvojuši sasniedza drošu telpu{default}. {olive}Atkārtotas distances vērtēšanas{default}!"
+	}
+}

@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"ua"		"{1} Ця команда не може бути використана з серверної консоли."
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"ua"		"{1} {green}Ця команда відключена{default}."
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"ua"		"{1} Будь ласка, почекайте: {green}{2}{default} s."
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"ua"		"{1} {green}Нікого не знайдено{default}."
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"ua"		"{1} Використання: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ua"		"{1} Використання: {green}{2}{default} <Виживший> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"ua"		"{1} {green}Не знайдено вижилого{default}."
+	}
+
+	"InvalidIndex"
+	{
+		"ua"		"{green}Номер інваліда{default}."
+	}
+
+	"InvalidName"
+	{
+		"ua"		"{green}Недійсне ім'я постраждалого{default}."
+	}
+
+	"RandomWarp"
+	{
+		"ua"		"{green}Телепортувати до випадкового вижилого{default}!"
+	}
+}

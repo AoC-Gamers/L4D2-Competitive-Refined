@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"RockRange"
+	{
+		"#format"	"{1:s},{2:.2f}"
+		"ar"		"السلاح: {1} | المدى: {2}"
+	}
+
+	"RockHealth"
+	{
+		"#format"	"{1:d}"
+		"ar"		"صخرة HP: {1}%%"
+	}
+}

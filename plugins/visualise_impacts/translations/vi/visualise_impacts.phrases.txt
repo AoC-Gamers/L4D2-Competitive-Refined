@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"vi"		"[Info] Xóa dấu vết va chạm cũ trong bảng điều khiển: r_removedecals"
+	}
+}

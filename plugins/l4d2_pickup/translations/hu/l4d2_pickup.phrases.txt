@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"hu"		"{blue}[{default}ItemSwitch{blue}] {default}Kapcsolja át a közelgő fegyvert: {blue}Kikapcsolva"
+	}
+
+	"SwitchOn"
+	{
+		"hu"		"{blue}[{default}ItemSwitch{blue}] {default}Kapcsolja át a közelgő fegyvert: {blue}Bekapcsolva"
+	}
+}

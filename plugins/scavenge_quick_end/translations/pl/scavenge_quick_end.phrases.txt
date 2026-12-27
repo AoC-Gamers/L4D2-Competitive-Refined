@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pl"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"pl"		"Runda {orange}{1}{default} ({blue}Pierwsza połowa{default}): {orange}{2} Kanistry {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"pl"		"Runda {orange}{1}{default} ({red}Druga połowa{default}): {orange}{2} Kanistry {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"pl"		"Runda {orange}{1}{default} ({blue}Pierwsza połowa{default}): {orange}{2} Kanistry {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"pl"		"Runda {orange}{1}{default} ({red}Druga połowa{default}): {orange}{2} Kanistry {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"pl"		"Koniec rundy: {blue}Ocalali dopasowali wynik drużyny przeciwnej w krótszym czasie{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"pl"		"Koniec rundy: {blue}Ocalałym nie udało się dopasować wyniku drużyny przeciwnej na czas{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"pl"		"Koniec rundy: {blue}Ci, którzy przeżyli, przetrwali dłużej, a ci zarażeni nie zdobyli wyników w poprzedniej rundzie{default}."
+	}
+}

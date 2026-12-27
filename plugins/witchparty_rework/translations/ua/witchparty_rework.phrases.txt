@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ua"		"[{olive}WitchParty{default}]"
+	}
+
+	"HealthLimitReached"
+	{
+		"ua"		"Ви досягли межі здоров'я."
+	}
+
+	"Health"
+	{
+		"ua"		"Бонус здоров'я: [{blue}+%d{default}] Постійне + [{blue}+%d{default}] Тимчасове"
+	}
+
+	"Incapacitated"
+	{
+		"ua"		"{red}Incap{default} → Witch ×{red}%d{default}"
+	}
+
+	"AllWitchesKilled"
+	{
+		"ua"		"Witch — Всі виключені."
+	}
+
+	"WitchSpawned"
+	{
+		"ua"		"Witch — У грі."
+	}
+
+	"TankSpawned"
+	{
+		"ua"		"Tank — У грі. Witch — {red}Всі виключені{default}."
+	}
+}

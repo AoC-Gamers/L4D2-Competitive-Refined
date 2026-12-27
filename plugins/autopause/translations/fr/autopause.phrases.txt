@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"Unpausing"
+	{
+		"fr"		"{blue}[{default}AutoPause{blue}] {default}Tous les joueurs sont de retour. {blue}Reprise de la partie{default}."
+	}
+
+	"Waiting"
+	{
+		"#format"	"{1:i},{2:t}"
+		"fr"		"{blue}[{default}AutoPause{blue}] {default}En attente de joueurs: {olive}{1} {default}{2}"
+	}
+
+	"PlayerDisconnected"
+	{
+		"#format"	"{1:N}"
+		"fr"		"{blue}[{default}AutoPause{blue}] {olive}{1} {default}— Déconnecté."
+	}
+
+	"players"
+	{
+		"fr"		"Joueurs"
+	}
+
+	"player"
+	{
+		"fr"		"Joueur"
+	}
+
+	"PanelInfected"
+	{
+		"fr"		"Infectés"
+	}
+
+	"PanelSurvivors"
+	{
+		"fr"		"Survivants"
+	}
+
+	"PanelTrigger"
+	{
+		"fr"		"▸ Arrêt automatique\nJoueur: %s (%s)"
+	}
+
+	"PanelWaitingPlayer"
+	{
+		"fr"		"Reconnexion: %s"
+	}
+
+	"PanelWaitingTeam"
+	{
+		"fr"		"En attente de l'équipe: %s"
+	}
+
+	"PanelPending"
+	{
+		"fr"		"En attente de joueurs: %d"
+	}
+}

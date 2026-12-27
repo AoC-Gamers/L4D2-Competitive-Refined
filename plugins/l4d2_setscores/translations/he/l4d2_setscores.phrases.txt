@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"he"		"ניתן לשנות את הציונים רק לפני תחילת הסיבוב (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"he"		"שימוש: sm_setscores <שורדים> <נגועים>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"he"		"צופים לא יכולים להצביע על ציונים."
+	}
+
+	"TooFewPlayers"
+	{
+		"he"		"אי אפשר להתחיל בהצבעה, אין מספיק שחקנים."
+	}
+
+	"VoteUnavailable"
+	{
+		"he"		"ניקוד — ההצבעה אינה זמינה כרגע."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"he"		"{default}ניקוד: {olive}{1} {default}({green}שורדים{default}) - {olive}{2} {default}({green}נגועים{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"he"		"{default}הצבעה · תוצאה: {olive}{1} {default}({green}שורדים{default}) - {olive}{2} {default}({green}נגועים{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"he"		"תשנה את התוצאה: {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"he"		"עדכון ציונים…"
+	}
+}

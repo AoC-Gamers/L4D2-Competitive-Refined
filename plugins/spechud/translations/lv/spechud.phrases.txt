@@ -1,0 +1,373 @@
+"Phrases"
+{
+	"on"
+	{
+		"lv"		"{blue}Ieslēgts{default}"
+	}
+
+	"off"
+	{
+		"lv"		"{red}Izslēgts{default}"
+	}
+
+	"Tag"
+	{
+		"lv"		"[{olive}HUD{default}]"
+	}
+
+	"Notify_SpechudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"lv"		"{1} HUD (Skatītāji): {2}"
+	}
+
+	"Notify_SpechudStateOn"
+	{
+		"lv"		"[{olive}HUD{default}] Skatītāji: {blue}Ieslēgts{default}"
+	}
+
+	"Notify_SpechudStateOff"
+	{
+		"lv"		"[{olive}HUD{default}] Skatītāji: {red}Izslēgts{default}"
+	}
+
+	"Notify_TankhudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"lv"		"{1} Tank HUD: {2}"
+	}
+
+	"Notify_TankhudStateOn"
+	{
+		"lv"		"[{olive}HUD{default}] Tank: {blue}Ieslēgts{default}"
+	}
+
+	"Notify_TankhudStateOff"
+	{
+		"lv"		"[{olive}HUD{default}] Tank: {red}Izslēgts{default}"
+	}
+
+	"Notify_SpechudUsage"
+	{
+		"lv"		"[{olive}HUD{default}] Skatītāji (Ieslēgts / Izslēgts): {green}!spechud{default}"
+	}
+
+	"Notify_TankhudUsage"
+	{
+		"lv"		"[{olive}HUD{default}] Tank (Ieslēgts / Izslēgts): {green}!tankhud{default}"
+	}
+
+	"Spechud_SurvivorsScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"lv"		"->1. Izdzīvojušie [{1}/{2}]"
+	}
+
+	"Spechud_SurvivorsVersusLive"
+	{
+		"#format"	"{1:i}"
+		"lv"		"->1. Izdzīvojušie [{1}]"
+	}
+
+	"Spechud_SurvivorsVersus"
+	{
+		"#format"	"{1:i}"
+		"lv"		"->1. Izdzīvojušie [{1}]"
+	}
+
+	"Spechud_InfectedScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"lv"		"->2. Inficētie [{1}/{2}]"
+	}
+
+	"Spechud_InfectedVersus"
+	{
+		"#format"	"{1:i}"
+		"lv"		"->2. Inficētie [{1}]"
+	}
+
+	"Spechud_TankHeader"
+	{
+		"lv"		"->3. Tank"
+	}
+
+	"Spechud_GameRoundScavenge"
+	{
+		"#format"	"{1:s},{2:i}"
+		"lv"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_GameRoundVersus"
+	{
+		"#format"	"{1:s},{2:i}"
+		"lv"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_BestOf"
+	{
+		"#format"	"{1:i}"
+		"lv"		"BO{1}"
+	}
+
+	"Spechud_NoSI"
+	{
+		"lv"		"SI — Neviens aktīvs"
+	}
+
+	"Spechud_ServerHeader"
+	{
+		"#format"	"{1:s},{2:i},{3:i},{4:i}"
+		"lv"		"Serveris: {1} [Vietas {2}/{3} | {4}T]"
+	}
+
+	"Spechud_AccumulatedTime"
+	{
+		"lv"		"> Apgūstamais laiks"
+	}
+
+	"Spechud_OpponentDuration"
+	{
+		"lv"		"> Pretinieku ilgums"
+	}
+
+	"Spechud_TankHudTitle"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{1} :: Tank HUD"
+	}
+
+	"Spechud_ControlPlayer"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"Vadība : {1} ({2})"
+	}
+
+	"Spechud_ControlAI"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Vadība : AI ({1})"
+	}
+
+	"Spechud_HealthDead"
+	{
+		"lv"		"Veselība  : Miris"
+	}
+
+	"Spechud_HealthValue"
+	{
+		"#format"	"{1:i},{2:i}"
+		"lv"		"Veselība  : {1} / {2}%"
+	}
+
+	"Spechud_FrustrationValue"
+	{
+		"#format"	"{1:i}"
+		"lv"		"Vadība : {1}%"
+	}
+
+	"Spechud_FrustrationAI"
+	{
+		"lv"		"Vadība : AI"
+	}
+
+	"Spechud_NetworkValue"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"lv"		"tīkls: {1}ms / lerp {2:.0f}"
+	}
+
+	"Spechud_NetworkValueNoLerp"
+	{
+		"#format"	"{1:i}"
+		"lv"		"tīkls: {1}ms"
+	}
+
+	"Spechud_NetworkAI"
+	{
+		"lv"		"tīkls: AI"
+	}
+
+	"Spechud_OnFireValue"
+	{
+		"#format"	"{1:i}"
+		"lv"		"Deg : {1}s"
+	}
+
+	"Spechud_SurvivorHanging"
+	{
+		"#format"	"{1:s},{2:i}"
+		"lv"		"{1}: <{2}HP@Karājas pie malas>"
+	}
+
+	"Spechud_SurvivorIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s},{5:i}"
+		"lv"		"{1}: <{2}HP@{3}> [{4} {5}]"
+	}
+
+	"Spechud_SurvivorBleeding"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"lv"		"{1}: {2}HP{3} [{4}]"
+	}
+
+	"Spechud_SurvivorBleedingIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"lv"		"{1}: {2}HP ({3}) [{4}]"
+	}
+
+	"Spechud_InfectedDead"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{1}: Miris"
+	}
+
+	"Spechud_InfectedDeadSpawn"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{1}: Miris ({2})"
+	}
+
+	"Spechud_InfectedGhostHealth"
+	{
+		"#format"	"{1:s},{2:s},{3:i}"
+		"lv"		"{1}: {2} (Ghost@{3}HP)"
+	}
+
+	"Spechud_InfectedGhost"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{1}: {2} (Ghost)"
+	}
+
+	"Spechud_CooldownSuffix"
+	{
+		"#format"	"{1:i}"
+		"lv"		"{1}s"
+	}
+
+	"Spechud_InfectedOnFire"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"lv"		"{1}: {2} ({3}HP) [Deg]{4}"
+	}
+
+	"Spechud_InfectedAlive"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"lv"		"{1}: {2} ({3}HP){4}"
+	}
+
+	"Spechud_HybridStats"
+	{
+		"#format"	"{1:d},{2:.0f},{3:d},{4:.0f},{5:d},{6:.0f}"
+		"lv"		"> HB: {1} <{2:.0f}%%> | DB: {3} <{4:.0f}%%> | Tabletes: {5} <{6:.0f}%%>"
+	}
+
+	"Spechud_HybridLegacyStats"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"lv"		"> HB: {1} <{2:.0f}%%>"
+	}
+
+	"Spechud_BonusValue"
+	{
+		"#format"	"{1:d},{2:.1f}"
+		"lv"		"> Bonus: {1} <{2:.1f}%%>"
+	}
+
+	"Spechud_DistanceValue"
+	{
+		"#format"	"{1:d}"
+		"lv"		"> Attālums: {1}"
+	}
+
+	"Spechud_BossFlowTank"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Tank: {1}"
+	}
+
+	"Spechud_BossFlowWitch"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Witch: {1}"
+	}
+
+	"Spechud_BossFlowCurrent"
+	{
+		"#format"	"{1:i}"
+		"lv"		"Progress: {1}%"
+	}
+
+	"Spechud_BossFlowStatic"
+	{
+		"lv"		"Fiksēts"
+	}
+
+	"Spechud_BossFlowEvent"
+	{
+		"lv"		"Rīcības"
+	}
+
+	"Spechud_TankSelection"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Tank: {1}"
+	}
+
+	"Spechud_NextStats"
+	{
+		"#format"	"{1:i},{2:i},{3:i}"
+		"lv"		"> Pastāvīgs: {1} | Īslaicīgs: {2} | Tabletes: {3}"
+	}
+
+	"Spechud_SurvivorDead"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{1}: Miris"
+	}
+
+	"Spechud_Spawning"
+	{
+		"lv"		"Parādās…"
+	}
+
+	"Spechud_TankPassNative"
+	{
+		"lv"		"Bez nodošanas"
+	}
+
+	"Spechud_TankPass1"
+	{
+		"lv"		"Nodošana #1"
+	}
+
+	"Spechud_TankPass2"
+	{
+		"lv"		"Nodošana #2"
+	}
+
+	"Spechud_TankPass3"
+	{
+		"lv"		"Nodošana #3"
+	}
+
+	"Spechud_TankPassN"
+	{
+		"#format"	"{1:i}"
+		"lv"		"Nodošana #{1}"
+	}
+
+	"Spechud_Ordinal1"
+	{
+		"lv"		"Incap 1"
+	}
+
+	"Spechud_Ordinal2"
+	{
+		"lv"		"Incap 2"
+	}
+}

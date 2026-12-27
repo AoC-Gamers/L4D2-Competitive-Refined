@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"RateChange"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:s}"
+		"cze"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Změna nastavení sítě: {teamcolor}{2}/{3}/{4} {default}→ {teamcolor}{5}/{6}/{7} {olive}{8}"
+	}
+
+	"RateInitial"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d}"
+		"cze"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Nastavení sítě {teamcolor}{2}/{3}/{4}"
+	}
+
+	"RestoreRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"cze"		"{default}<{olive}Rates{default}> Obnovte nastavení sítě: {teamcolor}{1}/{2}/{3}"
+	}
+
+	"RestoreKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"cze"		"Vrátit předchozí sazby. Používejte pouze číslice: {1}/{2}/{3}"
+	}
+
+	"RateList"
+	{
+		"cze"		"Nastavení sítě"
+	}
+
+	"InvalidRates"
+	{
+		"cze"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Neplatná nastavení sítě: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"InvalidChange"
+	{
+		"cze"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Neoprávněná změna nastavení sítě během hry: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateSpectator"
+	{
+		"cze"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Diváci (Neplatná nastavení sítě): {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateKick"
+	{
+		"cze"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Odstraněno pro neplatná nastavení sítě: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateChangeKick"
+	{
+		"cze"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Odstraněno pro změnu nastavení sítě: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"BadDigits"
+	{
+		"cze"		"[Invalidní cmd/upd]"
+	}
+
+	"LowRates"
+	{
+		"cze"		"[Příliš nízko cmd/update/rate]"
+	}
+
+	"ChangeCount"
+	{
+		"#format"	"{1:d},{2:d}"
+		"cze"		"[{1}/{2}]"
+	}
+
+	"AdjustRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"cze"		"{default}<{olive}Rates{default}> Nastavte síťové sazby nad {olive}{1}/{2}/{3}"
+	}
+
+	"AdjustRatesDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"cze"		"{default}<{olive}Rates{default}> Nastavte síťové sazby nad {olive}{1}/{2}/{3} (Používejte pouze číslice)"
+	}
+
+	"AdjustKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"cze"		"Nastavte síťové sazby nad {1}/{2}/{3}"
+	}
+
+	"AdjustKickDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"cze"		"Nastavte síťové sazby nad {1}/{2}/{3} (Používejte pouze číslice)"
+	}
+}

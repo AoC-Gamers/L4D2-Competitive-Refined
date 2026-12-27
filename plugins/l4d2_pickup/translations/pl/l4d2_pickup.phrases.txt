@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"pl"		"{blue}[{default}ItemSwitch{blue}] {default}Przełącz na broń w pobraniu: {blue}Wyłączone"
+	}
+
+	"SwitchOn"
+	{
+		"pl"		"{blue}[{default}ItemSwitch{blue}] {default}Przełącz na broń w pobraniu: {blue}Włączone"
+	}
+}

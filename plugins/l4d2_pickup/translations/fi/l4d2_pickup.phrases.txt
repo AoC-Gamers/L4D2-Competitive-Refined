@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"fi"		"{blue}[{default}ItemSwitch{blue}] {default}Siirry lähitaisteluun: {blue}Pois käytöstä"
+	}
+
+	"SwitchOn"
+	{
+		"fi"		"{blue}[{default}ItemSwitch{blue}] {default}Siirry lähitaisteluun: {blue}Käytössä"
+	}
+}

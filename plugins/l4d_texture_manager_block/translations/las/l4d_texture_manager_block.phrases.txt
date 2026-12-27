@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"las"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}fue expulsado por usar mathack."
+	}
+
+	"MathackKick"
+	{
+		"las"		"Te expulsaron por hacer trampa."
+	}
+
+	"TextureMissing"
+	{
+		"las"		"Tu cliente no tiene la variable mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"las"		"Tu cliente no devolvió un valor válido para mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"las"		"Tu cliente impide consultar mat_texture_list."
+	}
+}

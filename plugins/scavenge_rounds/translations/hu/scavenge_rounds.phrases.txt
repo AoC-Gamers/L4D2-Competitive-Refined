@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"hu"		"Scavenge — Szavazás (Kör): Kikapcsolva"
+	}
+
+	"IsScavengeMode"
+	{
+		"hu"		"Ez a parancs csak Scavenge."
+	}
+
+	"RoundsEquals"
+	{
+		"hu"		"Kör ×: %d"
+	}
+
+	"GameMode"
+	{
+		"hu"		"Ez a parancs csak Scavenge."
+	}
+
+	"InvalidRounds"
+	{
+		"hu"		"Nem érvényes töltények száma (1, 3, 5)."
+	}
+
+	"VoteSpect"
+	{
+		"hu"		"A nézők nem szavazhatnak a menetek számára."
+	}
+
+	"VoteInProgress"
+	{
+		"hu"		"A szavazás már folyik."
+	}
+
+	"MatchInProgress"
+	{
+		"hu"		"A meccs alatt nem lehet szavazni."
+	}
+
+	"Question"
+	{
+		"hu"		"Változtasd meg a lövedékek számát → %d?"
+	}
+
+	"VotePassed"
+	{
+		"hu"		"A lövedékek számának megváltoztatása…"
+	}
+
+	"MatchRestarted"
+	{
+		"hu"		"A mérkőzés folytatódik: {blue}%d{default}"
+	}
+}

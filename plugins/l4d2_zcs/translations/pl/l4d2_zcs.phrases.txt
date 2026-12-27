@@ -1,0 +1,66 @@
+"Phrases"
+{
+	"NotifyKey"
+	{
+		"pl"		"Ghost — Zmiana klasy zainfekowanej: %t."
+	}
+
+	"LimitsUp"
+	{
+		"#format"	"{1:d},{2:d}"
+		"pl"		"Wybierz aktualną klasę lub poczekaj. ({1}/{2})"
+	}
+
+	"CooldownWait"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"pl"		"Czekam na wolne miejsce: {1} ({2}/{3})"
+	}
+
+	"ClassesUpAllow"
+	{
+		"pl"		"Nie ma dostępnych zajęć."
+	}
+
+	"ClassesUpDeny"
+	{
+		"pl"		"Nie ma dostępnych klas. Wybierz aktualną klasę lub poczekaj."
+	}
+
+	"NotifyLock"
+	{
+		"#format"	"{1:.0f}"
+		"pl"		"Czas pozostały do wyboru klasy: {1} s."
+	}
+
+	"SwitchLock"
+	{
+		"#format"	"{1:.0f}"
+		"pl"		"Wybór klasy zablokowany ({1} s)."
+	}
+
+	"MELEE"
+	{
+		"pl"		"MELEE"
+	}
+
+	"RELOAD"
+	{
+		"pl"		"Przeładuj"
+	}
+
+	"ZOOM"
+	{
+		"pl"		"ZOOM"
+	}
+
+	"None"
+	{
+		"pl"		"Brak"
+	}
+
+	"InfectedLimits"
+	{
+		"pl"		"Zainfekowane granice klasy"
+	}
+}

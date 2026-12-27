@@ -1,0 +1,32 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ro"		"<{olive}Hoardă{default}>"
+	}
+
+	"TankPlay"
+	{
+		"ro"		"Tank — {blue}Hordea se opreşte{default}. Distanţa până când hoarda se întoarce: {blue}%0.1f%%{default}."
+	}
+
+	"UntilHordeStarts"
+	{
+		"ro"		"Distanţa până când hoarda începe: {blue}%0.1f%%{default}…"
+	}
+
+	"HordeResumed"
+	{
+		"ro"		"{blue}Hoarda s-a întors{default} ({green}%i%%{default}). Avansul o face mai puternică."
+	}
+
+	"HordeStrength"
+	{
+		"ro"		"Forţa hoardei: {green}%i%%{default}…"
+	}
+
+	"HordeVeryStrength"
+	{
+		"ro"		"{red}Supravieţuitorii au avansat prea departe{default}. Forţa hoardei: {green}100%%{default}!"
+	}
+}

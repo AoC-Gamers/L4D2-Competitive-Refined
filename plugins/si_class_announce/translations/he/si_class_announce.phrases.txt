@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SI"
+	{
+		"he"		"SI: "
+	}
+
+	"SpecialInfected"
+	{
+		"he"		"נגועים מיוחדים: "
+	}
+}

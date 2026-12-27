@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— Atcelts par krāpšanu (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"lv"		"Atcelts par krāpšanu."
+	}
+
+	"TextureMissing"
+	{
+		"lv"		"Nepieciešams klienta mainīgais: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"lv"		"Atgriezīta nepamatota vērtība mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"lv"		"Jūsu klients bloķē pieprasījumus mat_texture_list."
+	}
+}

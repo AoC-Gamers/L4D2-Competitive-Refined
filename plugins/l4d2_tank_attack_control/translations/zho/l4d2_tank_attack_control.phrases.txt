@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Title"
+	{
+		"zho"		"{blue}[{default}Tank 投石方式{blue}]"
+	}
+
+	"Reload"
+	{
+		"zho"		"{olive}換彈{default}/{olive}!overhand{default} = {blue}雙手高拋{default}"
+	}
+
+	"Use"
+	{
+		"zho"		"{olive}使用鍵{default}/{olive}!underhand{default} = {blue}低拋{default}"
+	}
+
+	"M2"
+	{
+		"zho"		"{olive}滑鼠右鍵{default}/{olive}!overonehand{default} = {blue}單手高拋{default}"
+	}
+}

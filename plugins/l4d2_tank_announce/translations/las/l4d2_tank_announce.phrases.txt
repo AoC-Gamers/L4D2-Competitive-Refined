@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"las"		"{red}[{default}!{red}]"
+	}
+
+	"Spawned"
+	{
+		"las"		"¡Apareció el {olive}Tank{default}! Lo controla {red}%s{default}."
+	}
+
+	"Spawned2"
+	{
+		"las"		"¡Apareció el {olive}Tank{default}! Lo controla {red}%N{default}."
+	}
+}

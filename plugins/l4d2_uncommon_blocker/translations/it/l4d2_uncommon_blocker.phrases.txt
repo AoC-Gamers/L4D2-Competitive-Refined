@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"UncommonBlocked"
+	{
+		"#format"	"{1:s},{2:d}"
+		"it"		"Classe infetta non comune bloccata: {1}. Flag: {2}."
+	}
+
+	"UncommonUnblocked"
+	{
+		"#format"	"{1:s},{2:d}"
+		"it"		"Classe infetta non comune sbloccata: {1}. Flag: {2}."
+	}
+}

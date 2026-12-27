@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"ro"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}Erori{default} — Nu a putut identifica scriptul de armă corp la corp. raportează acest lucru autorului plugin."
+	}
+}

@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ro"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"ro"		"Utilizare"
+	}
+
+	"ShowItems"
+	{
+		"ro"		"Verificaţi consola pentru lista de elemente"
+	}
+
+	"ItemsInfo"
+	{
+		"ro"		"Obiect:\nPuteţi omite prefixul 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"ro"		"Verificați consola pentru lista de clase infectate"
+	}
+
+	"InfectedInfo"
+	{
+		"ro"		"Clasele infectate disponibile:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"ro"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"ro"		"Trebuie să fii în joc."
+	}
+
+	"ClientNotInTeam"
+	{
+		"ro"		"Echipa necesară: Supraviețuitori."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"ro"		"Ai primit: {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"ro"		"Nu puteți selecta consola ca țintă."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"ro"		"Jucătorul trebuie să fie în joc."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"ro"		"Echipa necesară: Supraviețuitori."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"ro"		"Primite de pe consola: {olive}{1}{default}."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"ro"		"Echipa necesară: Supraviețuitori."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"ro"		"În joc: {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"ro"		"<Obiect>"
+	}
+
+	"SpawnClass"
+	{
+		"ro"		"<Infectați>"
+	}
+}

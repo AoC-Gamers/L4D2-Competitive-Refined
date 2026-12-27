@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"no"		"{blue}[{default}ItemSwitch{blue}] {default}Skift til nærkampvåpen på pickup: {blue}Av"
+	}
+
+	"SwitchOn"
+	{
+		"no"		"{blue}[{default}ItemSwitch{blue}] {default}Skift til nærkampvåpen på pickup: {blue}På"
+	}
+}

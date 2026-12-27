@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"SetSpeedUsage"
+	{
+		"ar"		"الاستخدام: sm_set_specspeed_multi # (القيمة الافتراضية: 1.0)"
+	}
+
+	"IncrementUsage"
+	{
+		"ar"		"الاستخدام: sm_set_specspeed_increment # (القيمة الافتراضية: 0.1)"
+	}
+
+	"VerticalUsage"
+	{
+		"ar"		"الاستخدام: sm_set_vertical_increment # (القيمة الافتراضية: 450.0)"
+	}
+}

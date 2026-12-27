@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sk"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"sk"		"Kolo {orange}{1}{default} ({blue}Prvá polovica{default}): {orange}{2} Kanistre {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"sk"		"Kolo {orange}{1}{default} ({red}Druhá polovica{default}): {orange}{2} Kanistre {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"sk"		"Kolo {orange}{1}{default} ({blue}Prvá polovica{default}): {orange}{2} Kanistre {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"sk"		"Kolo {orange}{1}{default} ({red}Druhá polovica{default}): {orange}{2} Kanistre {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"sk"		"Koniec kola: {blue}Preživší vyrovnali skóre súperiaceho tímu v kratšom čase{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"sk"		"Koniec kola: {blue}Preživší nedokonali včas porovnať skóre protivníka{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"sk"		"Koniec kola: {blue}Preživší vydržali dlhšie alebo infikovaní v predchádzajúcom kole nezabrali{default}."
+	}
+}

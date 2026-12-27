@@ -1,0 +1,90 @@
+"Phrases"
+{
+	"ModeLoading"
+	{
+		"hu"		"Confogl: Játékmód — Betöltés. Csatlakozz újra pár másodperc múlva."
+	}
+
+	"MatchLoaded"
+	{
+		"hu"		"{blue}[{default}Confogl{blue}]{default} Játékmód betöltve!"
+	}
+
+	"ChangingMap"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{blue}[{default}Confogl{blue}]{default} Pálya: {green}{1}{default}!"
+	}
+
+	"RestartingMap"
+	{
+		"hu"		"{blue}[{default}Confogl{blue}]{default} Pálya újraindítása!"
+	}
+
+	"ManagerRequired"
+	{
+		"hu"		"{blue}[{default}Confogl{blue}]{default} Szükséges a játékmód betöltéséhez vagy megváltoztatásához: {olive}plugin_manager.smx{default}."
+	}
+
+	"MatchUnloaded"
+	{
+		"hu"		"{blue}[{default}Confogl{blue}]{default} Játékmód kikapcsolva!"
+	}
+
+	"LoadingProfile"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{blue}[{default}Confogl{blue}]{default} Betöltés '{olive}{1}{default}'."
+	}
+
+	"ProfileUsage"
+	{
+		"hu"		"[Confogl] Meghatározza a konfigurációt és opcionálisan a térképet."
+	}
+
+	"ProfileNotFound"
+	{
+		"#format"	"{1:s}"
+		"hu"		"[Confogl] Nem talált konfiguráció: {1}"
+	}
+
+	"MapNotFound"
+	{
+		"#format"	"{1:s}"
+		"hu"		"[Confogl] Térkép nem található: {1}"
+	}
+
+	"LobbyUnreserved"
+	{
+		"hu"		"[Confogl] Lemondták a lobbi foglalást."
+	}
+
+	"TrackingInactive"
+	{
+		"hu"		"[Confogl] A szerver változóinak nyomon követése le van tiltva."
+	}
+
+	"TrackedCount"
+	{
+		"#format"	"{1:d}"
+		"hu"		"[Confogl] Kényszerített szerverbeállítások (CVars: {1})"
+	}
+
+	"TrackedValues"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"[Confogl] CVar: {1} | Szükséges érték: {2} | Jelenlegi érték: {3}"
+	}
+
+	"MoreCVars"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"[Confogl] További szerverbeállítások: {1} {2}"
+	}
+
+	"TrackedChanged"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"{blue}[{default}Confogl{blue}]{default} A szerver beállítása megváltozott: {green}{1}{default} ({blue}{2}{default} → {blue}{3}{default})"
+	}
+}

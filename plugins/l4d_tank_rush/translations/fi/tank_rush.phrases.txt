@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"fi"		"{red}Tank {default}— Pelissä. {olive}Etäisyyspisteen laskenta keskeytetty{default}!"
+	}
+
+	"unfreeze"
+	{
+		"fi"		"{red}Tank {default}— Kuollut. {olive}Etäisyydet lasketaan uudelleen{default}!"
+	}
+
+	"saferoom"
+	{
+		"fi"		"{red}Selviytyjät pääsivät turvahuoneeseen{default}. {olive}Etäisyydet lasketaan uudelleen{default}!"
+	}
+}

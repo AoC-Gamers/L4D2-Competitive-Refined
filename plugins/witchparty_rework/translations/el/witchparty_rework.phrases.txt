@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"el"		"[{olive}WitchParty{default}]"
+	}
+
+	"HealthLimitReached"
+	{
+		"el"		"Έφτασες στο όριο της υγείας σου."
+	}
+
+	"Health"
+	{
+		"el"		"Υγεία μπόνους: [{blue}+%d{default}] Μόνιμο + [{blue}+%d{default}] Προσωρινό"
+	}
+
+	"Incapacitated"
+	{
+		"el"		"{red}Incap{default} → Witch ×{red}%d{default}"
+	}
+
+	"AllWitchesKilled"
+	{
+		"el"		"Witch — Όλοι εξοντωμένοι."
+	}
+
+	"WitchSpawned"
+	{
+		"el"		"Witch — Εμφανίστηκε."
+	}
+
+	"TankSpawned"
+	{
+		"el"		"Tank — Εμφανίστηκε. Witch — {red}Όλοι εξοντωμένοι{default}."
+	}
+}

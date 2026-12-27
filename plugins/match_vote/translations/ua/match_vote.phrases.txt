@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ua"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"ua"		"{red}Plugin: Вимк{default}"
+	}
+
+	"NoConsole"
+	{
+		"ua"		"Ця команда не може бути використана з серверної консоли."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"ua"		"Confogl: {red}Недоступний{default}."
+	}
+
+	"CedaGame"
+	{
+		"ua"		"Ця команда відключена під час матчу ({red}cedapug{default})."
+	}
+
+	"Title_Match"
+	{
+		"ua"		"Виберіть режим гри:"
+	}
+
+	"Title_Config"
+	{
+		"ua"		"Вибір %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"ua"		"Не знайдено конфігурацій для цього режиму."
+	}
+
+	"NoSpec"
+	{
+		"ua"		"Глядачі не можуть почати голосування."
+	}
+
+	"MatchLoaded"
+	{
+		"ua"		"Режим гри вже завантажено!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"ua"		"Не можна почати голосування. {red}Не вистачає гравців{default} ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"ua"		"Confogl — Завантажити конфігурацію '%s'?"
+	}
+
+	"VoteInProgress"
+	{
+		"ua"		"{red}Голосування вже триває{default}. Будь ласка, почекайте: {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"ua"		"Режим гри — Завантаження…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"ua"		"{red}Режим гри не завантажено{default}."
+	}
+
+	"PlayersConnecting"
+	{
+		"ua"		"Не можна почати голосування."
+	}
+
+	"Title_OffConfogl"
+	{
+		"ua"		"Відключити Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"ua"		"Confogl — Вимкнення конфігурації…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"ua"		"Confogl — Зміна конфігурації → '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"ua"		"Режим гри змінено…"
+	}
+
+	"VIPOnly"
+	{
+		"ua"		"{green}1v1{default} — Зарезервоване для VIP-ігроків"
+	}
+
+	"MatchVoteDesc"
+	{
+		"ua"		"Голосування\n{blue}Режим гри{default}: {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"ua"		"Назад"
+	}
+
+	"PanelClose"
+	{
+		"ua"		"Вийти"
+	}
+
+	"VIPNotAvailable"
+	{
+		"ua"		"VIP: {red}Режим недоступний{default}."
+	}
+}

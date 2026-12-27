@@ -1,0 +1,32 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sk"		"<{olive}Horda{default}>"
+	}
+
+	"TankPlay"
+	{
+		"sk"		"Tank — {blue}Horda zastavila{default}. Vzdialenosť, kým sa horda nevráti: {blue}%0.1f%%{default}."
+	}
+
+	"UntilHordeStarts"
+	{
+		"sk"		"Vzdialenosť, kým začne horda: {blue}%0.1f%%{default}…"
+	}
+
+	"HordeResumed"
+	{
+		"sk"		"{blue}Horda sa vrátila{default} ({green}%i%%{default}). Pokrok ho posilňuje."
+	}
+
+	"HordeStrength"
+	{
+		"sk"		"Síla hordy: {green}%i%%{default}…"
+	}
+
+	"HordeVeryStrength"
+	{
+		"sk"		"{red}Preživší zašli príliš ďaleko{default}. Síla hordy: {green}100%%{default}!"
+	}
+}

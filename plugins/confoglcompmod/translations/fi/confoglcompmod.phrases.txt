@@ -1,0 +1,90 @@
+"Phrases"
+{
+	"ModeLoading"
+	{
+		"fi"		"Confogl: Pelimuoto — Ladataan. Yhdistä uudelleen muutaman sekunnin kuluttua."
+	}
+
+	"MatchLoaded"
+	{
+		"fi"		"{blue}[{default}Confogl{blue}]{default} Pelimuoto ladattu!"
+	}
+
+	"ChangingMap"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{blue}[{default}Confogl{blue}]{default} Kartta: {green}{1}{default}!"
+	}
+
+	"RestartingMap"
+	{
+		"fi"		"{blue}[{default}Confogl{blue}]{default} Kartta käynnistyy uudelleen!"
+	}
+
+	"ManagerRequired"
+	{
+		"fi"		"{blue}[{default}Confogl{blue}]{default} Tarvitaan pelin lataamiseen tai muuttamiseen: {olive}plugin_manager.smx{default}."
+	}
+
+	"MatchUnloaded"
+	{
+		"fi"		"{blue}[{default}Confogl{blue}]{default} Pelimuoto poistettu käytöstä!"
+	}
+
+	"LoadingProfile"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{blue}[{default}Confogl{blue}]{default} Ladataan '{olive}{1}{default}'."
+	}
+
+	"ProfileUsage"
+	{
+		"fi"		"[Confogl] Määritä kokoonpano ja vaihtoehtoisesti kartta."
+	}
+
+	"ProfileNotFound"
+	{
+		"#format"	"{1:s}"
+		"fi"		"[Confogl] Konfiguraatiota ei löytynyt: {1}"
+	}
+
+	"MapNotFound"
+	{
+		"#format"	"{1:s}"
+		"fi"		"[Confogl] Karttaa ei löytynyt: {1}"
+	}
+
+	"LobbyUnreserved"
+	{
+		"fi"		"[Confogl] Aulasvaraus peruutettu."
+	}
+
+	"TrackingInactive"
+	{
+		"fi"		"[Confogl] Palvelimen muuttujien seuranta on suljettu."
+	}
+
+	"TrackedCount"
+	{
+		"#format"	"{1:d}"
+		"fi"		"[Confogl] Pakotettuja palvelimen asetuksia (CVars: {1})"
+	}
+
+	"TrackedValues"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"[Confogl] CVar: {1} | Vaadittu arvo: {2} | Nykyisarvo: {3}"
+	}
+
+	"MoreCVars"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"[Confogl] Näytä enemmän palvelimen asetuksia: {1} {2}"
+	}
+
+	"TrackedChanged"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"{blue}[{default}Confogl{blue}]{default} Palvelimen asetukset muutettu: {green}{1}{default} ({blue}{2}{default} → {blue}{3}{default})"
+	}
+}

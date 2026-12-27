@@ -1,0 +1,31 @@
+"Phrases"
+{
+	"RoundExtra"
+	{
+		"#format"	"{1:i}"
+		"fi"		"Kierros {olive}{1}{default} — Lisäbonus"
+	}
+
+	"CurrentExtra"
+	{
+		"fi"		"Palkinto (+)"
+	}
+
+	"DefibPenalty"
+	{
+		"#format"	"{1:d}"
+		"fi"		" (- {green}{1}{default} Defibrillaattorin rangaistus)"
+	}
+
+	"ExtraSet"
+	{
+		"#format"	"{1:i}"
+		"fi"		"Lisäbonus: {green}{1}{default}"
+	}
+
+	"ExtraChange"
+	{
+		"#format"	"{1:s},{2:i}"
+		"fi"		"Lisäbonus: {1}{green}{2}{default}"
+	}
+}

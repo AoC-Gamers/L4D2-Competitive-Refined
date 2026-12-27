@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"da"		"[MI] MapInfo: Ikke tilgængelig."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"da"		"[MI] Opdateret: {1}."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"da"		"[MI] Kan ikke gemme: {1}."
+	}
+
+	"PositionInGame"
+	{
+		"da"		"Denne kommando gemmer din position."
+	}
+
+	"PointLocation"
+	{
+		"da"		"[MI] Gå til førstehjælp kits og angive typen af placering: start_point / end_point"
+	}
+
+	"StartDistance"
+	{
+		"da"		"[MI] Flyt et par skridt væk fra førstehjælp kits og gentage kommandoen til at indstille afstanden (start_dist)."
+	}
+
+	"EndDistance"
+	{
+		"da"		"[MI] Gå til det fjerneste punkt i den sikre rum og gentage kommandoen til at indstille afstanden (end_dist)."
+	}
+
+	"PointType"
+	{
+		"da"		"Angiv placeringstypen: start_point, end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"da"		"[MI] Gå til det fjerneste punkt i den sikre rum og gentage kommandoen til at indstille afstanden (start_extra_dist)."
+	}
+}

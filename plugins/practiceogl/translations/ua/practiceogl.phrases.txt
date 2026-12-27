@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ua"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"ua"		"Використання"
+	}
+
+	"ShowItems"
+	{
+		"ua"		"Перевірте свою консоль для переліку елементів"
+	}
+
+	"ItemsInfo"
+	{
+		"ua"		"Предмет:\nВи можете пропустити префікс 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"ua"		"Перевірте свою консоль для переліку заражених класів"
+	}
+
+	"InfectedInfo"
+	{
+		"ua"		"Доступні інфіковані класи:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"ua"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"ua"		"Ти, мабуть, у грі."
+	}
+
+	"ClientNotInTeam"
+	{
+		"ua"		"Необхідна команда: Вцілілі."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"ua"		"Ви отримали: {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"ua"		"Ви не можете вибрати консоль як мету."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"ua"		"Гравець повинен бути в грі."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"ua"		"Необхідна команда: Вцілілі."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"ua"		"Отримано з консолі: {olive}{1}{default}."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"ua"		"Необхідна команда: Вцілілі."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"ua"		"У грі: {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"ua"		"<Предмет>"
+	}
+
+	"SpawnClass"
+	{
+		"ua"		"<Заражені>"
+	}
+}

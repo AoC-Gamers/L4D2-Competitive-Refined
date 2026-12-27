@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Title"
+	{
+		"ru"		"{blue}[{default}Tank · Камни{blue}]"
+	}
+
+	"Reload"
+	{
+		"ru"		"{olive}Перезарядка{default}/{olive}!overhand{default} = {blue}Overhand ×2{default}"
+	}
+
+	"Use"
+	{
+		"ru"		"{olive}Использование{default}/{olive}!underhand{default} = {blue}Underhand{default}"
+	}
+
+	"M2"
+	{
+		"ru"		"{olive}M2{default}/{olive}!overonehand{default} = {blue}Overhand ×1{default}"
+	}
+}

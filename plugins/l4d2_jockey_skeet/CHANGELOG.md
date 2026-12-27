@@ -1,5 +1,9 @@
 # L4D2 Jockey Skeet changelog
 
+## 1.4.5 — 2026-12-26
+
+- Add 27 languages for all 3 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 1.4.4 — 2026-12-26
 
 - Clarify messages about Jockey skeets from the attacker, victim and spectator perspectives. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.

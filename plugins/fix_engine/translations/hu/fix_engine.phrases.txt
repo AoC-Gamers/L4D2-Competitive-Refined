@@ -1,0 +1,26 @@
+"Phrases"
+{
+	"LadderSpeed"
+	{
+		"#format"	"{1:N},{2:s}"
+		"hu"		"{1} ({2}) — Megpróbáltak kihasználni egy létrás sebességhibát."
+	}
+
+	"FallDamage"
+	{
+		"#format"	"{1:N},{2:s}"
+		"hu"		"{1} ({2}) — A robbanásveszély elkerülése érdekében a robbanócsapás gyanúja."
+	}
+
+	"HealthBoost"
+	{
+		"#format"	"{1:N},{2:s}"
+		"hu"		"{1} ({2}) — Megpróbál egy hibát kihasználni, hogy egészséget szerezzen."
+	}
+
+	"LadderReload"
+	{
+		"#format"	"{1:N},{2:s}"
+		"hu"		"{1} ({2}) — Megpróbál egy hibát kihasználni, hogy újratöltse a létrát."
+	}
+}

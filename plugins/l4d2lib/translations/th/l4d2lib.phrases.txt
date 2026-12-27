@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"th"		"[MI] MapInfo: ไม่สามารถใช้ได้."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"th"		"[MI] ปรับปรุง: {1}."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"th"		"[MI] ไม่สามารถบันทึก: {1}."
+	}
+
+	"PositionInGame"
+	{
+		"th"		"คําสั่งนี้จะบันทึกตําแหน่งของคุณ ใช้มันในเกม."
+	}
+
+	"PointLocation"
+	{
+		"th"		"[MI] ไปที่ชุดช่วยเหลือครั้งแรกและระบุชนิดของสถานที่: start_point / end_point"
+	}
+
+	"StartDistance"
+	{
+		"th"		"[MI] ขยับหลายขั้นตอนห่างจากชุดช่วยเหลือครั้งแรกและซ้ําคําสั่งเพื่อตั้งระยะทาง (start_dist)."
+	}
+
+	"EndDistance"
+	{
+		"th"		"[MI] ไปที่จุดที่ไกลที่สุดในห้องปลอดภัยและซ้ําคําสั่งเพื่อตั้งระยะห่าง (end_dist)."
+	}
+
+	"PointType"
+	{
+		"th"		"ระบุประเภทสถานที่: start_point, end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"th"		"[MI] ไปที่จุดที่ไกลที่สุดในห้องปลอดภัยและซ้ําคําสั่งเพื่อตั้งระยะห่าง (start_extra_dist)."
+	}
+}

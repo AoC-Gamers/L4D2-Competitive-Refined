@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"nl"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"nl"		"{red}Tank {default}— In het spel. {olive}Afstandscijfering gestopt{default}!"
+	}
+
+	"unfreeze"
+	{
+		"nl"		"{red}Tank {default}— Dood. {olive}Afstand scoren hervat{default}!"
+	}
+
+	"saferoom"
+	{
+		"nl"		"{red}De overlevenden bereikten de veilige ruimte{default}. {olive}Afstand scoren hervat{default}!"
+	}
+}

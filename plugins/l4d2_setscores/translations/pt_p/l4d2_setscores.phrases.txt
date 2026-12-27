@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"pt_p"		"Só é possível alterar o resultado durante o ReadyUp."
+	}
+
+	"SetScoresUsage"
+	{
+		"pt_p"		"Uso: sm_setscores <pontos dos sobreviventes> <pontos dos infectados>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"pt_p"		"Espectadores não podem votar para mudar o resultado."
+	}
+
+	"TooFewPlayers"
+	{
+		"pt_p"		"Faltam jogadores para votar na mudança do resultado."
+	}
+
+	"VoteUnavailable"
+	{
+		"pt_p"		"Não é possível iniciar uma votação para mudar o resultado agora."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"pt_p"		"{default}{lightgreen}{3}{default} definiu o resultado: {olive}{1}{default} ({green}Sobrev.{default}) - {olive}{2}{default} ({green}Inf.{default})."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"pt_p"		"{default}Resultado por votação: {olive}{1}{default} ({green}Sobrev.{default}) - {olive}{2}{default} ({green}Inf.{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"pt_p"		"Mudar o resultado para {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"pt_p"		"A alterar o resultado..."
+	}
+}

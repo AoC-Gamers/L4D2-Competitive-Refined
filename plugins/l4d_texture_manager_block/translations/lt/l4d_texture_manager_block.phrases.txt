@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— Nušalintas dėl sukčiavimo (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"lt"		"Nušalintas dėl sukčiavimo."
+	}
+
+	"TextureMissing"
+	{
+		"lt"		"Kliento kintamasis trūksta: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"lt"		"Nereikalinga grąžinta vertė mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"lt"		"Jūsų klientas blokuoja užklausas mat_texture_list."
+	}
+}

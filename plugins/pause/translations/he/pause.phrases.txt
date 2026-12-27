@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"he"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"he"		"{olive}%N {default}— הטעינה הושלמה"
+	}
+
+	"PauseCommand"
+	{
+		"he"		"{olive}%N {blue}— השהיה{default}."
+	}
+
+	"PauseAction"
+	{
+		"he"		"{red}השהיה"
+	}
+
+	"PauseDelay"
+	{
+		"he"		"{blue}השהיה{default}: {olive}%d"
+	}
+
+	"ServerPaused"
+	{
+		"he"		"{default}השרת עצר את המשחק."
+	}
+
+	"ForcePause"
+	{
+		"he"		"{green}הפסקה בכפייה {default}— {blue}Admin {default}({olive}%N{default})"
+	}
+
+	"UnpauseSurvivors"
+	{
+		"he"		"{olive}%N%s{default} — {blue}%s{default}: מוכן."
+	}
+
+	"UnpauseInfected"
+	{
+		"he"		"{olive}%N%s{default} — {red}%s{default}: מוכן."
+	}
+
+	"UnpauseInitiator"
+	{
+		"he"		"{olive}%N {default}(מבקש ההשהיה): {green}מוכן{default}."
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"he"		"{olive}שתי הקבוצות מוכנות{default}. {green}מחכה לאישור מנהל{default}."
+	}
+
+	"UnreadySurvivors"
+	{
+		"he"		"{olive}%N%s{default} — {blue}%s{default}: לא מוכן."
+	}
+
+	"UnreadyInfected"
+	{
+		"he"		"{olive}%N%s{default} — {red}%s{default}: לא מוכן."
+	}
+
+	"UnreadyInitiator"
+	{
+		"he"		"{olive}%N {default}(מבקש ההשהיה): {green}לא מוכן{default}."
+	}
+
+	"AsInitiator"
+	{
+		"he"		" {default}({green}מבקש ההשהיה{default})"
+	}
+
+	"ServerResume"
+	{
+		"he"		"{default}שרת — חידוש המשחק."
+	}
+
+	"ForceUnpause"
+	{
+		"he"		"{olive}%N {default}— חידוש המשחק."
+	}
+
+	"PauseLimit"
+	{
+		"he"		"השתמשת בכל הפסקות שלך."
+	}
+
+	"PauseDeferred"
+	{
+		"he"		"{red}המשחק יושהה לאחר שיעזרו לשורד לקום."
+	}
+
+	"PausePreventSpawn"
+	{
+		"he"		"{red}השהיה{default} — Spawn: כבוי."
+	}
+
+	"PanelShow"
+	{
+		"he"		"{blue}פאנל מופעל.{default}"
+	}
+
+	"PanelHide"
+	{
+		"he"		"{red}פאנל מנותק.{default}"
+	}
+
+	"PanelSlots"
+	{
+		"he"		"▸ שרת: %s\n▸ מקומות: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"he"		"▸ %d/%m/%Y - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"he"		"▸ מוכנות הקבוצות"
+	}
+
+	"RequireAdmin"
+	{
+		"he"		"->0. רק מנהל יכול להמשיך לשחק"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"he"		"->1. שורדים: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"he"		"->1. שורדים: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"he"		"->2. נגועים: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"he"		"->2. נגועים: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"he"		"->0. מבקש ההשהיה: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"he"		"->0. מבקש ההשהיה: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"he"		"▸ שרת · השהיה"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"he"		"▸ הפסקה בכפייה → %s (Admin)"
+	}
+
+	"InitiatorPause"
+	{
+		"he"		"▸ מבקש ההשהיה → %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"he"		"▸ משך הזמן: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"he"		"ביטול: {olive}!unready{default}"
+	}
+
+	"GameisLive"
+	{
+		"he"		"המשחק מתחדש!"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"he"		"{blue}המשחק יתחדש בעוד{default}: {olive}%d{default}…"
+	}
+
+	"CountdownCancelled"
+	{
+		"he"		"{olive}%N{default} — הספירה לאחור בוטלה!"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"he"		"צופים לא יכולים להתחיל בהצבעה."
+	}
+
+	"CallvoteNoExploit"
+	{
+		"he"		"רק שינית את הקבוצות. חכה כמה שניות לפני ההצבעה."
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"he"		"אינך יכול להסיר מנהלים מהשרת."
+	}
+
+	"PanelPlayers"
+	{
+		"he"		"▸ שרת: %s\n▸ שחקנים: %d"
+	}
+
+	"PanelConfig"
+	{
+		"he"		"▸ Config: %s"
+	}
+
+	"PanelResuming"
+	{
+		"he"		"▸ המשחק יתחדש בעוד: %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"he"		"שורדים"
+	}
+
+	"SideInfected"
+	{
+		"he"		"נגועים"
+	}
+
+	"SideSpectator"
+	{
+		"he"		"צופה"
+	}
+
+	"SideUnassigned"
+	{
+		"he"		"לא מיועד"
+	}
+}

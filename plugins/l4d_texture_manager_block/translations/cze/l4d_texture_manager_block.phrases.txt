@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"cze"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— Vyhozen za podvádění (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"cze"		"Vyhozen za podvádění."
+	}
+
+	"TextureMissing"
+	{
+		"cze"		"Chybějící klientská proměnná: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"cze"		"Neplatná hodnota vrácená za mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"cze"		"Váš klient blokuje dotazy pro mat_texture_list."
+	}
+}

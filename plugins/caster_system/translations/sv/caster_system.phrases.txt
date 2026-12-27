@@ -1,0 +1,307 @@
+"Phrases"
+{
+	"Prefix"
+	{
+		"sv"		"{blue}[{default}Caster{blue}]{default}"
+	}
+
+	"Use"
+	{
+		"sv"		"Användning"
+	}
+
+	"ForbidAddons"
+	{
+		"sv"		"Tillägg för kommentatorer: {green}Av{default}."
+	}
+
+	"AllowAddons"
+	{
+		"sv"		"Tillägg för kommentatorer: {green}På{default}."
+	}
+
+	"Reconnect"
+	{
+		"sv"		"Återanslutning till servern i 3 s."
+	}
+
+	"CasterReconnect"
+	{
+		"sv"		"Anslut om för att tillämpa de nya inställningarna för kommentatorer."
+	}
+
+	"CasterPlay"
+	{
+		"sv"		"Lämna kommentatorläge innan du spelar."
+	}
+
+	"UseNoCast"
+	{
+		"sv"		"Lämna kommentatorläge: {green}!uncast{default}"
+	}
+
+	"AuthIdError"
+	{
+		"#format"	"{1:s}"
+		"sv"		"Ogiltigt Steam-kontonummer ({1}). Vänta tills spelaren har slutat ansluta."
+	}
+
+	"CasterFound"
+	{
+		"#format"	"{1:s}"
+		"sv"		"Redan registrerad som kommentator: {1}"
+	}
+
+	"CasterReg"
+	{
+		"#format"	"{1:s}"
+		"sv"		"Registrerad som kommentator: {1}"
+	}
+
+	"CasterRegFrom"
+	{
+		"#format"	"{1:N}"
+		"sv"		"En administratör registrerade dig som kommentator ({1})."
+	}
+
+	"CasterRegError"
+	{
+		"#format"	"{1:d}"
+		"sv"		"Kunde inte registrera denna kommentator (AccountID: {1})."
+	}
+
+	"WhitelistFound"
+	{
+		"#format"	"{1:s}"
+		"sv"		"Jag är redan behörig att kommentera: {1}"
+	}
+
+	"WhitelistReg"
+	{
+		"#format"	"{1:s}"
+		"sv"		"Läggs till listan över auktoriserade kommentatorer: {1}"
+	}
+
+	"WhitelistRegFrom"
+	{
+		"#format"	"{1:N}"
+		"sv"		"En administratör har lagt till dig i listan över godkända kommentatorer ({1})."
+	}
+
+	"WhitelistRegError"
+	{
+		"#format"	"{1:d}"
+		"sv"		"Kunde inte auktorisera denna kommentator (AccountID: {1})."
+	}
+
+	"MenuPlayersList"
+	{
+		"sv"		"Välj en spelare att registrera:"
+	}
+
+	"ListPrinted"
+	{
+		"sv"		"Listan har skickats till din konsol."
+	}
+
+	"CasterReset"
+	{
+		"sv"		"Listan över kommentatorer är klar."
+	}
+
+	"CasterNoFound"
+	{
+		"#format"	"{1:s}"
+		"sv"		"Inte registrerad som kommentator: {1}"
+	}
+
+	"CasterRemove"
+	{
+		"#format"	"{1:s}"
+		"sv"		"Avlägsnad från listan över kommentatorer: {1}"
+	}
+
+	"CasterRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"sv"		"En administratör har tagit bort dig från listan över kommentatorer ({1})."
+	}
+
+	"CasterRemoveError"
+	{
+		"#format"	"{1:d}"
+		"sv"		"Kunde inte ta bort denna kommentator (AccountID: {1})."
+	}
+
+	"WhitelistNoFound"
+	{
+		"#format"	"{1:s}"
+		"sv"		"Inte på listan över auktoriserade kommentatorer: {1}"
+	}
+
+	"WhitelistRemove"
+	{
+		"#format"	"{1:s}"
+		"sv"		"Avlägsnad från listan över auktoriserade kommentatorer: {1}"
+	}
+
+	"WhitelistRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"sv"		"En administratör har tagit bort dig från listan över godkända kommentatorer ({1})."
+	}
+
+	"WhitelistRemoveError"
+	{
+		"#format"	"{1:d}"
+		"sv"		"Kunde inte återkalla tillåtelse att kommentera (AccountID: {1})."
+	}
+
+	"MenuCastersList"
+	{
+		"sv"		"Välj en kommentator att ta bort:"
+	}
+
+	"MenuWhitelistList"
+	{
+		"sv"		"Välj en spelare som ska tas bort från listan:"
+	}
+
+	"NoTargetsToRemove"
+	{
+		"sv"		"Det finns inga spelare att ta bort."
+	}
+
+	"WhitelistReset"
+	{
+		"sv"		"Listan över auktoriserade kommentatorer är klar."
+	}
+
+	"SelfRegNoAdmin"
+	{
+		"sv"		"Endast administratörer kan registrera andra spelare som kommentatorer."
+	}
+
+	"SelfRegDisabled"
+	{
+		"sv"		"Kommentatorer kan inte registrera sig."
+	}
+
+	"WhitelistEmpty"
+	{
+		"sv"		"Listan över godkända kommentatorer är tom. Kontakta en administratör för att registrera."
+	}
+
+	"SelfRegWhitelistNotFound"
+	{
+		"sv"		"Endast godkända kommentatorer kan registrera sig."
+	}
+
+	"SelfRegCasterFound"
+	{
+		"sv"		"Du är redan registrerad som kommentator."
+	}
+
+	"SelfRegSuccess"
+	{
+		"sv"		"Du är nu registrerad som kommentator."
+	}
+
+	"CasterEmpty"
+	{
+		"sv"		"Listan över kommentatorer är tom."
+	}
+
+	"UnRegCasterNonAdmin"
+	{
+		"sv"		"Endast administratörer kan ta bort andra kommentatorer. Lämna kommentatorläge: !uncast"
+	}
+
+	"KickSpecsAdmin"
+	{
+		"#format"	"{1:N}"
+		"sv"		"Tittare som tagits bort av en administratör: {1}."
+	}
+
+	"KickSpecsConsole"
+	{
+		"sv"		"Servern tog bort åskådare."
+	}
+
+	"KickSpecsVoteSpec"
+	{
+		"sv"		"Tittare kan inte rösta för att avlägsna andra åskådare."
+	}
+
+	"VoteInProgress"
+	{
+		"sv"		"En omröstning pågår redan."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"sv"		"Tiden tills nästa omröstning: {1} s."
+	}
+
+	"KickSpecsVoteTitle"
+	{
+		"sv"		"Ta bort alla åskådare utan administratör, kommentator eller åskådarimmunitet?"
+	}
+
+	"KickSpecsVoteSuccess"
+	{
+		"sv"		"Tittarna kommer att tas bort från servern."
+	}
+
+	"KickSpecsReason"
+	{
+		"sv"		"En administratör eller en lyckad omröstning tog bort åskådarna."
+	}
+
+	"MenuActive"
+	{
+		"sv"		"Aktiva kommentatorer"
+	}
+
+	"MenuAllowed"
+	{
+		"sv"		"Tillåtna kommentatorer"
+	}
+
+	"MenuRegister"
+	{
+		"sv"		"Registrera"
+	}
+
+	"MenuAllow"
+	{
+		"sv"		"Lägg till i listan"
+	}
+
+	"MenuList"
+	{
+		"sv"		"Visa lista"
+	}
+
+	"MenuRemove"
+	{
+		"sv"		"Ta bort"
+	}
+
+	"MenuClear"
+	{
+		"sv"		"Rensa lista"
+	}
+
+	"CasterTarget"
+	{
+		"sv"		"<#userid|Namn|SteamID>"
+	}
+
+	"ListCount"
+	{
+		"#format"	"{1:d}"
+		"sv"		"Sammanlagt: {1}"
+	}
+}

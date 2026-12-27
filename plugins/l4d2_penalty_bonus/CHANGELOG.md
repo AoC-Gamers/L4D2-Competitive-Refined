@@ -1,5 +1,9 @@
 # Penalty bonus system changelog
 
+## 2.1.7 — 2026-12-26
+
+- Add 27 languages for all 5 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 2.1.6 — 2026-12-26
 
 - Clarify messages about round bonuses and defibrillator penalties. Install the updated Brazilian Portuguese phrase file with the plugin.

@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"he"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"he"		"{red}Plugin: כבוי{default}"
+	}
+
+	"NoConsole"
+	{
+		"he"		"לא ניתן להשתמש בפקודה זו מממשכת השרת."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"he"		"Confogl: {red}לא זמין{default}."
+	}
+
+	"CedaGame"
+	{
+		"he"		"הפקודה הזאת מנותקת במהלך המשחק ({red}cedapug{default})."
+	}
+
+	"Title_Match"
+	{
+		"he"		"בחירת מצב משחק:"
+	}
+
+	"Title_Config"
+	{
+		"he"		"בחירה %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"he"		"לא נמצאו תצפיות עבור מצב זה."
+	}
+
+	"NoSpec"
+	{
+		"he"		"צופים לא יכולים להתחיל בהצבעה."
+	}
+
+	"MatchLoaded"
+	{
+		"he"		"מצב המשחק כבר נטען!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"he"		"אי אפשר להתחיל בהצבעה. {red}אין מספיק שחקנים{default} ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"he"		"Confogl — לטעון את התצורה '%s'?"
+	}
+
+	"VoteInProgress"
+	{
+		"he"		"{red}ההצבעה כבר מתקיימת{default}. בבקשה, חכה: {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"he"		"מצב משחק — בטעינה…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"he"		"{red}לא נטען מצב משחק{default}."
+	}
+
+	"PlayersConnecting"
+	{
+		"he"		"אי אפשר להתחיל בהצבעה, השחקנים מתחברים."
+	}
+
+	"Title_OffConfogl"
+	{
+		"he"		"מנע Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"he"		"Confogl — משבית את התצורה…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"he"		"Confogl — שינוי תצורה → '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"he"		"מצב המשחק שונה…"
+	}
+
+	"VIPOnly"
+	{
+		"he"		"{green}1v1{default} — שמורה לשחקנים VIP"
+	}
+
+	"MatchVoteDesc"
+	{
+		"he"		"הצבעה\n{blue}מצב משחק{default}: {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"he"		"חזרה"
+	}
+
+	"PanelClose"
+	{
+		"he"		"יציאה"
+	}
+
+	"VIPNotAvailable"
+	{
+		"he"		"VIP: {red}מצב לא זמין{default}."
+	}
+}

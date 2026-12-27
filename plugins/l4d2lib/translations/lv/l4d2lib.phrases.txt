@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"lv"		"[MI] MapInfo: Nav pieejams."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"lv"		"[MI] Aktualizēts: {1}."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"lv"		"[MI] Nav iespējams saglabāt: {1}."
+	}
+
+	"PositionInGame"
+	{
+		"lv"		"Šī komanda saglabā jūsu pozīciju."
+	}
+
+	"PointLocation"
+	{
+		"lv"		"[MI] Ejiet uz pirmās palīdzības komplektiem un norādīt vietas veidu: start_point / end_point"
+	}
+
+	"StartDistance"
+	{
+		"lv"		"[MI] Pārvietot pāris soļus prom no pirmās palīdzības komplektu un atkārtoti komandu, lai noteiktu attālumu (start_dist)."
+	}
+
+	"EndDistance"
+	{
+		"lv"		"[MI] Ejiet uz tālāko punktu drošā telpā un atkārtojiet komandu, lai noteiktu attālumu (end_dist)."
+	}
+
+	"PointType"
+	{
+		"lv"		"Norādīt atrašanās vietas veidu: start_point, end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"lv"		"[MI] Ejiet uz tālāko punktu drošā telpā un atkārtojiet komandu, lai noteiktu attālumu (start_extra_dist)."
+	}
+}

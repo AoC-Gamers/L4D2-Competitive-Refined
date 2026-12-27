@@ -1,0 +1,211 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lv"		"[{olive}CallVote{default}]"
+	}
+
+	"ValidClientOnly"
+	{
+		"lv"		"Tikai spēlētāji var sākt balsošanu."
+	}
+
+	"TryAgain"
+	{
+		"#format"	"{1:i}"
+		"lv"		"Balsošana nav pieejama {1} s."
+	}
+
+	"ChangeDifficulty"
+	{
+		"#format"	"{1:N},{2:s}"
+		"lv"		"{green}{1}{default} — Balsojums: {olive}Mainīt grūtību{default}: {green}{2}{default}"
+	}
+
+	"ChangeMission"
+	{
+		"#format"	"{1:N},{2:s}"
+		"lv"		"{green}{1}{default} — Balsojums: {olive}Mainīt kampaņu{default}: {green}{2}{default}"
+	}
+
+	"ChangeChapter"
+	{
+		"#format"	"{1:N},{2:s}"
+		"lv"		"{green}{1}{default} — Balsojums: {olive}Izmainīt nodaļu{default}: {green}{2}{default}"
+	}
+
+	"ChangeAllTalk"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"lv"		"{green}{1}{default} Sākts balsojums par {olive}{2}{default}: {green}{3}{default}"
+	}
+
+	"VoteDisabled"
+	{
+		"lv"		"{red}Šāds balsošanas veids ir izslēgts{default}."
+	}
+
+	"SourceTVKick"
+	{
+		"lv"		"{olive}SourceTV{default}: {red}Šis bots nevar tikt izņemts no servera{default}."
+	}
+
+	"BotKick"
+	{
+		"lv"		"{red}Jūs nevarat izņemt botus no servera{default}."
+	}
+
+	"KickSelf"
+	{
+		"lv"		"{red}Nevari izmest pats sevi{default}."
+	}
+
+	"KickDifferentTeam"
+	{
+		"lv"		"{red}Jūs varat balsot tikai par spēlētāja izņemšanu no savas komandas{default}."
+	}
+
+	"Immunity"
+	{
+		"lv"		"{red}Jūs nevarat noņemt šo spēlētāju no servera{default}."
+	}
+
+	"ImmunityTarget"
+	{
+		"#format"	"{1:N}"
+		"lv"		"{1} — {red}Gribēju jūs izņemt no servera{default}."
+	}
+
+	"SpecVote"
+	{
+		"lv"		"{olive}Skatītāji nevar sākt balsošanu{default}."
+	}
+
+	"SameDifficulty"
+	{
+		"lv"		"Grūtības līmenis jau ir noteikts uz šo līmeni"
+	}
+
+	"VoteCastAnon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1}{default}: {2}"
+	}
+
+	"VoteCast"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"lv"		"{green}{1}{default} ({olive}{2}{default}): {3}"
+	}
+
+	"InvalidTarget"
+	{
+		"lv"		"Invalids spēlētājs, kas izvēlēts izņemšanai"
+	}
+
+	"VoteNotAllowedInGameMode"
+	{
+		"lv"		"Šis balss ir izslēgts šajā spēles režīmā"
+	}
+
+	"KickVote"
+	{
+		"#format"	"{1:N},{2:N}"
+		"lv"		"{green}{1}{default} — Balsojums: {olive}Izmest:{default} {green}{2}{default}"
+	}
+
+	"RestartVote"
+	{
+		"#format"	"{1:N},{2:s}"
+		"lv"		"{green}{1}{default} — Balsojums: {olive}{2}{default}"
+	}
+
+	"LobbyVote"
+	{
+		"#format"	"{1:N}"
+		"lv"		"{green}{1}{default} — Balsojums: {olive}Atgriežamies uz lobiju{default}"
+	}
+
+	"AllTalkLabel"
+	{
+		"lv"		"AllTalk (Ieslēgts / Izslēgts)"
+	}
+
+	"StateEnabled"
+	{
+		"lv"		"Ieslēgts"
+	}
+
+	"StateDisabled"
+	{
+		"lv"		"Izslēgts"
+	}
+
+	"RestartCampaignLabel"
+	{
+		"lv"		"Atcelt kampaņu"
+	}
+
+	"RestartRoundLabel"
+	{
+		"lv"		"Atsākt rundu"
+	}
+
+	"RestartChapterLabel"
+	{
+		"lv"		"Atcelt nodaļu"
+	}
+
+	"RestartGameLabel"
+	{
+		"lv"		"Atcelt spēli"
+	}
+
+	"TeamSurvivor"
+	{
+		"lv"		"Izdzīvojušais"
+	}
+
+	"TeamInfected"
+	{
+		"lv"		"Inficētie"
+	}
+
+	"TeamSpectator"
+	{
+		"lv"		"Skatītājs"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lv"		"{1} | Ieguldījumu režīms: {2} | API versija: {3}"
+	}
+
+	"LocalizerStart"
+	{
+		"lv"		"Valstu failu konvertēšana…"
+	}
+
+	"LocalizerWait"
+	{
+		"lv"		"Serveri var īslaicīgi iesaldēt."
+	}
+
+	"LocalizerOnce"
+	{
+		"lv"		"Tas notiek tikai vienu reizi."
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"lv"		"Datori, ko apstrādā: {1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"lv"		"Dekodēts [{1}/{2}]: {3}"
+	}
+}

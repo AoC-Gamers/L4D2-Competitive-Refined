@@ -1,0 +1,1063 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ar"		"[{olive}Stats{default}]"
+	}
+
+	"PinDamageReport"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"ar"		"الضرر → {red}{1}{default} ({2}): {green}{3}{default}."
+	}
+
+	"StatsUnavailable"
+	{
+		"ar"		"إحصائيات الجولة غير متاحة بعد."
+	}
+
+	"CompetitiveCommandOnly"
+	{
+		"ar"		"متاحة فقط في هذه الأوضاع: Versus / Scavenge."
+	}
+
+	"RoundSnapshotUnavailable"
+	{
+		"ar"		"لا توجد بيانات محفوظة للجولة."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"ar"		"تم إرسال المعلومات إلى جهاز التحكم الخاص بك."
+	}
+
+	"HelpHeader"
+	{
+		"ar"		"==== L4D2 Player Stats — المساعدة ===="
+	}
+
+	"HelpCoreOnly"
+	{
+		"ar"		"PlayerStats — الأوامر الرئيسية:"
+	}
+
+	"HelpCommandMVPCurrent"
+	{
+		"ar"		"sm_stats_mvp - MVP · الجولة."
+	}
+
+	"HelpCommandMVPRank"
+	{
+		"ar"		"sm_stats_rank - تصنيفك و قائمة القيادة العالمية."
+	}
+
+	"HelpCommandMVPAcc"
+	{
+		"ar"		"sm_stats_acc - الدقة (الجولة)."
+	}
+
+	"HelpCommandMVPUtils"
+	{
+		"ar"		"sm_stats_utils - Molotov / Bile / Pipe."
+	}
+
+	"HelpCommandMVPItems"
+	{
+		"ar"		"sm_stats_items - الجولة · عنصر."
+	}
+
+	"HelpCommandMVPSupport"
+	{
+		"ar"		"sm_stats_support - دعم الفريق هذه الجولة."
+	}
+
+	"HelpCommandMVPScavenge"
+	{
+		"ar"		"sm_stats_scavenge - Scavenge · الجولة (النتيجة, الوقت)."
+	}
+
+	"HelpCommandMVPInfect"
+	{
+		"ar"		"sm_stats_infect - SI · Pins / Support."
+	}
+
+	"HelpCommandMVPTank"
+	{
+		"ar"		"sm_stats_tank - Tank · الضرر, الوقت."
+	}
+
+	"HelpCommandMVPHelp"
+	{
+		"ar"		"sm_stats_help - أظهر هذا المساعدة في وحدة التحكم."
+	}
+
+	"HelpOptionalSeries"
+	{
+		"ar"		"إضافة اختيارية: l4d2_player_stats_series (sm_stats_series)."
+	}
+
+	"ModeNameUnknown"
+	{
+		"ar"		"غير معروف"
+	}
+
+	"ModeNameCoop"
+	{
+		"ar"		"Coop"
+	}
+
+	"ModeNameVersus"
+	{
+		"ar"		"Versus"
+	}
+
+	"ModeNameScavenge"
+	{
+		"ar"		"Scavenge"
+	}
+
+	"ModeNameSurvival"
+	{
+		"ar"		"Survival"
+	}
+
+	"RoundMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ar"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}الضرر → SI [{green}{3}%%{blue}]"
+	}
+
+	"RoundMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ar"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (القتلى) [{green}{3}%%{blue}]."
+	}
+
+	"RoundLVPFF"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ar"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"RoundNoFF"
+	{
+		"ar"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+	}
+
+	"RoundMVPInfected"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+	}
+
+	"RoundSupportInfected"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ar"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} أضرار الحمض."
+	}
+
+	"YourRankDamage"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ar"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} الضرر [{green}{3}%%{blue}]."
+	}
+
+	"YourRankCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ar"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (القتلى) [{green}{3}%%{blue}]."
+	}
+
+	"YourRankFF"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ar"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"HistoryTitleCampaignMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ar"		"{1} - Campaign -- المحاولات {2} -- {3}"
+	}
+
+	"HistoryTitleCampaignAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{1} - Campaign -- المحاولات {2} -- كل الخرائط"
+	}
+
+	"HistoryTitleSeriesMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ar"		"{1} - الجولة · المهارات -- السلسلة {2} -- {3}"
+	}
+
+	"HistoryTitleSeriesAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{1} - الجولة · المهارات -- السلسلة {2} -- كل الخرائط"
+	}
+
+	"HistoryTitleScavengeMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ar"		"{1} - Scavenge · الوقت -- Match {2} -- {3}"
+	}
+
+	"HistoryTitleScavengeAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{1} - Scavenge · الوقت -- Match {2} -- كل الخرائط"
+	}
+
+	"HistoryTitleSurvivalMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ar"		"{1} - Survival · المحاولات · المهارات -- Set {2} -- {3}"
+	}
+
+	"HistoryTitleSurvivalAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{1} - Survival · المحاولات · المهارات -- Set {2} -- كل الخرائط"
+	}
+
+	"HistoryTitleSessionMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ar"		"{1} - الجولة · المهارات -- الجلسة {2} -- {3}"
+	}
+
+	"HistoryTitleSessionAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{1} - الجولة · المهارات -- الجلسة {2} -- كل الخرائط"
+	}
+
+	"HistorySummaryCampaign"
+	{
+		"#format"	"{1:d}"
+		"ar"		"المشاركات في الحملة: {1}"
+	}
+
+	"HistorySummarySeries"
+	{
+		"#format"	"{1:d}"
+		"ar"		"السلسلة · الجولة: {1}"
+	}
+
+	"HistorySummaryScavenge"
+	{
+		"#format"	"{1:d}"
+		"ar"		"Scavenge · نصف لعب: {1}"
+	}
+
+	"HistorySummarySurvival"
+	{
+		"#format"	"{1:d},{2:s}"
+		"ar"		"Survival · المحاولات: {1} | أفضل وقت: {2}"
+	}
+
+	"HistorySummaryGeneric"
+	{
+		"#format"	"{1:d}"
+		"ar"		"إدخالات التاريخ: {1}"
+	}
+
+	"HistoryCampaignScore"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ar"		"نتيجة الحملة A/B: {1} / {2}"
+	}
+
+	"PanelTitleAccuracyStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{1} - الدقة -- الجولة {2}"
+	}
+
+	"PanelLegendAccuracyHitsShotsPercent"
+	{
+		"ar"		"المساعدة: الإصابات/الطلقات %"
+	}
+
+	"PanelTitleMolotovStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{1} - Molotov -- الجولة {2}"
+	}
+
+	"PanelTitleBileStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{1} - Bile -- الجولة {2}"
+	}
+
+	"PanelTitlePipeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{1} - Pipe Bomb -- الجولة {2}"
+	}
+
+	"PanelTitleInfectedGrab"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{1} - SI · Pins -- الجولة {2}"
+	}
+
+	"PanelTotalsInfectedGrab"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ar"		"الإجمالي: DMG {1} | اللغات {2} | Pins {3}"
+	}
+
+	"PanelTitleInfectedSupport"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{1} - SI · دعم -- الجولة {2}"
+	}
+
+	"PanelTitleSiKillAssistBreakdown"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{1} - SI · القتلى/مساعدة -- الجولة {2}"
+	}
+
+	"PanelTitleBossDamageDetail"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{1} - الضرر → Tank/Witch -- الجولة {2}"
+	}
+
+	"PanelTotalsInfectedSupport"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ar"		"الإجمالي: Boomer · الإصابات {1} | أضرار الحمض {2}"
+	}
+
+	"PanelTitleTankStats"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ar"		"{1} - Tank · الجلسة {3} -- الجولة {2}"
+	}
+
+	"PanelTotalsTank"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ar"		"الإجمالي: DMG {1} | Incaps {2} | الوفيات {3}"
+	}
+
+	"PanelTitleConsumableStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{1} - المستهلكات -- الجولة {2}"
+	}
+
+	"PanelTitleSupportStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{1} - دعم -- الجولة {2}"
+	}
+
+	"PanelTitleScavengeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{1} - Scavenge -- الجولة {2}"
+	}
+
+	"PanelTitleGlobalRank"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{1} - الترتيب العالمي"
+	}
+
+	"PanelGlobalRankPlayer"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"لاعب: {1} | الجولة {2}"
+	}
+
+	"PanelTitleRound"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{1} - الجولة {2}"
+	}
+
+	"PanelTitleRoundTank"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ar"		"{1} - الجولة {2} | Tank x{3}"
+	}
+
+	"PanelTitleRoundWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ar"		"{1} - الجولة {2} | Witch x{3}"
+	}
+
+	"PanelTitleRoundTankWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:d}"
+		"ar"		"{1} - الجولة {2} | Tank x{3} | Witch x{4}"
+	}
+
+	"PanelTotalsCombat"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"ar"		"الإجمالي: Dmg {1} | SI K# {2} | CI# {3} | FF dmg {4}"
+	}
+
+	"PanelTotalsMolotov"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ar"		"الإجمالي: يرمي {1} | زومبي أُحرقت {2}"
+	}
+
+	"PanelTotalsBile"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ar"		"الإجمالي: يرمي {1} | اللاعبون · Bile {2} | Tank · Bile {3}"
+	}
+
+	"PanelTotalsPipe"
+	{
+		"#format"	"{1:d}"
+		"ar"		"الإجمالي: يرمي {1}"
+	}
+
+	"PanelTotalsConsumables"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"ar"		"الإجمالي: مسكنات# {1} | Adr# {2} | Kits# {3} | Defib# {4}"
+	}
+
+	"PanelTotalsSupport"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ar"		"الإجمالي: العلاجات# {1} | المساعدة على النهوض# {2} | إنقاذ# {3}"
+	}
+
+	"PanelTotalsScavenge"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ar"		"الإجمالي: تم تفريغها {1} | أُسقطت {2} | دُمّرت {3}"
+	}
+
+	"PanelScavengeGoal"
+	{
+		"#format"	"{1:d}"
+		"ar"		"الهدف: {1}"
+	}
+
+	"PanelScavengeHalfFirst"
+	{
+		"ar"		"الشوط الأول"
+	}
+
+	"PanelScavengeHalfSecond"
+	{
+		"ar"		"الشوط الثاني"
+	}
+
+	"PanelScavengeOvertimeYes"
+	{
+		"ar"		"وقت إضافي: نعم"
+	}
+
+	"PanelScavengeOvertimeNo"
+	{
+		"ar"		"وقت إضافي: لا"
+	}
+
+	"PanelScavengeScoreTiedYes"
+	{
+		"ar"		"تعادل: نعم"
+	}
+
+	"PanelScavengeScoreTiedNo"
+	{
+		"ar"		"تعادل: لا"
+	}
+
+	"PanelSupportHeals"
+	{
+		"ar"		"العلاجات"
+	}
+
+	"PanelSupportRevives"
+	{
+		"ar"		"المساعدة على النهوض"
+	}
+
+	"PanelSupportRescues"
+	{
+		"ar"		"إنقاذ"
+	}
+
+	"PanelRoundDuration"
+	{
+		"#format"	"{1:s}"
+		"ar"		"الجولة · الوقت: {1}"
+	}
+
+	"PanelMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ar"		"CI MVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelFFLVPNone"
+	{
+		"ar"		"FF LVP: لا يوجد"
+	}
+
+	"PanelFFLVP"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ar"		"FF LVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"ar"		"MVP SI: {1} — {2} الضرر → SI [{3}%%]"
+	}
+
+	"ColumnRound"
+	{
+		"ar"		"الجولة"
+	}
+
+	"ColumnRun"
+	{
+		"ar"		"المحاولات"
+	}
+
+	"ColumnMap"
+	{
+		"ar"		"الخريطة"
+	}
+
+	"ColumnTime"
+	{
+		"ar"		"الوقت"
+	}
+
+	"ColumnSIKills"
+	{
+		"ar"		"SI K"
+	}
+
+	"ColumnCommon"
+	{
+		"ar"		"CI · القتلى"
+	}
+
+	"ColumnSpecialInfected"
+	{
+		"ar"		"المصابون الخاصون"
+	}
+
+	"ColumnCommonInfected"
+	{
+		"ar"		"المصابون العاديون"
+	}
+
+	"ColumnFriendlyFire"
+	{
+		"ar"		"النار الصديقة"
+	}
+
+	"PanelLegendDamageKill"
+	{
+		"ar"		"المساعدة: DMG/القتلى"
+	}
+
+	"PanelLegendSiDamageKillBossDamageShots"
+	{
+		"ar"		"المساعدة: SI=DMG/القتلى, Tank/Witch=DMG/الطلقات"
+	}
+
+	"PanelLegendBossDamageHit"
+	{
+		"ar"		"المساعدة: Tank/Witch=DMG/الإصابات"
+	}
+
+	"PanelLegendDamageShots"
+	{
+		"ar"		"المساعدة: DMG/الطلقات"
+	}
+
+	"PanelLegendDamageKillAssistDamage"
+	{
+		"ar"		"المساعدة: DMG/القتلى/مساعدة·DMG"
+	}
+
+	"ColumnDeaths"
+	{
+		"ar"		"الوفيات"
+	}
+
+	"ColumnIncaps"
+	{
+		"ar"		"Incaps"
+	}
+
+	"ColumnKits"
+	{
+		"ar"		"صناديق الإسعافات الأولية"
+	}
+
+	"ColumnPills"
+	{
+		"ar"		"مسكنات"
+	}
+
+	"ColumnRestarts"
+	{
+		"ar"		"إعادة التشغيل"
+	}
+
+	"ColumnPlayer"
+	{
+		"ar"		"لاعب"
+	}
+
+	"ColumnAI"
+	{
+		"ar"		"AI"
+	}
+
+	"ColumnMetric"
+	{
+		"ar"		"Stat"
+	}
+
+	"ColumnCount"
+	{
+		"ar"		"يرمي"
+	}
+
+	"ColumnTotal"
+	{
+		"ar"		"الإجمالي"
+	}
+
+	"ColumnPoured"
+	{
+		"ar"		"تم تفريغها"
+	}
+
+	"ColumnDropped"
+	{
+		"ar"		"أُسقطت"
+	}
+
+	"ColumnDestroyed"
+	{
+		"ar"		"دُمّرت"
+	}
+
+	"ColumnIgnited"
+	{
+		"ar"		"زومبي أُحرقت"
+	}
+
+	"ColumnSmoker"
+	{
+		"ar"		"Smoker"
+	}
+
+	"ColumnHunter"
+	{
+		"ar"		"Hunter"
+	}
+
+	"ColumnJockey"
+	{
+		"ar"		"Jockey"
+	}
+
+	"ColumnCharger"
+	{
+		"ar"		"Charger"
+	}
+
+	"ColumnTongues"
+	{
+		"ar"		"Smoker · Pull"
+	}
+
+	"ColumnPounces"
+	{
+		"ar"		"Pounces"
+	}
+
+	"ColumnRides"
+	{
+		"ar"		"Jockey · Ride"
+	}
+
+	"ColumnBoomerHits"
+	{
+		"ar"		"Boomer الإصابات"
+	}
+
+	"ColumnSpit"
+	{
+		"ar"		"Spit"
+	}
+
+	"ColumnShotgun"
+	{
+		"ar"		"Shotgun"
+	}
+
+	"ColumnSmgRifle"
+	{
+		"ar"		"SMG/Rf"
+	}
+
+	"ColumnSmgGroup"
+	{
+		"ar"		"SMGs"
+	}
+
+	"ColumnRifleGroup"
+	{
+		"ar"		"Rifles"
+	}
+
+	"ColumnSniper"
+	{
+		"ar"		"Sniper"
+	}
+
+	"ColumnPistol"
+	{
+		"ar"		"Pistol"
+	}
+
+	"ColumnShotgunTotal"
+	{
+		"ar"		"الإجمالي · Shotgun"
+	}
+
+	"ColumnSmgTotal"
+	{
+		"ar"		"الإجمالي · SMG"
+	}
+
+	"ColumnRifleTotal"
+	{
+		"ar"		"الإجمالي · Rifles"
+	}
+
+	"ColumnSniperTotal"
+	{
+		"ar"		"الإجمالي · Sniper"
+	}
+
+	"ColumnPistolTotal"
+	{
+		"ar"		"الإجمالي · Pistol"
+	}
+
+	"ColumnMolo"
+	{
+		"ar"		"Molo"
+	}
+
+	"ColumnPipe"
+	{
+		"ar"		"Pipe"
+	}
+
+	"ColumnBile"
+	{
+		"ar"		"Bile"
+	}
+
+	"ColumnIgn"
+	{
+		"ar"		"Ign"
+	}
+
+	"ColumnPlayers"
+	{
+		"ar"		"اللاعبون · Bile"
+	}
+
+	"ColumnTank"
+	{
+		"ar"		"Tank"
+	}
+
+	"ColumnTanksBiled"
+	{
+		"ar"		"Tank · Bile"
+	}
+
+	"ColumnAdr"
+	{
+		"ar"		"Adr"
+	}
+
+	"ColumnDefib"
+	{
+		"ar"		"Defib"
+	}
+
+	"ColumnHeals"
+	{
+		"ar"		"العلاجات"
+	}
+
+	"ColumnRev"
+	{
+		"ar"		"المساعدة على النهوض"
+	}
+
+	"ColumnResc"
+	{
+		"ar"		"إنقاذ"
+	}
+
+	"ColumnDamage"
+	{
+		"ar"		"DMG"
+	}
+
+	"ColumnDamageShort"
+	{
+		"ar"		"Dmg"
+	}
+
+	"ColumnSI"
+	{
+		"ar"		"SI"
+	}
+
+	"ColumnWitch"
+	{
+		"ar"		"Witch"
+	}
+
+	"ColumnCI"
+	{
+		"ar"		"CI"
+	}
+
+	"ColumnFF"
+	{
+		"ar"		"FF"
+	}
+
+	"ColumnWipe"
+	{
+		"ar"		"Wipe"
+	}
+
+	"ColumnPunches"
+	{
+		"ar"		"Punch"
+	}
+
+	"ColumnRocks"
+	{
+		"ar"		"الصخور"
+	}
+
+	"ColumnHittables"
+	{
+		"ar"		"Hittables"
+	}
+
+	"ColumnSIRank"
+	{
+		"ar"		"SI Rank"
+	}
+
+	"ColumnCIRank"
+	{
+		"ar"		"CI Rank"
+	}
+
+	"ColumnFFRank"
+	{
+		"ar"		"FF Rank"
+	}
+
+	"DuelOnly"
+	{
+		"ar"		"1v1 — يتم تعطيل التقارير في هذا الوضع."
+	}
+
+	"DuelHelp"
+	{
+		"ar"		"!skeets - 1v1: القتلى, Skeets, Deadstops, الدقة."
+	}
+
+	"DuelTagKills"
+	{
+		"ar"		"{green}القتلى{default}:"
+	}
+
+	"DuelTagSkeet"
+	{
+		"ar"		"{green}Skeet{default}:"
+	}
+
+	"DuelTagAcc"
+	{
+		"ar"		"{green}الدقة{default}:"
+	}
+
+	"DuelDamageKillsCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ar"		"{olive}{1}{default} الضرر | {olive}{2}{default} القتلى | {olive}{3}{default} CI"
+	}
+
+	"DuelDamageKills"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ar"		"{olive}{1}{default} الضرر | {olive}{2}{default} القتلى"
+	}
+
+	"DuelKillsCommon"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ar"		"{olive}{1}{default} القتلى | {olive}{2}{default} CI"
+	}
+
+	"DuelKills"
+	{
+		"#format"	"{1:d}"
+		"ar"		"{olive}{1}{default} القتلى"
+	}
+
+	"DuelSkeets"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ar"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+	}
+
+	"DuelShots"
+	{
+		"#format"	"{1:d}"
+		"ar"		"كل الصور ({blue}{1}%%{default})"
+	}
+
+	"DuelPellets"
+	{
+		"#format"	"{1:d}"
+		"ar"		" | Shotgun ({blue}{1}%%{default})"
+	}
+
+	"DuelMelee"
+	{
+		"#format"	"{1:d}"
+		"ar"		" | melee ({blue}{1}%%{default})"
+	}
+
+	"DuelNoShots"
+	{
+		"ar"		"لا طلقات نارية"
+	}
+
+	"WeaponUnknown"
+	{
+		"ar"		"غير معروف"
+	}
+
+	"WeaponPump"
+	{
+		"ar"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"ar"		"Auto Shotgun"
+	}
+
+	"WeaponChrome"
+	{
+		"ar"		"Chrome"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"ar"		"SPAS Shotgun"
+	}
+
+	"WeaponUzi"
+	{
+		"ar"		"Uzi"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"ar"		"Silenced SMG"
+	}
+
+	"WeaponMP5"
+	{
+		"ar"		"MP5"
+	}
+
+	"WeaponM16"
+	{
+		"ar"		"M-16"
+	}
+
+	"WeaponAK47"
+	{
+		"ar"		"AK-47"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"ar"		"Desert Rifle"
+	}
+
+	"WeaponSG552"
+	{
+		"ar"		"SG552"
+	}
+
+	"WeaponM60"
+	{
+		"ar"		"M60"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"ar"		"Hunting Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"ar"		"Military Sniper"
+	}
+
+	"WeaponAWP"
+	{
+		"ar"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"ar"		"Scout"
+	}
+
+	"WeaponPistol"
+	{
+		"ar"		"Pistol"
+	}
+
+	"WeaponMagnum"
+	{
+		"ar"		"Magnum"
+	}
+}

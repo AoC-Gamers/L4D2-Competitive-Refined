@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"he"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"he"		"{blue}שימוש{default}"
+	}
+
+	"NoSnoop"
+	{
+		"he"		"Tank — {red}אל תרגל את הקבוצה האחרת{default}!"
+	}
+
+	"BecomeSpectator"
+	{
+		"he"		"{teamcolor}%N{default} → צופים!"
+	}
+
+	"WhileCapped"
+	{
+		"he"		"{red}אינך יכול לעבור למצב צופה בזמן שאתה קשור{default}!"
+	}
+
+	"FixBot"
+	{
+		"he"		"{teamcolor}%N{default} — התאמת מספר הבוטים"
+	}
+
+	"FixBotConsole"
+	{
+		"he"		"קונסולה: {red}התאמת מספר הבוטים{default}"
+	}
+
+	"ValidTeams"
+	{
+		"he"		"קבוצה: %d = צופים, %d = שורדים, %d = נגועים"
+	}
+
+	"CouldNotSwitched"
+	{
+		"he"		"{teamcolor}%N{default} — לא ניתן להחליף קבוצות. הקבוצה מלאה או שאין בוט להחליף."
+	}
+
+	"SwapTargets"
+	{
+		"he"		"<שחקן1> <שחקן2> ... <שחקןN>"
+	}
+
+	"SwapTeam"
+	{
+		"he"		"<מספר הקבוצה>"
+	}
+}

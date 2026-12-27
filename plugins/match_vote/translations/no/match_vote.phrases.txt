@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"no"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"no"		"{red}Plugin: Av{default}"
+	}
+
+	"NoConsole"
+	{
+		"no"		"Denne kommandoen kan ikke brukes fra serverkonsollen."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"no"		"Confogl: {red}Ikke tilgjengelig{default}."
+	}
+
+	"CedaGame"
+	{
+		"no"		"Denne kommandoen er deaktivert under kampen ({red}cedapug{default})."
+	}
+
+	"Title_Match"
+	{
+		"no"		"Velg spillmodus:"
+	}
+
+	"Title_Config"
+	{
+		"no"		"Valg %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"no"		"Ingen konfigurasjoner funnet for denne modusen."
+	}
+
+	"NoSpec"
+	{
+		"no"		"Tilskuere kan ikke starte en avstemning."
+	}
+
+	"MatchLoaded"
+	{
+		"no"		"Spillmodusen er allerede lastet inn!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"no"		"Kan ikke starte avstemning. {red}Ikke nok spillere{default} ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"no"		"Confogl — Last inn konfigurasjonen '%s'?"
+	}
+
+	"VoteInProgress"
+	{
+		"no"		"{red}En avstemning er allerede i gang{default}. Vennligst vent: {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"no"		"Spillmodus — Laster…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"no"		"{red}Ingen spillmodus lastet inn{default}."
+	}
+
+	"PlayersConnecting"
+	{
+		"no"		"Kan ikke starte en avstemning."
+	}
+
+	"Title_OffConfogl"
+	{
+		"no"		"Deaktivert Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"no"		"Confogl — Slår av konfigurasjonen…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"no"		"Confogl — Endre konfigurasjon → '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"no"		"Spillmodus endret…"
+	}
+
+	"VIPOnly"
+	{
+		"no"		"{green}1v1{default} — Reservert for VIP spillere"
+	}
+
+	"MatchVoteDesc"
+	{
+		"no"		"Avstemning\n{blue}Spillmodus{default}: {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"no"		"Tilbake"
+	}
+
+	"PanelClose"
+	{
+		"no"		"Avslutt"
+	}
+
+	"VIPNotAvailable"
+	{
+		"no"		"VIP: {red}Modus ikke tilgjengelig{default}."
+	}
+}

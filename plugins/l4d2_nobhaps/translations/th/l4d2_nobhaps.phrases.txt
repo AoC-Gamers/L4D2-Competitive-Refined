@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"BhopAll"
+	{
+		"th"		"BHop: ได้แก่ทุกคน!"
+	}
+
+	"SurvivorsAllowed"
+	{
+		"th"		"BHop (ผู้รอดชีวิต): เปิด"
+	}
+
+	"SurvivorsBlocked"
+	{
+		"th"		"BHop (ผู้รอดชีวิต): ปิด"
+	}
+
+	"InfectedAllowed"
+	{
+		"#format"	"{1:s}"
+		"th"		"[ผู้ติดเชื้อ] BHop ({1}): เปิด"
+	}
+
+	"InfectedBlocked"
+	{
+		"#format"	"{1:s}"
+		"th"		"[ผู้ติดเชื้อ] BHop ({1}): ปิด"
+	}
+}

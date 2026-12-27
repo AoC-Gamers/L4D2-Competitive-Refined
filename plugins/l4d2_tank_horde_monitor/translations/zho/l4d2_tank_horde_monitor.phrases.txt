@@ -1,0 +1,32 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"<{olive}屍潮{default}>"
+	}
+
+	"TankPlay"
+	{
+		"zho"		"Tank 出場，屍潮{blue}暫停{default}！再推進 {blue}%0.1f%%{default}，屍潮就會恢復。"
+	}
+
+	"UntilHordeStarts"
+	{
+		"zho"		"再推進 {blue}%0.1f%%{default} 就會恢復屍潮……"
+	}
+
+	"HordeResumed"
+	{
+		"zho"		"屍潮已{blue}恢復{default}，目前強度 {green}%i%%{default}。繼續推進會增強屍潮。"
+	}
+
+	"HordeStrength"
+	{
+		"zho"		"目前屍潮強度：{green}%i%%{default}"
+	}
+
+	"HordeVeryStrength"
+	{
+		"zho"		"{red}倖存者推進過遠{default}，屍潮強度已恢復到 {green}100%%{default}！"
+	}
+}

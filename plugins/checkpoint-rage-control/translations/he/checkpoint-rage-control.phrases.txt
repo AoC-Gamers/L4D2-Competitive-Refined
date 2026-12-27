@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"he"		"[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"he"		"{red}Tank{default} — שליטה (חדר בטוח): {green}↓{default}."
+	}
+
+	"KeepFrustration"
+	{
+		"he"		"{red}Tank{default} — שליטה (חדר בטוח): {green}⏸{default}."
+	}
+}

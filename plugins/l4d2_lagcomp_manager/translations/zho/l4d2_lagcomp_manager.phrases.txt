@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"LagCompPrinted"
+	{
+		"#format"	"{1:s}"
+		"zho"		"[{1}] 請在伺服器主控台檢視延遲補償陣列。"
+	}
+}

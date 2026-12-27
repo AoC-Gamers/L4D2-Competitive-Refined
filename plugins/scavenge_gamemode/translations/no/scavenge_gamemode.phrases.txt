@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"no"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"no"		"Scavenge — Modusvalg deaktivert"
+	}
+
+	"GameMode"
+	{
+		"no"		"Denne kommandoen er bare tilgjengelig i Scavenge."
+	}
+
+	"MenuTitle"
+	{
+		"no"		"Spillmodus:"
+	}
+
+	"ModeNoSupported"
+	{
+		"no"		"Spilletilstand ikke støttet"
+	}
+
+	"Error_InvalidMode"
+	{
+		"no"		"Feil: Ugyldig spillmodus"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"no"		"Modus endret til: {blue}{1}{default}"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"no"		"Endre spillmodus → {1}?"
+	}
+
+	"VoteSpect"
+	{
+		"no"		"Tilskuerne kan ikke stemme på antall runder."
+	}
+
+	"VoteInProgress"
+	{
+		"no"		"En avstemning er allerede i gang."
+	}
+
+	"MatchInProgress"
+	{
+		"no"		"Du kan ikke starte en avstemning under kampen."
+	}
+
+	"Usage"
+	{
+		"no"		"Bruk:"
+	}
+
+	"NoAccess"
+	{
+		"no"		"Du har ikke tilgang til denne kommandoen."
+	}
+
+	"VotePassed"
+	{
+		"no"		"Endre spillmodus…"
+	}
+}

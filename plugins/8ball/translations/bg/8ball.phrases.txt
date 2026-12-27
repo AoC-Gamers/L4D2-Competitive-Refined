@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"bg"		"{default}[{green}8Ball{default}]"
+	}
+
+	"Usage"
+	{
+		"bg"		"Употреба: !8ball <Въпрос>"
+	}
+
+	"Asked"
+	{
+		"bg"		"{teamcolor}%N{default} — Въпрос: {olive}%s{default}"
+	}
+
+	"WithYes"
+	{
+		"bg"		"{olive}Да{default}!"
+	}
+
+	"WithNo"
+	{
+		"bg"		"{red}Не{default}!"
+	}
+
+	"Yikes"
+	{
+		"bg"		"{red}Няма начин{default}!"
+	}
+
+	"Sure"
+	{
+		"bg"		"Hmm… {olive}Може би{default}?"
+	}
+
+	"AbsolutelyNot"
+	{
+		"bg"		"LOL, {red}Абсолютно не{default}!"
+	}
+
+	"Yeah"
+	{
+		"bg"		"{olive}Разбира се{default}!"
+	}
+}

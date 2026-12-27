@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pl"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"pl"		"{red}Tank {default}— W grze. {olive}Odległość pomiarowa wstrzymana{default}!"
+	}
+
+	"unfreeze"
+	{
+		"pl"		"{red}Tank {default}— Martwy. {olive}Wznowiono ocenę odległości{default}!"
+	}
+
+	"saferoom"
+	{
+		"pl"		"{red}Ocalali dotarli do pokoju bezpieczeństwa{default}. {olive}Wznowiono ocenę odległości{default}!"
+	}
+}

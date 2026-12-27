@@ -103,7 +103,7 @@ public Plugin myinfo =
 {
 	name = "L4D2 Slowdown Control",
 	author = "Visor, Sir, darkid, Forgetest, A1m`, Derpduck",
-	version = "2.7.5",
+	version = "2.7.6",
 	description = "Manages the water/gunfire slowdown for both teams",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };

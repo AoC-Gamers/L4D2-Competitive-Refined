@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"ReloadM60"
+	{
+		"tr"		"M60 — Tekrar alabilir ve yeniden yükleyebilirsiniz."
+	}
+}

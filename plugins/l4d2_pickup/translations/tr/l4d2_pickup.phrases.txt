@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"tr"		"{blue}[{default}ItemSwitch{blue}] {default}Alışımda yakın dövüş silahına geç: {blue}Kapalı"
+	}
+
+	"SwitchOn"
+	{
+		"tr"		"{blue}[{default}ItemSwitch{blue}] {default}Alışımda yakın dövüş silahına geç: {blue}Açık"
+	}
+}

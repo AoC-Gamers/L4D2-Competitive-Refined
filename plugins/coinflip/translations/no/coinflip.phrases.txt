@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"RollDie"
+	{
+		"#format"	"{1:N},{2:d},{3:d}"
+		"no"		"{default}[{olive}Coinflip{default}] {lightgreen}{1}{default} — D{lightgreen}{2}{default}\nResultat: {green}{3}{default}!"
+	}
+
+	"FlipDelay"
+	{
+		"#format"	"{1:d}"
+		"no"		"[Coinflip] Vennligst vent: {1} s."
+	}
+
+	"FlipCoin"
+	{
+		"no"		"{default}[{olive}Coinflip{default}] {lightgreen}%N{default} — Coinflip\nResultat: {green}%t{default}!"
+	}
+
+	"Tails"
+	{
+		"no"		"Mynt"
+	}
+
+	"Heads"
+	{
+		"no"		"Kron"
+	}
+}

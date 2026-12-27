@@ -7,7 +7,7 @@
 #include <confogl>
 #define REQUIRE_PLUGIN
 
-#define PLUGIN_VERSION "3.1.5"
+#define PLUGIN_VERSION "3.1.6"
 
 #define TEAM_SURVIVOR 2
 

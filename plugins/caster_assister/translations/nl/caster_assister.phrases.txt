@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"SetSpeedUsage"
+	{
+		"nl"		"Gebruik: sm_set_specspeed_multi # (Standaardwaarde: 1.0)"
+	}
+
+	"IncrementUsage"
+	{
+		"nl"		"Gebruik: sm_set_specspeed_increment # (Standaardwaarde: 0.1)"
+	}
+
+	"VerticalUsage"
+	{
+		"nl"		"Gebruik: sm_set_vertical_increment # (Standaardwaarde: 450.0)"
+	}
+}

@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"cze"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"cze"		"Kolo {orange}{1}{default} ({blue}První polovina{default}): {orange}{2} Kanystry {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"cze"		"Kolo {orange}{1}{default} ({red}Druhá polovina{default}): {orange}{2} Kanystry {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"cze"		"Kolo {orange}{1}{default} ({blue}První polovina{default}): {orange}{2} Kanystry {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"cze"		"Kolo {orange}{1}{default} ({red}Druhá polovina{default}): {orange}{2} Kanystry {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"cze"		"Konec kola: {blue}Přeživší vyrovnali skóre soupeřského týmu za méně času{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"cze"		"Konec kola: {blue}Přeživší nedokázali včas vyrovnat skóre soupeřského týmu{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"cze"		"Konec kola: {blue}Přeživší vydrželi déle nebo infikovaní nezaznamenali v předchozím kole{default}."
+	}
+}

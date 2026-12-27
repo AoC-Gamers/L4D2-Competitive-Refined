@@ -1,0 +1,128 @@
+"Phrases"
+{
+	"FirstReadyOnly"
+	{
+		"vi"		"{blue}[{green}Zone{blue}]{default}: Chỉ có thể bắt đầu bỏ phiếu trong giai đoạn ReadyUp đầu tiên của vòng."
+	}
+
+	"VoteBusy"
+	{
+		"vi"		"Việc bỏ phiếu hiện tại không có sẵn. Hãy thử lại sau vài giây."
+	}
+
+	"FullTeams"
+	{
+		"vi"		"{blue}[{green}Zone{blue}]{default}: Cả hai đội đều phải đầy."
+	}
+
+	"VoteExpired"
+	{
+		"vi"		"{blue}[{green}Zone{blue}]{default}: Biểu quyết không được thông qua trước khi hết ReadyUp."
+	}
+
+	"WelcomeHunters"
+	{
+		"vi"		"{blue}[{green}Zone{blue}]{default}: Chào mừng đến {blue}Zone{green}Hunters{default}."
+	}
+
+	"ModeHint"
+	{
+		"vi"		"{blue}[{green}Zone{blue}]{default}: bỏ phiếu về vũ khí trong trò chuyện: {olive}!mode{default}"
+	}
+
+	"HuntersTitle"
+	{
+		"vi"		"Hunters vs ???"
+	}
+
+	"WeaponQuestion"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Đưa vũ khí này cho những người sống sót: {1}?"
+	}
+
+	"WeaponsSet"
+	{
+		"vi"		"Vũ khí sống sót được chọn!"
+	}
+
+	"MenuPump"
+	{
+		"vi"		"Pump Shotgun"
+	}
+
+	"VotePump"
+	{
+		"vi"		"Pump Shotguns"
+	}
+
+	"MenuChrome"
+	{
+		"vi"		"Chrome Shotgun"
+	}
+
+	"VoteChrome"
+	{
+		"vi"		"Chrome Shotguns"
+	}
+
+	"MenuUzi"
+	{
+		"vi"		"Uzi"
+	}
+
+	"VoteUzi"
+	{
+		"vi"		"Uzis"
+	}
+
+	"MenuSilenced"
+	{
+		"vi"		"Silenced Uzi"
+	}
+
+	"VoteSilenced"
+	{
+		"vi"		"Silenced Uzis"
+	}
+
+	"MenuScout"
+	{
+		"vi"		"Scout"
+	}
+
+	"VoteScout"
+	{
+		"vi"		"Scouts"
+	}
+
+	"MenuAWP"
+	{
+		"vi"		"AWP"
+	}
+
+	"VoteAWP"
+	{
+		"vi"		"AWPs"
+	}
+
+	"MenuGrenade"
+	{
+		"vi"		"Máy phóng lựu đạn"
+	}
+
+	"VoteGrenade"
+	{
+		"vi"		"Máy phóng lựu đạn"
+	}
+
+	"MenuDeagle"
+	{
+		"vi"		"Deagle"
+	}
+
+	"VoteDeagle"
+	{
+		"vi"		"Deagles"
+	}
+}

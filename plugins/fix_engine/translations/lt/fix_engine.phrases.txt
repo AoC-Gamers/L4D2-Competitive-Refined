@@ -1,0 +1,26 @@
+"Phrases"
+{
+	"LadderSpeed"
+	{
+		"#format"	"{1:N},{2:s}"
+		"lt"		"{1} ({2}) — Bandymas išnaudoti kopėčių greičio klaidą."
+	}
+
+	"FallDamage"
+	{
+		"#format"	"{1:N},{2:s}"
+		"lt"		"{1} ({2}) — Įtarimas, kad naudojamos klaidos, kad būtų išvengta nukritimo."
+	}
+
+	"HealthBoost"
+	{
+		"#format"	"{1:N},{2:s}"
+		"lt"		"{1} ({2}) — Bandymas išnaudoti klaidą, kad gautų sveikatą."
+	}
+
+	"LadderReload"
+	{
+		"#format"	"{1:N},{2:s}"
+		"lt"		"{1} ({2}) — Bandymas išnaudoti klaidą, kad perkrautų kopėčias."
+	}
+}

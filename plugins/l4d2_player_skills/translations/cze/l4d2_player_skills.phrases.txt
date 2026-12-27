@@ -1,0 +1,1479 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"cze"		"[{olive}Skill{default}]"
+	}
+
+	"Tag1"
+	{
+		"cze"		"[{olive}★{default}]"
+	}
+
+	"SkillsSummaryHeader"
+	{
+		"#format"	"{1:s}"
+		"cze"		"Schopnosti na této mapě — {olive}{1}{default}:"
+	}
+
+	"SkillsSummaryEmpty"
+	{
+		"#format"	"{1:s}"
+		"cze"		"Na této mapě nejsou zaznamenány žádné dovednosti — {olive}{1}{default}."
+	}
+
+	"SkillsComparableTableUnavailable"
+	{
+		"cze"		"Pro tento tým není k dispozici srovnání."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"cze"		"Informace byly odeslány na vaši konzoli."
+	}
+
+	"SkillsStatsUsage"
+	{
+		"cze"		"Použití: sm_skills_stats <surv|infect|all>"
+	}
+
+	"SkillsLabelSkeet"
+	{
+		"cze"		"Skeet"
+	}
+
+	"SkillsLabelSkeetMelee"
+	{
+		"cze"		"Skeet-Melee"
+	}
+
+	"SkillsLabelDeadstop"
+	{
+		"cze"		"Deadstop"
+	}
+
+	"SkillsLabelPop"
+	{
+		"cze"		"Pop"
+	}
+
+	"SkillsLabelLevel"
+	{
+		"cze"		"Level"
+	}
+
+	"SkillsLabelCrown"
+	{
+		"cze"		"Crown"
+	}
+
+	"SkillsLabelTongueCut"
+	{
+		"cze"		"TongueCut"
+	}
+
+	"SkillsLabelSelfClear"
+	{
+		"cze"		"SelfClear"
+	}
+
+	"SkillsLabelInstaKill"
+	{
+		"cze"		"InstaKill"
+	}
+
+	"SkillsLabelDeathSetup"
+	{
+		"cze"		"DeathSetup"
+	}
+
+	"SkillsLabelPinClear"
+	{
+		"cze"		"PinClear"
+	}
+
+	"SkillsLabelBHop"
+	{
+		"cze"		"BHop"
+	}
+
+	"SkillsLabelHunterHighPounce"
+	{
+		"cze"		"HunterHP"
+	}
+
+	"SkillsLabelJockeyHighLeap"
+	{
+		"cze"		"JockeyHL"
+	}
+
+	"SkillsLabelVomit"
+	{
+		"cze"		"Vomit"
+	}
+
+	"SkillsLabelCarAlarm"
+	{
+		"cze"		"CarAlarm"
+	}
+
+	"SkillsLabelRockSkeet"
+	{
+		"cze"		"Skeet-Rock"
+	}
+
+	"SkillsLabelBowl"
+	{
+		"cze"		"Bowl"
+	}
+
+	"SkillsLabelJumpStop"
+	{
+		"cze"		"JumpStop"
+	}
+
+	"SkillsLabelJockeySkeetMelee"
+	{
+		"cze"		"JockeySM"
+	}
+
+	"SkillsLabelJockeySkeet"
+	{
+		"cze"		"JockeySkeet"
+	}
+
+	"ShoveAttempt"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+	}
+
+	"SkeetSingleShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), s pomocí {olive}{5}{blue}."
+	}
+
+	"SkeetMultiShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), s pomocí {olive}{5}{blue}."
+	}
+
+	"SkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"SkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Perfektní{blue})."
+	}
+
+	"SkeetMeleeStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"cze"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"SkeetMeleeStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"cze"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), s pomocí {olive}{4}{blue}."
+	}
+
+	"HunterSkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Perfektní{blue})."
+	}
+
+	"HunterSkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"cze"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), s pomocí {olive}{5}{blue}."
+	}
+
+	"HunterSkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"cze"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), s pomocí {olive}{5}{blue}."
+	}
+
+	"PerfectSkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Perfektní{blue})."
+	}
+
+	"PerfectSkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Perfektní{blue})."
+	}
+
+	"HunterDeadstop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+	}
+
+	"HunterHighPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"cze"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, Výška: {green}{4}{red})."
+	}
+
+	"HunterIncapPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"cze"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — Cíl už zničen {red}({green}{3} Dmg{red}, Výška: {green}{4}{red})."
+	}
+
+	"JockeyHighLeap"
+	{
+		"#format"	"{1:s},{2:s},{3:.0f}"
+		"cze"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(Výška: {green}{3}{red})."
+	}
+
+	"SmokerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {red}→ {olive}{2} {red}(Visí na římse)"
+	}
+
+	"JockeyLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {red}→ {olive}{2} {red}(Visí na římse)"
+	}
+
+	"JockeyJumpStop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Perfektní{blue})."
+	}
+
+	"JockeySkeet"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Perfektní{blue})."
+	}
+
+	"JockeySkeetAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), s pomocí {olive}{4}{blue}."
+	}
+
+	"JockeySkeetHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"cze"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"cze"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), s pomocí {olive}{4}{blue}."
+	}
+
+	"JockeySkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Perfektní{blue})."
+	}
+
+	"JockeySkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"cze"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), s pomocí {olive}{5}{blue}."
+	}
+
+	"JockeySkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"cze"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"cze"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), s pomocí {olive}{5}{blue}."
+	}
+
+	"SpecialPinClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"cze"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, Záchrana: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearShove"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"cze"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, Záchrana: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"cze"		"{olive}{1} {blue}Zabití → {olive}{2} {blue}({green}{3}{blue}), Záchrana: {olive}{4}{blue}."
+	}
+
+	"SpecialPinClearKillHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"cze"		"{olive}{1} {blue}Zabití → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), Záchrana: {olive}{4}{blue}."
+	}
+
+	"SmokerSpecialPinClearShot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"cze"		"{olive}{1} {blue}→ {green}Clear {blue}(Výstřel) → {olive}{2} {blue}| Záchrana: {olive}{3}{blue}."
+	}
+
+	"SmokerSpecialPinClearCut"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"cze"		"{olive}{1} {blue}→ {green}Clear {blue}(Odřezání) → {olive}{2} {blue}| Záchrana: {olive}{3}{blue}."
+	}
+
+	"SmokerTongueCut"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerTongueCutShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(Výstřel)."
+	}
+
+	"SmokerTongueCutWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"cze"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"SmokerSelfClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"cze"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearKillAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"cze"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), s pomocí {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"cze"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"cze"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), s pomocí {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearShove"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerSelfClearShoveAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"cze"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, s pomocí {olive}{3}{blue}."
+	}
+
+	"BoomerPopBot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"cze"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, s pomocí {olive}{3}{blue}."
+	}
+
+	"BoomerPopBotHeadshot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"cze"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, s pomocí {olive}{3}{blue}."
+	}
+
+	"BoomerPopPlayer"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"cze"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"cze"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, s pomocí {olive}{4}{blue}."
+	}
+
+	"BoomerPopPlayerHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"cze"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"cze"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, s pomocí {olive}{4}{blue}."
+	}
+
+	"BoomerVomitLandedSingle"
+	{
+		"#format"	"{1:s},{2:d}"
+		"cze"		"{olive}{1} {red}— Přeživší · Bile: {green}{2}{red}."
+	}
+
+	"BoomerVomitLandedMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"cze"		"{olive}{1} {red}— Přeživší · Bile: {green}{2}{red}."
+	}
+
+	"ChargerLevel"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+	}
+
+	"ChargerLevelClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"cze"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Záchrana: {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"cze"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, s pomocí {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"cze"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Záchrana: {olive}{3}{blue}, s pomocí {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"cze"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"ChargerLevelStatClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"cze"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Záchrana: {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"cze"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), s pomocí {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
+		"cze"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Záchrana: {olive}{4}{blue}, s pomocí {olive}{5}{blue}."
+	}
+
+	"ChargerLevelPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}Perfektní{blue})."
+	}
+
+	"ChargerLevelPerfectClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"cze"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Záchrana: {olive}{3}{blue} ({green}Perfektní{blue})."
+	}
+
+	"ChargerBowl"
+	{
+		"#format"	"{1:s},{2:d}"
+		"cze"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+	}
+
+	"ChargerBowlPair"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"cze"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"ChargerBowlTeam"
+	{
+		"#format"	"{1:s}"
+		"cze"		"{olive}{1} {green}Bowl {blue}→ {green}Celý tým{blue}."
+	}
+
+	"ChargerClawSummary"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"cze"		"{olive}{1} {blue}— Dráp · Zásahy: {green}{2} {blue}| {olive}{3}{blue}."
+	}
+
+	"SkillAssistSuffix"
+	{
+		"#format"	"{1:s}"
+		"cze"		"{blue}, s pomocí {olive}{1}{blue}."
+	}
+
+	"ChargerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {red}→ {olive}{2} {red}(Visí na římse)"
+	}
+
+	"ChargerDeathSetupIncap"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+	}
+
+	"TankLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {red}→ {olive}{2} {red}(Visí na římse)"
+	}
+
+	"CarAlarmTriggered"
+	{
+		"#format"	"{1:s}"
+		"cze"		"{olive}{1} {blue}— {green}Autoalarm{blue}."
+	}
+
+	"CarAlarmHit"
+	{
+		"#format"	"{1:s}"
+		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Dopad)."
+	}
+
+	"CarAlarmHitAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Dopad) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmHitIndirect"
+	{
+		"#format"	"{1:s}"
+		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Nepřímý zásah)."
+	}
+
+	"CarAlarmHitForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Nepřímý zásah) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouched"
+	{
+		"#format"	"{1:s}"
+		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Kontaktní údaje)."
+	}
+
+	"CarAlarmTouchedAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Kontaktní údaje) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouchedIndirect"
+	{
+		"#format"	"{1:s}"
+		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Nepřímý kontakt)."
+	}
+
+	"CarAlarmTouchedForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Nepřímý kontakt) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosion"
+	{
+		"#format"	"{1:s}"
+		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Explosion)."
+	}
+
+	"CarAlarmExplosionAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Explosion) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosionIndirect"
+	{
+		"#format"	"{1:s}"
+		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Nepřímý výbuch)."
+	}
+
+	"CarAlarmExplosionForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}(Nepřímý výbuch) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmBoomer"
+	{
+		"#format"	"{1:s}"
+		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}← {olive}Boomer{blue}."
+	}
+
+	"CarAlarmBoomerAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {blue}— {green}Autoalarm {blue}← {olive}{2}{blue}."
+	}
+
+	"BunnyHopStreakSingle"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"cze"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Rychlost: {green}{3}{blue}."
+	}
+
+	"BunnyHopStreakMulti"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"cze"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Rychlost: {green}{3}{blue}."
+	}
+
+	"WitchCrown"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+	}
+
+	"WitchCrownPerfect"
+	{
+		"#format"	"{1:s}"
+		"cze"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}Perfektní{blue})."
+	}
+
+	"WitchCrownAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"cze"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), s pomocí {olive}{3}{blue}."
+	}
+
+	"TankRockSkeet"
+	{
+		"#format"	"{1:s}"
+		"cze"		"{olive}{1} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockSkeetMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"cze"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockHit"
+	{
+		"#format"	"{1:s}"
+		"cze"		"{olive}{1} {red}— Zásahy kamenem (Tank)."
+	}
+
+	"TankRockHitMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"cze"		"{olive}{1} {red}— Zásahy kamenem (Tank): {green}×{2}{red}."
+	}
+
+	"SpecialInfectedKillLead"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"cze"		"{olive}{1} {blue}← {olive}{2} {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillLeadHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"cze"		"{olive}{1} {blue}← {olive}{2} {green}Headshot {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillAssistHead"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{blue}, Asistence: {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"SpecialInfectedKillAssistTail"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{blue}, {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"BossTankHealthRemaining"
+	{
+		"#format"	"{1:s},{2:d}"
+		"cze"		"{blue}Tank {default}({olive}{1}{default}) — Zbývající zdraví: {green}{2}{default} HP."
+	}
+
+	"BossTankHealthRemainingTime"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"cze"		"{blue}Tank {default}({olive}{1}{default}) — Zbývající zdraví: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+	}
+
+	"BossTankHealthRemainingTimeRocks"
+	{
+		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
+		"cze"		"{blue}Tank {default}({olive}{1}{default}) — Zbývající zdraví: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Kameny {green}{4}/{5}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitle"
+	{
+		"#format"	"{1:s}"
+		"cze"		"{blue}Poškození {default}→ {blue}Tank {default}({olive}{1}{default}):"
+	}
+
+	"BossTankDamageTitleTime"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"{blue}Poškození {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitleTimeRocks"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"cze"		"{blue}Poškození {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Kameny {green}{3}/{4}{blue}]{default}:"
+	}
+
+	"BossWitchHealthRemaining"
+	{
+		"#format"	"{1:d}"
+		"cze"		"{blue}Witch — Zbývající zdraví: {green}{1}{blue} HP."
+	}
+
+	"BossWitchHealthRemainingIncap"
+	{
+		"#format"	"{1:s},{2:d}"
+		"cze"		"{red}Witch → {olive}{1}{red} (Incap) | Zbývající zdraví: {green}{2}{red} HP."
+	}
+
+	"BossWitchDamageTitle"
+	{
+		"cze"		"{blue}Poškození → Witch:"
+	}
+
+	"BossDamageEntry"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"cze"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3}"
+	}
+
+	"BossDamageEntryRockSkeet"
+	{
+		"#format"	"{1:d},{2:d},{3:s},{4:d}"
+		"cze"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {blue}[{green}Skeet-Rock {4}{blue}]"
+	}
+
+	"BossDamageEntryCrown"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"cze"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {green}(Crown){default}"
+	}
+
+	"BossWitchDamageCombined"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"cze"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {green}{3}"
+	}
+
+	"BossWitchDamageCombinedName"
+	{
+		"cze"		"Ostatní přeživší"
+	}
+
+	"WitchKilledByTank"
+	{
+		"#format"	"{1:s}"
+		"cze"		"{blue}Tank {default}({olive}{1}{default}) — Zabití → {olive}Witch{blue}."
+	}
+
+	"WitchKilledByWorld"
+	{
+		"cze"		"{olive}Witch {blue}— Zabiti poškozením životního prostředí."
+	}
+
+	"SurvivorSkills"
+	{
+		"cze"		"Zručnosti -- Přeživší"
+	}
+
+	"InfectedSkills"
+	{
+		"cze"		"Zručnosti -- Nakažení"
+	}
+
+	"SkillsModeContext"
+	{
+		"#format"	"{1:s},{2:s}"
+		"cze"		"Režim: {1} | Kontext: {2}"
+	}
+
+	"SkillsMode"
+	{
+		"#format"	"{1:s}"
+		"cze"		"Režim: {1}"
+	}
+
+	"SkillsMetric"
+	{
+		"cze"		"Stat"
+	}
+
+	"SkillsAI"
+	{
+		"cze"		"AI"
+	}
+
+	"MetricSkeets"
+	{
+		"cze"		"Skeets"
+	}
+
+	"MetricSkeetPerfect"
+	{
+		"cze"		"SkeetPerfect"
+	}
+
+	"MetricSkeetMelees"
+	{
+		"cze"		"SkeetMelees"
+	}
+
+	"MetricDeadstops"
+	{
+		"cze"		"Deadstops"
+	}
+
+	"MetricJockeyJumpStops"
+	{
+		"cze"		"JockeyJumpStops"
+	}
+
+	"MetricJockeySkeetMelees"
+	{
+		"cze"		"JockeySkeetMelees"
+	}
+
+	"MetricJockeySkeets"
+	{
+		"cze"		"JockeySkeets"
+	}
+
+	"MetricTongueCuts"
+	{
+		"cze"		"TongueCuts"
+	}
+
+	"MetricSmokerClears"
+	{
+		"cze"		"SmokerClears"
+	}
+
+	"MetricSpecialClears"
+	{
+		"cze"		"SpecialClears"
+	}
+
+	"MetricBoomerPops"
+	{
+		"cze"		"BoomerPops"
+	}
+
+	"MetricChargerLevels"
+	{
+		"cze"		"ChargerLevels"
+	}
+
+	"MetricLevelPerfect"
+	{
+		"cze"		"LevelPerfect"
+	}
+
+	"MetricWitchCrowns"
+	{
+		"cze"		"WitchCrowns"
+	}
+
+	"MetricTankRockSkeets"
+	{
+		"cze"		"TankRockSkeets"
+	}
+
+	"MetricBunnyHopStreaks"
+	{
+		"cze"		"BunnyHopStreaks"
+	}
+
+	"MetricCarAlarms"
+	{
+		"cze"		"Autoalarm"
+	}
+
+	"MetricSpecialInfectedKills"
+	{
+		"cze"		"SI · Zabití"
+	}
+
+	"MetricHunterPounces"
+	{
+		"cze"		"HunterPounces"
+	}
+
+	"MetricHunterPounceBest"
+	{
+		"cze"		"Hunter · Best"
+	}
+
+	"MetricJockeyPounces"
+	{
+		"cze"		"JockeyPounces"
+	}
+
+	"MetricJockeyPounceBest"
+	{
+		"cze"		"Jockey · Best"
+	}
+
+	"MetricJockeyLedgeHangs"
+	{
+		"cze"		"Jockey · Římsa"
+	}
+
+	"MetricSmokerLedgeHangs"
+	{
+		"cze"		"Smoker · Římsa"
+	}
+
+	"MetricBoomerVomit"
+	{
+		"cze"		"Boomer · Bile"
+	}
+
+	"MetricBoomerVomitTargets"
+	{
+		"cze"		"Boomer · Cíle"
+	}
+
+	"MetricBoomerVomitPerfect"
+	{
+		"cze"		"Perfektní"
+	}
+
+	"MetricBoomerVomitBest"
+	{
+		"cze"		"Boomer · Best"
+	}
+
+	"MetricChargerInstaKills"
+	{
+		"cze"		"ChargerInstaKills"
+	}
+
+	"MetricChargerDeathSetups"
+	{
+		"cze"		"ChargerDeathSetups"
+	}
+
+	"MetricChargerLedgeHangs"
+	{
+		"cze"		"Charger · Římsa"
+	}
+
+	"MetricChargerBowls"
+	{
+		"cze"		"ChargerBowls"
+	}
+
+	"MetricChargerBowlTargets"
+	{
+		"cze"		"Bowl · Cíle"
+	}
+
+	"MetricChargerBowlBest"
+	{
+		"cze"		"Bowl · Best"
+	}
+
+	"MetricTankRockHits"
+	{
+		"cze"		"Zásahy kamenem"
+	}
+
+	"MetricTankLedgeHangs"
+	{
+		"cze"		"Tank · Římsa"
+	}
+
+	"GroupBosses"
+	{
+		"cze"		"[Tank / Witch]"
+	}
+
+	"GroupMisc"
+	{
+		"cze"		"[Ostatní]"
+	}
+
+	"WeaponNone"
+	{
+		"cze"		"Žádné"
+	}
+
+	"WeaponPistol"
+	{
+		"cze"		"Pistol"
+	}
+
+	"WeaponUzi"
+	{
+		"cze"		"Uzi"
+	}
+
+	"WeaponPump"
+	{
+		"cze"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"cze"		"Auto Shotgun"
+	}
+
+	"WeaponM16"
+	{
+		"cze"		"M-16"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"cze"		"Hunting Rifle"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"cze"		"Silenced SMG"
+	}
+
+	"WeaponChrome"
+	{
+		"cze"		"Chrome"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"cze"		"Desert Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"cze"		"Military Sniper"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"cze"		"SPAS Shotgun"
+	}
+
+	"WeaponFirstAidKit"
+	{
+		"cze"		"Skříňka první pomoci"
+	}
+
+	"WeaponMolotov"
+	{
+		"cze"		"Molotov"
+	}
+
+	"WeaponPipeBomb"
+	{
+		"cze"		"Pipe Bomb"
+	}
+
+	"WeaponPills"
+	{
+		"cze"		"Prášky"
+	}
+
+	"WeaponGascan"
+	{
+		"cze"		"Kanystry"
+	}
+
+	"WeaponPropaneTank"
+	{
+		"cze"		"Propanová lahvička"
+	}
+
+	"WeaponOxygenTank"
+	{
+		"cze"		"kyslíková lahvička"
+	}
+
+	"WeaponMelee"
+	{
+		"cze"		"Melee"
+	}
+
+	"WeaponChainsaw"
+	{
+		"cze"		"Chainsaw"
+	}
+
+	"WeaponGrenadeLauncher"
+	{
+		"cze"		"Granátomet"
+	}
+
+	"WeaponAmmoPack"
+	{
+		"cze"		"Zásobní balíček"
+	}
+
+	"WeaponAdrenaline"
+	{
+		"cze"		"Adrenalin"
+	}
+
+	"WeaponDefibrillator"
+	{
+		"cze"		"Defib"
+	}
+
+	"WeaponBileBomb"
+	{
+		"cze"		"Bile Bomb"
+	}
+
+	"WeaponAK47"
+	{
+		"cze"		"AK-47"
+	}
+
+	"WeaponGnome"
+	{
+		"cze"		"Gnome"
+	}
+
+	"WeaponColaBottles"
+	{
+		"cze"		"Láhve z koly"
+	}
+
+	"WeaponFireworks"
+	{
+		"cze"		"Ohňostroj"
+	}
+
+	"WeaponIncendiaryAmmoPack"
+	{
+		"cze"		"Vypalovací střelivo"
+	}
+
+	"WeaponExplosiveAmmoPack"
+	{
+		"cze"		"Výbušná střeliva"
+	}
+
+	"WeaponMagnum"
+	{
+		"cze"		"Magnum"
+	}
+
+	"WeaponMP5"
+	{
+		"cze"		"MP5"
+	}
+
+	"WeaponSG552"
+	{
+		"cze"		"SG552"
+	}
+
+	"WeaponAWP"
+	{
+		"cze"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"cze"		"Scout"
+	}
+
+	"WeaponM60"
+	{
+		"cze"		"M60"
+	}
+
+	"WeaponTankClaw"
+	{
+		"cze"		"Tank · Dráp"
+	}
+
+	"WeaponHunterClaw"
+	{
+		"cze"		"Hunter · Dráp"
+	}
+
+	"WeaponChargerClaw"
+	{
+		"cze"		"Charger · Dráp"
+	}
+
+	"WeaponBoomerClaw"
+	{
+		"cze"		"Boomer · Dráp"
+	}
+
+	"WeaponSmokerClaw"
+	{
+		"cze"		"Smoker · Dráp"
+	}
+
+	"WeaponSpitterClaw"
+	{
+		"cze"		"Spitter · Dráp"
+	}
+
+	"WeaponJockeyClaw"
+	{
+		"cze"		"Jockey · Dráp"
+	}
+
+	"WeaponMachinegun"
+	{
+		"cze"		"MG"
+	}
+
+	"WeaponVomit"
+	{
+		"cze"		"Bile"
+	}
+
+	"WeaponSplat"
+	{
+		"cze"		"Splat"
+	}
+
+	"WeaponPounce"
+	{
+		"cze"		"Pounce"
+	}
+
+	"WeaponLounge"
+	{
+		"cze"		"Charge"
+	}
+
+	"WeaponPull"
+	{
+		"cze"		"Pull"
+	}
+
+	"WeaponChoke"
+	{
+		"cze"		"Škrcení"
+	}
+
+	"WeaponRock"
+	{
+		"cze"		"Kámen"
+	}
+
+	"WeaponPhysics"
+	{
+		"cze"		"Physics"
+	}
+
+	"WeaponAmmo"
+	{
+		"cze"		"Střelivo"
+	}
+
+	"WeaponUpgradeItem"
+	{
+		"cze"		"Vylepšení zbraně"
+	}
+
+	"WeaponUnknown"
+	{
+		"cze"		"Zbraň"
+	}
+
+	"SkillsInGame"
+	{
+		"#format"	"{1:s}"
+		"cze"		"Použijte tento příkaz ve hře: {1}."
+	}
+
+	"SkillsDisabled"
+	{
+		"cze"		"{red}Plugin: Vypnuto.{default}"
+	}
+
+	"SkillsOthers"
+	{
+		"cze"		"Ostatní"
+	}
+
+	"SkillsDisconnected"
+	{
+		"cze"		"Odpojen"
+	}
+
+	"SkillsMultiple"
+	{
+		"cze"		"Více hráčů"
+	}
+
+	"SkillsCustom"
+	{
+		"cze"		"Osobní týmy"
+	}
+
+	"ChargerImpact"
+	{
+		"cze"		"Dopad"
+	}
+
+	"ChargerSlam"
+	{
+		"cze"		"Slam"
+	}
+
+	"ChargerFall"
+	{
+		"cze"		"Pád"
+	}
+
+	"ChargerHeight"
+	{
+		"#format"	"{1:.0f}"
+		"cze"		"Výška: {1}"
+	}
+
+	"ChargerInstant"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"cze"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+	}
+
+	"ChargerInstantAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"cze"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, Asistence: {olive}{4}{red}."
+	}
+
+	"ModeNameUnknown"
+	{
+		"cze"		"Neznámé"
+	}
+
+	"ModeNameVersus"
+	{
+		"cze"		"Versus"
+	}
+
+	"ModeNameSurvival"
+	{
+		"cze"		"Survival"
+	}
+
+	"ModeNameCoop"
+	{
+		"cze"		"Coop"
+	}
+
+	"ModeNameScavenge"
+	{
+		"cze"		"Scavenge"
+	}
+
+	"Tag2"
+	{
+		"cze"		"[{olive}★★{default}]"
+	}
+
+	"Tag3"
+	{
+		"cze"		"[{olive}★★★{default}]"
+	}
+}

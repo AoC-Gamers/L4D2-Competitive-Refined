@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"sv"		"{1} Det här kommandot kan inte användas från serverkonsolen."
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"sv"		"{1} {green}Kommandot är inaktiverat{default}."
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"sv"		"{1} Vänta: {green}{2}{default} s."
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"sv"		"{1} {green}Inga överlevande hittades{default}."
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"sv"		"{1} Användning: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"sv"		"{1} Användning: {green}{2}{default} <Överlevande> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"sv"		"{1} {green}Överlevare inte hittad{default}."
+	}
+
+	"InvalidIndex"
+	{
+		"sv"		"{green}Invalid överlevande-nummer{default}."
+	}
+
+	"InvalidName"
+	{
+		"sv"		"{green}Invalid överlevande namn{default}."
+	}
+
+	"RandomWarp"
+	{
+		"sv"		"{green}Teleportera till en överlevande{default}!"
+	}
+}

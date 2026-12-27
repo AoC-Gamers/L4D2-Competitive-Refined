@@ -1,0 +1,128 @@
+"Phrases"
+{
+	"FirstReadyOnly"
+	{
+		"sk"		"{blue}[{green}Zone{blue}]{default}: Hlasovanie možno spustiť len počas prvého ReadyUp v kole."
+	}
+
+	"VoteBusy"
+	{
+		"sk"		"Hlasovanie je momentálne nedostupné. Skúste znova za pár sekúnd."
+	}
+
+	"FullTeams"
+	{
+		"sk"		"{blue}[{green}Zone{blue}]{default}: Oba tímy musia byť plné."
+	}
+
+	"VoteExpired"
+	{
+		"sk"		"{blue}[{green}Zone{blue}]{default}: Hlasovanie neprešlo pred koncom ReadyUp."
+	}
+
+	"WelcomeHunters"
+	{
+		"sk"		"{blue}[{green}Zone{blue}]{default}: Vitajte na {blue}Zone{green}Hunters{default}."
+	}
+
+	"ModeHint"
+	{
+		"sk"		"{blue}[{green}Zone{blue}]{default}: Hlasovanie o zbraniach v chate: {olive}!mode{default}"
+	}
+
+	"HuntersTitle"
+	{
+		"sk"		"Hunters vs ???"
+	}
+
+	"WeaponQuestion"
+	{
+		"#format"	"{1:s}"
+		"sk"		"Dajte tieto zbrane preživším: {1}?"
+	}
+
+	"WeaponsSet"
+	{
+		"sk"		"Zbrane pre preživších vybrané!"
+	}
+
+	"MenuPump"
+	{
+		"sk"		"Pump Shotgun"
+	}
+
+	"VotePump"
+	{
+		"sk"		"Pump Shotguns"
+	}
+
+	"MenuChrome"
+	{
+		"sk"		"Chrome Shotgun"
+	}
+
+	"VoteChrome"
+	{
+		"sk"		"Chrome Shotguns"
+	}
+
+	"MenuUzi"
+	{
+		"sk"		"Uzi"
+	}
+
+	"VoteUzi"
+	{
+		"sk"		"Uzis"
+	}
+
+	"MenuSilenced"
+	{
+		"sk"		"Silenced Uzi"
+	}
+
+	"VoteSilenced"
+	{
+		"sk"		"Silenced Uzis"
+	}
+
+	"MenuScout"
+	{
+		"sk"		"Scout"
+	}
+
+	"VoteScout"
+	{
+		"sk"		"Scouts"
+	}
+
+	"MenuAWP"
+	{
+		"sk"		"AWP"
+	}
+
+	"VoteAWP"
+	{
+		"sk"		"AWPs"
+	}
+
+	"MenuGrenade"
+	{
+		"sk"		"Granátomet"
+	}
+
+	"VoteGrenade"
+	{
+		"sk"		"Granátomet"
+	}
+
+	"MenuDeagle"
+	{
+		"sk"		"Deagle"
+	}
+
+	"VoteDeagle"
+	{
+		"sk"		"Deagles"
+	}
+}

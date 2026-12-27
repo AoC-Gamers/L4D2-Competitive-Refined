@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Title"
+	{
+		"ua"		"{blue}[{default}Tank · Камені{blue}]"
+	}
+
+	"Reload"
+	{
+		"ua"		"{olive}Перезаряджання{default}/{olive}!overhand{default} = {blue}Overhand ×2{default}"
+	}
+
+	"Use"
+	{
+		"ua"		"{olive}Використання{default}/{olive}!underhand{default} = {blue}Underhand{default}"
+	}
+
+	"M2"
+	{
+		"ua"		"{olive}M2{default}/{olive}!overonehand{default} = {blue}Overhand ×1{default}"
+	}
+}

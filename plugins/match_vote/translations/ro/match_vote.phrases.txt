@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ro"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"ro"		"{red}Plugin: Dezactivat{default}"
+	}
+
+	"NoConsole"
+	{
+		"ro"		"Această comandă nu poate fi utilizată de pe consola serverului."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"ro"		"Confogl: {red}Nu este disponibil{default}."
+	}
+
+	"CedaGame"
+	{
+		"ro"		"Această comandă este dezactivată în timpul meciului ({red}cedapug{default})."
+	}
+
+	"Title_Match"
+	{
+		"ro"		"Alege modul de joc:"
+	}
+
+	"Title_Config"
+	{
+		"ro"		"Selecție %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"ro"		"Nu s-au găsit configuraţii pentru acest mod."
+	}
+
+	"NoSpec"
+	{
+		"ro"		"Spectatorii nu pot începe votul."
+	}
+
+	"MatchLoaded"
+	{
+		"ro"		"Modul de joc este deja încărcat!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"ro"		"Nu se poate începe votul. {red}Nu sunt destui jucători{default} ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"ro"		"Confogl — Încarci configurația '%s'?"
+	}
+
+	"VoteInProgress"
+	{
+		"ro"		"{red}Un vot este deja în desfăşurare{default}. Vă rog să aşteptaţi: {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"ro"		"Mod de joc — Se încarcă…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"ro"		"{red}Nu este încărcat niciun mod de joc{default}."
+	}
+
+	"PlayersConnecting"
+	{
+		"ro"		"Nu se poate începe votul. Jucătorii se conectează."
+	}
+
+	"Title_OffConfogl"
+	{
+		"ro"		"Dezactivare Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"ro"		"Confogl — Se dezactivează configurația…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"ro"		"Confogl — Modifică configurația → '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"ro"		"Modul de joc a fost schimbat…"
+	}
+
+	"VIPOnly"
+	{
+		"ro"		"{green}1v1{default} — Rezervat pentru jucătorii VIP"
+	}
+
+	"MatchVoteDesc"
+	{
+		"ro"		"Vot\n{blue}Mod de joc{default}: {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"ro"		"Înapoi"
+	}
+
+	"PanelClose"
+	{
+		"ro"		"Ieșire"
+	}
+
+	"VIPNotAvailable"
+	{
+		"ro"		"VIP: {red}Modul nu este disponibil{default}."
+	}
+}

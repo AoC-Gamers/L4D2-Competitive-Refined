@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sv"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"sv"		"Bränslebehållare utanför spelområdet: {orange}Brinner{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"sv"		"Bränslebehållare utanför spelområdet: {orange}Brinner{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"sv"		"{orange}Gränsen uppnådd{default}. Inga mer bränsleburkar kommer att brännas."
+	}
+}

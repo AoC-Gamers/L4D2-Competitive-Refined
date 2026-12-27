@@ -1,0 +1,1479 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"[{olive}Skill{default}]"
+	}
+
+	"Tag1"
+	{
+		"lt"		"[{olive}★{default}]"
+	}
+
+	"SkillsSummaryHeader"
+	{
+		"#format"	"{1:s}"
+		"lt"		"Įgūdžiai šioje žemėlapyje — {olive}{1}{default}:"
+	}
+
+	"SkillsSummaryEmpty"
+	{
+		"#format"	"{1:s}"
+		"lt"		"Šioje žemėlapyje nėra užfiksuotų įgūdžių — {olive}{1}{default}."
+	}
+
+	"SkillsComparableTableUnavailable"
+	{
+		"lt"		"Šioje komandoje nėra palyginimo."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"lt"		"Informacija buvo išsiųsta į jūsų konsolę."
+	}
+
+	"SkillsStatsUsage"
+	{
+		"lt"		"Naudojimas: sm_skills_stats <surv|infect|all>"
+	}
+
+	"SkillsLabelSkeet"
+	{
+		"lt"		"Skeet"
+	}
+
+	"SkillsLabelSkeetMelee"
+	{
+		"lt"		"Skeet-Melee"
+	}
+
+	"SkillsLabelDeadstop"
+	{
+		"lt"		"Deadstop"
+	}
+
+	"SkillsLabelPop"
+	{
+		"lt"		"Pop"
+	}
+
+	"SkillsLabelLevel"
+	{
+		"lt"		"Level"
+	}
+
+	"SkillsLabelCrown"
+	{
+		"lt"		"Crown"
+	}
+
+	"SkillsLabelTongueCut"
+	{
+		"lt"		"TongueCut"
+	}
+
+	"SkillsLabelSelfClear"
+	{
+		"lt"		"SelfClear"
+	}
+
+	"SkillsLabelInstaKill"
+	{
+		"lt"		"InstaKill"
+	}
+
+	"SkillsLabelDeathSetup"
+	{
+		"lt"		"DeathSetup"
+	}
+
+	"SkillsLabelPinClear"
+	{
+		"lt"		"PinClear"
+	}
+
+	"SkillsLabelBHop"
+	{
+		"lt"		"BHop"
+	}
+
+	"SkillsLabelHunterHighPounce"
+	{
+		"lt"		"HunterHP"
+	}
+
+	"SkillsLabelJockeyHighLeap"
+	{
+		"lt"		"JockeyHL"
+	}
+
+	"SkillsLabelVomit"
+	{
+		"lt"		"Vomit"
+	}
+
+	"SkillsLabelCarAlarm"
+	{
+		"lt"		"CarAlarm"
+	}
+
+	"SkillsLabelRockSkeet"
+	{
+		"lt"		"Skeet-Rock"
+	}
+
+	"SkillsLabelBowl"
+	{
+		"lt"		"Bowl"
+	}
+
+	"SkillsLabelJumpStop"
+	{
+		"lt"		"JumpStop"
+	}
+
+	"SkillsLabelJockeySkeetMelee"
+	{
+		"lt"		"JockeySM"
+	}
+
+	"SkillsLabelJockeySkeet"
+	{
+		"lt"		"JockeySkeet"
+	}
+
+	"ShoveAttempt"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+	}
+
+	"SkeetSingleShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"lt"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), padėjo {olive}{5}{blue}."
+	}
+
+	"SkeetMultiShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"lt"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), padėjo {olive}{5}{blue}."
+	}
+
+	"SkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"lt"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"lt"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"SkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Tobulai{blue})."
+	}
+
+	"SkeetMeleeStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"SkeetMeleeStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"lt"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), padėjo {olive}{4}{blue}."
+	}
+
+	"HunterSkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"lt"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"lt"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Tobulai{blue})."
+	}
+
+	"HunterSkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"lt"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"lt"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), padėjo {olive}{5}{blue}."
+	}
+
+	"HunterSkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"lt"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), padėjo {olive}{5}{blue}."
+	}
+
+	"PerfectSkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Tobulai{blue})."
+	}
+
+	"PerfectSkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Tobulai{blue})."
+	}
+
+	"HunterDeadstop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+	}
+
+	"HunterHighPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"lt"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, Aukštumas: {green}{4}{red})."
+	}
+
+	"HunterIncapPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"lt"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — Taikinys jau nukritęs {red}({green}{3} Dmg{red}, Aukštumas: {green}{4}{red})."
+	}
+
+	"JockeyHighLeap"
+	{
+		"#format"	"{1:s},{2:s},{3:.0f}"
+		"lt"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(Aukštumas: {green}{3}{red})."
+	}
+
+	"SmokerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {red}→ {olive}{2} {red}(Kabo ant krašto)"
+	}
+
+	"JockeyLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {red}→ {olive}{2} {red}(Kabo ant krašto)"
+	}
+
+	"JockeyJumpStop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Tobulai{blue})."
+	}
+
+	"JockeySkeet"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Tobulai{blue})."
+	}
+
+	"JockeySkeetAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"lt"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), padėjo {olive}{4}{blue}."
+	}
+
+	"JockeySkeetHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"lt"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), padėjo {olive}{4}{blue}."
+	}
+
+	"JockeySkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"lt"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"lt"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Tobulai{blue})."
+	}
+
+	"JockeySkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"lt"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), padėjo {olive}{5}{blue}."
+	}
+
+	"JockeySkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"lt"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"lt"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), padėjo {olive}{5}{blue}."
+	}
+
+	"SpecialPinClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, Išgelbėta: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearShove"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, Išgelbėta: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"lt"		"{olive}{1} {blue}Nukovimas → {olive}{2} {blue}({green}{3}{blue}), Išgelbėta: {olive}{4}{blue}."
+	}
+
+	"SpecialPinClearKillHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"lt"		"{olive}{1} {blue}Nukovimas → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), Išgelbėta: {olive}{4}{blue}."
+	}
+
+	"SmokerSpecialPinClearShot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"{olive}{1} {blue}→ {green}Clear {blue}(Šūvis) → {olive}{2} {blue}| Išgelbėta: {olive}{3}{blue}."
+	}
+
+	"SmokerSpecialPinClearCut"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"{olive}{1} {blue}→ {green}Clear {blue}(Pjaustymas) → {olive}{2} {blue}| Išgelbėta: {olive}{3}{blue}."
+	}
+
+	"SmokerTongueCut"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerTongueCutShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(Šūvis)."
+	}
+
+	"SmokerTongueCutWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"lt"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"SmokerSelfClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"lt"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearKillAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"lt"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), padėjo {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"lt"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"lt"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), padėjo {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearShove"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerSelfClearShoveAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, padėjo {olive}{3}{blue}."
+	}
+
+	"BoomerPopBot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, padėjo {olive}{3}{blue}."
+	}
+
+	"BoomerPopBotHeadshot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, padėjo {olive}{3}{blue}."
+	}
+
+	"BoomerPopPlayer"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"lt"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, padėjo {olive}{4}{blue}."
+	}
+
+	"BoomerPopPlayerHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"lt"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, padėjo {olive}{4}{blue}."
+	}
+
+	"BoomerVomitLandedSingle"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{olive}{1} {red}— Išgyvenusieji · Bile: {green}{2}{red}."
+	}
+
+	"BoomerVomitLandedMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{olive}{1} {red}— Išgyvenusieji · Bile: {green}{2}{red}."
+	}
+
+	"ChargerLevel"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+	}
+
+	"ChargerLevelClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Išgelbėta: {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, padėjo {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"lt"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Išgelbėta: {olive}{3}{blue}, padėjo {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"ChargerLevelStatClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"lt"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Išgelbėta: {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"lt"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), padėjo {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
+		"lt"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Išgelbėta: {olive}{4}{blue}, padėjo {olive}{5}{blue}."
+	}
+
+	"ChargerLevelPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}Tobulai{blue})."
+	}
+
+	"ChargerLevelPerfectClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Išgelbėta: {olive}{3}{blue} ({green}Tobulai{blue})."
+	}
+
+	"ChargerBowl"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+	}
+
+	"ChargerBowlPair"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"ChargerBowlTeam"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{olive}{1} {green}Bowl {blue}→ {green}Visa komanda{blue}."
+	}
+
+	"ChargerClawSummary"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"lt"		"{olive}{1} {blue}— Letena · Pataikymai: {green}{2} {blue}| {olive}{3}{blue}."
+	}
+
+	"SkillAssistSuffix"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{blue}, padėjo {olive}{1}{blue}."
+	}
+
+	"ChargerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {red}→ {olive}{2} {red}(Kabo ant krašto)"
+	}
+
+	"ChargerDeathSetupIncap"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+	}
+
+	"TankLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {red}→ {olive}{2} {red}(Kabo ant krašto)"
+	}
+
+	"CarAlarmTriggered"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{olive}{1} {blue}— {green}Automobilio signalizacija{blue}."
+	}
+
+	"CarAlarmHit"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{olive}{1} {blue}— {green}Automobilio signalizacija {blue}(Poveikis)."
+	}
+
+	"CarAlarmHitAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {blue}— {green}Automobilio signalizacija {blue}(Poveikis) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmHitIndirect"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{olive}{1} {blue}— {green}Automobilio signalizacija {blue}(Netiesioginis smūgis)."
+	}
+
+	"CarAlarmHitForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {blue}— {green}Automobilio signalizacija {blue}(Netiesioginis smūgis) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouched"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{olive}{1} {blue}— {green}Automobilio signalizacija {blue}(Kontaktai)."
+	}
+
+	"CarAlarmTouchedAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {blue}— {green}Automobilio signalizacija {blue}(Kontaktai) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouchedIndirect"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{olive}{1} {blue}— {green}Automobilio signalizacija {blue}(Netiesioginis kontaktas)."
+	}
+
+	"CarAlarmTouchedForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {blue}— {green}Automobilio signalizacija {blue}(Netiesioginis kontaktas) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosion"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{olive}{1} {blue}— {green}Automobilio signalizacija {blue}(Explosion)."
+	}
+
+	"CarAlarmExplosionAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {blue}— {green}Automobilio signalizacija {blue}(Explosion) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosionIndirect"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{olive}{1} {blue}— {green}Automobilio signalizacija {blue}(Netiesioginis sprogimas)."
+	}
+
+	"CarAlarmExplosionForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {blue}— {green}Automobilio signalizacija {blue}(Netiesioginis sprogimas) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmBoomer"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{olive}{1} {blue}— {green}Automobilio signalizacija {blue}← {olive}Boomer{blue}."
+	}
+
+	"CarAlarmBoomerAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {blue}— {green}Automobilio signalizacija {blue}← {olive}{2}{blue}."
+	}
+
+	"BunnyHopStreakSingle"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"lt"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Greitis: {green}{3}{blue}."
+	}
+
+	"BunnyHopStreakMulti"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"lt"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Greitis: {green}{3}{blue}."
+	}
+
+	"WitchCrown"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+	}
+
+	"WitchCrownPerfect"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}Tobulai{blue})."
+	}
+
+	"WitchCrownAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), padėjo {olive}{3}{blue}."
+	}
+
+	"TankRockSkeet"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{olive}{1} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockSkeetMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockHit"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{olive}{1} {red}— Pataikymai akmeniu (Tank)."
+	}
+
+	"TankRockHitMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{olive}{1} {red}— Pataikymai akmeniu (Tank): {green}×{2}{red}."
+	}
+
+	"SpecialInfectedKillLead"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"{olive}{1} {blue}← {olive}{2} {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillLeadHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"{olive}{1} {blue}← {olive}{2} {green}Headshot {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillAssistHead"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{blue}, Pagalba: {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"SpecialInfectedKillAssistTail"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{blue}, {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"BossTankHealthRemaining"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{blue}Tank {default}({olive}{1}{default}) — Liko gyvybių: {green}{2}{default} HP."
+	}
+
+	"BossTankHealthRemainingTime"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"lt"		"{blue}Tank {default}({olive}{1}{default}) — Liko gyvybių: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+	}
+
+	"BossTankHealthRemainingTimeRocks"
+	{
+		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
+		"lt"		"{blue}Tank {default}({olive}{1}{default}) — Liko gyvybių: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Akmenys {green}{4}/{5}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitle"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{blue}Žala {default}→ {blue}Tank {default}({olive}{1}{default}):"
+	}
+
+	"BossTankDamageTitleTime"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{blue}Žala {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitleTimeRocks"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"lt"		"{blue}Žala {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Akmenys {green}{3}/{4}{blue}]{default}:"
+	}
+
+	"BossWitchHealthRemaining"
+	{
+		"#format"	"{1:d}"
+		"lt"		"{blue}Witch — Liko gyvybių: {green}{1}{blue} HP."
+	}
+
+	"BossWitchHealthRemainingIncap"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{red}Witch → {olive}{1}{red} (Incap) | Liko gyvybių: {green}{2}{red} HP."
+	}
+
+	"BossWitchDamageTitle"
+	{
+		"lt"		"{blue}Žala → Witch:"
+	}
+
+	"BossDamageEntry"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"lt"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3}"
+	}
+
+	"BossDamageEntryRockSkeet"
+	{
+		"#format"	"{1:d},{2:d},{3:s},{4:d}"
+		"lt"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {blue}[{green}Skeet-Rock {4}{blue}]"
+	}
+
+	"BossDamageEntryCrown"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"lt"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {green}(Crown){default}"
+	}
+
+	"BossWitchDamageCombined"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"lt"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {green}{3}"
+	}
+
+	"BossWitchDamageCombinedName"
+	{
+		"lt"		"Kiti išgyvenę žmonės"
+	}
+
+	"WitchKilledByTank"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{blue}Tank {default}({olive}{1}{default}) — Nukovimas → {olive}Witch{blue}."
+	}
+
+	"WitchKilledByWorld"
+	{
+		"lt"		"{olive}Witch {blue}— Žuvo dėl aplinkos žalos."
+	}
+
+	"SurvivorSkills"
+	{
+		"lt"		"Įgūdžiai -- Išgyvenusieji"
+	}
+
+	"InfectedSkills"
+	{
+		"lt"		"Įgūdžiai -- Užkrėstieji"
+	}
+
+	"SkillsModeContext"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"Režimas: {1} | Kontekstas: {2}"
+	}
+
+	"SkillsMode"
+	{
+		"#format"	"{1:s}"
+		"lt"		"Režimas: {1}"
+	}
+
+	"SkillsMetric"
+	{
+		"lt"		"Stat"
+	}
+
+	"SkillsAI"
+	{
+		"lt"		"AI"
+	}
+
+	"MetricSkeets"
+	{
+		"lt"		"Skeets"
+	}
+
+	"MetricSkeetPerfect"
+	{
+		"lt"		"SkeetPerfect"
+	}
+
+	"MetricSkeetMelees"
+	{
+		"lt"		"SkeetMelees"
+	}
+
+	"MetricDeadstops"
+	{
+		"lt"		"Deadstops"
+	}
+
+	"MetricJockeyJumpStops"
+	{
+		"lt"		"JockeyJumpStops"
+	}
+
+	"MetricJockeySkeetMelees"
+	{
+		"lt"		"JockeySkeetMelees"
+	}
+
+	"MetricJockeySkeets"
+	{
+		"lt"		"JockeySkeets"
+	}
+
+	"MetricTongueCuts"
+	{
+		"lt"		"TongueCuts"
+	}
+
+	"MetricSmokerClears"
+	{
+		"lt"		"SmokerClears"
+	}
+
+	"MetricSpecialClears"
+	{
+		"lt"		"SpecialClears"
+	}
+
+	"MetricBoomerPops"
+	{
+		"lt"		"BoomerPops"
+	}
+
+	"MetricChargerLevels"
+	{
+		"lt"		"ChargerLevels"
+	}
+
+	"MetricLevelPerfect"
+	{
+		"lt"		"LevelPerfect"
+	}
+
+	"MetricWitchCrowns"
+	{
+		"lt"		"WitchCrowns"
+	}
+
+	"MetricTankRockSkeets"
+	{
+		"lt"		"TankRockSkeets"
+	}
+
+	"MetricBunnyHopStreaks"
+	{
+		"lt"		"BunnyHopStreaks"
+	}
+
+	"MetricCarAlarms"
+	{
+		"lt"		"Automobilio signalizacija"
+	}
+
+	"MetricSpecialInfectedKills"
+	{
+		"lt"		"SI · Nukovimai"
+	}
+
+	"MetricHunterPounces"
+	{
+		"lt"		"HunterPounces"
+	}
+
+	"MetricHunterPounceBest"
+	{
+		"lt"		"Hunter · Best"
+	}
+
+	"MetricJockeyPounces"
+	{
+		"lt"		"JockeyPounces"
+	}
+
+	"MetricJockeyPounceBest"
+	{
+		"lt"		"Jockey · Best"
+	}
+
+	"MetricJockeyLedgeHangs"
+	{
+		"lt"		"Jockey · Kraštas"
+	}
+
+	"MetricSmokerLedgeHangs"
+	{
+		"lt"		"Smoker · Kraštas"
+	}
+
+	"MetricBoomerVomit"
+	{
+		"lt"		"Boomer · Bile"
+	}
+
+	"MetricBoomerVomitTargets"
+	{
+		"lt"		"Boomer · Tikslai"
+	}
+
+	"MetricBoomerVomitPerfect"
+	{
+		"lt"		"Tobulai"
+	}
+
+	"MetricBoomerVomitBest"
+	{
+		"lt"		"Boomer · Best"
+	}
+
+	"MetricChargerInstaKills"
+	{
+		"lt"		"ChargerInstaKills"
+	}
+
+	"MetricChargerDeathSetups"
+	{
+		"lt"		"ChargerDeathSetups"
+	}
+
+	"MetricChargerLedgeHangs"
+	{
+		"lt"		"Charger · Kraštas"
+	}
+
+	"MetricChargerBowls"
+	{
+		"lt"		"ChargerBowls"
+	}
+
+	"MetricChargerBowlTargets"
+	{
+		"lt"		"Bowl · Tikslai"
+	}
+
+	"MetricChargerBowlBest"
+	{
+		"lt"		"Bowl · Best"
+	}
+
+	"MetricTankRockHits"
+	{
+		"lt"		"Pataikymai akmeniu"
+	}
+
+	"MetricTankLedgeHangs"
+	{
+		"lt"		"Tank · Kraštas"
+	}
+
+	"GroupBosses"
+	{
+		"lt"		"[Tank / Witch]"
+	}
+
+	"GroupMisc"
+	{
+		"lt"		"[Kiti]"
+	}
+
+	"WeaponNone"
+	{
+		"lt"		"Nėra"
+	}
+
+	"WeaponPistol"
+	{
+		"lt"		"Pistol"
+	}
+
+	"WeaponUzi"
+	{
+		"lt"		"Uzi"
+	}
+
+	"WeaponPump"
+	{
+		"lt"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"lt"		"Auto Shotgun"
+	}
+
+	"WeaponM16"
+	{
+		"lt"		"M-16"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"lt"		"Hunting Rifle"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"lt"		"Silenced SMG"
+	}
+
+	"WeaponChrome"
+	{
+		"lt"		"Chrome"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"lt"		"Desert Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"lt"		"Military Sniper"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"lt"		"SPAS Shotgun"
+	}
+
+	"WeaponFirstAidKit"
+	{
+		"lt"		"Pirmosios pagalbos rinkinys"
+	}
+
+	"WeaponMolotov"
+	{
+		"lt"		"Molotov"
+	}
+
+	"WeaponPipeBomb"
+	{
+		"lt"		"Pipe Bomb"
+	}
+
+	"WeaponPills"
+	{
+		"lt"		"Tabletės"
+	}
+
+	"WeaponGascan"
+	{
+		"lt"		"Kanistrai"
+	}
+
+	"WeaponPropaneTank"
+	{
+		"lt"		"Propano balionas"
+	}
+
+	"WeaponOxygenTank"
+	{
+		"lt"		"deguonies balionas"
+	}
+
+	"WeaponMelee"
+	{
+		"lt"		"Melee"
+	}
+
+	"WeaponChainsaw"
+	{
+		"lt"		"Chainsaw"
+	}
+
+	"WeaponGrenadeLauncher"
+	{
+		"lt"		"Granatų paleistuvas"
+	}
+
+	"WeaponAmmoPack"
+	{
+		"lt"		"Amunicijos pakuotė"
+	}
+
+	"WeaponAdrenaline"
+	{
+		"lt"		"Adrenalinas"
+	}
+
+	"WeaponDefibrillator"
+	{
+		"lt"		"Defib"
+	}
+
+	"WeaponBileBomb"
+	{
+		"lt"		"Bile Bomb"
+	}
+
+	"WeaponAK47"
+	{
+		"lt"		"AK-47"
+	}
+
+	"WeaponGnome"
+	{
+		"lt"		"Gnome"
+	}
+
+	"WeaponColaBottles"
+	{
+		"lt"		"Kokos gėrimų buteliai"
+	}
+
+	"WeaponFireworks"
+	{
+		"lt"		"Šaukšlės"
+	}
+
+	"WeaponIncendiaryAmmoPack"
+	{
+		"lt"		"Šaudymo šaudmenys"
+	}
+
+	"WeaponExplosiveAmmoPack"
+	{
+		"lt"		"Sprogtiniai šaudmenys"
+	}
+
+	"WeaponMagnum"
+	{
+		"lt"		"Magnum"
+	}
+
+	"WeaponMP5"
+	{
+		"lt"		"MP5"
+	}
+
+	"WeaponSG552"
+	{
+		"lt"		"SG552"
+	}
+
+	"WeaponAWP"
+	{
+		"lt"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"lt"		"Scout"
+	}
+
+	"WeaponM60"
+	{
+		"lt"		"M60"
+	}
+
+	"WeaponTankClaw"
+	{
+		"lt"		"Tank · Letena"
+	}
+
+	"WeaponHunterClaw"
+	{
+		"lt"		"Hunter · Letena"
+	}
+
+	"WeaponChargerClaw"
+	{
+		"lt"		"Charger · Letena"
+	}
+
+	"WeaponBoomerClaw"
+	{
+		"lt"		"Boomer · Letena"
+	}
+
+	"WeaponSmokerClaw"
+	{
+		"lt"		"Smoker · Letena"
+	}
+
+	"WeaponSpitterClaw"
+	{
+		"lt"		"Spitter · Letena"
+	}
+
+	"WeaponJockeyClaw"
+	{
+		"lt"		"Jockey · Letena"
+	}
+
+	"WeaponMachinegun"
+	{
+		"lt"		"MG"
+	}
+
+	"WeaponVomit"
+	{
+		"lt"		"Bile"
+	}
+
+	"WeaponSplat"
+	{
+		"lt"		"Splat"
+	}
+
+	"WeaponPounce"
+	{
+		"lt"		"Pounce"
+	}
+
+	"WeaponLounge"
+	{
+		"lt"		"Charge"
+	}
+
+	"WeaponPull"
+	{
+		"lt"		"Pull"
+	}
+
+	"WeaponChoke"
+	{
+		"lt"		"Dūkinimas"
+	}
+
+	"WeaponRock"
+	{
+		"lt"		"Akmuo"
+	}
+
+	"WeaponPhysics"
+	{
+		"lt"		"Physics"
+	}
+
+	"WeaponAmmo"
+	{
+		"lt"		"Amunicija"
+	}
+
+	"WeaponUpgradeItem"
+	{
+		"lt"		"Ginklų atnaujinimas"
+	}
+
+	"WeaponUnknown"
+	{
+		"lt"		"Ginklas"
+	}
+
+	"SkillsInGame"
+	{
+		"#format"	"{1:s}"
+		"lt"		"Naudokite šią komandą žaidime: {1}."
+	}
+
+	"SkillsDisabled"
+	{
+		"lt"		"{red}Plugin: Išjungta.{default}"
+	}
+
+	"SkillsOthers"
+	{
+		"lt"		"Kiti"
+	}
+
+	"SkillsDisconnected"
+	{
+		"lt"		"Atsijungė"
+	}
+
+	"SkillsMultiple"
+	{
+		"lt"		"Daug žaidėjų"
+	}
+
+	"SkillsCustom"
+	{
+		"lt"		"Pagalbinės komandos"
+	}
+
+	"ChargerImpact"
+	{
+		"lt"		"Poveikis"
+	}
+
+	"ChargerSlam"
+	{
+		"lt"		"Slam"
+	}
+
+	"ChargerFall"
+	{
+		"lt"		"Krikštas"
+	}
+
+	"ChargerHeight"
+	{
+		"#format"	"{1:.0f}"
+		"lt"		"Aukštumas: {1}"
+	}
+
+	"ChargerInstant"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+	}
+
+	"ChargerInstantAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"lt"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, Pagalba: {olive}{4}{red}."
+	}
+
+	"ModeNameUnknown"
+	{
+		"lt"		"Nežinoma"
+	}
+
+	"ModeNameVersus"
+	{
+		"lt"		"Versus"
+	}
+
+	"ModeNameSurvival"
+	{
+		"lt"		"Survival"
+	}
+
+	"ModeNameCoop"
+	{
+		"lt"		"Coop"
+	}
+
+	"ModeNameScavenge"
+	{
+		"lt"		"Scavenge"
+	}
+
+	"Tag2"
+	{
+		"lt"		"[{olive}★★{default}]"
+	}
+
+	"Tag3"
+	{
+		"lt"		"[{olive}★★★{default}]"
+	}
+}

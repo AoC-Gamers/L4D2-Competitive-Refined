@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"WaterReduced"
+	{
+		"nl"		"{olive}Tank{default} — Water vertraagt je minder tijdens het gevecht."
+	}
+
+	"WaterRestored"
+	{
+		"nl"		"{olive}De beweging in het water is weer normaal{default}."
+	}
+}

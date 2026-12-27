@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"<{olive}屍潮{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"zho"		"小殭屍已{red}清光{default}！"
+	}
+
+	"CommonRemaining"
+	{
+		"zho"		"還剩 {red}%i{default} 只小殭屍……"
+	}
+
+	"FiniteEventStarted"
+	{
+		"zho"		"{blue}屍潮{default}來了！這波共 {olive}%i{default} 只小殭屍，衝過去還是等清完？"
+	}
+}

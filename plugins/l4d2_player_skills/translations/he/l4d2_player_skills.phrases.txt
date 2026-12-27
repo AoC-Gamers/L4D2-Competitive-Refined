@@ -1,0 +1,1479 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"he"		"[{olive}Skill{default}]"
+	}
+
+	"Tag1"
+	{
+		"he"		"[{olive}★{default}]"
+	}
+
+	"SkillsSummaryHeader"
+	{
+		"#format"	"{1:s}"
+		"he"		"מיומנויות על המפה הזאת — {olive}{1}{default}:"
+	}
+
+	"SkillsSummaryEmpty"
+	{
+		"#format"	"{1:s}"
+		"he"		"אין מיומנויות רשומות על המפה — {olive}{1}{default}."
+	}
+
+	"SkillsComparableTableUnavailable"
+	{
+		"he"		"אין השוואה זמינה עבור צוות זה."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"he"		"המידע נשלח לקונסולה שלך."
+	}
+
+	"SkillsStatsUsage"
+	{
+		"he"		"שימוש: sm_skills_stats <surv|infect|all>"
+	}
+
+	"SkillsLabelSkeet"
+	{
+		"he"		"Skeet"
+	}
+
+	"SkillsLabelSkeetMelee"
+	{
+		"he"		"Skeet-Melee"
+	}
+
+	"SkillsLabelDeadstop"
+	{
+		"he"		"Deadstop"
+	}
+
+	"SkillsLabelPop"
+	{
+		"he"		"Pop"
+	}
+
+	"SkillsLabelLevel"
+	{
+		"he"		"Level"
+	}
+
+	"SkillsLabelCrown"
+	{
+		"he"		"Crown"
+	}
+
+	"SkillsLabelTongueCut"
+	{
+		"he"		"TongueCut"
+	}
+
+	"SkillsLabelSelfClear"
+	{
+		"he"		"SelfClear"
+	}
+
+	"SkillsLabelInstaKill"
+	{
+		"he"		"InstaKill"
+	}
+
+	"SkillsLabelDeathSetup"
+	{
+		"he"		"DeathSetup"
+	}
+
+	"SkillsLabelPinClear"
+	{
+		"he"		"PinClear"
+	}
+
+	"SkillsLabelBHop"
+	{
+		"he"		"BHop"
+	}
+
+	"SkillsLabelHunterHighPounce"
+	{
+		"he"		"HunterHP"
+	}
+
+	"SkillsLabelJockeyHighLeap"
+	{
+		"he"		"JockeyHL"
+	}
+
+	"SkillsLabelVomit"
+	{
+		"he"		"Vomit"
+	}
+
+	"SkillsLabelCarAlarm"
+	{
+		"he"		"CarAlarm"
+	}
+
+	"SkillsLabelRockSkeet"
+	{
+		"he"		"Skeet-Rock"
+	}
+
+	"SkillsLabelBowl"
+	{
+		"he"		"Bowl"
+	}
+
+	"SkillsLabelJumpStop"
+	{
+		"he"		"JumpStop"
+	}
+
+	"SkillsLabelJockeySkeetMelee"
+	{
+		"he"		"JockeySM"
+	}
+
+	"SkillsLabelJockeySkeet"
+	{
+		"he"		"JockeySkeet"
+	}
+
+	"ShoveAttempt"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+	}
+
+	"SkeetSingleShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), בסיוע {olive}{5}{blue}."
+	}
+
+	"SkeetMultiShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), בסיוע {olive}{5}{blue}."
+	}
+
+	"SkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"SkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}מושלם{blue})."
+	}
+
+	"SkeetMeleeStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"SkeetMeleeStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"he"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), בסיוע {olive}{4}{blue}."
+	}
+
+	"HunterSkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}מושלם{blue})."
+	}
+
+	"HunterSkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"he"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), בסיוע {olive}{5}{blue}."
+	}
+
+	"HunterSkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"he"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), בסיוע {olive}{5}{blue}."
+	}
+
+	"PerfectSkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}מושלם{blue})."
+	}
+
+	"PerfectSkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}מושלם{blue})."
+	}
+
+	"HunterDeadstop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+	}
+
+	"HunterHighPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"he"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, גובה: {green}{4}{red})."
+	}
+
+	"HunterIncapPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"he"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — המטרה כבר נפלה {red}({green}{3} Dmg{red}, גובה: {green}{4}{red})."
+	}
+
+	"JockeyHighLeap"
+	{
+		"#format"	"{1:s},{2:s},{3:.0f}"
+		"he"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(גובה: {green}{3}{red})."
+	}
+
+	"SmokerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {red}→ {olive}{2} {red}(תלוי בקצה)"
+	}
+
+	"JockeyLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {red}→ {olive}{2} {red}(תלוי בקצה)"
+	}
+
+	"JockeyJumpStop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}מושלם{blue})."
+	}
+
+	"JockeySkeet"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}מושלם{blue})."
+	}
+
+	"JockeySkeetAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), בסיוע {olive}{4}{blue}."
+	}
+
+	"JockeySkeetHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"he"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), בסיוע {olive}{4}{blue}."
+	}
+
+	"JockeySkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}מושלם{blue})."
+	}
+
+	"JockeySkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"he"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), בסיוע {olive}{5}{blue}."
+	}
+
+	"JockeySkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"he"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"he"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), בסיוע {olive}{5}{blue}."
+	}
+
+	"SpecialPinClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, הצלה: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearShove"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, הצלה: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"he"		"{olive}{1} {blue}הריגה → {olive}{2} {blue}({green}{3}{blue}), הצלה: {olive}{4}{blue}."
+	}
+
+	"SpecialPinClearKillHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"he"		"{olive}{1} {blue}הריגה → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), הצלה: {olive}{4}{blue}."
+	}
+
+	"SmokerSpecialPinClearShot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"{olive}{1} {blue}→ {green}Clear {blue}(ירייה) → {olive}{2} {blue}| הצלה: {olive}{3}{blue}."
+	}
+
+	"SmokerSpecialPinClearCut"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"{olive}{1} {blue}→ {green}Clear {blue}(חתוך) → {olive}{2} {blue}| הצלה: {olive}{3}{blue}."
+	}
+
+	"SmokerTongueCut"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerTongueCutShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(ירייה)."
+	}
+
+	"SmokerTongueCutWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"he"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"SmokerSelfClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"he"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearKillAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"he"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), בסיוע {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"he"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"he"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), בסיוע {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearShove"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerSelfClearShoveAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, בסיוע {olive}{3}{blue}."
+	}
+
+	"BoomerPopBot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, בסיוע {olive}{3}{blue}."
+	}
+
+	"BoomerPopBotHeadshot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, בסיוע {olive}{3}{blue}."
+	}
+
+	"BoomerPopPlayer"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"he"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, בסיוע {olive}{4}{blue}."
+	}
+
+	"BoomerPopPlayerHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"he"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, בסיוע {olive}{4}{blue}."
+	}
+
+	"BoomerVomitLandedSingle"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{olive}{1} {red}— שורדים · Bile: {green}{2}{red}."
+	}
+
+	"BoomerVomitLandedMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{olive}{1} {red}— שורדים · Bile: {green}{2}{red}."
+	}
+
+	"ChargerLevel"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+	}
+
+	"ChargerLevelClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, הצלה: {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, בסיוע {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"he"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, הצלה: {olive}{3}{blue}, בסיוע {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"ChargerLevelStatClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"he"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), הצלה: {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"he"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), בסיוע {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
+		"he"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), הצלה: {olive}{4}{blue}, בסיוע {olive}{5}{blue}."
+	}
+
+	"ChargerLevelPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}מושלם{blue})."
+	}
+
+	"ChargerLevelPerfectClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, הצלה: {olive}{3}{blue} ({green}מושלם{blue})."
+	}
+
+	"ChargerBowl"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+	}
+
+	"ChargerBowlPair"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"ChargerBowlTeam"
+	{
+		"#format"	"{1:s}"
+		"he"		"{olive}{1} {green}Bowl {blue}→ {green}כל הצוות{blue}."
+	}
+
+	"ChargerClawSummary"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"he"		"{olive}{1} {blue}— טופר · פגיעות: {green}{2} {blue}| {olive}{3}{blue}."
+	}
+
+	"SkillAssistSuffix"
+	{
+		"#format"	"{1:s}"
+		"he"		"{blue}, בסיוע {olive}{1}{blue}."
+	}
+
+	"ChargerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {red}→ {olive}{2} {red}(תלוי בקצה)"
+	}
+
+	"ChargerDeathSetupIncap"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+	}
+
+	"TankLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {red}→ {olive}{2} {red}(תלוי בקצה)"
+	}
+
+	"CarAlarmTriggered"
+	{
+		"#format"	"{1:s}"
+		"he"		"{olive}{1} {blue}— {green}אזעקת רכב{blue}."
+	}
+
+	"CarAlarmHit"
+	{
+		"#format"	"{1:s}"
+		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(השפעה)."
+	}
+
+	"CarAlarmHitAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(השפעה) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmHitIndirect"
+	{
+		"#format"	"{1:s}"
+		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(פגיעה עקיפה)."
+	}
+
+	"CarAlarmHitForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(פגיעה עקיפה) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouched"
+	{
+		"#format"	"{1:s}"
+		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(קשר)."
+	}
+
+	"CarAlarmTouchedAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(קשר) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouchedIndirect"
+	{
+		"#format"	"{1:s}"
+		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(מגע עקיף)."
+	}
+
+	"CarAlarmTouchedForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(מגע עקיף) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosion"
+	{
+		"#format"	"{1:s}"
+		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(Explosion)."
+	}
+
+	"CarAlarmExplosionAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(Explosion) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosionIndirect"
+	{
+		"#format"	"{1:s}"
+		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(פיצוץ עקיף)."
+	}
+
+	"CarAlarmExplosionForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}(פיצוץ עקיף) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmBoomer"
+	{
+		"#format"	"{1:s}"
+		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}← {olive}Boomer{blue}."
+	}
+
+	"CarAlarmBoomerAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {blue}— {green}אזעקת רכב {blue}← {olive}{2}{blue}."
+	}
+
+	"BunnyHopStreakSingle"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"he"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| מהירות: {green}{3}{blue}."
+	}
+
+	"BunnyHopStreakMulti"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"he"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| מהירות: {green}{3}{blue}."
+	}
+
+	"WitchCrown"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+	}
+
+	"WitchCrownPerfect"
+	{
+		"#format"	"{1:s}"
+		"he"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}מושלם{blue})."
+	}
+
+	"WitchCrownAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), בסיוע {olive}{3}{blue}."
+	}
+
+	"TankRockSkeet"
+	{
+		"#format"	"{1:s}"
+		"he"		"{olive}{1} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockSkeetMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockHit"
+	{
+		"#format"	"{1:s}"
+		"he"		"{olive}{1} {red}— פגיעות סלע (Tank)."
+	}
+
+	"TankRockHitMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{olive}{1} {red}— פגיעות סלע (Tank): {green}×{2}{red}."
+	}
+
+	"SpecialInfectedKillLead"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"{olive}{1} {blue}← {olive}{2} {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillLeadHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"{olive}{1} {blue}← {olive}{2} {green}Headshot {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillAssistHead"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{blue}, סיוע: {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"SpecialInfectedKillAssistTail"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{blue}, {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"BossTankHealthRemaining"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{blue}Tank {default}({olive}{1}{default}) — חיים שנותרו: {green}{2}{default} HP."
+	}
+
+	"BossTankHealthRemainingTime"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"he"		"{blue}Tank {default}({olive}{1}{default}) — חיים שנותרו: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+	}
+
+	"BossTankHealthRemainingTimeRocks"
+	{
+		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
+		"he"		"{blue}Tank {default}({olive}{1}{default}) — חיים שנותרו: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}סלעים {green}{4}/{5}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitle"
+	{
+		"#format"	"{1:s}"
+		"he"		"{blue}נזק {default}→ {blue}Tank {default}({olive}{1}{default}):"
+	}
+
+	"BossTankDamageTitleTime"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{blue}נזק {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitleTimeRocks"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"he"		"{blue}נזק {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}סלעים {green}{3}/{4}{blue}]{default}:"
+	}
+
+	"BossWitchHealthRemaining"
+	{
+		"#format"	"{1:d}"
+		"he"		"{blue}Witch — חיים שנותרו: {green}{1}{blue} HP."
+	}
+
+	"BossWitchHealthRemainingIncap"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{red}Witch → {olive}{1}{red} (Incap) | חיים שנותרו: {green}{2}{red} HP."
+	}
+
+	"BossWitchDamageTitle"
+	{
+		"he"		"{blue}נזק → Witch:"
+	}
+
+	"BossDamageEntry"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"he"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3}"
+	}
+
+	"BossDamageEntryRockSkeet"
+	{
+		"#format"	"{1:d},{2:d},{3:s},{4:d}"
+		"he"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {blue}[{green}Skeet-Rock {4}{blue}]"
+	}
+
+	"BossDamageEntryCrown"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"he"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {green}(Crown){default}"
+	}
+
+	"BossWitchDamageCombined"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"he"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {green}{3}"
+	}
+
+	"BossWitchDamageCombinedName"
+	{
+		"he"		"ניצולים אחרים"
+	}
+
+	"WitchKilledByTank"
+	{
+		"#format"	"{1:s}"
+		"he"		"{blue}Tank {default}({olive}{1}{default}) — הריגה → {olive}Witch{blue}."
+	}
+
+	"WitchKilledByWorld"
+	{
+		"he"		"{olive}Witch {blue}— נהרגו בגלל נזקים סביבתיים."
+	}
+
+	"SurvivorSkills"
+	{
+		"he"		"מיומנויות -- שורדים"
+	}
+
+	"InfectedSkills"
+	{
+		"he"		"מיומנויות -- נגועים"
+	}
+
+	"SkillsModeContext"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"מצב: {1} | ההקשר: {2}"
+	}
+
+	"SkillsMode"
+	{
+		"#format"	"{1:s}"
+		"he"		"מצב: {1}"
+	}
+
+	"SkillsMetric"
+	{
+		"he"		"Stat"
+	}
+
+	"SkillsAI"
+	{
+		"he"		"AI"
+	}
+
+	"MetricSkeets"
+	{
+		"he"		"Skeets"
+	}
+
+	"MetricSkeetPerfect"
+	{
+		"he"		"SkeetPerfect"
+	}
+
+	"MetricSkeetMelees"
+	{
+		"he"		"SkeetMelees"
+	}
+
+	"MetricDeadstops"
+	{
+		"he"		"Deadstops"
+	}
+
+	"MetricJockeyJumpStops"
+	{
+		"he"		"JockeyJumpStops"
+	}
+
+	"MetricJockeySkeetMelees"
+	{
+		"he"		"JockeySkeetMelees"
+	}
+
+	"MetricJockeySkeets"
+	{
+		"he"		"JockeySkeets"
+	}
+
+	"MetricTongueCuts"
+	{
+		"he"		"TongueCuts"
+	}
+
+	"MetricSmokerClears"
+	{
+		"he"		"SmokerClears"
+	}
+
+	"MetricSpecialClears"
+	{
+		"he"		"SpecialClears"
+	}
+
+	"MetricBoomerPops"
+	{
+		"he"		"BoomerPops"
+	}
+
+	"MetricChargerLevels"
+	{
+		"he"		"ChargerLevels"
+	}
+
+	"MetricLevelPerfect"
+	{
+		"he"		"LevelPerfect"
+	}
+
+	"MetricWitchCrowns"
+	{
+		"he"		"WitchCrowns"
+	}
+
+	"MetricTankRockSkeets"
+	{
+		"he"		"TankRockSkeets"
+	}
+
+	"MetricBunnyHopStreaks"
+	{
+		"he"		"BunnyHopStreaks"
+	}
+
+	"MetricCarAlarms"
+	{
+		"he"		"אזעקת רכב"
+	}
+
+	"MetricSpecialInfectedKills"
+	{
+		"he"		"SI · הריגות"
+	}
+
+	"MetricHunterPounces"
+	{
+		"he"		"HunterPounces"
+	}
+
+	"MetricHunterPounceBest"
+	{
+		"he"		"Hunter · Best"
+	}
+
+	"MetricJockeyPounces"
+	{
+		"he"		"JockeyPounces"
+	}
+
+	"MetricJockeyPounceBest"
+	{
+		"he"		"Jockey · Best"
+	}
+
+	"MetricJockeyLedgeHangs"
+	{
+		"he"		"Jockey · קצה"
+	}
+
+	"MetricSmokerLedgeHangs"
+	{
+		"he"		"Smoker · קצה"
+	}
+
+	"MetricBoomerVomit"
+	{
+		"he"		"Boomer · Bile"
+	}
+
+	"MetricBoomerVomitTargets"
+	{
+		"he"		"Boomer · מטרות"
+	}
+
+	"MetricBoomerVomitPerfect"
+	{
+		"he"		"מושלם"
+	}
+
+	"MetricBoomerVomitBest"
+	{
+		"he"		"Boomer · Best"
+	}
+
+	"MetricChargerInstaKills"
+	{
+		"he"		"ChargerInstaKills"
+	}
+
+	"MetricChargerDeathSetups"
+	{
+		"he"		"ChargerDeathSetups"
+	}
+
+	"MetricChargerLedgeHangs"
+	{
+		"he"		"Charger · קצה"
+	}
+
+	"MetricChargerBowls"
+	{
+		"he"		"ChargerBowls"
+	}
+
+	"MetricChargerBowlTargets"
+	{
+		"he"		"Bowl · מטרות"
+	}
+
+	"MetricChargerBowlBest"
+	{
+		"he"		"Bowl · Best"
+	}
+
+	"MetricTankRockHits"
+	{
+		"he"		"פגיעות סלע"
+	}
+
+	"MetricTankLedgeHangs"
+	{
+		"he"		"Tank · קצה"
+	}
+
+	"GroupBosses"
+	{
+		"he"		"[Tank / Witch]"
+	}
+
+	"GroupMisc"
+	{
+		"he"		"[דגנים]"
+	}
+
+	"WeaponNone"
+	{
+		"he"		"אין"
+	}
+
+	"WeaponPistol"
+	{
+		"he"		"Pistol"
+	}
+
+	"WeaponUzi"
+	{
+		"he"		"Uzi"
+	}
+
+	"WeaponPump"
+	{
+		"he"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"he"		"Auto Shotgun"
+	}
+
+	"WeaponM16"
+	{
+		"he"		"M-16"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"he"		"Hunting Rifle"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"he"		"Silenced SMG"
+	}
+
+	"WeaponChrome"
+	{
+		"he"		"Chrome"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"he"		"Desert Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"he"		"Military Sniper"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"he"		"SPAS Shotgun"
+	}
+
+	"WeaponFirstAidKit"
+	{
+		"he"		"ערכת עזרה ראשונה"
+	}
+
+	"WeaponMolotov"
+	{
+		"he"		"Molotov"
+	}
+
+	"WeaponPipeBomb"
+	{
+		"he"		"Pipe Bomb"
+	}
+
+	"WeaponPills"
+	{
+		"he"		"כדורים"
+	}
+
+	"WeaponGascan"
+	{
+		"he"		"מכלי דלק"
+	}
+
+	"WeaponPropaneTank"
+	{
+		"he"		"צילינדר פרופאן"
+	}
+
+	"WeaponOxygenTank"
+	{
+		"he"		"צילינדר חמצן"
+	}
+
+	"WeaponMelee"
+	{
+		"he"		"Melee"
+	}
+
+	"WeaponChainsaw"
+	{
+		"he"		"Chainsaw"
+	}
+
+	"WeaponGrenadeLauncher"
+	{
+		"he"		"מטיל רימון"
+	}
+
+	"WeaponAmmoPack"
+	{
+		"he"		"חבילת תחמושת"
+	}
+
+	"WeaponAdrenaline"
+	{
+		"he"		"אדרנלין"
+	}
+
+	"WeaponDefibrillator"
+	{
+		"he"		"Defib"
+	}
+
+	"WeaponBileBomb"
+	{
+		"he"		"Bile Bomb"
+	}
+
+	"WeaponAK47"
+	{
+		"he"		"AK-47"
+	}
+
+	"WeaponGnome"
+	{
+		"he"		"Gnome"
+	}
+
+	"WeaponColaBottles"
+	{
+		"he"		"בקבוקי קולה"
+	}
+
+	"WeaponFireworks"
+	{
+		"he"		"זיקוקים"
+	}
+
+	"WeaponIncendiaryAmmoPack"
+	{
+		"he"		"תחמושת שריפה"
+	}
+
+	"WeaponExplosiveAmmoPack"
+	{
+		"he"		"תחמושת נפץ"
+	}
+
+	"WeaponMagnum"
+	{
+		"he"		"Magnum"
+	}
+
+	"WeaponMP5"
+	{
+		"he"		"MP5"
+	}
+
+	"WeaponSG552"
+	{
+		"he"		"SG552"
+	}
+
+	"WeaponAWP"
+	{
+		"he"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"he"		"Scout"
+	}
+
+	"WeaponM60"
+	{
+		"he"		"M60"
+	}
+
+	"WeaponTankClaw"
+	{
+		"he"		"Tank · טופר"
+	}
+
+	"WeaponHunterClaw"
+	{
+		"he"		"Hunter · טופר"
+	}
+
+	"WeaponChargerClaw"
+	{
+		"he"		"Charger · טופר"
+	}
+
+	"WeaponBoomerClaw"
+	{
+		"he"		"Boomer · טופר"
+	}
+
+	"WeaponSmokerClaw"
+	{
+		"he"		"Smoker · טופר"
+	}
+
+	"WeaponSpitterClaw"
+	{
+		"he"		"Spitter · טופר"
+	}
+
+	"WeaponJockeyClaw"
+	{
+		"he"		"Jockey · טופר"
+	}
+
+	"WeaponMachinegun"
+	{
+		"he"		"MG"
+	}
+
+	"WeaponVomit"
+	{
+		"he"		"Bile"
+	}
+
+	"WeaponSplat"
+	{
+		"he"		"Splat"
+	}
+
+	"WeaponPounce"
+	{
+		"he"		"Pounce"
+	}
+
+	"WeaponLounge"
+	{
+		"he"		"Charge"
+	}
+
+	"WeaponPull"
+	{
+		"he"		"Pull"
+	}
+
+	"WeaponChoke"
+	{
+		"he"		"חנק"
+	}
+
+	"WeaponRock"
+	{
+		"he"		"סלע"
+	}
+
+	"WeaponPhysics"
+	{
+		"he"		"Physics"
+	}
+
+	"WeaponAmmo"
+	{
+		"he"		"תחמושת"
+	}
+
+	"WeaponUpgradeItem"
+	{
+		"he"		"שדרוג נשק"
+	}
+
+	"WeaponUnknown"
+	{
+		"he"		"נשק"
+	}
+
+	"SkillsInGame"
+	{
+		"#format"	"{1:s}"
+		"he"		"השתמש בפקודה זו במשחק: {1}."
+	}
+
+	"SkillsDisabled"
+	{
+		"he"		"{red}Plugin: כבוי.{default}"
+	}
+
+	"SkillsOthers"
+	{
+		"he"		"חומרי מזון"
+	}
+
+	"SkillsDisconnected"
+	{
+		"he"		"התנתק"
+	}
+
+	"SkillsMultiple"
+	{
+		"he"		"שחקנים מרובים"
+	}
+
+	"SkillsCustom"
+	{
+		"he"		"צוותים מותאמים אישית"
+	}
+
+	"ChargerImpact"
+	{
+		"he"		"השפעה"
+	}
+
+	"ChargerSlam"
+	{
+		"he"		"Slam"
+	}
+
+	"ChargerFall"
+	{
+		"he"		"ירידה"
+	}
+
+	"ChargerHeight"
+	{
+		"#format"	"{1:.0f}"
+		"he"		"גובה: {1}"
+	}
+
+	"ChargerInstant"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+	}
+
+	"ChargerInstantAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"he"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, סיוע: {olive}{4}{red}."
+	}
+
+	"ModeNameUnknown"
+	{
+		"he"		"לא ידוע"
+	}
+
+	"ModeNameVersus"
+	{
+		"he"		"Versus"
+	}
+
+	"ModeNameSurvival"
+	{
+		"he"		"Survival"
+	}
+
+	"ModeNameCoop"
+	{
+		"he"		"Coop"
+	}
+
+	"ModeNameScavenge"
+	{
+		"he"		"Scavenge"
+	}
+
+	"Tag2"
+	{
+		"he"		"[{olive}★★{default}]"
+	}
+
+	"Tag3"
+	{
+		"he"		"[{olive}★★★{default}]"
+	}
+}

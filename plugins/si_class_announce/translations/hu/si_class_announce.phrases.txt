@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SI"
+	{
+		"hu"		"SI: "
+	}
+
+	"SpecialInfected"
+	{
+		"hu"		"Speciális fertőzöttek: "
+	}
+}

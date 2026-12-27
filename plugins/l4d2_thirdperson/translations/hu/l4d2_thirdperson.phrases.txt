@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"Camera"
+	{
+		"hu"		"Harmadik személyi nézet"
+	}
+}

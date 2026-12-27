@@ -1,0 +1,90 @@
+"Phrases"
+{
+	"ModeLoading"
+	{
+		"vi"		"Confogl: Chế độ chơi — Đang tải. Hãy kết nối lại sau vài giây."
+	}
+
+	"MatchLoaded"
+	{
+		"vi"		"{blue}[{default}Confogl{blue}]{default} Đã tải chế độ chơi!"
+	}
+
+	"ChangingMap"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{blue}[{default}Confogl{blue}]{default} Bản đồ: {green}{1}{default}!"
+	}
+
+	"RestartingMap"
+	{
+		"vi"		"{blue}[{default}Confogl{blue}]{default} Đang khởi động lại bản đồ!"
+	}
+
+	"ManagerRequired"
+	{
+		"vi"		"{blue}[{default}Confogl{blue}]{default} Cần để tải hoặc thay đổi chế độ trò chơi: {olive}plugin_manager.smx{default}."
+	}
+
+	"MatchUnloaded"
+	{
+		"vi"		"{blue}[{default}Confogl{blue}]{default} Đã tắt chế độ chơi!"
+	}
+
+	"LoadingProfile"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{blue}[{default}Confogl{blue}]{default} Đang tải '{olive}{1}{default}'."
+	}
+
+	"ProfileUsage"
+	{
+		"vi"		"[Confogl] Xác định cấu hình và tùy chọn bản đồ."
+	}
+
+	"ProfileNotFound"
+	{
+		"#format"	"{1:s}"
+		"vi"		"[Confogl] Không tìm thấy cấu hình: {1}"
+	}
+
+	"MapNotFound"
+	{
+		"#format"	"{1:s}"
+		"vi"		"[Confogl] Không tìm thấy bản đồ: {1}"
+	}
+
+	"LobbyUnreserved"
+	{
+		"vi"		"[Confogl] Đặt phòng tại sảnh bị hủy."
+	}
+
+	"TrackingInactive"
+	{
+		"vi"		"[Confogl] Giám sát biến máy chủ bị vô hiệu hóa."
+	}
+
+	"TrackedCount"
+	{
+		"#format"	"{1:d}"
+		"vi"		"[Confogl] Cài đặt máy chủ bắt buộc (CVars: {1})"
+	}
+
+	"TrackedValues"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"[Confogl] CVar: {1} | Giá trị yêu cầu: {2} | Giá trị hiện tại: {3}"
+	}
+
+	"MoreCVars"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"[Confogl] Hiển thị thêm cài đặt máy chủ: {1} {2}"
+	}
+
+	"TrackedChanged"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"{blue}[{default}Confogl{blue}]{default} Cài đặt máy chủ thay đổi: {green}{1}{default} ({blue}{2}{default} → {blue}{3}{default})"
+	}
+}

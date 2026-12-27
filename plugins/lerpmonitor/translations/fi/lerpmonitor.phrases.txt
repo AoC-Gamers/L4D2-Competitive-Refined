@@ -1,0 +1,54 @@
+"Phrases"
+{
+	"LerpList"
+	{
+		"fi"		"[!] Lerp — Pelaajat:"
+	}
+
+	"EmptyList"
+	{
+		"fi"		"Lista on tyhjä!"
+	}
+
+	"LerpKick"
+	{
+		"#format"	"{1:.01f},{2:.01f}"
+		"fi"		"Lerp: Ei-toivottu arvo (min: {1}, max: {2})"
+	}
+
+	"MovedForLerp"
+	{
+		"#format"	"{1:N},{2:.01f}"
+		"fi"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}→ Katsojat (lerp {teamcolor}{2}{default})"
+	}
+
+	"LerpRange"
+	{
+		"#format"	"{1:.01f},{2:.01f}"
+		"fi"		"{default}<{olive}Lerp{default}> Ei-toivottu arvo (min: {teamcolor}{1}{default}, max: {teamcolor}{2}{default})"
+	}
+
+	"KickedForLerp"
+	{
+		"#format"	"{1:N},{2:.01f}"
+		"fi"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}— Poistettu palvelimesta (lerp {teamcolor}{2}{default})"
+	}
+
+	"LerpChanges"
+	{
+		"#format"	"{1:N},{2:.01f},{3:.01f},{4:s},{5:d},{6:d}"
+		"fi"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}@ {teamcolor}{2} {default}<== {green}{3} {default}[{4}{5}{default}/{6} {olive}muutokset]"
+	}
+
+	"MovedForChange"
+	{
+		"#format"	"{1:N}"
+		"fi"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}→ Katsojat (Luvaton muutos)!"
+	}
+
+	"RestoreLerp"
+	{
+		"#format"	"{1:.01f}"
+		"fi"		"{default}<{olive}Lerp{default}> Et voi muuttaa tätä pelaamisen aikana. Palauta aikaisempi arvo: {teamcolor}{1}"
+	}
+}

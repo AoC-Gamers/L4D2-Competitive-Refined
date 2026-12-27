@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"{blue}[{default}Slots{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"fi"		"[Slots] Olet varmasti mukana pelissä."
+	}
+
+	"LimitSlotsAbove"
+	{
+		"fi"		"Pelaajaraja (max): {olive}%i{default}."
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"fi"		"{olive}{1}{default} — Pelaajaraja: {blue}{2}{default}"
+	}
+
+	"RequiredPlayers"
+	{
+		"fi"		"Paikkoja on oltava vähintään vaaditun pelaajamäärän verran."
+	}
+
+	"SlotsUsage"
+	{
+		"fi"		"Käyttö: {olive}!slots{default} <{olive}luettelo{default}> {blue}|{default} Esimerkki: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"fi"		"Katsojat eivät voi äänestää."
+	}
+
+	"LimitSlots"
+	{
+		"fi"		"Pelaajaraja → %s?"
+	}
+
+	"CannotBeStarted"
+	{
+		"fi"		"Äänestys ei ole tällä hetkellä saatavilla."
+	}
+
+	"LimitingSlots"
+	{
+		"fi"		"Pelaajaraja…"
+	}
+}

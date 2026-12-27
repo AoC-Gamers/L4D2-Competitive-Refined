@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"RockRange"
+	{
+		"#format"	"{1:s},{2:.2f}"
+		"sv"		"Vapen: {1} | Räckvidd: {2}"
+	}
+
+	"RockHealth"
+	{
+		"#format"	"{1:d}"
+		"sv"		"Sten HP: {1}%%"
+	}
+}

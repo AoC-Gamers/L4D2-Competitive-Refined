@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"de"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"de"		"Benzinbehälter außerhalb des Spielfeldes: {orange}Brennt{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"de"		"Benzinbehälter außerhalb des Spielfeldes: {orange}Brennt{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"de"		"{orange}Grenze erreicht{default}. Es werden keine Brennstoffdosen mehr angezündet."
+	}
+}

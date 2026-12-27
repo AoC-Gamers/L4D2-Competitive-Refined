@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"de"		"[MI] MapInfo: Nicht verfügbar."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"de"		"[MI] Aktualisiert: {1}."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"de"		"[MI] Nicht zu speichern: {1}."
+	}
+
+	"PositionInGame"
+	{
+		"de"		"Dieser Befehl speichert Ihre Position."
+	}
+
+	"PointLocation"
+	{
+		"de"		"[MI] Gehen Sie zu den Erste-Hilfe-Kits und geben Sie die Art der Lage: start_point / end_point"
+	}
+
+	"StartDistance"
+	{
+		"de"		"[MI] Bewegen Sie ein paar Schritte von den Erste-Hilfe-Kits entfernt und wiederholen Sie den Befehl, um die Entfernung (start_dist)."
+	}
+
+	"EndDistance"
+	{
+		"de"		"[MI] Gehen Sie zum entferntesten Punkt des Sicherheitsraums und wiederholen Sie den Befehl, um die Entfernung festzulegen (end_dist)."
+	}
+
+	"PointType"
+	{
+		"de"		"Spezifizieren Sie den Standorttyp: start_point, end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"de"		"[MI] Gehen Sie zum entferntesten Punkt des Sicherheitsraums und wiederholen Sie den Befehl, um die Entfernung festzulegen (start_extra_dist)."
+	}
+}

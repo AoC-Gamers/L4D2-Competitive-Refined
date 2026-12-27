@@ -1,0 +1,307 @@
+"Phrases"
+{
+	"Prefix"
+	{
+		"nl"		"{blue}[{default}Caster{blue}]{default}"
+	}
+
+	"Use"
+	{
+		"nl"		"Gebruik"
+	}
+
+	"ForbidAddons"
+	{
+		"nl"		"Add-ons voor commentatoren: {green}Uit{default}."
+	}
+
+	"AllowAddons"
+	{
+		"nl"		"Add-ons voor commentatoren: {green}Aan{default}."
+	}
+
+	"Reconnect"
+	{
+		"nl"		"Herverbinding met de server in 3 s."
+	}
+
+	"CasterReconnect"
+	{
+		"nl"		"Herverbinden om de nieuwe instellingen voor commentatoren toe te passen."
+	}
+
+	"CasterPlay"
+	{
+		"nl"		"Verlaat de commentator-modus voordat je speelt."
+	}
+
+	"UseNoCast"
+	{
+		"nl"		"Verlaat commentaarmodus: {green}!uncast{default}"
+	}
+
+	"AuthIdError"
+	{
+		"#format"	"{1:s}"
+		"nl"		"Ongeldige Steam account ID ({1}). Wacht tot de speler klaar is met verbinden."
+	}
+
+	"CasterFound"
+	{
+		"#format"	"{1:s}"
+		"nl"		"Al geregistreerd als commentator: {1}"
+	}
+
+	"CasterReg"
+	{
+		"#format"	"{1:s}"
+		"nl"		"Geregistreerd als commentator: {1}"
+	}
+
+	"CasterRegFrom"
+	{
+		"#format"	"{1:N}"
+		"nl"		"Een beheerder heeft je geregistreerd als commentator ({1})."
+	}
+
+	"CasterRegError"
+	{
+		"#format"	"{1:d}"
+		"nl"		"Kon deze commentator niet registreren (AccountID: {1})."
+	}
+
+	"WhitelistFound"
+	{
+		"#format"	"{1:s}"
+		"nl"		"Al gemachtigd om commentaar te geven: {1}"
+	}
+
+	"WhitelistReg"
+	{
+		"#format"	"{1:s}"
+		"nl"		"Aan de lijst van gemachtigde commentatoren toegevoegd: {1}"
+	}
+
+	"WhitelistRegFrom"
+	{
+		"#format"	"{1:N}"
+		"nl"		"Een beheerder heeft je toegevoegd aan de lijst met geautoriseerde commentatoren ({1})."
+	}
+
+	"WhitelistRegError"
+	{
+		"#format"	"{1:d}"
+		"nl"		"Kan deze commentator niet toestaan (AccountID: {1})."
+	}
+
+	"MenuPlayersList"
+	{
+		"nl"		"Selecteer een speler om te registreren:"
+	}
+
+	"ListPrinted"
+	{
+		"nl"		"De lijst is naar je console gestuurd."
+	}
+
+	"CasterReset"
+	{
+		"nl"		"De lijst van commentaargevers is vrijgegeven."
+	}
+
+	"CasterNoFound"
+	{
+		"#format"	"{1:s}"
+		"nl"		"Niet geregistreerd als commentator: {1}"
+	}
+
+	"CasterRemove"
+	{
+		"#format"	"{1:s}"
+		"nl"		"Uit de lijst van commentaargevers verwijderd: {1}"
+	}
+
+	"CasterRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"nl"		"Een beheerder heeft je van de lijst met commentatoren verwijderd ({1})."
+	}
+
+	"CasterRemoveError"
+	{
+		"#format"	"{1:d}"
+		"nl"		"Kon deze commentator niet verwijderen (AccountID: {1})."
+	}
+
+	"WhitelistNoFound"
+	{
+		"#format"	"{1:s}"
+		"nl"		"Niet op de lijst van geautoriseerde commentatoren: {1}"
+	}
+
+	"WhitelistRemove"
+	{
+		"#format"	"{1:s}"
+		"nl"		"Uit de lijst van geautoriseerde commentatoren verwijderd: {1}"
+	}
+
+	"WhitelistRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"nl"		"Een beheerder heeft je verwijderd van de lijst met geautoriseerde commentatoren ({1})."
+	}
+
+	"WhitelistRemoveError"
+	{
+		"#format"	"{1:d}"
+		"nl"		"Kon de toestemming om te commenteren niet intrekken (AccountID: {1})."
+	}
+
+	"MenuCastersList"
+	{
+		"nl"		"Selecteer een commentator om te verwijderen:"
+	}
+
+	"MenuWhitelistList"
+	{
+		"nl"		"Selecteer een speler om uit de lijst te verwijderen:"
+	}
+
+	"NoTargetsToRemove"
+	{
+		"nl"		"Er zijn geen spelers om te verwijderen."
+	}
+
+	"WhitelistReset"
+	{
+		"nl"		"De lijst met geautoriseerde commentatoren is vrijgegeven."
+	}
+
+	"SelfRegNoAdmin"
+	{
+		"nl"		"Alleen beheerders kunnen andere spelers registreren als commentatoren."
+	}
+
+	"SelfRegDisabled"
+	{
+		"nl"		"Commentatoren kunnen zich niet registreren."
+	}
+
+	"WhitelistEmpty"
+	{
+		"nl"		"De lijst met geautoriseerde commentatoren is leeg."
+	}
+
+	"SelfRegWhitelistNotFound"
+	{
+		"nl"		"Alleen geautoriseerde commentatoren kunnen zich registreren."
+	}
+
+	"SelfRegCasterFound"
+	{
+		"nl"		"Je bent al geregistreerd als commentator."
+	}
+
+	"SelfRegSuccess"
+	{
+		"nl"		"U bent nu geregistreerd als commentator."
+	}
+
+	"CasterEmpty"
+	{
+		"nl"		"De lijst met commentatoren is leeg."
+	}
+
+	"UnRegCasterNonAdmin"
+	{
+		"nl"		"Alleen beheerders kunnen andere commentatoren verwijderen. Verlaat commentaarmodus: !uncast"
+	}
+
+	"KickSpecsAdmin"
+	{
+		"#format"	"{1:N}"
+		"nl"		"Toeschouwers verwijderd door een beheerder: {1}."
+	}
+
+	"KickSpecsConsole"
+	{
+		"nl"		"De server verwijderde de toeschouwers."
+	}
+
+	"KickSpecsVoteSpec"
+	{
+		"nl"		"Toeschouwers kunnen niet stemmen om andere toeschouvers te verwijderen."
+	}
+
+	"VoteInProgress"
+	{
+		"nl"		"De stemming is al aan de gang."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"nl"		"Tot de volgende stemming: {1} s."
+	}
+
+	"KickSpecsVoteTitle"
+	{
+		"nl"		"Verwijder alle toeschouwers zonder admin, commentator of toeschouwingsimmuniteit?"
+	}
+
+	"KickSpecsVoteSuccess"
+	{
+		"nl"		"Toeschouwers worden verwijderd van de server."
+	}
+
+	"KickSpecsReason"
+	{
+		"nl"		"Een beheerder of een succesvolle stemming verwijderde de toeschouwers."
+	}
+
+	"MenuActive"
+	{
+		"nl"		"Actieve commentatoren"
+	}
+
+	"MenuAllowed"
+	{
+		"nl"		"Geautoriseerde commentatoren"
+	}
+
+	"MenuRegister"
+	{
+		"nl"		"Registreren"
+	}
+
+	"MenuAllow"
+	{
+		"nl"		"Aan de lijst toevoegen"
+	}
+
+	"MenuList"
+	{
+		"nl"		"Lijst tonen"
+	}
+
+	"MenuRemove"
+	{
+		"nl"		"Verwijderen"
+	}
+
+	"MenuClear"
+	{
+		"nl"		"Lijst wissen"
+	}
+
+	"CasterTarget"
+	{
+		"nl"		"<#userid|naam|SteamID>"
+	}
+
+	"ListCount"
+	{
+		"#format"	"{1:d}"
+		"nl"		"Totaal: {1}"
+	}
+}

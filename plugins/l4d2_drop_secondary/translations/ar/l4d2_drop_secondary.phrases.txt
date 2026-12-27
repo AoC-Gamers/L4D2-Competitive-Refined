@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"ar"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}خطأ{default} — لم يتمكن من تحديد النص السلاح المجاور."
+	}
+}

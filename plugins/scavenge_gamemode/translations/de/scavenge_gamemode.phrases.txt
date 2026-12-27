@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"de"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"de"		"Scavenge — Moduswahl deaktiviert"
+	}
+
+	"GameMode"
+	{
+		"de"		"Dieser Befehl ist nur in Scavenge."
+	}
+
+	"MenuTitle"
+	{
+		"de"		"Spielmodus:"
+	}
+
+	"ModeNoSupported"
+	{
+		"de"		"Spielmodus nicht unterstützt"
+	}
+
+	"Error_InvalidMode"
+	{
+		"de"		"Fehler: Ungültiger Spielmodus"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"de"		"Modus geändert auf: {blue}{1}{default}"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"de"		"Wechseln Sie den Spielmodus → {1}?"
+	}
+
+	"VoteSpect"
+	{
+		"de"		"Die Zuschauer können nicht über die Anzahl der Runden abstimmen."
+	}
+
+	"VoteInProgress"
+	{
+		"de"		"Die Abstimmung ist bereits im Gange."
+	}
+
+	"MatchInProgress"
+	{
+		"de"		"Sie dürfen während des Spiels nicht abstimmen."
+	}
+
+	"Usage"
+	{
+		"de"		"Syntax:"
+	}
+
+	"NoAccess"
+	{
+		"de"		"Sie haben keinen Zugriff auf diesen Befehl."
+	}
+
+	"VotePassed"
+	{
+		"de"		"Ändern des Spielmodus…"
+	}
+}

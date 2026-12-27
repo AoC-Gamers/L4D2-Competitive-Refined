@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{1} 請在遊戲內使用此命令！"
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{1} 此命令已{green}停用{default}。"
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"zho"		"{1} 操作太頻繁，請再等{green}{2}{default}秒。"
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{1} 找不到{green}倖存者{default}！"
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"zho"		"{1} 用法: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{1} 用法: {green}{2}{default} <倖存者名稱> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{1} {green}找不到{default}指定的{green}倖存者{default}！"
+	}
+
+	"InvalidIndex"
+	{
+		"zho"		"輸入的倖存者編號{green}無效{default}！"
+	}
+
+	"InvalidName"
+	{
+		"zho"		"輸入的倖存者名稱{green}錯誤{default}！"
+	}
+
+	"RandomWarp"
+	{
+		"zho"		"傳送到{green}隨機{default}倖存者身邊！"
+	}
+}

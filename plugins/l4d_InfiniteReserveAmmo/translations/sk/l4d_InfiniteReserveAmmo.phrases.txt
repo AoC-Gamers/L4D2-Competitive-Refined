@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"ReloadM60"
+	{
+		"sk"		"M60 — Môžeš to znovu zdvihnúť a načítať."
+	}
+}

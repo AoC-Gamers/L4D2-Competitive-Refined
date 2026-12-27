@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ar"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"ar"		"الجولة {orange}{1}{default} ({blue}الشوط الأول{default}): {orange}{2} عبوات الوقود {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"ar"		"الجولة {orange}{1}{default} ({red}الشوط الثاني{default}): {orange}{2} عبوات الوقود {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"ar"		"الجولة {orange}{1}{default} ({blue}الشوط الأول{default}): {orange}{2} عبوات الوقود {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"ar"		"الجولة {orange}{1}{default} ({red}الشوط الثاني{default}): {orange}{2} عبوات الوقود {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"ar"		"انتهت الجولة: {blue}الباقون على قيد الحياة تطابق نتيجة الفريق المعارض في وقت أقل{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"ar"		"انتهت الجولة: {blue}الناجين فشلوا في مطابقة نتيجة الفريق المعارض في الوقت المناسب{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"ar"		"انتهت الجولة: {blue}الباقون على قيد الحياة استمروا لفترة أطول أو المصابين لم يسجلوا في الجولة السابقة{default}."
+	}
+}

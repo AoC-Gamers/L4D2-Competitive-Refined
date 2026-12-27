@@ -1,0 +1,32 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"<{olive}ฝูงซอมบี้{default}>"
+	}
+
+	"TankPlay"
+	{
+		"th"		"Tank — {blue}โฮร์ดหยุด{default}. ระยะทางจนกว่าฝูงจะกลับมา: {blue}%0.1f%%{default}."
+	}
+
+	"UntilHordeStarts"
+	{
+		"th"		"ระยะห่างจนกว่าฝูงจะเริ่ม: {blue}%0.1f%%{default}…"
+	}
+
+	"HordeResumed"
+	{
+		"th"		"{blue}ฝูงม้ากลับมาแล้ว{default} ({green}%i%%{default}). การก้าวหน้าทําให้มันแข็งแกร่งขึ้น."
+	}
+
+	"HordeStrength"
+	{
+		"th"		"ความแข็งแรงของกองทัพ: {green}%i%%{default}…"
+	}
+
+	"HordeVeryStrength"
+	{
+		"th"		"{red}ผู้รอดชีวิตได้ก้าวไปไกลเกินไป{default}. ความแข็งแรงของกองทัพ: {green}100%%{default}!"
+	}
+}

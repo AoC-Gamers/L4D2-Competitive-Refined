@@ -1,0 +1,90 @@
+"Phrases"
+{
+	"ModeLoading"
+	{
+		"pt_p"		"O Confogl está a carregar o modo de jogo. Volta a ligar-te em alguns segundos."
+	}
+
+	"MatchLoaded"
+	{
+		"pt_p"		"{blue}[{default}Confogl{blue}]{default} Modo competitivo carregado!"
+	}
+
+	"ChangingMap"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"{blue}[{default}Confogl{blue}]{default} A mudar o mapa para {green}{1}{default}!"
+	}
+
+	"RestartingMap"
+	{
+		"pt_p"		"{blue}[{default}Confogl{blue}]{default} A reiniciar o mapa!"
+	}
+
+	"ManagerRequired"
+	{
+		"pt_p"		"{blue}[{default}Confogl{blue}]{default} É preciso ter {olive}plugin_manager.smx{default} para carregar ou trocar o modo competitivo."
+	}
+
+	"MatchUnloaded"
+	{
+		"pt_p"		"{blue}[{default}Confogl{blue}]{default} Modo competitivo desativado!"
+	}
+
+	"LoadingProfile"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"{blue}[{default}Confogl{blue}]{default} A carregar '{olive}{1}{default}'."
+	}
+
+	"ProfileUsage"
+	{
+		"pt_p"		"[Confogl] Indica a config e, se quiser, o mapa."
+	}
+
+	"ProfileNotFound"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"[Confogl] Config {1} não encontrada!"
+	}
+
+	"MapNotFound"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"[Confogl] Mapa {1} não encontrado!"
+	}
+
+	"LobbyUnreserved"
+	{
+		"pt_p"		"[Confogl] Reserva do lobby removida."
+	}
+
+	"TrackingInactive"
+	{
+		"pt_p"		"[Confogl] Monitorização de CVars do servidor inativo."
+	}
+
+	"TrackedCount"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"[Confogl] CVars impostas pelo servidor (total: {1})"
+	}
+
+	"TrackedValues"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt_p"		"[Confogl] CVar do servidor: {1}, valor desejado: {2}, atual: {3}"
+	}
+
+	"MoreCVars"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt_p"		"[Confogl] Para ver mais CVars, usa {1} {2}"
+	}
+
+	"TrackedChanged"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt_p"		"{blue}[{default}Confogl{blue}]{default} A CVar monitorada '{green}{1}{default}' do servidor mudou de '{blue}{2}{default}' para '{blue}{3}{default}'!"
+	}
+}

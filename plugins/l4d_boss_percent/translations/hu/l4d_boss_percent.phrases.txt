@@ -1,0 +1,107 @@
+"Phrases"
+{
+	"TagTank"
+	{
+		"hu"		"<{olive}Tank{default}>"
+	}
+
+	"TagWitch"
+	{
+		"hu"		"<{olive}Witch{default}>"
+	}
+
+	"TagCurrent"
+	{
+		"hu"		"<{olive}Haladás{default}>"
+	}
+
+	"Current"
+	{
+		"hu"		"{green}%d%%{default}"
+	}
+
+	"CurrentUnavailable"
+	{
+		"hu"		"Nem elérhető"
+	}
+
+	"NoWitch"
+	{
+		"hu"		"Nincs"
+	}
+
+	"TrainTankStatic"
+	{
+		"hu"		"Rögzített"
+	}
+
+	"BrideWitchStatic"
+	{
+		"hu"		"Rögzített"
+	}
+
+	"WitchValues"
+	{
+		"hu"		"Witch: %s"
+	}
+
+	"TankValues"
+	{
+		"hu"		"Tank: %s"
+	}
+
+	"TankOn"
+	{
+		"hu"		"Tank: %d%%"
+	}
+
+	"WitchOn"
+	{
+		"hu"		"Witch: %d%%"
+	}
+
+	"Disabled"
+	{
+		"hu"		"Kikapcsolva"
+	}
+
+	"StaticSpawn"
+	{
+		"hu"		"Rögzített"
+	}
+
+	"None"
+	{
+		"hu"		"Nincs"
+	}
+
+	"TankDisabled"
+	{
+		"hu"		"Tank: Kikapcsolva"
+	}
+
+	"TankStatic"
+	{
+		"hu"		"Tank: Rögzített"
+	}
+
+	"TankNone"
+	{
+		"hu"		"Tank: Nincs"
+	}
+
+	"WitchDisabled"
+	{
+		"hu"		"Witch: Kikapcsolva"
+	}
+
+	"WitchStatic"
+	{
+		"hu"		"Witch: Rögzített"
+	}
+
+	"WitchNone"
+	{
+		"hu"		"Witch: Nincs"
+	}
+}

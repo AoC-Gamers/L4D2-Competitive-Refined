@@ -1,0 +1,307 @@
+"Phrases"
+{
+	"Prefix"
+	{
+		"ar"		"{blue}[{default}Caster{blue}]{default}"
+	}
+
+	"Use"
+	{
+		"ar"		"الاستخدام"
+	}
+
+	"ForbidAddons"
+	{
+		"ar"		"إضافات للمعلقين: {green}معطّل{default}."
+	}
+
+	"AllowAddons"
+	{
+		"ar"		"إضافات للمعلقين: {green}مفعّل{default}."
+	}
+
+	"Reconnect"
+	{
+		"ar"		"إعادة الاتصال بالخادم في 3 s."
+	}
+
+	"CasterReconnect"
+	{
+		"ar"		"إعادة الاتصال لتطبيق الإعدادات الجديدة للمعلقين."
+	}
+
+	"CasterPlay"
+	{
+		"ar"		"اخرج من وضع التعليق قبل اللعب."
+	}
+
+	"UseNoCast"
+	{
+		"ar"		"أترك وضع التعليق: {green}!uncast{default}"
+	}
+
+	"AuthIdError"
+	{
+		"#format"	"{1:s}"
+		"ar"		"تعريف حساب Steam غير صحيح ({1}). انتظر حتى ينتهي اللاعب من التوصيل."
+	}
+
+	"CasterFound"
+	{
+		"#format"	"{1:s}"
+		"ar"		"مسجل بالفعل كمعلق: {1}"
+	}
+
+	"CasterReg"
+	{
+		"#format"	"{1:s}"
+		"ar"		"مسجلة كمعلق: {1}"
+	}
+
+	"CasterRegFrom"
+	{
+		"#format"	"{1:N}"
+		"ar"		"مسؤول قام بتسجيلك كمعلق ({1})."
+	}
+
+	"CasterRegError"
+	{
+		"#format"	"{1:d}"
+		"ar"		"لم يتمكن من تسجيل هذا المعلق (AccountID: {1})."
+	}
+
+	"WhitelistFound"
+	{
+		"#format"	"{1:s}"
+		"ar"		"مسموح له بالتعليق: {1}"
+	}
+
+	"WhitelistReg"
+	{
+		"#format"	"{1:s}"
+		"ar"		"إضافة إلى قائمة المعلقين المعتمدين: {1}"
+	}
+
+	"WhitelistRegFrom"
+	{
+		"#format"	"{1:N}"
+		"ar"		"لقد أضافك مسؤول إلى قائمة المعلقين المعتمدين ({1})."
+	}
+
+	"WhitelistRegError"
+	{
+		"#format"	"{1:d}"
+		"ar"		"لم يتمكن من تفويض هذا المعلق (AccountID: {1})."
+	}
+
+	"MenuPlayersList"
+	{
+		"ar"		"حدد لاعب للتسجيل:"
+	}
+
+	"ListPrinted"
+	{
+		"ar"		"لقد تم إرسال القائمة إلى جهاز التحكم الخاص بك."
+	}
+
+	"CasterReset"
+	{
+		"ar"		"لقد تم مسح قائمة المعلقين."
+	}
+
+	"CasterNoFound"
+	{
+		"#format"	"{1:s}"
+		"ar"		"غير مسجل كمعلق: {1}"
+	}
+
+	"CasterRemove"
+	{
+		"#format"	"{1:s}"
+		"ar"		"تم إزالته من قائمة المعلقين: {1}"
+	}
+
+	"CasterRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"ar"		"قام مسؤول بإزالتك من قائمة المعلقين ({1})."
+	}
+
+	"CasterRemoveError"
+	{
+		"#format"	"{1:d}"
+		"ar"		"لم يتمكن من إزالة هذا المعلق (AccountID: {1})."
+	}
+
+	"WhitelistNoFound"
+	{
+		"#format"	"{1:s}"
+		"ar"		"ليس على قائمة المعلقين المعتمدين: {1}"
+	}
+
+	"WhitelistRemove"
+	{
+		"#format"	"{1:s}"
+		"ar"		"تم إزالته من قائمة المعلقين المعتمدين: {1}"
+	}
+
+	"WhitelistRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"ar"		"قام مسؤول بإزالتك من قائمة المعلقين المعتمدين ({1})."
+	}
+
+	"WhitelistRemoveError"
+	{
+		"#format"	"{1:d}"
+		"ar"		"لم يتمكن من إلغاء إذن التعليق (AccountID: {1})."
+	}
+
+	"MenuCastersList"
+	{
+		"ar"		"حدد المعلق لإزالة:"
+	}
+
+	"MenuWhitelistList"
+	{
+		"ar"		"حدد لاعب لإزالة من القائمة:"
+	}
+
+	"NoTargetsToRemove"
+	{
+		"ar"		"ليس هناك لاعبين ليتم إزالتهم."
+	}
+
+	"WhitelistReset"
+	{
+		"ar"		"لقد تم مسح قائمة المعلقين المعتمدين."
+	}
+
+	"SelfRegNoAdmin"
+	{
+		"ar"		"يمكن للمسؤولين فقط تسجيل اللاعبين الآخرين كمعلقين."
+	}
+
+	"SelfRegDisabled"
+	{
+		"ar"		"لا يمكن للمعلقين تسجيل أنفسهم."
+	}
+
+	"WhitelistEmpty"
+	{
+		"ar"		"قائمة المعلقين المعتمدين فارغة، اتصل بمسؤول للتسجيل."
+	}
+
+	"SelfRegWhitelistNotFound"
+	{
+		"ar"		"فقط المعلقين المعتمدين يمكنهم التسجيل."
+	}
+
+	"SelfRegCasterFound"
+	{
+		"ar"		"أنت مسجل بالفعل كمعلق."
+	}
+
+	"SelfRegSuccess"
+	{
+		"ar"		"أنت الآن مسجل كمعلق."
+	}
+
+	"CasterEmpty"
+	{
+		"ar"		"قائمة المعلقين فارغة."
+	}
+
+	"UnRegCasterNonAdmin"
+	{
+		"ar"		"يمكن للمسؤولين فقط إزالة المعلقين الآخرين. أترك وضع التعليق: !uncast"
+	}
+
+	"KickSpecsAdmin"
+	{
+		"#format"	"{1:N}"
+		"ar"		"المشاهدين الذين تمت إزالتهم بواسطة مسؤول: {1}."
+	}
+
+	"KickSpecsConsole"
+	{
+		"ar"		"الخادم قام بإزالة المشاهدين."
+	}
+
+	"KickSpecsVoteSpec"
+	{
+		"ar"		"لا يمكن للمشاهدين التصويت على إزالة المشاهدين الآخرين."
+	}
+
+	"VoteInProgress"
+	{
+		"ar"		"التصويت يجري بالفعل."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"ar"		"الوقت حتى التصويت القادم: {1} s."
+	}
+
+	"KickSpecsVoteTitle"
+	{
+		"ar"		"إزالة جميع المشاهدين بدون الحصانة الإدارية أو المعلق أو المشاهد؟"
+	}
+
+	"KickSpecsVoteSuccess"
+	{
+		"ar"		"سيتم إزالة المشاهدين من الخادم."
+	}
+
+	"KickSpecsReason"
+	{
+		"ar"		"مدير أو تصويت ناجح أزال المشاهدين."
+	}
+
+	"MenuActive"
+	{
+		"ar"		"المعلقين النشطين"
+	}
+
+	"MenuAllowed"
+	{
+		"ar"		"المعلقين المعتمدين"
+	}
+
+	"MenuRegister"
+	{
+		"ar"		"تسجيل"
+	}
+
+	"MenuAllow"
+	{
+		"ar"		"إضافة إلى القائمة"
+	}
+
+	"MenuList"
+	{
+		"ar"		"عرض القائمة"
+	}
+
+	"MenuRemove"
+	{
+		"ar"		"إزالة"
+	}
+
+	"MenuClear"
+	{
+		"ar"		"مسح القائمة"
+	}
+
+	"CasterTarget"
+	{
+		"ar"		"<#userid|الاسم|SteamID>"
+	}
+
+	"ListCount"
+	{
+		"#format"	"{1:d}"
+		"ar"		"الإجمالي: {1}"
+	}
+}

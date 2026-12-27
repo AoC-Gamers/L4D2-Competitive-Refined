@@ -1,0 +1,107 @@
+"Phrases"
+{
+	"TagTank"
+	{
+		"ua"		"<{olive}Tank{default}>"
+	}
+
+	"TagWitch"
+	{
+		"ua"		"<{olive}Witch{default}>"
+	}
+
+	"TagCurrent"
+	{
+		"ua"		"<{olive}Прогрес{default}>"
+	}
+
+	"Current"
+	{
+		"ua"		"{green}%d%%{default}"
+	}
+
+	"CurrentUnavailable"
+	{
+		"ua"		"Недоступний"
+	}
+
+	"NoWitch"
+	{
+		"ua"		"Немає"
+	}
+
+	"TrainTankStatic"
+	{
+		"ua"		"Фіксовано"
+	}
+
+	"BrideWitchStatic"
+	{
+		"ua"		"Фіксовано"
+	}
+
+	"WitchValues"
+	{
+		"ua"		"Witch: %s"
+	}
+
+	"TankValues"
+	{
+		"ua"		"Tank: %s"
+	}
+
+	"TankOn"
+	{
+		"ua"		"Tank: %d%%"
+	}
+
+	"WitchOn"
+	{
+		"ua"		"Witch: %d%%"
+	}
+
+	"Disabled"
+	{
+		"ua"		"Вимк"
+	}
+
+	"StaticSpawn"
+	{
+		"ua"		"Фіксовано"
+	}
+
+	"None"
+	{
+		"ua"		"Немає"
+	}
+
+	"TankDisabled"
+	{
+		"ua"		"Tank: Вимк"
+	}
+
+	"TankStatic"
+	{
+		"ua"		"Tank: Фіксовано"
+	}
+
+	"TankNone"
+	{
+		"ua"		"Tank: Немає"
+	}
+
+	"WitchDisabled"
+	{
+		"ua"		"Witch: Вимк"
+	}
+
+	"WitchStatic"
+	{
+		"ua"		"Witch: Фіксовано"
+	}
+
+	"WitchNone"
+	{
+		"ua"		"Witch: Немає"
+	}
+}

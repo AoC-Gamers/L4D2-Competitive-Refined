@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pl"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"pl"		"Tank/Witch — Głosowanie nie jest dostępne na tej mapie."
+	}
+
+	"Available"
+	{
+		"pl"		"Tank/Witch — Głosowanie jest możliwe tylko przed rozpoczęciem rundy (ReadyUp)."
+	}
+
+	"FirstRound"
+	{
+		"pl"		"Tank/Witch — Głosowanie jest dostępne tylko w pierwszej rundzie mapy."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"pl"		"Tank/Witch — Widowni nie mogą głosować."
+	}
+
+	"CannotBeCalled"
+	{
+		"pl"		"Tank/Witch — Głosowanie jest niedostępne."
+	}
+
+	"Usage"
+	{
+		"pl"		"Użycie: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"pl"		"{default}\"{blue}0{default}\" = {olive}Wyłączone{default}, \"{blue}-1{default}\" = {olive}Bez zmian{default}."
+	}
+
+	"Invalid"
+	{
+		"pl"		"{olive}Nieważne procenty{default}."
+	}
+
+	"TankStatic"
+	{
+		"pl"		"Tank — Na tej mapie miejsce spawnu jest stałe."
+	}
+
+	"WitchStatic"
+	{
+		"pl"		"Witch — Na tej mapie miejsce spawnu jest stałe."
+	}
+
+	"TankBanned"
+	{
+		"pl"		"Tank — {blue}Ten odsetek nie jest dozwolony{default}."
+	}
+
+	"WitchBanned"
+	{
+		"pl"		"Witch — {blue}Ten odsetek nie jest dozwolony{default}."
+	}
+
+	"SetBosses"
+	{
+		"pl"		"Miejsca spawnu — Tank: %s, Witch: %s?"
+	}
+
+	"SetTank"
+	{
+		"pl"		"Miejsca spawnu — Tank: %s, Witch: Wyłączone?"
+	}
+
+	"SetOnlyTank"
+	{
+		"pl"		"Miejsce spawnu — Tank: %s?"
+	}
+
+	"SetWitch"
+	{
+		"pl"		"Miejsca spawnu — Tank: Wyłączone, Witch: %s?"
+	}
+
+	"SetOnlyWitch"
+	{
+		"pl"		"Miejsce spawnu — Witch: %s?"
+	}
+
+	"SetBossesDisabled"
+	{
+		"pl"		"Wyłączyć (Tank/Witch)?"
+	}
+
+	"SetTankDisabled"
+	{
+		"pl"		"Wyłączyć (Tank)?"
+	}
+
+	"SetWitchDisabled"
+	{
+		"pl"		"Wyłączyć (Witch)?"
+	}
+
+	"OnlyReadyUp"
+	{
+		"pl"		"Głosowanie jest możliwe tylko przed rozpoczęciem rundy (ReadyUp)."
+	}
+
+	"SettingBoss"
+	{
+		"pl"		"Tank/Witch — Miejsca spawnu…"
+	}
+
+	"SettingTank"
+	{
+		"pl"		"Tank — Miejsce spawnu…"
+	}
+
+	"SettingWitch"
+	{
+		"pl"		"Witch — Miejsce spawnu…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"pl"		"Tank/Witch — Wyłączone…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"pl"		"Polecenie niedostępne na tej mapie."
+	}
+
+	"TankSpawnStatic"
+	{
+		"pl"		"Tank — Na tej mapie miejsce spawnu jest stałe."
+	}
+
+	"PercentageInvalid"
+	{
+		"pl"		"{blue}Nieważny odsetek{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"pl"		"{blue}Ten odsetek nie jest dozwolony{default}."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"pl"		"Tank — Miejsce spawnu: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"pl"		"Witch — Na tej mapie miejsce spawnu jest stałe."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"pl"		"Witch — Miejsce spawnu: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"VoteInGame"
+	{
+		"pl"		"[Boss Vote] Użyj tego polecenia w grze."
+	}
+}

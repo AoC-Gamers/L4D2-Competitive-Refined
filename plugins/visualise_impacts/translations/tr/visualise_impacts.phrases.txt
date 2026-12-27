@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"tr"		"[Info] Konsolda eski çarpma izlerini temizle: r_removedecals"
+	}
+}

@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"tr"		"{red}Plugin: Kapalı{default}"
+	}
+
+	"NoConsole"
+	{
+		"tr"		"Bu komut sunucu konsolundan kullanılamaz."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"tr"		"Confogl: {red}Kullanılamıyor{default}."
+	}
+
+	"CedaGame"
+	{
+		"tr"		"Bu komut maç sırasında devre dışı bırakılıyor ({red}cedapug{default})."
+	}
+
+	"Title_Match"
+	{
+		"tr"		"Oyun modunu seç:"
+	}
+
+	"Title_Config"
+	{
+		"tr"		"Seçim %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"tr"		"Bu mod için yapılandırma bulunamadı."
+	}
+
+	"NoSpec"
+	{
+		"tr"		"Seyirciler oylama başlatamaz."
+	}
+
+	"MatchLoaded"
+	{
+		"tr"		"Oyun modu zaten yüklü!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"tr"		"Oylama başlatılamıyor. {red}Yeterli oyuncu yok{default} ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"tr"		"Confogl — Yapılandırmayı yükle '%s'?"
+	}
+
+	"VoteInProgress"
+	{
+		"tr"		"{red}Oylama zaten devam ediyor{default}. Lütfen bekleyin: {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"tr"		"Oyun modu — Yükleniyor…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"tr"		"{red}Yüklü oyun modu yok{default}."
+	}
+
+	"PlayersConnecting"
+	{
+		"tr"		"Oylama başlatılamıyor."
+	}
+
+	"Title_OffConfogl"
+	{
+		"tr"		"Etkisizleştir Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"tr"		"Confogl — Yapılandırma devre dışı bırakılıyor…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"tr"		"Confogl — Yapılandırmayı değiştir → '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"tr"		"Oyun modu değiştirildi…"
+	}
+
+	"VIPOnly"
+	{
+		"tr"		"{green}1v1{default} — VIP oyuncular için ayrılmış"
+	}
+
+	"MatchVoteDesc"
+	{
+		"tr"		"Oylama\n{blue}Oyun modu{default}: {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"tr"		"Geri"
+	}
+
+	"PanelClose"
+	{
+		"tr"		"Çıkış"
+	}
+
+	"VIPNotAvailable"
+	{
+		"tr"		"VIP: {red}Mod kullanılamaz{default}."
+	}
+}

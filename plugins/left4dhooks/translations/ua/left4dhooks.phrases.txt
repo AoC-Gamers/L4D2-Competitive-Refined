@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ReloadTime"
+	{
+		"#format"	"{1:f}"
+		"ua"		"[Left4DHooks] Detours — Перезавантажено ({1} s)."
+	}
+}

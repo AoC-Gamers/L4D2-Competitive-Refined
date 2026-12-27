@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"th"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— ถูกไล่ออกเพราะโกง (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"th"		"ถูกไล่ออกเพราะโกง."
+	}
+
+	"TextureMissing"
+	{
+		"th"		"ตัวแปรลูกค้าที่หายไป: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"th"		"ค่าที่ไม่ถูกต้อง mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"th"		"ลูกค้าของคุณปิดคําถามสําหรับ mat_texture_list."
+	}
+}

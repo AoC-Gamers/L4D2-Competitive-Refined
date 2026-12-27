@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"he"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— הוסרה על בגידה (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"he"		"הוסרה על בגידה."
+	}
+
+	"TextureMissing"
+	{
+		"he"		"משתנה לקוח חסר: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"he"		"ערך לא תקף שהוחזר עבור mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"he"		"הלקוח שלך חוסם שאילתות עבור mat_texture_list."
+	}
+}

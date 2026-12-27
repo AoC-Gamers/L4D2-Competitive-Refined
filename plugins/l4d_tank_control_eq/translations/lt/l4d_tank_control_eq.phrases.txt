@@ -1,0 +1,52 @@
+"Phrases"
+{
+	"TagRage"
+	{
+		"lt"		"{red}<{default}Tank Rage{red}>"
+	}
+
+	"Refilled"
+	{
+		"lt"		"{default}({green}%N{default}) {olive}Valdymas {red}100％"
+	}
+
+	"RefilledBot"
+	{
+		"lt"		"{olive}Valdymas {red}100％"
+	}
+
+	"TagSelection"
+	{
+		"lt"		"{red}<{default}Tank · Pasirinkimas{red}>"
+	}
+
+	"YouBecomeTank"
+	{
+		"lt"		"{green}Kitas {default}({red}Tank{default}): Tu!"
+	}
+
+	"BecomeTank"
+	{
+		"lt"		"{red}Tank {default}— Kitas: {olive}%N{default}!"
+	}
+
+	"TagControl"
+	{
+		"lt"		"{green}[{olive}Tank Control{green}]"
+	}
+
+	"InvalidTarget"
+	{
+		"lt"		"{default}Tank — Pervedimas nepavyko"
+	}
+
+	"NoInfected"
+	{
+		"lt"		"{olive}%N {default}— Perdavimas ✗ (Reikalinga komanda: Užkrėstieji) (Tank)."
+	}
+
+	"HintText"
+	{
+		"lt"		"Valdymas: 100％"
+	}
+}

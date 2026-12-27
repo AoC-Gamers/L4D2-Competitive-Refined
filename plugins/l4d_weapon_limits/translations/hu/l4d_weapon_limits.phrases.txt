@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"{default}[{olive}Fegyver · Legfeljebb{default}]"
+	}
+
+	"Full"
+	{
+		"hu"		"A fegyvercsoport határértéke elérve: {green}%d{default}!"
+	}
+}

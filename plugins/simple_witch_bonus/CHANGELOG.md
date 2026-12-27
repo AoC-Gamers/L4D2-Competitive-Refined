@@ -1,5 +1,9 @@
 # Simple Witch Kill Bonus changelog
 
+## 0.9.7 — 2026-12-26
+
+- Add 27 languages for the plugin message. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 0.9.6 — 2026-12-26
 
 - Revise the Spanish wording for the points awarded for killing a Witch. Install the updated Spanish phrase file with the plugin.

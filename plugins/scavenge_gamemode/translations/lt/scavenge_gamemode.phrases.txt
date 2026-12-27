@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"lt"		"Scavenge — Neįjungtas režimo pasirinkimas"
+	}
+
+	"GameMode"
+	{
+		"lt"		"Ši komanda yra prieinama tik Scavenge."
+	}
+
+	"MenuTitle"
+	{
+		"lt"		"Žaidimo režimas:"
+	}
+
+	"ModeNoSupported"
+	{
+		"lt"		"Nepalaikomas žaidimo režimas"
+	}
+
+	"Error_InvalidMode"
+	{
+		"lt"		"Klaida: Neįgaliojantis žaidimo režimas"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"lt"		"Pasikeitė į: {blue}{1}{default}"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"lt"		"Keisti žaidimo režimą → {1}?"
+	}
+
+	"VoteSpect"
+	{
+		"lt"		"Žiūrovai negali balsuoti dėl raundų skaičiaus."
+	}
+
+	"VoteInProgress"
+	{
+		"lt"		"Balsavimas jau vyksta."
+	}
+
+	"MatchInProgress"
+	{
+		"lt"		"Jūs negalite pradėti balsuoti per rungtynes."
+	}
+
+	"Usage"
+	{
+		"lt"		"Naudojimas:"
+	}
+
+	"NoAccess"
+	{
+		"lt"		"Jūs negalite naudotis šia komanda."
+	}
+
+	"VotePassed"
+	{
+		"lt"		"Žaidimo režimo keitimas…"
+	}
+}

@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"no"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}Feil{default} — Kunne ikke identifisere nærkamp våpen skript. rapportere dette til plugin forfatter."
+	}
+}

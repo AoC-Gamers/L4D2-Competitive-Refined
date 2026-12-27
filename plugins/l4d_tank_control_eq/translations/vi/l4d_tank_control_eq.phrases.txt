@@ -1,0 +1,52 @@
+"Phrases"
+{
+	"TagRage"
+	{
+		"vi"		"{red}<{default}Tank Rage{red}>"
+	}
+
+	"Refilled"
+	{
+		"vi"		"{default}({green}%N{default}) {olive}Điều khiển {red}100％"
+	}
+
+	"RefilledBot"
+	{
+		"vi"		"{olive}Điều khiển {red}100％"
+	}
+
+	"TagSelection"
+	{
+		"vi"		"{red}<{default}Tank · Lựa chọn{red}>"
+	}
+
+	"YouBecomeTank"
+	{
+		"vi"		"{green}Tiếp theo {default}({red}Tank{default}): Bạn!"
+	}
+
+	"BecomeTank"
+	{
+		"vi"		"{red}Tank {default}— Tiếp theo: {olive}%N{default}!"
+	}
+
+	"TagControl"
+	{
+		"vi"		"{green}[{olive}Tank Control{green}]"
+	}
+
+	"InvalidTarget"
+	{
+		"vi"		"{default}Tank — Chuyển nhượng thất bại"
+	}
+
+	"NoInfected"
+	{
+		"vi"		"{olive}%N {default}— Chuyển Tank ✗ (Nhóm cần thiết: Phe nhiễm) (Tank)."
+	}
+
+	"HintText"
+	{
+		"vi"		"Điều khiển: 100％"
+	}
+}

@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sv"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"sv"		"Scavenge — Omröstning (Runda): Av"
+	}
+
+	"IsScavengeMode"
+	{
+		"sv"		"Detta kommando är endast tillgängligt i Scavenge."
+	}
+
+	"RoundsEquals"
+	{
+		"sv"		"Runda ×: %d"
+	}
+
+	"GameMode"
+	{
+		"sv"		"Detta kommando är endast tillgängligt i Scavenge."
+	}
+
+	"InvalidRounds"
+	{
+		"sv"		"Invalidt antal skott (1, 3, 5)."
+	}
+
+	"VoteSpect"
+	{
+		"sv"		"Tittarna får inte rösta på antalet omgångar."
+	}
+
+	"VoteInProgress"
+	{
+		"sv"		"En omröstning pågår redan."
+	}
+
+	"MatchInProgress"
+	{
+		"sv"		"Du kan inte starta en omröstning under matchen."
+	}
+
+	"Question"
+	{
+		"sv"		"Ändra antalet patroner → %d?"
+	}
+
+	"VotePassed"
+	{
+		"sv"		"Ändra antalet patroner…"
+	}
+
+	"MatchRestarted"
+	{
+		"sv"		"Matchen återupptas i: {blue}%d{default}"
+	}
+}

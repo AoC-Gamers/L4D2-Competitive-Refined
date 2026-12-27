@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"nl"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"nl"		"{blue}Gebruik{default}"
+	}
+
+	"NoSnoop"
+	{
+		"nl"		"Tank — {red}Spioneer niet op het andere team{default}!"
+	}
+
+	"BecomeSpectator"
+	{
+		"nl"		"{teamcolor}%N{default} → Toeschouwers!"
+	}
+
+	"WhileCapped"
+	{
+		"nl"		"{red}Je kunt niet overschakelen naar toeschouwermodus terwijl je vastzit{default}!"
+	}
+
+	"FixBot"
+	{
+		"nl"		"{teamcolor}%N{default} — Het aantal bots aanpassen"
+	}
+
+	"FixBotConsole"
+	{
+		"nl"		"Console: {red}Het aantal bots aanpassen{default}"
+	}
+
+	"ValidTeams"
+	{
+		"nl"		"Team: %d = Toeschouwers, %d = Overlevenden, %d = Geïnfecteerden"
+	}
+
+	"CouldNotSwitched"
+	{
+		"nl"		"{teamcolor}%N{default} — Het team is vol of er is geen bot te vervangen."
+	}
+
+	"SwapTargets"
+	{
+		"nl"		"<Speler1> <Speler2> ... <SpelerN>"
+	}
+
+	"SwapTeam"
+	{
+		"nl"		"<Teamnummer>"
+	}
+}

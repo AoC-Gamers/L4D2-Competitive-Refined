@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lv"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"lv"		"Lietošana"
+	}
+
+	"ShowItems"
+	{
+		"lv"		"Pārbaudiet konsolu, lai atrastu elementu sarakstu"
+	}
+
+	"ItemsInfo"
+	{
+		"lv"		"Priekšmets:\nJūs varat izslēgt prefiksu 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"lv"		"Pārbaudiet konsolu par inficēto klasiem"
+	}
+
+	"InfectedInfo"
+	{
+		"lv"		"Pieejamas inficētas klases:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"lv"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"lv"		"Tev jābūt spēlē."
+	}
+
+	"ClientNotInTeam"
+	{
+		"lv"		"Vajadzīga komanda: Izdzīvojušie."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Jūs esat saņēmuši: {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"lv"		"Nevar izvēlēties konsolu kā mērķi."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"lv"		"Spēlējam jābūt spēlē."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"lv"		"Vajadzīga komanda: Izdzīvojušie."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Saņemts no konzola: {olive}{1}{default}."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"lv"		"Vajadzīga komanda: Izdzīvojušie."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Parādījās: {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"lv"		"<Priekšmets>"
+	}
+
+	"SpawnClass"
+	{
+		"lv"		"<Inficētie>"
+	}
+}

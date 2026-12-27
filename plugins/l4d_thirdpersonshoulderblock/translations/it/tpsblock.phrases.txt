@@ -1,0 +1,27 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"it"		"[{green}!{default}]"
+	}
+
+	"Cvar_Invalid"
+	{
+		"it"		"Comando (Invalido / protected): {olive}c_thirdpersonshoulder{default}."
+	}
+
+	"Cvar_Value1"
+	{
+		"it"		"Per giocare, inserisci questo nella console: {olive}c_thirdpersonshoulder 0{default}."
+	}
+
+	"Cvar_Invalid_Nocolor"
+	{
+		"it"		"Comando (Invalido / protected): c_thirdpersonshoulder."
+	}
+
+	"Cvar_Value1_Nocolor"
+	{
+		"it"		"Per giocare, inserisci questo nella console: c_thirdpersonshoulder 0."
+	}
+}

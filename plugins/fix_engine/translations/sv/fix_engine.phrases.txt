@@ -1,0 +1,26 @@
+"Phrases"
+{
+	"LadderSpeed"
+	{
+		"#format"	"{1:N},{2:s}"
+		"sv"		"{1} ({2}) — Försök att utnyttja en stege hastighet bugg."
+	}
+
+	"FallDamage"
+	{
+		"#format"	"{1:N},{2:s}"
+		"sv"		"{1} ({2}) — Misstänkt användning av en insekt för att undvika fallskador."
+	}
+
+	"HealthBoost"
+	{
+		"#format"	"{1:N},{2:s}"
+		"sv"		"{1} ({2}) — Försök att utnyttja en bugg för att få hälsa."
+	}
+
+	"LadderReload"
+	{
+		"#format"	"{1:N},{2:s}"
+		"sv"		"{1} ({2}) — Försök att utnyttja en bugg för att ladda på en stege."
+	}
+}

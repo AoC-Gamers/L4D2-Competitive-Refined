@@ -1,0 +1,54 @@
+"Phrases"
+{
+	"LerpList"
+	{
+		"th"		"[!] Lerp — ผู้เล่น:"
+	}
+
+	"EmptyList"
+	{
+		"th"		"รายการนี้ว่างเปล่า!"
+	}
+
+	"LerpKick"
+	{
+		"#format"	"{1:.01f},{2:.01f}"
+		"th"		"Lerp: ค่าที่ไม่ถูกต้อง (min: {1}, max: {2})"
+	}
+
+	"MovedForLerp"
+	{
+		"#format"	"{1:N},{2:.01f}"
+		"th"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}→ ผู้ชม (lerp {teamcolor}{2}{default})"
+	}
+
+	"LerpRange"
+	{
+		"#format"	"{1:.01f},{2:.01f}"
+		"th"		"{default}<{olive}Lerp{default}> ค่าที่ไม่ถูกต้อง (min: {teamcolor}{1}{default}, max: {teamcolor}{2}{default})"
+	}
+
+	"KickedForLerp"
+	{
+		"#format"	"{1:N},{2:.01f}"
+		"th"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}— กําจัดจากเซอร์เวอร์ (lerp {teamcolor}{2}{default})"
+	}
+
+	"LerpChanges"
+	{
+		"#format"	"{1:N},{2:.01f},{3:.01f},{4:s},{5:d},{6:d}"
+		"th"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}@ {teamcolor}{2} {default}<== {green}{3} {default}[{4}{5}{default}/{6} {olive}การเปลี่ยนแปลง]"
+	}
+
+	"MovedForChange"
+	{
+		"#format"	"{1:N}"
+		"th"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}→ ผู้ชม (การเปลี่ยนแปลงที่ไม่ได้รับอนุญาต)!"
+	}
+
+	"RestoreLerp"
+	{
+		"#format"	"{1:.01f}"
+		"th"		"{default}<{olive}Lerp{default}> คุณไม่สามารถเปลี่ยนมันระหว่างการเล่น คืนค่าเดิม: {teamcolor}{1}"
+	}
+}

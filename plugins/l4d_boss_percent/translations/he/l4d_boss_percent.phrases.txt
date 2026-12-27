@@ -1,0 +1,107 @@
+"Phrases"
+{
+	"TagTank"
+	{
+		"he"		"<{olive}Tank{default}>"
+	}
+
+	"TagWitch"
+	{
+		"he"		"<{olive}Witch{default}>"
+	}
+
+	"TagCurrent"
+	{
+		"he"		"<{olive}התקדמות{default}>"
+	}
+
+	"Current"
+	{
+		"he"		"{green}%d%%{default}"
+	}
+
+	"CurrentUnavailable"
+	{
+		"he"		"לא זמין"
+	}
+
+	"NoWitch"
+	{
+		"he"		"אין"
+	}
+
+	"TrainTankStatic"
+	{
+		"he"		"קבוע"
+	}
+
+	"BrideWitchStatic"
+	{
+		"he"		"קבוע"
+	}
+
+	"WitchValues"
+	{
+		"he"		"Witch: %s"
+	}
+
+	"TankValues"
+	{
+		"he"		"Tank: %s"
+	}
+
+	"TankOn"
+	{
+		"he"		"Tank: %d%%"
+	}
+
+	"WitchOn"
+	{
+		"he"		"Witch: %d%%"
+	}
+
+	"Disabled"
+	{
+		"he"		"כבוי"
+	}
+
+	"StaticSpawn"
+	{
+		"he"		"קבוע"
+	}
+
+	"None"
+	{
+		"he"		"אין"
+	}
+
+	"TankDisabled"
+	{
+		"he"		"Tank: כבוי"
+	}
+
+	"TankStatic"
+	{
+		"he"		"Tank: קבוע"
+	}
+
+	"TankNone"
+	{
+		"he"		"Tank: אין"
+	}
+
+	"WitchDisabled"
+	{
+		"he"		"Witch: כבוי"
+	}
+
+	"WitchStatic"
+	{
+		"he"		"Witch: קבוע"
+	}
+
+	"WitchNone"
+	{
+		"he"		"Witch: אין"
+	}
+}

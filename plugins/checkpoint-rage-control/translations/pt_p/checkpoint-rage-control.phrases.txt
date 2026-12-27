@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt_p"		"{default}[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"pt_p"		"A barra de controlo do {red}Tank{default} {green}continua a descer{default} com os sobreviventes na {olive}saferoom{default}."
+	}
+
+	"KeepFrustration"
+	{
+		"pt_p"		"A barra de controlo do {red}Tank{default} {green}não desce{default} enquanto os sobreviventes estiverem na {olive}saferoom{default}."
+	}
+}

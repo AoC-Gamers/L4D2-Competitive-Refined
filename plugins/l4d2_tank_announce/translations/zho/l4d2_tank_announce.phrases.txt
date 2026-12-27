@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"{red}[{default}!{red}]"
+	}
+
+	"Spawned"
+	{
+		"zho"		"{olive}Tank{default} 出場！操控者：{red}%s{default}"
+	}
+
+	"Spawned2"
+	{
+		"zho"		"{olive}Tank{default} 出場！操控者：{red}%N{default}"
+	}
+}

@@ -1,0 +1,66 @@
+"Phrases"
+{
+	"NotifyKey"
+	{
+		"pt_p"		"No modo fantasma, prime %t para trocar de classe."
+	}
+
+	"LimitsUp"
+	{
+		"#format"	"{1:d},{2:d}"
+		"pt_p"		"Limite atingido ({1}/{2}). Fica com a classe atual ou espera."
+	}
+
+	"CooldownWait"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"pt_p"		"À espera de vaga para {1} ({2}/{3})."
+	}
+
+	"ClassesUpAllow"
+	{
+		"pt_p"		"Não há outra classe livre. Podes repetir a última."
+	}
+
+	"ClassesUpDeny"
+	{
+		"pt_p"		"Nenhuma outra classe livre. Fica com a atual ou espera."
+	}
+
+	"NotifyLock"
+	{
+		"#format"	"{1:.0f}"
+		"pt_p"		"A escolha será travada em {1} s."
+	}
+
+	"SwitchLock"
+	{
+		"#format"	"{1:.0f}"
+		"pt_p"		"Tempo esgotado ({1} s). Classe definida."
+	}
+
+	"MELEE"
+	{
+		"pt_p"		"EMPURRÃO"
+	}
+
+	"RELOAD"
+	{
+		"pt_p"		"RECARREGAR"
+	}
+
+	"ZOOM"
+	{
+		"pt_p"		"ZOOM"
+	}
+
+	"None"
+	{
+		"pt_p"		"Nenhum"
+	}
+
+	"InfectedLimits"
+	{
+		"pt_p"		"Limite de SI"
+	}
+}

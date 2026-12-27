@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"Camera"
+	{
+		"fr"		"Vue à la troisième personne"
+	}
+}

@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"de"		"{blue}[{default}Slots{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"de"		"[Slots] Du musst im Spiel sein."
+	}
+
+	"LimitSlotsAbove"
+	{
+		"de"		"Spielerlimit (max): {olive}%i{default}."
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"de"		"{olive}{1}{default} — Spielerlimit: {blue}{2}{default}"
+	}
+
+	"RequiredPlayers"
+	{
+		"de"		"Es müssen genug Slots für die Mindestzahl an Spielern frei bleiben."
+	}
+
+	"SlotsUsage"
+	{
+		"de"		"Syntax: {olive}!slots{default} <{olive}Zahl{default}> {blue}|{default} Beispiel: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"de"		"Zuschauer dürfen nicht abstimmen."
+	}
+
+	"LimitSlots"
+	{
+		"de"		"Spielerlimit → %s?"
+	}
+
+	"CannotBeStarted"
+	{
+		"de"		"Abstimmungen sind derzeit nicht verfügbar."
+	}
+
+	"LimitingSlots"
+	{
+		"de"		"Spielerlimit…"
+	}
+}

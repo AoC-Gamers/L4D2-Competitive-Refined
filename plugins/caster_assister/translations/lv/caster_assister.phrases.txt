@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"SetSpeedUsage"
+	{
+		"lv"		"Lietošana: sm_set_specspeed_multi # (Saīsinātā vērtība: 1.0)"
+	}
+
+	"IncrementUsage"
+	{
+		"lv"		"Lietošana: sm_set_specspeed_increment # (Saīsinātā vērtība: 0.1)"
+	}
+
+	"VerticalUsage"
+	{
+		"lv"		"Lietošana: sm_set_vertical_increment # (Saīsinātā vērtība: 450.0)"
+	}
+}

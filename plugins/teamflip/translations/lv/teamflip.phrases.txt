@@ -1,0 +1,20 @@
+"Phrases"
+{
+	"SurvivorTeam"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default} — Nejauša komanda: {lightgreen}Izdzīvojušie{default}!"
+	}
+
+	"InfectedTeam"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default} — Nejauša komanda: {lightgreen}Inficētie{default}!"
+	}
+
+	"TeamDelay"
+	{
+		"#format"	"{1:d}"
+		"lv"		"[Teamflip] Lūdzu, pagaidiet: {1} s."
+	}
+}

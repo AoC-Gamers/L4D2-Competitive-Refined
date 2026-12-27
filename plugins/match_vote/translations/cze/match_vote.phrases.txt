@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"cze"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"cze"		"{red}Plugin: Vypnuto{default}"
+	}
+
+	"NoConsole"
+	{
+		"cze"		"Tento příkaz nelze použít z konzole serveru."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"cze"		"Confogl: {red}Nedostupné{default}."
+	}
+
+	"CedaGame"
+	{
+		"cze"		"Tento příkaz je vypnutý během zápasu ({red}cedapug{default})."
+	}
+
+	"Title_Match"
+	{
+		"cze"		"Vyberte herní režim:"
+	}
+
+	"Title_Config"
+	{
+		"cze"		"Výběr %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"cze"		"Pro tento režim nebyly nalezeny žádné konfigurace."
+	}
+
+	"NoSpec"
+	{
+		"cze"		"Diváci nemohou začít hlasovat."
+	}
+
+	"MatchLoaded"
+	{
+		"cze"		"Herní režim už je načten!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"cze"		"Hlasování nemůže začít. {red}Není dost hráčů{default} ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"cze"		"Confogl — Načíst konfiguraci '%s'?"
+	}
+
+	"VoteInProgress"
+	{
+		"cze"		"{red}Hlasování už probíhá{default}. Prosím, počkejte: {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"cze"		"Herní režim — Načítání…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"cze"		"{red}Není načten žádný herní režim{default}."
+	}
+
+	"PlayersConnecting"
+	{
+		"cze"		"Hráči se spojují."
+	}
+
+	"Title_OffConfogl"
+	{
+		"cze"		"Vypnout Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"cze"		"Confogl — Vypínání konfigurace…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"cze"		"Confogl — Změna konfigurace → '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"cze"		"Herní režim změněn…"
+	}
+
+	"VIPOnly"
+	{
+		"cze"		"{green}1v1{default} — Rezervované pro VIP hráče"
+	}
+
+	"MatchVoteDesc"
+	{
+		"cze"		"Hlasování\n{blue}Herní režim{default}: {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"cze"		"Zpět"
+	}
+
+	"PanelClose"
+	{
+		"cze"		"Zavřít"
+	}
+
+	"VIPNotAvailable"
+	{
+		"cze"		"VIP: {red}Režim není k dispozici{default}."
+	}
+}

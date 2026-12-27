@@ -1,0 +1,1063 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"[{olive}Stats{default}]"
+	}
+
+	"PinDamageReport"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"lt"		"Žala → {red}{1}{default} ({2}): {green}{3}{default}."
+	}
+
+	"StatsUnavailable"
+	{
+		"lt"		"Raundo statistikos dar nėra."
+	}
+
+	"CompetitiveCommandOnly"
+	{
+		"lt"		"Tik šių režimų atveju: Versus / Scavenge."
+	}
+
+	"RoundSnapshotUnavailable"
+	{
+		"lt"		"Nėra išsaugotų raundo duomenų."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"lt"		"Informacija buvo išsiųsta į jūsų konsolę."
+	}
+
+	"HelpHeader"
+	{
+		"lt"		"==== L4D2 Player Stats — Pagalba ===="
+	}
+
+	"HelpCoreOnly"
+	{
+		"lt"		"PlayerStats — Pagrindinės komandos:"
+	}
+
+	"HelpCommandMVPCurrent"
+	{
+		"lt"		"sm_stats_mvp - MVP · Raundas."
+	}
+
+	"HelpCommandMVPRank"
+	{
+		"lt"		"sm_stats_rank - Jūsų reitingas ir pasaulinė lyderių lentelė."
+	}
+
+	"HelpCommandMVPAcc"
+	{
+		"lt"		"sm_stats_acc - Tikslumas (Raundas)."
+	}
+
+	"HelpCommandMVPUtils"
+	{
+		"lt"		"sm_stats_utils - Molotov / Bile / Pipe."
+	}
+
+	"HelpCommandMVPItems"
+	{
+		"lt"		"sm_stats_items - Raundas · Daiktas."
+	}
+
+	"HelpCommandMVPSupport"
+	{
+		"lt"		"sm_stats_support - Komandos palaikymas šiame raunde."
+	}
+
+	"HelpCommandMVPScavenge"
+	{
+		"lt"		"sm_stats_scavenge - Scavenge · Raundas (Rezultatas, Laikas)."
+	}
+
+	"HelpCommandMVPInfect"
+	{
+		"lt"		"sm_stats_infect - SI · Pins / Support."
+	}
+
+	"HelpCommandMVPTank"
+	{
+		"lt"		"sm_stats_tank - Tank · Žala, Laikas."
+	}
+
+	"HelpCommandMVPHelp"
+	{
+		"lt"		"sm_stats_help - Parodykite šią pagalbą konsolėje."
+	}
+
+	"HelpOptionalSeries"
+	{
+		"lt"		"Neprivalomas papildymas: l4d2_player_stats_series (sm_stats_series)."
+	}
+
+	"ModeNameUnknown"
+	{
+		"lt"		"Nežinoma"
+	}
+
+	"ModeNameCoop"
+	{
+		"lt"		"Coop"
+	}
+
+	"ModeNameVersus"
+	{
+		"lt"		"Versus"
+	}
+
+	"ModeNameScavenge"
+	{
+		"lt"		"Scavenge"
+	}
+
+	"ModeNameSurvival"
+	{
+		"lt"		"Survival"
+	}
+
+	"RoundMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"lt"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Žala → SI [{green}{3}%%{blue}]"
+	}
+
+	"RoundMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"lt"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Nukovimai) [{green}{3}%%{blue}]."
+	}
+
+	"RoundLVPFF"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"lt"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"RoundNoFF"
+	{
+		"lt"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+	}
+
+	"RoundMVPInfected"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+	}
+
+	"RoundSupportInfected"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"lt"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Rūgšties pažeidimai."
+	}
+
+	"YourRankDamage"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lt"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Žala [{green}{3}%%{blue}]."
+	}
+
+	"YourRankCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lt"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Nukovimai) [{green}{3}%%{blue}]."
+	}
+
+	"YourRankFF"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lt"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"HistoryTitleCampaignMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"lt"		"{1} - Campaign -- Bandymai {2} -- {3}"
+	}
+
+	"HistoryTitleCampaignAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{1} - Campaign -- Bandymai {2} -- Visi žemėlapiai"
+	}
+
+	"HistoryTitleSeriesMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"lt"		"{1} - Raundas · Įgūdžiai -- Serialė {2} -- {3}"
+	}
+
+	"HistoryTitleSeriesAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{1} - Raundas · Įgūdžiai -- Serialė {2} -- Visi žemėlapiai"
+	}
+
+	"HistoryTitleScavengeMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"lt"		"{1} - Scavenge · Laikas -- Match {2} -- {3}"
+	}
+
+	"HistoryTitleScavengeAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{1} - Scavenge · Laikas -- Match {2} -- Visi žemėlapiai"
+	}
+
+	"HistoryTitleSurvivalMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"lt"		"{1} - Survival · Bandymai · Įgūdžiai -- Set {2} -- {3}"
+	}
+
+	"HistoryTitleSurvivalAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{1} - Survival · Bandymai · Įgūdžiai -- Set {2} -- Visi žemėlapiai"
+	}
+
+	"HistoryTitleSessionMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"lt"		"{1} - Raundas · Įgūdžiai -- Sesija {2} -- {3}"
+	}
+
+	"HistoryTitleSessionAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{1} - Raundas · Įgūdžiai -- Sesija {2} -- Visi žemėlapiai"
+	}
+
+	"HistorySummaryCampaign"
+	{
+		"#format"	"{1:d}"
+		"lt"		"Kampanijos įrašai: {1}"
+	}
+
+	"HistorySummarySeries"
+	{
+		"#format"	"{1:d}"
+		"lt"		"Serialė · Raundas: {1}"
+	}
+
+	"HistorySummaryScavenge"
+	{
+		"#format"	"{1:d}"
+		"lt"		"Scavenge · Žaidžiamos pusės: {1}"
+	}
+
+	"HistorySummarySurvival"
+	{
+		"#format"	"{1:d},{2:s}"
+		"lt"		"Survival · Bandymai: {1} | Geriausias laikas: {2}"
+	}
+
+	"HistorySummaryGeneric"
+	{
+		"#format"	"{1:d}"
+		"lt"		"Istorijos įrašai: {1}"
+	}
+
+	"HistoryCampaignScore"
+	{
+		"#format"	"{1:d},{2:d}"
+		"lt"		"Kampanijos rezultatas A/B: {1} / {2}"
+	}
+
+	"PanelTitleAccuracyStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{1} - Tikslumas -- Raundas {2}"
+	}
+
+	"PanelLegendAccuracyHitsShotsPercent"
+	{
+		"lt"		"Pagalba: Pataikymai/Šūviai %"
+	}
+
+	"PanelTitleMolotovStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{1} - Molotov -- Raundas {2}"
+	}
+
+	"PanelTitleBileStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{1} - Bile -- Raundas {2}"
+	}
+
+	"PanelTitlePipeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{1} - Pipe Bomb -- Raundas {2}"
+	}
+
+	"PanelTitleInfectedGrab"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{1} - SI · Pins -- Raundas {2}"
+	}
+
+	"PanelTotalsInfectedGrab"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lt"		"Iš viso: DMG {1} | Kalbos {2} | Pins {3}"
+	}
+
+	"PanelTitleInfectedSupport"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{1} - SI · Parama -- Raundas {2}"
+	}
+
+	"PanelTitleSiKillAssistBreakdown"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{1} - SI · Nukovimai/Pagalba -- Raundas {2}"
+	}
+
+	"PanelTitleBossDamageDetail"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{1} - Žala → Tank/Witch -- Raundas {2}"
+	}
+
+	"PanelTotalsInfectedSupport"
+	{
+		"#format"	"{1:d},{2:d}"
+		"lt"		"Iš viso: Boomer · Pataikymai {1} | Rūgšties pažeidimai {2}"
+	}
+
+	"PanelTitleTankStats"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"lt"		"{1} - Tank · Sesija {3} -- Raundas {2}"
+	}
+
+	"PanelTotalsTank"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lt"		"Iš viso: DMG {1} | Incaps {2} | Žūtys {3}"
+	}
+
+	"PanelTitleConsumableStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{1} - Maisto produktai -- Raundas {2}"
+	}
+
+	"PanelTitleSupportStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{1} - Parama -- Raundas {2}"
+	}
+
+	"PanelTitleScavengeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{1} - Scavenge -- Raundas {2}"
+	}
+
+	"PanelTitleGlobalRank"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{1} - Pasaulinis reitingas"
+	}
+
+	"PanelGlobalRankPlayer"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"Žaidėjas: {1} | Raundas {2}"
+	}
+
+	"PanelTitleRound"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"{1} - Raundas {2}"
+	}
+
+	"PanelTitleRoundTank"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"lt"		"{1} - Raundas {2} | Tank x{3}"
+	}
+
+	"PanelTitleRoundWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"lt"		"{1} - Raundas {2} | Witch x{3}"
+	}
+
+	"PanelTitleRoundTankWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:d}"
+		"lt"		"{1} - Raundas {2} | Tank x{3} | Witch x{4}"
+	}
+
+	"PanelTotalsCombat"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"lt"		"Iš viso: Dmg {1} | SI K# {2} | CI# {3} | FF dmg {4}"
+	}
+
+	"PanelTotalsMolotov"
+	{
+		"#format"	"{1:d},{2:d}"
+		"lt"		"Iš viso: Šaudymas {1} | Padegti zombiai {2}"
+	}
+
+	"PanelTotalsBile"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lt"		"Iš viso: Šaudymas {1} | Žaidėjai · Bile {2} | Tank · Bile {3}"
+	}
+
+	"PanelTotalsPipe"
+	{
+		"#format"	"{1:d}"
+		"lt"		"Iš viso: Šaudymas {1}"
+	}
+
+	"PanelTotalsConsumables"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"lt"		"Iš viso: Tabletės# {1} | Adr# {2} | Kits# {3} | Defib# {4}"
+	}
+
+	"PanelTotalsSupport"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lt"		"Iš viso: Gydymai# {1} | Pakėlimai# {2} | Išgelbėta# {3}"
+	}
+
+	"PanelTotalsScavenge"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lt"		"Iš viso: Supilta {1} | Numesta {2} | Sunaikinta {3}"
+	}
+
+	"PanelScavengeGoal"
+	{
+		"#format"	"{1:d}"
+		"lt"		"Tikslas: {1}"
+	}
+
+	"PanelScavengeHalfFirst"
+	{
+		"lt"		"Pirma pusė"
+	}
+
+	"PanelScavengeHalfSecond"
+	{
+		"lt"		"Antra pusė"
+	}
+
+	"PanelScavengeOvertimeYes"
+	{
+		"lt"		"Pratęsimas: Taip"
+	}
+
+	"PanelScavengeOvertimeNo"
+	{
+		"lt"		"Pratęsimas: Ne"
+	}
+
+	"PanelScavengeScoreTiedYes"
+	{
+		"lt"		"Lygiosios: Taip"
+	}
+
+	"PanelScavengeScoreTiedNo"
+	{
+		"lt"		"Lygiosios: Ne"
+	}
+
+	"PanelSupportHeals"
+	{
+		"lt"		"Gydymai"
+	}
+
+	"PanelSupportRevives"
+	{
+		"lt"		"Pakėlimai"
+	}
+
+	"PanelSupportRescues"
+	{
+		"lt"		"Išgelbėta"
+	}
+
+	"PanelRoundDuration"
+	{
+		"#format"	"{1:s}"
+		"lt"		"Raundas · Laikas: {1}"
+	}
+
+	"PanelMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"lt"		"CI MVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelFFLVPNone"
+	{
+		"lt"		"FF LVP: Nėra"
+	}
+
+	"PanelFFLVP"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"lt"		"FF LVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"lt"		"MVP SI: {1} — {2} Žala → SI [{3}%%]"
+	}
+
+	"ColumnRound"
+	{
+		"lt"		"Raundas"
+	}
+
+	"ColumnRun"
+	{
+		"lt"		"Bandymai"
+	}
+
+	"ColumnMap"
+	{
+		"lt"		"Žemėlapis"
+	}
+
+	"ColumnTime"
+	{
+		"lt"		"Laikas"
+	}
+
+	"ColumnSIKills"
+	{
+		"lt"		"SI K"
+	}
+
+	"ColumnCommon"
+	{
+		"lt"		"CI · Nukovimai"
+	}
+
+	"ColumnSpecialInfected"
+	{
+		"lt"		"Specialieji užkrėstieji"
+	}
+
+	"ColumnCommonInfected"
+	{
+		"lt"		"Paprastieji užkrėstieji"
+	}
+
+	"ColumnFriendlyFire"
+	{
+		"lt"		"Draugiškas ugnis"
+	}
+
+	"PanelLegendDamageKill"
+	{
+		"lt"		"Pagalba: DMG/Nukovimai"
+	}
+
+	"PanelLegendSiDamageKillBossDamageShots"
+	{
+		"lt"		"Pagalba: SI=DMG/Nukovimai, Tank/Witch=DMG/Šūviai"
+	}
+
+	"PanelLegendBossDamageHit"
+	{
+		"lt"		"Pagalba: Tank/Witch=DMG/Pataikymai"
+	}
+
+	"PanelLegendDamageShots"
+	{
+		"lt"		"Pagalba: DMG/Šūviai"
+	}
+
+	"PanelLegendDamageKillAssistDamage"
+	{
+		"lt"		"Pagalba: DMG/Nukovimai/Pagalba·DMG"
+	}
+
+	"ColumnDeaths"
+	{
+		"lt"		"Žūtys"
+	}
+
+	"ColumnIncaps"
+	{
+		"lt"		"Incaps"
+	}
+
+	"ColumnKits"
+	{
+		"lt"		"Pirmosios pagalbos rinkiniai"
+	}
+
+	"ColumnPills"
+	{
+		"lt"		"Tabletės"
+	}
+
+	"ColumnRestarts"
+	{
+		"lt"		"Iš naujo paleisti"
+	}
+
+	"ColumnPlayer"
+	{
+		"lt"		"Žaidėjas"
+	}
+
+	"ColumnAI"
+	{
+		"lt"		"AI"
+	}
+
+	"ColumnMetric"
+	{
+		"lt"		"Stat"
+	}
+
+	"ColumnCount"
+	{
+		"lt"		"Šaudymas"
+	}
+
+	"ColumnTotal"
+	{
+		"lt"		"Bendra"
+	}
+
+	"ColumnPoured"
+	{
+		"lt"		"Supilta"
+	}
+
+	"ColumnDropped"
+	{
+		"lt"		"Numesta"
+	}
+
+	"ColumnDestroyed"
+	{
+		"lt"		"Sunaikinta"
+	}
+
+	"ColumnIgnited"
+	{
+		"lt"		"Padegti zombiai"
+	}
+
+	"ColumnSmoker"
+	{
+		"lt"		"Smoker"
+	}
+
+	"ColumnHunter"
+	{
+		"lt"		"Hunter"
+	}
+
+	"ColumnJockey"
+	{
+		"lt"		"Jockey"
+	}
+
+	"ColumnCharger"
+	{
+		"lt"		"Charger"
+	}
+
+	"ColumnTongues"
+	{
+		"lt"		"Smoker · Pull"
+	}
+
+	"ColumnPounces"
+	{
+		"lt"		"Pounces"
+	}
+
+	"ColumnRides"
+	{
+		"lt"		"Jockey · Ride"
+	}
+
+	"ColumnBoomerHits"
+	{
+		"lt"		"Boomer Pataikymai"
+	}
+
+	"ColumnSpit"
+	{
+		"lt"		"Spit"
+	}
+
+	"ColumnShotgun"
+	{
+		"lt"		"Shotgun"
+	}
+
+	"ColumnSmgRifle"
+	{
+		"lt"		"SMG/Rf"
+	}
+
+	"ColumnSmgGroup"
+	{
+		"lt"		"SMGs"
+	}
+
+	"ColumnRifleGroup"
+	{
+		"lt"		"Rifles"
+	}
+
+	"ColumnSniper"
+	{
+		"lt"		"Sniper"
+	}
+
+	"ColumnPistol"
+	{
+		"lt"		"Pistol"
+	}
+
+	"ColumnShotgunTotal"
+	{
+		"lt"		"Bendra · Shotgun"
+	}
+
+	"ColumnSmgTotal"
+	{
+		"lt"		"Bendra · SMG"
+	}
+
+	"ColumnRifleTotal"
+	{
+		"lt"		"Bendra · Rifles"
+	}
+
+	"ColumnSniperTotal"
+	{
+		"lt"		"Bendra · Sniper"
+	}
+
+	"ColumnPistolTotal"
+	{
+		"lt"		"Bendra · Pistol"
+	}
+
+	"ColumnMolo"
+	{
+		"lt"		"Molo"
+	}
+
+	"ColumnPipe"
+	{
+		"lt"		"Pipe"
+	}
+
+	"ColumnBile"
+	{
+		"lt"		"Bile"
+	}
+
+	"ColumnIgn"
+	{
+		"lt"		"Ign"
+	}
+
+	"ColumnPlayers"
+	{
+		"lt"		"Žaidėjai · Bile"
+	}
+
+	"ColumnTank"
+	{
+		"lt"		"Tank"
+	}
+
+	"ColumnTanksBiled"
+	{
+		"lt"		"Tank · Bile"
+	}
+
+	"ColumnAdr"
+	{
+		"lt"		"Adr"
+	}
+
+	"ColumnDefib"
+	{
+		"lt"		"Defib"
+	}
+
+	"ColumnHeals"
+	{
+		"lt"		"Gydymai"
+	}
+
+	"ColumnRev"
+	{
+		"lt"		"Pakėlimai"
+	}
+
+	"ColumnResc"
+	{
+		"lt"		"Išgelbėta"
+	}
+
+	"ColumnDamage"
+	{
+		"lt"		"DMG"
+	}
+
+	"ColumnDamageShort"
+	{
+		"lt"		"Dmg"
+	}
+
+	"ColumnSI"
+	{
+		"lt"		"SI"
+	}
+
+	"ColumnWitch"
+	{
+		"lt"		"Witch"
+	}
+
+	"ColumnCI"
+	{
+		"lt"		"CI"
+	}
+
+	"ColumnFF"
+	{
+		"lt"		"FF"
+	}
+
+	"ColumnWipe"
+	{
+		"lt"		"Wipe"
+	}
+
+	"ColumnPunches"
+	{
+		"lt"		"Punch"
+	}
+
+	"ColumnRocks"
+	{
+		"lt"		"Akmenys"
+	}
+
+	"ColumnHittables"
+	{
+		"lt"		"Hittables"
+	}
+
+	"ColumnSIRank"
+	{
+		"lt"		"SI Rank"
+	}
+
+	"ColumnCIRank"
+	{
+		"lt"		"CI Rank"
+	}
+
+	"ColumnFFRank"
+	{
+		"lt"		"FF Rank"
+	}
+
+	"DuelOnly"
+	{
+		"lt"		"1v1 — Ataskaitos išjungtos šiuo režimu."
+	}
+
+	"DuelHelp"
+	{
+		"lt"		"!skeets - 1v1: Nukovimai, Skeets, Deadstops, Tikslumas."
+	}
+
+	"DuelTagKills"
+	{
+		"lt"		"{green}Nukovimai{default}:"
+	}
+
+	"DuelTagSkeet"
+	{
+		"lt"		"{green}Skeet{default}:"
+	}
+
+	"DuelTagAcc"
+	{
+		"lt"		"{green}Tikslumas{default}:"
+	}
+
+	"DuelDamageKillsCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lt"		"{olive}{1}{default} Žala | {olive}{2}{default} Nukovimai | {olive}{3}{default} CI"
+	}
+
+	"DuelDamageKills"
+	{
+		"#format"	"{1:d},{2:d}"
+		"lt"		"{olive}{1}{default} Žala | {olive}{2}{default} Nukovimai"
+	}
+
+	"DuelKillsCommon"
+	{
+		"#format"	"{1:d},{2:d}"
+		"lt"		"{olive}{1}{default} Nukovimai | {olive}{2}{default} CI"
+	}
+
+	"DuelKills"
+	{
+		"#format"	"{1:d}"
+		"lt"		"{olive}{1}{default} Nukovimai"
+	}
+
+	"DuelSkeets"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"lt"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+	}
+
+	"DuelShots"
+	{
+		"#format"	"{1:d}"
+		"lt"		"Visi šūviai ({blue}{1}%%{default})"
+	}
+
+	"DuelPellets"
+	{
+		"#format"	"{1:d}"
+		"lt"		" | Shotgun ({blue}{1}%%{default})"
+	}
+
+	"DuelMelee"
+	{
+		"#format"	"{1:d}"
+		"lt"		" | melee ({blue}{1}%%{default})"
+	}
+
+	"DuelNoShots"
+	{
+		"lt"		"Nėra šaudymų"
+	}
+
+	"WeaponUnknown"
+	{
+		"lt"		"Nežinoma"
+	}
+
+	"WeaponPump"
+	{
+		"lt"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"lt"		"Auto Shotgun"
+	}
+
+	"WeaponChrome"
+	{
+		"lt"		"Chrome"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"lt"		"SPAS Shotgun"
+	}
+
+	"WeaponUzi"
+	{
+		"lt"		"Uzi"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"lt"		"Silenced SMG"
+	}
+
+	"WeaponMP5"
+	{
+		"lt"		"MP5"
+	}
+
+	"WeaponM16"
+	{
+		"lt"		"M-16"
+	}
+
+	"WeaponAK47"
+	{
+		"lt"		"AK-47"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"lt"		"Desert Rifle"
+	}
+
+	"WeaponSG552"
+	{
+		"lt"		"SG552"
+	}
+
+	"WeaponM60"
+	{
+		"lt"		"M60"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"lt"		"Hunting Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"lt"		"Military Sniper"
+	}
+
+	"WeaponAWP"
+	{
+		"lt"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"lt"		"Scout"
+	}
+
+	"WeaponPistol"
+	{
+		"lt"		"Pistol"
+	}
+
+	"WeaponMagnum"
+	{
+		"lt"		"Magnum"
+	}
+}

@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"{red}[{default}Tank Rage{red}]{default}"
+	}
+
+	"SurvivorsRunBack"
+	{
+		"tr"		"Tank — Hayatta kalanlar geri çekildi: {olive}%i{green}%%{default} → Kontrol ⏸: {olive}%0.1f {green}s{default}."
+	}
+}

@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"fr"		"[Info] Éliminer les anciennes traces d'impact dans la console: r_removedecals"
+	}
+}

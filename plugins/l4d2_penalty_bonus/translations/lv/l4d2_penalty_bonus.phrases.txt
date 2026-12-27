@@ -1,0 +1,31 @@
+"Phrases"
+{
+	"RoundExtra"
+	{
+		"#format"	"{1:i}"
+		"lv"		"Raunds {olive}{1}{default} — Papildu bonuss"
+	}
+
+	"CurrentExtra"
+	{
+		"lv"		"Bonus (+)"
+	}
+
+	"DefibPenalty"
+	{
+		"#format"	"{1:d}"
+		"lv"		" (- {green}{1}{default} Defibrilatora sods)"
+	}
+
+	"ExtraSet"
+	{
+		"#format"	"{1:i}"
+		"lv"		"Papildu bonuss: {green}{1}{default}"
+	}
+
+	"ExtraChange"
+	{
+		"#format"	"{1:s},{2:i}"
+		"lv"		"Papildu bonuss: {1}{green}{2}{default}"
+	}
+}

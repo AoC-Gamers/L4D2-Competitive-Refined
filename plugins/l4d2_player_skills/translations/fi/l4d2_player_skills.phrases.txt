@@ -1,0 +1,1479 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"[{olive}Skill{default}]"
+	}
+
+	"Tag1"
+	{
+		"fi"		"[{olive}★{default}]"
+	}
+
+	"SkillsSummaryHeader"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Taidot tässä kartassa — {olive}{1}{default}:"
+	}
+
+	"SkillsSummaryEmpty"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Tässä kartassa ei ole merkitty taitoja — {olive}{1}{default}."
+	}
+
+	"SkillsComparableTableUnavailable"
+	{
+		"fi"		"Tässä joukkueessa ei ole vertailukelpoisuutta."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"fi"		"Tiedot lähetettiin ohjaimellesi."
+	}
+
+	"SkillsStatsUsage"
+	{
+		"fi"		"Käyttö: sm_skills_stats <surv|infect|all>"
+	}
+
+	"SkillsLabelSkeet"
+	{
+		"fi"		"Skeet"
+	}
+
+	"SkillsLabelSkeetMelee"
+	{
+		"fi"		"Skeet-Melee"
+	}
+
+	"SkillsLabelDeadstop"
+	{
+		"fi"		"Deadstop"
+	}
+
+	"SkillsLabelPop"
+	{
+		"fi"		"Pop"
+	}
+
+	"SkillsLabelLevel"
+	{
+		"fi"		"Level"
+	}
+
+	"SkillsLabelCrown"
+	{
+		"fi"		"Crown"
+	}
+
+	"SkillsLabelTongueCut"
+	{
+		"fi"		"TongueCut"
+	}
+
+	"SkillsLabelSelfClear"
+	{
+		"fi"		"SelfClear"
+	}
+
+	"SkillsLabelInstaKill"
+	{
+		"fi"		"InstaKill"
+	}
+
+	"SkillsLabelDeathSetup"
+	{
+		"fi"		"DeathSetup"
+	}
+
+	"SkillsLabelPinClear"
+	{
+		"fi"		"PinClear"
+	}
+
+	"SkillsLabelBHop"
+	{
+		"fi"		"BHop"
+	}
+
+	"SkillsLabelHunterHighPounce"
+	{
+		"fi"		"HunterHP"
+	}
+
+	"SkillsLabelJockeyHighLeap"
+	{
+		"fi"		"JockeyHL"
+	}
+
+	"SkillsLabelVomit"
+	{
+		"fi"		"Vomit"
+	}
+
+	"SkillsLabelCarAlarm"
+	{
+		"fi"		"CarAlarm"
+	}
+
+	"SkillsLabelRockSkeet"
+	{
+		"fi"		"Skeet-Rock"
+	}
+
+	"SkillsLabelBowl"
+	{
+		"fi"		"Bowl"
+	}
+
+	"SkillsLabelJumpStop"
+	{
+		"fi"		"JumpStop"
+	}
+
+	"SkillsLabelJockeySkeetMelee"
+	{
+		"fi"		"JockeySM"
+	}
+
+	"SkillsLabelJockeySkeet"
+	{
+		"fi"		"JockeySkeet"
+	}
+
+	"ShoveAttempt"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+	}
+
+	"SkeetSingleShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), avustajana {olive}{5}{blue}."
+	}
+
+	"SkeetMultiShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), avustajana {olive}{5}{blue}."
+	}
+
+	"SkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"SkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Täydellinen{blue})."
+	}
+
+	"SkeetMeleeStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"SkeetMeleeStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"fi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), avustajana {olive}{4}{blue}."
+	}
+
+	"HunterSkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Täydellinen{blue})."
+	}
+
+	"HunterSkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"fi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), avustajana {olive}{5}{blue}."
+	}
+
+	"HunterSkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"fi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), avustajana {olive}{5}{blue}."
+	}
+
+	"PerfectSkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Täydellinen{blue})."
+	}
+
+	"PerfectSkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Täydellinen{blue})."
+	}
+
+	"HunterDeadstop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+	}
+
+	"HunterHighPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"fi"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, Korkeus: {green}{4}{red})."
+	}
+
+	"HunterIncapPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"fi"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — Kohde on jo maassa {red}({green}{3} Dmg{red}, Korkeus: {green}{4}{red})."
+	}
+
+	"JockeyHighLeap"
+	{
+		"#format"	"{1:s},{2:s},{3:.0f}"
+		"fi"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(Korkeus: {green}{3}{red})."
+	}
+
+	"SmokerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {red}→ {olive}{2} {red}(Roikkuu reunalla)"
+	}
+
+	"JockeyLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {red}→ {olive}{2} {red}(Roikkuu reunalla)"
+	}
+
+	"JockeyJumpStop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Täydellinen{blue})."
+	}
+
+	"JockeySkeet"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Täydellinen{blue})."
+	}
+
+	"JockeySkeetAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), avustajana {olive}{4}{blue}."
+	}
+
+	"JockeySkeetHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"fi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), avustajana {olive}{4}{blue}."
+	}
+
+	"JockeySkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Täydellinen{blue})."
+	}
+
+	"JockeySkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"fi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), avustajana {olive}{5}{blue}."
+	}
+
+	"JockeySkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"fi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"fi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), avustajana {olive}{5}{blue}."
+	}
+
+	"SpecialPinClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, Pelastus: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearShove"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, Pelastus: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"fi"		"{olive}{1} {blue}Tappo → {olive}{2} {blue}({green}{3}{blue}), Pelastus: {olive}{4}{blue}."
+	}
+
+	"SpecialPinClearKillHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"fi"		"{olive}{1} {blue}Tappo → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), Pelastus: {olive}{4}{blue}."
+	}
+
+	"SmokerSpecialPinClearShot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"{olive}{1} {blue}→ {green}Clear {blue}(Laukaus) → {olive}{2} {blue}| Pelastus: {olive}{3}{blue}."
+	}
+
+	"SmokerSpecialPinClearCut"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"{olive}{1} {blue}→ {green}Clear {blue}(Leikattu) → {olive}{2} {blue}| Pelastus: {olive}{3}{blue}."
+	}
+
+	"SmokerTongueCut"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerTongueCutShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(Laukaus)."
+	}
+
+	"SmokerTongueCutWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"fi"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"SmokerSelfClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"fi"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearKillAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"fi"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), avustajana {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"fi"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"fi"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), avustajana {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearShove"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerSelfClearShoveAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, avustajana {olive}{3}{blue}."
+	}
+
+	"BoomerPopBot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, avustajana {olive}{3}{blue}."
+	}
+
+	"BoomerPopBotHeadshot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, avustajana {olive}{3}{blue}."
+	}
+
+	"BoomerPopPlayer"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"fi"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, avustajana {olive}{4}{blue}."
+	}
+
+	"BoomerPopPlayerHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"fi"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, avustajana {olive}{4}{blue}."
+	}
+
+	"BoomerVomitLandedSingle"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{olive}{1} {red}— Selviytyjät · Bile: {green}{2}{red}."
+	}
+
+	"BoomerVomitLandedMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{olive}{1} {red}— Selviytyjät · Bile: {green}{2}{red}."
+	}
+
+	"ChargerLevel"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+	}
+
+	"ChargerLevelClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Pelastus: {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, avustajana {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"fi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Pelastus: {olive}{3}{blue}, avustajana {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"ChargerLevelStatClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"fi"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Pelastus: {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"fi"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), avustajana {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
+		"fi"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Pelastus: {olive}{4}{blue}, avustajana {olive}{5}{blue}."
+	}
+
+	"ChargerLevelPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}Täydellinen{blue})."
+	}
+
+	"ChargerLevelPerfectClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Pelastus: {olive}{3}{blue} ({green}Täydellinen{blue})."
+	}
+
+	"ChargerBowl"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+	}
+
+	"ChargerBowlPair"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"ChargerBowlTeam"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{olive}{1} {green}Bowl {blue}→ {green}Koko tiimi{blue}."
+	}
+
+	"ChargerClawSummary"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"fi"		"{olive}{1} {blue}— Kynsi · Osumat: {green}{2} {blue}| {olive}{3}{blue}."
+	}
+
+	"SkillAssistSuffix"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{blue}, avustajana {olive}{1}{blue}."
+	}
+
+	"ChargerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {red}→ {olive}{2} {red}(Roikkuu reunalla)"
+	}
+
+	"ChargerDeathSetupIncap"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+	}
+
+	"TankLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {red}→ {olive}{2} {red}(Roikkuu reunalla)"
+	}
+
+	"CarAlarmTriggered"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{olive}{1} {blue}— {green}Autohälytin{blue}."
+	}
+
+	"CarAlarmHit"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Vaikutukset)."
+	}
+
+	"CarAlarmHitAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Vaikutukset) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmHitIndirect"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Välillinen osuma)."
+	}
+
+	"CarAlarmHitForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Välillinen osuma) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouched"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Yhteydenotto)."
+	}
+
+	"CarAlarmTouchedAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Yhteydenotto) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouchedIndirect"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Välillinen yhteys)."
+	}
+
+	"CarAlarmTouchedForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Välillinen yhteys) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosion"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Explosion)."
+	}
+
+	"CarAlarmExplosionAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Explosion) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosionIndirect"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Välillinen räjähdys)."
+	}
+
+	"CarAlarmExplosionForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}(Välillinen räjähdys) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmBoomer"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}← {olive}Boomer{blue}."
+	}
+
+	"CarAlarmBoomerAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {blue}— {green}Autohälytin {blue}← {olive}{2}{blue}."
+	}
+
+	"BunnyHopStreakSingle"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"fi"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Nopeus: {green}{3}{blue}."
+	}
+
+	"BunnyHopStreakMulti"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"fi"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Nopeus: {green}{3}{blue}."
+	}
+
+	"WitchCrown"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+	}
+
+	"WitchCrownPerfect"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}Täydellinen{blue})."
+	}
+
+	"WitchCrownAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), avustajana {olive}{3}{blue}."
+	}
+
+	"TankRockSkeet"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{olive}{1} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockSkeetMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockHit"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{olive}{1} {red}— Kiviosumat (Tank)."
+	}
+
+	"TankRockHitMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{olive}{1} {red}— Kiviosumat (Tank): {green}×{2}{red}."
+	}
+
+	"SpecialInfectedKillLead"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"{olive}{1} {blue}← {olive}{2} {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillLeadHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"{olive}{1} {blue}← {olive}{2} {green}Headshot {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillAssistHead"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{blue}, Avustus: {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"SpecialInfectedKillAssistTail"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{blue}, {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"BossTankHealthRemaining"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{blue}Tank {default}({olive}{1}{default}) — Terveyttä jäljellä: {green}{2}{default} HP."
+	}
+
+	"BossTankHealthRemainingTime"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"fi"		"{blue}Tank {default}({olive}{1}{default}) — Terveyttä jäljellä: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+	}
+
+	"BossTankHealthRemainingTimeRocks"
+	{
+		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
+		"fi"		"{blue}Tank {default}({olive}{1}{default}) — Terveyttä jäljellä: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Kivet {green}{4}/{5}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitle"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{blue}Vahinko {default}→ {blue}Tank {default}({olive}{1}{default}):"
+	}
+
+	"BossTankDamageTitleTime"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{blue}Vahinko {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitleTimeRocks"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"fi"		"{blue}Vahinko {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Kivet {green}{3}/{4}{blue}]{default}:"
+	}
+
+	"BossWitchHealthRemaining"
+	{
+		"#format"	"{1:d}"
+		"fi"		"{blue}Witch — Terveyttä jäljellä: {green}{1}{blue} HP."
+	}
+
+	"BossWitchHealthRemainingIncap"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{red}Witch → {olive}{1}{red} (Incap) | Terveyttä jäljellä: {green}{2}{red} HP."
+	}
+
+	"BossWitchDamageTitle"
+	{
+		"fi"		"{blue}Vahinko → Witch:"
+	}
+
+	"BossDamageEntry"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"fi"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3}"
+	}
+
+	"BossDamageEntryRockSkeet"
+	{
+		"#format"	"{1:d},{2:d},{3:s},{4:d}"
+		"fi"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {blue}[{green}Skeet-Rock {4}{blue}]"
+	}
+
+	"BossDamageEntryCrown"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"fi"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {green}(Crown){default}"
+	}
+
+	"BossWitchDamageCombined"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"fi"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {green}{3}"
+	}
+
+	"BossWitchDamageCombinedName"
+	{
+		"fi"		"Muut selviytyjät"
+	}
+
+	"WitchKilledByTank"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{blue}Tank {default}({olive}{1}{default}) — Tappo → {olive}Witch{blue}."
+	}
+
+	"WitchKilledByWorld"
+	{
+		"fi"		"{olive}Witch {blue}— Ympäristövahinkojen aiheuttamat kuolemat."
+	}
+
+	"SurvivorSkills"
+	{
+		"fi"		"Taitoja -- Selviytyjät"
+	}
+
+	"InfectedSkills"
+	{
+		"fi"		"Taitoja -- Tartunnan saaneet"
+	}
+
+	"SkillsModeContext"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"Käyttötila: {1} | Yhteenvetona: {2}"
+	}
+
+	"SkillsMode"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Käyttötila: {1}"
+	}
+
+	"SkillsMetric"
+	{
+		"fi"		"Stat"
+	}
+
+	"SkillsAI"
+	{
+		"fi"		"AI"
+	}
+
+	"MetricSkeets"
+	{
+		"fi"		"Skeets"
+	}
+
+	"MetricSkeetPerfect"
+	{
+		"fi"		"SkeetPerfect"
+	}
+
+	"MetricSkeetMelees"
+	{
+		"fi"		"SkeetMelees"
+	}
+
+	"MetricDeadstops"
+	{
+		"fi"		"Deadstops"
+	}
+
+	"MetricJockeyJumpStops"
+	{
+		"fi"		"JockeyJumpStops"
+	}
+
+	"MetricJockeySkeetMelees"
+	{
+		"fi"		"JockeySkeetMelees"
+	}
+
+	"MetricJockeySkeets"
+	{
+		"fi"		"JockeySkeets"
+	}
+
+	"MetricTongueCuts"
+	{
+		"fi"		"TongueCuts"
+	}
+
+	"MetricSmokerClears"
+	{
+		"fi"		"SmokerClears"
+	}
+
+	"MetricSpecialClears"
+	{
+		"fi"		"SpecialClears"
+	}
+
+	"MetricBoomerPops"
+	{
+		"fi"		"BoomerPops"
+	}
+
+	"MetricChargerLevels"
+	{
+		"fi"		"ChargerLevels"
+	}
+
+	"MetricLevelPerfect"
+	{
+		"fi"		"LevelPerfect"
+	}
+
+	"MetricWitchCrowns"
+	{
+		"fi"		"WitchCrowns"
+	}
+
+	"MetricTankRockSkeets"
+	{
+		"fi"		"TankRockSkeets"
+	}
+
+	"MetricBunnyHopStreaks"
+	{
+		"fi"		"BunnyHopStreaks"
+	}
+
+	"MetricCarAlarms"
+	{
+		"fi"		"Autohälytin"
+	}
+
+	"MetricSpecialInfectedKills"
+	{
+		"fi"		"SI · Tapot"
+	}
+
+	"MetricHunterPounces"
+	{
+		"fi"		"HunterPounces"
+	}
+
+	"MetricHunterPounceBest"
+	{
+		"fi"		"Hunter · Best"
+	}
+
+	"MetricJockeyPounces"
+	{
+		"fi"		"JockeyPounces"
+	}
+
+	"MetricJockeyPounceBest"
+	{
+		"fi"		"Jockey · Best"
+	}
+
+	"MetricJockeyLedgeHangs"
+	{
+		"fi"		"Jockey · Reuna"
+	}
+
+	"MetricSmokerLedgeHangs"
+	{
+		"fi"		"Smoker · Reuna"
+	}
+
+	"MetricBoomerVomit"
+	{
+		"fi"		"Boomer · Bile"
+	}
+
+	"MetricBoomerVomitTargets"
+	{
+		"fi"		"Boomer · Tavoitteet"
+	}
+
+	"MetricBoomerVomitPerfect"
+	{
+		"fi"		"Täydellinen"
+	}
+
+	"MetricBoomerVomitBest"
+	{
+		"fi"		"Boomer · Best"
+	}
+
+	"MetricChargerInstaKills"
+	{
+		"fi"		"ChargerInstaKills"
+	}
+
+	"MetricChargerDeathSetups"
+	{
+		"fi"		"ChargerDeathSetups"
+	}
+
+	"MetricChargerLedgeHangs"
+	{
+		"fi"		"Charger · Reuna"
+	}
+
+	"MetricChargerBowls"
+	{
+		"fi"		"ChargerBowls"
+	}
+
+	"MetricChargerBowlTargets"
+	{
+		"fi"		"Bowl · Tavoitteet"
+	}
+
+	"MetricChargerBowlBest"
+	{
+		"fi"		"Bowl · Best"
+	}
+
+	"MetricTankRockHits"
+	{
+		"fi"		"Kiviosumat"
+	}
+
+	"MetricTankLedgeHangs"
+	{
+		"fi"		"Tank · Reuna"
+	}
+
+	"GroupBosses"
+	{
+		"fi"		"[Tank / Witch]"
+	}
+
+	"GroupMisc"
+	{
+		"fi"		"[Muut]"
+	}
+
+	"WeaponNone"
+	{
+		"fi"		"Ei mitään"
+	}
+
+	"WeaponPistol"
+	{
+		"fi"		"Pistol"
+	}
+
+	"WeaponUzi"
+	{
+		"fi"		"Uzi"
+	}
+
+	"WeaponPump"
+	{
+		"fi"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"fi"		"Auto Shotgun"
+	}
+
+	"WeaponM16"
+	{
+		"fi"		"M-16"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"fi"		"Hunting Rifle"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"fi"		"Silenced SMG"
+	}
+
+	"WeaponChrome"
+	{
+		"fi"		"Chrome"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"fi"		"Desert Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"fi"		"Military Sniper"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"fi"		"SPAS Shotgun"
+	}
+
+	"WeaponFirstAidKit"
+	{
+		"fi"		"Ensimmäisen avun laatikko"
+	}
+
+	"WeaponMolotov"
+	{
+		"fi"		"Molotov"
+	}
+
+	"WeaponPipeBomb"
+	{
+		"fi"		"Pipe Bomb"
+	}
+
+	"WeaponPills"
+	{
+		"fi"		"Pillerit"
+	}
+
+	"WeaponGascan"
+	{
+		"fi"		"Bensakanisterit"
+	}
+
+	"WeaponPropaneTank"
+	{
+		"fi"		"Propaanipullo"
+	}
+
+	"WeaponOxygenTank"
+	{
+		"fi"		"Happipullo"
+	}
+
+	"WeaponMelee"
+	{
+		"fi"		"Melee"
+	}
+
+	"WeaponChainsaw"
+	{
+		"fi"		"Chainsaw"
+	}
+
+	"WeaponGrenadeLauncher"
+	{
+		"fi"		"Granaattilaukaisin"
+	}
+
+	"WeaponAmmoPack"
+	{
+		"fi"		"Ammuspakkaus"
+	}
+
+	"WeaponAdrenaline"
+	{
+		"fi"		"Adrenaliinia"
+	}
+
+	"WeaponDefibrillator"
+	{
+		"fi"		"Defib"
+	}
+
+	"WeaponBileBomb"
+	{
+		"fi"		"Bile Bomb"
+	}
+
+	"WeaponAK47"
+	{
+		"fi"		"AK-47"
+	}
+
+	"WeaponGnome"
+	{
+		"fi"		"Gnome"
+	}
+
+	"WeaponColaBottles"
+	{
+		"fi"		"Koolapulloissa"
+	}
+
+	"WeaponFireworks"
+	{
+		"fi"		"Ilotulitukset"
+	}
+
+	"WeaponIncendiaryAmmoPack"
+	{
+		"fi"		"Polttolaitokset"
+	}
+
+	"WeaponExplosiveAmmoPack"
+	{
+		"fi"		"räjähteet"
+	}
+
+	"WeaponMagnum"
+	{
+		"fi"		"Magnum"
+	}
+
+	"WeaponMP5"
+	{
+		"fi"		"MP5"
+	}
+
+	"WeaponSG552"
+	{
+		"fi"		"SG552"
+	}
+
+	"WeaponAWP"
+	{
+		"fi"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"fi"		"Scout"
+	}
+
+	"WeaponM60"
+	{
+		"fi"		"M60"
+	}
+
+	"WeaponTankClaw"
+	{
+		"fi"		"Tank · Kynsi"
+	}
+
+	"WeaponHunterClaw"
+	{
+		"fi"		"Hunter · Kynsi"
+	}
+
+	"WeaponChargerClaw"
+	{
+		"fi"		"Charger · Kynsi"
+	}
+
+	"WeaponBoomerClaw"
+	{
+		"fi"		"Boomer · Kynsi"
+	}
+
+	"WeaponSmokerClaw"
+	{
+		"fi"		"Smoker · Kynsi"
+	}
+
+	"WeaponSpitterClaw"
+	{
+		"fi"		"Spitter · Kynsi"
+	}
+
+	"WeaponJockeyClaw"
+	{
+		"fi"		"Jockey · Kynsi"
+	}
+
+	"WeaponMachinegun"
+	{
+		"fi"		"MG"
+	}
+
+	"WeaponVomit"
+	{
+		"fi"		"Bile"
+	}
+
+	"WeaponSplat"
+	{
+		"fi"		"Splat"
+	}
+
+	"WeaponPounce"
+	{
+		"fi"		"Pounce"
+	}
+
+	"WeaponLounge"
+	{
+		"fi"		"Charge"
+	}
+
+	"WeaponPull"
+	{
+		"fi"		"Pull"
+	}
+
+	"WeaponChoke"
+	{
+		"fi"		"Kuristaminen"
+	}
+
+	"WeaponRock"
+	{
+		"fi"		"Kivi"
+	}
+
+	"WeaponPhysics"
+	{
+		"fi"		"Physics"
+	}
+
+	"WeaponAmmo"
+	{
+		"fi"		"Ammukset"
+	}
+
+	"WeaponUpgradeItem"
+	{
+		"fi"		"Aseiden päivitys"
+	}
+
+	"WeaponUnknown"
+	{
+		"fi"		"Ase"
+	}
+
+	"SkillsInGame"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Käytä tätä komentoa pelissä: {1}."
+	}
+
+	"SkillsDisabled"
+	{
+		"fi"		"{red}Plugin: Pois käytöstä.{default}"
+	}
+
+	"SkillsOthers"
+	{
+		"fi"		"Muut"
+	}
+
+	"SkillsDisconnected"
+	{
+		"fi"		"Yhteys katkesi"
+	}
+
+	"SkillsMultiple"
+	{
+		"fi"		"Useat pelaajat"
+	}
+
+	"SkillsCustom"
+	{
+		"fi"		"Asiakaskohtaiset ryhmät"
+	}
+
+	"ChargerImpact"
+	{
+		"fi"		"Vaikutukset"
+	}
+
+	"ChargerSlam"
+	{
+		"fi"		"Slam"
+	}
+
+	"ChargerFall"
+	{
+		"fi"		"Syntymä"
+	}
+
+	"ChargerHeight"
+	{
+		"#format"	"{1:.0f}"
+		"fi"		"Korkeus: {1}"
+	}
+
+	"ChargerInstant"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"fi"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+	}
+
+	"ChargerInstantAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"fi"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, Avustus: {olive}{4}{red}."
+	}
+
+	"ModeNameUnknown"
+	{
+		"fi"		"Tuntematon"
+	}
+
+	"ModeNameVersus"
+	{
+		"fi"		"Versus"
+	}
+
+	"ModeNameSurvival"
+	{
+		"fi"		"Survival"
+	}
+
+	"ModeNameCoop"
+	{
+		"fi"		"Coop"
+	}
+
+	"ModeNameScavenge"
+	{
+		"fi"		"Scavenge"
+	}
+
+	"Tag2"
+	{
+		"fi"		"[{olive}★★{default}]"
+	}
+
+	"Tag3"
+	{
+		"fi"		"[{olive}★★★{default}]"
+	}
+}

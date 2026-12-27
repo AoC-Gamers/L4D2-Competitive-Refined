@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"no"		"[Info] Fjern gamle slagmerker i konsollen: r_removedecals"
+	}
+}

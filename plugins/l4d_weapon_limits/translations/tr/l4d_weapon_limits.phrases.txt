@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"{default}[{olive}Silah · Maksimum{default}]"
+	}
+
+	"Full"
+	{
+		"tr"		"Silah grubunun sınırına ulaştık: {green}%d{default}!"
+	}
+}

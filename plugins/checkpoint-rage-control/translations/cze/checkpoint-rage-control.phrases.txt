@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"cze"		"[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"cze"		"{red}Tank{default} — Ovládání (úkryt): {green}↓{default}."
+	}
+
+	"KeepFrustration"
+	{
+		"cze"		"{red}Tank{default} — Ovládání (úkryt): {green}⏸{default}."
+	}
+}

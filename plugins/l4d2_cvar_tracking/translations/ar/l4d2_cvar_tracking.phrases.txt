@@ -1,0 +1,112 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ar"		"[{olive}CVar Tracking{default}]"
+	}
+
+	"ForbiddenValue"
+	{
+		"ar"		"{olive}%N{default} — تمت إزالته من الخادم: {green}%s{default} = %s (%t)."
+	}
+
+	"UnavailableConVar"
+	{
+		"ar"		"{olive}%N{default} — تمت إزالتها من الخادم %s."
+	}
+
+	"KickForbiddenValue"
+	{
+		"ar"		"إعداد غير صحيح %s = %s"
+	}
+
+	"ExpectedValue"
+	{
+		"ar"		"القيمة المتوقعة: %s"
+	}
+
+	"AllowedRange"
+	{
+		"ar"		"المدى المسموح به: %s – %s"
+	}
+
+	"MinimumValue"
+	{
+		"ar"		"الحد الأدنى %s"
+	}
+
+	"MaximumValue"
+	{
+		"ar"		"الحد الأقصى %s"
+	}
+
+	"KickMissing"
+	{
+		"ar"		"متغير العميل المفقود: %s"
+	}
+
+	"KickProtected"
+	{
+		"ar"		"متغير العميل المحمي: %s"
+	}
+
+	"KickNotConVar"
+	{
+		"ar"		"العميل أبلغ عن أمر بدلاً من متغير: %s"
+	}
+
+	"RuleSummary"
+	{
+		"ar"		"القواعد: %d, %t. اطلع على وحدة التحكم للحصول على تفاصيل."
+	}
+
+	"Enabled"
+	{
+		"ar"		"مفعّل"
+	}
+
+	"Disabled"
+	{
+		"ar"		"معطّل"
+	}
+
+	"RuleDetails"
+	{
+		"ar"		"%s%s الإجراء: %s"
+	}
+
+	"AddUsage"
+	{
+		"ar"		"الاستخدام: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+	}
+
+	"RemoveUsage"
+	{
+		"ar"		"الاستخدام: sm_cvar_tracking_remove <cvar>"
+	}
+
+	"RuleExists"
+	{
+		"ar"		"%s — موجود بالفعل."
+	}
+
+	"InvalidRule"
+	{
+		"ar"		"القيود أو الإجراءات غير صالحة: %s."
+	}
+
+	"RuleAdded"
+	{
+		"ar"		"إضافة حتى إعادة تحميل المكون الإضافي: %s."
+	}
+
+	"RuleMissing"
+	{
+		"ar"		"لم يتم العثور على قاعدة: %s."
+	}
+
+	"RuleRemoved"
+	{
+		"ar"		"إزالة حتى إعادة تحميل المكون الإضافي: %s."
+	}
+}

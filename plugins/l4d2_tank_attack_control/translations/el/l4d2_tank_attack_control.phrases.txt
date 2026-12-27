@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Title"
+	{
+		"el"		"{blue}[{default}Tank · Βράχοι{blue}]"
+	}
+
+	"Reload"
+	{
+		"el"		"{olive}Γέμισμα{default}/{olive}!overhand{default} = {blue}Overhand ×2{default}"
+	}
+
+	"Use"
+	{
+		"el"		"{olive}Χρήση{default}/{olive}!underhand{default} = {blue}Underhand{default}"
+	}
+
+	"M2"
+	{
+		"el"		"{olive}M2{default}/{olive}!overonehand{default} = {blue}Overhand ×1{default}"
+	}
+}

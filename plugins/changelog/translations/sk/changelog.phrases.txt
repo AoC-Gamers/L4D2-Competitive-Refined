@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ViewChanges"
+	{
+		"#format"	"{1:s}"
+		"sk"		"{blue}[{green}ChangeLog{blue}]{default} Záznam zmien: {blue}{1}"
+	}
+}

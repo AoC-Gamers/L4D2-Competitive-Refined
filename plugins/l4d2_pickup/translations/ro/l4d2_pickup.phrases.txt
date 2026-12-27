@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"ro"		"{blue}[{default}ItemSwitch{blue}] {default}Schimbă la arma de corp la preluare: {blue}Dezactivat"
+	}
+
+	"SwitchOn"
+	{
+		"ro"		"{blue}[{default}ItemSwitch{blue}] {default}Schimbă la arma de corp la preluare: {blue}Activat"
+	}
+}

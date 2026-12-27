@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"cze"		"[{green}!{default}]"
+	}
+
+	"VotingNotEnabled"
+	{
+		"cze"		"Hlasování začíná po {olive}40 s{default}."
+	}
+
+	"NotConsoleVote"
+	{
+		"cze"		"[!] Přidejte se k hře a hlasujte."
+	}
+
+	"NotSpectatorVote"
+	{
+		"cze"		"{olive}Diváci nemohou hlasovat{default}."
+	}
+}

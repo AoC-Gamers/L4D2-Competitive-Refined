@@ -1,0 +1,1479 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"el"		"[{olive}Skill{default}]"
+	}
+
+	"Tag1"
+	{
+		"el"		"[{olive}★{default}]"
+	}
+
+	"SkillsSummaryHeader"
+	{
+		"#format"	"{1:s}"
+		"el"		"Δεξιότητες σε αυτόν τον χάρτη — {olive}{1}{default}:"
+	}
+
+	"SkillsSummaryEmpty"
+	{
+		"#format"	"{1:s}"
+		"el"		"Καμία δεξιότητα δεν καταγράφεται σε αυτόν τον χάρτη — {olive}{1}{default}."
+	}
+
+	"SkillsComparableTableUnavailable"
+	{
+		"el"		"Δεν υπάρχει σύγκριση για αυτή την ομάδα."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"el"		"Η πληροφορία στάλθηκε στην κονσόλα σας."
+	}
+
+	"SkillsStatsUsage"
+	{
+		"el"		"Χρήση: sm_skills_stats <surv|infect|all>"
+	}
+
+	"SkillsLabelSkeet"
+	{
+		"el"		"Skeet"
+	}
+
+	"SkillsLabelSkeetMelee"
+	{
+		"el"		"Skeet-Melee"
+	}
+
+	"SkillsLabelDeadstop"
+	{
+		"el"		"Deadstop"
+	}
+
+	"SkillsLabelPop"
+	{
+		"el"		"Pop"
+	}
+
+	"SkillsLabelLevel"
+	{
+		"el"		"Level"
+	}
+
+	"SkillsLabelCrown"
+	{
+		"el"		"Crown"
+	}
+
+	"SkillsLabelTongueCut"
+	{
+		"el"		"TongueCut"
+	}
+
+	"SkillsLabelSelfClear"
+	{
+		"el"		"SelfClear"
+	}
+
+	"SkillsLabelInstaKill"
+	{
+		"el"		"InstaKill"
+	}
+
+	"SkillsLabelDeathSetup"
+	{
+		"el"		"DeathSetup"
+	}
+
+	"SkillsLabelPinClear"
+	{
+		"el"		"PinClear"
+	}
+
+	"SkillsLabelBHop"
+	{
+		"el"		"BHop"
+	}
+
+	"SkillsLabelHunterHighPounce"
+	{
+		"el"		"HunterHP"
+	}
+
+	"SkillsLabelJockeyHighLeap"
+	{
+		"el"		"JockeyHL"
+	}
+
+	"SkillsLabelVomit"
+	{
+		"el"		"Vomit"
+	}
+
+	"SkillsLabelCarAlarm"
+	{
+		"el"		"CarAlarm"
+	}
+
+	"SkillsLabelRockSkeet"
+	{
+		"el"		"Skeet-Rock"
+	}
+
+	"SkillsLabelBowl"
+	{
+		"el"		"Bowl"
+	}
+
+	"SkillsLabelJumpStop"
+	{
+		"el"		"JumpStop"
+	}
+
+	"SkillsLabelJockeySkeetMelee"
+	{
+		"el"		"JockeySM"
+	}
+
+	"SkillsLabelJockeySkeet"
+	{
+		"el"		"JockeySkeet"
+	}
+
+	"ShoveAttempt"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+	}
+
+	"SkeetSingleShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), με βοήθεια από {olive}{5}{blue}."
+	}
+
+	"SkeetMultiShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), με βοήθεια από {olive}{5}{blue}."
+	}
+
+	"SkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"SkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Τέλειο{blue})."
+	}
+
+	"SkeetMeleeStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"SkeetMeleeStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"el"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), με βοήθεια από {olive}{4}{blue}."
+	}
+
+	"HunterSkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Τέλειο{blue})."
+	}
+
+	"HunterSkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"el"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), με βοήθεια από {olive}{5}{blue}."
+	}
+
+	"HunterSkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"el"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), με βοήθεια από {olive}{5}{blue}."
+	}
+
+	"PerfectSkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Τέλειο{blue})."
+	}
+
+	"PerfectSkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Τέλειο{blue})."
+	}
+
+	"HunterDeadstop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+	}
+
+	"HunterHighPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"el"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, Υψόμετρο: {green}{4}{red})."
+	}
+
+	"HunterIncapPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"el"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — Ο στόχος έχει ήδη πέσει {red}({green}{3} Dmg{red}, Υψόμετρο: {green}{4}{red})."
+	}
+
+	"JockeyHighLeap"
+	{
+		"#format"	"{1:s},{2:s},{3:.0f}"
+		"el"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(Υψόμετρο: {green}{3}{red})."
+	}
+
+	"SmokerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {red}→ {olive}{2} {red}(Κρέμεται)"
+	}
+
+	"JockeyLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {red}→ {olive}{2} {red}(Κρέμεται)"
+	}
+
+	"JockeyJumpStop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Τέλειο{blue})."
+	}
+
+	"JockeySkeet"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Τέλειο{blue})."
+	}
+
+	"JockeySkeetAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), με βοήθεια από {olive}{4}{blue}."
+	}
+
+	"JockeySkeetHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"el"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), με βοήθεια από {olive}{4}{blue}."
+	}
+
+	"JockeySkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Τέλειο{blue})."
+	}
+
+	"JockeySkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), με βοήθεια από {olive}{5}{blue}."
+	}
+
+	"JockeySkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"el"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"el"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), με βοήθεια από {olive}{5}{blue}."
+	}
+
+	"SpecialPinClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, Διάσωση: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearShove"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, Διάσωση: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"el"		"{olive}{1} {blue}Εξόντωση → {olive}{2} {blue}({green}{3}{blue}), Διάσωση: {olive}{4}{blue}."
+	}
+
+	"SpecialPinClearKillHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"el"		"{olive}{1} {blue}Εξόντωση → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), Διάσωση: {olive}{4}{blue}."
+	}
+
+	"SmokerSpecialPinClearShot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"{olive}{1} {blue}→ {green}Clear {blue}(Βολή) → {olive}{2} {blue}| Διάσωση: {olive}{3}{blue}."
+	}
+
+	"SmokerSpecialPinClearCut"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"{olive}{1} {blue}→ {green}Clear {blue}(Κόψιμο) → {olive}{2} {blue}| Διάσωση: {olive}{3}{blue}."
+	}
+
+	"SmokerTongueCut"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerTongueCutShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(Βολή)."
+	}
+
+	"SmokerTongueCutWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"el"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"SmokerSelfClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"el"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearKillAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"el"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), με βοήθεια από {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"el"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"el"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), με βοήθεια από {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearShove"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerSelfClearShoveAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, με βοήθεια από {olive}{3}{blue}."
+	}
+
+	"BoomerPopBot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, με βοήθεια από {olive}{3}{blue}."
+	}
+
+	"BoomerPopBotHeadshot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, με βοήθεια από {olive}{3}{blue}."
+	}
+
+	"BoomerPopPlayer"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"el"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, με βοήθεια από {olive}{4}{blue}."
+	}
+
+	"BoomerPopPlayerHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"el"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, με βοήθεια από {olive}{4}{blue}."
+	}
+
+	"BoomerVomitLandedSingle"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{olive}{1} {red}— Επιζώντες · Bile: {green}{2}{red}."
+	}
+
+	"BoomerVomitLandedMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{olive}{1} {red}— Επιζώντες · Bile: {green}{2}{red}."
+	}
+
+	"ChargerLevel"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+	}
+
+	"ChargerLevelClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Διάσωση: {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, με βοήθεια από {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"el"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Διάσωση: {olive}{3}{blue}, με βοήθεια από {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"ChargerLevelStatClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"el"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Διάσωση: {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"el"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), με βοήθεια από {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
+		"el"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Διάσωση: {olive}{4}{blue}, με βοήθεια από {olive}{5}{blue}."
+	}
+
+	"ChargerLevelPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}Τέλειο{blue})."
+	}
+
+	"ChargerLevelPerfectClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Διάσωση: {olive}{3}{blue} ({green}Τέλειο{blue})."
+	}
+
+	"ChargerBowl"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+	}
+
+	"ChargerBowlPair"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"ChargerBowlTeam"
+	{
+		"#format"	"{1:s}"
+		"el"		"{olive}{1} {green}Bowl {blue}→ {green}Όλη η ομάδα{blue}."
+	}
+
+	"ChargerClawSummary"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"el"		"{olive}{1} {blue}— Νύχι · Επιτυχίες: {green}{2} {blue}| {olive}{3}{blue}."
+	}
+
+	"SkillAssistSuffix"
+	{
+		"#format"	"{1:s}"
+		"el"		"{blue}, με βοήθεια από {olive}{1}{blue}."
+	}
+
+	"ChargerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {red}→ {olive}{2} {red}(Κρέμεται)"
+	}
+
+	"ChargerDeathSetupIncap"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+	}
+
+	"TankLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {red}→ {olive}{2} {red}(Κρέμεται)"
+	}
+
+	"CarAlarmTriggered"
+	{
+		"#format"	"{1:s}"
+		"el"		"{olive}{1} {blue}— {green}Συναγερμός αυτοκινήτου{blue}."
+	}
+
+	"CarAlarmHit"
+	{
+		"#format"	"{1:s}"
+		"el"		"{olive}{1} {blue}— {green}Συναγερμός αυτοκινήτου {blue}(Επιπτώσεις)."
+	}
+
+	"CarAlarmHitAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {blue}— {green}Συναγερμός αυτοκινήτου {blue}(Επιπτώσεις) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmHitIndirect"
+	{
+		"#format"	"{1:s}"
+		"el"		"{olive}{1} {blue}— {green}Συναγερμός αυτοκινήτου {blue}(Άμεσο χτύπημα)."
+	}
+
+	"CarAlarmHitForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {blue}— {green}Συναγερμός αυτοκινήτου {blue}(Άμεσο χτύπημα) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouched"
+	{
+		"#format"	"{1:s}"
+		"el"		"{olive}{1} {blue}— {green}Συναγερμός αυτοκινήτου {blue}(Επικοινωνία)."
+	}
+
+	"CarAlarmTouchedAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {blue}— {green}Συναγερμός αυτοκινήτου {blue}(Επικοινωνία) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouchedIndirect"
+	{
+		"#format"	"{1:s}"
+		"el"		"{olive}{1} {blue}— {green}Συναγερμός αυτοκινήτου {blue}(Έμμεση επαφή)."
+	}
+
+	"CarAlarmTouchedForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {blue}— {green}Συναγερμός αυτοκινήτου {blue}(Έμμεση επαφή) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosion"
+	{
+		"#format"	"{1:s}"
+		"el"		"{olive}{1} {blue}— {green}Συναγερμός αυτοκινήτου {blue}(Explosion)."
+	}
+
+	"CarAlarmExplosionAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {blue}— {green}Συναγερμός αυτοκινήτου {blue}(Explosion) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosionIndirect"
+	{
+		"#format"	"{1:s}"
+		"el"		"{olive}{1} {blue}— {green}Συναγερμός αυτοκινήτου {blue}(Άμεση έκρηξη)."
+	}
+
+	"CarAlarmExplosionForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {blue}— {green}Συναγερμός αυτοκινήτου {blue}(Άμεση έκρηξη) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmBoomer"
+	{
+		"#format"	"{1:s}"
+		"el"		"{olive}{1} {blue}— {green}Συναγερμός αυτοκινήτου {blue}← {olive}Boomer{blue}."
+	}
+
+	"CarAlarmBoomerAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {blue}— {green}Συναγερμός αυτοκινήτου {blue}← {olive}{2}{blue}."
+	}
+
+	"BunnyHopStreakSingle"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"el"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Ταχύτητα: {green}{3}{blue}."
+	}
+
+	"BunnyHopStreakMulti"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"el"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Ταχύτητα: {green}{3}{blue}."
+	}
+
+	"WitchCrown"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+	}
+
+	"WitchCrownPerfect"
+	{
+		"#format"	"{1:s}"
+		"el"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}Τέλειο{blue})."
+	}
+
+	"WitchCrownAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), με βοήθεια από {olive}{3}{blue}."
+	}
+
+	"TankRockSkeet"
+	{
+		"#format"	"{1:s}"
+		"el"		"{olive}{1} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockSkeetMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockHit"
+	{
+		"#format"	"{1:s}"
+		"el"		"{olive}{1} {red}— Χτυπήματα με βράχο (Tank)."
+	}
+
+	"TankRockHitMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{olive}{1} {red}— Χτυπήματα με βράχο (Tank): {green}×{2}{red}."
+	}
+
+	"SpecialInfectedKillLead"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"{olive}{1} {blue}← {olive}{2} {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillLeadHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"{olive}{1} {blue}← {olive}{2} {green}Headshot {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillAssistHead"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{blue}, Ασίστ: {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"SpecialInfectedKillAssistTail"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{blue}, {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"BossTankHealthRemaining"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{blue}Tank {default}({olive}{1}{default}) — Υπόλοιπη ζωή: {green}{2}{default} HP."
+	}
+
+	"BossTankHealthRemainingTime"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"el"		"{blue}Tank {default}({olive}{1}{default}) — Υπόλοιπη ζωή: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+	}
+
+	"BossTankHealthRemainingTimeRocks"
+	{
+		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
+		"el"		"{blue}Tank {default}({olive}{1}{default}) — Υπόλοιπη ζωή: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Βράχοι {green}{4}/{5}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitle"
+	{
+		"#format"	"{1:s}"
+		"el"		"{blue}Ζημιά {default}→ {blue}Tank {default}({olive}{1}{default}):"
+	}
+
+	"BossTankDamageTitleTime"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{blue}Ζημιά {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitleTimeRocks"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"el"		"{blue}Ζημιά {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Βράχοι {green}{3}/{4}{blue}]{default}:"
+	}
+
+	"BossWitchHealthRemaining"
+	{
+		"#format"	"{1:d}"
+		"el"		"{blue}Witch — Υπόλοιπη ζωή: {green}{1}{blue} HP."
+	}
+
+	"BossWitchHealthRemainingIncap"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{red}Witch → {olive}{1}{red} (Incap) | Υπόλοιπη ζωή: {green}{2}{red} HP."
+	}
+
+	"BossWitchDamageTitle"
+	{
+		"el"		"{blue}Ζημιά → Witch:"
+	}
+
+	"BossDamageEntry"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"el"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3}"
+	}
+
+	"BossDamageEntryRockSkeet"
+	{
+		"#format"	"{1:d},{2:d},{3:s},{4:d}"
+		"el"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {blue}[{green}Skeet-Rock {4}{blue}]"
+	}
+
+	"BossDamageEntryCrown"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"el"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {green}(Crown){default}"
+	}
+
+	"BossWitchDamageCombined"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"el"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {green}{3}"
+	}
+
+	"BossWitchDamageCombinedName"
+	{
+		"el"		"Άλλοι επιζώντες"
+	}
+
+	"WitchKilledByTank"
+	{
+		"#format"	"{1:s}"
+		"el"		"{blue}Tank {default}({olive}{1}{default}) — Εξόντωση → {olive}Witch{blue}."
+	}
+
+	"WitchKilledByWorld"
+	{
+		"el"		"{olive}Witch {blue}— Σκοτώθηκαν από περιβαλλοντική βλάβη."
+	}
+
+	"SurvivorSkills"
+	{
+		"el"		"Ικανότητες -- Επιζώντες"
+	}
+
+	"InfectedSkills"
+	{
+		"el"		"Ικανότητες -- Μολυσμένοι"
+	}
+
+	"SkillsModeContext"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"Τρόπος: {1} | Περιεχόμενο: {2}"
+	}
+
+	"SkillsMode"
+	{
+		"#format"	"{1:s}"
+		"el"		"Τρόπος: {1}"
+	}
+
+	"SkillsMetric"
+	{
+		"el"		"Stat"
+	}
+
+	"SkillsAI"
+	{
+		"el"		"AI"
+	}
+
+	"MetricSkeets"
+	{
+		"el"		"Skeets"
+	}
+
+	"MetricSkeetPerfect"
+	{
+		"el"		"SkeetPerfect"
+	}
+
+	"MetricSkeetMelees"
+	{
+		"el"		"SkeetMelees"
+	}
+
+	"MetricDeadstops"
+	{
+		"el"		"Deadstops"
+	}
+
+	"MetricJockeyJumpStops"
+	{
+		"el"		"JockeyJumpStops"
+	}
+
+	"MetricJockeySkeetMelees"
+	{
+		"el"		"JockeySkeetMelees"
+	}
+
+	"MetricJockeySkeets"
+	{
+		"el"		"JockeySkeets"
+	}
+
+	"MetricTongueCuts"
+	{
+		"el"		"TongueCuts"
+	}
+
+	"MetricSmokerClears"
+	{
+		"el"		"SmokerClears"
+	}
+
+	"MetricSpecialClears"
+	{
+		"el"		"SpecialClears"
+	}
+
+	"MetricBoomerPops"
+	{
+		"el"		"BoomerPops"
+	}
+
+	"MetricChargerLevels"
+	{
+		"el"		"ChargerLevels"
+	}
+
+	"MetricLevelPerfect"
+	{
+		"el"		"LevelPerfect"
+	}
+
+	"MetricWitchCrowns"
+	{
+		"el"		"WitchCrowns"
+	}
+
+	"MetricTankRockSkeets"
+	{
+		"el"		"TankRockSkeets"
+	}
+
+	"MetricBunnyHopStreaks"
+	{
+		"el"		"BunnyHopStreaks"
+	}
+
+	"MetricCarAlarms"
+	{
+		"el"		"Συναγερμός αυτοκινήτου"
+	}
+
+	"MetricSpecialInfectedKills"
+	{
+		"el"		"SI · Εξοντώσεις"
+	}
+
+	"MetricHunterPounces"
+	{
+		"el"		"HunterPounces"
+	}
+
+	"MetricHunterPounceBest"
+	{
+		"el"		"Hunter · Best"
+	}
+
+	"MetricJockeyPounces"
+	{
+		"el"		"JockeyPounces"
+	}
+
+	"MetricJockeyPounceBest"
+	{
+		"el"		"Jockey · Best"
+	}
+
+	"MetricJockeyLedgeHangs"
+	{
+		"el"		"Jockey · Άκρη"
+	}
+
+	"MetricSmokerLedgeHangs"
+	{
+		"el"		"Smoker · Άκρη"
+	}
+
+	"MetricBoomerVomit"
+	{
+		"el"		"Boomer · Bile"
+	}
+
+	"MetricBoomerVomitTargets"
+	{
+		"el"		"Boomer · Στόχοι"
+	}
+
+	"MetricBoomerVomitPerfect"
+	{
+		"el"		"Τέλειο"
+	}
+
+	"MetricBoomerVomitBest"
+	{
+		"el"		"Boomer · Best"
+	}
+
+	"MetricChargerInstaKills"
+	{
+		"el"		"ChargerInstaKills"
+	}
+
+	"MetricChargerDeathSetups"
+	{
+		"el"		"ChargerDeathSetups"
+	}
+
+	"MetricChargerLedgeHangs"
+	{
+		"el"		"Charger · Άκρη"
+	}
+
+	"MetricChargerBowls"
+	{
+		"el"		"ChargerBowls"
+	}
+
+	"MetricChargerBowlTargets"
+	{
+		"el"		"Bowl · Στόχοι"
+	}
+
+	"MetricChargerBowlBest"
+	{
+		"el"		"Bowl · Best"
+	}
+
+	"MetricTankRockHits"
+	{
+		"el"		"Χτυπήματα με βράχο"
+	}
+
+	"MetricTankLedgeHangs"
+	{
+		"el"		"Tank · Άκρη"
+	}
+
+	"GroupBosses"
+	{
+		"el"		"[Tank / Witch]"
+	}
+
+	"GroupMisc"
+	{
+		"el"		"[Άλλα]"
+	}
+
+	"WeaponNone"
+	{
+		"el"		"Κανένα"
+	}
+
+	"WeaponPistol"
+	{
+		"el"		"Pistol"
+	}
+
+	"WeaponUzi"
+	{
+		"el"		"Uzi"
+	}
+
+	"WeaponPump"
+	{
+		"el"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"el"		"Auto Shotgun"
+	}
+
+	"WeaponM16"
+	{
+		"el"		"M-16"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"el"		"Hunting Rifle"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"el"		"Silenced SMG"
+	}
+
+	"WeaponChrome"
+	{
+		"el"		"Chrome"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"el"		"Desert Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"el"		"Military Sniper"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"el"		"SPAS Shotgun"
+	}
+
+	"WeaponFirstAidKit"
+	{
+		"el"		"Κιτ πρώτων βοηθειών"
+	}
+
+	"WeaponMolotov"
+	{
+		"el"		"Molotov"
+	}
+
+	"WeaponPipeBomb"
+	{
+		"el"		"Pipe Bomb"
+	}
+
+	"WeaponPills"
+	{
+		"el"		"Χάπια"
+	}
+
+	"WeaponGascan"
+	{
+		"el"		"Μπιτόνια"
+	}
+
+	"WeaponPropaneTank"
+	{
+		"el"		"Κύλινδρο προπανίου"
+	}
+
+	"WeaponOxygenTank"
+	{
+		"el"		"Κύλινδρο οξυγόνου"
+	}
+
+	"WeaponMelee"
+	{
+		"el"		"Melee"
+	}
+
+	"WeaponChainsaw"
+	{
+		"el"		"Chainsaw"
+	}
+
+	"WeaponGrenadeLauncher"
+	{
+		"el"		"Αεροβόλο"
+	}
+
+	"WeaponAmmoPack"
+	{
+		"el"		"Πακέτο πυρομαχικών"
+	}
+
+	"WeaponAdrenaline"
+	{
+		"el"		"Αδρεναλίνη"
+	}
+
+	"WeaponDefibrillator"
+	{
+		"el"		"Defib"
+	}
+
+	"WeaponBileBomb"
+	{
+		"el"		"Bile Bomb"
+	}
+
+	"WeaponAK47"
+	{
+		"el"		"AK-47"
+	}
+
+	"WeaponGnome"
+	{
+		"el"		"Gnome"
+	}
+
+	"WeaponColaBottles"
+	{
+		"el"		"Μπουκάλια κόλας"
+	}
+
+	"WeaponFireworks"
+	{
+		"el"		"Πυροτεχνία"
+	}
+
+	"WeaponIncendiaryAmmoPack"
+	{
+		"el"		"Πυροβολιστικά πυρομαχικά"
+	}
+
+	"WeaponExplosiveAmmoPack"
+	{
+		"el"		"Εκρηκτικά πυρομαχικά"
+	}
+
+	"WeaponMagnum"
+	{
+		"el"		"Magnum"
+	}
+
+	"WeaponMP5"
+	{
+		"el"		"MP5"
+	}
+
+	"WeaponSG552"
+	{
+		"el"		"SG552"
+	}
+
+	"WeaponAWP"
+	{
+		"el"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"el"		"Scout"
+	}
+
+	"WeaponM60"
+	{
+		"el"		"M60"
+	}
+
+	"WeaponTankClaw"
+	{
+		"el"		"Tank · Νύχι"
+	}
+
+	"WeaponHunterClaw"
+	{
+		"el"		"Hunter · Νύχι"
+	}
+
+	"WeaponChargerClaw"
+	{
+		"el"		"Charger · Νύχι"
+	}
+
+	"WeaponBoomerClaw"
+	{
+		"el"		"Boomer · Νύχι"
+	}
+
+	"WeaponSmokerClaw"
+	{
+		"el"		"Smoker · Νύχι"
+	}
+
+	"WeaponSpitterClaw"
+	{
+		"el"		"Spitter · Νύχι"
+	}
+
+	"WeaponJockeyClaw"
+	{
+		"el"		"Jockey · Νύχι"
+	}
+
+	"WeaponMachinegun"
+	{
+		"el"		"MG"
+	}
+
+	"WeaponVomit"
+	{
+		"el"		"Bile"
+	}
+
+	"WeaponSplat"
+	{
+		"el"		"Splat"
+	}
+
+	"WeaponPounce"
+	{
+		"el"		"Pounce"
+	}
+
+	"WeaponLounge"
+	{
+		"el"		"Charge"
+	}
+
+	"WeaponPull"
+	{
+		"el"		"Pull"
+	}
+
+	"WeaponChoke"
+	{
+		"el"		"Στραγγαλισμός"
+	}
+
+	"WeaponRock"
+	{
+		"el"		"Βράχος"
+	}
+
+	"WeaponPhysics"
+	{
+		"el"		"Physics"
+	}
+
+	"WeaponAmmo"
+	{
+		"el"		"Πυρομαχικά"
+	}
+
+	"WeaponUpgradeItem"
+	{
+		"el"		"Αναβάθμιση όπλου"
+	}
+
+	"WeaponUnknown"
+	{
+		"el"		"Όπλο"
+	}
+
+	"SkillsInGame"
+	{
+		"#format"	"{1:s}"
+		"el"		"Χρησιμοποιήστε αυτή την εντολή στο παιχνίδι: {1}."
+	}
+
+	"SkillsDisabled"
+	{
+		"el"		"{red}Plugin: Ανενεργό.{default}"
+	}
+
+	"SkillsOthers"
+	{
+		"el"		"Άλλα"
+	}
+
+	"SkillsDisconnected"
+	{
+		"el"		"Αποσυνδέθηκε"
+	}
+
+	"SkillsMultiple"
+	{
+		"el"		"Πολλαπλούς παίκτες"
+	}
+
+	"SkillsCustom"
+	{
+		"el"		"Προσαρμοσμένες ομάδες"
+	}
+
+	"ChargerImpact"
+	{
+		"el"		"Επιπτώσεις"
+	}
+
+	"ChargerSlam"
+	{
+		"el"		"Slam"
+	}
+
+	"ChargerFall"
+	{
+		"el"		"Έπεσε"
+	}
+
+	"ChargerHeight"
+	{
+		"#format"	"{1:.0f}"
+		"el"		"Υψόμετρο: {1}"
+	}
+
+	"ChargerInstant"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+	}
+
+	"ChargerInstantAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"el"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, Ασίστ: {olive}{4}{red}."
+	}
+
+	"ModeNameUnknown"
+	{
+		"el"		"Άγνωστο"
+	}
+
+	"ModeNameVersus"
+	{
+		"el"		"Versus"
+	}
+
+	"ModeNameSurvival"
+	{
+		"el"		"Survival"
+	}
+
+	"ModeNameCoop"
+	{
+		"el"		"Coop"
+	}
+
+	"ModeNameScavenge"
+	{
+		"el"		"Scavenge"
+	}
+
+	"Tag2"
+	{
+		"el"		"[{olive}★★{default}]"
+	}
+
+	"Tag3"
+	{
+		"el"		"[{olive}★★★{default}]"
+	}
+}

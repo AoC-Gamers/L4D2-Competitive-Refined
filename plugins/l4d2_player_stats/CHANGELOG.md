@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.9 — 2026-12-26
+
+- Add 27 languages for all 199 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 1.2.8 — 2026-12-26
 
 - Use the console viewer’s language for round duration and MVP damage.

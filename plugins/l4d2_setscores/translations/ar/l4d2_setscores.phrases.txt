@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"ar"		"لا يمكن تغيير النتيجة إلا قبل بدء الجولة (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"ar"		"الاستخدام: sm_setscores <الناجون> <المصابون>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"ar"		"لا يمكن للمشاهدين التصويت على النتائج."
+	}
+
+	"TooFewPlayers"
+	{
+		"ar"		"لا أستطيع بدء التصويت ليس هناك ما يكفي من اللاعبين."
+	}
+
+	"VoteUnavailable"
+	{
+		"ar"		"النتيجة — التصويت غير متاح حالياً."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"ar"		"{default}النتيجة: {olive}{1} {default}({green}الناجون{default}) - {olive}{2} {default}({green}المصابون{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ar"		"{default}تصويت · النتيجة: {olive}{1} {default}({green}الناجون{default}) - {olive}{2} {default}({green}المصابون{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ar"		"غيّر النتيجة: {1} - {2}؟"
+	}
+
+	"ScorePass"
+	{
+		"ar"		"تحديث النتائج…"
+	}
+}

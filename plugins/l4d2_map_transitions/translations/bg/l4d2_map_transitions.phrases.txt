@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"MapTransition"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}[MT]{default} Смяна на карта: {blue}{1}{default} → {blue}{2}"
+	}
+}

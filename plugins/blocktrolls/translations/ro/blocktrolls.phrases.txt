@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ro"		"[{green}!{default}]"
+	}
+
+	"VotingNotEnabled"
+	{
+		"ro"		"Votul se deschide după {olive}40 s{default}."
+	}
+
+	"NotConsoleVote"
+	{
+		"ro"		"[!] Alătură-te jocului pentru a vota."
+	}
+
+	"NotSpectatorVote"
+	{
+		"ro"		"{olive}Spectatorii nu pot vota{default}."
+	}
+}

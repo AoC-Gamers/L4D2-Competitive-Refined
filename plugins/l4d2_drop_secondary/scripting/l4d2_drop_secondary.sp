@@ -31,7 +31,7 @@ public Plugin myinfo =
 {
 	name = "L4D2 Drop Secondary",
 	author = "Sir, ProjectSky (Initial Plugin by Jahze & Visor)",
-	version = "1.1.4",
+	version = "1.1.5",
 	description = "Testing Purposes"
 }
 

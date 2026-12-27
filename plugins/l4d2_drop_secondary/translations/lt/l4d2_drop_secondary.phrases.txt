@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"lt"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}Klaida{default} — Negaliu identifikuoti artimo mūšio ginklo scenarijus. pranešti apie tai įskiepiui autorius."
+	}
+}

@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ru"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"ru"		"Scavenge — Голосование (Раунд): Выкл"
+	}
+
+	"IsScavengeMode"
+	{
+		"ru"		"Эта команда доступна только в Scavenge."
+	}
+
+	"RoundsEquals"
+	{
+		"ru"		"Раунд ×: %d"
+	}
+
+	"GameMode"
+	{
+		"ru"		"Эта команда доступна только в Scavenge."
+	}
+
+	"InvalidRounds"
+	{
+		"ru"		"Недействительное количество раундов (1, 3, 5)."
+	}
+
+	"VoteSpect"
+	{
+		"ru"		"Зрители не могут голосовать за количество раундов."
+	}
+
+	"VoteInProgress"
+	{
+		"ru"		"Голосование уже идет."
+	}
+
+	"MatchInProgress"
+	{
+		"ru"		"Вы не можете начать голосование во время матча."
+	}
+
+	"Question"
+	{
+		"ru"		"Изменить количество пуль → %d?"
+	}
+
+	"VotePassed"
+	{
+		"ru"		"Изменение количества пуль…"
+	}
+
+	"MatchRestarted"
+	{
+		"ru"		"Матч возобновляется в: {blue}%d{default}"
+	}
+}

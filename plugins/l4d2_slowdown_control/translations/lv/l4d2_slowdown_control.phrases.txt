@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"WaterReduced"
+	{
+		"lv"		"{olive}Tank{default} — Ūdens cīnās mazāk."
+	}
+
+	"WaterRestored"
+	{
+		"lv"		"{olive}Gaisa kustība ir normāla{default}."
+	}
+}

@@ -1,0 +1,43 @@
+"Phrases"
+{
+	"HoldoutStart"
+	{
+		"#format"	"{1:i},{2:i}"
+		"lt"		"{default}Holdout — Renginio pradžia (Bonusas: {green}{1}{default} / {olive}{2}{default} s)"
+	}
+
+	"HoldoutTotal"
+	{
+		"#format"	"{1:i},{2:i}"
+		"lt"		"{default}Holdout — Bonusas: {green}{1}{default}/{olive}{2}{default}."
+	}
+
+	"NoHoldout"
+	{
+		"lt"		"Holdout: Šį kartą nieko nebus."
+	}
+
+	"HoldoutRunning"
+	{
+		"#format"	"{1:i},{2:i},{3:i},{4:i}"
+		"lt"		"{green}{1}{default}/{olive}{2}{default} [{green}{3}{default}/{olive}{4}{default} s]."
+	}
+
+	"HoldoutOver"
+	{
+		"#format"	"{1:i},{2:i}"
+		"lt"		"{green}{1}{default}/{olive}{2}{default} [Renginys baigtas]."
+	}
+
+	"HoldoutPending"
+	{
+		"#format"	"{1:i},{2:i}"
+		"lt"		"{green}{1}{default}/{olive}{2}{default} [Dar neprasidėjo]."
+	}
+
+	"HoldoutStatus"
+	{
+		"#format"	"{1:s}"
+		"lt"		"Holdout — Bonusas: {1}"
+	}
+}

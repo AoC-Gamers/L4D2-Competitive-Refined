@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"WitchBonus"
+	{
+		"#format"	"{1:d}"
+		"sk"		"Witch — Body udelené za zabitie: {olive}{1}{default}!"
+	}
+}

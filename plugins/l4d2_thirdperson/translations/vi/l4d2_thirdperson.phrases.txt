@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"Camera"
+	{
+		"vi"		"Quan điểm của người thứ ba"
+	}
+}

@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"nl"		"[{green}!{default}]"
+	}
+
+	"VotingNotEnabled"
+	{
+		"nl"		"De stemming begint na {olive}40 s{default}."
+	}
+
+	"NotConsoleVote"
+	{
+		"nl"		"[!] Doe mee om te stemmen."
+	}
+
+	"NotSpectatorVote"
+	{
+		"nl"		"{olive}Toeschouwers mogen niet stemmen{default}."
+	}
+}

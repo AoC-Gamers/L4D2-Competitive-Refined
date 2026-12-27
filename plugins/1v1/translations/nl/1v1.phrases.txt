@@ -1,0 +1,24 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"nl"		"[{olive}1v1{default}]"
+	}
+
+	"HealthRemaining"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"nl"		"{red}{1}{default} ({green}{2}{default}) — Resterende HP: {olive}{3}{default} HP"
+	}
+
+	"HealthRemainingAI"
+	{
+		"#format"	"{1:s},{2:d}"
+		"nl"		"{blue}[{default}BOT{blue}]{default} {green}{1}{default} — Resterende HP: {olive}{2}{default} HP"
+	}
+
+	"UMad"
+	{
+		"nl"		"Maak je niet druk…"
+	}
+}

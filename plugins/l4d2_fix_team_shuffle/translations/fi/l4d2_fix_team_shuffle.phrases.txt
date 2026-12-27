@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"[{olive}!{default}]"
+	}
+
+	"WrongTeamDuringOrganization"
+	{
+		"fi"		"{green}Joukkueita muodostetaan{default}. Pysy katsojan tilassa."
+	}
+
+	"TeamsOrganizationFinished"
+	{
+		"fi"		"{green}Tiimien järjestämisen aika on kulunut{default}."
+	}
+
+	"WaitingForSurvivorsList"
+	{
+		"fi"		"Kadonneet pelaajat ({blue}Selviytyjät{default}): {blue}%s{default}."
+	}
+
+	"WaitingForInfectedList"
+	{
+		"fi"		"Kadonneet pelaajat ({red}Tartunnan saaneet{default}): {red}%s{default}."
+	}
+
+	"MissingSurvivorsAfterOrganization"
+	{
+		"fi"		"Pelaajat ovat yhä kateissa ({blue}Selviytyjät{default}): {blue}%s{default}."
+	}
+
+	"MissingInfectedAfterOrganization"
+	{
+		"fi"		"Pelaajat ovat yhä kateissa ({red}Tartunnan saaneet{default}): {red}%s{default}."
+	}
+}

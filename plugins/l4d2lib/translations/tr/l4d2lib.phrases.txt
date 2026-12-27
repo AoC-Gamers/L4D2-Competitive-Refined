@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"tr"		"[MI] MapInfo: Kullanılamıyor."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"tr"		"[MI] Güncellenmiş: {1}."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"tr"		"[MI] Kurtarılamıyor: {1}."
+	}
+
+	"PositionInGame"
+	{
+		"tr"		"Bu komut konumunuzu kaydeder."
+	}
+
+	"PointLocation"
+	{
+		"tr"		"[MI] İlk yardım çantalarına gidin ve yer türünü belirtin: start_point / end_point"
+	}
+
+	"StartDistance"
+	{
+		"tr"		"[MI] İlk yardım çantasından birkaç adım uzaklaşın ve mesafe ayarlamak için komutu tekrarlayın (start_dist)."
+	}
+
+	"EndDistance"
+	{
+		"tr"		"[MI] Güvenli odanın en uzak noktasına git ve mesafeyi ayarlamak için komutu tekrarla (end_dist)."
+	}
+
+	"PointType"
+	{
+		"tr"		"Konum türünü belirtin: start_point, end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"tr"		"[MI] Güvenli odanın en uzak noktasına git ve mesafeyi ayarlamak için komutu tekrarla (start_extra_dist)."
+	}
+}

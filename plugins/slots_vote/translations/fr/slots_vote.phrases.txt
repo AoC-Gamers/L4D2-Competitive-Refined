@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fr"		"{blue}[{default}Slots{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"fr"		"[Slots] Tu dois être dans le jeu."
+	}
+
+	"LimitSlotsAbove"
+	{
+		"fr"		"Limite de joueurs (max): {olive}%i{default}."
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"fr"		"{olive}{1}{default} — Limite de joueurs: {blue}{2}{default}"
+	}
+
+	"RequiredPlayers"
+	{
+		"fr"		"Il faut au moins autant de places que de joueurs requis."
+	}
+
+	"SlotsUsage"
+	{
+		"fr"		"Utilisation: {olive}!slots{default} <{olive}Numéro{default}> {blue}|{default} Exemple: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"fr"		"Les spectateurs ne peuvent pas voter."
+	}
+
+	"LimitSlots"
+	{
+		"fr"		"Limite de joueurs → %s?"
+	}
+
+	"CannotBeStarted"
+	{
+		"fr"		"Le vote n'est pas disponible."
+	}
+
+	"LimitingSlots"
+	{
+		"fr"		"Limite de joueurs…"
+	}
+}

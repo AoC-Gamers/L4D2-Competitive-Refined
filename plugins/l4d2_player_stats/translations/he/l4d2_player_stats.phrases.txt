@@ -1,0 +1,1063 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"he"		"[{olive}Stats{default}]"
+	}
+
+	"PinDamageReport"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"he"		"נזק → {red}{1}{default} ({2}): {green}{3}{default}."
+	}
+
+	"StatsUnavailable"
+	{
+		"he"		"אין עדיין נתונים סטטיסטיים לסיבוב."
+	}
+
+	"CompetitiveCommandOnly"
+	{
+		"he"		"זמין רק במצב זה: Versus / Scavenge."
+	}
+
+	"RoundSnapshotUnavailable"
+	{
+		"he"		"אין נתונים שמורים לסיבוב."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"he"		"המידע נשלח לקונסולה שלך."
+	}
+
+	"HelpHeader"
+	{
+		"he"		"==== L4D2 Player Stats — עזרה ===="
+	}
+
+	"HelpCoreOnly"
+	{
+		"he"		"PlayerStats — פקודות עיקריות:"
+	}
+
+	"HelpCommandMVPCurrent"
+	{
+		"he"		"sm_stats_mvp - MVP · סיבוב."
+	}
+
+	"HelpCommandMVPRank"
+	{
+		"he"		"sm_stats_rank - הדירוג שלך והצילום העולמי."
+	}
+
+	"HelpCommandMVPAcc"
+	{
+		"he"		"sm_stats_acc - דיוק (סיבוב)."
+	}
+
+	"HelpCommandMVPUtils"
+	{
+		"he"		"sm_stats_utils - Molotov / Bile / Pipe."
+	}
+
+	"HelpCommandMVPItems"
+	{
+		"he"		"sm_stats_items - סיבוב · פריט."
+	}
+
+	"HelpCommandMVPSupport"
+	{
+		"he"		"sm_stats_support - תמיכה בקבוצה בסיבוב הזה."
+	}
+
+	"HelpCommandMVPScavenge"
+	{
+		"he"		"sm_stats_scavenge - Scavenge · סיבוב (ניקוד, זמן)."
+	}
+
+	"HelpCommandMVPInfect"
+	{
+		"he"		"sm_stats_infect - SI · Pins / Support."
+	}
+
+	"HelpCommandMVPTank"
+	{
+		"he"		"sm_stats_tank - Tank · נזק, זמן."
+	}
+
+	"HelpCommandMVPHelp"
+	{
+		"he"		"sm_stats_help - הראה את העזרה הזאת בקונסולה."
+	}
+
+	"HelpOptionalSeries"
+	{
+		"he"		"תוסף אופציונלי: l4d2_player_stats_series (sm_stats_series)."
+	}
+
+	"ModeNameUnknown"
+	{
+		"he"		"לא ידוע"
+	}
+
+	"ModeNameCoop"
+	{
+		"he"		"Coop"
+	}
+
+	"ModeNameVersus"
+	{
+		"he"		"Versus"
+	}
+
+	"ModeNameScavenge"
+	{
+		"he"		"Scavenge"
+	}
+
+	"ModeNameSurvival"
+	{
+		"he"		"Survival"
+	}
+
+	"RoundMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"he"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}נזק → SI [{green}{3}%%{blue}]"
+	}
+
+	"RoundMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"he"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (הריגות) [{green}{3}%%{blue}]."
+	}
+
+	"RoundLVPFF"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"he"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"RoundNoFF"
+	{
+		"he"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+	}
+
+	"RoundMVPInfected"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+	}
+
+	"RoundSupportInfected"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"he"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} נזק חומצה."
+	}
+
+	"YourRankDamage"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"he"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} נזק [{green}{3}%%{blue}]."
+	}
+
+	"YourRankCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"he"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (הריגות) [{green}{3}%%{blue}]."
+	}
+
+	"YourRankFF"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"he"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"HistoryTitleCampaignMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"he"		"{1} - Campaign -- ניסיונות {2} -- {3}"
+	}
+
+	"HistoryTitleCampaignAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{1} - Campaign -- ניסיונות {2} -- כל המפות"
+	}
+
+	"HistoryTitleSeriesMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"he"		"{1} - סיבוב · מיומנויות -- סדרה {2} -- {3}"
+	}
+
+	"HistoryTitleSeriesAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{1} - סיבוב · מיומנויות -- סדרה {2} -- כל המפות"
+	}
+
+	"HistoryTitleScavengeMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"he"		"{1} - Scavenge · זמן -- Match {2} -- {3}"
+	}
+
+	"HistoryTitleScavengeAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{1} - Scavenge · זמן -- Match {2} -- כל המפות"
+	}
+
+	"HistoryTitleSurvivalMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"he"		"{1} - Survival · ניסיונות · מיומנויות -- Set {2} -- {3}"
+	}
+
+	"HistoryTitleSurvivalAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{1} - Survival · ניסיונות · מיומנויות -- Set {2} -- כל המפות"
+	}
+
+	"HistoryTitleSessionMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"he"		"{1} - סיבוב · מיומנויות -- הפעלה {2} -- {3}"
+	}
+
+	"HistoryTitleSessionAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{1} - סיבוב · מיומנויות -- הפעלה {2} -- כל המפות"
+	}
+
+	"HistorySummaryCampaign"
+	{
+		"#format"	"{1:d}"
+		"he"		"רשומות קמפיין: {1}"
+	}
+
+	"HistorySummarySeries"
+	{
+		"#format"	"{1:d}"
+		"he"		"סדרה · סיבוב: {1}"
+	}
+
+	"HistorySummaryScavenge"
+	{
+		"#format"	"{1:d}"
+		"he"		"Scavenge · חצי משחקים: {1}"
+	}
+
+	"HistorySummarySurvival"
+	{
+		"#format"	"{1:d},{2:s}"
+		"he"		"Survival · ניסיונות: {1} | הזמן הטוב ביותר: {2}"
+	}
+
+	"HistorySummaryGeneric"
+	{
+		"#format"	"{1:d}"
+		"he"		"רישומי היסטוריה: {1}"
+	}
+
+	"HistoryCampaignScore"
+	{
+		"#format"	"{1:d},{2:d}"
+		"he"		"ציון הקמפיין A/B: {1} / {2}"
+	}
+
+	"PanelTitleAccuracyStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{1} - דיוק -- סיבוב {2}"
+	}
+
+	"PanelLegendAccuracyHitsShotsPercent"
+	{
+		"he"		"עזרה: פגיעות/יריות %"
+	}
+
+	"PanelTitleMolotovStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{1} - Molotov -- סיבוב {2}"
+	}
+
+	"PanelTitleBileStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{1} - Bile -- סיבוב {2}"
+	}
+
+	"PanelTitlePipeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{1} - Pipe Bomb -- סיבוב {2}"
+	}
+
+	"PanelTitleInfectedGrab"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{1} - SI · Pins -- סיבוב {2}"
+	}
+
+	"PanelTotalsInfectedGrab"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"he"		"סכומים: DMG {1} | שפות {2} | Pins {3}"
+	}
+
+	"PanelTitleInfectedSupport"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{1} - SI · תמיכה -- סיבוב {2}"
+	}
+
+	"PanelTitleSiKillAssistBreakdown"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{1} - SI · הריגות/סיוע -- סיבוב {2}"
+	}
+
+	"PanelTitleBossDamageDetail"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{1} - נזק → Tank/Witch -- סיבוב {2}"
+	}
+
+	"PanelTotalsInfectedSupport"
+	{
+		"#format"	"{1:d},{2:d}"
+		"he"		"סכומים: Boomer · פגיעות {1} | נזק חומצה {2}"
+	}
+
+	"PanelTitleTankStats"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"he"		"{1} - Tank · הפעלה {3} -- סיבוב {2}"
+	}
+
+	"PanelTotalsTank"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"he"		"סכומים: DMG {1} | Incaps {2} | מיתות {3}"
+	}
+
+	"PanelTitleConsumableStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{1} - מוצרי צריכה -- סיבוב {2}"
+	}
+
+	"PanelTitleSupportStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{1} - תמיכה -- סיבוב {2}"
+	}
+
+	"PanelTitleScavengeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{1} - Scavenge -- סיבוב {2}"
+	}
+
+	"PanelTitleGlobalRank"
+	{
+		"#format"	"{1:s}"
+		"he"		"{1} - דירוג עולמי"
+	}
+
+	"PanelGlobalRankPlayer"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"שחקן: {1} | סיבוב {2}"
+	}
+
+	"PanelTitleRound"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"{1} - סיבוב {2}"
+	}
+
+	"PanelTitleRoundTank"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"he"		"{1} - סיבוב {2} | Tank x{3}"
+	}
+
+	"PanelTitleRoundWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"he"		"{1} - סיבוב {2} | Witch x{3}"
+	}
+
+	"PanelTitleRoundTankWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:d}"
+		"he"		"{1} - סיבוב {2} | Tank x{3} | Witch x{4}"
+	}
+
+	"PanelTotalsCombat"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"he"		"סכומים: Dmg {1} | SI K# {2} | CI# {3} | FF dmg {4}"
+	}
+
+	"PanelTotalsMolotov"
+	{
+		"#format"	"{1:d},{2:d}"
+		"he"		"סכומים: זריקות {1} | זומבים שהוצתו {2}"
+	}
+
+	"PanelTotalsBile"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"he"		"סכומים: זריקות {1} | שחקנים · Bile {2} | Tank · Bile {3}"
+	}
+
+	"PanelTotalsPipe"
+	{
+		"#format"	"{1:d}"
+		"he"		"סכומים: זריקות {1}"
+	}
+
+	"PanelTotalsConsumables"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"he"		"סכומים: כדורים# {1} | Adr# {2} | Kits# {3} | Defib# {4}"
+	}
+
+	"PanelTotalsSupport"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"he"		"סכומים: ריפויים# {1} | הקמות# {2} | הצלה# {3}"
+	}
+
+	"PanelTotalsScavenge"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"he"		"סכומים: נמזגו {1} | הופלו {2} | הושמדו {3}"
+	}
+
+	"PanelScavengeGoal"
+	{
+		"#format"	"{1:d}"
+		"he"		"מטרה: {1}"
+	}
+
+	"PanelScavengeHalfFirst"
+	{
+		"he"		"מחצית ראשונה"
+	}
+
+	"PanelScavengeHalfSecond"
+	{
+		"he"		"מחצית שנייה"
+	}
+
+	"PanelScavengeOvertimeYes"
+	{
+		"he"		"הארכה: כן"
+	}
+
+	"PanelScavengeOvertimeNo"
+	{
+		"he"		"הארכה: לא"
+	}
+
+	"PanelScavengeScoreTiedYes"
+	{
+		"he"		"תיקו: כן"
+	}
+
+	"PanelScavengeScoreTiedNo"
+	{
+		"he"		"תיקו: לא"
+	}
+
+	"PanelSupportHeals"
+	{
+		"he"		"ריפויים"
+	}
+
+	"PanelSupportRevives"
+	{
+		"he"		"הקמות"
+	}
+
+	"PanelSupportRescues"
+	{
+		"he"		"הצלה"
+	}
+
+	"PanelRoundDuration"
+	{
+		"#format"	"{1:s}"
+		"he"		"סיבוב · זמן: {1}"
+	}
+
+	"PanelMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"he"		"CI MVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelFFLVPNone"
+	{
+		"he"		"FF LVP: אין"
+	}
+
+	"PanelFFLVP"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"he"		"FF LVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"he"		"MVP SI: {1} — {2} נזק → SI [{3}%%]"
+	}
+
+	"ColumnRound"
+	{
+		"he"		"סיבוב"
+	}
+
+	"ColumnRun"
+	{
+		"he"		"ניסיונות"
+	}
+
+	"ColumnMap"
+	{
+		"he"		"מפה"
+	}
+
+	"ColumnTime"
+	{
+		"he"		"זמן"
+	}
+
+	"ColumnSIKills"
+	{
+		"he"		"SI K"
+	}
+
+	"ColumnCommon"
+	{
+		"he"		"CI · הריגות"
+	}
+
+	"ColumnSpecialInfected"
+	{
+		"he"		"נגועים מיוחדים"
+	}
+
+	"ColumnCommonInfected"
+	{
+		"he"		"נגועים רגילים"
+	}
+
+	"ColumnFriendlyFire"
+	{
+		"he"		"אש ידידותית"
+	}
+
+	"PanelLegendDamageKill"
+	{
+		"he"		"עזרה: DMG/הריגות"
+	}
+
+	"PanelLegendSiDamageKillBossDamageShots"
+	{
+		"he"		"עזרה: SI=DMG/הריגות, Tank/Witch=DMG/יריות"
+	}
+
+	"PanelLegendBossDamageHit"
+	{
+		"he"		"עזרה: Tank/Witch=DMG/פגיעות"
+	}
+
+	"PanelLegendDamageShots"
+	{
+		"he"		"עזרה: DMG/יריות"
+	}
+
+	"PanelLegendDamageKillAssistDamage"
+	{
+		"he"		"עזרה: DMG/הריגות/סיוע·DMG"
+	}
+
+	"ColumnDeaths"
+	{
+		"he"		"מיתות"
+	}
+
+	"ColumnIncaps"
+	{
+		"he"		"Incaps"
+	}
+
+	"ColumnKits"
+	{
+		"he"		"ערכות עזרה ראשונה"
+	}
+
+	"ColumnPills"
+	{
+		"he"		"כדורים"
+	}
+
+	"ColumnRestarts"
+	{
+		"he"		"פתיחה מחדש"
+	}
+
+	"ColumnPlayer"
+	{
+		"he"		"שחקן"
+	}
+
+	"ColumnAI"
+	{
+		"he"		"AI"
+	}
+
+	"ColumnMetric"
+	{
+		"he"		"Stat"
+	}
+
+	"ColumnCount"
+	{
+		"he"		"זריקות"
+	}
+
+	"ColumnTotal"
+	{
+		"he"		"סך הכל"
+	}
+
+	"ColumnPoured"
+	{
+		"he"		"נמזגו"
+	}
+
+	"ColumnDropped"
+	{
+		"he"		"הופלו"
+	}
+
+	"ColumnDestroyed"
+	{
+		"he"		"הושמדו"
+	}
+
+	"ColumnIgnited"
+	{
+		"he"		"זומבים שהוצתו"
+	}
+
+	"ColumnSmoker"
+	{
+		"he"		"Smoker"
+	}
+
+	"ColumnHunter"
+	{
+		"he"		"Hunter"
+	}
+
+	"ColumnJockey"
+	{
+		"he"		"Jockey"
+	}
+
+	"ColumnCharger"
+	{
+		"he"		"Charger"
+	}
+
+	"ColumnTongues"
+	{
+		"he"		"Smoker · Pull"
+	}
+
+	"ColumnPounces"
+	{
+		"he"		"Pounces"
+	}
+
+	"ColumnRides"
+	{
+		"he"		"Jockey · Ride"
+	}
+
+	"ColumnBoomerHits"
+	{
+		"he"		"Boomer פגיעות"
+	}
+
+	"ColumnSpit"
+	{
+		"he"		"Spit"
+	}
+
+	"ColumnShotgun"
+	{
+		"he"		"Shotgun"
+	}
+
+	"ColumnSmgRifle"
+	{
+		"he"		"SMG/Rf"
+	}
+
+	"ColumnSmgGroup"
+	{
+		"he"		"SMGs"
+	}
+
+	"ColumnRifleGroup"
+	{
+		"he"		"Rifles"
+	}
+
+	"ColumnSniper"
+	{
+		"he"		"Sniper"
+	}
+
+	"ColumnPistol"
+	{
+		"he"		"Pistol"
+	}
+
+	"ColumnShotgunTotal"
+	{
+		"he"		"סך הכל · Shotgun"
+	}
+
+	"ColumnSmgTotal"
+	{
+		"he"		"סך הכל · SMG"
+	}
+
+	"ColumnRifleTotal"
+	{
+		"he"		"סך הכל · Rifles"
+	}
+
+	"ColumnSniperTotal"
+	{
+		"he"		"סך הכל · Sniper"
+	}
+
+	"ColumnPistolTotal"
+	{
+		"he"		"סך הכל · Pistol"
+	}
+
+	"ColumnMolo"
+	{
+		"he"		"Molo"
+	}
+
+	"ColumnPipe"
+	{
+		"he"		"Pipe"
+	}
+
+	"ColumnBile"
+	{
+		"he"		"Bile"
+	}
+
+	"ColumnIgn"
+	{
+		"he"		"Ign"
+	}
+
+	"ColumnPlayers"
+	{
+		"he"		"שחקנים · Bile"
+	}
+
+	"ColumnTank"
+	{
+		"he"		"Tank"
+	}
+
+	"ColumnTanksBiled"
+	{
+		"he"		"Tank · Bile"
+	}
+
+	"ColumnAdr"
+	{
+		"he"		"Adr"
+	}
+
+	"ColumnDefib"
+	{
+		"he"		"Defib"
+	}
+
+	"ColumnHeals"
+	{
+		"he"		"ריפויים"
+	}
+
+	"ColumnRev"
+	{
+		"he"		"הקמות"
+	}
+
+	"ColumnResc"
+	{
+		"he"		"הצלה"
+	}
+
+	"ColumnDamage"
+	{
+		"he"		"DMG"
+	}
+
+	"ColumnDamageShort"
+	{
+		"he"		"Dmg"
+	}
+
+	"ColumnSI"
+	{
+		"he"		"SI"
+	}
+
+	"ColumnWitch"
+	{
+		"he"		"Witch"
+	}
+
+	"ColumnCI"
+	{
+		"he"		"CI"
+	}
+
+	"ColumnFF"
+	{
+		"he"		"FF"
+	}
+
+	"ColumnWipe"
+	{
+		"he"		"Wipe"
+	}
+
+	"ColumnPunches"
+	{
+		"he"		"Punch"
+	}
+
+	"ColumnRocks"
+	{
+		"he"		"סלעים"
+	}
+
+	"ColumnHittables"
+	{
+		"he"		"Hittables"
+	}
+
+	"ColumnSIRank"
+	{
+		"he"		"SI Rank"
+	}
+
+	"ColumnCIRank"
+	{
+		"he"		"CI Rank"
+	}
+
+	"ColumnFFRank"
+	{
+		"he"		"FF Rank"
+	}
+
+	"DuelOnly"
+	{
+		"he"		"1v1 — דיווחים מנותקים במצב זה."
+	}
+
+	"DuelHelp"
+	{
+		"he"		"!skeets - 1v1: הריגות, Skeets, Deadstops, דיוק."
+	}
+
+	"DuelTagKills"
+	{
+		"he"		"{green}הריגות{default}:"
+	}
+
+	"DuelTagSkeet"
+	{
+		"he"		"{green}Skeet{default}:"
+	}
+
+	"DuelTagAcc"
+	{
+		"he"		"{green}דיוק{default}:"
+	}
+
+	"DuelDamageKillsCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"he"		"{olive}{1}{default} נזק | {olive}{2}{default} הריגות | {olive}{3}{default} CI"
+	}
+
+	"DuelDamageKills"
+	{
+		"#format"	"{1:d},{2:d}"
+		"he"		"{olive}{1}{default} נזק | {olive}{2}{default} הריגות"
+	}
+
+	"DuelKillsCommon"
+	{
+		"#format"	"{1:d},{2:d}"
+		"he"		"{olive}{1}{default} הריגות | {olive}{2}{default} CI"
+	}
+
+	"DuelKills"
+	{
+		"#format"	"{1:d}"
+		"he"		"{olive}{1}{default} הריגות"
+	}
+
+	"DuelSkeets"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"he"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+	}
+
+	"DuelShots"
+	{
+		"#format"	"{1:d}"
+		"he"		"כל הזריקות ({blue}{1}%%{default})"
+	}
+
+	"DuelPellets"
+	{
+		"#format"	"{1:d}"
+		"he"		" | Shotgun ({blue}{1}%%{default})"
+	}
+
+	"DuelMelee"
+	{
+		"#format"	"{1:d}"
+		"he"		" | melee ({blue}{1}%%{default})"
+	}
+
+	"DuelNoShots"
+	{
+		"he"		"לא נורו יריות"
+	}
+
+	"WeaponUnknown"
+	{
+		"he"		"לא ידוע"
+	}
+
+	"WeaponPump"
+	{
+		"he"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"he"		"Auto Shotgun"
+	}
+
+	"WeaponChrome"
+	{
+		"he"		"Chrome"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"he"		"SPAS Shotgun"
+	}
+
+	"WeaponUzi"
+	{
+		"he"		"Uzi"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"he"		"Silenced SMG"
+	}
+
+	"WeaponMP5"
+	{
+		"he"		"MP5"
+	}
+
+	"WeaponM16"
+	{
+		"he"		"M-16"
+	}
+
+	"WeaponAK47"
+	{
+		"he"		"AK-47"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"he"		"Desert Rifle"
+	}
+
+	"WeaponSG552"
+	{
+		"he"		"SG552"
+	}
+
+	"WeaponM60"
+	{
+		"he"		"M60"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"he"		"Hunting Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"he"		"Military Sniper"
+	}
+
+	"WeaponAWP"
+	{
+		"he"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"he"		"Scout"
+	}
+
+	"WeaponPistol"
+	{
+		"he"		"Pistol"
+	}
+
+	"WeaponMagnum"
+	{
+		"he"		"Magnum"
+	}
+}

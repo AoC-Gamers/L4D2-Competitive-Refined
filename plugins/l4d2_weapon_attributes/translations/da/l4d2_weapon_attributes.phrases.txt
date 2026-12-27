@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"da"		"Du har ikke adgang til denne kommando."
+	}
+
+	"AttributesUsage"
+	{
+		"da"		"Brug: sm_weapon_attributes [Våben]."
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"da"		"{blue}[{default}Melee · {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"da"		"{blue}[{default}Våben · {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"da"		"Ugyldigt våbennavn: {1}."
+	}
+
+	"Damage"
+	{
+		"da"		"Skade"
+	}
+
+	"Bullets"
+	{
+		"da"		"Kugler"
+	}
+
+	"Clip Size"
+	{
+		"da"		"Magasinkapacitet"
+	}
+
+	"Default Clip"
+	{
+		"da"		"Standardmagasinstørrelse"
+	}
+
+	"Bucket"
+	{
+		"da"		"Våbenplads"
+	}
+
+	"Tier"
+	{
+		"da"		"Våben (Tier)"
+	}
+
+	"Max player speed"
+	{
+		"da"		"Maksimal spillerhastighed"
+	}
+
+	"Spread per shot"
+	{
+		"da"		"Spredning / Skud"
+	}
+
+	"Max spread"
+	{
+		"da"		"Spredning (max)"
+	}
+
+	"Spread decay"
+	{
+		"da"		"Spredning ↓ / s"
+	}
+
+	"Min ducking spread"
+	{
+		"da"		"Spredning (min, på hug)"
+	}
+
+	"Min standing spread"
+	{
+		"da"		"Spredning (min, stående)"
+	}
+
+	"Min in air spread"
+	{
+		"da"		"Spredning (min, i luften)"
+	}
+
+	"Max movement spread"
+	{
+		"da"		"Spredning (max, i bevægelse)"
+	}
+
+	"Penetration num layers"
+	{
+		"da"		"Antal gennemtrængte lag"
+	}
+
+	"Penetration power"
+	{
+		"da"		"Penetrationsevne"
+	}
+
+	"Penetration max dist"
+	{
+		"da"		"Maksimal indtrængningsafstand"
+	}
+
+	"Char penetration max dist"
+	{
+		"da"		"Maksimal indtrængningsafstand gennem tegn"
+	}
+
+	"Range"
+	{
+		"da"		"Rækkevidde"
+	}
+
+	"Range modifier"
+	{
+		"da"		"Rækkevidde (×)"
+	}
+
+	"Cycle time"
+	{
+		"da"		"Tiden mellem skudene"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"da"		"Spredning ↕"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"da"		"Spredning ↔"
+	}
+
+	"Vertical punch"
+	{
+		"da"		"Rekyl ↕"
+	}
+
+	"Horizontal punch"
+	{
+		"da"		"Rekyl ↔"
+	}
+
+	"Gain range"
+	{
+		"da"		"Rækkevidde (+)"
+	}
+
+	"Reload duration"
+	{
+		"da"		"Genlad · Tid"
+	}
+
+	"Tank damage multiplier"
+	{
+		"da"		"Tank · Skadesmultiplikator"
+	}
+
+	"Reload duration multiplier"
+	{
+		"da"		"Omladningstidsgænger"
+	}
+
+	"Damage flags"
+	{
+		"da"		"Skade (flags)"
+	}
+
+	"Rumble effect"
+	{
+		"da"		"Vibrationsvirkning"
+	}
+
+	"Decapitates"
+	{
+		"da"		"Kan halshugge"
+	}
+
+	"Refire delay"
+	{
+		"da"		"Forsinkelse mellem skud"
+	}
+
+	"Weapon idle time"
+	{
+		"da"		"Væbnetid i tomgang"
+	}
+
+	"AttrTrue"
+	{
+		"da"		"Ja"
+	}
+
+	"AttrFalse"
+	{
+		"da"		"Nej"
+	}
+}

@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"th"		"{red}Plugin: ปิด{default}"
+	}
+
+	"NoConsole"
+	{
+		"th"		"คําสั่งนี้ไม่สามารถใช้ได้จากคอนโซลเซอร์เวอร์."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"th"		"Confogl: {red}ไม่สามารถใช้ได้{default}."
+	}
+
+	"CedaGame"
+	{
+		"th"		"คําสั่งนี้ถูกปิดระหว่างการแข่งขัน ({red}cedapug{default})."
+	}
+
+	"Title_Match"
+	{
+		"th"		"เลือกโหมดเกม:"
+	}
+
+	"Title_Config"
+	{
+		"th"		"การคัดเลือก %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"th"		"ไม่พบการตั้งค่าสําหรับโหมดนี้."
+	}
+
+	"NoSpec"
+	{
+		"th"		"ผู้ชมไม่สามารถเริ่มการลงคะแนน."
+	}
+
+	"MatchLoaded"
+	{
+		"th"		"โหลดโหมดเกมนี้ไว้แล้ว!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"th"		"ไม่สามารถเริ่มการโหวตได้. {red}ไม่พอนักเตะ{default} ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"th"		"Confogl — โหลดการตั้งค่า '%s'?"
+	}
+
+	"VoteInProgress"
+	{
+		"th"		"{red}การโหวตกําลังดําเนินอยู่{default}. กรุณารอ: {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"th"		"โหมดเกม — กำลังโหลด…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"th"		"{red}ยังไม่ได้โหลดโหมดเกม{default}."
+	}
+
+	"PlayersConnecting"
+	{
+		"th"		"ไม่สามารถเริ่มการโหวตได้ ผู้เล่นกําลังเชื่อมต่อ."
+	}
+
+	"Title_OffConfogl"
+	{
+		"th"		"ปิดการทํางาน Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"th"		"Confogl — กำลังปิดการตั้งค่า…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"th"		"Confogl — เปลี่ยนการตั้งค่า → '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"th"		"เปลี่ยนโหมดเกมแล้ว…"
+	}
+
+	"VIPOnly"
+	{
+		"th"		"{green}1v1{default} — เก็บไว้สําหรับนักพนัน VIP"
+	}
+
+	"MatchVoteDesc"
+	{
+		"th"		"โหวต\n{blue}โหมดเกม{default}: {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"th"		"ย้อนกลับ"
+	}
+
+	"PanelClose"
+	{
+		"th"		"ออก"
+	}
+
+	"VIPNotAvailable"
+	{
+		"th"		"VIP: {red}โหมดไม่พร้อม{default}."
+	}
+}

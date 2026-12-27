@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ViewChanges"
+	{
+		"#format"	"{1:s}"
+		"el"		"{blue}[{green}ChangeLog{blue}]{default} Ημερολόγιο αλλαγών: {blue}{1}"
+	}
+}

@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"ru"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— Удалён за мошенничество (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"ru"		"Удалён за мошенничество."
+	}
+
+	"TextureMissing"
+	{
+		"ru"		"Отсутствующая переменная клиента: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"ru"		"Недопустимое значение mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"ru"		"Ваш клиент блокирует запросы для mat_texture_list."
+	}
+}

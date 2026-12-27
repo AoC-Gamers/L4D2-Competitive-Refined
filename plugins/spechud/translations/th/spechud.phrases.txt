@@ -1,0 +1,373 @@
+"Phrases"
+{
+	"on"
+	{
+		"th"		"{blue}เปิด{default}"
+	}
+
+	"off"
+	{
+		"th"		"{red}ปิด{default}"
+	}
+
+	"Tag"
+	{
+		"th"		"[{olive}HUD{default}]"
+	}
+
+	"Notify_SpechudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"th"		"{1} HUD (ผู้ชม): {2}"
+	}
+
+	"Notify_SpechudStateOn"
+	{
+		"th"		"[{olive}HUD{default}] ผู้ชม: {blue}เปิด{default}"
+	}
+
+	"Notify_SpechudStateOff"
+	{
+		"th"		"[{olive}HUD{default}] ผู้ชม: {red}ปิด{default}"
+	}
+
+	"Notify_TankhudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"th"		"{1} Tank HUD: {2}"
+	}
+
+	"Notify_TankhudStateOn"
+	{
+		"th"		"[{olive}HUD{default}] Tank: {blue}เปิด{default}"
+	}
+
+	"Notify_TankhudStateOff"
+	{
+		"th"		"[{olive}HUD{default}] Tank: {red}ปิด{default}"
+	}
+
+	"Notify_SpechudUsage"
+	{
+		"th"		"[{olive}HUD{default}] ผู้ชม (เปิด / ปิด): {green}!spechud{default}"
+	}
+
+	"Notify_TankhudUsage"
+	{
+		"th"		"[{olive}HUD{default}] Tank (เปิด / ปิด): {green}!tankhud{default}"
+	}
+
+	"Spechud_SurvivorsScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"th"		"->1. ผู้รอดชีวิต [{1}/{2}]"
+	}
+
+	"Spechud_SurvivorsVersusLive"
+	{
+		"#format"	"{1:i}"
+		"th"		"->1. ผู้รอดชีวิต [{1}]"
+	}
+
+	"Spechud_SurvivorsVersus"
+	{
+		"#format"	"{1:i}"
+		"th"		"->1. ผู้รอดชีวิต [{1}]"
+	}
+
+	"Spechud_InfectedScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"th"		"->2. ผู้ติดเชื้อ [{1}/{2}]"
+	}
+
+	"Spechud_InfectedVersus"
+	{
+		"#format"	"{1:i}"
+		"th"		"->2. ผู้ติดเชื้อ [{1}]"
+	}
+
+	"Spechud_TankHeader"
+	{
+		"th"		"->3. Tank"
+	}
+
+	"Spechud_GameRoundScavenge"
+	{
+		"#format"	"{1:s},{2:i}"
+		"th"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_GameRoundVersus"
+	{
+		"#format"	"{1:s},{2:i}"
+		"th"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_BestOf"
+	{
+		"#format"	"{1:i}"
+		"th"		"BO{1}"
+	}
+
+	"Spechud_NoSI"
+	{
+		"th"		"SI — ไม่มีกิจกรรม"
+	}
+
+	"Spechud_ServerHeader"
+	{
+		"#format"	"{1:s},{2:i},{3:i},{4:i}"
+		"th"		"เซิร์ฟเวอร์: {1} [ช่องผู้เล่น {2}/{3} | {4}T]"
+	}
+
+	"Spechud_AccumulatedTime"
+	{
+		"th"		"> เวลาที่สะสม"
+	}
+
+	"Spechud_OpponentDuration"
+	{
+		"th"		"> ระยะเวลาของผู้ต่อต้าน"
+	}
+
+	"Spechud_TankHudTitle"
+	{
+		"#format"	"{1:s}"
+		"th"		"{1} :: Tank HUD"
+	}
+
+	"Spechud_ControlPlayer"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"การควบคุม : {1} ({2})"
+	}
+
+	"Spechud_ControlAI"
+	{
+		"#format"	"{1:s}"
+		"th"		"การควบคุม : AI ({1})"
+	}
+
+	"Spechud_HealthDead"
+	{
+		"th"		"พลังชีวิต  : ตาย"
+	}
+
+	"Spechud_HealthValue"
+	{
+		"#format"	"{1:i},{2:i}"
+		"th"		"พลังชีวิต  : {1} / {2}%"
+	}
+
+	"Spechud_FrustrationValue"
+	{
+		"#format"	"{1:i}"
+		"th"		"การควบคุม : {1}%"
+	}
+
+	"Spechud_FrustrationAI"
+	{
+		"th"		"การควบคุม : AI"
+	}
+
+	"Spechud_NetworkValue"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"th"		"เครือข่าย: {1}ms / lerp {2:.0f}"
+	}
+
+	"Spechud_NetworkValueNoLerp"
+	{
+		"#format"	"{1:i}"
+		"th"		"เครือข่าย: {1}ms"
+	}
+
+	"Spechud_NetworkAI"
+	{
+		"th"		"เครือข่าย: AI"
+	}
+
+	"Spechud_OnFireValue"
+	{
+		"#format"	"{1:i}"
+		"th"		"ติดไฟ : {1}s"
+	}
+
+	"Spechud_SurvivorHanging"
+	{
+		"#format"	"{1:s},{2:i}"
+		"th"		"{1}: <{2}HP@ห้อยขอบ>"
+	}
+
+	"Spechud_SurvivorIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s},{5:i}"
+		"th"		"{1}: <{2}HP@{3}> [{4} {5}]"
+	}
+
+	"Spechud_SurvivorBleeding"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"th"		"{1}: {2}HP{3} [{4}]"
+	}
+
+	"Spechud_SurvivorBleedingIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"th"		"{1}: {2}HP ({3}) [{4}]"
+	}
+
+	"Spechud_InfectedDead"
+	{
+		"#format"	"{1:s}"
+		"th"		"{1}: ตาย"
+	}
+
+	"Spechud_InfectedDeadSpawn"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{1}: ตาย ({2})"
+	}
+
+	"Spechud_InfectedGhostHealth"
+	{
+		"#format"	"{1:s},{2:s},{3:i}"
+		"th"		"{1}: {2} (Ghost@{3}HP)"
+	}
+
+	"Spechud_InfectedGhost"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{1}: {2} (Ghost)"
+	}
+
+	"Spechud_CooldownSuffix"
+	{
+		"#format"	"{1:i}"
+		"th"		"{1}s"
+	}
+
+	"Spechud_InfectedOnFire"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"th"		"{1}: {2} ({3}HP) [ติดไฟ]{4}"
+	}
+
+	"Spechud_InfectedAlive"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"th"		"{1}: {2} ({3}HP){4}"
+	}
+
+	"Spechud_HybridStats"
+	{
+		"#format"	"{1:d},{2:.0f},{3:d},{4:.0f},{5:d},{6:.0f}"
+		"th"		"> HB: {1} <{2:.0f}%%> | DB: {3} <{4:.0f}%%> | ยาแก้ปวด: {5} <{6:.0f}%%>"
+	}
+
+	"Spechud_HybridLegacyStats"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"th"		"> HB: {1} <{2:.0f}%%>"
+	}
+
+	"Spechud_BonusValue"
+	{
+		"#format"	"{1:d},{2:.1f}"
+		"th"		"> โบนัส: {1} <{2:.1f}%%>"
+	}
+
+	"Spechud_DistanceValue"
+	{
+		"#format"	"{1:d}"
+		"th"		"> ระยะทาง: {1}"
+	}
+
+	"Spechud_BossFlowTank"
+	{
+		"#format"	"{1:s}"
+		"th"		"Tank: {1}"
+	}
+
+	"Spechud_BossFlowWitch"
+	{
+		"#format"	"{1:s}"
+		"th"		"Witch: {1}"
+	}
+
+	"Spechud_BossFlowCurrent"
+	{
+		"#format"	"{1:i}"
+		"th"		"ความคืบหน้า: {1}%"
+	}
+
+	"Spechud_BossFlowStatic"
+	{
+		"th"		"คงที่"
+	}
+
+	"Spechud_BossFlowEvent"
+	{
+		"th"		"กิจกรรม"
+	}
+
+	"Spechud_TankSelection"
+	{
+		"#format"	"{1:s}"
+		"th"		"Tank: {1}"
+	}
+
+	"Spechud_NextStats"
+	{
+		"#format"	"{1:i},{2:i},{3:i}"
+		"th"		"> ถาวร: {1} | ชั่วคราว: {2} | ยาแก้ปวด: {3}"
+	}
+
+	"Spechud_SurvivorDead"
+	{
+		"#format"	"{1:s}"
+		"th"		"{1}: ตาย"
+	}
+
+	"Spechud_Spawning"
+	{
+		"th"		"กำลังเกิด…"
+	}
+
+	"Spechud_TankPassNative"
+	{
+		"th"		"ยังไม่ส่งต่อ"
+	}
+
+	"Spechud_TankPass1"
+	{
+		"th"		"ส่งต่อ #1"
+	}
+
+	"Spechud_TankPass2"
+	{
+		"th"		"ส่งต่อ #2"
+	}
+
+	"Spechud_TankPass3"
+	{
+		"th"		"ส่งต่อ #3"
+	}
+
+	"Spechud_TankPassN"
+	{
+		"#format"	"{1:i}"
+		"th"		"ส่งต่อ #{1}"
+	}
+
+	"Spechud_Ordinal1"
+	{
+		"th"		"Incap 1"
+	}
+
+	"Spechud_Ordinal2"
+	{
+		"th"		"Incap 2"
+	}
+}

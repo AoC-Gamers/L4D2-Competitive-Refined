@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"SetSpeedUsage"
+	{
+		"fi"		"Käyttö: sm_set_specspeed_multi # (Säännöllinen arvo: 1.0)"
+	}
+
+	"IncrementUsage"
+	{
+		"fi"		"Käyttö: sm_set_specspeed_increment # (Säännöllinen arvo: 0.1)"
+	}
+
+	"VerticalUsage"
+	{
+		"fi"		"Käyttö: sm_set_vertical_increment # (Säännöllinen arvo: 450.0)"
+	}
+}

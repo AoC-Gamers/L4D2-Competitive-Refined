@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"[{green}!{default}]"
+	}
+
+	"VotingNotEnabled"
+	{
+		"vi"		"Cuộc bỏ phiếu bắt đầu sau khi {olive}40 s{default}."
+	}
+
+	"NotConsoleVote"
+	{
+		"vi"		"[!] Tham gia trò chơi để bỏ phiếu."
+	}
+
+	"NotSpectatorVote"
+	{
+		"vi"		"{olive}Người xem không thể bỏ phiếu{default}."
+	}
+}

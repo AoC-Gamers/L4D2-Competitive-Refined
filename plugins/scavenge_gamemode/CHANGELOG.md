@@ -1,5 +1,9 @@
 # Scavenge GameMode changelog
 
+## 1.2.10 — 2026-12-26
+
+- Add 27 languages for all 14 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 1.2.9 — 2026-12-26
 
 - Translate the mode menu for its viewer and resolve the shared vote result before display. Install the updated translations with the plugin.

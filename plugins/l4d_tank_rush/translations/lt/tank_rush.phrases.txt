@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"lt"		"{red}Tank {default}— Pasirodė. {olive}Nuotolinio skaičiavimo pauzė{default}!"
+	}
+
+	"unfreeze"
+	{
+		"lt"		"{red}Tank {default}— Žuvęs. {olive}Nuotolinių atstumų įvertinimas atnaujintas{default}!"
+	}
+
+	"saferoom"
+	{
+		"lt"		"{red}Išgyvenę pasiekė saugią kambarį{default}. {olive}Nuotolinių atstumų įvertinimas atnaujintas{default}!"
+	}
+}

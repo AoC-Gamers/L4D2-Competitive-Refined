@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"fi"		"Pisteet voidaan muuttaa vain ennen kierroksen alkua (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"fi"		"Käyttö: sm_setscores <Selviytyjät> <Tartunnan saaneet>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"fi"		"Katsojat eivät voi äänestää pisteistä."
+	}
+
+	"TooFewPlayers"
+	{
+		"fi"		"Ei voi aloittaa äänestystä."
+	}
+
+	"VoteUnavailable"
+	{
+		"fi"		"Pisteet — Äänestys ei ole tällä hetkellä saatavilla."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"fi"		"{default}Pisteet: {olive}{1} {default}({green}Selviytyjät{default}) - {olive}{2} {default}({green}Tartunnan saaneet{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"fi"		"{default}Äänestys · Tulos: {olive}{1} {default}({green}Selviytyjät{default}) - {olive}{2} {default}({green}Tartunnan saaneet{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"fi"		"Muokkaa pisteitä: {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"fi"		"Pisteiden päivittäminen…"
+	}
+}

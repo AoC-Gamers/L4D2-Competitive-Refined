@@ -1,5 +1,9 @@
 # Thirdpersonshoulder Block changelog
 
+## 1.5.4 — 2026-12-26
+
+- Add 27 languages for all 5 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 1.5.3 — 2026-12-26
 
 - Clarify messages about how to reset `c_thirdpersonshoulder` before playing. Install the updated Simplified Chinese phrase file with the plugin.

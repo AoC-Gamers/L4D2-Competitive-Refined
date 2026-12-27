@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"tr"		"{olive}%N {default}— Yükleme tamamlandı"
+	}
+
+	"PauseCommand"
+	{
+		"tr"		"{olive}%N {blue}— DURAKLATILDI{default}."
+	}
+
+	"PauseAction"
+	{
+		"tr"		"{red}DURAKLATILDI"
+	}
+
+	"PauseDelay"
+	{
+		"tr"		"{blue}DURAKLATILDI{default}: {olive}%d"
+	}
+
+	"ServerPaused"
+	{
+		"tr"		"{default}Sunucu oyunu durdurdu."
+	}
+
+	"ForcePause"
+	{
+		"tr"		"{green}Zorla duraklama {default}— {blue}Admin {default}({olive}%N{default})"
+	}
+
+	"UnpauseSurvivors"
+	{
+		"tr"		"{olive}%N%s{default} — {blue}%s{default}: Hazır."
+	}
+
+	"UnpauseInfected"
+	{
+		"tr"		"{olive}%N%s{default} — {red}%s{default}: Hazır."
+	}
+
+	"UnpauseInitiator"
+	{
+		"tr"		"{olive}%N {default}(Duraklatan): {green}Hazır{default}."
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"tr"		"{olive}Her iki takım da hazır{default}. {green}Yöneticinin onayını bekliyorum{default}."
+	}
+
+	"UnreadySurvivors"
+	{
+		"tr"		"{olive}%N%s{default} — {blue}%s{default}: Hazır değil."
+	}
+
+	"UnreadyInfected"
+	{
+		"tr"		"{olive}%N%s{default} — {red}%s{default}: Hazır değil."
+	}
+
+	"UnreadyInitiator"
+	{
+		"tr"		"{olive}%N {default}(Duraklatan): {green}Hazır değil{default}."
+	}
+
+	"AsInitiator"
+	{
+		"tr"		" {default}({green}Duraklatan{default})"
+	}
+
+	"ServerResume"
+	{
+		"tr"		"{default}Sunucu — Oyun devam ediyor."
+	}
+
+	"ForceUnpause"
+	{
+		"tr"		"{olive}%N {default}— Oyun devam ediyor."
+	}
+
+	"PauseLimit"
+	{
+		"tr"		"Tüm molalarını kullandın."
+	}
+
+	"PauseDeferred"
+	{
+		"tr"		"{red}Hayatta kalan ayağa kaldırılınca oyun duraklatılacak."
+	}
+
+	"PausePreventSpawn"
+	{
+		"tr"		"{red}DURAKLATILDI{default} — Spawn: Kapalı."
+	}
+
+	"PanelShow"
+	{
+		"tr"		"{blue}Panel etkinleştirildi.{default}"
+	}
+
+	"PanelHide"
+	{
+		"tr"		"{red}Panel devre dışı bırakıldı.{default}"
+	}
+
+	"PanelSlots"
+	{
+		"tr"		"▸ Sunucu: %s\n▸ Yerler: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"tr"		"▸ %d.%m.%Y - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"tr"		"▸ Takımların durumu"
+	}
+
+	"RequireAdmin"
+	{
+		"tr"		"->0. Sadece yöneticiler oynamaya devam edebilir"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"tr"		"->1. Hayatta Kalanlar: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"tr"		"->1. Hayatta Kalanlar: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"tr"		"->2. Enfekteler: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"tr"		"->2. Enfekteler: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"tr"		"->0. Duraklatan: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"tr"		"->0. Duraklatan: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"tr"		"▸ Sunucu · DURAKLATILDI"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"tr"		"▸ Zorla duraklama → %s (Admin)"
+	}
+
+	"InitiatorPause"
+	{
+		"tr"		"▸ Duraklatan → %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"tr"		"▸ Süresi: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"tr"		"İptal: {olive}!unready{default}"
+	}
+
+	"GameisLive"
+	{
+		"tr"		"Oyun devam ediyor!"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"tr"		"{blue}Devam etmesine kalan{default}: {olive}%d{default}…"
+	}
+
+	"CountdownCancelled"
+	{
+		"tr"		"{olive}%N{default} — Geri sayım iptal edildi!"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"tr"		"Seyirciler oylama başlatamaz."
+	}
+
+	"CallvoteNoExploit"
+	{
+		"tr"		"Oy kullanmadan önce birkaç saniye bekleyin."
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"tr"		"Sunucudan yöneticileri kaldıramazsınız."
+	}
+
+	"PanelPlayers"
+	{
+		"tr"		"▸ Sunucu: %s\n▸ Oyuncular: %d"
+	}
+
+	"PanelConfig"
+	{
+		"tr"		"▸ Config: %s"
+	}
+
+	"PanelResuming"
+	{
+		"tr"		"▸ Devam etmesine kalan: %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"tr"		"Hayatta Kalanlar"
+	}
+
+	"SideInfected"
+	{
+		"tr"		"Enfekteler"
+	}
+
+	"SideSpectator"
+	{
+		"tr"		"İzleyici"
+	}
+
+	"SideUnassigned"
+	{
+		"tr"		"Gönderilmemiş"
+	}
+}

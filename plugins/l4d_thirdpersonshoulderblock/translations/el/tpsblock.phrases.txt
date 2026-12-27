@@ -1,0 +1,27 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"el"		"[{green}!{default}]"
+	}
+
+	"Cvar_Invalid"
+	{
+		"el"		"Εντολή (Αδυναμία / protected): {olive}c_thirdpersonshoulder{default}."
+	}
+
+	"Cvar_Value1"
+	{
+		"el"		"Για να παίξετε, εισάγετε αυτό στην κονσόλα: {olive}c_thirdpersonshoulder 0{default}."
+	}
+
+	"Cvar_Invalid_Nocolor"
+	{
+		"el"		"Εντολή (Αδυναμία / protected): c_thirdpersonshoulder."
+	}
+
+	"Cvar_Value1_Nocolor"
+	{
+		"el"		"Για να παίξετε, εισάγετε αυτό στην κονσόλα: c_thirdpersonshoulder 0."
+	}
+}

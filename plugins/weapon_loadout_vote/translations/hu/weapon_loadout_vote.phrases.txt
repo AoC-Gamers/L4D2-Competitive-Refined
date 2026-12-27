@@ -1,0 +1,128 @@
+"Phrases"
+{
+	"FirstReadyOnly"
+	{
+		"hu"		"{blue}[{green}Zone{blue}]{default}: Csak a kör első ReadyUp szakaszában indíthatsz szavazást."
+	}
+
+	"VoteBusy"
+	{
+		"hu"		"A szavazás jelenleg nem elérhető."
+	}
+
+	"FullTeams"
+	{
+		"hu"		"{blue}[{green}Zone{blue}]{default}: Mindkét csapatnak tele kell lennie."
+	}
+
+	"VoteExpired"
+	{
+		"hu"		"{blue}[{green}Zone{blue}]{default}: A szavazás nem ment át a ReadyUp végéig."
+	}
+
+	"WelcomeHunters"
+	{
+		"hu"		"{blue}[{green}Zone{blue}]{default}: Üdvözlöm {blue}Zone{green}Hunters{default}."
+	}
+
+	"ModeHint"
+	{
+		"hu"		"{blue}[{green}Zone{blue}]{default}: Szavazás a fegyverekről a csevegésben: {olive}!mode{default}"
+	}
+
+	"HuntersTitle"
+	{
+		"hu"		"Hunters vs ???"
+	}
+
+	"WeaponQuestion"
+	{
+		"#format"	"{1:s}"
+		"hu"		"Add át ezeket a fegyvereket a túlélőknek: {1}?"
+	}
+
+	"WeaponsSet"
+	{
+		"hu"		"A túlélők fegyvereit választották!"
+	}
+
+	"MenuPump"
+	{
+		"hu"		"Pump Shotgun"
+	}
+
+	"VotePump"
+	{
+		"hu"		"Pump Shotguns"
+	}
+
+	"MenuChrome"
+	{
+		"hu"		"Chrome Shotgun"
+	}
+
+	"VoteChrome"
+	{
+		"hu"		"Chrome Shotguns"
+	}
+
+	"MenuUzi"
+	{
+		"hu"		"Uzi"
+	}
+
+	"VoteUzi"
+	{
+		"hu"		"Uzis"
+	}
+
+	"MenuSilenced"
+	{
+		"hu"		"Silenced Uzi"
+	}
+
+	"VoteSilenced"
+	{
+		"hu"		"Silenced Uzis"
+	}
+
+	"MenuScout"
+	{
+		"hu"		"Scout"
+	}
+
+	"VoteScout"
+	{
+		"hu"		"Scouts"
+	}
+
+	"MenuAWP"
+	{
+		"hu"		"AWP"
+	}
+
+	"VoteAWP"
+	{
+		"hu"		"AWPs"
+	}
+
+	"MenuGrenade"
+	{
+		"hu"		"Gránátvető"
+	}
+
+	"VoteGrenade"
+	{
+		"hu"		"Gránátvető"
+	}
+
+	"MenuDeagle"
+	{
+		"hu"		"Deagle"
+	}
+
+	"VoteDeagle"
+	{
+		"hu"		"Deagles"
+	}
+}

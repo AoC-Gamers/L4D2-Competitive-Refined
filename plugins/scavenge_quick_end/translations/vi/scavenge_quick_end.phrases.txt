@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"vi"		"Vòng {orange}{1}{default} ({blue}Hiệp một{default}): {orange}{2} Can xăng {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"vi"		"Vòng {orange}{1}{default} ({red}Hiệp hai{default}): {orange}{2} Can xăng {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"vi"		"Vòng {orange}{1}{default} ({blue}Hiệp một{default}): {orange}{2} Can xăng {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"vi"		"Vòng {orange}{1}{default} ({red}Hiệp hai{default}): {orange}{2} Can xăng {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"vi"		"Kết thúc vòng: {blue}Những người sống sót khớp với điểm số của đội đối thủ trong thời gian ngắn hơn{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"vi"		"Kết thúc vòng: {blue}Những người sống sót không thể phù hợp với điểm số của đội đối thủ kịp thời{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"vi"		"Kết thúc vòng: {blue}Những người sống sót lâu hơn hoặc những người bị nhiễm bệnh không ghi điểm trong vòng trước{default}."
+	}
+}

@@ -1,0 +1,20 @@
+"Phrases"
+{
+	"JockeyVictim"
+	{
+		"#format"	"{1:N}"
+		"nl"		"{green}★★{default} {olive}{1}{default} → {blue}Skeet{default} → Jij"
+	}
+
+	"JockeyAttacker"
+	{
+		"#format"	"{1:N}"
+		"nl"		"{green}★★{default} Jij → {blue}Skeet{default} → Jockey ({olive}{1}{default})"
+	}
+
+	"JockeyWitness"
+	{
+		"#format"	"{1:N},{2:N}"
+		"nl"		"{green}★★{default} Jockey ({olive}{1}{default}) ← {blue}Skeet{default} ← {olive}{2}{default}"
+	}
+}

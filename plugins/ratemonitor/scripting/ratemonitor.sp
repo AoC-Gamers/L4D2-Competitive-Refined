@@ -48,7 +48,7 @@ public Plugin myinfo =
 	name = "RateMonitor",
 	author = "Visor, Sir, A1m`",
 	description = "Keep track of players' netsettings",
-	version = "2.6.7",
+	version = "2.6.8",
 	url = "https://github.com/A1mDev/L4D2-Competitive-Plugins"
 };
 

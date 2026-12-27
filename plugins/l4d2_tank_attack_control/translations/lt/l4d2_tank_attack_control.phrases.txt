@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Title"
+	{
+		"lt"		"{blue}[{default}Tank · Akmenys{blue}]"
+	}
+
+	"Reload"
+	{
+		"lt"		"{olive}Užtaisyti{default}/{olive}!overhand{default} = {blue}Overhand ×2{default}"
+	}
+
+	"Use"
+	{
+		"lt"		"{olive}Naudojimas{default}/{olive}!underhand{default} = {blue}Underhand{default}"
+	}
+
+	"M2"
+	{
+		"lt"		"{olive}M2{default}/{olive}!overonehand{default} = {blue}Overhand ×1{default}"
+	}
+}

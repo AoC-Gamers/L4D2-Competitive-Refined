@@ -1,0 +1,373 @@
+"Phrases"
+{
+	"on"
+	{
+		"ua"		"{blue}Увімк{default}"
+	}
+
+	"off"
+	{
+		"ua"		"{red}Вимк{default}"
+	}
+
+	"Tag"
+	{
+		"ua"		"[{olive}HUD{default}]"
+	}
+
+	"Notify_SpechudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"ua"		"{1} HUD (Глядачі): {2}"
+	}
+
+	"Notify_SpechudStateOn"
+	{
+		"ua"		"[{olive}HUD{default}] Глядачі: {blue}Увімк{default}"
+	}
+
+	"Notify_SpechudStateOff"
+	{
+		"ua"		"[{olive}HUD{default}] Глядачі: {red}Вимк{default}"
+	}
+
+	"Notify_TankhudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"ua"		"{1} Tank HUD: {2}"
+	}
+
+	"Notify_TankhudStateOn"
+	{
+		"ua"		"[{olive}HUD{default}] Tank: {blue}Увімк{default}"
+	}
+
+	"Notify_TankhudStateOff"
+	{
+		"ua"		"[{olive}HUD{default}] Tank: {red}Вимк{default}"
+	}
+
+	"Notify_SpechudUsage"
+	{
+		"ua"		"[{olive}HUD{default}] Глядачі (Увімк / Вимк): {green}!spechud{default}"
+	}
+
+	"Notify_TankhudUsage"
+	{
+		"ua"		"[{olive}HUD{default}] Tank (Увімк / Вимк): {green}!tankhud{default}"
+	}
+
+	"Spechud_SurvivorsScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ua"		"->1. Вцілілі [{1}/{2}]"
+	}
+
+	"Spechud_SurvivorsVersusLive"
+	{
+		"#format"	"{1:i}"
+		"ua"		"->1. Вцілілі [{1}]"
+	}
+
+	"Spechud_SurvivorsVersus"
+	{
+		"#format"	"{1:i}"
+		"ua"		"->1. Вцілілі [{1}]"
+	}
+
+	"Spechud_InfectedScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ua"		"->2. Заражені [{1}/{2}]"
+	}
+
+	"Spechud_InfectedVersus"
+	{
+		"#format"	"{1:i}"
+		"ua"		"->2. Заражені [{1}]"
+	}
+
+	"Spechud_TankHeader"
+	{
+		"ua"		"->3. Tank"
+	}
+
+	"Spechud_GameRoundScavenge"
+	{
+		"#format"	"{1:s},{2:i}"
+		"ua"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_GameRoundVersus"
+	{
+		"#format"	"{1:s},{2:i}"
+		"ua"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_BestOf"
+	{
+		"#format"	"{1:i}"
+		"ua"		"BO{1}"
+	}
+
+	"Spechud_NoSI"
+	{
+		"ua"		"SI — Нічого активного"
+	}
+
+	"Spechud_ServerHeader"
+	{
+		"#format"	"{1:s},{2:i},{3:i},{4:i}"
+		"ua"		"Сервер: {1} [Слоти {2}/{3} | {4}T]"
+	}
+
+	"Spechud_AccumulatedTime"
+	{
+		"ua"		"> Нагромаджений час"
+	}
+
+	"Spechud_OpponentDuration"
+	{
+		"ua"		"> Тривалість протистояння"
+	}
+
+	"Spechud_TankHudTitle"
+	{
+		"#format"	"{1:s}"
+		"ua"		"{1} :: Tank HUD"
+	}
+
+	"Spechud_ControlPlayer"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ua"		"Керування : {1} ({2})"
+	}
+
+	"Spechud_ControlAI"
+	{
+		"#format"	"{1:s}"
+		"ua"		"Керування : AI ({1})"
+	}
+
+	"Spechud_HealthDead"
+	{
+		"ua"		"Здоров’я  : Мертвий"
+	}
+
+	"Spechud_HealthValue"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ua"		"Здоров’я  : {1} / {2}%"
+	}
+
+	"Spechud_FrustrationValue"
+	{
+		"#format"	"{1:i}"
+		"ua"		"Керування : {1}%"
+	}
+
+	"Spechud_FrustrationAI"
+	{
+		"ua"		"Керування : AI"
+	}
+
+	"Spechud_NetworkValue"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"ua"		"Мережа: {1}ms / lerp {2:.0f}"
+	}
+
+	"Spechud_NetworkValueNoLerp"
+	{
+		"#format"	"{1:i}"
+		"ua"		"Мережа: {1}ms"
+	}
+
+	"Spechud_NetworkAI"
+	{
+		"ua"		"Мережа: AI"
+	}
+
+	"Spechud_OnFireValue"
+	{
+		"#format"	"{1:i}"
+		"ua"		"У вогні : {1}s"
+	}
+
+	"Spechud_SurvivorHanging"
+	{
+		"#format"	"{1:s},{2:i}"
+		"ua"		"{1}: <{2}HP@Висить на краю>"
+	}
+
+	"Spechud_SurvivorIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s},{5:i}"
+		"ua"		"{1}: <{2}HP@{3}> [{4} {5}]"
+	}
+
+	"Spechud_SurvivorBleeding"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"ua"		"{1}: {2}HP{3} [{4}]"
+	}
+
+	"Spechud_SurvivorBleedingIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"ua"		"{1}: {2}HP ({3}) [{4}]"
+	}
+
+	"Spechud_InfectedDead"
+	{
+		"#format"	"{1:s}"
+		"ua"		"{1}: Мертвий"
+	}
+
+	"Spechud_InfectedDeadSpawn"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ua"		"{1}: Мертвий ({2})"
+	}
+
+	"Spechud_InfectedGhostHealth"
+	{
+		"#format"	"{1:s},{2:s},{3:i}"
+		"ua"		"{1}: {2} (Ghost@{3}HP)"
+	}
+
+	"Spechud_InfectedGhost"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ua"		"{1}: {2} (Ghost)"
+	}
+
+	"Spechud_CooldownSuffix"
+	{
+		"#format"	"{1:i}"
+		"ua"		"{1}s"
+	}
+
+	"Spechud_InfectedOnFire"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"ua"		"{1}: {2} ({3}HP) [У вогні]{4}"
+	}
+
+	"Spechud_InfectedAlive"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"ua"		"{1}: {2} ({3}HP){4}"
+	}
+
+	"Spechud_HybridStats"
+	{
+		"#format"	"{1:d},{2:.0f},{3:d},{4:.0f},{5:d},{6:.0f}"
+		"ua"		"> HB: {1} <{2:.0f}%%> | DB: {3} <{4:.0f}%%> | Пігулки: {5} <{6:.0f}%%>"
+	}
+
+	"Spechud_HybridLegacyStats"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"ua"		"> HB: {1} <{2:.0f}%%>"
+	}
+
+	"Spechud_BonusValue"
+	{
+		"#format"	"{1:d},{2:.1f}"
+		"ua"		"> Бонус: {1} <{2:.1f}%%>"
+	}
+
+	"Spechud_DistanceValue"
+	{
+		"#format"	"{1:d}"
+		"ua"		"> Відстань: {1}"
+	}
+
+	"Spechud_BossFlowTank"
+	{
+		"#format"	"{1:s}"
+		"ua"		"Tank: {1}"
+	}
+
+	"Spechud_BossFlowWitch"
+	{
+		"#format"	"{1:s}"
+		"ua"		"Witch: {1}"
+	}
+
+	"Spechud_BossFlowCurrent"
+	{
+		"#format"	"{1:i}"
+		"ua"		"Прогрес: {1}%"
+	}
+
+	"Spechud_BossFlowStatic"
+	{
+		"ua"		"Фіксовано"
+	}
+
+	"Spechud_BossFlowEvent"
+	{
+		"ua"		"Подія"
+	}
+
+	"Spechud_TankSelection"
+	{
+		"#format"	"{1:s}"
+		"ua"		"Tank: {1}"
+	}
+
+	"Spechud_NextStats"
+	{
+		"#format"	"{1:i},{2:i},{3:i}"
+		"ua"		"> Постійне: {1} | Тимчасове: {2} | Пігулки: {3}"
+	}
+
+	"Spechud_SurvivorDead"
+	{
+		"#format"	"{1:s}"
+		"ua"		"{1}: Мертвий"
+	}
+
+	"Spechud_Spawning"
+	{
+		"ua"		"Поява…"
+	}
+
+	"Spechud_TankPassNative"
+	{
+		"ua"		"Без передачі"
+	}
+
+	"Spechud_TankPass1"
+	{
+		"ua"		"Передача #1"
+	}
+
+	"Spechud_TankPass2"
+	{
+		"ua"		"Передача #2"
+	}
+
+	"Spechud_TankPass3"
+	{
+		"ua"		"Передача #3"
+	}
+
+	"Spechud_TankPassN"
+	{
+		"#format"	"{1:i}"
+		"ua"		"Передача #{1}"
+	}
+
+	"Spechud_Ordinal1"
+	{
+		"ua"		"Incap 1"
+	}
+
+	"Spechud_Ordinal2"
+	{
+		"ua"		"Incap 2"
+	}
+}

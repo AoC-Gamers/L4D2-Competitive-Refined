@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"WaterReduced"
+	{
+		"el"		"{olive}Tank{default} — Το νερό σε καθυστερεί λιγότερο κατά τη διάρκεια της μάχης."
+	}
+
+	"WaterRestored"
+	{
+		"el"		"{olive}Οι κινήσεις στο νερό επιστρέφουν στα φυσιολογικά{default}."
+	}
+}

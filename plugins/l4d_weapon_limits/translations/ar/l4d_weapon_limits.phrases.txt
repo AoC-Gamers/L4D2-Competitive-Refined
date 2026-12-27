@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ar"		"{default}[{olive}السلاح · الحد الأقصى{default}]"
+	}
+
+	"Full"
+	{
+		"ar"		"تم الوصول إلى الحد الأقصى لمجموعة الأسلحة: {green}%d{default}!"
+	}
+}

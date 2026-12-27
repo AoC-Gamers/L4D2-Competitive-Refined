@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"SetSpeedUsage"
+	{
+		"el"		"Χρήση: sm_set_specspeed_multi # (Προεπιλεγμένη τιμή: 1.0)"
+	}
+
+	"IncrementUsage"
+	{
+		"el"		"Χρήση: sm_set_specspeed_increment # (Προεπιλεγμένη τιμή: 0.1)"
+	}
+
+	"VerticalUsage"
+	{
+		"el"		"Χρήση: sm_set_vertical_increment # (Προεπιλεγμένη τιμή: 450.0)"
+	}
+}

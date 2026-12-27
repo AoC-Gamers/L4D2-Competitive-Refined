@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"lv"		"{blue}[{default}ItemSwitch{blue}] {default}Pārvērsties uz tuvāko ieroci: {blue}Izslēgts"
+	}
+
+	"SwitchOn"
+	{
+		"lv"		"{blue}[{default}ItemSwitch{blue}] {default}Pārvērsties uz tuvāko ieroci: {blue}Ieslēgts"
+	}
+}

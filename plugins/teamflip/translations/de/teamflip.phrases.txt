@@ -1,0 +1,20 @@
+"Phrases"
+{
+	"SurvivorTeam"
+	{
+		"#format"	"{1:s}"
+		"de"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default} — Zufälliges Team: {lightgreen}Überlebende{default}!"
+	}
+
+	"InfectedTeam"
+	{
+		"#format"	"{1:s}"
+		"de"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default} — Zufälliges Team: {lightgreen}Infizierte{default}!"
+	}
+
+	"TeamDelay"
+	{
+		"#format"	"{1:d}"
+		"de"		"[Teamflip] Bitte warten Sie: {1} s."
+	}
+}

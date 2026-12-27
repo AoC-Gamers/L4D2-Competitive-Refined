@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"WitchBonus"
+	{
+		"#format"	"{1:d}"
+		"lt"		"Witch — Už nužudymą skiriami taškai: {olive}{1}{default}!"
+	}
+}

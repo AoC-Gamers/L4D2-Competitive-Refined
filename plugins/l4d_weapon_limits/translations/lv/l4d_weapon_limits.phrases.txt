@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lv"		"{default}[{olive}Ierocis · Maksimālais{default}]"
+	}
+
+	"Full"
+	{
+		"lv"		"Piekļuva ieroču grupas robežai: {green}%d{default}!"
+	}
+}

@@ -1,0 +1,39 @@
+"Phrases"
+{
+	"WelcomeServer"
+	{
+		"#format"	"{1:s}"
+		"nl"		"/| --> Welkom bij {1} <--"
+	}
+
+	"SoundsChecked"
+	{
+		"nl"		"| Je geluidsbestanden zijn gecontroleerd."
+	}
+
+	"FairPlay"
+	{
+		"nl"		"| Speel eerlijk."
+	}
+
+	"EnjoyStay"
+	{
+		"nl"		"| Geniet van het spel!"
+	}
+
+	"CheckEveryone"
+	{
+		"nl"		"Ik controleer de dossiers van alle spelers!"
+	}
+
+	"CheckPlayer"
+	{
+		"#format"	"{1:N},{2:d}"
+		"nl"		"Controleer speler bestanden: {1} ({2})"
+	}
+
+	"SoundMServer"
+	{
+		"nl"		"Server beschermd door SoundM"
+	}
+}

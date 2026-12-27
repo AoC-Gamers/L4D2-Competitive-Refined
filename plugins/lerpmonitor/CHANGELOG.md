@@ -1,5 +1,9 @@
 # LerpMonitor++ changelog
 
+## 2.4.8 — 2026-12-26
+
+- Add 27 languages for all 9 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 2.4.7 — 2026-12-26
 
 - Clarify messages about lerp values, permitted ranges and penalties for invalid changes. Install the updated Brazilian Portuguese, Japanese and Korean phrase files with the plugin.

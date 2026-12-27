@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ViewChanges"
+	{
+		"#format"	"{1:s}"
+		"ro"		"{blue}[{green}ChangeLog{blue}]{default} Jurnalul de modificări: {blue}{1}"
+	}
+}

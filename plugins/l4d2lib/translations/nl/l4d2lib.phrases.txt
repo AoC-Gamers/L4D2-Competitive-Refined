@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"nl"		"[MI] MapInfo: Niet beschikbaar."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"nl"		"[MI] Geactualiseerd: {1}."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"nl"		"[MI] Onmogelijk te redden: {1}."
+	}
+
+	"PositionInGame"
+	{
+		"nl"		"Gebruik deze opdracht in het spel."
+	}
+
+	"PointLocation"
+	{
+		"nl"		"[MI] Ga naar de eerste hulppakketten en geef het type locatie aan: start_point / end_point"
+	}
+
+	"StartDistance"
+	{
+		"nl"		"[MI] Beweeg een paar stappen weg van de eerste hulp kits en herhaal het commando om de afstand in te stellen (start_dist)."
+	}
+
+	"EndDistance"
+	{
+		"nl"		"[MI] Ga naar het verste punt in de veilige kamer en herhaal het commando om de afstand in te stellen (end_dist)."
+	}
+
+	"PointType"
+	{
+		"nl"		"Specificeer het type locatie: start_point, end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"nl"		"[MI] Ga naar het verste punt in de veilige kamer en herhaal het commando om de afstand in te stellen (start_extra_dist)."
+	}
+}

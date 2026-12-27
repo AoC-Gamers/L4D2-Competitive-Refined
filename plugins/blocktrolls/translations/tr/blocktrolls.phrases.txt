@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"[{green}!{default}]"
+	}
+
+	"VotingNotEnabled"
+	{
+		"tr"		"Oylama sonrasında başlıyor {olive}40 s{default}."
+	}
+
+	"NotConsoleVote"
+	{
+		"tr"		"[!] Oyuna katılıp oy kullanın."
+	}
+
+	"NotSpectatorVote"
+	{
+		"tr"		"{olive}Seyirciler oy kullanamaz{default}."
+	}
+}

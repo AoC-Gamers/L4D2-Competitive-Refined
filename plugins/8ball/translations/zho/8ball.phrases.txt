@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"{default}[{green}8Ball{default}]"
+	}
+
+	"Usage"
+	{
+		"zho"		"用法: !8ball <問題>"
+	}
+
+	"Asked"
+	{
+		"zho"		"{teamcolor}%N{default} 問: {olive}%s{default}"
+	}
+
+	"WithYes"
+	{
+		"zho"		"我選「{olive}是{default}」！"
+	}
+
+	"WithNo"
+	{
+		"zho"		"我選「{red}否{default}」！"
+	}
+
+	"Yikes"
+	{
+		"zho"		"哎呀，{red}不行{default}！"
+	}
+
+	"Sure"
+	{
+		"zho"		"嗯……{olive}應該行吧{default}？"
+	}
+
+	"AbsolutelyNot"
+	{
+		"zho"		"哈哈，{red}想都別想{default}！"
+	}
+
+	"Yeah"
+	{
+		"zho"		"還用問？{olive}當然啦{default}！"
+	}
+}

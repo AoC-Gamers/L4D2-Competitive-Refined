@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"tr"		"Oyun alanının dışındaki yakıt kutuları: {orange}Yanıyor{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"tr"		"Oyun alanının dışındaki yakıt kutuları: {orange}Yanıyor{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"tr"		"{orange}Sınır ulaştı{default}. Artık yakıt kutuları ateşe verilmeyecek."
+	}
+}

@@ -1,0 +1,179 @@
+"Phrases"
+{
+	"PanelHide"
+	{
+		"pt_p"		"[{olive}ReadyUp{default}] Painel {red}oculto{default}."
+	}
+
+	"PanelShow"
+	{
+		"pt_p"		"[{olive}ReadyUp{default}] Painel {blue}visível{default}."
+	}
+
+	"ForceStartAdmin"
+	{
+		"#format"	"{1:N}"
+		"pt_p"		"[{green}!{default}] O {blue}admin{default} {olive}{1}{default} {green}forçou o início{default} da ronda."
+	}
+
+	"VoteInProgress"
+	{
+		"pt_p"		"{default}[{olive}ReadyUp{default}] Já há {olive}uma votação {green}em andamento{default}."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"[{olive}ReadyUp{default}] Espera {blue}{1} s{default} para iniciar outra votação."
+	}
+
+	"Player marked unready"
+	{
+		"#format"	"{1:N}"
+		"pt_p"		"{default}[{green}!{default}] {green}Contagem cancelada{default}! {teamcolor}{1}{default} desmarcou o ready."
+	}
+
+	"Player switched team"
+	{
+		"#format"	"{1:N}"
+		"pt_p"		"{default}[{green}!{default}] {green}Contagem cancelada{default}! {teamcolor}{1}{default} {olive}trocou de equipa{default}."
+	}
+
+	"Player disconnected"
+	{
+		"#format"	"{1:N}"
+		"pt_p"		"{default}[{green}!{default}] {green}Contagem cancelada{default}! {teamcolor}{1}{default} se desconectou."
+	}
+
+	"Admin aborted"
+	{
+		"#format"	"{1:N}"
+		"pt_p"		"{default}[{green}!{default}] {olive}{1}{default} cancelou o {green}início forçado{default} da ronda!"
+	}
+
+	"HintReady"
+	{
+		"pt_p"		"Estás pronto.\nUsa !unready ou F2 para desmarcar."
+	}
+
+	"HintUnready"
+	{
+		"pt_p"		"Ainda não estás pronto.\nUsa !ready ou F1 para confirmar."
+	}
+
+	"LiveCountdownBegin"
+	{
+		"pt_p"		"A ronda vai começar!\nUsa !unready ou F2 para cancelar."
+	}
+
+	"LiveCountdown"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"A ronda começa em {1} s!\nUsa !unready ou F2 para cancelar."
+	}
+
+	"LiveCountdownCancelled"
+	{
+		"pt_p"		"Contagem regressiva cancelada!"
+	}
+
+	"RoundIsLive"
+	{
+		"pt_p"		"A ronda já começou!"
+	}
+
+	"InitiateAutoStart"
+	{
+		"pt_p"		"A ronda vai começar automaticamente!"
+	}
+
+	"AutoStartCountdown"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"A ronda começa em {1} s!"
+	}
+
+	"AutoStartWaiting"
+	{
+		"pt_p"		"À espera de todos terminarem de carregar..."
+	}
+
+	"AutoStartNotEnoughPlayers"
+	{
+		"pt_p"		"À espera de mais jogadores..."
+	}
+
+	"ReadySlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:s}"
+		"pt_p"		"▸ Servidor: {1}\n▸ Slots: {2}/{3}\n▸ Config: {4}"
+	}
+
+	"ReadyPlayers"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"pt_p"		"▸ Servidor: {1}\n▸ Jogadores: {2}\n▸ Config: {3}"
+	}
+
+	"ReadyCommands"
+	{
+		"pt_p"		"▸ Comandos:"
+	}
+
+	"ReadySurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"pt_p"		"->{1}. Sobreviventes{2}"
+	}
+
+	"ReadyInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"pt_p"		"->{1}. Infectados{2}"
+	}
+
+	"ManySpectators"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"**Muitos** ({1})"
+	}
+
+	"ReadyCaster"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"->{1}. Caster"
+	}
+
+	"ReadyCasters"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"->{1}. Casters"
+	}
+
+	"ReadySpectator"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"->{1}. Espectador"
+	}
+
+	"ReadySpectators"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"->{1}. Espectadores"
+	}
+
+	"BonesawReady"
+	{
+		"pt_p"		"BONESAW ESTÁ PRONTO!"
+	}
+
+	"ReadyBossHint"
+	{
+		"pt_p"		"->3. !voteboss <Tank> <Witch>"
+	}
+
+	"ReadyScoresHint"
+	{
+		"pt_p"		"->6. !setscores <survs> <infectados>"
+	}
+}

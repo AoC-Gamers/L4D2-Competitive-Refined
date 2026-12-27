@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"de"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"de"		"Syntax"
+	}
+
+	"ShowItems"
+	{
+		"de"		"Überprüfen Sie Ihre Konsole für die Liste der Elemente"
+	}
+
+	"ItemsInfo"
+	{
+		"de"		"Gegenstand:\nSie können das Präfix weglassen 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"de"		"Überprüfen Sie die Liste der infizierten Klassen auf Ihrer Konsole"
+	}
+
+	"InfectedInfo"
+	{
+		"de"		"Verfügbare infizierte Klassen:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"de"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"de"		"Du musst im Spiel sein."
+	}
+
+	"ClientNotInTeam"
+	{
+		"de"		"Benötigtes Team: Überlebende."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"de"		"Sie haben es erhalten: {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"de"		"Sie können die Konsole nicht als Ziel auswählen."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"de"		"Der Spieler muss im Spiel sein."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"de"		"Benötigtes Team: Überlebende."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"de"		"Von der Konsole empfangen: {olive}{1}{default}."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"de"		"Benötigtes Team: Überlebende."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"de"		"Im Spiel: {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"de"		"<Gegenstand>"
+	}
+
+	"SpawnClass"
+	{
+		"de"		"<Infizierte>"
+	}
+}

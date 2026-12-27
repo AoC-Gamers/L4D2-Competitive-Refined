@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"pl"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— Usunięty za oszustwo (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"pl"		"Usunięty za oszustwo."
+	}
+
+	"TextureMissing"
+	{
+		"pl"		"Brakująca zmienna klienta: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"pl"		"Nieprawidłowa wartość zwrócona dla mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"pl"		"Twój klient blokuje zapytania dla mat_texture_list."
+	}
+}

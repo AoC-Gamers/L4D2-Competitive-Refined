@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"bg"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"bg"		"{red}Tank {default}— Появи се. {olive}Поставяне на разстоянието в пауза{default}!"
+	}
+
+	"unfreeze"
+	{
+		"bg"		"{red}Tank {default}— Мъртъв. {olive}Отбелязването на разстоянието е възобновено{default}!"
+	}
+
+	"saferoom"
+	{
+		"bg"		"{red}Оцелелите са в безопасната стая{default}. {olive}Отбелязването на разстоянието е възобновено{default}!"
+	}
+}

@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"da"		"{red}[{default}!{red}]"
+	}
+
+	"Spawned"
+	{
+		"da"		"{olive}Tank {default}— Er dukket op ({red}Kontrol: %s{default})!"
+	}
+
+	"Spawned2"
+	{
+		"da"		"{olive}Tank {default}— Er dukket op ({red}Kontrol: %N{default})!"
+	}
+}

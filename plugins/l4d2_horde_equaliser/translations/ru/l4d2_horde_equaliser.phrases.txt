@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ru"		"<{olive}Орда{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"ru"		"{red}Не осталось обычных инфицированных{default}!"
+	}
+
+	"CommonRemaining"
+	{
+		"ru"		"Обычные заражённые: {red}%i{default}"
+	}
+
+	"FiniteEventStarted"
+	{
+		"ru"		"{blue}Ограниченная орда{default}: {olive}%i{default} CI. Нажмите вперед или подождите, пока он закончится!"
+	}
+}

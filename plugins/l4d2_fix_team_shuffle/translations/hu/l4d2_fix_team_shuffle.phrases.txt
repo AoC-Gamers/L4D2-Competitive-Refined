@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"[{olive}!{default}]"
+	}
+
+	"WrongTeamDuringOrganization"
+	{
+		"hu"		"{green}Csapatokat alakítanak{default}. Maradjon a néző módban."
+	}
+
+	"TeamsOrganizationFinished"
+	{
+		"hu"		"{green}A csapatok szervezésének ideje lejárt{default}."
+	}
+
+	"WaitingForSurvivorsList"
+	{
+		"hu"		"Hiányzó játékosok ({blue}Túlélők{default}): {blue}%s{default}."
+	}
+
+	"WaitingForInfectedList"
+	{
+		"hu"		"Hiányzó játékosok ({red}Fertőzöttek{default}): {red}%s{default}."
+	}
+
+	"MissingSurvivorsAfterOrganization"
+	{
+		"hu"		"A játékosok még mindig eltűntek ({blue}Túlélők{default}): {blue}%s{default}."
+	}
+
+	"MissingInfectedAfterOrganization"
+	{
+		"hu"		"A játékosok még mindig eltűntek ({red}Fertőzöttek{default}): {red}%s{default}."
+	}
+}

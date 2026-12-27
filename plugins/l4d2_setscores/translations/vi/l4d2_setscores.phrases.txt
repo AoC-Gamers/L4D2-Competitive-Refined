@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"vi"		"Điểm số chỉ có thể được thay đổi trước khi vòng bắt đầu (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"vi"		"Cách dùng: sm_setscores <Người sống sót> <Phe nhiễm>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"vi"		"Người xem không thể bỏ phiếu về điểm số."
+	}
+
+	"TooFewPlayers"
+	{
+		"vi"		"Không thể bắt đầu bỏ phiếu."
+	}
+
+	"VoteUnavailable"
+	{
+		"vi"		"Điểm — Việc bỏ phiếu hiện tại không có sẵn."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"vi"		"{default}Điểm: {olive}{1} {default}({green}Người sống sót{default}) - {olive}{2} {default}({green}Phe nhiễm{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"vi"		"{default}Biểu quyết · Kết quả: {olive}{1} {default}({green}Người sống sót{default}) - {olive}{2} {default}({green}Phe nhiễm{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"vi"		"Thay đổi điểm số: {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"vi"		"Cập nhật điểm số…"
+	}
+}

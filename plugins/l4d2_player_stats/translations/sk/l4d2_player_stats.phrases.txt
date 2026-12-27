@@ -1,0 +1,1063 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sk"		"[{olive}Stats{default}]"
+	}
+
+	"PinDamageReport"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"sk"		"Poškodenie → {red}{1}{default} ({2}): {green}{3}{default}."
+	}
+
+	"StatsUnavailable"
+	{
+		"sk"		"Štatistiky kola zatiaľ nie sú k dispozícii."
+	}
+
+	"CompetitiveCommandOnly"
+	{
+		"sk"		"K dispozícii iba v týchto režimoch: Versus / Scavenge."
+	}
+
+	"RoundSnapshotUnavailable"
+	{
+		"sk"		"Nie sú uložené žiadne údaje o kole."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"sk"		"Informácie boli odoslané na vašu konzolu."
+	}
+
+	"HelpHeader"
+	{
+		"sk"		"==== L4D2 Player Stats — Pomoc ===="
+	}
+
+	"HelpCoreOnly"
+	{
+		"sk"		"PlayerStats — Hlavné príkazy:"
+	}
+
+	"HelpCommandMVPCurrent"
+	{
+		"sk"		"sm_stats_mvp - MVP · Kolo."
+	}
+
+	"HelpCommandMVPRank"
+	{
+		"sk"		"sm_stats_rank - Vaše hodnotenie a globálna tabuľka vedúcich."
+	}
+
+	"HelpCommandMVPAcc"
+	{
+		"sk"		"sm_stats_acc - Presnosť (Kolo)."
+	}
+
+	"HelpCommandMVPUtils"
+	{
+		"sk"		"sm_stats_utils - Molotov / Bile / Pipe."
+	}
+
+	"HelpCommandMVPItems"
+	{
+		"sk"		"sm_stats_items - Kolo · Predmet."
+	}
+
+	"HelpCommandMVPSupport"
+	{
+		"sk"		"sm_stats_support - Týmová podpora v tomto kole."
+	}
+
+	"HelpCommandMVPScavenge"
+	{
+		"sk"		"sm_stats_scavenge - Scavenge · Kolo (Skóre, Čas)."
+	}
+
+	"HelpCommandMVPInfect"
+	{
+		"sk"		"sm_stats_infect - SI · Pins / Support."
+	}
+
+	"HelpCommandMVPTank"
+	{
+		"sk"		"sm_stats_tank - Tank · Poškodenie, Čas."
+	}
+
+	"HelpCommandMVPHelp"
+	{
+		"sk"		"sm_stats_help - Ukážte túto pomoc v konzole."
+	}
+
+	"HelpOptionalSeries"
+	{
+		"sk"		"Voliteľný doplnok: l4d2_player_stats_series (sm_stats_series)."
+	}
+
+	"ModeNameUnknown"
+	{
+		"sk"		"Neznáme"
+	}
+
+	"ModeNameCoop"
+	{
+		"sk"		"Coop"
+	}
+
+	"ModeNameVersus"
+	{
+		"sk"		"Versus"
+	}
+
+	"ModeNameScavenge"
+	{
+		"sk"		"Scavenge"
+	}
+
+	"ModeNameSurvival"
+	{
+		"sk"		"Survival"
+	}
+
+	"RoundMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"sk"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Poškodenie → SI [{green}{3}%%{blue}]"
+	}
+
+	"RoundMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"sk"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Zabitia) [{green}{3}%%{blue}]."
+	}
+
+	"RoundLVPFF"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"sk"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"RoundNoFF"
+	{
+		"sk"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+	}
+
+	"RoundMVPInfected"
+	{
+		"#format"	"{1:s},{2:d}"
+		"sk"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+	}
+
+	"RoundSupportInfected"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"sk"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Poškodenie kyselinou."
+	}
+
+	"YourRankDamage"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"sk"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Poškodenie [{green}{3}%%{blue}]."
+	}
+
+	"YourRankCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"sk"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Zabitia) [{green}{3}%%{blue}]."
+	}
+
+	"YourRankFF"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"sk"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"HistoryTitleCampaignMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"sk"		"{1} - Campaign -- Skúšky {2} -- {3}"
+	}
+
+	"HistoryTitleCampaignAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"sk"		"{1} - Campaign -- Skúšky {2} -- Všetky mapy"
+	}
+
+	"HistoryTitleSeriesMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"sk"		"{1} - Kolo · Zručnosti -- Séria {2} -- {3}"
+	}
+
+	"HistoryTitleSeriesAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"sk"		"{1} - Kolo · Zručnosti -- Séria {2} -- Všetky mapy"
+	}
+
+	"HistoryTitleScavengeMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"sk"		"{1} - Scavenge · Čas -- Match {2} -- {3}"
+	}
+
+	"HistoryTitleScavengeAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"sk"		"{1} - Scavenge · Čas -- Match {2} -- Všetky mapy"
+	}
+
+	"HistoryTitleSurvivalMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"sk"		"{1} - Survival · Skúšky · Zručnosti -- Set {2} -- {3}"
+	}
+
+	"HistoryTitleSurvivalAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"sk"		"{1} - Survival · Skúšky · Zručnosti -- Set {2} -- Všetky mapy"
+	}
+
+	"HistoryTitleSessionMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"sk"		"{1} - Kolo · Zručnosti -- Relácia {2} -- {3}"
+	}
+
+	"HistoryTitleSessionAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"sk"		"{1} - Kolo · Zručnosti -- Relácia {2} -- Všetky mapy"
+	}
+
+	"HistorySummaryCampaign"
+	{
+		"#format"	"{1:d}"
+		"sk"		"Záznamy z kampane: {1}"
+	}
+
+	"HistorySummarySeries"
+	{
+		"#format"	"{1:d}"
+		"sk"		"Séria · Kolo: {1}"
+	}
+
+	"HistorySummaryScavenge"
+	{
+		"#format"	"{1:d}"
+		"sk"		"Scavenge · Hrajú sa polčasy: {1}"
+	}
+
+	"HistorySummarySurvival"
+	{
+		"#format"	"{1:d},{2:s}"
+		"sk"		"Survival · Skúšky: {1} | Najlepší čas: {2}"
+	}
+
+	"HistorySummaryGeneric"
+	{
+		"#format"	"{1:d}"
+		"sk"		"Záznamy v histórii: {1}"
+	}
+
+	"HistoryCampaignScore"
+	{
+		"#format"	"{1:d},{2:d}"
+		"sk"		"Výsledok kampane A/B: {1} / {2}"
+	}
+
+	"PanelTitleAccuracyStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"sk"		"{1} - Presnosť -- Kolo {2}"
+	}
+
+	"PanelLegendAccuracyHitsShotsPercent"
+	{
+		"sk"		"Pomoc: Zásahy/Výstrely %"
+	}
+
+	"PanelTitleMolotovStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"sk"		"{1} - Molotov -- Kolo {2}"
+	}
+
+	"PanelTitleBileStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"sk"		"{1} - Bile -- Kolo {2}"
+	}
+
+	"PanelTitlePipeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"sk"		"{1} - Pipe Bomb -- Kolo {2}"
+	}
+
+	"PanelTitleInfectedGrab"
+	{
+		"#format"	"{1:s},{2:d}"
+		"sk"		"{1} - SI · Pins -- Kolo {2}"
+	}
+
+	"PanelTotalsInfectedGrab"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"sk"		"Celkové: DMG {1} | Jazyky {2} | Pins {3}"
+	}
+
+	"PanelTitleInfectedSupport"
+	{
+		"#format"	"{1:s},{2:d}"
+		"sk"		"{1} - SI · Podpora -- Kolo {2}"
+	}
+
+	"PanelTitleSiKillAssistBreakdown"
+	{
+		"#format"	"{1:s},{2:d}"
+		"sk"		"{1} - SI · Zabitia/Asistencia -- Kolo {2}"
+	}
+
+	"PanelTitleBossDamageDetail"
+	{
+		"#format"	"{1:s},{2:d}"
+		"sk"		"{1} - Poškodenie → Tank/Witch -- Kolo {2}"
+	}
+
+	"PanelTotalsInfectedSupport"
+	{
+		"#format"	"{1:d},{2:d}"
+		"sk"		"Celkové: Boomer · Zásahy {1} | Poškodenie kyselinou {2}"
+	}
+
+	"PanelTitleTankStats"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"sk"		"{1} - Tank · Relácia {3} -- Kolo {2}"
+	}
+
+	"PanelTotalsTank"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"sk"		"Celkové: DMG {1} | Incaps {2} | Úmrtia {3}"
+	}
+
+	"PanelTitleConsumableStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"sk"		"{1} - Spotrebné materiály -- Kolo {2}"
+	}
+
+	"PanelTitleSupportStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"sk"		"{1} - Podpora -- Kolo {2}"
+	}
+
+	"PanelTitleScavengeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"sk"		"{1} - Scavenge -- Kolo {2}"
+	}
+
+	"PanelTitleGlobalRank"
+	{
+		"#format"	"{1:s}"
+		"sk"		"{1} - Globálne hodnotenie"
+	}
+
+	"PanelGlobalRankPlayer"
+	{
+		"#format"	"{1:s},{2:d}"
+		"sk"		"Hráč: {1} | Kolo {2}"
+	}
+
+	"PanelTitleRound"
+	{
+		"#format"	"{1:s},{2:d}"
+		"sk"		"{1} - Kolo {2}"
+	}
+
+	"PanelTitleRoundTank"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"sk"		"{1} - Kolo {2} | Tank x{3}"
+	}
+
+	"PanelTitleRoundWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"sk"		"{1} - Kolo {2} | Witch x{3}"
+	}
+
+	"PanelTitleRoundTankWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:d}"
+		"sk"		"{1} - Kolo {2} | Tank x{3} | Witch x{4}"
+	}
+
+	"PanelTotalsCombat"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"sk"		"Celkové: Dmg {1} | SI K# {2} | CI# {3} | FF dmg {4}"
+	}
+
+	"PanelTotalsMolotov"
+	{
+		"#format"	"{1:d},{2:d}"
+		"sk"		"Celkové: Hádky {1} | Zapálení zombíci {2}"
+	}
+
+	"PanelTotalsBile"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"sk"		"Celkové: Hádky {1} | Hráči · Bile {2} | Tank · Bile {3}"
+	}
+
+	"PanelTotalsPipe"
+	{
+		"#format"	"{1:d}"
+		"sk"		"Celkové: Hádky {1}"
+	}
+
+	"PanelTotalsConsumables"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"sk"		"Celkové: Tabletky# {1} | Adr# {2} | Kits# {3} | Defib# {4}"
+	}
+
+	"PanelTotalsSupport"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"sk"		"Celkové: Liečenia# {1} | Zdvihnutia# {2} | Záchrana# {3}"
+	}
+
+	"PanelTotalsScavenge"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"sk"		"Celkové: Naliate {1} | Pustené {2} | Zničené {3}"
+	}
+
+	"PanelScavengeGoal"
+	{
+		"#format"	"{1:d}"
+		"sk"		"Cieľ: {1}"
+	}
+
+	"PanelScavengeHalfFirst"
+	{
+		"sk"		"Prvá polovica"
+	}
+
+	"PanelScavengeHalfSecond"
+	{
+		"sk"		"Druhá polovica"
+	}
+
+	"PanelScavengeOvertimeYes"
+	{
+		"sk"		"Predĺženie: Áno"
+	}
+
+	"PanelScavengeOvertimeNo"
+	{
+		"sk"		"Predĺženie: Nie"
+	}
+
+	"PanelScavengeScoreTiedYes"
+	{
+		"sk"		"Remíza: Áno"
+	}
+
+	"PanelScavengeScoreTiedNo"
+	{
+		"sk"		"Remíza: Nie"
+	}
+
+	"PanelSupportHeals"
+	{
+		"sk"		"Liečenia"
+	}
+
+	"PanelSupportRevives"
+	{
+		"sk"		"Zdvihnutia"
+	}
+
+	"PanelSupportRescues"
+	{
+		"sk"		"Záchrana"
+	}
+
+	"PanelRoundDuration"
+	{
+		"#format"	"{1:s}"
+		"sk"		"Kolo · Čas: {1}"
+	}
+
+	"PanelMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"sk"		"CI MVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelFFLVPNone"
+	{
+		"sk"		"FF LVP: Žiadne"
+	}
+
+	"PanelFFLVP"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"sk"		"FF LVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"sk"		"MVP SI: {1} — {2} Poškodenie → SI [{3}%%]"
+	}
+
+	"ColumnRound"
+	{
+		"sk"		"Kolo"
+	}
+
+	"ColumnRun"
+	{
+		"sk"		"Skúšky"
+	}
+
+	"ColumnMap"
+	{
+		"sk"		"Mapa"
+	}
+
+	"ColumnTime"
+	{
+		"sk"		"Čas"
+	}
+
+	"ColumnSIKills"
+	{
+		"sk"		"SI K"
+	}
+
+	"ColumnCommon"
+	{
+		"sk"		"CI · Zabitia"
+	}
+
+	"ColumnSpecialInfected"
+	{
+		"sk"		"Špeciálni nakazení"
+	}
+
+	"ColumnCommonInfected"
+	{
+		"sk"		"Bežní nakazení"
+	}
+
+	"ColumnFriendlyFire"
+	{
+		"sk"		"Priateľský oheň"
+	}
+
+	"PanelLegendDamageKill"
+	{
+		"sk"		"Pomoc: DMG/Zabitia"
+	}
+
+	"PanelLegendSiDamageKillBossDamageShots"
+	{
+		"sk"		"Pomoc: SI=DMG/Zabitia, Tank/Witch=DMG/Výstrely"
+	}
+
+	"PanelLegendBossDamageHit"
+	{
+		"sk"		"Pomoc: Tank/Witch=DMG/Zásahy"
+	}
+
+	"PanelLegendDamageShots"
+	{
+		"sk"		"Pomoc: DMG/Výstrely"
+	}
+
+	"PanelLegendDamageKillAssistDamage"
+	{
+		"sk"		"Pomoc: DMG/Zabitia/Asistencia·DMG"
+	}
+
+	"ColumnDeaths"
+	{
+		"sk"		"Úmrtia"
+	}
+
+	"ColumnIncaps"
+	{
+		"sk"		"Incaps"
+	}
+
+	"ColumnKits"
+	{
+		"sk"		"Súpravy prvej pomoci"
+	}
+
+	"ColumnPills"
+	{
+		"sk"		"Tabletky"
+	}
+
+	"ColumnRestarts"
+	{
+		"sk"		"Opätovné štartovanie"
+	}
+
+	"ColumnPlayer"
+	{
+		"sk"		"Hráč"
+	}
+
+	"ColumnAI"
+	{
+		"sk"		"AI"
+	}
+
+	"ColumnMetric"
+	{
+		"sk"		"Stat"
+	}
+
+	"ColumnCount"
+	{
+		"sk"		"Hádky"
+	}
+
+	"ColumnTotal"
+	{
+		"sk"		"Celkovo"
+	}
+
+	"ColumnPoured"
+	{
+		"sk"		"Naliate"
+	}
+
+	"ColumnDropped"
+	{
+		"sk"		"Pustené"
+	}
+
+	"ColumnDestroyed"
+	{
+		"sk"		"Zničené"
+	}
+
+	"ColumnIgnited"
+	{
+		"sk"		"Zapálení zombíci"
+	}
+
+	"ColumnSmoker"
+	{
+		"sk"		"Smoker"
+	}
+
+	"ColumnHunter"
+	{
+		"sk"		"Hunter"
+	}
+
+	"ColumnJockey"
+	{
+		"sk"		"Jockey"
+	}
+
+	"ColumnCharger"
+	{
+		"sk"		"Charger"
+	}
+
+	"ColumnTongues"
+	{
+		"sk"		"Smoker · Pull"
+	}
+
+	"ColumnPounces"
+	{
+		"sk"		"Pounces"
+	}
+
+	"ColumnRides"
+	{
+		"sk"		"Jockey · Ride"
+	}
+
+	"ColumnBoomerHits"
+	{
+		"sk"		"Boomer Zásahy"
+	}
+
+	"ColumnSpit"
+	{
+		"sk"		"Spit"
+	}
+
+	"ColumnShotgun"
+	{
+		"sk"		"Shotgun"
+	}
+
+	"ColumnSmgRifle"
+	{
+		"sk"		"SMG/Rf"
+	}
+
+	"ColumnSmgGroup"
+	{
+		"sk"		"SMGs"
+	}
+
+	"ColumnRifleGroup"
+	{
+		"sk"		"Rifles"
+	}
+
+	"ColumnSniper"
+	{
+		"sk"		"Sniper"
+	}
+
+	"ColumnPistol"
+	{
+		"sk"		"Pistol"
+	}
+
+	"ColumnShotgunTotal"
+	{
+		"sk"		"Celkovo · Shotgun"
+	}
+
+	"ColumnSmgTotal"
+	{
+		"sk"		"Celkovo · SMG"
+	}
+
+	"ColumnRifleTotal"
+	{
+		"sk"		"Celkovo · Rifles"
+	}
+
+	"ColumnSniperTotal"
+	{
+		"sk"		"Celkovo · Sniper"
+	}
+
+	"ColumnPistolTotal"
+	{
+		"sk"		"Celkovo · Pistol"
+	}
+
+	"ColumnMolo"
+	{
+		"sk"		"Molo"
+	}
+
+	"ColumnPipe"
+	{
+		"sk"		"Pipe"
+	}
+
+	"ColumnBile"
+	{
+		"sk"		"Bile"
+	}
+
+	"ColumnIgn"
+	{
+		"sk"		"Ign"
+	}
+
+	"ColumnPlayers"
+	{
+		"sk"		"Hráči · Bile"
+	}
+
+	"ColumnTank"
+	{
+		"sk"		"Tank"
+	}
+
+	"ColumnTanksBiled"
+	{
+		"sk"		"Tank · Bile"
+	}
+
+	"ColumnAdr"
+	{
+		"sk"		"Adr"
+	}
+
+	"ColumnDefib"
+	{
+		"sk"		"Defib"
+	}
+
+	"ColumnHeals"
+	{
+		"sk"		"Liečenia"
+	}
+
+	"ColumnRev"
+	{
+		"sk"		"Zdvihnutia"
+	}
+
+	"ColumnResc"
+	{
+		"sk"		"Záchrana"
+	}
+
+	"ColumnDamage"
+	{
+		"sk"		"DMG"
+	}
+
+	"ColumnDamageShort"
+	{
+		"sk"		"Dmg"
+	}
+
+	"ColumnSI"
+	{
+		"sk"		"SI"
+	}
+
+	"ColumnWitch"
+	{
+		"sk"		"Witch"
+	}
+
+	"ColumnCI"
+	{
+		"sk"		"CI"
+	}
+
+	"ColumnFF"
+	{
+		"sk"		"FF"
+	}
+
+	"ColumnWipe"
+	{
+		"sk"		"Wipe"
+	}
+
+	"ColumnPunches"
+	{
+		"sk"		"Punch"
+	}
+
+	"ColumnRocks"
+	{
+		"sk"		"Kamene"
+	}
+
+	"ColumnHittables"
+	{
+		"sk"		"Hittables"
+	}
+
+	"ColumnSIRank"
+	{
+		"sk"		"SI Rank"
+	}
+
+	"ColumnCIRank"
+	{
+		"sk"		"CI Rank"
+	}
+
+	"ColumnFFRank"
+	{
+		"sk"		"FF Rank"
+	}
+
+	"DuelOnly"
+	{
+		"sk"		"1v1 — Správy sú v tomto režime zakázané."
+	}
+
+	"DuelHelp"
+	{
+		"sk"		"!skeets - 1v1: Zabitia, Skeets, Deadstops, Presnosť."
+	}
+
+	"DuelTagKills"
+	{
+		"sk"		"{green}Zabitia{default}:"
+	}
+
+	"DuelTagSkeet"
+	{
+		"sk"		"{green}Skeet{default}:"
+	}
+
+	"DuelTagAcc"
+	{
+		"sk"		"{green}Presnosť{default}:"
+	}
+
+	"DuelDamageKillsCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"sk"		"{olive}{1}{default} Poškodenie | {olive}{2}{default} Zabitia | {olive}{3}{default} CI"
+	}
+
+	"DuelDamageKills"
+	{
+		"#format"	"{1:d},{2:d}"
+		"sk"		"{olive}{1}{default} Poškodenie | {olive}{2}{default} Zabitia"
+	}
+
+	"DuelKillsCommon"
+	{
+		"#format"	"{1:d},{2:d}"
+		"sk"		"{olive}{1}{default} Zabitia | {olive}{2}{default} CI"
+	}
+
+	"DuelKills"
+	{
+		"#format"	"{1:d}"
+		"sk"		"{olive}{1}{default} Zabitia"
+	}
+
+	"DuelSkeets"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"sk"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+	}
+
+	"DuelShots"
+	{
+		"#format"	"{1:d}"
+		"sk"		"všetky zábery ({blue}{1}%%{default})"
+	}
+
+	"DuelPellets"
+	{
+		"#format"	"{1:d}"
+		"sk"		" | Shotgun ({blue}{1}%%{default})"
+	}
+
+	"DuelMelee"
+	{
+		"#format"	"{1:d}"
+		"sk"		" | melee ({blue}{1}%%{default})"
+	}
+
+	"DuelNoShots"
+	{
+		"sk"		"Žiadne výstrely"
+	}
+
+	"WeaponUnknown"
+	{
+		"sk"		"Neznáme"
+	}
+
+	"WeaponPump"
+	{
+		"sk"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"sk"		"Auto Shotgun"
+	}
+
+	"WeaponChrome"
+	{
+		"sk"		"Chrome"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"sk"		"SPAS Shotgun"
+	}
+
+	"WeaponUzi"
+	{
+		"sk"		"Uzi"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"sk"		"Silenced SMG"
+	}
+
+	"WeaponMP5"
+	{
+		"sk"		"MP5"
+	}
+
+	"WeaponM16"
+	{
+		"sk"		"M-16"
+	}
+
+	"WeaponAK47"
+	{
+		"sk"		"AK-47"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"sk"		"Desert Rifle"
+	}
+
+	"WeaponSG552"
+	{
+		"sk"		"SG552"
+	}
+
+	"WeaponM60"
+	{
+		"sk"		"M60"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"sk"		"Hunting Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"sk"		"Military Sniper"
+	}
+
+	"WeaponAWP"
+	{
+		"sk"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"sk"		"Scout"
+	}
+
+	"WeaponPistol"
+	{
+		"sk"		"Pistol"
+	}
+
+	"WeaponMagnum"
+	{
+		"sk"		"Magnum"
+	}
+}

@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SI"
+	{
+		"tr"		"SI: "
+	}
+
+	"SpecialInfected"
+	{
+		"tr"		"Özel Enfekteler: "
+	}
+}

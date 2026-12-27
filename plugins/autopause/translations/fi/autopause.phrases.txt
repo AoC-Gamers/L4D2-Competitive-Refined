@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"Unpausing"
+	{
+		"fi"		"{blue}[{default}AutoPause{blue}] {default}Kaikki pelaajat ovat palanneet. {blue}Peli jatkuu{default}."
+	}
+
+	"Waiting"
+	{
+		"#format"	"{1:i},{2:t}"
+		"fi"		"{blue}[{default}AutoPause{blue}] {default}Odotamme pelaajia: {olive}{1} {default}{2}"
+	}
+
+	"PlayerDisconnected"
+	{
+		"#format"	"{1:N}"
+		"fi"		"{blue}[{default}AutoPause{blue}] {olive}{1} {default}— Yhteys katkesi."
+	}
+
+	"players"
+	{
+		"fi"		"Pelaajat"
+	}
+
+	"player"
+	{
+		"fi"		"Pelaaja"
+	}
+
+	"PanelInfected"
+	{
+		"fi"		"Tartunnan saaneet"
+	}
+
+	"PanelSurvivors"
+	{
+		"fi"		"Selviytyjät"
+	}
+
+	"PanelTrigger"
+	{
+		"fi"		"▸ Automaattinen keskeytys\nPelaaja: %s (%s)"
+	}
+
+	"PanelWaitingPlayer"
+	{
+		"fi"		"Yhteys uudelleen: %s"
+	}
+
+	"PanelWaitingTeam"
+	{
+		"fi"		"Odotamme tiimiä: %s"
+	}
+
+	"PanelPending"
+	{
+		"fi"		"Odotamme pelaajia: %d"
+	}
+}

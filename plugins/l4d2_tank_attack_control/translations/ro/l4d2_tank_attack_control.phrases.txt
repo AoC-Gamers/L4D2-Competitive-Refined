@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Title"
+	{
+		"ro"		"{blue}[{default}Tank · Bolovani{blue}]"
+	}
+
+	"Reload"
+	{
+		"ro"		"{olive}Reîncarcă{default}/{olive}!overhand{default} = {blue}Overhand ×2{default}"
+	}
+
+	"Use"
+	{
+		"ro"		"{olive}Utilizare{default}/{olive}!underhand{default} = {blue}Underhand{default}"
+	}
+
+	"M2"
+	{
+		"ro"		"{olive}M2{default}/{olive}!overonehand{default} = {blue}Overhand ×1{default}"
+	}
+}

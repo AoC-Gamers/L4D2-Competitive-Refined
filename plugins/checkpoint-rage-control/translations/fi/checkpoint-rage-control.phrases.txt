@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"fi"		"{red}Tank{default} — Hallinta (turvahuone): {green}↓{default}."
+	}
+
+	"KeepFrustration"
+	{
+		"fi"		"{red}Tank{default} — Hallinta (turvahuone): {green}⏸{default}."
+	}
+}

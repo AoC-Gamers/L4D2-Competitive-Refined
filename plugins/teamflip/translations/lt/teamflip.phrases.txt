@@ -1,0 +1,20 @@
+"Phrases"
+{
+	"SurvivorTeam"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default} — Pasirinkta komanda: {lightgreen}Išgyvenusieji{default}!"
+	}
+
+	"InfectedTeam"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default} — Pasirinkta komanda: {lightgreen}Užkrėstieji{default}!"
+	}
+
+	"TeamDelay"
+	{
+		"#format"	"{1:d}"
+		"lt"		"[Teamflip] Prašau palaukti: {1} s."
+	}
+}

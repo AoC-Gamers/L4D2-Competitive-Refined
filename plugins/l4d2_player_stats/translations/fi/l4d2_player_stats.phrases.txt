@@ -1,0 +1,1063 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"[{olive}Stats{default}]"
+	}
+
+	"PinDamageReport"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"fi"		"Vahinko → {red}{1}{default} ({2}): {green}{3}{default}."
+	}
+
+	"StatsUnavailable"
+	{
+		"fi"		"Kierroksen tilastoja ei ole vielä saatavilla."
+	}
+
+	"CompetitiveCommandOnly"
+	{
+		"fi"		"Ainoastaan näissä tilassa: Versus / Scavenge."
+	}
+
+	"RoundSnapshotUnavailable"
+	{
+		"fi"		"Kierroksen tietoja ei ole tallennettu."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"fi"		"Tiedot lähetettiin ohjaimellesi."
+	}
+
+	"HelpHeader"
+	{
+		"fi"		"==== L4D2 Player Stats — Auttakaa ===="
+	}
+
+	"HelpCoreOnly"
+	{
+		"fi"		"PlayerStats — Tärkeimmät komennot:"
+	}
+
+	"HelpCommandMVPCurrent"
+	{
+		"fi"		"sm_stats_mvp - MVP · Kierros."
+	}
+
+	"HelpCommandMVPRank"
+	{
+		"fi"		"sm_stats_rank - Sinun sijoituksesi ja globaali johtoluettelo."
+	}
+
+	"HelpCommandMVPAcc"
+	{
+		"fi"		"sm_stats_acc - Tarkkuus (Kierros)."
+	}
+
+	"HelpCommandMVPUtils"
+	{
+		"fi"		"sm_stats_utils - Molotov / Bile / Pipe."
+	}
+
+	"HelpCommandMVPItems"
+	{
+		"fi"		"sm_stats_items - Kierros · Esine."
+	}
+
+	"HelpCommandMVPSupport"
+	{
+		"fi"		"sm_stats_support - Joukkue tukee tätä kierrosta."
+	}
+
+	"HelpCommandMVPScavenge"
+	{
+		"fi"		"sm_stats_scavenge - Scavenge · Kierros (Pisteet, Aika)."
+	}
+
+	"HelpCommandMVPInfect"
+	{
+		"fi"		"sm_stats_infect - SI · Pins / Support."
+	}
+
+	"HelpCommandMVPTank"
+	{
+		"fi"		"sm_stats_tank - Tank · Vahinko, Aika."
+	}
+
+	"HelpCommandMVPHelp"
+	{
+		"fi"		"sm_stats_help - Näytä tämä apuväline konsolissa."
+	}
+
+	"HelpOptionalSeries"
+	{
+		"fi"		"Valinnainen lisäosa: l4d2_player_stats_series (sm_stats_series)."
+	}
+
+	"ModeNameUnknown"
+	{
+		"fi"		"Tuntematon"
+	}
+
+	"ModeNameCoop"
+	{
+		"fi"		"Coop"
+	}
+
+	"ModeNameVersus"
+	{
+		"fi"		"Versus"
+	}
+
+	"ModeNameScavenge"
+	{
+		"fi"		"Scavenge"
+	}
+
+	"ModeNameSurvival"
+	{
+		"fi"		"Survival"
+	}
+
+	"RoundMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"fi"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Vahinko → SI [{green}{3}%%{blue}]"
+	}
+
+	"RoundMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"fi"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Tapot) [{green}{3}%%{blue}]."
+	}
+
+	"RoundLVPFF"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"fi"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"RoundNoFF"
+	{
+		"fi"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+	}
+
+	"RoundMVPInfected"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+	}
+
+	"RoundSupportInfected"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"fi"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Happovauriot."
+	}
+
+	"YourRankDamage"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"fi"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Vahinko [{green}{3}%%{blue}]."
+	}
+
+	"YourRankCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"fi"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Tapot) [{green}{3}%%{blue}]."
+	}
+
+	"YourRankFF"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"fi"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"HistoryTitleCampaignMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"fi"		"{1} - Campaign -- Yritykset {2} -- {3}"
+	}
+
+	"HistoryTitleCampaignAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{1} - Campaign -- Yritykset {2} -- Kaikki kartat"
+	}
+
+	"HistoryTitleSeriesMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"fi"		"{1} - Kierros · Taitoja -- Sarja {2} -- {3}"
+	}
+
+	"HistoryTitleSeriesAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{1} - Kierros · Taitoja -- Sarja {2} -- Kaikki kartat"
+	}
+
+	"HistoryTitleScavengeMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"fi"		"{1} - Scavenge · Aika -- Match {2} -- {3}"
+	}
+
+	"HistoryTitleScavengeAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{1} - Scavenge · Aika -- Match {2} -- Kaikki kartat"
+	}
+
+	"HistoryTitleSurvivalMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"fi"		"{1} - Survival · Yritykset · Taitoja -- Set {2} -- {3}"
+	}
+
+	"HistoryTitleSurvivalAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{1} - Survival · Yritykset · Taitoja -- Set {2} -- Kaikki kartat"
+	}
+
+	"HistoryTitleSessionMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"fi"		"{1} - Kierros · Taitoja -- Istunto {2} -- {3}"
+	}
+
+	"HistoryTitleSessionAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{1} - Kierros · Taitoja -- Istunto {2} -- Kaikki kartat"
+	}
+
+	"HistorySummaryCampaign"
+	{
+		"#format"	"{1:d}"
+		"fi"		"Kampanjaa koskevat tiedot: {1}"
+	}
+
+	"HistorySummarySeries"
+	{
+		"#format"	"{1:d}"
+		"fi"		"Sarja · Kierros: {1}"
+	}
+
+	"HistorySummaryScavenge"
+	{
+		"#format"	"{1:d}"
+		"fi"		"Scavenge · Puolet pelattu: {1}"
+	}
+
+	"HistorySummarySurvival"
+	{
+		"#format"	"{1:d},{2:s}"
+		"fi"		"Survival · Yritykset: {1} | Paras hetki: {2}"
+	}
+
+	"HistorySummaryGeneric"
+	{
+		"#format"	"{1:d}"
+		"fi"		"Historiaa koskevat tiedot: {1}"
+	}
+
+	"HistoryCampaignScore"
+	{
+		"#format"	"{1:d},{2:d}"
+		"fi"		"Kampanjan tulos A/B: {1} / {2}"
+	}
+
+	"PanelTitleAccuracyStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{1} - Tarkkuus -- Kierros {2}"
+	}
+
+	"PanelLegendAccuracyHitsShotsPercent"
+	{
+		"fi"		"Auttakaa: Osumat/Laukaukset %"
+	}
+
+	"PanelTitleMolotovStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{1} - Molotov -- Kierros {2}"
+	}
+
+	"PanelTitleBileStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{1} - Bile -- Kierros {2}"
+	}
+
+	"PanelTitlePipeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{1} - Pipe Bomb -- Kierros {2}"
+	}
+
+	"PanelTitleInfectedGrab"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{1} - SI · Pins -- Kierros {2}"
+	}
+
+	"PanelTotalsInfectedGrab"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"fi"		"Yhteensä: DMG {1} | Kieliä {2} | Pins {3}"
+	}
+
+	"PanelTitleInfectedSupport"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{1} - SI · Tuki -- Kierros {2}"
+	}
+
+	"PanelTitleSiKillAssistBreakdown"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{1} - SI · Tapot/Avustus -- Kierros {2}"
+	}
+
+	"PanelTitleBossDamageDetail"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{1} - Vahinko → Tank/Witch -- Kierros {2}"
+	}
+
+	"PanelTotalsInfectedSupport"
+	{
+		"#format"	"{1:d},{2:d}"
+		"fi"		"Yhteensä: Boomer · Osumat {1} | Happovauriot {2}"
+	}
+
+	"PanelTitleTankStats"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"fi"		"{1} - Tank · Istunto {3} -- Kierros {2}"
+	}
+
+	"PanelTotalsTank"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"fi"		"Yhteensä: DMG {1} | Incaps {2} | Kuolemat {3}"
+	}
+
+	"PanelTitleConsumableStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{1} - Kulutusmateriaalit -- Kierros {2}"
+	}
+
+	"PanelTitleSupportStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{1} - Tuki -- Kierros {2}"
+	}
+
+	"PanelTitleScavengeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{1} - Scavenge -- Kierros {2}"
+	}
+
+	"PanelTitleGlobalRank"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{1} - Maailmanluokitus"
+	}
+
+	"PanelGlobalRankPlayer"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"Pelaaja: {1} | Kierros {2}"
+	}
+
+	"PanelTitleRound"
+	{
+		"#format"	"{1:s},{2:d}"
+		"fi"		"{1} - Kierros {2}"
+	}
+
+	"PanelTitleRoundTank"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"fi"		"{1} - Kierros {2} | Tank x{3}"
+	}
+
+	"PanelTitleRoundWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"fi"		"{1} - Kierros {2} | Witch x{3}"
+	}
+
+	"PanelTitleRoundTankWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:d}"
+		"fi"		"{1} - Kierros {2} | Tank x{3} | Witch x{4}"
+	}
+
+	"PanelTotalsCombat"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"fi"		"Yhteensä: Dmg {1} | SI K# {2} | CI# {3} | FF dmg {4}"
+	}
+
+	"PanelTotalsMolotov"
+	{
+		"#format"	"{1:d},{2:d}"
+		"fi"		"Yhteensä: Heitetään {1} | Sytytetyt zombit {2}"
+	}
+
+	"PanelTotalsBile"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"fi"		"Yhteensä: Heitetään {1} | Pelaajat · Bile {2} | Tank · Bile {3}"
+	}
+
+	"PanelTotalsPipe"
+	{
+		"#format"	"{1:d}"
+		"fi"		"Yhteensä: Heitetään {1}"
+	}
+
+	"PanelTotalsConsumables"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"fi"		"Yhteensä: Pillerit# {1} | Adr# {2} | Kits# {3} | Defib# {4}"
+	}
+
+	"PanelTotalsSupport"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"fi"		"Yhteensä: Hoidot# {1} | Ylös autetut# {2} | Pelastus# {3}"
+	}
+
+	"PanelTotalsScavenge"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"fi"		"Yhteensä: Kaadettu {1} | Pudotettu {2} | Tuhottu {3}"
+	}
+
+	"PanelScavengeGoal"
+	{
+		"#format"	"{1:d}"
+		"fi"		"Tavoite: {1}"
+	}
+
+	"PanelScavengeHalfFirst"
+	{
+		"fi"		"1. puolisko"
+	}
+
+	"PanelScavengeHalfSecond"
+	{
+		"fi"		"2. puolisko"
+	}
+
+	"PanelScavengeOvertimeYes"
+	{
+		"fi"		"Jatkoaika: Kyllä"
+	}
+
+	"PanelScavengeOvertimeNo"
+	{
+		"fi"		"Jatkoaika: Ei"
+	}
+
+	"PanelScavengeScoreTiedYes"
+	{
+		"fi"		"Tasapeli: Kyllä"
+	}
+
+	"PanelScavengeScoreTiedNo"
+	{
+		"fi"		"Tasapeli: Ei"
+	}
+
+	"PanelSupportHeals"
+	{
+		"fi"		"Hoidot"
+	}
+
+	"PanelSupportRevives"
+	{
+		"fi"		"Ylös autetut"
+	}
+
+	"PanelSupportRescues"
+	{
+		"fi"		"Pelastus"
+	}
+
+	"PanelRoundDuration"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Kierros · Aika: {1}"
+	}
+
+	"PanelMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"fi"		"CI MVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelFFLVPNone"
+	{
+		"fi"		"FF LVP: Ei mitään"
+	}
+
+	"PanelFFLVP"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"fi"		"FF LVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"fi"		"MVP SI: {1} — {2} Vahinko → SI [{3}%%]"
+	}
+
+	"ColumnRound"
+	{
+		"fi"		"Kierros"
+	}
+
+	"ColumnRun"
+	{
+		"fi"		"Yritykset"
+	}
+
+	"ColumnMap"
+	{
+		"fi"		"Kartta"
+	}
+
+	"ColumnTime"
+	{
+		"fi"		"Aika"
+	}
+
+	"ColumnSIKills"
+	{
+		"fi"		"SI K"
+	}
+
+	"ColumnCommon"
+	{
+		"fi"		"CI · Tapot"
+	}
+
+	"ColumnSpecialInfected"
+	{
+		"fi"		"Erikoistartunnan saaneet"
+	}
+
+	"ColumnCommonInfected"
+	{
+		"fi"		"Tavalliset tartunnan saaneet"
+	}
+
+	"ColumnFriendlyFire"
+	{
+		"fi"		"Ystävällinen tuli"
+	}
+
+	"PanelLegendDamageKill"
+	{
+		"fi"		"Auttakaa: DMG/Tapot"
+	}
+
+	"PanelLegendSiDamageKillBossDamageShots"
+	{
+		"fi"		"Auttakaa: SI=DMG/Tapot, Tank/Witch=DMG/Laukaukset"
+	}
+
+	"PanelLegendBossDamageHit"
+	{
+		"fi"		"Auttakaa: Tank/Witch=DMG/Osumat"
+	}
+
+	"PanelLegendDamageShots"
+	{
+		"fi"		"Auttakaa: DMG/Laukaukset"
+	}
+
+	"PanelLegendDamageKillAssistDamage"
+	{
+		"fi"		"Auttakaa: DMG/Tapot/Avustus·DMG"
+	}
+
+	"ColumnDeaths"
+	{
+		"fi"		"Kuolemat"
+	}
+
+	"ColumnIncaps"
+	{
+		"fi"		"Incaps"
+	}
+
+	"ColumnKits"
+	{
+		"fi"		"Ensiapulaatikot"
+	}
+
+	"ColumnPills"
+	{
+		"fi"		"Pillerit"
+	}
+
+	"ColumnRestarts"
+	{
+		"fi"		"Uudelleenkäynnistys"
+	}
+
+	"ColumnPlayer"
+	{
+		"fi"		"Pelaaja"
+	}
+
+	"ColumnAI"
+	{
+		"fi"		"AI"
+	}
+
+	"ColumnMetric"
+	{
+		"fi"		"Stat"
+	}
+
+	"ColumnCount"
+	{
+		"fi"		"Heitetään"
+	}
+
+	"ColumnTotal"
+	{
+		"fi"		"Yhteensä"
+	}
+
+	"ColumnPoured"
+	{
+		"fi"		"Kaadettu"
+	}
+
+	"ColumnDropped"
+	{
+		"fi"		"Pudotettu"
+	}
+
+	"ColumnDestroyed"
+	{
+		"fi"		"Tuhottu"
+	}
+
+	"ColumnIgnited"
+	{
+		"fi"		"Sytytetyt zombit"
+	}
+
+	"ColumnSmoker"
+	{
+		"fi"		"Smoker"
+	}
+
+	"ColumnHunter"
+	{
+		"fi"		"Hunter"
+	}
+
+	"ColumnJockey"
+	{
+		"fi"		"Jockey"
+	}
+
+	"ColumnCharger"
+	{
+		"fi"		"Charger"
+	}
+
+	"ColumnTongues"
+	{
+		"fi"		"Smoker · Pull"
+	}
+
+	"ColumnPounces"
+	{
+		"fi"		"Pounces"
+	}
+
+	"ColumnRides"
+	{
+		"fi"		"Jockey · Ride"
+	}
+
+	"ColumnBoomerHits"
+	{
+		"fi"		"Boomer Osumat"
+	}
+
+	"ColumnSpit"
+	{
+		"fi"		"Spit"
+	}
+
+	"ColumnShotgun"
+	{
+		"fi"		"Shotgun"
+	}
+
+	"ColumnSmgRifle"
+	{
+		"fi"		"SMG/Rf"
+	}
+
+	"ColumnSmgGroup"
+	{
+		"fi"		"SMGs"
+	}
+
+	"ColumnRifleGroup"
+	{
+		"fi"		"Rifles"
+	}
+
+	"ColumnSniper"
+	{
+		"fi"		"Sniper"
+	}
+
+	"ColumnPistol"
+	{
+		"fi"		"Pistol"
+	}
+
+	"ColumnShotgunTotal"
+	{
+		"fi"		"Yhteensä · Shotgun"
+	}
+
+	"ColumnSmgTotal"
+	{
+		"fi"		"Yhteensä · SMG"
+	}
+
+	"ColumnRifleTotal"
+	{
+		"fi"		"Yhteensä · Rifles"
+	}
+
+	"ColumnSniperTotal"
+	{
+		"fi"		"Yhteensä · Sniper"
+	}
+
+	"ColumnPistolTotal"
+	{
+		"fi"		"Yhteensä · Pistol"
+	}
+
+	"ColumnMolo"
+	{
+		"fi"		"Molo"
+	}
+
+	"ColumnPipe"
+	{
+		"fi"		"Pipe"
+	}
+
+	"ColumnBile"
+	{
+		"fi"		"Bile"
+	}
+
+	"ColumnIgn"
+	{
+		"fi"		"Ign"
+	}
+
+	"ColumnPlayers"
+	{
+		"fi"		"Pelaajat · Bile"
+	}
+
+	"ColumnTank"
+	{
+		"fi"		"Tank"
+	}
+
+	"ColumnTanksBiled"
+	{
+		"fi"		"Tank · Bile"
+	}
+
+	"ColumnAdr"
+	{
+		"fi"		"Adr"
+	}
+
+	"ColumnDefib"
+	{
+		"fi"		"Defib"
+	}
+
+	"ColumnHeals"
+	{
+		"fi"		"Hoidot"
+	}
+
+	"ColumnRev"
+	{
+		"fi"		"Ylös autetut"
+	}
+
+	"ColumnResc"
+	{
+		"fi"		"Pelastus"
+	}
+
+	"ColumnDamage"
+	{
+		"fi"		"DMG"
+	}
+
+	"ColumnDamageShort"
+	{
+		"fi"		"Dmg"
+	}
+
+	"ColumnSI"
+	{
+		"fi"		"SI"
+	}
+
+	"ColumnWitch"
+	{
+		"fi"		"Witch"
+	}
+
+	"ColumnCI"
+	{
+		"fi"		"CI"
+	}
+
+	"ColumnFF"
+	{
+		"fi"		"FF"
+	}
+
+	"ColumnWipe"
+	{
+		"fi"		"Wipe"
+	}
+
+	"ColumnPunches"
+	{
+		"fi"		"Punch"
+	}
+
+	"ColumnRocks"
+	{
+		"fi"		"Kivet"
+	}
+
+	"ColumnHittables"
+	{
+		"fi"		"Hittables"
+	}
+
+	"ColumnSIRank"
+	{
+		"fi"		"SI Rank"
+	}
+
+	"ColumnCIRank"
+	{
+		"fi"		"CI Rank"
+	}
+
+	"ColumnFFRank"
+	{
+		"fi"		"FF Rank"
+	}
+
+	"DuelOnly"
+	{
+		"fi"		"1v1 — Raportteja ei käytetä tässä tilassa."
+	}
+
+	"DuelHelp"
+	{
+		"fi"		"!skeets - 1v1: Tapot, Skeets, Deadstops, Tarkkuus."
+	}
+
+	"DuelTagKills"
+	{
+		"fi"		"{green}Tapot{default}:"
+	}
+
+	"DuelTagSkeet"
+	{
+		"fi"		"{green}Skeet{default}:"
+	}
+
+	"DuelTagAcc"
+	{
+		"fi"		"{green}Tarkkuus{default}:"
+	}
+
+	"DuelDamageKillsCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"fi"		"{olive}{1}{default} Vahinko | {olive}{2}{default} Tapot | {olive}{3}{default} CI"
+	}
+
+	"DuelDamageKills"
+	{
+		"#format"	"{1:d},{2:d}"
+		"fi"		"{olive}{1}{default} Vahinko | {olive}{2}{default} Tapot"
+	}
+
+	"DuelKillsCommon"
+	{
+		"#format"	"{1:d},{2:d}"
+		"fi"		"{olive}{1}{default} Tapot | {olive}{2}{default} CI"
+	}
+
+	"DuelKills"
+	{
+		"#format"	"{1:d}"
+		"fi"		"{olive}{1}{default} Tapot"
+	}
+
+	"DuelSkeets"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"fi"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+	}
+
+	"DuelShots"
+	{
+		"#format"	"{1:d}"
+		"fi"		"Kaikki laukaukset ({blue}{1}%%{default})"
+	}
+
+	"DuelPellets"
+	{
+		"#format"	"{1:d}"
+		"fi"		" | Shotgun ({blue}{1}%%{default})"
+	}
+
+	"DuelMelee"
+	{
+		"#format"	"{1:d}"
+		"fi"		" | melee ({blue}{1}%%{default})"
+	}
+
+	"DuelNoShots"
+	{
+		"fi"		"Ei laukauksia"
+	}
+
+	"WeaponUnknown"
+	{
+		"fi"		"Tuntematon"
+	}
+
+	"WeaponPump"
+	{
+		"fi"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"fi"		"Auto Shotgun"
+	}
+
+	"WeaponChrome"
+	{
+		"fi"		"Chrome"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"fi"		"SPAS Shotgun"
+	}
+
+	"WeaponUzi"
+	{
+		"fi"		"Uzi"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"fi"		"Silenced SMG"
+	}
+
+	"WeaponMP5"
+	{
+		"fi"		"MP5"
+	}
+
+	"WeaponM16"
+	{
+		"fi"		"M-16"
+	}
+
+	"WeaponAK47"
+	{
+		"fi"		"AK-47"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"fi"		"Desert Rifle"
+	}
+
+	"WeaponSG552"
+	{
+		"fi"		"SG552"
+	}
+
+	"WeaponM60"
+	{
+		"fi"		"M60"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"fi"		"Hunting Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"fi"		"Military Sniper"
+	}
+
+	"WeaponAWP"
+	{
+		"fi"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"fi"		"Scout"
+	}
+
+	"WeaponPistol"
+	{
+		"fi"		"Pistol"
+	}
+
+	"WeaponMagnum"
+	{
+		"fi"		"Magnum"
+	}
+}

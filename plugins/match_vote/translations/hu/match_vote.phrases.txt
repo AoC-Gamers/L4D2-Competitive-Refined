@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"hu"		"{red}Plugin: Kikapcsolva{default}"
+	}
+
+	"NoConsole"
+	{
+		"hu"		"Ez a parancs nem használható a szerverkonzolról."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"hu"		"Confogl: {red}Nem elérhető{default}."
+	}
+
+	"CedaGame"
+	{
+		"hu"		"Ezt a parancsot letiltották a meccs alatt ({red}cedapug{default})."
+	}
+
+	"Title_Match"
+	{
+		"hu"		"Válassz játékmódot:"
+	}
+
+	"Title_Config"
+	{
+		"hu"		"Kiválasztás %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"hu"		"Nem találtak konfigurációkat erre a módra."
+	}
+
+	"NoSpec"
+	{
+		"hu"		"A nézők nem indulhatnak szavazni."
+	}
+
+	"MatchLoaded"
+	{
+		"hu"		"A játékmód már be van töltve!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"hu"		"Nem lehet szavazást kezdeményezni. {red}Nincs elég játékos{default} ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"hu"		"Confogl — Betöltöd ezt a konfigurációt '%s'?"
+	}
+
+	"VoteInProgress"
+	{
+		"hu"		"{red}A szavazás már folyik{default}. Kérem, várjon: {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"hu"		"Játékmód — Betöltés…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"hu"		"{red}Nincs betöltött játékmód{default}."
+	}
+
+	"PlayersConnecting"
+	{
+		"hu"		"Nem lehet szavazni, a játékosok csatlakoznak."
+	}
+
+	"Title_OffConfogl"
+	{
+		"hu"		"Kiiktatni Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"hu"		"Confogl — Konfiguráció kikapcsolása…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"hu"		"Confogl — Konfiguráció módosítása → '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"hu"		"Játékmód módosítva…"
+	}
+
+	"VIPOnly"
+	{
+		"hu"		"{green}1v1{default} — VIP játékosok számára fenntartva"
+	}
+
+	"MatchVoteDesc"
+	{
+		"hu"		"Szavazás\n{blue}Játékmód{default}: {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"hu"		"Vissza"
+	}
+
+	"PanelClose"
+	{
+		"hu"		"Kilépés"
+	}
+
+	"VIPNotAvailable"
+	{
+		"hu"		"VIP: {red}Mód nem elérhető{default}."
+	}
+}

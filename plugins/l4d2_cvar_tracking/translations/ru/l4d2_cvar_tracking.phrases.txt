@@ -1,0 +1,112 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ru"		"[{olive}CVar Tracking{default}]"
+	}
+
+	"ForbiddenValue"
+	{
+		"ru"		"{olive}%N{default} — Удалён с сервера: {green}%s{default} = %s (%t)."
+	}
+
+	"UnavailableConVar"
+	{
+		"ru"		"{olive}%N{default} — Удалён с сервера %s."
+	}
+
+	"KickForbiddenValue"
+	{
+		"ru"		"Недействительная настройка %s = %s"
+	}
+
+	"ExpectedValue"
+	{
+		"ru"		"Ожидаемое значение: %s"
+	}
+
+	"AllowedRange"
+	{
+		"ru"		"Допустимый диапазон: %s – %s"
+	}
+
+	"MinimumValue"
+	{
+		"ru"		"Минимальная %s"
+	}
+
+	"MaximumValue"
+	{
+		"ru"		"Максимальная %s"
+	}
+
+	"KickMissing"
+	{
+		"ru"		"Отсутствующая переменная клиента: %s"
+	}
+
+	"KickProtected"
+	{
+		"ru"		"Защищенная переменная клиента: %s"
+	}
+
+	"KickNotConVar"
+	{
+		"ru"		"Клиент сообщил команду вместо переменной: %s"
+	}
+
+	"RuleSummary"
+	{
+		"ru"		"Правила: %d, %t. Смотрите консоль для деталей."
+	}
+
+	"Enabled"
+	{
+		"ru"		"Вкл"
+	}
+
+	"Disabled"
+	{
+		"ru"		"Выкл"
+	}
+
+	"RuleDetails"
+	{
+		"ru"		"%s%s Действия: %s"
+	}
+
+	"AddUsage"
+	{
+		"ru"		"Использование: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+	}
+
+	"RemoveUsage"
+	{
+		"ru"		"Использование: sm_cvar_tracking_remove <cvar>"
+	}
+
+	"RuleExists"
+	{
+		"ru"		"%s — Уже существует."
+	}
+
+	"InvalidRule"
+	{
+		"ru"		"Недействительные ограничения или действие: %s."
+	}
+
+	"RuleAdded"
+	{
+		"ru"		"Добавлено до перезагрузки плагина: %s."
+	}
+
+	"RuleMissing"
+	{
+		"ru"		"Не найдено правила: %s."
+	}
+
+	"RuleRemoved"
+	{
+		"ru"		"Удалён до перезагрузки плагина: %s."
+	}
+}

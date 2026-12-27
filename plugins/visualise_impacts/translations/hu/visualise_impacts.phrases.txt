@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"hu"		"[Info] Tisztítsd meg a régi ütközésnyomokat a konzolon: r_removedecals"
+	}
+}

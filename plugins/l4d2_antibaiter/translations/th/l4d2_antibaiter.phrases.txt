@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"HordeIncoming"
+	{
+		"th"		"{blue}[{default}Anti-baiter{blue}]{default} เตรียมตัวสําหรับกองทัพ!"
+	}
+}

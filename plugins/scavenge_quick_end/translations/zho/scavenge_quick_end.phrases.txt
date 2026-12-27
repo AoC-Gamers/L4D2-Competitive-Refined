@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"zho"		"第{orange}{1}{default}回合（{blue}上半場{default}）：{orange}{2}{default} 桶，用時 {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"zho"		"第{orange}{1}{default}回合（{red}下半場{default}）：{orange}{2}{default} 桶，用時 {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"zho"		"第{orange}{1}{default}回合（{blue}上半場{default}）：{orange}{2}{default} 桶，用時 {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"zho"		"第{orange}{1}{default}回合（{red}下半場{default}）：{orange}{2}{default} 桶，用時 {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"zho"		"回合提前結束！{blue}倖存者{default}用更短的時間追平了{orange}對手{default}的比分。"
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"zho"		"回合提前結束！{blue}倖存者{default}沒能在相同時間內追平{orange}對手{default}的比分。"
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"zho"		"回合提前結束！{blue}倖存者{default}堅持得更久，或{red}感染者{default}上回合未得分。"
+	}
+}

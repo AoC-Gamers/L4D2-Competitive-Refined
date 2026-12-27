@@ -1,0 +1,211 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"[{olive}CallVote{default}]"
+	}
+
+	"ValidClientOnly"
+	{
+		"hu"		"Csak a játékosok kezdeményezhetik a szavazást."
+	}
+
+	"TryAgain"
+	{
+		"#format"	"{1:i}"
+		"hu"		"A szavazás nem elérhető {1} s."
+	}
+
+	"ChangeDifficulty"
+	{
+		"#format"	"{1:N},{2:s}"
+		"hu"		"{green}{1}{default} — Szavazás: {olive}Nehézség módosítása{default}: {green}{2}{default}"
+	}
+
+	"ChangeMission"
+	{
+		"#format"	"{1:N},{2:s}"
+		"hu"		"{green}{1}{default} — Szavazás: {olive}Kampányváltás{default}: {green}{2}{default}"
+	}
+
+	"ChangeChapter"
+	{
+		"#format"	"{1:N},{2:s}"
+		"hu"		"{green}{1}{default} — Szavazás: {olive}A fejezet módosítása{default}: {green}{2}{default}"
+	}
+
+	"ChangeAllTalk"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"hu"		"{green}{1}{default} indult a szavazás {olive}{2}{default}: {green}{3}{default}"
+	}
+
+	"VoteDisabled"
+	{
+		"hu"		"{red}Ez a típusú szavazás le van tiltva{default}."
+	}
+
+	"SourceTVKick"
+	{
+		"hu"		"{olive}SourceTV{default}: {red}Ezt a botot nem lehet eltávolítani a szervertől{default}."
+	}
+
+	"BotKick"
+	{
+		"hu"		"{red}Nem távolíthatja el a szervertől a botokat{default}."
+	}
+
+	"KickSelf"
+	{
+		"hu"		"{red}Magadat nem rúghatod ki{default}."
+	}
+
+	"KickDifferentTeam"
+	{
+		"hu"		"{red}Csak egy játékos eltávolítására szavazhat a saját csapatából{default}."
+	}
+
+	"Immunity"
+	{
+		"hu"		"{red}Nem tudja eltávolítani ezt a játékost a szerverről{default}."
+	}
+
+	"ImmunityTarget"
+	{
+		"#format"	"{1:N}"
+		"hu"		"{1} — {red}Megpróbálta eltávolítani a szervertől{default}."
+	}
+
+	"SpecVote"
+	{
+		"hu"		"{olive}A nézők nem indulhatnak szavazni{default}."
+	}
+
+	"SameDifficulty"
+	{
+		"hu"		"A nehézség már ezen a szinten van"
+	}
+
+	"VoteCastAnon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1}{default}: {2}"
+	}
+
+	"VoteCast"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"hu"		"{green}{1}{default} ({olive}{2}{default}): {3}"
+	}
+
+	"InvalidTarget"
+	{
+		"hu"		"Az eltávolításra kiválasztott sérült játékos"
+	}
+
+	"VoteNotAllowedInGameMode"
+	{
+		"hu"		"Ez a szavazás le van tiltva ebben a játékmódban"
+	}
+
+	"KickVote"
+	{
+		"#format"	"{1:N},{2:N}"
+		"hu"		"{green}{1}{default} — Szavazás: {olive}Kirúgás:{default} {green}{2}{default}"
+	}
+
+	"RestartVote"
+	{
+		"#format"	"{1:N},{2:s}"
+		"hu"		"{green}{1}{default} — Szavazás: {olive}{2}{default}"
+	}
+
+	"LobbyVote"
+	{
+		"#format"	"{1:N}"
+		"hu"		"{green}{1}{default} — Szavazás: {olive}Vissza a hallba{default}"
+	}
+
+	"AllTalkLabel"
+	{
+		"hu"		"AllTalk (Bekapcsolva / Kikapcsolva)"
+	}
+
+	"StateEnabled"
+	{
+		"hu"		"Bekapcsolva"
+	}
+
+	"StateDisabled"
+	{
+		"hu"		"Kikapcsolva"
+	}
+
+	"RestartCampaignLabel"
+	{
+		"hu"		"A kampány újraindítása"
+	}
+
+	"RestartRoundLabel"
+	{
+		"hu"		"Újraindítani a kört"
+	}
+
+	"RestartChapterLabel"
+	{
+		"hu"		"Újrakezdés"
+	}
+
+	"RestartGameLabel"
+	{
+		"hu"		"Újraindítani a játékot"
+	}
+
+	"TeamSurvivor"
+	{
+		"hu"		"Túlélő"
+	}
+
+	"TeamInfected"
+	{
+		"hu"		"Fertőzöttek"
+	}
+
+	"TeamSpectator"
+	{
+		"hu"		"Néző"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"{1} | Beépítési mód: {2} | API változat: {3}"
+	}
+
+	"LocalizerStart"
+	{
+		"hu"		"Nyelvi fájlok átalakítása…"
+	}
+
+	"LocalizerWait"
+	{
+		"hu"		"A szerver rövid ideig lefagyhat."
+	}
+
+	"LocalizerOnce"
+	{
+		"hu"		"Ez csak egyszer történik."
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"hu"		"A feldolgozandó fájlok: {1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"hu"		"Megfejtve [{1}/{2}]: {3}"
+	}
+}

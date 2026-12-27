@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"ro"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— Îndepărtat pentru înşelăciune (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"ro"		"Îndepărtat pentru înşelăciune."
+	}
+
+	"TextureMissing"
+	{
+		"ro"		"Variabilă client lipsă: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"ro"		"Valoarea invalidă returnată pentru mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"ro"		"Clientul dvs. blochează interogări pentru mat_texture_list."
+	}
+}

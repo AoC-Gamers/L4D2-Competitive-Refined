@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pl"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"pl"		"Pojemnik paliwa poza obszarem gry: {orange}Płonie{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"pl"		"Pojemnik paliwa poza obszarem gry: {orange}Płonie{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"pl"		"{orange}Ograniczenie osiągnięte{default}. Nie będzie już palonych puszek paliwa."
+	}
+}

@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"nl"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"nl"		"Tank/Witch — Stemmen is niet beschikbaar op deze kaart."
+	}
+
+	"Available"
+	{
+		"nl"		"Tank/Witch — Stemmen is alleen mogelijk voor de start van de ronde (ReadyUp)."
+	}
+
+	"FirstRound"
+	{
+		"nl"		"Tank/Witch — Stemmen is alleen mogelijk in de eerste ronde van de kaart."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"nl"		"Tank/Witch — Toeschouwers mogen niet stemmen."
+	}
+
+	"CannotBeCalled"
+	{
+		"nl"		"Tank/Witch — Stemming is momenteel niet beschikbaar."
+	}
+
+	"Usage"
+	{
+		"nl"		"Gebruik: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"nl"		"{default}\"{blue}0{default}\" = {olive}Uit{default}, \"{blue}-1{default}\" = {olive}Ongewijzigd{default}."
+	}
+
+	"Invalid"
+	{
+		"nl"		"{olive}Ongeldige percentages{default}."
+	}
+
+	"TankStatic"
+	{
+		"nl"		"Tank — Het spawnpunt ligt vast op deze map."
+	}
+
+	"WitchStatic"
+	{
+		"nl"		"Witch — Het spawnpunt ligt vast op deze map."
+	}
+
+	"TankBanned"
+	{
+		"nl"		"Tank — {blue}Dit percentage is niet toegestaan{default}."
+	}
+
+	"WitchBanned"
+	{
+		"nl"		"Witch — {blue}Dit percentage is niet toegestaan{default}."
+	}
+
+	"SetBosses"
+	{
+		"nl"		"Spawnpunten — Tank: %s, Witch: %s?"
+	}
+
+	"SetTank"
+	{
+		"nl"		"Spawnpunten — Tank: %s, Witch: Uit?"
+	}
+
+	"SetOnlyTank"
+	{
+		"nl"		"Spawnpunt — Tank: %s?"
+	}
+
+	"SetWitch"
+	{
+		"nl"		"Spawnpunten — Tank: Uit, Witch: %s?"
+	}
+
+	"SetOnlyWitch"
+	{
+		"nl"		"Spawnpunt — Witch: %s?"
+	}
+
+	"SetBossesDisabled"
+	{
+		"nl"		"Uitschakelen (Tank/Witch)?"
+	}
+
+	"SetTankDisabled"
+	{
+		"nl"		"Uitschakelen (Tank)?"
+	}
+
+	"SetWitchDisabled"
+	{
+		"nl"		"Uitschakelen (Witch)?"
+	}
+
+	"OnlyReadyUp"
+	{
+		"nl"		"Stemmen is alleen mogelijk voor de start van de ronde (ReadyUp)."
+	}
+
+	"SettingBoss"
+	{
+		"nl"		"Tank/Witch — Spawnpunten…"
+	}
+
+	"SettingTank"
+	{
+		"nl"		"Tank — Spawnpunt…"
+	}
+
+	"SettingWitch"
+	{
+		"nl"		"Witch — Spawnpunt…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"nl"		"Tank/Witch — Uit…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"nl"		"Bevel niet beschikbaar op deze kaart."
+	}
+
+	"TankSpawnStatic"
+	{
+		"nl"		"Tank — Het spawnpunt ligt vast op deze map."
+	}
+
+	"PercentageInvalid"
+	{
+		"nl"		"{blue}Ongeschikt percentage{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"nl"		"{blue}Dit percentage is niet toegestaan{default}."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"nl"		"Tank — Spawnpunt: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"nl"		"Witch — Het spawnpunt ligt vast op deze map."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"nl"		"Witch — Spawnpunt: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"VoteInGame"
+	{
+		"nl"		"[Boss Vote] Gebruik dit commando in het spel."
+	}
+}

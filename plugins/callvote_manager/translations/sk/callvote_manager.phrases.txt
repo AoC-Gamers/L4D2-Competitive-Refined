@@ -1,0 +1,211 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sk"		"[{olive}CallVote{default}]"
+	}
+
+	"ValidClientOnly"
+	{
+		"sk"		"Len hráči môžu začať hlasovanie."
+	}
+
+	"TryAgain"
+	{
+		"#format"	"{1:i}"
+		"sk"		"Hlasovanie nie je k dispozícii {1} s."
+	}
+
+	"ChangeDifficulty"
+	{
+		"#format"	"{1:N},{2:s}"
+		"sk"		"{green}{1}{default} — Hlasovanie: {olive}Zmeniť náročnosť{default}: {green}{2}{default}"
+	}
+
+	"ChangeMission"
+	{
+		"#format"	"{1:N},{2:s}"
+		"sk"		"{green}{1}{default} — Hlasovanie: {olive}Zmeniť kampaň{default}: {green}{2}{default}"
+	}
+
+	"ChangeChapter"
+	{
+		"#format"	"{1:N},{2:s}"
+		"sk"		"{green}{1}{default} — Hlasovanie: {olive}Zmena kapitoly{default}: {green}{2}{default}"
+	}
+
+	"ChangeAllTalk"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"sk"		"{green}{1}{default} Začal hlasovanie za {olive}{2}{default}: {green}{3}{default}"
+	}
+
+	"VoteDisabled"
+	{
+		"sk"		"{red}Tento typ hlasovania je zakázaný{default}."
+	}
+
+	"SourceTVKick"
+	{
+		"sk"		"{olive}SourceTV{default}: {red}Tento bot sa nedá odstrániť zo servera{default}."
+	}
+
+	"BotKick"
+	{
+		"sk"		"{red}Nemôžete odstrániť boty zo servera{default}."
+	}
+
+	"KickSelf"
+	{
+		"sk"		"{red}Nemôžete vyhodiť sami seba{default}."
+	}
+
+	"KickDifferentTeam"
+	{
+		"sk"		"{red}Môžete hlasovať len za odstránenie hráča z vášho vlastného tímu{default}."
+	}
+
+	"Immunity"
+	{
+		"sk"		"{red}Nemôžete odstrániť tohto hráča zo servera{default}."
+	}
+
+	"ImmunityTarget"
+	{
+		"#format"	"{1:N}"
+		"sk"		"{1} — {red}Snažil som sa ťa odstrániť zo servera{default}."
+	}
+
+	"SpecVote"
+	{
+		"sk"		"{olive}Diváci nemôžu začať hlasovanie{default}."
+	}
+
+	"SameDifficulty"
+	{
+		"sk"		"Ťažkosť je už nastavená na túto úroveň"
+	}
+
+	"VoteCastAnon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"sk"		"{olive}{1}{default}: {2}"
+	}
+
+	"VoteCast"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"sk"		"{green}{1}{default} ({olive}{2}{default}): {3}"
+	}
+
+	"InvalidTarget"
+	{
+		"sk"		"Neplatný hráč vybraný na odstránenie"
+	}
+
+	"VoteNotAllowedInGameMode"
+	{
+		"sk"		"Toto hlasovanie je v tomto hernom režime zakázané"
+	}
+
+	"KickVote"
+	{
+		"#format"	"{1:N},{2:N}"
+		"sk"		"{green}{1}{default} — Hlasovanie: {olive}Vyhodiť:{default} {green}{2}{default}"
+	}
+
+	"RestartVote"
+	{
+		"#format"	"{1:N},{2:s}"
+		"sk"		"{green}{1}{default} — Hlasovanie: {olive}{2}{default}"
+	}
+
+	"LobbyVote"
+	{
+		"#format"	"{1:N}"
+		"sk"		"{green}{1}{default} — Hlasovanie: {olive}Vráť sa do haly{default}"
+	}
+
+	"AllTalkLabel"
+	{
+		"sk"		"AllTalk (Zapnuté / Vypnuté)"
+	}
+
+	"StateEnabled"
+	{
+		"sk"		"Zapnuté"
+	}
+
+	"StateDisabled"
+	{
+		"sk"		"Vypnuté"
+	}
+
+	"RestartCampaignLabel"
+	{
+		"sk"		"Opätovné spustenie kampane"
+	}
+
+	"RestartRoundLabel"
+	{
+		"sk"		"Opätovný štart"
+	}
+
+	"RestartChapterLabel"
+	{
+		"sk"		"Začnite znovu kapitolu"
+	}
+
+	"RestartGameLabel"
+	{
+		"sk"		"Preštartovanie hry"
+	}
+
+	"TeamSurvivor"
+	{
+		"sk"		"Preživší"
+	}
+
+	"TeamInfected"
+	{
+		"sk"		"Nakazení"
+	}
+
+	"TeamSpectator"
+	{
+		"sk"		"Divák"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"sk"		"{1} | Režim inštalácie: {2} | Verzia API: {3}"
+	}
+
+	"LocalizerStart"
+	{
+		"sk"		"Konverzia jazykových súborov…"
+	}
+
+	"LocalizerWait"
+	{
+		"sk"		"Server sa môže krátko zamraziť."
+	}
+
+	"LocalizerOnce"
+	{
+		"sk"		"Toto sa stane len raz."
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"sk"		"Súbory na spracovanie: {1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"sk"		"Dešifrované [{1}/{2}]: {3}"
+	}
+}

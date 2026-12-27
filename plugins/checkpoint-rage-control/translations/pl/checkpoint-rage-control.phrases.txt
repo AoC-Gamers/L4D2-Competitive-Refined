@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pl"		"[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"pl"		"{red}Tank{default} — Kontrola (schronienie): {green}↓{default}."
+	}
+
+	"KeepFrustration"
+	{
+		"pl"		"{red}Tank{default} — Kontrola (schronienie): {green}⏸{default}."
+	}
+}

@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ar"		"[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"ar"		"{red}Tank{default} — التحكم (الغرفة الآمنة): {green}↓{default}."
+	}
+
+	"KeepFrustration"
+	{
+		"ar"		"{red}Tank{default} — التحكم (الغرفة الآمنة): {green}⏸{default}."
+	}
+}

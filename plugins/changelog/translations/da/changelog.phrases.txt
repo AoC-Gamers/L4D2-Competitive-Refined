@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ViewChanges"
+	{
+		"#format"	"{1:s}"
+		"da"		"{blue}[{green}ChangeLog{blue}]{default} Ændringslog: {blue}{1}"
+	}
+}

@@ -1,0 +1,179 @@
+"Phrases"
+{
+	"PanelHide"
+	{
+		"he"		"[{olive}Readyup{default}] {red}פאנל מנותק{default}"
+	}
+
+	"PanelShow"
+	{
+		"he"		"[{olive}Readyup{default}] {blue}פאנל מופעל{default}"
+	}
+
+	"ForceStartAdmin"
+	{
+		"#format"	"{1:N}"
+		"he"		"[{green}!{default}] {green}התחלה בכפייה{default} — {blue}Admin{default} ({olive}{1}{default})"
+	}
+
+	"VoteInProgress"
+	{
+		"he"		"[{olive}Readyup{default}] {green}ההצבעה כבר מתקיימת{default}."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"he"		"[{olive}Readyup{default}] זמן עד ההצבעה הבאה: {blue}{1} s{default}."
+	}
+
+	"Player marked unready"
+	{
+		"#format"	"{1:N}"
+		"he"		"{default}[{green}!{default}] {green}הספירה לאחור בוטלה! {default}({teamcolor}{1} {default}— לא מוכן)"
+	}
+
+	"Player switched team"
+	{
+		"#format"	"{1:N}"
+		"he"		"{default}[{green}!{default}] {green}הספירה לאחור בוטלה! {default}({teamcolor}{1} {default}— עבר קבוצה)"
+	}
+
+	"Player disconnected"
+	{
+		"#format"	"{1:N}"
+		"he"		"{default}[{green}!{default}] {green}הספירה לאחור בוטלה! {default}({teamcolor}{1} {default}— התנתק)"
+	}
+
+	"Admin aborted"
+	{
+		"#format"	"{1:N}"
+		"he"		"{default}[{green}!{default}] {green}התחלה כפויה בוטלה! {default}({olive}{1}{default})"
+	}
+
+	"HintReady"
+	{
+		"he"		"אתה מוכן.\nלא מוכן: !unready / F2"
+	}
+
+	"HintUnready"
+	{
+		"he"		"אתה לא מוכן.\nמוכן: !ready / F1"
+	}
+
+	"LiveCountdownBegin"
+	{
+		"he"		"המשחק מתחיל!\nביטול: !unready / F2"
+	}
+
+	"LiveCountdown"
+	{
+		"#format"	"{1:d}"
+		"he"		"המשחק יתחיל בעוד: {1}\nביטול: !unready / F2"
+	}
+
+	"LiveCountdownCancelled"
+	{
+		"he"		"הספירה לאחור בוטלה!"
+	}
+
+	"RoundIsLive"
+	{
+		"he"		"הסיבוב התחיל!"
+	}
+
+	"InitiateAutoStart"
+	{
+		"he"		"המשחק יתחיל אוטומטית!"
+	}
+
+	"AutoStartCountdown"
+	{
+		"#format"	"{1:d}"
+		"he"		"המשחק יתחיל בעוד: {1}"
+	}
+
+	"AutoStartWaiting"
+	{
+		"he"		"מחכה לשחקנים לסיים לטעון…"
+	}
+
+	"AutoStartNotEnoughPlayers"
+	{
+		"he"		"נדרשים שחקנים נוספים…"
+	}
+
+	"ReadySlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:s}"
+		"he"		"▸ שרת: {1} \n▸ מקומות: {2}/{3}\n▸ Config: {4}"
+	}
+
+	"ReadyPlayers"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"he"		"▸ שרת: {1} \n▸ שחקנים: {2}\n▸ Config: {3}"
+	}
+
+	"ReadyCommands"
+	{
+		"he"		"▸ פקודות:"
+	}
+
+	"ReadySurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"he"		"->{1}. שורדים{2}"
+	}
+
+	"ReadyInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"he"		"->{1}. נגועים{2}"
+	}
+
+	"ManySpectators"
+	{
+		"#format"	"{1:d}"
+		"he"		"**סך הכל: {1}**"
+	}
+
+	"ReadyCaster"
+	{
+		"#format"	"{1:d}"
+		"he"		"->{1}. Caster"
+	}
+
+	"ReadyCasters"
+	{
+		"#format"	"{1:d}"
+		"he"		"->{1}. Casters"
+	}
+
+	"ReadySpectator"
+	{
+		"#format"	"{1:d}"
+		"he"		"->{1}. צופה"
+	}
+
+	"ReadySpectators"
+	{
+		"#format"	"{1:d}"
+		"he"		"->{1}. צופים"
+	}
+
+	"BonesawReady"
+	{
+		"he"		"BONESAW — מוכן!"
+	}
+
+	"ReadyBossHint"
+	{
+		"he"		"->3. !voteboss <Tank> <Witch>"
+	}
+
+	"ReadyScoresHint"
+	{
+		"he"		"->6. !setscores <שורדים> <נגועים>"
+	}
+}

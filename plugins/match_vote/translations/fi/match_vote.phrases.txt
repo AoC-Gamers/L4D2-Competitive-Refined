@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"fi"		"{red}Plugin: Pois käytöstä{default}"
+	}
+
+	"NoConsole"
+	{
+		"fi"		"Tätä komentoa ei voi käyttää palvelimen konsolista."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"fi"		"Confogl: {red}Ei käytettävissä{default}."
+	}
+
+	"CedaGame"
+	{
+		"fi"		"Tämä komento on suljettu ottelun aikana ({red}cedapug{default})."
+	}
+
+	"Title_Match"
+	{
+		"fi"		"Valitse pelimuoto:"
+	}
+
+	"Title_Config"
+	{
+		"fi"		"Valinta %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"fi"		"Tätä tilaa ei löytynyt."
+	}
+
+	"NoSpec"
+	{
+		"fi"		"Katsojat eivät voi aloittaa äänestystä."
+	}
+
+	"MatchLoaded"
+	{
+		"fi"		"Pelimuoto on jo ladattu!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"fi"		"Äänestyksen aloittaminen on mahdotonta. {red}Ei tarpeeksi pelaajia{default} ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"fi"		"Confogl — Ladataanko asetukset '%s'?"
+	}
+
+	"VoteInProgress"
+	{
+		"fi"		"{red}Äänestys on jo käynnissä{default}. Odottakaa: {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"fi"		"Pelimuoto — Ladataan…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"fi"		"{red}Pelimuotoa ei ole ladattu{default}."
+	}
+
+	"PlayersConnecting"
+	{
+		"fi"		"Äänestystä ei voi aloittaa."
+	}
+
+	"Title_OffConfogl"
+	{
+		"fi"		"Vapauttaa Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"fi"		"Confogl — Poistetaan asetukset käytöstä…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"fi"		"Confogl — Muokkaa konfiguraatiota → '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"fi"		"Pelimuoto vaihdettu…"
+	}
+
+	"VIPOnly"
+	{
+		"fi"		"{green}1v1{default} — Varattu VIP-pelaajille"
+	}
+
+	"MatchVoteDesc"
+	{
+		"fi"		"Äänestys\n{blue}Pelimuoto{default}: {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"fi"		"Takaisin"
+	}
+
+	"PanelClose"
+	{
+		"fi"		"Sulje"
+	}
+
+	"VIPNotAvailable"
+	{
+		"fi"		"VIP: {red}Tila ei ole käytettävissä{default}."
+	}
+}

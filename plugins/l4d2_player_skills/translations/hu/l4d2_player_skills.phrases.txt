@@ -1,0 +1,1479 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"[{olive}Skill{default}]"
+	}
+
+	"Tag1"
+	{
+		"hu"		"[{olive}★{default}]"
+	}
+
+	"SkillsSummaryHeader"
+	{
+		"#format"	"{1:s}"
+		"hu"		"Képességek ezen a térképen — {olive}{1}{default}:"
+	}
+
+	"SkillsSummaryEmpty"
+	{
+		"#format"	"{1:s}"
+		"hu"		"A térképen nincsenek feljegyzett készségek — {olive}{1}{default}."
+	}
+
+	"SkillsComparableTableUnavailable"
+	{
+		"hu"		"Nincs összehasonlítás erre a csapatra."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"hu"		"Az információt elküldték a konzoljára."
+	}
+
+	"SkillsStatsUsage"
+	{
+		"hu"		"Használat: sm_skills_stats <surv|infect|all>"
+	}
+
+	"SkillsLabelSkeet"
+	{
+		"hu"		"Skeet"
+	}
+
+	"SkillsLabelSkeetMelee"
+	{
+		"hu"		"Skeet-Melee"
+	}
+
+	"SkillsLabelDeadstop"
+	{
+		"hu"		"Deadstop"
+	}
+
+	"SkillsLabelPop"
+	{
+		"hu"		"Pop"
+	}
+
+	"SkillsLabelLevel"
+	{
+		"hu"		"Level"
+	}
+
+	"SkillsLabelCrown"
+	{
+		"hu"		"Crown"
+	}
+
+	"SkillsLabelTongueCut"
+	{
+		"hu"		"TongueCut"
+	}
+
+	"SkillsLabelSelfClear"
+	{
+		"hu"		"SelfClear"
+	}
+
+	"SkillsLabelInstaKill"
+	{
+		"hu"		"InstaKill"
+	}
+
+	"SkillsLabelDeathSetup"
+	{
+		"hu"		"DeathSetup"
+	}
+
+	"SkillsLabelPinClear"
+	{
+		"hu"		"PinClear"
+	}
+
+	"SkillsLabelBHop"
+	{
+		"hu"		"BHop"
+	}
+
+	"SkillsLabelHunterHighPounce"
+	{
+		"hu"		"HunterHP"
+	}
+
+	"SkillsLabelJockeyHighLeap"
+	{
+		"hu"		"JockeyHL"
+	}
+
+	"SkillsLabelVomit"
+	{
+		"hu"		"Vomit"
+	}
+
+	"SkillsLabelCarAlarm"
+	{
+		"hu"		"CarAlarm"
+	}
+
+	"SkillsLabelRockSkeet"
+	{
+		"hu"		"Skeet-Rock"
+	}
+
+	"SkillsLabelBowl"
+	{
+		"hu"		"Bowl"
+	}
+
+	"SkillsLabelJumpStop"
+	{
+		"hu"		"JumpStop"
+	}
+
+	"SkillsLabelJockeySkeetMelee"
+	{
+		"hu"		"JockeySM"
+	}
+
+	"SkillsLabelJockeySkeet"
+	{
+		"hu"		"JockeySkeet"
+	}
+
+	"ShoveAttempt"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+	}
+
+	"SkeetSingleShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), segített {olive}{5}{blue}."
+	}
+
+	"SkeetMultiShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), segített {olive}{5}{blue}."
+	}
+
+	"SkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"SkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Tökéletes{blue})."
+	}
+
+	"SkeetMeleeStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"SkeetMeleeStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"hu"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), segített {olive}{4}{blue}."
+	}
+
+	"HunterSkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Tökéletes{blue})."
+	}
+
+	"HunterSkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"hu"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), segített {olive}{5}{blue}."
+	}
+
+	"HunterSkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"hu"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), segített {olive}{5}{blue}."
+	}
+
+	"PerfectSkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Tökéletes{blue})."
+	}
+
+	"PerfectSkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Tökéletes{blue})."
+	}
+
+	"HunterDeadstop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+	}
+
+	"HunterHighPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"hu"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, Magasság: {green}{4}{red})."
+	}
+
+	"HunterIncapPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"hu"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — A célpont már le van lőve {red}({green}{3} Dmg{red}, Magasság: {green}{4}{red})."
+	}
+
+	"JockeyHighLeap"
+	{
+		"#format"	"{1:s},{2:s},{3:.0f}"
+		"hu"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(Magasság: {green}{3}{red})."
+	}
+
+	"SmokerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {red}→ {olive}{2} {red}(Peremen lóg)"
+	}
+
+	"JockeyLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {red}→ {olive}{2} {red}(Peremen lóg)"
+	}
+
+	"JockeyJumpStop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Tökéletes{blue})."
+	}
+
+	"JockeySkeet"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Tökéletes{blue})."
+	}
+
+	"JockeySkeetAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), segített {olive}{4}{blue}."
+	}
+
+	"JockeySkeetHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"hu"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), segített {olive}{4}{blue}."
+	}
+
+	"JockeySkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Tökéletes{blue})."
+	}
+
+	"JockeySkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"hu"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), segített {olive}{5}{blue}."
+	}
+
+	"JockeySkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"hu"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"hu"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), segített {olive}{5}{blue}."
+	}
+
+	"SpecialPinClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, Mentés: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearShove"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, Mentés: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"hu"		"{olive}{1} {blue}Ölés → {olive}{2} {blue}({green}{3}{blue}), Mentés: {olive}{4}{blue}."
+	}
+
+	"SpecialPinClearKillHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"hu"		"{olive}{1} {blue}Ölés → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), Mentés: {olive}{4}{blue}."
+	}
+
+	"SmokerSpecialPinClearShot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"{olive}{1} {blue}→ {green}Clear {blue}(Lövés) → {olive}{2} {blue}| Mentés: {olive}{3}{blue}."
+	}
+
+	"SmokerSpecialPinClearCut"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"{olive}{1} {blue}→ {green}Clear {blue}(Vágás) → {olive}{2} {blue}| Mentés: {olive}{3}{blue}."
+	}
+
+	"SmokerTongueCut"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerTongueCutShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(Lövés)."
+	}
+
+	"SmokerTongueCutWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"hu"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"SmokerSelfClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"hu"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearKillAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"hu"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), segített {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"hu"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"hu"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), segített {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearShove"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerSelfClearShoveAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, segített {olive}{3}{blue}."
+	}
+
+	"BoomerPopBot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, segített {olive}{3}{blue}."
+	}
+
+	"BoomerPopBotHeadshot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, segített {olive}{3}{blue}."
+	}
+
+	"BoomerPopPlayer"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"hu"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, segített {olive}{4}{blue}."
+	}
+
+	"BoomerPopPlayerHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"hu"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, segített {olive}{4}{blue}."
+	}
+
+	"BoomerVomitLandedSingle"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{olive}{1} {red}— Túlélők · Bile: {green}{2}{red}."
+	}
+
+	"BoomerVomitLandedMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{olive}{1} {red}— Túlélők · Bile: {green}{2}{red}."
+	}
+
+	"ChargerLevel"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+	}
+
+	"ChargerLevelClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Mentés: {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, segített {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"hu"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Mentés: {olive}{3}{blue}, segített {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"ChargerLevelStatClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"hu"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Mentés: {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"hu"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), segített {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
+		"hu"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Mentés: {olive}{4}{blue}, segített {olive}{5}{blue}."
+	}
+
+	"ChargerLevelPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}Tökéletes{blue})."
+	}
+
+	"ChargerLevelPerfectClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Mentés: {olive}{3}{blue} ({green}Tökéletes{blue})."
+	}
+
+	"ChargerBowl"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+	}
+
+	"ChargerBowlPair"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"ChargerBowlTeam"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{olive}{1} {green}Bowl {blue}→ {green}Az egész csapat{blue}."
+	}
+
+	"ChargerClawSummary"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"hu"		"{olive}{1} {blue}— Karom · Találatok: {green}{2} {blue}| {olive}{3}{blue}."
+	}
+
+	"SkillAssistSuffix"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{blue}, segített {olive}{1}{blue}."
+	}
+
+	"ChargerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {red}→ {olive}{2} {red}(Peremen lóg)"
+	}
+
+	"ChargerDeathSetupIncap"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+	}
+
+	"TankLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {red}→ {olive}{2} {red}(Peremen lóg)"
+	}
+
+	"CarAlarmTriggered"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{olive}{1} {blue}— {green}Autóriasztó{blue}."
+	}
+
+	"CarAlarmHit"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Hatás)."
+	}
+
+	"CarAlarmHitAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Hatás) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmHitIndirect"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Közvetett ütés)."
+	}
+
+	"CarAlarmHitForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Közvetett ütés) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouched"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Kapcsolat)."
+	}
+
+	"CarAlarmTouchedAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Kapcsolat) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouchedIndirect"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Közvetett kapcsolat)."
+	}
+
+	"CarAlarmTouchedForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Közvetett kapcsolat) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosion"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Explosion)."
+	}
+
+	"CarAlarmExplosionAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Explosion) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosionIndirect"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Közvetett robbanás)."
+	}
+
+	"CarAlarmExplosionForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}(Közvetett robbanás) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmBoomer"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}← {olive}Boomer{blue}."
+	}
+
+	"CarAlarmBoomerAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {blue}— {green}Autóriasztó {blue}← {olive}{2}{blue}."
+	}
+
+	"BunnyHopStreakSingle"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"hu"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| A sebesség: {green}{3}{blue}."
+	}
+
+	"BunnyHopStreakMulti"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"hu"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| A sebesség: {green}{3}{blue}."
+	}
+
+	"WitchCrown"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+	}
+
+	"WitchCrownPerfect"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}Tökéletes{blue})."
+	}
+
+	"WitchCrownAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), segített {olive}{3}{blue}."
+	}
+
+	"TankRockSkeet"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{olive}{1} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockSkeetMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockHit"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{olive}{1} {red}— Sziklatalálatok (Tank)."
+	}
+
+	"TankRockHitMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{olive}{1} {red}— Sziklatalálatok (Tank): {green}×{2}{red}."
+	}
+
+	"SpecialInfectedKillLead"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"{olive}{1} {blue}← {olive}{2} {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillLeadHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"{olive}{1} {blue}← {olive}{2} {green}Headshot {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillAssistHead"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{blue}, Assziszt: {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"SpecialInfectedKillAssistTail"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{blue}, {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"BossTankHealthRemaining"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{blue}Tank {default}({olive}{1}{default}) — Maradék életerő: {green}{2}{default} HP."
+	}
+
+	"BossTankHealthRemainingTime"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"hu"		"{blue}Tank {default}({olive}{1}{default}) — Maradék életerő: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+	}
+
+	"BossTankHealthRemainingTimeRocks"
+	{
+		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
+		"hu"		"{blue}Tank {default}({olive}{1}{default}) — Maradék életerő: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Sziklák {green}{4}/{5}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitle"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{blue}Sebzés {default}→ {blue}Tank {default}({olive}{1}{default}):"
+	}
+
+	"BossTankDamageTitleTime"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{blue}Sebzés {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitleTimeRocks"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"hu"		"{blue}Sebzés {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Sziklák {green}{3}/{4}{blue}]{default}:"
+	}
+
+	"BossWitchHealthRemaining"
+	{
+		"#format"	"{1:d}"
+		"hu"		"{blue}Witch — Maradék életerő: {green}{1}{blue} HP."
+	}
+
+	"BossWitchHealthRemainingIncap"
+	{
+		"#format"	"{1:s},{2:d}"
+		"hu"		"{red}Witch → {olive}{1}{red} (Incap) | Maradék életerő: {green}{2}{red} HP."
+	}
+
+	"BossWitchDamageTitle"
+	{
+		"hu"		"{blue}Sebzés → Witch:"
+	}
+
+	"BossDamageEntry"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"hu"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3}"
+	}
+
+	"BossDamageEntryRockSkeet"
+	{
+		"#format"	"{1:d},{2:d},{3:s},{4:d}"
+		"hu"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {blue}[{green}Skeet-Rock {4}{blue}]"
+	}
+
+	"BossDamageEntryCrown"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"hu"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {green}(Crown){default}"
+	}
+
+	"BossWitchDamageCombined"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"hu"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {green}{3}"
+	}
+
+	"BossWitchDamageCombinedName"
+	{
+		"hu"		"Egyéb túlélők"
+	}
+
+	"WitchKilledByTank"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{blue}Tank {default}({olive}{1}{default}) — Ölés → {olive}Witch{blue}."
+	}
+
+	"WitchKilledByWorld"
+	{
+		"hu"		"{olive}Witch {blue}— Környezetkárosodás okozta halálesetek."
+	}
+
+	"SurvivorSkills"
+	{
+		"hu"		"Képességek -- Túlélők"
+	}
+
+	"InfectedSkills"
+	{
+		"hu"		"Képességek -- Fertőzöttek"
+	}
+
+	"SkillsModeContext"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"Mód: {1} | A szövegkörnyezet: {2}"
+	}
+
+	"SkillsMode"
+	{
+		"#format"	"{1:s}"
+		"hu"		"Mód: {1}"
+	}
+
+	"SkillsMetric"
+	{
+		"hu"		"Stat"
+	}
+
+	"SkillsAI"
+	{
+		"hu"		"AI"
+	}
+
+	"MetricSkeets"
+	{
+		"hu"		"Skeets"
+	}
+
+	"MetricSkeetPerfect"
+	{
+		"hu"		"SkeetPerfect"
+	}
+
+	"MetricSkeetMelees"
+	{
+		"hu"		"SkeetMelees"
+	}
+
+	"MetricDeadstops"
+	{
+		"hu"		"Deadstops"
+	}
+
+	"MetricJockeyJumpStops"
+	{
+		"hu"		"JockeyJumpStops"
+	}
+
+	"MetricJockeySkeetMelees"
+	{
+		"hu"		"JockeySkeetMelees"
+	}
+
+	"MetricJockeySkeets"
+	{
+		"hu"		"JockeySkeets"
+	}
+
+	"MetricTongueCuts"
+	{
+		"hu"		"TongueCuts"
+	}
+
+	"MetricSmokerClears"
+	{
+		"hu"		"SmokerClears"
+	}
+
+	"MetricSpecialClears"
+	{
+		"hu"		"SpecialClears"
+	}
+
+	"MetricBoomerPops"
+	{
+		"hu"		"BoomerPops"
+	}
+
+	"MetricChargerLevels"
+	{
+		"hu"		"ChargerLevels"
+	}
+
+	"MetricLevelPerfect"
+	{
+		"hu"		"LevelPerfect"
+	}
+
+	"MetricWitchCrowns"
+	{
+		"hu"		"WitchCrowns"
+	}
+
+	"MetricTankRockSkeets"
+	{
+		"hu"		"TankRockSkeets"
+	}
+
+	"MetricBunnyHopStreaks"
+	{
+		"hu"		"BunnyHopStreaks"
+	}
+
+	"MetricCarAlarms"
+	{
+		"hu"		"Autóriasztó"
+	}
+
+	"MetricSpecialInfectedKills"
+	{
+		"hu"		"SI · Ölések"
+	}
+
+	"MetricHunterPounces"
+	{
+		"hu"		"HunterPounces"
+	}
+
+	"MetricHunterPounceBest"
+	{
+		"hu"		"Hunter · Best"
+	}
+
+	"MetricJockeyPounces"
+	{
+		"hu"		"JockeyPounces"
+	}
+
+	"MetricJockeyPounceBest"
+	{
+		"hu"		"Jockey · Best"
+	}
+
+	"MetricJockeyLedgeHangs"
+	{
+		"hu"		"Jockey · Perem"
+	}
+
+	"MetricSmokerLedgeHangs"
+	{
+		"hu"		"Smoker · Perem"
+	}
+
+	"MetricBoomerVomit"
+	{
+		"hu"		"Boomer · Bile"
+	}
+
+	"MetricBoomerVomitTargets"
+	{
+		"hu"		"Boomer · Célok"
+	}
+
+	"MetricBoomerVomitPerfect"
+	{
+		"hu"		"Tökéletes"
+	}
+
+	"MetricBoomerVomitBest"
+	{
+		"hu"		"Boomer · Best"
+	}
+
+	"MetricChargerInstaKills"
+	{
+		"hu"		"ChargerInstaKills"
+	}
+
+	"MetricChargerDeathSetups"
+	{
+		"hu"		"ChargerDeathSetups"
+	}
+
+	"MetricChargerLedgeHangs"
+	{
+		"hu"		"Charger · Perem"
+	}
+
+	"MetricChargerBowls"
+	{
+		"hu"		"ChargerBowls"
+	}
+
+	"MetricChargerBowlTargets"
+	{
+		"hu"		"Bowl · Célok"
+	}
+
+	"MetricChargerBowlBest"
+	{
+		"hu"		"Bowl · Best"
+	}
+
+	"MetricTankRockHits"
+	{
+		"hu"		"Sziklatalálatok"
+	}
+
+	"MetricTankLedgeHangs"
+	{
+		"hu"		"Tank · Perem"
+	}
+
+	"GroupBosses"
+	{
+		"hu"		"[Tank / Witch]"
+	}
+
+	"GroupMisc"
+	{
+		"hu"		"[Egyéb]"
+	}
+
+	"WeaponNone"
+	{
+		"hu"		"Nincs"
+	}
+
+	"WeaponPistol"
+	{
+		"hu"		"Pistol"
+	}
+
+	"WeaponUzi"
+	{
+		"hu"		"Uzi"
+	}
+
+	"WeaponPump"
+	{
+		"hu"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"hu"		"Auto Shotgun"
+	}
+
+	"WeaponM16"
+	{
+		"hu"		"M-16"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"hu"		"Hunting Rifle"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"hu"		"Silenced SMG"
+	}
+
+	"WeaponChrome"
+	{
+		"hu"		"Chrome"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"hu"		"Desert Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"hu"		"Military Sniper"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"hu"		"SPAS Shotgun"
+	}
+
+	"WeaponFirstAidKit"
+	{
+		"hu"		"Elsősegélykészlet"
+	}
+
+	"WeaponMolotov"
+	{
+		"hu"		"Molotov"
+	}
+
+	"WeaponPipeBomb"
+	{
+		"hu"		"Pipe Bomb"
+	}
+
+	"WeaponPills"
+	{
+		"hu"		"Pirulák"
+	}
+
+	"WeaponGascan"
+	{
+		"hu"		"Benzineskannák"
+	}
+
+	"WeaponPropaneTank"
+	{
+		"hu"		"Propánpalack"
+	}
+
+	"WeaponOxygenTank"
+	{
+		"hu"		"Oxigénpalack"
+	}
+
+	"WeaponMelee"
+	{
+		"hu"		"Melee"
+	}
+
+	"WeaponChainsaw"
+	{
+		"hu"		"Chainsaw"
+	}
+
+	"WeaponGrenadeLauncher"
+	{
+		"hu"		"Gránátvető"
+	}
+
+	"WeaponAmmoPack"
+	{
+		"hu"		"Lőszercsomag"
+	}
+
+	"WeaponAdrenaline"
+	{
+		"hu"		"Adrenalin"
+	}
+
+	"WeaponDefibrillator"
+	{
+		"hu"		"Defib"
+	}
+
+	"WeaponBileBomb"
+	{
+		"hu"		"Bile Bomb"
+	}
+
+	"WeaponAK47"
+	{
+		"hu"		"AK-47"
+	}
+
+	"WeaponGnome"
+	{
+		"hu"		"Gnome"
+	}
+
+	"WeaponColaBottles"
+	{
+		"hu"		"Coca-Cola palackok"
+	}
+
+	"WeaponFireworks"
+	{
+		"hu"		"Tűzijáték"
+	}
+
+	"WeaponIncendiaryAmmoPack"
+	{
+		"hu"		"Tűzgyújtó lőszer"
+	}
+
+	"WeaponExplosiveAmmoPack"
+	{
+		"hu"		"Robbanós lőszer"
+	}
+
+	"WeaponMagnum"
+	{
+		"hu"		"Magnum"
+	}
+
+	"WeaponMP5"
+	{
+		"hu"		"MP5"
+	}
+
+	"WeaponSG552"
+	{
+		"hu"		"SG552"
+	}
+
+	"WeaponAWP"
+	{
+		"hu"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"hu"		"Scout"
+	}
+
+	"WeaponM60"
+	{
+		"hu"		"M60"
+	}
+
+	"WeaponTankClaw"
+	{
+		"hu"		"Tank · Karom"
+	}
+
+	"WeaponHunterClaw"
+	{
+		"hu"		"Hunter · Karom"
+	}
+
+	"WeaponChargerClaw"
+	{
+		"hu"		"Charger · Karom"
+	}
+
+	"WeaponBoomerClaw"
+	{
+		"hu"		"Boomer · Karom"
+	}
+
+	"WeaponSmokerClaw"
+	{
+		"hu"		"Smoker · Karom"
+	}
+
+	"WeaponSpitterClaw"
+	{
+		"hu"		"Spitter · Karom"
+	}
+
+	"WeaponJockeyClaw"
+	{
+		"hu"		"Jockey · Karom"
+	}
+
+	"WeaponMachinegun"
+	{
+		"hu"		"MG"
+	}
+
+	"WeaponVomit"
+	{
+		"hu"		"Bile"
+	}
+
+	"WeaponSplat"
+	{
+		"hu"		"Splat"
+	}
+
+	"WeaponPounce"
+	{
+		"hu"		"Pounce"
+	}
+
+	"WeaponLounge"
+	{
+		"hu"		"Charge"
+	}
+
+	"WeaponPull"
+	{
+		"hu"		"Pull"
+	}
+
+	"WeaponChoke"
+	{
+		"hu"		"Elfojtás"
+	}
+
+	"WeaponRock"
+	{
+		"hu"		"Szikla"
+	}
+
+	"WeaponPhysics"
+	{
+		"hu"		"Physics"
+	}
+
+	"WeaponAmmo"
+	{
+		"hu"		"Lőszerek"
+	}
+
+	"WeaponUpgradeItem"
+	{
+		"hu"		"Fegyverfrissítés"
+	}
+
+	"WeaponUnknown"
+	{
+		"hu"		"Fegyver"
+	}
+
+	"SkillsInGame"
+	{
+		"#format"	"{1:s}"
+		"hu"		"Használd ezt a parancsot a játékban: {1}."
+	}
+
+	"SkillsDisabled"
+	{
+		"hu"		"{red}Plugin: Kikapcsolva.{default}"
+	}
+
+	"SkillsOthers"
+	{
+		"hu"		"Egyéb"
+	}
+
+	"SkillsDisconnected"
+	{
+		"hu"		"Kilépett"
+	}
+
+	"SkillsMultiple"
+	{
+		"hu"		"Több játékos"
+	}
+
+	"SkillsCustom"
+	{
+		"hu"		"Személyre szabott csapatok"
+	}
+
+	"ChargerImpact"
+	{
+		"hu"		"Hatás"
+	}
+
+	"ChargerSlam"
+	{
+		"hu"		"Slam"
+	}
+
+	"ChargerFall"
+	{
+		"hu"		"Esés"
+	}
+
+	"ChargerHeight"
+	{
+		"#format"	"{1:.0f}"
+		"hu"		"Magasság: {1}"
+	}
+
+	"ChargerInstant"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"hu"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+	}
+
+	"ChargerInstantAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"hu"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, Assziszt: {olive}{4}{red}."
+	}
+
+	"ModeNameUnknown"
+	{
+		"hu"		"Ismeretlen"
+	}
+
+	"ModeNameVersus"
+	{
+		"hu"		"Versus"
+	}
+
+	"ModeNameSurvival"
+	{
+		"hu"		"Survival"
+	}
+
+	"ModeNameCoop"
+	{
+		"hu"		"Coop"
+	}
+
+	"ModeNameScavenge"
+	{
+		"hu"		"Scavenge"
+	}
+
+	"Tag2"
+	{
+		"hu"		"[{olive}★★{default}]"
+	}
+
+	"Tag3"
+	{
+		"hu"		"[{olive}★★★{default}]"
+	}
+}

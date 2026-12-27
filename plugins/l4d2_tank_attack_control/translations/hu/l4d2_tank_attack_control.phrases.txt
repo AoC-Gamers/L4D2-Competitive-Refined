@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Title"
+	{
+		"hu"		"{blue}[{default}Tank · Sziklák{blue}]"
+	}
+
+	"Reload"
+	{
+		"hu"		"{olive}Újratöltés{default}/{olive}!overhand{default} = {blue}Overhand ×2{default}"
+	}
+
+	"Use"
+	{
+		"hu"		"{olive}Használat{default}/{olive}!underhand{default} = {blue}Underhand{default}"
+	}
+
+	"M2"
+	{
+		"hu"		"{olive}M2{default}/{olive}!overonehand{default} = {blue}Overhand ×1{default}"
+	}
+}

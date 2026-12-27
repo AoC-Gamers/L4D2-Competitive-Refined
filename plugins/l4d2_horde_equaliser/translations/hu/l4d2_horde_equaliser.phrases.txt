@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"<{olive}Horda{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"hu"		"{red}Nem maradt közös fertőzött{default}!"
+	}
+
+	"CommonRemaining"
+	{
+		"hu"		"Közönséges fertőzöttek: {red}%i{default}"
+	}
+
+	"FiniteEventStarted"
+	{
+		"hu"		"{blue}Korlátozott horda{default}: {olive}%i{default} CI. Nyomja előre, vagy várja meg, amíg véget ér!"
+	}
+}

@@ -1,5 +1,9 @@
 # L4D2Lib changelog
 
+## 3.4.10 — 2026-12-26
+
+- Add 27 languages for all 9 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 3.4.9 — 2026-12-26
 
 - Clarify messages about MapInfo commands, saved positions and distance readings. Install the updated Brazilian Portuguese phrase file with the plugin.

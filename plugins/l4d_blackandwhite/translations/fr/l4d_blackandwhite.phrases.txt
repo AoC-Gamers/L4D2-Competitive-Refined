@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"LastLife"
+	{
+		"#format"	"{1:s}"
+		"fr"		"{blue}[{default}!{blue}]{default} {olive}{1}{default} — Dernière vie (B&W)."
+	}
+
+	"LastLifeHint"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"fr"		"{1} ({2}{3}{4}) — Dernière vie (B&W)."
+	}
+}

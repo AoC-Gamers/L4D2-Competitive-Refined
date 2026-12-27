@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"th"		"{1} คําสั่งนี้ไม่สามารถใช้ได้จากคอนโซลเซอร์เวอร์."
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"th"		"{1} {green}คําสั่งนี้ถูกปิด{default}."
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"th"		"{1} กรุณารอ: {green}{2}{default} s."
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"th"		"{1} {green}ไม่พบผู้รอดชีวิต{default}."
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"th"		"{1} วิธีใช้: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{1} วิธีใช้: {green}{2}{default} <ผู้รอดชีวิต> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"th"		"{1} {green}ไม่พบผู้รอดชีวิต{default}."
+	}
+
+	"InvalidIndex"
+	{
+		"th"		"{green}หมายเลขผู้รอดชีวิตที่ป่วย{default}."
+	}
+
+	"InvalidName"
+	{
+		"th"		"{green}ชื่อผู้รอดชีวิตที่ป่วย{default}."
+	}
+
+	"RandomWarp"
+	{
+		"th"		"{green}ส่งตัวไปยังผู้รอดชีวิตสุ่ม{default}!"
+	}
+}

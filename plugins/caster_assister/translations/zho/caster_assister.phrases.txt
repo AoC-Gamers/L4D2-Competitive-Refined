@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"SetSpeedUsage"
+	{
+		"zho"		"用法: sm_set_specspeed_multi # (預設: 1.0)"
+	}
+
+	"IncrementUsage"
+	{
+		"zho"		"用法: sm_set_specspeed_increment # (預設: 0.1)"
+	}
+
+	"VerticalUsage"
+	{
+		"zho"		"用法: sm_set_vertical_increment # (預設: 450.0)"
+	}
+}

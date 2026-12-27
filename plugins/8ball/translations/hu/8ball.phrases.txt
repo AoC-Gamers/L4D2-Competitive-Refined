@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"{default}[{green}8Ball{default}]"
+	}
+
+	"Usage"
+	{
+		"hu"		"Használat: !8ball <Kérdés>"
+	}
+
+	"Asked"
+	{
+		"hu"		"{teamcolor}%N{default} — Kérdés: {olive}%s{default}"
+	}
+
+	"WithYes"
+	{
+		"hu"		"{olive}Igen{default}!"
+	}
+
+	"WithNo"
+	{
+		"hu"		"{red}Nem{default}!"
+	}
+
+	"Yikes"
+	{
+		"hu"		"{red}Kizárt{default}!"
+	}
+
+	"Sure"
+	{
+		"hu"		"Hmm… {olive}Talán{default}?"
+	}
+
+	"AbsolutelyNot"
+	{
+		"hu"		"LOL, {red}Egyáltalán nem{default}!"
+	}
+
+	"Yeah"
+	{
+		"hu"		"{olive}Persze, hogy igen{default}!"
+	}
+}

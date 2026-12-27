@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt_p"		"[{olive}WitchParty{default}]"
+	}
+
+	"HealthLimitReached"
+	{
+		"pt_p"		"Já estás com o HP máximo."
+	}
+
+	"Health"
+	{
+		"pt_p"		"Bónus de HP: [{blue}+%d{default}] fixo e [{blue}+%d{default}] temporário"
+	}
+
+	"Incapacitated"
+	{
+		"pt_p"		"Witches que voltam a cada {red}incap{default}: {red}%d{default}."
+	}
+
+	"AllWitchesKilled"
+	{
+		"pt_p"		"Todas as Witches foram mortas."
+	}
+
+	"WitchSpawned"
+	{
+		"pt_p"		"Uma Witch apareceu."
+	}
+
+	"TankSpawned"
+	{
+		"pt_p"		"O Tank spawnou e {red}todas as Witches morreram{default}."
+	}
+}

@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ru"		"{red}[{default}!{red}]"
+	}
+
+	"Spawned"
+	{
+		"ru"		"{olive}Tank {default}— В игре ({red}Контроль: %s{default})!"
+	}
+
+	"Spawned2"
+	{
+		"ru"		"{olive}Tank {default}— В игре ({red}Контроль: %N{default})!"
+	}
+}

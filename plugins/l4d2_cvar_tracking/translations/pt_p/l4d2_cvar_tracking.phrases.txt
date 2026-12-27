@@ -1,0 +1,112 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt_p"		"[{olive}Monitor de CVars{default}]"
+	}
+
+	"ForbiddenValue"
+	{
+		"pt_p"		"{olive}%N{default} foi expulso por usar {green}%s{default} = %s (%t)."
+	}
+
+	"UnavailableConVar"
+	{
+		"pt_p"		"{olive}%N{default} foi expulso porque o cliente não retornou o valor de {green}%s{default}."
+	}
+
+	"KickForbiddenValue"
+	{
+		"pt_p"		"Valor não permitido em %s = %s"
+	}
+
+	"ExpectedValue"
+	{
+		"pt_p"		"valor esperado %s"
+	}
+
+	"AllowedRange"
+	{
+		"pt_p"		"intervalo permitido de %s a %s"
+	}
+
+	"MinimumValue"
+	{
+		"pt_p"		"mínimo permitido %s"
+	}
+
+	"MaximumValue"
+	{
+		"pt_p"		"máximo permitido %s"
+	}
+
+	"KickMissing"
+	{
+		"pt_p"		"A ConVar %s não existe no teu cliente"
+	}
+
+	"KickProtected"
+	{
+		"pt_p"		"A ConVar %s está protegida no teu cliente"
+	}
+
+	"KickNotConVar"
+	{
+		"pt_p"		"O teu cliente identifica %s como um comando em vez de uma ConVar"
+	}
+
+	"RuleSummary"
+	{
+		"pt_p"		"%d regras. Monitorização %t. Consulta os detalhes na consola."
+	}
+
+	"Enabled"
+	{
+		"pt_p"		"ativado"
+	}
+
+	"Disabled"
+	{
+		"pt_p"		"desativado"
+	}
+
+	"RuleDetails"
+	{
+		"pt_p"		"%s%s Ação: %s"
+	}
+
+	"AddUsage"
+	{
+		"pt_p"		"Uso: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+	}
+
+	"RemoveUsage"
+	{
+		"pt_p"		"Uso: sm_cvar_tracking_remove <cvar>"
+	}
+
+	"RuleExists"
+	{
+		"pt_p"		"Já existe uma regra para %s."
+	}
+
+	"InvalidRule"
+	{
+		"pt_p"		"Limites ou ação inválidos para %s."
+	}
+
+	"RuleAdded"
+	{
+		"pt_p"		"Regra de %s adicionada. Ela expira ao recarregar o plugin."
+	}
+
+	"RuleMissing"
+	{
+		"pt_p"		"Não há regra para %s."
+	}
+
+	"RuleRemoved"
+	{
+		"pt_p"		"Regra de %s removida. Ela volta ao recarregar o plugin."
+	}
+}

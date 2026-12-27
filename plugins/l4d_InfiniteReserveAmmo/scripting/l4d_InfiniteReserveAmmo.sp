@@ -28,7 +28,7 @@
 #define REQUIRE_PLUGIN
 #pragma semicolon 1
 
-#define PLUGIN_VERSION "1.0.4"
+#define PLUGIN_VERSION "1.0.5"
 #define M60_CLASS "weapon_rifle_m60"
 
 //GUNS

@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"lt"		"{red}Tank{default} — Valdymas (slėptuvė): {green}↓{default}."
+	}
+
+	"KeepFrustration"
+	{
+		"lt"		"{red}Tank{default} — Valdymas (slėptuvė): {green}⏸{default}."
+	}
+}

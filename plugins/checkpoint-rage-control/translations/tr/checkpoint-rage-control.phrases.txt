@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"tr"		"{red}Tank{default} — Kontrol (güvenli oda): {green}↓{default}."
+	}
+
+	"KeepFrustration"
+	{
+		"tr"		"{red}Tank{default} — Kontrol (güvenli oda): {green}⏸{default}."
+	}
+}

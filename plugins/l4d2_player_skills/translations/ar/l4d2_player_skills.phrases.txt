@@ -1,0 +1,1479 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ar"		"[{olive}Skill{default}]"
+	}
+
+	"Tag1"
+	{
+		"ar"		"[{olive}★{default}]"
+	}
+
+	"SkillsSummaryHeader"
+	{
+		"#format"	"{1:s}"
+		"ar"		"المهارات على هذه الخريطة — {olive}{1}{default}:"
+	}
+
+	"SkillsSummaryEmpty"
+	{
+		"#format"	"{1:s}"
+		"ar"		"لا توجد مهارات مسجلة على هذه الخريطة — {olive}{1}{default}."
+	}
+
+	"SkillsComparableTableUnavailable"
+	{
+		"ar"		"لا توجد مقارنة متاحة لهذا الفريق."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"ar"		"تم إرسال المعلومات إلى جهاز التحكم الخاص بك."
+	}
+
+	"SkillsStatsUsage"
+	{
+		"ar"		"الاستخدام: sm_skills_stats <surv|infect|all>"
+	}
+
+	"SkillsLabelSkeet"
+	{
+		"ar"		"Skeet"
+	}
+
+	"SkillsLabelSkeetMelee"
+	{
+		"ar"		"Skeet-Melee"
+	}
+
+	"SkillsLabelDeadstop"
+	{
+		"ar"		"Deadstop"
+	}
+
+	"SkillsLabelPop"
+	{
+		"ar"		"Pop"
+	}
+
+	"SkillsLabelLevel"
+	{
+		"ar"		"Level"
+	}
+
+	"SkillsLabelCrown"
+	{
+		"ar"		"Crown"
+	}
+
+	"SkillsLabelTongueCut"
+	{
+		"ar"		"TongueCut"
+	}
+
+	"SkillsLabelSelfClear"
+	{
+		"ar"		"SelfClear"
+	}
+
+	"SkillsLabelInstaKill"
+	{
+		"ar"		"InstaKill"
+	}
+
+	"SkillsLabelDeathSetup"
+	{
+		"ar"		"DeathSetup"
+	}
+
+	"SkillsLabelPinClear"
+	{
+		"ar"		"PinClear"
+	}
+
+	"SkillsLabelBHop"
+	{
+		"ar"		"BHop"
+	}
+
+	"SkillsLabelHunterHighPounce"
+	{
+		"ar"		"HunterHP"
+	}
+
+	"SkillsLabelJockeyHighLeap"
+	{
+		"ar"		"JockeyHL"
+	}
+
+	"SkillsLabelVomit"
+	{
+		"ar"		"Vomit"
+	}
+
+	"SkillsLabelCarAlarm"
+	{
+		"ar"		"CarAlarm"
+	}
+
+	"SkillsLabelRockSkeet"
+	{
+		"ar"		"Skeet-Rock"
+	}
+
+	"SkillsLabelBowl"
+	{
+		"ar"		"Bowl"
+	}
+
+	"SkillsLabelJumpStop"
+	{
+		"ar"		"JumpStop"
+	}
+
+	"SkillsLabelJockeySkeetMelee"
+	{
+		"ar"		"JockeySM"
+	}
+
+	"SkillsLabelJockeySkeet"
+	{
+		"ar"		"JockeySkeet"
+	}
+
+	"ShoveAttempt"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+	}
+
+	"SkeetSingleShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), بمساعدة {olive}{5}{blue}."
+	}
+
+	"SkeetMultiShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), بمساعدة {olive}{5}{blue}."
+	}
+
+	"SkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"SkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}مثالي{blue})."
+	}
+
+	"SkeetMeleeStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"SkeetMeleeStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"ar"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), بمساعدة {olive}{4}{blue}."
+	}
+
+	"HunterSkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}مثالي{blue})."
+	}
+
+	"HunterSkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"ar"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), بمساعدة {olive}{5}{blue}."
+	}
+
+	"HunterSkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"ar"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), بمساعدة {olive}{5}{blue}."
+	}
+
+	"PerfectSkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}مثالي{blue})."
+	}
+
+	"PerfectSkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}مثالي{blue})."
+	}
+
+	"HunterDeadstop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+	}
+
+	"HunterHighPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"ar"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, الطول: {green}{4}{red})."
+	}
+
+	"HunterIncapPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"ar"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — الهدف قد سقط بالفعل {red}({green}{3} Dmg{red}, الطول: {green}{4}{red})."
+	}
+
+	"JockeyHighLeap"
+	{
+		"#format"	"{1:s},{2:s},{3:.0f}"
+		"ar"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(الطول: {green}{3}{red})."
+	}
+
+	"SmokerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {red}→ {olive}{2} {red}(معلّق بالحافة)"
+	}
+
+	"JockeyLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {red}→ {olive}{2} {red}(معلّق بالحافة)"
+	}
+
+	"JockeyJumpStop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}مثالي{blue})."
+	}
+
+	"JockeySkeet"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}مثالي{blue})."
+	}
+
+	"JockeySkeetAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), بمساعدة {olive}{4}{blue}."
+	}
+
+	"JockeySkeetHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"ar"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), بمساعدة {olive}{4}{blue}."
+	}
+
+	"JockeySkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}مثالي{blue})."
+	}
+
+	"JockeySkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"ar"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), بمساعدة {olive}{5}{blue}."
+	}
+
+	"JockeySkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"ar"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"ar"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), بمساعدة {olive}{5}{blue}."
+	}
+
+	"SpecialPinClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, إنقاذ: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearShove"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, إنقاذ: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"ar"		"{olive}{1} {blue}قتل → {olive}{2} {blue}({green}{3}{blue}), إنقاذ: {olive}{4}{blue}."
+	}
+
+	"SpecialPinClearKillHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"ar"		"{olive}{1} {blue}قتل → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), إنقاذ: {olive}{4}{blue}."
+	}
+
+	"SmokerSpecialPinClearShot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"{olive}{1} {blue}→ {green}Clear {blue}(طلقة) → {olive}{2} {blue}| إنقاذ: {olive}{3}{blue}."
+	}
+
+	"SmokerSpecialPinClearCut"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"{olive}{1} {blue}→ {green}Clear {blue}(قطع) → {olive}{2} {blue}| إنقاذ: {olive}{3}{blue}."
+	}
+
+	"SmokerTongueCut"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerTongueCutShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(طلقة)."
+	}
+
+	"SmokerTongueCutWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"ar"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"SmokerSelfClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"ar"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearKillAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"ar"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), بمساعدة {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"ar"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"ar"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), بمساعدة {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearShove"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerSelfClearShoveAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, بمساعدة {olive}{3}{blue}."
+	}
+
+	"BoomerPopBot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, بمساعدة {olive}{3}{blue}."
+	}
+
+	"BoomerPopBotHeadshot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, بمساعدة {olive}{3}{blue}."
+	}
+
+	"BoomerPopPlayer"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"ar"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, بمساعدة {olive}{4}{blue}."
+	}
+
+	"BoomerPopPlayerHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"ar"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, بمساعدة {olive}{4}{blue}."
+	}
+
+	"BoomerVomitLandedSingle"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{olive}{1} {red}— الناجون · Bile: {green}{2}{red}."
+	}
+
+	"BoomerVomitLandedMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{olive}{1} {red}— الناجون · Bile: {green}{2}{red}."
+	}
+
+	"ChargerLevel"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+	}
+
+	"ChargerLevelClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, إنقاذ: {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, بمساعدة {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"ar"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, إنقاذ: {olive}{3}{blue}, بمساعدة {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"ChargerLevelStatClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"ar"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), إنقاذ: {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"ar"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), بمساعدة {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
+		"ar"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), إنقاذ: {olive}{4}{blue}, بمساعدة {olive}{5}{blue}."
+	}
+
+	"ChargerLevelPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}مثالي{blue})."
+	}
+
+	"ChargerLevelPerfectClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, إنقاذ: {olive}{3}{blue} ({green}مثالي{blue})."
+	}
+
+	"ChargerBowl"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+	}
+
+	"ChargerBowlPair"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"ChargerBowlTeam"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{olive}{1} {green}Bowl {blue}→ {green}فريق كامل{blue}."
+	}
+
+	"ChargerClawSummary"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ar"		"{olive}{1} {blue}— مخلب · الإصابات: {green}{2} {blue}| {olive}{3}{blue}."
+	}
+
+	"SkillAssistSuffix"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{blue}, بمساعدة {olive}{1}{blue}."
+	}
+
+	"ChargerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {red}→ {olive}{2} {red}(معلّق بالحافة)"
+	}
+
+	"ChargerDeathSetupIncap"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+	}
+
+	"TankLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {red}→ {olive}{2} {red}(معلّق بالحافة)"
+	}
+
+	"CarAlarmTriggered"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة{blue}."
+	}
+
+	"CarAlarmHit"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(التأثير)."
+	}
+
+	"CarAlarmHitAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(التأثير) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmHitIndirect"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(ضربة غير مباشرة)."
+	}
+
+	"CarAlarmHitForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(ضربة غير مباشرة) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouched"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(الاتصال)."
+	}
+
+	"CarAlarmTouchedAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(الاتصال) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouchedIndirect"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(الاتصال غير المباشر)."
+	}
+
+	"CarAlarmTouchedForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(الاتصال غير المباشر) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosion"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(Explosion)."
+	}
+
+	"CarAlarmExplosionAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(Explosion) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosionIndirect"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(انفجار غير مباشر)."
+	}
+
+	"CarAlarmExplosionForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}(انفجار غير مباشر) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmBoomer"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}← {olive}Boomer{blue}."
+	}
+
+	"CarAlarmBoomerAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {blue}— {green}إنذار السيارة {blue}← {olive}{2}{blue}."
+	}
+
+	"BunnyHopStreakSingle"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ar"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| السرعة: {green}{3}{blue}."
+	}
+
+	"BunnyHopStreakMulti"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ar"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| السرعة: {green}{3}{blue}."
+	}
+
+	"WitchCrown"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+	}
+
+	"WitchCrownPerfect"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}مثالي{blue})."
+	}
+
+	"WitchCrownAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), بمساعدة {olive}{3}{blue}."
+	}
+
+	"TankRockSkeet"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{olive}{1} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockSkeetMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockHit"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{olive}{1} {red}— إصابات بالصخور (Tank)."
+	}
+
+	"TankRockHitMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{olive}{1} {red}— إصابات بالصخور (Tank): {green}×{2}{red}."
+	}
+
+	"SpecialInfectedKillLead"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"{olive}{1} {blue}← {olive}{2} {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillLeadHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"{olive}{1} {blue}← {olive}{2} {green}Headshot {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillAssistHead"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{blue}, مساعدة: {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"SpecialInfectedKillAssistTail"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{blue}, {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"BossTankHealthRemaining"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{blue}Tank {default}({olive}{1}{default}) — الصحة المتبقية: {green}{2}{default} HP."
+	}
+
+	"BossTankHealthRemainingTime"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ar"		"{blue}Tank {default}({olive}{1}{default}) — الصحة المتبقية: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+	}
+
+	"BossTankHealthRemainingTimeRocks"
+	{
+		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
+		"ar"		"{blue}Tank {default}({olive}{1}{default}) — الصحة المتبقية: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}الصخور {green}{4}/{5}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitle"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{blue}الضرر {default}→ {blue}Tank {default}({olive}{1}{default}):"
+	}
+
+	"BossTankDamageTitleTime"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{blue}الضرر {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitleTimeRocks"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"ar"		"{blue}الضرر {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}الصخور {green}{3}/{4}{blue}]{default}:"
+	}
+
+	"BossWitchHealthRemaining"
+	{
+		"#format"	"{1:d}"
+		"ar"		"{blue}Witch — الصحة المتبقية: {green}{1}{blue} HP."
+	}
+
+	"BossWitchHealthRemainingIncap"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"{red}Witch → {olive}{1}{red} (Incap) | الصحة المتبقية: {green}{2}{red} HP."
+	}
+
+	"BossWitchDamageTitle"
+	{
+		"ar"		"{blue}الضرر → Witch:"
+	}
+
+	"BossDamageEntry"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"ar"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3}"
+	}
+
+	"BossDamageEntryRockSkeet"
+	{
+		"#format"	"{1:d},{2:d},{3:s},{4:d}"
+		"ar"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {blue}[{green}Skeet-Rock {4}{blue}]"
+	}
+
+	"BossDamageEntryCrown"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"ar"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {green}(Crown){default}"
+	}
+
+	"BossWitchDamageCombined"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"ar"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {green}{3}"
+	}
+
+	"BossWitchDamageCombinedName"
+	{
+		"ar"		"الناجين الآخرين"
+	}
+
+	"WitchKilledByTank"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{blue}Tank {default}({olive}{1}{default}) — قتل → {olive}Witch{blue}."
+	}
+
+	"WitchKilledByWorld"
+	{
+		"ar"		"{olive}Witch {blue}— ماتت بسبب الأضرار البيئية."
+	}
+
+	"SurvivorSkills"
+	{
+		"ar"		"المهارات -- الناجون"
+	}
+
+	"InfectedSkills"
+	{
+		"ar"		"المهارات -- المصابون"
+	}
+
+	"SkillsModeContext"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"الوضع: {1} | السياق: {2}"
+	}
+
+	"SkillsMode"
+	{
+		"#format"	"{1:s}"
+		"ar"		"الوضع: {1}"
+	}
+
+	"SkillsMetric"
+	{
+		"ar"		"Stat"
+	}
+
+	"SkillsAI"
+	{
+		"ar"		"AI"
+	}
+
+	"MetricSkeets"
+	{
+		"ar"		"Skeets"
+	}
+
+	"MetricSkeetPerfect"
+	{
+		"ar"		"SkeetPerfect"
+	}
+
+	"MetricSkeetMelees"
+	{
+		"ar"		"SkeetMelees"
+	}
+
+	"MetricDeadstops"
+	{
+		"ar"		"Deadstops"
+	}
+
+	"MetricJockeyJumpStops"
+	{
+		"ar"		"JockeyJumpStops"
+	}
+
+	"MetricJockeySkeetMelees"
+	{
+		"ar"		"JockeySkeetMelees"
+	}
+
+	"MetricJockeySkeets"
+	{
+		"ar"		"JockeySkeets"
+	}
+
+	"MetricTongueCuts"
+	{
+		"ar"		"TongueCuts"
+	}
+
+	"MetricSmokerClears"
+	{
+		"ar"		"SmokerClears"
+	}
+
+	"MetricSpecialClears"
+	{
+		"ar"		"SpecialClears"
+	}
+
+	"MetricBoomerPops"
+	{
+		"ar"		"BoomerPops"
+	}
+
+	"MetricChargerLevels"
+	{
+		"ar"		"ChargerLevels"
+	}
+
+	"MetricLevelPerfect"
+	{
+		"ar"		"LevelPerfect"
+	}
+
+	"MetricWitchCrowns"
+	{
+		"ar"		"WitchCrowns"
+	}
+
+	"MetricTankRockSkeets"
+	{
+		"ar"		"TankRockSkeets"
+	}
+
+	"MetricBunnyHopStreaks"
+	{
+		"ar"		"BunnyHopStreaks"
+	}
+
+	"MetricCarAlarms"
+	{
+		"ar"		"إنذار السيارة"
+	}
+
+	"MetricSpecialInfectedKills"
+	{
+		"ar"		"SI · القتلى"
+	}
+
+	"MetricHunterPounces"
+	{
+		"ar"		"HunterPounces"
+	}
+
+	"MetricHunterPounceBest"
+	{
+		"ar"		"Hunter · Best"
+	}
+
+	"MetricJockeyPounces"
+	{
+		"ar"		"JockeyPounces"
+	}
+
+	"MetricJockeyPounceBest"
+	{
+		"ar"		"Jockey · Best"
+	}
+
+	"MetricJockeyLedgeHangs"
+	{
+		"ar"		"Jockey · حافة"
+	}
+
+	"MetricSmokerLedgeHangs"
+	{
+		"ar"		"Smoker · حافة"
+	}
+
+	"MetricBoomerVomit"
+	{
+		"ar"		"Boomer · Bile"
+	}
+
+	"MetricBoomerVomitTargets"
+	{
+		"ar"		"Boomer · الأهداف"
+	}
+
+	"MetricBoomerVomitPerfect"
+	{
+		"ar"		"مثالي"
+	}
+
+	"MetricBoomerVomitBest"
+	{
+		"ar"		"Boomer · Best"
+	}
+
+	"MetricChargerInstaKills"
+	{
+		"ar"		"ChargerInstaKills"
+	}
+
+	"MetricChargerDeathSetups"
+	{
+		"ar"		"ChargerDeathSetups"
+	}
+
+	"MetricChargerLedgeHangs"
+	{
+		"ar"		"Charger · حافة"
+	}
+
+	"MetricChargerBowls"
+	{
+		"ar"		"ChargerBowls"
+	}
+
+	"MetricChargerBowlTargets"
+	{
+		"ar"		"Bowl · الأهداف"
+	}
+
+	"MetricChargerBowlBest"
+	{
+		"ar"		"Bowl · Best"
+	}
+
+	"MetricTankRockHits"
+	{
+		"ar"		"إصابات بالصخور"
+	}
+
+	"MetricTankLedgeHangs"
+	{
+		"ar"		"Tank · حافة"
+	}
+
+	"GroupBosses"
+	{
+		"ar"		"[Tank / Witch]"
+	}
+
+	"GroupMisc"
+	{
+		"ar"		"[غيرها]"
+	}
+
+	"WeaponNone"
+	{
+		"ar"		"لا يوجد"
+	}
+
+	"WeaponPistol"
+	{
+		"ar"		"Pistol"
+	}
+
+	"WeaponUzi"
+	{
+		"ar"		"Uzi"
+	}
+
+	"WeaponPump"
+	{
+		"ar"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"ar"		"Auto Shotgun"
+	}
+
+	"WeaponM16"
+	{
+		"ar"		"M-16"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"ar"		"Hunting Rifle"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"ar"		"Silenced SMG"
+	}
+
+	"WeaponChrome"
+	{
+		"ar"		"Chrome"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"ar"		"Desert Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"ar"		"Military Sniper"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"ar"		"SPAS Shotgun"
+	}
+
+	"WeaponFirstAidKit"
+	{
+		"ar"		"عدة الإسعافات الأولية"
+	}
+
+	"WeaponMolotov"
+	{
+		"ar"		"Molotov"
+	}
+
+	"WeaponPipeBomb"
+	{
+		"ar"		"Pipe Bomb"
+	}
+
+	"WeaponPills"
+	{
+		"ar"		"مسكنات"
+	}
+
+	"WeaponGascan"
+	{
+		"ar"		"عبوات الوقود"
+	}
+
+	"WeaponPropaneTank"
+	{
+		"ar"		"أسطوانة البروبان"
+	}
+
+	"WeaponOxygenTank"
+	{
+		"ar"		"أسطوانة الأكسجين"
+	}
+
+	"WeaponMelee"
+	{
+		"ar"		"Melee"
+	}
+
+	"WeaponChainsaw"
+	{
+		"ar"		"Chainsaw"
+	}
+
+	"WeaponGrenadeLauncher"
+	{
+		"ar"		"قاذفة القنابل"
+	}
+
+	"WeaponAmmoPack"
+	{
+		"ar"		"حزمة الذخيرة"
+	}
+
+	"WeaponAdrenaline"
+	{
+		"ar"		"الأدرينالين"
+	}
+
+	"WeaponDefibrillator"
+	{
+		"ar"		"Defib"
+	}
+
+	"WeaponBileBomb"
+	{
+		"ar"		"Bile Bomb"
+	}
+
+	"WeaponAK47"
+	{
+		"ar"		"AK-47"
+	}
+
+	"WeaponGnome"
+	{
+		"ar"		"Gnome"
+	}
+
+	"WeaponColaBottles"
+	{
+		"ar"		"زجاجات الكولا"
+	}
+
+	"WeaponFireworks"
+	{
+		"ar"		"الألعاب النارية"
+	}
+
+	"WeaponIncendiaryAmmoPack"
+	{
+		"ar"		"الذخيرة الحارقة"
+	}
+
+	"WeaponExplosiveAmmoPack"
+	{
+		"ar"		"الذخيرة المتفجرة"
+	}
+
+	"WeaponMagnum"
+	{
+		"ar"		"Magnum"
+	}
+
+	"WeaponMP5"
+	{
+		"ar"		"MP5"
+	}
+
+	"WeaponSG552"
+	{
+		"ar"		"SG552"
+	}
+
+	"WeaponAWP"
+	{
+		"ar"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"ar"		"Scout"
+	}
+
+	"WeaponM60"
+	{
+		"ar"		"M60"
+	}
+
+	"WeaponTankClaw"
+	{
+		"ar"		"Tank · مخلب"
+	}
+
+	"WeaponHunterClaw"
+	{
+		"ar"		"Hunter · مخلب"
+	}
+
+	"WeaponChargerClaw"
+	{
+		"ar"		"Charger · مخلب"
+	}
+
+	"WeaponBoomerClaw"
+	{
+		"ar"		"Boomer · مخلب"
+	}
+
+	"WeaponSmokerClaw"
+	{
+		"ar"		"Smoker · مخلب"
+	}
+
+	"WeaponSpitterClaw"
+	{
+		"ar"		"Spitter · مخلب"
+	}
+
+	"WeaponJockeyClaw"
+	{
+		"ar"		"Jockey · مخلب"
+	}
+
+	"WeaponMachinegun"
+	{
+		"ar"		"MG"
+	}
+
+	"WeaponVomit"
+	{
+		"ar"		"Bile"
+	}
+
+	"WeaponSplat"
+	{
+		"ar"		"Splat"
+	}
+
+	"WeaponPounce"
+	{
+		"ar"		"Pounce"
+	}
+
+	"WeaponLounge"
+	{
+		"ar"		"Charge"
+	}
+
+	"WeaponPull"
+	{
+		"ar"		"Pull"
+	}
+
+	"WeaponChoke"
+	{
+		"ar"		"الاختناق"
+	}
+
+	"WeaponRock"
+	{
+		"ar"		"صخرة"
+	}
+
+	"WeaponPhysics"
+	{
+		"ar"		"Physics"
+	}
+
+	"WeaponAmmo"
+	{
+		"ar"		"الذخيرة"
+	}
+
+	"WeaponUpgradeItem"
+	{
+		"ar"		"تحديث السلاح"
+	}
+
+	"WeaponUnknown"
+	{
+		"ar"		"السلاح"
+	}
+
+	"SkillsInGame"
+	{
+		"#format"	"{1:s}"
+		"ar"		"استخدم هذه الأوامر في اللعبة: {1}."
+	}
+
+	"SkillsDisabled"
+	{
+		"ar"		"{red}Plugin: معطّل.{default}"
+	}
+
+	"SkillsOthers"
+	{
+		"ar"		"غيرها"
+	}
+
+	"SkillsDisconnected"
+	{
+		"ar"		"انقطع الاتصال"
+	}
+
+	"SkillsMultiple"
+	{
+		"ar"		"لاعبين متعددين"
+	}
+
+	"SkillsCustom"
+	{
+		"ar"		"فرق مخصصة"
+	}
+
+	"ChargerImpact"
+	{
+		"ar"		"التأثير"
+	}
+
+	"ChargerSlam"
+	{
+		"ar"		"Slam"
+	}
+
+	"ChargerFall"
+	{
+		"ar"		"السقوط"
+	}
+
+	"ChargerHeight"
+	{
+		"#format"	"{1:.0f}"
+		"ar"		"الطول: {1}"
+	}
+
+	"ChargerInstant"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+	}
+
+	"ChargerInstantAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"ar"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, مساعدة: {olive}{4}{red}."
+	}
+
+	"ModeNameUnknown"
+	{
+		"ar"		"غير معروف"
+	}
+
+	"ModeNameVersus"
+	{
+		"ar"		"Versus"
+	}
+
+	"ModeNameSurvival"
+	{
+		"ar"		"Survival"
+	}
+
+	"ModeNameCoop"
+	{
+		"ar"		"Coop"
+	}
+
+	"ModeNameScavenge"
+	{
+		"ar"		"Scavenge"
+	}
+
+	"Tag2"
+	{
+		"ar"		"[{olive}★★{default}]"
+	}
+
+	"Tag3"
+	{
+		"ar"		"[{olive}★★★{default}]"
+	}
+}

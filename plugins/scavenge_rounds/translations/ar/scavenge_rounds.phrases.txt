@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ar"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"ar"		"Scavenge — تصويت (الجولة): معطّل"
+	}
+
+	"IsScavengeMode"
+	{
+		"ar"		"هذا الأمر متاح فقط في Scavenge."
+	}
+
+	"RoundsEquals"
+	{
+		"ar"		"الجولة ×: %d"
+	}
+
+	"GameMode"
+	{
+		"ar"		"هذا الأمر متاح فقط في Scavenge."
+	}
+
+	"InvalidRounds"
+	{
+		"ar"		"عدد الجولات غير صالح (1, 3, 5)."
+	}
+
+	"VoteSpect"
+	{
+		"ar"		"لا يمكن للمشاهدين التصويت على عدد الجولات."
+	}
+
+	"VoteInProgress"
+	{
+		"ar"		"التصويت يجري بالفعل."
+	}
+
+	"MatchInProgress"
+	{
+		"ar"		"لا يمكنك أن تبدأ التصويت أثناء المباراة."
+	}
+
+	"Question"
+	{
+		"ar"		"تغيير عدد الطلقات → %d؟"
+	}
+
+	"VotePassed"
+	{
+		"ar"		"تغيير عدد الطلقات…"
+	}
+
+	"MatchRestarted"
+	{
+		"ar"		"المباراة ستستأنف في: {blue}%d{default}"
+	}
+}

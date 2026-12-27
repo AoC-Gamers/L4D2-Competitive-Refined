@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"Camera"
+	{
+		"pl"		"Widok w trzeciej osobie"
+	}
+}

@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"nl"		"{default}[{green}8Ball{default}]"
+	}
+
+	"Usage"
+	{
+		"nl"		"Gebruik: !8ball <Vraag>"
+	}
+
+	"Asked"
+	{
+		"nl"		"{teamcolor}%N{default} — Vraag: {olive}%s{default}"
+	}
+
+	"WithYes"
+	{
+		"nl"		"{olive}Ja{default}!"
+	}
+
+	"WithNo"
+	{
+		"nl"		"{red}Nee{default}!"
+	}
+
+	"Yikes"
+	{
+		"nl"		"{red}Geen sprake van{default}!"
+	}
+
+	"Sure"
+	{
+		"nl"		"Hmm… {olive}Misschien{default}?"
+	}
+
+	"AbsolutelyNot"
+	{
+		"nl"		"LOL, {red}Absoluut niet{default}!"
+	}
+
+	"Yeah"
+	{
+		"nl"		"{olive}Natuurlijk{default}!"
+	}
+}

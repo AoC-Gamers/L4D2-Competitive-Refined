@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"Unpausing"
+	{
+		"he"		"{blue}[{default}AutoPause{blue}] {default}כל השחקנים חזרו. {blue}חידוש המשחק{default}."
+	}
+
+	"Waiting"
+	{
+		"#format"	"{1:i},{2:t}"
+		"he"		"{blue}[{default}AutoPause{blue}] {default}מחכים לשחקנים: {olive}{1} {default}{2}"
+	}
+
+	"PlayerDisconnected"
+	{
+		"#format"	"{1:N}"
+		"he"		"{blue}[{default}AutoPause{blue}] {olive}{1} {default}— התנתק."
+	}
+
+	"players"
+	{
+		"he"		"שחקנים"
+	}
+
+	"player"
+	{
+		"he"		"שחקן"
+	}
+
+	"PanelInfected"
+	{
+		"he"		"נגועים"
+	}
+
+	"PanelSurvivors"
+	{
+		"he"		"שורדים"
+	}
+
+	"PanelTrigger"
+	{
+		"he"		"▸ הפסקה אוטומטית\nשחקן: %s (%s)"
+	}
+
+	"PanelWaitingPlayer"
+	{
+		"he"		"חיבור מחדש: %s"
+	}
+
+	"PanelWaitingTeam"
+	{
+		"he"		"מחכה לצוות: %s"
+	}
+
+	"PanelPending"
+	{
+		"he"		"מחכים לשחקנים: %d"
+	}
+}

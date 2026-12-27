@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"RollDie"
+	{
+		"#format"	"{1:N},{2:d},{3:d}"
+		"nl"		"{default}[{olive}Coinflip{default}] {lightgreen}{1}{default} — D{lightgreen}{2}{default}\nResultaat: {green}{3}{default}!"
+	}
+
+	"FlipDelay"
+	{
+		"#format"	"{1:d}"
+		"nl"		"[Coinflip] Wacht alsjeblieft: {1} s."
+	}
+
+	"FlipCoin"
+	{
+		"nl"		"{default}[{olive}Coinflip{default}] {lightgreen}%N{default} — Coinflip\nResultaat: {green}%t{default}!"
+	}
+
+	"Tails"
+	{
+		"nl"		"Munt"
+	}
+
+	"Heads"
+	{
+		"nl"		"Kop"
+	}
+}

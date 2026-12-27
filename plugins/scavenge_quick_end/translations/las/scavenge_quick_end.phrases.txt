@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"las"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"las"		"Ronda {orange}{1}{default} ({blue}primera mitad{default}): {orange}{2} bidones {default}en {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"las"		"Ronda {orange}{1}{default} ({red}segunda mitad{default}): {orange}{2} bidones {default}en {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"las"		"Ronda {orange}{1}{default} ({blue}primera mitad{default}): {orange}{2} bidones {default}en {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"las"		"Ronda {orange}{1}{default} ({red}segunda mitad{default}): {orange}{2} bidones {default}en {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"las"		"Fin de la ronda. Los {blue}supervivientes{default} igualaron el marcador del {orange}equipo rival{default} en menos tiempo."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"las"		"Fin de la ronda. Los {blue}supervivientes{default} no igualaron el marcador del {orange}equipo rival{default} a tiempo."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"las"		"Fin de la ronda. Los {blue}supervivientes{default} aguantaron más tiempo o los {red}infectados{default} no puntuaron en la ronda anterior."
+	}
+}

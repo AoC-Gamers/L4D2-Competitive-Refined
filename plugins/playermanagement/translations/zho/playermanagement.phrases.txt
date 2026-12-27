@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"zho"		"{blue}用法{default}"
+	}
+
+	"NoSnoop"
+	{
+		"zho"		"禁止{red}偷看{default} Tank 的位置！"
+	}
+
+	"BecomeSpectator"
+	{
+		"zho"		"{teamcolor}%N{default} 已成為旁觀者！"
+	}
+
+	"WhileCapped"
+	{
+		"zho"		"被控時{red}不能切換到旁觀{default}！"
+	}
+
+	"FixBot"
+	{
+		"zho"		"{teamcolor}%N{default} 正在嘗試修復 bot 數量"
+	}
+
+	"FixBotConsole"
+	{
+		"zho"		"主控台正在嘗試{red}調整 bot 數量{default}。"
+	}
+
+	"ValidTeams"
+	{
+		"zho"		"有效隊伍: %d = 旁觀者, %d = 倖存者, %d = 感染者"
+	}
+
+	"CouldNotSwitched"
+	{
+		"zho"		"{teamcolor}%N{default} 無法換隊。目標隊伍已滿或沒有可接管的 bot。"
+	}
+
+	"SwapTargets"
+	{
+		"zho"		"<玩家1> <玩家2> ... <玩家N>"
+	}
+
+	"SwapTeam"
+	{
+		"zho"		"<隊伍編號>"
+	}
+}

@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"vi"		"{red}Tank{default} — Điều khiển (phòng an toàn): {green}↓{default}."
+	}
+
+	"KeepFrustration"
+	{
+		"vi"		"{red}Tank{default} — Điều khiển (phòng an toàn): {green}⏸{default}."
+	}
+}

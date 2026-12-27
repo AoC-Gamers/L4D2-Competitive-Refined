@@ -1,0 +1,20 @@
+"Phrases"
+{
+	"JockeyVictim"
+	{
+		"#format"	"{1:N}"
+		"vi"		"{green}★★{default} {olive}{1}{default} → {blue}Skeet{default} → Bạn"
+	}
+
+	"JockeyAttacker"
+	{
+		"#format"	"{1:N}"
+		"vi"		"{green}★★{default} Bạn → {blue}Skeet{default} → Jockey ({olive}{1}{default})"
+	}
+
+	"JockeyWitness"
+	{
+		"#format"	"{1:N},{2:N}"
+		"vi"		"{green}★★{default} Jockey ({olive}{1}{default}) ← {blue}Skeet{default} ← {olive}{2}{default}"
+	}
+}

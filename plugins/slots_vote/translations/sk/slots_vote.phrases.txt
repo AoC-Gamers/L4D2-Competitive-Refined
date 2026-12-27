@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sk"		"{blue}[{default}Slots{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"sk"		"[Slots] Musíš byť v hre."
+	}
+
+	"LimitSlotsAbove"
+	{
+		"sk"		"Limit hráčov (max): {olive}%i{default}."
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"sk"		"{olive}{1}{default} — Limit hráčov: {blue}{2}{default}"
+	}
+
+	"RequiredPlayers"
+	{
+		"sk"		"Počet slotov nesmie byť menší ako požadovaný počet hráčov."
+	}
+
+	"SlotsUsage"
+	{
+		"sk"		"Použitie: {olive}!slots{default} <{olive}číslo{default}> {blue}|{default} Príklad: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"sk"		"Diváci nemôžu hlasovať."
+	}
+
+	"LimitSlots"
+	{
+		"sk"		"Limit hráčov → %s?"
+	}
+
+	"CannotBeStarted"
+	{
+		"sk"		"Hlasovanie momentálne nedostupné."
+	}
+
+	"LimitingSlots"
+	{
+		"sk"		"Limit hráčov…"
+	}
+}

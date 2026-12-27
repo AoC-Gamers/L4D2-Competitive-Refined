@@ -1,0 +1,211 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt_p"		"[{olive}CallVote{default}]"
+	}
+
+	"ValidClientOnly"
+	{
+		"pt_p"		"Entre no jogo para iniciar uma votação."
+	}
+
+	"TryAgain"
+	{
+		"#format"	"{1:i}"
+		"pt_p"		"Não é possível iniciar uma votação agora. Tenta daqui a {1} s!"
+	}
+
+	"ChangeDifficulty"
+	{
+		"#format"	"{1:N},{2:s}"
+		"pt_p"		"{green}{1}{default} iniciou uma votação para {olive}mudar a dificuldade{default}: {green}{2}{default}"
+	}
+
+	"ChangeMission"
+	{
+		"#format"	"{1:N},{2:s}"
+		"pt_p"		"{green}{1}{default} iniciou uma votação para {olive}mudar a campanha{default}: {green}{2}{default}"
+	}
+
+	"ChangeChapter"
+	{
+		"#format"	"{1:N},{2:s}"
+		"pt_p"		"{green}{1}{default} iniciou uma votação para {olive}mudar o capítulo{default}: {green}{2}{default}"
+	}
+
+	"ChangeAllTalk"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"pt_p"		"{green}{1}{default} iniciou uma votação sobre {olive}{2}{default}: {green}{3}{default}"
+	}
+
+	"VoteDisabled"
+	{
+		"pt_p"		"Esta votação está {red}desativada{default}."
+	}
+
+	"SourceTVKick"
+	{
+		"pt_p"		"Não é permitido {red}expulsar{default} o bot {olive}SourceTV{default}"
+	}
+
+	"BotKick"
+	{
+		"pt_p"		"Não é permitido {red}expulsar{default} bots"
+	}
+
+	"KickSelf"
+	{
+		"pt_p"		"Não te podes {red}expulsar{default} a ti próprio"
+	}
+
+	"KickDifferentTeam"
+	{
+		"pt_p"		"Só é possível {red}expulsar{default} jogadores da {olive}mesma equipa{default}"
+	}
+
+	"Immunity"
+	{
+		"pt_p"		"Não podes {red}expulsar{default} esse jogador"
+	}
+
+	"ImmunityTarget"
+	{
+		"#format"	"{1:N}"
+		"pt_p"		"{1} tentou {red}expulsar-te{default}"
+	}
+
+	"SpecVote"
+	{
+		"pt_p"		"Não é possível iniciar votações como {olive}espectador{default}"
+	}
+
+	"SameDifficulty"
+	{
+		"pt_p"		"Essa dificuldade já está em uso"
+	}
+
+	"VoteCastAnon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt_p"		"{olive}{1}{default}: {2}"
+	}
+
+	"VoteCast"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"pt_p"		"{green}{1}{default} da equipa {olive}{2}{default}: {3}"
+	}
+
+	"InvalidTarget"
+	{
+		"pt_p"		"Alvo inválido para expulsão"
+	}
+
+	"VoteNotAllowedInGameMode"
+	{
+		"pt_p"		"Votação indisponível neste modo"
+	}
+
+	"KickVote"
+	{
+		"#format"	"{1:N},{2:N}"
+		"pt_p"		"{green}{1}{default} iniciou uma votação para {olive}expulsar{default} {green}{2}{default}"
+	}
+
+	"RestartVote"
+	{
+		"#format"	"{1:N},{2:s}"
+		"pt_p"		"{green}{1}{default} iniciou uma votação para {olive}{2}{default}"
+	}
+
+	"LobbyVote"
+	{
+		"#format"	"{1:N}"
+		"pt_p"		"{green}{1}{default} iniciou uma votação para {olive}voltar ao lobby{default}"
+	}
+
+	"AllTalkLabel"
+	{
+		"pt_p"		"alternar o AllTalk"
+	}
+
+	"StateEnabled"
+	{
+		"pt_p"		"Ativado"
+	}
+
+	"StateDisabled"
+	{
+		"pt_p"		"Desativado"
+	}
+
+	"RestartCampaignLabel"
+	{
+		"pt_p"		"reiniciar a campanha"
+	}
+
+	"RestartRoundLabel"
+	{
+		"pt_p"		"reiniciar a ronda"
+	}
+
+	"RestartChapterLabel"
+	{
+		"pt_p"		"reiniciar o capítulo"
+	}
+
+	"RestartGameLabel"
+	{
+		"pt_p"		"reiniciar a partida"
+	}
+
+	"TeamSurvivor"
+	{
+		"pt_p"		"Sobrevivente"
+	}
+
+	"TeamInfected"
+	{
+		"pt_p"		"Infectado"
+	}
+
+	"TeamSpectator"
+	{
+		"pt_p"		"Espectador"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pt_p"		"{1} | Modo de instalação: {2} | Versão da API: {3}"
+	}
+
+	"LocalizerStart"
+	{
+		"pt_p"		"A converter ficheiros de idioma..."
+	}
+
+	"LocalizerWait"
+	{
+		"pt_p"		"O servidor pode travar por alguns instantes."
+	}
+
+	"LocalizerOnce"
+	{
+		"pt_p"		"Isso só acontece uma vez."
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"Ficheiros a processar: {1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"pt_p"		"Decodificado [{1}/{2}]: {3}"
+	}
+}

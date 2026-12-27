@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"zho"		"你無權使用此命令！"
+	}
+
+	"AttributesUsage"
+	{
+		"zho"		"用法: sm_weapon_attributes [武器]"
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{blue}[{default}近戰屬性：{green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{blue}[{default}武器屬性：{green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"zho"		"武器名稱無效：{1}。"
+	}
+
+	"Damage"
+	{
+		"zho"		"傷害"
+	}
+
+	"Bullets"
+	{
+		"zho"		"每發彈丸數"
+	}
+
+	"Clip Size"
+	{
+		"zho"		"彈匣容量"
+	}
+
+	"Default Clip"
+	{
+		"zho"		"預設裝彈量"
+	}
+
+	"Bucket"
+	{
+		"zho"		"武器欄位"
+	}
+
+	"Tier"
+	{
+		"zho"		"武器等級"
+	}
+
+	"Max player speed"
+	{
+		"zho"		"玩家最大速度"
+	}
+
+	"Spread per shot"
+	{
+		"zho"		"每發擴散"
+	}
+
+	"Max spread"
+	{
+		"zho"		"最大擴散"
+	}
+
+	"Spread decay"
+	{
+		"zho"		"擴散衰減"
+	}
+
+	"Min ducking spread"
+	{
+		"zho"		"蹲姿最小擴散"
+	}
+
+	"Min standing spread"
+	{
+		"zho"		"站姿最小擴散"
+	}
+
+	"Min in air spread"
+	{
+		"zho"		"空中最小擴散"
+	}
+
+	"Max movement spread"
+	{
+		"zho"		"移動最大擴散"
+	}
+
+	"Penetration num layers"
+	{
+		"zho"		"穿透層數"
+	}
+
+	"Penetration power"
+	{
+		"zho"		"穿透力"
+	}
+
+	"Penetration max dist"
+	{
+		"zho"		"最大穿透距離"
+	}
+
+	"Char penetration max dist"
+	{
+		"zho"		"角色最大穿透距離"
+	}
+
+	"Range"
+	{
+		"zho"		"射程"
+	}
+
+	"Range modifier"
+	{
+		"zho"		"射程修正係數"
+	}
+
+	"Cycle time"
+	{
+		"zho"		"射擊間隔"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"zho"		"彈丸垂直散佈"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"zho"		"彈丸水平散佈"
+	}
+
+	"Vertical punch"
+	{
+		"zho"		"垂直後坐力"
+	}
+
+	"Horizontal punch"
+	{
+		"zho"		"水平後坐力"
+	}
+
+	"Gain range"
+	{
+		"zho"		"增益範圍"
+	}
+
+	"Reload duration"
+	{
+		"zho"		"換彈時間"
+	}
+
+	"Tank damage multiplier"
+	{
+		"zho"		"對 Tank 傷害倍率"
+	}
+
+	"Reload duration multiplier"
+	{
+		"zho"		"換彈時間倍率"
+	}
+
+	"Damage flags"
+	{
+		"zho"		"傷害標誌"
+	}
+
+	"Rumble effect"
+	{
+		"zho"		"震動效果"
+	}
+
+	"Decapitates"
+	{
+		"zho"		"可斬首"
+	}
+
+	"Refire delay"
+	{
+		"zho"		"攻擊間隔"
+	}
+
+	"Weapon idle time"
+	{
+		"zho"		"武器閒置時間"
+	}
+
+	"AttrTrue"
+	{
+		"zho"		"是"
+	}
+
+	"AttrFalse"
+	{
+		"zho"		"否"
+	}
+}

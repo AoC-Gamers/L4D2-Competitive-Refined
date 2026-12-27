@@ -1,5 +1,9 @@
 # L4D2 Slowdown Control changelog
 
+## 2.7.6 — 2026-12-26
+
+- Add 27 languages for all 2 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 2.7.5 — 2026-12-26
 
 - Recheck dry flow percentages next to water using a denser NAV grid. Keep the 96-area frame limit and report a percentage only when a sample finds water.

@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"fi"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}Virhe{default} — Ei löytynyt lähitaisteluaseohjelmaa."
+	}
+}

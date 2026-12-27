@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"{default}[{green}8Ball{default}]"
+	}
+
+	"Usage"
+	{
+		"vi"		"Cách dùng: !8ball <Câu hỏi>"
+	}
+
+	"Asked"
+	{
+		"vi"		"{teamcolor}%N{default} — Câu hỏi: {olive}%s{default}"
+	}
+
+	"WithYes"
+	{
+		"vi"		"{olive}Có{default}!"
+	}
+
+	"WithNo"
+	{
+		"vi"		"{red}Không{default}!"
+	}
+
+	"Yikes"
+	{
+		"vi"		"{red}Không đời nào{default}!"
+	}
+
+	"Sure"
+	{
+		"vi"		"Hmm… {olive}Có lẽ{default}?"
+	}
+
+	"AbsolutelyNot"
+	{
+		"vi"		"LOL, {red}Chắc chắn không{default}!"
+	}
+
+	"Yeah"
+	{
+		"vi"		"{olive}Dĩ nhiên rồi{default}!"
+	}
+}

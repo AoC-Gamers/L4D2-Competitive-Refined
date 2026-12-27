@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"WitchBonus"
+	{
+		"#format"	"{1:d}"
+		"fr"		"Witch — Points attribués pour l'abattage: {olive}{1}{default}!"
+	}
+}

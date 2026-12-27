@@ -1,0 +1,39 @@
+"Phrases"
+{
+	"WelcomeServer"
+	{
+		"#format"	"{1:s}"
+		"zho"		"/| --> 歡迎來到{1} <--"
+	}
+
+	"SoundsChecked"
+	{
+		"zho"		"| 你的音訊檔案已檢查完畢。"
+	}
+
+	"FairPlay"
+	{
+		"zho"		"| 公平遊戲，別開掛。"
+	}
+
+	"EnjoyStay"
+	{
+		"zho"		"| 玩得開心，隨你便。"
+	}
+
+	"CheckEveryone"
+	{
+		"zho"		"開始檢查所有玩家的檔案一致性！"
+	}
+
+	"CheckPlayer"
+	{
+		"#format"	"{1:N},{2:d}"
+		"zho"		"開始檢查玩家{1}（{2}）的檔案一致性"
+	}
+
+	"SoundMServer"
+	{
+		"zho"		"受 SoundM 保護的伺服器"
+	}
+}

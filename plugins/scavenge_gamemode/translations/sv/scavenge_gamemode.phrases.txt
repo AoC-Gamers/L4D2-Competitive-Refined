@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sv"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"sv"		"Scavenge — Val av läge inaktiverat"
+	}
+
+	"GameMode"
+	{
+		"sv"		"Detta kommando är endast tillgängligt i Scavenge."
+	}
+
+	"MenuTitle"
+	{
+		"sv"		"Spelläge:"
+	}
+
+	"ModeNoSupported"
+	{
+		"sv"		"Spelläge stöds inte"
+	}
+
+	"Error_InvalidMode"
+	{
+		"sv"		"Felet: Invalid spelläge"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"sv"		"Modet ändras till: {blue}{1}{default}"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"sv"		"Ändra spelläge → {1}?"
+	}
+
+	"VoteSpect"
+	{
+		"sv"		"Tittarna får inte rösta på antalet omgångar."
+	}
+
+	"VoteInProgress"
+	{
+		"sv"		"En omröstning pågår redan."
+	}
+
+	"MatchInProgress"
+	{
+		"sv"		"Du kan inte starta en omröstning under matchen."
+	}
+
+	"Usage"
+	{
+		"sv"		"Användning:"
+	}
+
+	"NoAccess"
+	{
+		"sv"		"Du har inte åtkomst till detta kommando."
+	}
+
+	"VotePassed"
+	{
+		"sv"		"Ändra spelläge…"
+	}
+}

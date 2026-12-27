@@ -1,0 +1,90 @@
+"Phrases"
+{
+	"ModeLoading"
+	{
+		"sv"		"Confogl: Spelläge — Laddar. Anslut igen om några sekunder."
+	}
+
+	"MatchLoaded"
+	{
+		"sv"		"{blue}[{default}Confogl{blue}]{default} Spelläge inläst!"
+	}
+
+	"ChangingMap"
+	{
+		"#format"	"{1:s}"
+		"sv"		"{blue}[{default}Confogl{blue}]{default} Karta: {green}{1}{default}!"
+	}
+
+	"RestartingMap"
+	{
+		"sv"		"{blue}[{default}Confogl{blue}]{default} Startar om kartan!"
+	}
+
+	"ManagerRequired"
+	{
+		"sv"		"{blue}[{default}Confogl{blue}]{default} Krävs för att ladda eller ändra spelläge: {olive}plugin_manager.smx{default}."
+	}
+
+	"MatchUnloaded"
+	{
+		"sv"		"{blue}[{default}Confogl{blue}]{default} Spelläge avstängt!"
+	}
+
+	"LoadingProfile"
+	{
+		"#format"	"{1:s}"
+		"sv"		"{blue}[{default}Confogl{blue}]{default} Laddar '{olive}{1}{default}'."
+	}
+
+	"ProfileUsage"
+	{
+		"sv"		"[Confogl] Ange en konfiguration och eventuellt en karta."
+	}
+
+	"ProfileNotFound"
+	{
+		"#format"	"{1:s}"
+		"sv"		"[Confogl] Konfiguration inte hittad: {1}"
+	}
+
+	"MapNotFound"
+	{
+		"#format"	"{1:s}"
+		"sv"		"[Confogl] Karta inte hittad: {1}"
+	}
+
+	"LobbyUnreserved"
+	{
+		"sv"		"[Confogl] Lobbybokning inställd."
+	}
+
+	"TrackingInactive"
+	{
+		"sv"		"[Confogl] Servern variabel övervakning är inaktiverad."
+	}
+
+	"TrackedCount"
+	{
+		"#format"	"{1:d}"
+		"sv"		"[Confogl] Tvingade serverinställningar (CVars: {1})"
+	}
+
+	"TrackedValues"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"sv"		"[Confogl] CVar: {1} | Kravsvärde: {2} | Aktuellt värde: {3}"
+	}
+
+	"MoreCVars"
+	{
+		"#format"	"{1:s},{2:d}"
+		"sv"		"[Confogl] Visa fler serverinställningar: {1} {2}"
+	}
+
+	"TrackedChanged"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"sv"		"{blue}[{default}Confogl{blue}]{default} Serverinställning ändrad: {green}{1}{default} ({blue}{2}{default} → {blue}{3}{default})"
+	}
+}

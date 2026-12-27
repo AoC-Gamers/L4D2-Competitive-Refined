@@ -8,7 +8,7 @@ public Plugin:myinfo =
 	name = "L4D2 Change Log Command",
 	description = "Does things :)",
 	author = "Spoon",
-	version = "3.0.8",
+	version = "3.0.9",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 

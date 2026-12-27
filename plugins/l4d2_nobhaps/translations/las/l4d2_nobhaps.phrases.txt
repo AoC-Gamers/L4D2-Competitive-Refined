@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"BhopAll"
+	{
+		"las"		"Todos pueden hacer bhop."
+	}
+
+	"SurvivorsAllowed"
+	{
+		"las"		"Los supervivientes pueden hacer bhop."
+	}
+
+	"SurvivorsBlocked"
+	{
+		"las"		"Los supervivientes no pueden hacer bhop."
+	}
+
+	"InfectedAllowed"
+	{
+		"#format"	"{1:s}"
+		"las"		"[Infectados] Bhop permitido para {1}."
+	}
+
+	"InfectedBlocked"
+	{
+		"#format"	"{1:s}"
+		"las"		"[Infectados] Bhop desactivado para {1}."
+	}
+}

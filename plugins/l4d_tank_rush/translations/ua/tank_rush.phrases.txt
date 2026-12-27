@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ua"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"ua"		"{red}Tank {default}— У грі. {olive}Оцінка відстані призупинена{default}!"
+	}
+
+	"unfreeze"
+	{
+		"ua"		"{red}Tank {default}— Мертвий. {olive}Відстань відзначається знову{default}!"
+	}
+
+	"saferoom"
+	{
+		"ua"		"{red}Пережилі потрапили в безпечну кімнату{default}. {olive}Відстань відзначається знову{default}!"
+	}
+}

@@ -1,0 +1,307 @@
+"Phrases"
+{
+	"Prefix"
+	{
+		"sk"		"{blue}[{default}Caster{blue}]{default}"
+	}
+
+	"Use"
+	{
+		"sk"		"Použitie"
+	}
+
+	"ForbidAddons"
+	{
+		"sk"		"Prídavky pre komentátorov: {green}Vypnuté{default}."
+	}
+
+	"AllowAddons"
+	{
+		"sk"		"Prídavky pre komentátorov: {green}Zapnuté{default}."
+	}
+
+	"Reconnect"
+	{
+		"sk"		"Opätovné pripojenie k serveru 3 s."
+	}
+
+	"CasterReconnect"
+	{
+		"sk"		"Opätovné pripojenie na aplikáciu nových nastavení pre komentátorov."
+	}
+
+	"CasterPlay"
+	{
+		"sk"		"Pred prehrávaním opustite režim komentátora."
+	}
+
+	"UseNoCast"
+	{
+		"sk"		"Opustiť režim komentátora: {green}!uncast{default}"
+	}
+
+	"AuthIdError"
+	{
+		"#format"	"{1:s}"
+		"sk"		"Neplatné ID účtu Steam ({1}). Počkajte, kým hráč dokončí pripojenie."
+	}
+
+	"CasterFound"
+	{
+		"#format"	"{1:s}"
+		"sk"		"Už ste sa zaregistrovali ako komentátor: {1}"
+	}
+
+	"CasterReg"
+	{
+		"#format"	"{1:s}"
+		"sk"		"Registrovaný ako komentátor: {1}"
+	}
+
+	"CasterRegFrom"
+	{
+		"#format"	"{1:N}"
+		"sk"		"Správca vás zaregistroval ako komentátora ({1})."
+	}
+
+	"CasterRegError"
+	{
+		"#format"	"{1:d}"
+		"sk"		"Tento komentátor nemohol byť zaregistrovaný (AccountID: {1})."
+	}
+
+	"WhitelistFound"
+	{
+		"#format"	"{1:s}"
+		"sk"		"Už je oprávnený vyjadriť sa: {1}"
+	}
+
+	"WhitelistReg"
+	{
+		"#format"	"{1:s}"
+		"sk"		"Pridaný do zoznamu oprávnených komentátorov: {1}"
+	}
+
+	"WhitelistRegFrom"
+	{
+		"#format"	"{1:N}"
+		"sk"		"Správca vás pridal do zoznamu oprávnených komentátorov ({1})."
+	}
+
+	"WhitelistRegError"
+	{
+		"#format"	"{1:d}"
+		"sk"		"Nemohol som povoliť tento komentátor (AccountID: {1})."
+	}
+
+	"MenuPlayersList"
+	{
+		"sk"		"Vyberte hráča na registráciu:"
+	}
+
+	"ListPrinted"
+	{
+		"sk"		"Zoznam bol odoslaný na vašu konzolu."
+	}
+
+	"CasterReset"
+	{
+		"sk"		"Zoznam komentátorov bol vymazaný."
+	}
+
+	"CasterNoFound"
+	{
+		"#format"	"{1:s}"
+		"sk"		"Nie je registrovaný ako komentátor: {1}"
+	}
+
+	"CasterRemove"
+	{
+		"#format"	"{1:s}"
+		"sk"		"Odstránené zo zoznamu komentátorov: {1}"
+	}
+
+	"CasterRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"sk"		"Správca vás vymazal zo zoznamu komentátorov ({1})."
+	}
+
+	"CasterRemoveError"
+	{
+		"#format"	"{1:d}"
+		"sk"		"Tento komentátor sa nedá odstrániť (AccountID: {1})."
+	}
+
+	"WhitelistNoFound"
+	{
+		"#format"	"{1:s}"
+		"sk"		"Nie je na zozname oprávnených komentátorov: {1}"
+	}
+
+	"WhitelistRemove"
+	{
+		"#format"	"{1:s}"
+		"sk"		"Odstránený zo zoznamu oprávnených komentátorov: {1}"
+	}
+
+	"WhitelistRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"sk"		"Správca vás odstránil zo zoznamu oprávnených komentátorov ({1})."
+	}
+
+	"WhitelistRemoveError"
+	{
+		"#format"	"{1:d}"
+		"sk"		"Nedá sa zrušiť povolenie na komentovanie (AccountID: {1})."
+	}
+
+	"MenuCastersList"
+	{
+		"sk"		"Vyberte komentátor na odstránenie:"
+	}
+
+	"MenuWhitelistList"
+	{
+		"sk"		"Vyberte hráča, ktorý chcete odstrániť zo zoznamu:"
+	}
+
+	"NoTargetsToRemove"
+	{
+		"sk"		"Neexistujú žiadne hráči odstrániť."
+	}
+
+	"WhitelistReset"
+	{
+		"sk"		"Zoznam oprávnených komentátorov bol vymazaný."
+	}
+
+	"SelfRegNoAdmin"
+	{
+		"sk"		"Iba správcovia môžu registrovať ostatných hráčov ako komentátorov."
+	}
+
+	"SelfRegDisabled"
+	{
+		"sk"		"Komentátori sa nemôžu zaregistrovať."
+	}
+
+	"WhitelistEmpty"
+	{
+		"sk"		"Zoznam oprávnených komentátorov je prázdny."
+	}
+
+	"SelfRegWhitelistNotFound"
+	{
+		"sk"		"Registrovať sa môžu iba oprávnení komentátori."
+	}
+
+	"SelfRegCasterFound"
+	{
+		"sk"		"Už ste zaregistrovaný ako komentátor."
+	}
+
+	"SelfRegSuccess"
+	{
+		"sk"		"Ste teraz zaregistrovaný ako komentátor."
+	}
+
+	"CasterEmpty"
+	{
+		"sk"		"Zoznam komentátorov je prázdny."
+	}
+
+	"UnRegCasterNonAdmin"
+	{
+		"sk"		"Iba správcovia môžu odstrániť ostatných komentátorov. Opustiť režim komentátora: !uncast"
+	}
+
+	"KickSpecsAdmin"
+	{
+		"#format"	"{1:N}"
+		"sk"		"Diváci odstránení správcom: {1}."
+	}
+
+	"KickSpecsConsole"
+	{
+		"sk"		"Služba odstránila divákov."
+	}
+
+	"KickSpecsVoteSpec"
+	{
+		"sk"		"Diváci nemôžu hlasovať o odstránení iných divákov."
+	}
+
+	"VoteInProgress"
+	{
+		"sk"		"Hlasovanie už prebieha."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"sk"		"Čas do ďalšieho hlasovania: {1} s."
+	}
+
+	"KickSpecsVoteTitle"
+	{
+		"sk"		"Odstrániť všetkých divákov bez imunity správcu, komentátora alebo diváka?"
+	}
+
+	"KickSpecsVoteSuccess"
+	{
+		"sk"		"Diváci budú odstránení zo servera."
+	}
+
+	"KickSpecsReason"
+	{
+		"sk"		"Správca alebo úspešné hlasovanie odstránili divákov."
+	}
+
+	"MenuActive"
+	{
+		"sk"		"Aktívni komentátori"
+	}
+
+	"MenuAllowed"
+	{
+		"sk"		"Autorizovaní komentátori"
+	}
+
+	"MenuRegister"
+	{
+		"sk"		"Registrovať"
+	}
+
+	"MenuAllow"
+	{
+		"sk"		"Pridať do zoznamu"
+	}
+
+	"MenuList"
+	{
+		"sk"		"Zobraziť zoznam"
+	}
+
+	"MenuRemove"
+	{
+		"sk"		"Odstrániť"
+	}
+
+	"MenuClear"
+	{
+		"sk"		"Vymazať zoznam"
+	}
+
+	"CasterTarget"
+	{
+		"sk"		"<#userid|meno|SteamID>"
+	}
+
+	"ListCount"
+	{
+		"#format"	"{1:d}"
+		"sk"		"Celkovo: {1}"
+	}
+}

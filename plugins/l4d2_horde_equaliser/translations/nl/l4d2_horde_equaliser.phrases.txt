@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"nl"		"<{olive}Horde{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"nl"		"{red}Geen gewone geïnfecteerden meer{default}!"
+	}
+
+	"CommonRemaining"
+	{
+		"nl"		"Gewone geïnfecteerden: {red}%i{default}"
+	}
+
+	"FiniteEventStarted"
+	{
+		"nl"		"{blue}Beperkte horde{default}: {olive}%i{default} CI. Vooruit duwen of wachten tot het voorbij is!"
+	}
+}

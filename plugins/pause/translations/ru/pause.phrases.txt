@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ru"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"ru"		"{olive}%N {default}— Загрузка завершена"
+	}
+
+	"PauseCommand"
+	{
+		"ru"		"{olive}%N {blue}— ПАУЗА{default}."
+	}
+
+	"PauseAction"
+	{
+		"ru"		"{red}ПАУЗА"
+	}
+
+	"PauseDelay"
+	{
+		"ru"		"{blue}ПАУЗА{default}: {olive}%d"
+	}
+
+	"ServerPaused"
+	{
+		"ru"		"{default}Сервер приостановил игру."
+	}
+
+	"ForcePause"
+	{
+		"ru"		"{green}Принудительная пауза {default}— {blue}Admin {default}({olive}%N{default})"
+	}
+
+	"UnpauseSurvivors"
+	{
+		"ru"		"{olive}%N%s{default} — {blue}%s{default}: Готов."
+	}
+
+	"UnpauseInfected"
+	{
+		"ru"		"{olive}%N%s{default} — {red}%s{default}: Готов."
+	}
+
+	"UnpauseInitiator"
+	{
+		"ru"		"{olive}%N {default}(Инициатор паузы): {green}Готов{default}."
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"ru"		"{olive}Обе команды готовы{default}. {green}В ожидании подтверждения администратора{default}."
+	}
+
+	"UnreadySurvivors"
+	{
+		"ru"		"{olive}%N%s{default} — {blue}%s{default}: Не готов."
+	}
+
+	"UnreadyInfected"
+	{
+		"ru"		"{olive}%N%s{default} — {red}%s{default}: Не готов."
+	}
+
+	"UnreadyInitiator"
+	{
+		"ru"		"{olive}%N {default}(Инициатор паузы): {green}Не готов{default}."
+	}
+
+	"AsInitiator"
+	{
+		"ru"		" {default}({green}Инициатор паузы{default})"
+	}
+
+	"ServerResume"
+	{
+		"ru"		"{default}Сервер — Возобновление игры."
+	}
+
+	"ForceUnpause"
+	{
+		"ru"		"{olive}%N {default}— Возобновление игры."
+	}
+
+	"PauseLimit"
+	{
+		"ru"		"Вы использовали все свои паузы."
+	}
+
+	"PauseDeferred"
+	{
+		"ru"		"{red}Пауза начнётся, когда поднимут выжившего."
+	}
+
+	"PausePreventSpawn"
+	{
+		"ru"		"{red}ПАУЗА{default} — Spawn: Выкл."
+	}
+
+	"PanelShow"
+	{
+		"ru"		"{blue}Панель включена.{default}"
+	}
+
+	"PanelHide"
+	{
+		"ru"		"{red}Панель отключена.{default}"
+	}
+
+	"PanelSlots"
+	{
+		"ru"		"▸ Сервер: %s\n▸ Слоты: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"ru"		"▸ %d.%m.%Y - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"ru"		"▸ Готовность команд"
+	}
+
+	"RequireAdmin"
+	{
+		"ru"		"->0. Только администратор может восстановить игру"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"ru"		"->1. Выжившие: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"ru"		"->1. Выжившие: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"ru"		"->2. Заражённые: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"ru"		"->2. Заражённые: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"ru"		"->0. Инициатор паузы: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"ru"		"->0. Инициатор паузы: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"ru"		"▸ Сервер · ПАУЗА"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"ru"		"▸ Принудительная пауза → %s (Admin)"
+	}
+
+	"InitiatorPause"
+	{
+		"ru"		"▸ Инициатор паузы → %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"ru"		"▸ Продолжительность: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"ru"		"Отмена: {olive}!unready{default}"
+	}
+
+	"GameisLive"
+	{
+		"ru"		"Игра продолжается!"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"ru"		"{blue}Продолжение через{default}: {olive}%d{default}…"
+	}
+
+	"CountdownCancelled"
+	{
+		"ru"		"{olive}%N{default} — Отсчёт отменён!"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"ru"		"Зрители не могут начать голосование."
+	}
+
+	"CallvoteNoExploit"
+	{
+		"ru"		"Вы только что сменили команду."
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"ru"		"Вы не можете удалить администраторов с сервера."
+	}
+
+	"PanelPlayers"
+	{
+		"ru"		"▸ Сервер: %s\n▸ Игроки: %d"
+	}
+
+	"PanelConfig"
+	{
+		"ru"		"▸ Config: %s"
+	}
+
+	"PanelResuming"
+	{
+		"ru"		"▸ Продолжение через: %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"ru"		"Выжившие"
+	}
+
+	"SideInfected"
+	{
+		"ru"		"Заражённые"
+	}
+
+	"SideSpectator"
+	{
+		"ru"		"Зритель"
+	}
+
+	"SideUnassigned"
+	{
+		"ru"		"Не назначенный"
+	}
+}

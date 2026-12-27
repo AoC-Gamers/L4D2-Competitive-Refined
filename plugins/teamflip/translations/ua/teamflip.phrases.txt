@@ -1,0 +1,20 @@
+"Phrases"
+{
+	"SurvivorTeam"
+	{
+		"#format"	"{1:s}"
+		"ua"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default} — Случайна група: {lightgreen}Вцілілі{default}!"
+	}
+
+	"InfectedTeam"
+	{
+		"#format"	"{1:s}"
+		"ua"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default} — Случайна група: {lightgreen}Заражені{default}!"
+	}
+
+	"TeamDelay"
+	{
+		"#format"	"{1:d}"
+		"ua"		"[Teamflip] Будь ласка, почекайте: {1} s."
+	}
+}

@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ViewChanges"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{blue}[{green}ChangeLog{blue}]{default} Muutospäiväkirja: {blue}{1}"
+	}
+}

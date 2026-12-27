@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"no"		"{blue}[{default}Slots{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"no"		"[Slots] Du må være i spillet."
+	}
+
+	"LimitSlotsAbove"
+	{
+		"no"		"Spillergrense (max): {olive}%i{default}."
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"no"		"{olive}{1}{default} — Spillergrense: {blue}{2}{default}"
+	}
+
+	"RequiredPlayers"
+	{
+		"no"		"Det må være plass til det nødvendige antallet spillere."
+	}
+
+	"SlotsUsage"
+	{
+		"no"		"Bruk: {olive}!slots{default} <{olive}nummer{default}> {blue}|{default} Eksempel: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"no"		"Tilskuere kan ikke stemme."
+	}
+
+	"LimitSlots"
+	{
+		"no"		"Spillergrense → %s?"
+	}
+
+	"CannotBeStarted"
+	{
+		"no"		"Stemmer for øyeblikket ikke tilgjengelig."
+	}
+
+	"LimitingSlots"
+	{
+		"no"		"Spillergrense…"
+	}
+}

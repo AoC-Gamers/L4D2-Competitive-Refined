@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ar"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"ar"		"Scavenge — تم تعطيل اختيار الوضع"
+	}
+
+	"GameMode"
+	{
+		"ar"		"هذا الأمر متاح فقط في Scavenge."
+	}
+
+	"MenuTitle"
+	{
+		"ar"		"نمط اللعب:"
+	}
+
+	"ModeNoSupported"
+	{
+		"ar"		"وضع اللعبة غير مدعوم"
+	}
+
+	"Error_InvalidMode"
+	{
+		"ar"		"خطأ: وضع اللعبة غير صالح"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"ar"		"تم تغيير الوضع إلى: {blue}{1}{default}"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"ar"		"تغيير وضع اللعبة → {1}؟"
+	}
+
+	"VoteSpect"
+	{
+		"ar"		"لا يمكن للمشاهدين التصويت على عدد الجولات."
+	}
+
+	"VoteInProgress"
+	{
+		"ar"		"التصويت يجري بالفعل."
+	}
+
+	"MatchInProgress"
+	{
+		"ar"		"لا يمكنك أن تبدأ التصويت أثناء المباراة."
+	}
+
+	"Usage"
+	{
+		"ar"		"الاستخدام:"
+	}
+
+	"NoAccess"
+	{
+		"ar"		"ليس لديك حق الوصول إلى هذه الأوامر."
+	}
+
+	"VotePassed"
+	{
+		"ar"		"تغيير وضع اللعبة…"
+	}
+}

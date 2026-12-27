@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"lt"		"Rezultatas gali būti pakeistas tik prieš pradedant raundą (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"lt"		"Naudojimas: sm_setscores <Išgyvenusieji> <Užkrėstieji>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"lt"		"Žiūrovai negali balsuoti dėl rezultatų."
+	}
+
+	"TooFewPlayers"
+	{
+		"lt"		"Negalima pradėti balsavimo."
+	}
+
+	"VoteUnavailable"
+	{
+		"lt"		"Rezultatas — Balsavimas šiuo metu nėra prieinamas."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"lt"		"{default}Rezultatas: {olive}{1} {default}({green}Išgyvenusieji{default}) - {olive}{2} {default}({green}Užkrėstieji{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"lt"		"{default}Balsavimas · Rezultatas: {olive}{1} {default}({green}Išgyvenusieji{default}) - {olive}{2} {default}({green}Užkrėstieji{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"lt"		"Pakeiskite rezultatą: {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"lt"		"Atnaujinti rezultatus…"
+	}
+}

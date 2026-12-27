@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt_p"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"pt_p"		"Este mapa não permite votar no spawn dos bosses."
+	}
+
+	"Available"
+	{
+		"pt_p"		"Só é possível votar no spawn dos bosses durante o ReadyUp."
+	}
+
+	"FirstRound"
+	{
+		"pt_p"		"Só é possível votar no spawn dos bosses na primeira ronda do mapa."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"pt_p"		"Espectadores não podem votar no spawn dos bosses."
+	}
+
+	"CannotBeCalled"
+	{
+		"pt_p"		"Não é possível iniciar a votação de spawn dos bosses agora."
+	}
+
+	"Usage"
+	{
+		"pt_p"		"{default}Uso: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"pt_p"		"Usa {blue}0{default} para {olive}desativar o spawn{default} e {blue}-1{default} para {olive}manter o atual{default}."
+	}
+
+	"Invalid"
+	{
+		"pt_p"		"Porcentagens de spawn {olive}inválidas{default}."
+	}
+
+	"TankStatic"
+	{
+		"pt_p"		"O spawn do Tank é fixo e não pode ser alterado neste mapa."
+	}
+
+	"WitchStatic"
+	{
+		"pt_p"		"O spawn da Witch é fixo e não pode ser alterado neste mapa."
+	}
+
+	"TankBanned"
+	{
+		"pt_p"		"Spawn do Tank {blue}bloqueado{default} nesse ponto do mapa."
+	}
+
+	"WitchBanned"
+	{
+		"pt_p"		"Spawn da Witch {blue}bloqueado{default} nesse ponto do mapa."
+	}
+
+	"SetBosses"
+	{
+		"pt_p"		"Spawn do Tank em %s e da Witch em %s?"
+	}
+
+	"SetTank"
+	{
+		"pt_p"		"Tank em %s e Witch desativada?"
+	}
+
+	"SetOnlyTank"
+	{
+		"pt_p"		"Spawn do Tank em %s?"
+	}
+
+	"SetWitch"
+	{
+		"pt_p"		"Desativar o Tank e pôr a Witch em %s?"
+	}
+
+	"SetOnlyWitch"
+	{
+		"pt_p"		"Spawn da Witch em %s?"
+	}
+
+	"SetBossesDisabled"
+	{
+		"pt_p"		"Desativar o Tank e a Witch?"
+	}
+
+	"SetTankDisabled"
+	{
+		"pt_p"		"Desativar o Tank?"
+	}
+
+	"SetWitchDisabled"
+	{
+		"pt_p"		"Desativar a Witch?"
+	}
+
+	"OnlyReadyUp"
+	{
+		"pt_p"		"Só é possível definir os spawns durante o ReadyUp."
+	}
+
+	"SettingBoss"
+	{
+		"pt_p"		"A definir os spawns dos bosses..."
+	}
+
+	"SettingTank"
+	{
+		"pt_p"		"A definir o spawn do Tank..."
+	}
+
+	"SettingWitch"
+	{
+		"pt_p"		"A definir o spawn da Witch..."
+	}
+
+	"SettingBossDisabled"
+	{
+		"pt_p"		"A desativar os bosses..."
+	}
+
+	"CommandNotAvailable"
+	{
+		"pt_p"		"Comando não disponível neste mapa."
+	}
+
+	"TankSpawnStatic"
+	{
+		"pt_p"		"O spawn do Tank é fixo e não pode ser alterado neste mapa."
+	}
+
+	"PercentageInvalid"
+	{
+		"pt_p"		"Porcentagem de spawn {blue}inválida{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"pt_p"		"Spawn {blue}bloqueado{default} nesse ponto do mapa."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"pt_p"		"O admin {blue}{2}{default} definiu o spawn do Tank em {olive}{1}%{default}."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"pt_p"		"O spawn da Witch é fixo e não pode ser alterado neste mapa."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"pt_p"		"O admin {blue}{2}{default} definiu o spawn da Witch em {olive}{1}%{default}."
+	}
+
+	"VoteInGame"
+	{
+		"pt_p"		"[Boss Vote] Usa este comando dentro do jogo."
+	}
+}

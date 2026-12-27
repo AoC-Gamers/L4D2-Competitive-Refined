@@ -1,0 +1,179 @@
+"Phrases"
+{
+	"PanelHide"
+	{
+		"pl"		"[{olive}Readyup{default}] {red}Panel wyłączony{default}"
+	}
+
+	"PanelShow"
+	{
+		"pl"		"[{olive}Readyup{default}] {blue}Panel włączony{default}"
+	}
+
+	"ForceStartAdmin"
+	{
+		"#format"	"{1:N}"
+		"pl"		"[{green}!{default}] {green}Wymuszone uruchomienie{default} — {blue}Admin{default} ({olive}{1}{default})"
+	}
+
+	"VoteInProgress"
+	{
+		"pl"		"[{olive}Readyup{default}] {green}Głosowanie już trwa{default}."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"pl"		"[{olive}Readyup{default}] Czas do następnego głosowania: {blue}{1} s{default}."
+	}
+
+	"Player marked unready"
+	{
+		"#format"	"{1:N}"
+		"pl"		"{default}[{green}!{default}] {green}Odliczanie anulowane! {default}({teamcolor}{1} {default}— Niegotowy)"
+	}
+
+	"Player switched team"
+	{
+		"#format"	"{1:N}"
+		"pl"		"{default}[{green}!{default}] {green}Odliczanie anulowane! {default}({teamcolor}{1} {default}— Zmiana drużyny)"
+	}
+
+	"Player disconnected"
+	{
+		"#format"	"{1:N}"
+		"pl"		"{default}[{green}!{default}] {green}Odliczanie anulowane! {default}({teamcolor}{1} {default}— Rozłączono)"
+	}
+
+	"Admin aborted"
+	{
+		"#format"	"{1:N}"
+		"pl"		"{default}[{green}!{default}] {green}Wymuszone uruchomienie odwołane! {default}({olive}{1}{default})"
+	}
+
+	"HintReady"
+	{
+		"pl"		"Jesteś gotowy.\nNiegotowy: !unready / F2"
+	}
+
+	"HintUnready"
+	{
+		"pl"		"Nie jesteś gotowy.\nGotowy: !ready / F1"
+	}
+
+	"LiveCountdownBegin"
+	{
+		"pl"		"Gra się zaczyna!\nAnuluj: !unready / F2"
+	}
+
+	"LiveCountdown"
+	{
+		"#format"	"{1:d}"
+		"pl"		"Start za: {1}\nAnuluj: !unready / F2"
+	}
+
+	"LiveCountdownCancelled"
+	{
+		"pl"		"Odliczanie anulowane!"
+	}
+
+	"RoundIsLive"
+	{
+		"pl"		"Runda rozpoczęta!"
+	}
+
+	"InitiateAutoStart"
+	{
+		"pl"		"Gra rozpocznie się automatycznie!"
+	}
+
+	"AutoStartCountdown"
+	{
+		"#format"	"{1:d}"
+		"pl"		"Start za: {1}"
+	}
+
+	"AutoStartWaiting"
+	{
+		"pl"		"Czekam aż gracze skończą ładowanie…"
+	}
+
+	"AutoStartNotEnoughPlayers"
+	{
+		"pl"		"Potrzeba więcej zawodników…"
+	}
+
+	"ReadySlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:s}"
+		"pl"		"▸ Serwer: {1} \n▸ Miejsca: {2}/{3}\n▸ Config: {4}"
+	}
+
+	"ReadyPlayers"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"pl"		"▸ Serwer: {1} \n▸ Gracze: {2}\n▸ Config: {3}"
+	}
+
+	"ReadyCommands"
+	{
+		"pl"		"▸ Komendy:"
+	}
+
+	"ReadySurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"pl"		"->{1}. Ocalali{2}"
+	}
+
+	"ReadyInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"pl"		"->{1}. Zarażeni{2}"
+	}
+
+	"ManySpectators"
+	{
+		"#format"	"{1:d}"
+		"pl"		"**Łącznie: {1}**"
+	}
+
+	"ReadyCaster"
+	{
+		"#format"	"{1:d}"
+		"pl"		"->{1}. Caster"
+	}
+
+	"ReadyCasters"
+	{
+		"#format"	"{1:d}"
+		"pl"		"->{1}. Casters"
+	}
+
+	"ReadySpectator"
+	{
+		"#format"	"{1:d}"
+		"pl"		"->{1}. Widz"
+	}
+
+	"ReadySpectators"
+	{
+		"#format"	"{1:d}"
+		"pl"		"->{1}. Widzowie"
+	}
+
+	"BonesawReady"
+	{
+		"pl"		"BONESAW — Gotowy!"
+	}
+
+	"ReadyBossHint"
+	{
+		"pl"		"->3. !voteboss <Tank> <Witch>"
+	}
+
+	"ReadyScoresHint"
+	{
+		"pl"		"->6. !setscores <Ocalali> <Zarażeni>"
+	}
+}

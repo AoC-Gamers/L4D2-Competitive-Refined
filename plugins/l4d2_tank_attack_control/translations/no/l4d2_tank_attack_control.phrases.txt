@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Title"
+	{
+		"no"		"{blue}[{default}Tank · Steiner{blue}]"
+	}
+
+	"Reload"
+	{
+		"no"		"{olive}Lad om{default}/{olive}!overhand{default} = {blue}Overhand ×2{default}"
+	}
+
+	"Use"
+	{
+		"no"		"{olive}Bruk{default}/{olive}!underhand{default} = {blue}Underhand{default}"
+	}
+
+	"M2"
+	{
+		"no"		"{olive}M2{default}/{olive}!overonehand{default} = {blue}Overhand ×1{default}"
+	}
+}

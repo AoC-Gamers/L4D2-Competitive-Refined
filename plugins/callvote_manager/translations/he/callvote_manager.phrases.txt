@@ -1,0 +1,211 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"he"		"[{olive}CallVote{default}]"
+	}
+
+	"ValidClientOnly"
+	{
+		"he"		"רק שחקנים יכולים להתחיל להצביע."
+	}
+
+	"TryAgain"
+	{
+		"#format"	"{1:i}"
+		"he"		"ההצבעה אינה זמינה. נסה שוב ב {1} s."
+	}
+
+	"ChangeDifficulty"
+	{
+		"#format"	"{1:N},{2:s}"
+		"he"		"{green}{1}{default} — הצבעה: {olive}שינוי רמת קושי{default}: {green}{2}{default}"
+	}
+
+	"ChangeMission"
+	{
+		"#format"	"{1:N},{2:s}"
+		"he"		"{green}{1}{default} — הצבעה: {olive}החלפת קמפיין{default}: {green}{2}{default}"
+	}
+
+	"ChangeChapter"
+	{
+		"#format"	"{1:N},{2:s}"
+		"he"		"{green}{1}{default} — הצבעה: {olive}שינוי פרק{default}: {green}{2}{default}"
+	}
+
+	"ChangeAllTalk"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"he"		"{green}{1}{default} החלה הצבעה עבור {olive}{2}{default}: {green}{3}{default}"
+	}
+
+	"VoteDisabled"
+	{
+		"he"		"{red}סוג זה של הצבעה הוא מנותק{default}."
+	}
+
+	"SourceTVKick"
+	{
+		"he"		"{olive}SourceTV{default}: {red}לא ניתן להסיר את הבוט הזה מהשרת{default}."
+	}
+
+	"BotKick"
+	{
+		"he"		"{red}אי אפשר להסיר בוטים מהשרת{default}."
+	}
+
+	"KickSelf"
+	{
+		"he"		"{red}אי אפשר להרחיק את עצמך{default}."
+	}
+
+	"KickDifferentTeam"
+	{
+		"he"		"{red}אתה יכול להצביע רק כדי לסלק שחקן מהקבוצה שלך{default}."
+	}
+
+	"Immunity"
+	{
+		"he"		"{red}אינך יכול להסיר את השחקן הזה מהשרת{default}."
+	}
+
+	"ImmunityTarget"
+	{
+		"#format"	"{1:N}"
+		"he"		"{1} — {red}ניסיתי להסיר אותך מהשרת{default}."
+	}
+
+	"SpecVote"
+	{
+		"he"		"{olive}צופים לא יכולים להתחיל בהצבעה{default}."
+	}
+
+	"SameDifficulty"
+	{
+		"he"		"הקושי כבר מוגדר לרמה הזאת"
+	}
+
+	"VoteCastAnon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"he"		"{olive}{1}{default}: {2}"
+	}
+
+	"VoteCast"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"he"		"{green}{1}{default} ({olive}{2}{default}): {3}"
+	}
+
+	"InvalidTarget"
+	{
+		"he"		"שחקן לא חוקי נבחר להסרת"
+	}
+
+	"VoteNotAllowedInGameMode"
+	{
+		"he"		"ההצבעה הזו מנותקת במצב המשחק הזה"
+	}
+
+	"KickVote"
+	{
+		"#format"	"{1:N},{2:N}"
+		"he"		"{green}{1}{default} — הצבעה: {olive}הרחקה:{default} {green}{2}{default}"
+	}
+
+	"RestartVote"
+	{
+		"#format"	"{1:N},{2:s}"
+		"he"		"{green}{1}{default} — הצבעה: {olive}{2}{default}"
+	}
+
+	"LobbyVote"
+	{
+		"#format"	"{1:N}"
+		"he"		"{green}{1}{default} — הצבעה: {olive}תחזור ללובי{default}"
+	}
+
+	"AllTalkLabel"
+	{
+		"he"		"AllTalk (פעיל / כבוי)"
+	}
+
+	"StateEnabled"
+	{
+		"he"		"פעיל"
+	}
+
+	"StateDisabled"
+	{
+		"he"		"כבוי"
+	}
+
+	"RestartCampaignLabel"
+	{
+		"he"		"להתחיל מחדש את הקמפיין"
+	}
+
+	"RestartRoundLabel"
+	{
+		"he"		"תתחילו מחדש את הסיבוב"
+	}
+
+	"RestartChapterLabel"
+	{
+		"he"		"להתחיל מחדש את הפרק"
+	}
+
+	"RestartGameLabel"
+	{
+		"he"		"תתחילו מחדש את המשחק"
+	}
+
+	"TeamSurvivor"
+	{
+		"he"		"ניצול"
+	}
+
+	"TeamInfected"
+	{
+		"he"		"נגועים"
+	}
+
+	"TeamSpectator"
+	{
+		"he"		"צופה"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"{1} | מצב התקנה: {2} | גרסת ה-API: {3}"
+	}
+
+	"LocalizerStart"
+	{
+		"he"		"הפכת קבצי שפה…"
+	}
+
+	"LocalizerWait"
+	{
+		"he"		"השרת עשוי לקפוא לזמן קצר."
+	}
+
+	"LocalizerOnce"
+	{
+		"he"		"זה קורה רק פעם אחת."
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"he"		"קבצים לעיבוד: {1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"he"		"פתרתי את הקוד [{1}/{2}]: {3}"
+	}
+}

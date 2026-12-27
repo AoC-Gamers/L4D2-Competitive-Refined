@@ -1,0 +1,20 @@
+"Phrases"
+{
+	"SurvivorTeam"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default} caiu na equipa dos {lightgreen}sobreviventes{default}!"
+	}
+
+	"InfectedTeam"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default} caiu na equipa dos {lightgreen}infectados{default}!"
+	}
+
+	"TeamDelay"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"[Teamflip] Calma! Espera pelo menos {1} s."
+	}
+}

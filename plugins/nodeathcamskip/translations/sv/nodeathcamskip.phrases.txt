@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"WarnExploiting"
+	{
+		"#format"	"{1:N}"
+		"sv"		"{red}[{default}Exploit{red}] {olive}{1} {default}— Försök att hoppa över väntetiden efter döden."
+	}
+}

@@ -1,0 +1,52 @@
+"Phrases"
+{
+	"TagRage"
+	{
+		"sk"		"{red}<{default}Tank Rage{red}>"
+	}
+
+	"Refilled"
+	{
+		"sk"		"{default}({green}%N{default}) {olive}Ovládanie {red}100％"
+	}
+
+	"RefilledBot"
+	{
+		"sk"		"{olive}Ovládanie {red}100％"
+	}
+
+	"TagSelection"
+	{
+		"sk"		"{red}<{default}Tank · Výber{red}>"
+	}
+
+	"YouBecomeTank"
+	{
+		"sk"		"{green}Nasledujúci {default}({red}Tank{default}): Ty!"
+	}
+
+	"BecomeTank"
+	{
+		"sk"		"{red}Tank {default}— Nasledujúci: {olive}%N{default}!"
+	}
+
+	"TagControl"
+	{
+		"sk"		"{green}[{olive}Tank Control{green}]"
+	}
+
+	"InvalidTarget"
+	{
+		"sk"		"{default}Tank — Transfer zlyhal"
+	}
+
+	"NoInfected"
+	{
+		"sk"		"{olive}%N {default}— Odovzdanie ✗ (Požadovaný tím: Nakazení) (Tank)."
+	}
+
+	"HintText"
+	{
+		"sk"		"Ovládanie: 100％"
+	}
+}

@@ -1,0 +1,66 @@
+"Phrases"
+{
+	"NotifyKey"
+	{
+		"lt"		"Ghost — Pakeiskite užkrėstą klasę: %t."
+	}
+
+	"LimitsUp"
+	{
+		"#format"	"{1:d},{2:d}"
+		"lt"		"Pasirinkite dabartinę klasę arba palaukite. ({1}/{2})"
+	}
+
+	"CooldownWait"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"lt"		"Laukiame laisvos vietos: {1} ({2}/{3})"
+	}
+
+	"ClassesUpAllow"
+	{
+		"lt"		"Nėra klasių, galite naudoti ankstesnę klasę."
+	}
+
+	"ClassesUpDeny"
+	{
+		"lt"		"Nėra klasių. Pasirinkite dabartinę klasę arba palaukite."
+	}
+
+	"NotifyLock"
+	{
+		"#format"	"{1:.0f}"
+		"lt"		"Laikas, likęs pasirinkti klasę: {1} s."
+	}
+
+	"SwitchLock"
+	{
+		"#format"	"{1:.0f}"
+		"lt"		"Klasės pasirinkimas užrakintas ({1} s)."
+	}
+
+	"MELEE"
+	{
+		"lt"		"MELEE"
+	}
+
+	"RELOAD"
+	{
+		"lt"		"Užtaisyti"
+	}
+
+	"ZOOM"
+	{
+		"lt"		"ZOOM"
+	}
+
+	"None"
+	{
+		"lt"		"Nėra"
+	}
+
+	"InfectedLimits"
+	{
+		"lt"		"Užkrėstos klasių ribos"
+	}
+}

@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"cze"		"[Info] Čisté staré otisky z nárazu na konzoli: r_removedecals"
+	}
+}

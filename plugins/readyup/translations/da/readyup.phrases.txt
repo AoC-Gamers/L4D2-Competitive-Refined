@@ -1,0 +1,179 @@
+"Phrases"
+{
+	"PanelHide"
+	{
+		"da"		"[{olive}Readyup{default}] {red}Panel deaktiveret{default}"
+	}
+
+	"PanelShow"
+	{
+		"da"		"[{olive}Readyup{default}] {blue}Panel aktiveret{default}"
+	}
+
+	"ForceStartAdmin"
+	{
+		"#format"	"{1:N}"
+		"da"		"[{green}!{default}] {green}Tvangsstart{default} — {blue}Admin{default} ({olive}{1}{default})"
+	}
+
+	"VoteInProgress"
+	{
+		"da"		"[{olive}Readyup{default}] {green}En afstemning er allerede i gang{default}."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"da"		"[{olive}Readyup{default}] Tid til næste afstemning: {blue}{1} s{default}."
+	}
+
+	"Player marked unready"
+	{
+		"#format"	"{1:N}"
+		"da"		"{default}[{green}!{default}] {green}Nedtælling annulleret! {default}({teamcolor}{1} {default}— Ikke klar)"
+	}
+
+	"Player switched team"
+	{
+		"#format"	"{1:N}"
+		"da"		"{default}[{green}!{default}] {green}Nedtælling annulleret! {default}({teamcolor}{1} {default}— Skiftede hold)"
+	}
+
+	"Player disconnected"
+	{
+		"#format"	"{1:N}"
+		"da"		"{default}[{green}!{default}] {green}Nedtælling annulleret! {default}({teamcolor}{1} {default}— Afbrudt)"
+	}
+
+	"Admin aborted"
+	{
+		"#format"	"{1:N}"
+		"da"		"{default}[{green}!{default}] {green}Tvangsstart aflyst! {default}({olive}{1}{default})"
+	}
+
+	"HintReady"
+	{
+		"da"		"Du er klar.\nIkke klar: !unready / F2"
+	}
+
+	"HintUnready"
+	{
+		"da"		"Du er ikke klar.\nKlar: !ready / F1"
+	}
+
+	"LiveCountdownBegin"
+	{
+		"da"		"Spillet begynder!\nAnnuller: !unready / F2"
+	}
+
+	"LiveCountdown"
+	{
+		"#format"	"{1:d}"
+		"da"		"Spillet starter om: {1}\nAnnuller: !unready / F2"
+	}
+
+	"LiveCountdownCancelled"
+	{
+		"da"		"Nedtælling annulleret!"
+	}
+
+	"RoundIsLive"
+	{
+		"da"		"Runden er i gang!"
+	}
+
+	"InitiateAutoStart"
+	{
+		"da"		"Spillet starter automatisk!"
+	}
+
+	"AutoStartCountdown"
+	{
+		"#format"	"{1:d}"
+		"da"		"Spillet starter om: {1}"
+	}
+
+	"AutoStartWaiting"
+	{
+		"da"		"Venter på, at spillerne er færdige med at indlæse…"
+	}
+
+	"AutoStartNotEnoughPlayers"
+	{
+		"da"		"Vi skal bruge flere spillere…"
+	}
+
+	"ReadySlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:s}"
+		"da"		"▸ Server: {1} \n▸ Pladser: {2}/{3}\n▸ Config: {4}"
+	}
+
+	"ReadyPlayers"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"da"		"▸ Server: {1} \n▸ Spillere: {2}\n▸ Config: {3}"
+	}
+
+	"ReadyCommands"
+	{
+		"da"		"▸ Kommandoer:"
+	}
+
+	"ReadySurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"da"		"->{1}. Overlevende{2}"
+	}
+
+	"ReadyInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"da"		"->{1}. Smittede{2}"
+	}
+
+	"ManySpectators"
+	{
+		"#format"	"{1:d}"
+		"da"		"**Samlet: {1}**"
+	}
+
+	"ReadyCaster"
+	{
+		"#format"	"{1:d}"
+		"da"		"->{1}. Caster"
+	}
+
+	"ReadyCasters"
+	{
+		"#format"	"{1:d}"
+		"da"		"->{1}. Casters"
+	}
+
+	"ReadySpectator"
+	{
+		"#format"	"{1:d}"
+		"da"		"->{1}. Tilskuer"
+	}
+
+	"ReadySpectators"
+	{
+		"#format"	"{1:d}"
+		"da"		"->{1}. Tilskuere"
+	}
+
+	"BonesawReady"
+	{
+		"da"		"BONESAW — Klar!"
+	}
+
+	"ReadyBossHint"
+	{
+		"da"		"->3. !voteboss <Tank> <Witch>"
+	}
+
+	"ReadyScoresHint"
+	{
+		"da"		"->6. !setscores <Overlevende> <Smittede>"
+	}
+}

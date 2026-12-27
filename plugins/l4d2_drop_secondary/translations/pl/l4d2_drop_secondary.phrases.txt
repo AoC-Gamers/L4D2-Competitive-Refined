@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"pl"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}Błąd{default} — Nie udało się zidentyfikować skryptu broni bliskiej."
+	}
+}

@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"it"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}Errore{default} — Non è stato possibile identificare lo script dell'arma da corpo a corpo."
+	}
+}

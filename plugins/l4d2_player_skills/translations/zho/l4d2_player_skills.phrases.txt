@@ -1,0 +1,1479 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"[{olive}技巧{default}]"
+	}
+
+	"Tag1"
+	{
+		"zho"		"[{olive}★{default}]"
+	}
+
+	"SkillsSummaryHeader"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{olive}{1}{default} 本圖技巧統計："
+	}
+
+	"SkillsSummaryEmpty"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{olive}{1}{default} 在本圖還沒有技巧記錄。"
+	}
+
+	"SkillsComparableTableUnavailable"
+	{
+		"zho"		"該隊暫無可供比較的技巧資料。"
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"zho"		"資訊已傳送至你的主控台。"
+	}
+
+	"SkillsStatsUsage"
+	{
+		"zho"		"用法: sm_skills_stats <surv|infect|all>"
+	}
+
+	"SkillsLabelSkeet"
+	{
+		"zho"		"空爆"
+	}
+
+	"SkillsLabelSkeetMelee"
+	{
+		"zho"		"近戰空爆"
+	}
+
+	"SkillsLabelDeadstop"
+	{
+		"zho"		"推停 Hunter"
+	}
+
+	"SkillsLabelPop"
+	{
+		"zho"		"秒爆"
+	}
+
+	"SkillsLabelLevel"
+	{
+		"zho"		"斬牛"
+	}
+
+	"SkillsLabelCrown"
+	{
+		"zho"		"秒 Witch"
+	}
+
+	"SkillsLabelTongueCut"
+	{
+		"zho"		"斷舌"
+	}
+
+	"SkillsLabelSelfClear"
+	{
+		"zho"		"自救"
+	}
+
+	"SkillsLabelInstaKill"
+	{
+		"zho"		"秒殺"
+	}
+
+	"SkillsLabelDeathSetup"
+	{
+		"zho"		"致死助攻"
+	}
+
+	"SkillsLabelPinClear"
+	{
+		"zho"		"解控"
+	}
+
+	"SkillsLabelBHop"
+	{
+		"zho"		"連跳"
+	}
+
+	"SkillsLabelHunterHighPounce"
+	{
+		"zho"		"Hunter 高撲"
+	}
+
+	"SkillsLabelJockeyHighLeap"
+	{
+		"zho"		"Jockey 高跳"
+	}
+
+	"SkillsLabelVomit"
+	{
+		"zho"		"嘔吐"
+	}
+
+	"SkillsLabelCarAlarm"
+	{
+		"zho"		"汽車警報"
+	}
+
+	"SkillsLabelRockSkeet"
+	{
+		"zho"		"空爆飛石"
+	}
+
+	"SkillsLabelBowl"
+	{
+		"zho"		"撞飛"
+	}
+
+	"SkillsLabelJumpStop"
+	{
+		"zho"		"推停 Jockey"
+	}
+
+	"SkillsLabelJockeySkeetMelee"
+	{
+		"zho"		"近戰空爆 Jockey"
+	}
+
+	"SkillsLabelJockeySkeet"
+	{
+		"zho"		"空爆 Jockey"
+	}
+
+	"ShoveAttempt"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue}試圖推開{olive}{2}{blue}。"
+	}
+
+	"SkeetSingleShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"zho"		"{olive}{1}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}{3}/{4}{blue})，助攻：{olive}{5}{blue}。"
+	}
+
+	"SkeetMultiShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"zho"		"{olive}{1}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}{3}/{4}{blue})，助攻：{olive}{5}{blue}。"
+	}
+
+	"SkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"zho"		"{olive}{1}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}{3}/{4}{blue})。"
+	}
+
+	"SkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"zho"		"{olive}{1}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}{3}/{4}{blue})。"
+	}
+
+	"SkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue} {green}近戰空爆{blue}了 {olive}{2}{blue}。"
+	}
+
+	"SkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue} {green}近戰空爆{blue}了 {olive}{2}{blue} ({green}完美{blue})。"
+	}
+
+	"SkeetMeleeStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"{olive}{1}{blue} {green}近戰空爆{blue}了 {olive}{2}{blue} ({green}{3}{blue})。"
+	}
+
+	"SkeetMeleeStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"zho"		"{olive}{1}{blue} {green}近戰空爆{blue}了 {olive}{2}{blue} ({green}{3}{blue})，助攻：{olive}{4}{blue}。"
+	}
+
+	"HunterSkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"zho"		"{olive}{1}{blue} 用 {green}{3}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}{4}{blue})。"
+	}
+
+	"HunterSkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"zho"		"{olive}{1}{blue} 用 {green}{3}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}完美{blue})。"
+	}
+
+	"HunterSkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"zho"		"{olive}{1}{blue} 用 {green}{3}{blue} {green}爆頭空爆{blue}了 {olive}{2}{blue} ({green}{4}{blue})。"
+	}
+
+	"HunterSkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"zho"		"{olive}{1}{blue} 用 {green}{3}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}{4}{blue})，助攻：{olive}{5}{blue}。"
+	}
+
+	"HunterSkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"zho"		"{olive}{1}{blue} 用 {green}{3}{blue} {green}爆頭空爆{blue}了 {olive}{2}{blue} ({green}{4}{blue})，助攻：{olive}{5}{blue}。"
+	}
+
+	"PerfectSkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}完美{blue})。"
+	}
+
+	"PerfectSkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}完美{blue})。"
+	}
+
+	"HunterDeadstop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue} 推停了 {olive}{2}{blue} 的{green}飛撲{blue}。"
+	}
+
+	"HunterHighPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"zho"		"{olive}{1}{red} {green}高撲{red}命中 {olive}{2}{red}（傷害 {green}{3}{red}，高度 {green}{4}{red}）。"
+	}
+
+	"HunterIncapPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"zho"		"{olive}{1}{red} 想{green}高撲{red} {olive}{2}{red}，但對方已倒地（傷害 {green}{3}{red}，高度 {green}{4}{red}）。"
+	}
+
+	"JockeyHighLeap"
+	{
+		"#format"	"{1:s},{2:s},{3:.0f}"
+		"zho"		"{olive}{1}{red} 從高處{green}騎上{red}了 {olive}{2}{red}（高度 {green}{3}{red}）。"
+	}
+
+	"SmokerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{red} 讓 {olive}{2}{red} 掛邊了。"
+	}
+
+	"JockeyLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{red} 讓 {olive}{2}{red} 掛邊了。"
+	}
+
+	"JockeyJumpStop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue} 推停了 {olive}{2}{blue} 的{green}飛跳{blue}。"
+	}
+
+	"JockeySkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue} {green}近戰空爆{blue}了 {olive}{2}{blue}。"
+	}
+
+	"JockeySkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue} {green}近戰空爆{blue}了 {olive}{2}{blue} ({green}完美{blue})。"
+	}
+
+	"JockeySkeet"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"{olive}{1}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}{3}{blue})。"
+	}
+
+	"JockeySkeetPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}完美{blue})。"
+	}
+
+	"JockeySkeetAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"zho"		"{olive}{1}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}{3}{blue})，助攻：{olive}{4}{blue}。"
+	}
+
+	"JockeySkeetHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"{olive}{1}{blue} {green}爆頭空爆{blue}了 {olive}{2}{blue} ({green}{3}{blue})。"
+	}
+
+	"JockeySkeetHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"zho"		"{olive}{1}{blue} {green}爆頭空爆{blue}了 {olive}{2}{blue} ({green}{3}{blue})，助攻：{olive}{4}{blue}。"
+	}
+
+	"JockeySkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"zho"		"{olive}{1}{blue} 用 {green}{3}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}{4}{blue})。"
+	}
+
+	"JockeySkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"zho"		"{olive}{1}{blue} 用 {green}{3}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}完美{blue})。"
+	}
+
+	"JockeySkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"zho"		"{olive}{1}{blue} 用 {green}{3}{blue} {green}空爆{blue}了 {olive}{2}{blue} ({green}{4}{blue})，助攻：{olive}{5}{blue}。"
+	}
+
+	"JockeySkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"zho"		"{olive}{1}{blue} 用 {green}{3}{blue} {green}爆頭空爆{blue}了 {olive}{2}{blue} ({green}{4}{blue})。"
+	}
+
+	"JockeySkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"zho"		"{olive}{1}{blue} 用 {green}{3}{blue} {green}爆頭空爆{blue}了 {olive}{2}{blue} ({green}{4}{blue})，助攻：{olive}{5}{blue}。"
+	}
+
+	"SpecialPinClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"{olive}{1}{blue} 打斷了 {olive}{2}{blue} 的控制，{green}救下{blue}了 {olive}{3}{blue}。"
+	}
+
+	"SpecialPinClearShove"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"{olive}{1}{blue}{green}推開{blue}{olive}{2}{blue}，救下{olive}{3}{blue}。"
+	}
+
+	"SpecialPinClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"zho"		"{olive}{1}{blue}擊殺{olive}{2}{blue}（{green}{3}{blue}），救下{olive}{4}{blue}。"
+	}
+
+	"SpecialPinClearKillHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"zho"		"{olive}{1}{blue}{green}爆頭{blue}擊殺{olive}{2}{blue}（{green}{3}{blue}），救下{olive}{4}{blue}。"
+	}
+
+	"SmokerSpecialPinClearShot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"{olive}{1}{blue}{green}射斷{blue}{olive}{2}{blue}的舌頭，救下{olive}{3}{blue}。"
+	}
+
+	"SmokerSpecialPinClearCut"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"{olive}{1}{blue}{green}切斷{blue}{olive}{2}{blue}的舌頭，救下{olive}{3}{blue}。"
+	}
+
+	"SmokerTongueCut"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue}{green}切斷{blue}了{olive}{2}{blue}的舌頭。"
+	}
+
+	"SmokerTongueCutShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue}{green}射斷{blue}了{olive}{2}{blue}的舌頭。"
+	}
+
+	"SmokerTongueCutWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"zho"		"{olive}{1}{blue}用{olive}{3}{blue}{green}切斷{blue}了{olive}{2}{blue}的舌頭。"
+	}
+
+	"SmokerSelfClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"zho"		"{olive}{1}{blue}從{olive}{2}{blue}手中{green}自救{blue}成功（{green}{3}/{4}{blue}）。"
+	}
+
+	"SmokerSelfClearKillAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"zho"		"{olive}{1}{blue}從{olive}{2}{blue}手中{green}自救{blue}成功（{green}{3}/{4}{blue}），助攻：{olive}{5}{blue}。"
+	}
+
+	"SmokerSelfClearHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"zho"		"{olive}{1}{blue}{green}爆頭自救{blue}，擺脫{olive}{2}{blue}（{green}{3}/{4}{blue}）。"
+	}
+
+	"SmokerSelfClearHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"zho"		"{olive}{1}{blue}{green}爆頭自救{blue}，擺脫{olive}{2}{blue}（{green}{3}/{4}{blue}），助攻：{olive}{5}{blue}。"
+	}
+
+	"SmokerSelfClearShove"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue}推開{olive}{2}{blue}{green}自救{blue}成功。"
+	}
+
+	"SmokerSelfClearShoveAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"{olive}{1}{blue}推開{olive}{2}{blue}{green}自救{blue}成功，助攻：{olive}{3}{blue}。"
+	}
+
+	"BoomerPopBot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue} 僅用 {green}{2}{blue} 秒就秒掉了 {olive}Boomer (AI){blue}。"
+	}
+
+	"BoomerPopBotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"{olive}{1}{blue} 僅用 {green}{2}{blue} 秒就秒掉了 {olive}Boomer (AI){blue}，助攻：{olive}{3}{blue}。"
+	}
+
+	"BoomerPopBotHeadshot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue} 僅用 {green}{2}{blue} 秒就{green}爆頭{blue}秒掉了 {olive}Boomer (AI){blue}。"
+	}
+
+	"BoomerPopBotHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"{olive}{1}{blue} 僅用 {green}{2}{blue} 秒就{green}爆頭{blue}秒掉了 {olive}Boomer (AI){blue}，助攻：{olive}{3}{blue}。"
+	}
+
+	"BoomerPopPlayer"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"{olive}{1}{blue} 僅用 {green}{3}{blue} 秒就秒掉了 {olive}{2}{blue}。"
+	}
+
+	"BoomerPopPlayerAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"zho"		"{olive}{1}{blue} 僅用 {green}{3}{blue} 秒就秒掉了 {olive}{2}{blue}，助攻：{olive}{4}{blue}。"
+	}
+
+	"BoomerPopPlayerHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"{olive}{1}{blue} 僅用 {green}{3}{blue} 秒就{green}爆頭{blue}秒掉了 {olive}{2}{blue}。"
+	}
+
+	"BoomerPopPlayerHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"zho"		"{olive}{1}{blue} 僅用 {green}{3}{blue} 秒就{green}爆頭{blue}秒掉了 {olive}{2}{blue}，助攻：{olive}{4}{blue}。"
+	}
+
+	"BoomerVomitLandedSingle"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{olive}{1}{red}吐中了{green}{2}{red}名倖存者。"
+	}
+
+	"BoomerVomitLandedMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{olive}{1}{red}吐中了{green}{2}{red}名倖存者。"
+	}
+
+	"ChargerLevel"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue} {green}斬牛{blue}成功，砍翻了 {olive}{2}{blue}。"
+	}
+
+	"ChargerLevelClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"{olive}{1}{blue} {green}斬牛{blue}成功，砍翻了 {olive}{2}{blue}，救下{olive}{3}{blue}。"
+	}
+
+	"ChargerLevelAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"{olive}{1}{blue} {green}斬牛{blue}成功，砍翻了 {olive}{2}{blue}，助攻：{olive}{3}{blue}。"
+	}
+
+	"ChargerLevelAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"zho"		"{olive}{1}{blue} {green}斬牛{blue}成功，砍翻了 {olive}{2}{blue}，救下{olive}{3}{blue}，助攻：{olive}{4}{blue}。"
+	}
+
+	"ChargerLevelStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"{olive}{1}{blue} {green}斬牛{blue}成功，砍翻了 {olive}{2}{blue} ({green}{3}{blue})。"
+	}
+
+	"ChargerLevelStatClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"zho"		"{olive}{1}{blue} {green}斬牛{blue}成功，砍翻了 {olive}{2}{blue} ({green}{3}{blue})，救下{olive}{4}{blue}。"
+	}
+
+	"ChargerLevelStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"zho"		"{olive}{1}{blue} {green}斬牛{blue}成功，砍翻了 {olive}{2}{blue} ({green}{3}{blue})，助攻：{olive}{4}{blue}。"
+	}
+
+	"ChargerLevelStatAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
+		"zho"		"{olive}{1}{blue} {green}斬牛{blue}成功，砍翻了 {olive}{2}{blue} ({green}{3}{blue})，救下{olive}{4}{blue}，助攻：{olive}{5}{blue}。"
+	}
+
+	"ChargerLevelPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue} {green}斬牛{blue}成功，砍翻了 {olive}{2}{blue} ({green}完美{blue})。"
+	}
+
+	"ChargerLevelPerfectClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"{olive}{1}{blue} {green}斬牛{blue}成功，砍翻了 {olive}{2}{blue}，救下{olive}{3}{blue} ({green}完美{blue})。"
+	}
+
+	"ChargerBowl"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{olive}{1}{blue}{green}撞飛{blue}了{green}{2}{blue}。"
+	}
+
+	"ChargerBowlPair"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"{olive}{1}{blue}{green}撞飛{blue}了{olive}{2}{blue}和{olive}{3}{blue}。"
+	}
+
+	"ChargerBowlTeam"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{olive}{1}{blue}{green}撞飛{blue}了{green}全隊{blue}。"
+	}
+
+	"ChargerClawSummary"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"zho"		"{olive}{1}{blue}爪擊命中{green}{2}{blue}次：{olive}{3}{blue}。"
+	}
+
+	"SkillAssistSuffix"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{blue}，助攻：{olive}{1}{blue}"
+	}
+
+	"ChargerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{red} 讓 {olive}{2}{red} 掛邊了。"
+	}
+
+	"ChargerDeathSetupIncap"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{red}擊倒了{olive}{2}{red}。"
+	}
+
+	"TankLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{red} 讓 {olive}{2}{red} 掛邊了。"
+	}
+
+	"CarAlarmTriggered"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{olive}{1}{blue}觸發了{green}汽車警報{blue}。"
+	}
+
+	"CarAlarmHit"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{olive}{1}{blue} 觸發了{green}汽車警報{blue}（擊打）。"
+	}
+
+	"CarAlarmHitAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue} 觸發了{green}汽車警報{blue}（擊打，起因：{olive}{2}{blue}）。"
+	}
+
+	"CarAlarmHitIndirect"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{olive}{1}{blue} 間接觸發了{green}汽車警報{blue}（擊打）。"
+	}
+
+	"CarAlarmHitForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue} 間接觸發了{green}汽車警報{blue}（擊打，起因：{olive}{2}{blue}）。"
+	}
+
+	"CarAlarmTouched"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{olive}{1}{blue} 觸發了{green}汽車警報{blue}（碰觸）。"
+	}
+
+	"CarAlarmTouchedAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue} 觸發了{green}汽車警報{blue}（碰觸，起因：{olive}{2}{blue}）。"
+	}
+
+	"CarAlarmTouchedIndirect"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{olive}{1}{blue} 間接觸發了{green}汽車警報{blue}（碰觸）。"
+	}
+
+	"CarAlarmTouchedForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue} 間接觸發了{green}汽車警報{blue}（碰觸，起因：{olive}{2}{blue}）。"
+	}
+
+	"CarAlarmExplosion"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{olive}{1}{blue} 觸發了{green}汽車警報{blue}（爆炸）。"
+	}
+
+	"CarAlarmExplosionAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue} 觸發了{green}汽車警報{blue}（爆炸，起因：{olive}{2}{blue}）。"
+	}
+
+	"CarAlarmExplosionIndirect"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{olive}{1}{blue} 間接觸發了{green}汽車警報{blue}（爆炸）。"
+	}
+
+	"CarAlarmExplosionForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue} 間接觸發了{green}汽車警報{blue}（爆炸，起因：{olive}{2}{blue}）。"
+	}
+
+	"CarAlarmBoomer"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{olive}{1}{blue}因Boomer的影響觸發了{green}汽車警報{blue}。"
+	}
+
+	"CarAlarmBoomerAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue}因{olive}{2}{blue}的影響觸發了{green}汽車警報{blue}。"
+	}
+
+	"BunnyHopStreakSingle"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"zho"		"{olive}{1}{blue} {green}連跳{blue} {green}{2}{blue} 次，最高速度 {green}{3}{blue}。"
+	}
+
+	"BunnyHopStreakMulti"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"zho"		"{olive}{1}{blue} {green}連跳{blue} {green}{2}{blue} 次，最高速度 {green}{3}{blue}。"
+	}
+
+	"WitchCrown"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}{1}{blue}{green}秒殺{blue}了 {olive}Witch{blue}（{green}{2}{blue}）。"
+	}
+
+	"WitchCrownPerfect"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{olive}{1}{blue}{green}秒殺{blue}了 {olive}Witch{blue}（{green}完美{blue}）。"
+	}
+
+	"WitchCrownAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"{olive}{1}{blue}{green}秒殺{blue}了 {olive}Witch{blue}（{green}{2}{blue}），助攻：{olive}{3}{blue}。"
+	}
+
+	"TankRockSkeet"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{olive}{1}{blue} {green}空爆{blue}了 Tank 的石頭！"
+	}
+
+	"TankRockSkeetMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{olive}{1}{blue} {green}空爆{blue}了 Tank 的石頭 {green}[x{2}]{blue}！"
+	}
+
+	"TankRockHit"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{olive}{1}{red}被 Tank 的石頭砸中。"
+	}
+
+	"TankRockHitMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{olive}{1}{red} 被 Tank 的石頭砸中 {green}{2}{red} 次。"
+	}
+
+	"SpecialInfectedKillLead"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"{olive}{1}{blue}被{olive}{2}{blue}擊殺（{green}{3}{blue}）"
+	}
+
+	"SpecialInfectedKillLeadHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"{olive}{1}{blue}被{olive}{2}{blue}{green}爆頭{blue}擊殺（{green}{3}{blue}）"
+	}
+
+	"SpecialInfectedKillAssistHead"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{blue}，助攻：{olive}{1}{blue}（{green}{2}{blue}）"
+	}
+
+	"SpecialInfectedKillAssistTail"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{blue}, {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"BossTankHealthRemaining"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{blue}Tank {default}({olive}{1}{default}) 剩餘 HP：{green}{2}{default}。"
+	}
+
+	"BossTankHealthRemainingTime"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"zho"		"{blue}Tank {default}({olive}{1}{default}) 剩餘 HP：{green}{2}{default} {blue}[{green}{3}{blue}]{default}:"
+	}
+
+	"BossTankHealthRemainingTimeRocks"
+	{
+		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
+		"zho"		"{blue}Tank {default}({olive}{1}{default}) 剩餘 HP：{green}{2}{default} {blue}[{green}{3}{blue}] [{blue}投石 {green}{4}/{5}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitle"
+	{
+		"#format"	"{1:s}"
+		"zho"		"對 {blue}Tank {default}({olive}{1}{default}) 造成的{blue}傷害{default}:"
+	}
+
+	"BossTankDamageTitleTime"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"對 {blue}Tank {default}({olive}{1}{default}) 造成的{blue}傷害{default} {blue}[{green}{2}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitleTimeRocks"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"zho"		"對 {blue}Tank {default}({olive}{1}{default}) 造成的{blue}傷害{default} {blue}[{green}{2}{blue}] [{blue}投石 {green}{3}/{4}{blue}]{default}:"
+	}
+
+	"BossWitchHealthRemaining"
+	{
+		"#format"	"{1:d}"
+		"zho"		"{blue}Witch 剩餘 HP：{green}{1}{blue}。"
+	}
+
+	"BossWitchHealthRemainingIncap"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{red}Witch 擊倒了{olive}{1}{red}，剩餘 HP：{green}{2}{red}。"
+	}
+
+	"BossWitchDamageTitle"
+	{
+		"zho"		"{blue}對 Witch 造成的傷害："
+	}
+
+	"BossDamageEntry"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"zho"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3}"
+	}
+
+	"BossDamageEntryRockSkeet"
+	{
+		"#format"	"{1:d},{2:d},{3:s},{4:d}"
+		"zho"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {blue}[{green}空爆飛石 {4}{blue}]"
+	}
+
+	"BossDamageEntryCrown"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"zho"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {green}(秒 Witch){default}"
+	}
+
+	"BossWitchDamageCombined"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"zho"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {green}{3}"
+	}
+
+	"BossWitchDamageCombinedName"
+	{
+		"zho"		"其他倖存者"
+	}
+
+	"WitchKilledByTank"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{blue}Tank {default}({olive}{1}{default}) 擊殺了{olive}Witch{blue}。"
+	}
+
+	"WitchKilledByWorld"
+	{
+		"zho"		"{olive}Witch {blue}死於地圖傷害。"
+	}
+
+	"SurvivorSkills"
+	{
+		"zho"		"技巧 -- 倖存者"
+	}
+
+	"InfectedSkills"
+	{
+		"zho"		"技巧 -- 感染者"
+	}
+
+	"SkillsModeContext"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"模式：{1} | 範圍：{2}"
+	}
+
+	"SkillsMode"
+	{
+		"#format"	"{1:s}"
+		"zho"		"模式：{1}"
+	}
+
+	"SkillsMetric"
+	{
+		"zho"		"指標"
+	}
+
+	"SkillsAI"
+	{
+		"zho"		"電腦"
+	}
+
+	"MetricSkeets"
+	{
+		"zho"		"空爆"
+	}
+
+	"MetricSkeetPerfect"
+	{
+		"zho"		"完美空爆"
+	}
+
+	"MetricSkeetMelees"
+	{
+		"zho"		"近戰空爆"
+	}
+
+	"MetricDeadstops"
+	{
+		"zho"		"推停 Hunter"
+	}
+
+	"MetricJockeyJumpStops"
+	{
+		"zho"		"推停 Jockey"
+	}
+
+	"MetricJockeySkeetMelees"
+	{
+		"zho"		"近戰空爆 Jockey"
+	}
+
+	"MetricJockeySkeets"
+	{
+		"zho"		"空爆 Jockey"
+	}
+
+	"MetricTongueCuts"
+	{
+		"zho"		"斷舌"
+	}
+
+	"MetricSmokerClears"
+	{
+		"zho"		"斷舌救人"
+	}
+
+	"MetricSpecialClears"
+	{
+		"zho"		"解控救人"
+	}
+
+	"MetricBoomerPops"
+	{
+		"zho"		"秒胖"
+	}
+
+	"MetricChargerLevels"
+	{
+		"zho"		"斬牛"
+	}
+
+	"MetricLevelPerfect"
+	{
+		"zho"		"完美斬牛"
+	}
+
+	"MetricWitchCrowns"
+	{
+		"zho"		"秒 Witch"
+	}
+
+	"MetricTankRockSkeets"
+	{
+		"zho"		"空爆飛石"
+	}
+
+	"MetricBunnyHopStreaks"
+	{
+		"zho"		"連跳"
+	}
+
+	"MetricCarAlarms"
+	{
+		"zho"		"汽車警報"
+	}
+
+	"MetricSpecialInfectedKills"
+	{
+		"zho"		"擊殺特感"
+	}
+
+	"MetricHunterPounces"
+	{
+		"zho"		"Hunter 飛撲"
+	}
+
+	"MetricHunterPounceBest"
+	{
+		"zho"		"最佳飛撲"
+	}
+
+	"MetricJockeyPounces"
+	{
+		"zho"		"Jockey 騎乘"
+	}
+
+	"MetricJockeyPounceBest"
+	{
+		"zho"		"最佳騎乘"
+	}
+
+	"MetricJockeyLedgeHangs"
+	{
+		"zho"		"Jockey 掛邊"
+	}
+
+	"MetricSmokerLedgeHangs"
+	{
+		"zho"		"Smoker 掛邊"
+	}
+
+	"MetricBoomerVomit"
+	{
+		"zho"		"嘔吐"
+	}
+
+	"MetricBoomerVomitTargets"
+	{
+		"zho"		"吐中人數"
+	}
+
+	"MetricBoomerVomitPerfect"
+	{
+		"zho"		"吐中全隊"
+	}
+
+	"MetricBoomerVomitBest"
+	{
+		"zho"		"單次最多吐中"
+	}
+
+	"MetricChargerInstaKills"
+	{
+		"zho"		"Charger 秒殺"
+	}
+
+	"MetricChargerDeathSetups"
+	{
+		"zho"		"Charger 致死助攻"
+	}
+
+	"MetricChargerLedgeHangs"
+	{
+		"zho"		"Charger 掛邊"
+	}
+
+	"MetricChargerBowls"
+	{
+		"zho"		"撞飛"
+	}
+
+	"MetricChargerBowlTargets"
+	{
+		"zho"		"撞飛人數"
+	}
+
+	"MetricChargerBowlBest"
+	{
+		"zho"		"單次最多撞飛"
+	}
+
+	"MetricTankRockHits"
+	{
+		"zho"		"投石命中"
+	}
+
+	"MetricTankLedgeHangs"
+	{
+		"zho"		"Tank 掛邊"
+	}
+
+	"GroupBosses"
+	{
+		"zho"		"[首領]"
+	}
+
+	"GroupMisc"
+	{
+		"zho"		"[其他]"
+	}
+
+	"WeaponNone"
+	{
+		"zho"		"無"
+	}
+
+	"WeaponPistol"
+	{
+		"zho"		"手槍"
+	}
+
+	"WeaponUzi"
+	{
+		"zho"		"Uzi"
+	}
+
+	"WeaponPump"
+	{
+		"zho"		"木噴"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"zho"		"連噴"
+	}
+
+	"WeaponM16"
+	{
+		"zho"		"M-16"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"zho"		"獵槍"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"zho"		"消音 SMG"
+	}
+
+	"WeaponChrome"
+	{
+		"zho"		"鐵噴"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"zho"		"SCAR"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"zho"		"軍用狙擊步槍"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"zho"		"SPAS"
+	}
+
+	"WeaponFirstAidKit"
+	{
+		"zho"		"急救包"
+	}
+
+	"WeaponMolotov"
+	{
+		"zho"		"燃燒瓶"
+	}
+
+	"WeaponPipeBomb"
+	{
+		"zho"		"土製炸彈"
+	}
+
+	"WeaponPills"
+	{
+		"zho"		"止痛藥"
+	}
+
+	"WeaponGascan"
+	{
+		"zho"		"汽油桶"
+	}
+
+	"WeaponPropaneTank"
+	{
+		"zho"		"丙烷罐"
+	}
+
+	"WeaponOxygenTank"
+	{
+		"zho"		"氧氣瓶"
+	}
+
+	"WeaponMelee"
+	{
+		"zho"		"近戰"
+	}
+
+	"WeaponChainsaw"
+	{
+		"zho"		"電鋸"
+	}
+
+	"WeaponGrenadeLauncher"
+	{
+		"zho"		"榴彈發射器"
+	}
+
+	"WeaponAmmoPack"
+	{
+		"zho"		"彈藥包"
+	}
+
+	"WeaponAdrenaline"
+	{
+		"zho"		"腎上腺素"
+	}
+
+	"WeaponDefibrillator"
+	{
+		"zho"		"除顫器"
+	}
+
+	"WeaponBileBomb"
+	{
+		"zho"		"膽汁瓶"
+	}
+
+	"WeaponAK47"
+	{
+		"zho"		"AK-47"
+	}
+
+	"WeaponGnome"
+	{
+		"zho"		"花園侏儒"
+	}
+
+	"WeaponColaBottles"
+	{
+		"zho"		"可樂瓶"
+	}
+
+	"WeaponFireworks"
+	{
+		"zho"		"煙花"
+	}
+
+	"WeaponIncendiaryAmmoPack"
+	{
+		"zho"		"燃燒彈包"
+	}
+
+	"WeaponExplosiveAmmoPack"
+	{
+		"zho"		"高爆彈包"
+	}
+
+	"WeaponMagnum"
+	{
+		"zho"		"馬格南"
+	}
+
+	"WeaponMP5"
+	{
+		"zho"		"MP5"
+	}
+
+	"WeaponSG552"
+	{
+		"zho"		"SG552"
+	}
+
+	"WeaponAWP"
+	{
+		"zho"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"zho"		"Scout"
+	}
+
+	"WeaponM60"
+	{
+		"zho"		"M60"
+	}
+
+	"WeaponTankClaw"
+	{
+		"zho"		"Tank 鐵拳"
+	}
+
+	"WeaponHunterClaw"
+	{
+		"zho"		"Hunter 爪擊"
+	}
+
+	"WeaponChargerClaw"
+	{
+		"zho"		"Charger 爪擊"
+	}
+
+	"WeaponBoomerClaw"
+	{
+		"zho"		"Boomer 爪擊"
+	}
+
+	"WeaponSmokerClaw"
+	{
+		"zho"		"Smoker 爪擊"
+	}
+
+	"WeaponSpitterClaw"
+	{
+		"zho"		"Spitter 爪擊"
+	}
+
+	"WeaponJockeyClaw"
+	{
+		"zho"		"Jockey 爪擊"
+	}
+
+	"WeaponMachinegun"
+	{
+		"zho"		"機槍"
+	}
+
+	"WeaponVomit"
+	{
+		"zho"		"嘔吐"
+	}
+
+	"WeaponSplat"
+	{
+		"zho"		"撞擊"
+	}
+
+	"WeaponPounce"
+	{
+		"zho"		"飛撲"
+	}
+
+	"WeaponLounge"
+	{
+		"zho"		"衝撞"
+	}
+
+	"WeaponPull"
+	{
+		"zho"		"拖拽"
+	}
+
+	"WeaponChoke"
+	{
+		"zho"		"勒頸"
+	}
+
+	"WeaponRock"
+	{
+		"zho"		"石塊"
+	}
+
+	"WeaponPhysics"
+	{
+		"zho"		"物理傷害"
+	}
+
+	"WeaponAmmo"
+	{
+		"zho"		"彈藥"
+	}
+
+	"WeaponUpgradeItem"
+	{
+		"zho"		"升級道具"
+	}
+
+	"WeaponUnknown"
+	{
+		"zho"		"武器"
+	}
+
+	"SkillsInGame"
+	{
+		"#format"	"{1:s}"
+		"zho"		"請在遊戲內使用 {1}。"
+	}
+
+	"SkillsDisabled"
+	{
+		"zho"		"{red}插件已停用。{default}"
+	}
+
+	"SkillsOthers"
+	{
+		"zho"		"其他人"
+	}
+
+	"SkillsDisconnected"
+	{
+		"zho"		"已斷開連線"
+	}
+
+	"SkillsMultiple"
+	{
+		"zho"		"多名玩家"
+	}
+
+	"SkillsCustom"
+	{
+		"zho"		"自定義隊伍"
+	}
+
+	"ChargerImpact"
+	{
+		"zho"		"撞擊"
+	}
+
+	"ChargerSlam"
+	{
+		"zho"		"砸地"
+	}
+
+	"ChargerFall"
+	{
+		"zho"		"墜落"
+	}
+
+	"ChargerHeight"
+	{
+		"#format"	"{1:.0f}"
+		"zho"		"高度：{1}"
+	}
+
+	"ChargerInstant"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"zho"		"{olive}{1} {green}秒殺{red}了 {olive}{2}{3}{red}。"
+	}
+
+	"ChargerInstantAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"zho"		"{olive}{1} {red}在 {olive}{4} {red}的協助下{green}秒殺{red}了 {olive}{2}{3}{red}。"
+	}
+
+	"ModeNameUnknown"
+	{
+		"zho"		"未知"
+	}
+
+	"ModeNameVersus"
+	{
+		"zho"		"對抗"
+	}
+
+	"ModeNameSurvival"
+	{
+		"zho"		"生存"
+	}
+
+	"ModeNameCoop"
+	{
+		"zho"		"合作"
+	}
+
+	"ModeNameScavenge"
+	{
+		"zho"		"清道夫"
+	}
+
+	"Tag2"
+	{
+		"zho"		"[{olive}★★{default}]"
+	}
+
+	"Tag3"
+	{
+		"zho"		"[{olive}★★★{default}]"
+	}
+}

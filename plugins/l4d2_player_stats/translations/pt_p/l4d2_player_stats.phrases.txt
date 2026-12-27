@@ -1,0 +1,1063 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt_p"		"[{olive}Stats{default}]"
+	}
+
+	"PinDamageReport"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"pt_p"		"Causaste {green}{3}{default} de dano a {red}{1}{default} ({2})."
+	}
+
+	"StatsUnavailable"
+	{
+		"pt_p"		"Ainda não há estatísticas da ronda."
+	}
+
+	"CompetitiveCommandOnly"
+	{
+		"pt_p"		"Comando disponível apenas em Versus ou Scavenge."
+	}
+
+	"RoundSnapshotUnavailable"
+	{
+		"pt_p"		"Não há registo da ronda."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"pt_p"		"Dados enviados para a tua consola."
+	}
+
+	"HelpHeader"
+	{
+		"pt_p"		"==== Ajuda do L4D2 Player Stats ===="
+	}
+
+	"HelpCoreOnly"
+	{
+		"pt_p"		"Comandos principais do PlayerStats:"
+	}
+
+	"HelpCommandMVPCurrent"
+	{
+		"pt_p"		"sm_stats_mvp - Mostra o resumo do MVP da ronda."
+	}
+
+	"HelpCommandMVPRank"
+	{
+		"pt_p"		"sm_stats_rank - Mostra a tua classificação e o ranking geral."
+	}
+
+	"HelpCommandMVPAcc"
+	{
+		"pt_p"		"sm_stats_acc - Resume a precisão da ronda."
+	}
+
+	"HelpCommandMVPUtils"
+	{
+		"pt_p"		"sm_stats_utils - Mostra o uso de arremessáveis na ronda."
+	}
+
+	"HelpCommandMVPItems"
+	{
+		"pt_p"		"sm_stats_items - Mostra o uso de consumíveis na ronda."
+	}
+
+	"HelpCommandMVPSupport"
+	{
+		"pt_p"		"sm_stats_support - Mostra as estatísticas de apoio da ronda."
+	}
+
+	"HelpCommandMVPScavenge"
+	{
+		"pt_p"		"sm_stats_scavenge - Mostra as estatísticas da ronda de Scavenge."
+	}
+
+	"HelpCommandMVPInfect"
+	{
+		"pt_p"		"sm_stats_infect - Mostra os pins e o suporte dos infectados nesta metade."
+	}
+
+	"HelpCommandMVPTank"
+	{
+		"pt_p"		"sm_stats_tank - Mostra os dados de cada Tank nesta metade."
+	}
+
+	"HelpCommandMVPHelp"
+	{
+		"pt_p"		"sm_stats_help - Mostra esta ajuda na consola."
+	}
+
+	"HelpOptionalSeries"
+	{
+		"pt_p"		"O comando sm_stats_series requer o plugin opcional l4d2_player_stats_series."
+	}
+
+	"ModeNameUnknown"
+	{
+		"pt_p"		"Desconhecido"
+	}
+
+	"ModeNameCoop"
+	{
+		"pt_p"		"Cooperativo"
+	}
+
+	"ModeNameVersus"
+	{
+		"pt_p"		"Versus"
+	}
+
+	"ModeNameScavenge"
+	{
+		"pt_p"		"Scavenge"
+	}
+
+	"ModeNameSurvival"
+	{
+		"pt_p"		"Sobrevivência"
+	}
+
+	"RoundMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"pt_p"		"{blue}[{olive}SI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} de dano em SI [{green}{3}%%{blue}]"
+	}
+
+	"RoundMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"pt_p"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} kills de CI [{green}{3}%%{blue}]."
+	}
+
+	"RoundLVPFF"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"pt_p"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} de FF [{green}{3}%%{blue}]."
+	}
+
+	"RoundNoFF"
+	{
+		"pt_p"		"{blue}[{olive}FF LVP{blue}] {green}Sem fogo amigo."
+	}
+
+	"RoundMVPInfected"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt_p"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} de dano em pins."
+	}
+
+	"RoundSupportInfected"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"pt_p"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} vómitos e {green}{3}{blue} de dano de ácido."
+	}
+
+	"YourRankDamage"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"pt_p"		"{blue}[{olive}SI Rank{blue}] #{green}{1}{blue} — {green}{2}{blue} de dano total [{green}{3}%%{blue}]."
+	}
+
+	"YourRankCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"pt_p"		"{blue}[{olive}CI Rank{blue}] #{green}{1}{blue} — {green}{2}{blue} kills de CI [{green}{3}%%{blue}]."
+	}
+
+	"YourRankFF"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"pt_p"		"{blue}[{olive}FF Rank{blue}] #{green}{1}{blue} — {green}{2}{blue} de FF [{green}{3}%%{blue}]."
+	}
+
+	"HistoryTitleCampaignMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"pt_p"		"{1} - Dados por ronda da campanha -- Tentativa {2} -- {3}"
+	}
+
+	"HistoryTitleCampaignAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt_p"		"{1} - Dados por ronda da campanha -- Tentativa {2} -- todos os mapas"
+	}
+
+	"HistoryTitleSeriesMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"pt_p"		"{1} - Dados por ronda da série -- Série {2} -- {3}"
+	}
+
+	"HistoryTitleSeriesAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt_p"		"{1} - Dados por ronda da série -- Série {2} -- todos os mapas"
+	}
+
+	"HistoryTitleScavengeMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"pt_p"		"{1} - Dados por metade de Scavenge -- Partida {2} -- {3}"
+	}
+
+	"HistoryTitleScavengeAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt_p"		"{1} - Dados por metade de Scavenge -- Partida {2} -- todos os mapas"
+	}
+
+	"HistoryTitleSurvivalMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"pt_p"		"{1} - Dados por tentativa de sobrevivência -- Série {2} -- {3}"
+	}
+
+	"HistoryTitleSurvivalAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt_p"		"{1} - Dados por tentativa de sobrevivência -- Série {2} -- todos os mapas"
+	}
+
+	"HistoryTitleSessionMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"pt_p"		"{1} - Dados por ronda -- Sessão {2} -- {3}"
+	}
+
+	"HistoryTitleSessionAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt_p"		"{1} - Dados por ronda -- Sessão {2} -- todos os mapas"
+	}
+
+	"HistorySummaryCampaign"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"Registos da campanha: {1}"
+	}
+
+	"HistorySummarySeries"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"Rondas da série: {1}"
+	}
+
+	"HistorySummaryScavenge"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"Metades de Scavenge: {1}"
+	}
+
+	"HistorySummarySurvival"
+	{
+		"#format"	"{1:d},{2:s}"
+		"pt_p"		"Tentativas: {1} | Melhor tempo: {2}"
+	}
+
+	"HistorySummaryGeneric"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"Registos: {1}"
+	}
+
+	"HistoryCampaignScore"
+	{
+		"#format"	"{1:d},{2:d}"
+		"pt_p"		"Resultado da campanha A/B: {1} / {2}"
+	}
+
+	"PanelTitleAccuracyStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt_p"		"{1} - Precisão -- Ronda {2}"
+	}
+
+	"PanelLegendAccuracyHitsShotsPercent"
+	{
+		"pt_p"		"Legenda: acertos/disparos (precisão)"
+	}
+
+	"PanelTitleMolotovStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt_p"		"{1} - Uso de molotov -- Ronda {2}"
+	}
+
+	"PanelTitleBileStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt_p"		"{1} - Uso de bile -- Ronda {2}"
+	}
+
+	"PanelTitlePipeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt_p"		"{1} - Uso de pipe bombs -- Ronda {2}"
+	}
+
+	"PanelTitleInfectedGrab"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt_p"		"{1} - Pins dos infectados -- Ronda {2}"
+	}
+
+	"PanelTotalsInfectedGrab"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"pt_p"		"Total: Dano {1} | Puxões {2} | Pins {3}"
+	}
+
+	"PanelTitleInfectedSupport"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt_p"		"{1} - Apoio dos infectados -- Ronda {2}"
+	}
+
+	"PanelTitleSiKillAssistBreakdown"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt_p"		"{1} - Kills e assistências contra SI -- Ronda {2}"
+	}
+
+	"PanelTitleBossDamageDetail"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt_p"		"{1} - Dano aos chefes -- Ronda {2}"
+	}
+
+	"PanelTotalsInfectedSupport"
+	{
+		"#format"	"{1:d},{2:d}"
+		"pt_p"		"Total: Alvos do Boomer {1} | Dano de ácido {2}"
+	}
+
+	"PanelTitleTankStats"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"pt_p"		"{1} - Tank nº {3} -- Ronda {2}"
+	}
+
+	"PanelTotalsTank"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"pt_p"		"Total: Dano {1} | Incaps {2} | Mortes {3}"
+	}
+
+	"PanelTitleConsumableStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt_p"		"{1} - Consumíveis -- Ronda {2}"
+	}
+
+	"PanelTitleSupportStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt_p"		"{1} - Apoio -- Ronda {2}"
+	}
+
+	"PanelTitleScavengeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt_p"		"{1} - Scavenge -- Ronda {2}"
+	}
+
+	"PanelTitleGlobalRank"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"{1} - Ranking geral"
+	}
+
+	"PanelGlobalRankPlayer"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt_p"		"Jogador: {1} | Ronda {2}"
+	}
+
+	"PanelTitleRound"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pt_p"		"{1} - Ronda {2}"
+	}
+
+	"PanelTitleRoundTank"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"pt_p"		"{1} - Ronda {2} | Tank x{3}"
+	}
+
+	"PanelTitleRoundWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"pt_p"		"{1} - Ronda {2} | Witch x{3}"
+	}
+
+	"PanelTitleRoundTankWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:d}"
+		"pt_p"		"{1} - Ronda {2} | Tank x{3} | Witch x{4}"
+	}
+
+	"PanelTotalsCombat"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"pt_p"		"Total: Dano {1} | Kills de SI {2} | Kills de CI {3} | FF {4}"
+	}
+
+	"PanelTotalsMolotov"
+	{
+		"#format"	"{1:d},{2:d}"
+		"pt_p"		"Total: Arremessos {1} | Zumbis incendiados {2}"
+	}
+
+	"PanelTotalsBile"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"pt_p"		"Total: Arremessos {1} | Jogadores com bile {2} | Tanks com bile {3}"
+	}
+
+	"PanelTotalsPipe"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"Total: Arremessos {1}"
+	}
+
+	"PanelTotalsConsumables"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"pt_p"		"Total: Pills {1} | Adren. {2} | Kits {3} | Desfib. {4}"
+	}
+
+	"PanelTotalsSupport"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"pt_p"		"Total: Curas {1} | Reanimações {2} | Resgates {3}"
+	}
+
+	"PanelTotalsScavenge"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"pt_p"		"Total: Abastecidos {1} | Derrubados {2} | Destruídos {3}"
+	}
+
+	"PanelScavengeGoal"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"Meta: {1}"
+	}
+
+	"PanelScavengeHalfFirst"
+	{
+		"pt_p"		"Primeira metade"
+	}
+
+	"PanelScavengeHalfSecond"
+	{
+		"pt_p"		"Segunda metade"
+	}
+
+	"PanelScavengeOvertimeYes"
+	{
+		"pt_p"		"Prorrogação: sim"
+	}
+
+	"PanelScavengeOvertimeNo"
+	{
+		"pt_p"		"Prorrogação: não"
+	}
+
+	"PanelScavengeScoreTiedYes"
+	{
+		"pt_p"		"Empate: sim"
+	}
+
+	"PanelScavengeScoreTiedNo"
+	{
+		"pt_p"		"Empate: não"
+	}
+
+	"PanelSupportHeals"
+	{
+		"pt_p"		"Curas"
+	}
+
+	"PanelSupportRevives"
+	{
+		"pt_p"		"Reanimações"
+	}
+
+	"PanelSupportRescues"
+	{
+		"pt_p"		"Resgates"
+	}
+
+	"PanelRoundDuration"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"Duração da ronda: {1}"
+	}
+
+	"PanelMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"pt_p"		"CI MVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelFFLVPNone"
+	{
+		"pt_p"		"FF LVP: ninguém"
+	}
+
+	"PanelFFLVP"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"pt_p"		"FF LVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"pt_p"		"SI MVP: {1} com {2} de dano a especiais [{3}%%]"
+	}
+
+	"ColumnRound"
+	{
+		"pt_p"		"Ronda"
+	}
+
+	"ColumnRun"
+	{
+		"pt_p"		"Tentativa"
+	}
+
+	"ColumnMap"
+	{
+		"pt_p"		"Mapa"
+	}
+
+	"ColumnTime"
+	{
+		"pt_p"		"Tempo"
+	}
+
+	"ColumnSIKills"
+	{
+		"pt_p"		"Kills de SI"
+	}
+
+	"ColumnCommon"
+	{
+		"pt_p"		"Kills de CI"
+	}
+
+	"ColumnSpecialInfected"
+	{
+		"pt_p"		"Infectados especiais"
+	}
+
+	"ColumnCommonInfected"
+	{
+		"pt_p"		"Infectados comuns"
+	}
+
+	"ColumnFriendlyFire"
+	{
+		"pt_p"		"Fogo amigo (FF)"
+	}
+
+	"PanelLegendDamageKill"
+	{
+		"pt_p"		"Legenda: dano/kills"
+	}
+
+	"PanelLegendSiDamageKillBossDamageShots"
+	{
+		"pt_p"		"Legenda: SI=dano/kills, Tank/Witch=dano/disparos"
+	}
+
+	"PanelLegendBossDamageHit"
+	{
+		"pt_p"		"Legenda: Tank/Witch=dano/acertos"
+	}
+
+	"PanelLegendDamageShots"
+	{
+		"pt_p"		"Legenda: dano/disparos"
+	}
+
+	"PanelLegendDamageKillAssistDamage"
+	{
+		"pt_p"		"Legenda: dano/kills/dano de assistência"
+	}
+
+	"ColumnDeaths"
+	{
+		"pt_p"		"Mortes"
+	}
+
+	"ColumnIncaps"
+	{
+		"pt_p"		"Incaps"
+	}
+
+	"ColumnKits"
+	{
+		"pt_p"		"Kits"
+	}
+
+	"ColumnPills"
+	{
+		"pt_p"		"Pills"
+	}
+
+	"ColumnRestarts"
+	{
+		"pt_p"		"Reinícios"
+	}
+
+	"ColumnPlayer"
+	{
+		"pt_p"		"Jogador"
+	}
+
+	"ColumnAI"
+	{
+		"pt_p"		"IA"
+	}
+
+	"ColumnMetric"
+	{
+		"pt_p"		"Métrica"
+	}
+
+	"ColumnCount"
+	{
+		"pt_p"		"Arremessos"
+	}
+
+	"ColumnTotal"
+	{
+		"pt_p"		"Total"
+	}
+
+	"ColumnPoured"
+	{
+		"pt_p"		"Abastecidos"
+	}
+
+	"ColumnDropped"
+	{
+		"pt_p"		"Derrubados"
+	}
+
+	"ColumnDestroyed"
+	{
+		"pt_p"		"Destruídos"
+	}
+
+	"ColumnIgnited"
+	{
+		"pt_p"		"Zumbis incendiados"
+	}
+
+	"ColumnSmoker"
+	{
+		"pt_p"		"Smoker"
+	}
+
+	"ColumnHunter"
+	{
+		"pt_p"		"Hunter"
+	}
+
+	"ColumnJockey"
+	{
+		"pt_p"		"Jockey"
+	}
+
+	"ColumnCharger"
+	{
+		"pt_p"		"Charger"
+	}
+
+	"ColumnTongues"
+	{
+		"pt_p"		"Puxões"
+	}
+
+	"ColumnPounces"
+	{
+		"pt_p"		"Pounces"
+	}
+
+	"ColumnRides"
+	{
+		"pt_p"		"Leaps"
+	}
+
+	"ColumnBoomerHits"
+	{
+		"pt_p"		"Alvos do Boomer"
+	}
+
+	"ColumnSpit"
+	{
+		"pt_p"		"Ácido"
+	}
+
+	"ColumnShotgun"
+	{
+		"pt_p"		"Escopeta"
+	}
+
+	"ColumnSmgRifle"
+	{
+		"pt_p"		"SMG/Rifle"
+	}
+
+	"ColumnSmgGroup"
+	{
+		"pt_p"		"SMGs"
+	}
+
+	"ColumnRifleGroup"
+	{
+		"pt_p"		"Rifles"
+	}
+
+	"ColumnSniper"
+	{
+		"pt_p"		"Snipers"
+	}
+
+	"ColumnPistol"
+	{
+		"pt_p"		"Pistola"
+	}
+
+	"ColumnShotgunTotal"
+	{
+		"pt_p"		"Total: Escopeta"
+	}
+
+	"ColumnSmgTotal"
+	{
+		"pt_p"		"Total: SMGs"
+	}
+
+	"ColumnRifleTotal"
+	{
+		"pt_p"		"Total: Rifles"
+	}
+
+	"ColumnSniperTotal"
+	{
+		"pt_p"		"Total: Snipers"
+	}
+
+	"ColumnPistolTotal"
+	{
+		"pt_p"		"Total: Pistola"
+	}
+
+	"ColumnMolo"
+	{
+		"pt_p"		"Molotov"
+	}
+
+	"ColumnPipe"
+	{
+		"pt_p"		"Pipe bomb"
+	}
+
+	"ColumnBile"
+	{
+		"pt_p"		"Bile"
+	}
+
+	"ColumnIgn"
+	{
+		"pt_p"		"Ignição"
+	}
+
+	"ColumnPlayers"
+	{
+		"pt_p"		"Jogadores com bile"
+	}
+
+	"ColumnTank"
+	{
+		"pt_p"		"Tank"
+	}
+
+	"ColumnTanksBiled"
+	{
+		"pt_p"		"Tanks com bile"
+	}
+
+	"ColumnAdr"
+	{
+		"pt_p"		"Adren."
+	}
+
+	"ColumnDefib"
+	{
+		"pt_p"		"Desfib."
+	}
+
+	"ColumnHeals"
+	{
+		"pt_p"		"Curas"
+	}
+
+	"ColumnRev"
+	{
+		"pt_p"		"Rean."
+	}
+
+	"ColumnResc"
+	{
+		"pt_p"		"Resg."
+	}
+
+	"ColumnDamage"
+	{
+		"pt_p"		"DANO"
+	}
+
+	"ColumnDamageShort"
+	{
+		"pt_p"		"Dano"
+	}
+
+	"ColumnSI"
+	{
+		"pt_p"		"SI"
+	}
+
+	"ColumnWitch"
+	{
+		"pt_p"		"Witch"
+	}
+
+	"ColumnCI"
+	{
+		"pt_p"		"CI"
+	}
+
+	"ColumnFF"
+	{
+		"pt_p"		"FF"
+	}
+
+	"ColumnWipe"
+	{
+		"pt_p"		"Wipe"
+	}
+
+	"ColumnPunches"
+	{
+		"pt_p"		"Socos"
+	}
+
+	"ColumnRocks"
+	{
+		"pt_p"		"Pedras"
+	}
+
+	"ColumnHittables"
+	{
+		"pt_p"		"Hittables"
+	}
+
+	"ColumnSIRank"
+	{
+		"pt_p"		"Rank de SI"
+	}
+
+	"ColumnCIRank"
+	{
+		"pt_p"		"Rank de CI"
+	}
+
+	"ColumnFFRank"
+	{
+		"pt_p"		"Rank de FF"
+	}
+
+	"DuelOnly"
+	{
+		"pt_p"		"O relatório 1v1 está desativado neste modo."
+	}
+
+	"DuelHelp"
+	{
+		"pt_p"		"!skeets - Mostra kills, skeets, deadstops e precisão do 1v1."
+	}
+
+	"DuelTagKills"
+	{
+		"pt_p"		"{green}Kills{default}:"
+	}
+
+	"DuelTagSkeet"
+	{
+		"pt_p"		"{green}Skeet{default}:"
+	}
+
+	"DuelTagAcc"
+	{
+		"pt_p"		"{green}Precisão{default}:"
+	}
+
+	"DuelDamageKillsCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"pt_p"		"{olive}{1}{default} de dano | {olive}{2}{default} kills | {olive}{3}{default} CI"
+	}
+
+	"DuelDamageKills"
+	{
+		"#format"	"{1:d},{2:d}"
+		"pt_p"		"{olive}{1}{default} de dano | {olive}{2}{default} kills"
+	}
+
+	"DuelKillsCommon"
+	{
+		"#format"	"{1:d},{2:d}"
+		"pt_p"		"{olive}{1}{default} kills | {olive}{2}{default} CI"
+	}
+
+	"DuelKills"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"{olive}{1}{default} kills"
+	}
+
+	"DuelSkeets"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"pt_p"		"{olive}{1}{default} skeets limpos | {olive}{2}{default} chip skeets | {olive}{3}{default} deadstops"
+	}
+
+	"DuelShots"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"{default}todos os tiros ({blue}{1}%%{default})"
+	}
+
+	"DuelPellets"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"{default} | buckshot ({blue}{1}%%{default})"
+	}
+
+	"DuelMelee"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"{default} | melee ({blue}{1}%%{default})"
+	}
+
+	"DuelNoShots"
+	{
+		"pt_p"		"Nenhum tiro disparado"
+	}
+
+	"WeaponUnknown"
+	{
+		"pt_p"		"Desconhecido"
+	}
+
+	"WeaponPump"
+	{
+		"pt_p"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"pt_p"		"Auto shotgun"
+	}
+
+	"WeaponChrome"
+	{
+		"pt_p"		"Chrome"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"pt_p"		"SPAS"
+	}
+
+	"WeaponUzi"
+	{
+		"pt_p"		"Uzi"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"pt_p"		"SMG silenciada"
+	}
+
+	"WeaponMP5"
+	{
+		"pt_p"		"MP5"
+	}
+
+	"WeaponM16"
+	{
+		"pt_p"		"M-16"
+	}
+
+	"WeaponAK47"
+	{
+		"pt_p"		"AK-47"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"pt_p"		"SCAR"
+	}
+
+	"WeaponSG552"
+	{
+		"pt_p"		"SG552"
+	}
+
+	"WeaponM60"
+	{
+		"pt_p"		"M60"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"pt_p"		"Rifle de caça"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"pt_p"		"Rifle de precisão militar"
+	}
+
+	"WeaponAWP"
+	{
+		"pt_p"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"pt_p"		"Scout"
+	}
+
+	"WeaponPistol"
+	{
+		"pt_p"		"Pistola"
+	}
+
+	"WeaponMagnum"
+	{
+		"pt_p"		"Magnum"
+	}
+}

@@ -1,0 +1,52 @@
+"Phrases"
+{
+	"TagRage"
+	{
+		"da"		"{red}<{default}Tank Rage{red}>"
+	}
+
+	"Refilled"
+	{
+		"da"		"{default}({green}%N{default}) {olive}Kontrol {red}100％"
+	}
+
+	"RefilledBot"
+	{
+		"da"		"{olive}Kontrol {red}100％"
+	}
+
+	"TagSelection"
+	{
+		"da"		"{red}<{default}Tank · Udvælgelse{red}>"
+	}
+
+	"YouBecomeTank"
+	{
+		"da"		"{green}Næste {default}({red}Tank{default}): Du!"
+	}
+
+	"BecomeTank"
+	{
+		"da"		"{red}Tank {default}— Næste: {olive}%N{default}!"
+	}
+
+	"TagControl"
+	{
+		"da"		"{green}[{olive}Tank Control{green}]"
+	}
+
+	"InvalidTarget"
+	{
+		"da"		"{default}Tank — Invalid spiller"
+	}
+
+	"NoInfected"
+	{
+		"da"		"{olive}%N {default}— Overdragelse ✗ (Nødvendigt team: Smittede) (Tank)."
+	}
+
+	"HintText"
+	{
+		"da"		"Kontrol: 100％"
+	}
+}

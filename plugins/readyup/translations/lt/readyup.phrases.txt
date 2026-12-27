@@ -1,0 +1,179 @@
+"Phrases"
+{
+	"PanelHide"
+	{
+		"lt"		"[{olive}Readyup{default}] {red}Panelė išjungta{default}"
+	}
+
+	"PanelShow"
+	{
+		"lt"		"[{olive}Readyup{default}] {blue}Panelė įjungta{default}"
+	}
+
+	"ForceStartAdmin"
+	{
+		"#format"	"{1:N}"
+		"lt"		"[{green}!{default}] {green}Priverstinis paleidimas{default} — {blue}Admin{default} ({olive}{1}{default})"
+	}
+
+	"VoteInProgress"
+	{
+		"lt"		"[{olive}Readyup{default}] {green}Balsavimas jau vyksta{default}."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"lt"		"[{olive}Readyup{default}] Laikas iki kito balsavimo: {blue}{1} s{default}."
+	}
+
+	"Player marked unready"
+	{
+		"#format"	"{1:N}"
+		"lt"		"{default}[{green}!{default}] {green}Atgalinis skaičiavimas atšauktas! {default}({teamcolor}{1} {default}— Nepasiruošta)"
+	}
+
+	"Player switched team"
+	{
+		"#format"	"{1:N}"
+		"lt"		"{default}[{green}!{default}] {green}Atgalinis skaičiavimas atšauktas! {default}({teamcolor}{1} {default}— Pakeitė komandą)"
+	}
+
+	"Player disconnected"
+	{
+		"#format"	"{1:N}"
+		"lt"		"{default}[{green}!{default}] {green}Atgalinis skaičiavimas atšauktas! {default}({teamcolor}{1} {default}— Atsijungė)"
+	}
+
+	"Admin aborted"
+	{
+		"#format"	"{1:N}"
+		"lt"		"{default}[{green}!{default}] {green}Priverstinis startas atšauktas! {default}({olive}{1}{default})"
+	}
+
+	"HintReady"
+	{
+		"lt"		"Esi pasiruošęs.\nNepasiruošta: !unready / F2"
+	}
+
+	"HintUnready"
+	{
+		"lt"		"Esi nepasiruošęs.\nPasiruošta: !ready / F1"
+	}
+
+	"LiveCountdownBegin"
+	{
+		"lt"		"Žaidimas prasideda!\nAtšaukti: !unready / F2"
+	}
+
+	"LiveCountdown"
+	{
+		"#format"	"{1:d}"
+		"lt"		"Žaidimas prasidės po: {1}\nAtšaukti: !unready / F2"
+	}
+
+	"LiveCountdownCancelled"
+	{
+		"lt"		"Atgalinis skaičiavimas atšauktas!"
+	}
+
+	"RoundIsLive"
+	{
+		"lt"		"Raundas prasidėjo!"
+	}
+
+	"InitiateAutoStart"
+	{
+		"lt"		"Žaidimas prasidės automatiškai!"
+	}
+
+	"AutoStartCountdown"
+	{
+		"#format"	"{1:d}"
+		"lt"		"Žaidimas prasidės po: {1}"
+	}
+
+	"AutoStartWaiting"
+	{
+		"lt"		"Laukiame, kol žaidėjai baigs įkrauti…"
+	}
+
+	"AutoStartNotEnoughPlayers"
+	{
+		"lt"		"Reikia daugiau žaidėjų…"
+	}
+
+	"ReadySlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:s}"
+		"lt"		"▸ Serveris: {1} \n▸ Vietos: {2}/{3}\n▸ Config: {4}"
+	}
+
+	"ReadyPlayers"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"lt"		"▸ Serveris: {1} \n▸ Žaidėjai: {2}\n▸ Config: {3}"
+	}
+
+	"ReadyCommands"
+	{
+		"lt"		"▸ Įsakymai:"
+	}
+
+	"ReadySurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"lt"		"->{1}. Išgyvenusieji{2}"
+	}
+
+	"ReadyInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"lt"		"->{1}. Užkrėstieji{2}"
+	}
+
+	"ManySpectators"
+	{
+		"#format"	"{1:d}"
+		"lt"		"**Bendra: {1}**"
+	}
+
+	"ReadyCaster"
+	{
+		"#format"	"{1:d}"
+		"lt"		"->{1}. Caster"
+	}
+
+	"ReadyCasters"
+	{
+		"#format"	"{1:d}"
+		"lt"		"->{1}. Casters"
+	}
+
+	"ReadySpectator"
+	{
+		"#format"	"{1:d}"
+		"lt"		"->{1}. Žiūrovas"
+	}
+
+	"ReadySpectators"
+	{
+		"#format"	"{1:d}"
+		"lt"		"->{1}. Žiūrovai"
+	}
+
+	"BonesawReady"
+	{
+		"lt"		"BONESAW — Pasiruošta!"
+	}
+
+	"ReadyBossHint"
+	{
+		"lt"		"->3. !voteboss <Tank> <Witch>"
+	}
+
+	"ReadyScoresHint"
+	{
+		"lt"		"->6. !setscores <Išgyvenusieji> <Užkrėstieji>"
+	}
+}

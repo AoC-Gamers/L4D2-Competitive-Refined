@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"nl"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"nl"		"Scavenge — Mode selectie uitgeschakeld"
+	}
+
+	"GameMode"
+	{
+		"nl"		"Dit commando is alleen beschikbaar in Scavenge."
+	}
+
+	"MenuTitle"
+	{
+		"nl"		"Spelmodus:"
+	}
+
+	"ModeNoSupported"
+	{
+		"nl"		"Spelmodus niet ondersteund"
+	}
+
+	"Error_InvalidMode"
+	{
+		"nl"		"Fout: Ongeldige spelmodus"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"nl"		"Modus veranderd naar: {blue}{1}{default}"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"nl"		"Spelmodus wijzigen → {1}?"
+	}
+
+	"VoteSpect"
+	{
+		"nl"		"Toeschouwers kunnen niet stemmen over het aantal rondes."
+	}
+
+	"VoteInProgress"
+	{
+		"nl"		"De stemming is al aan de gang."
+	}
+
+	"MatchInProgress"
+	{
+		"nl"		"Je mag niet stemmen tijdens de wedstrijd."
+	}
+
+	"Usage"
+	{
+		"nl"		"Gebruik:"
+	}
+
+	"NoAccess"
+	{
+		"nl"		"U heeft geen toegang tot dit commando."
+	}
+
+	"VotePassed"
+	{
+		"nl"		"Verander de spelmodus…"
+	}
+}

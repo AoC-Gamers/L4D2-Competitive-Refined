@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ar"		"{red}[{default}!{red}]"
+	}
+
+	"Spawned"
+	{
+		"ar"		"{olive}Tank {default}— ظهر ({red}التحكم: %s{default})!"
+	}
+
+	"Spawned2"
+	{
+		"ar"		"{olive}Tank {default}— ظهر ({red}التحكم: %N{default})!"
+	}
+}

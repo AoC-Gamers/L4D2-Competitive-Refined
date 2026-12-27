@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"bg"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"bg"		"{olive}%N {default}— Зареждане завършено"
+	}
+
+	"PauseCommand"
+	{
+		"bg"		"{olive}%N {blue}— ПАУЗА{default}."
+	}
+
+	"PauseAction"
+	{
+		"bg"		"{red}ПАУЗА"
+	}
+
+	"PauseDelay"
+	{
+		"bg"		"{blue}ПАУЗА{default}: {olive}%d"
+	}
+
+	"ServerPaused"
+	{
+		"bg"		"{default}Сервърът спря играта."
+	}
+
+	"ForcePause"
+	{
+		"bg"		"{green}Принудена пауза {default}— {blue}Admin {default}({olive}%N{default})"
+	}
+
+	"UnpauseSurvivors"
+	{
+		"bg"		"{olive}%N%s{default} — {blue}%s{default}: Готов."
+	}
+
+	"UnpauseInfected"
+	{
+		"bg"		"{olive}%N%s{default} — {red}%s{default}: Готов."
+	}
+
+	"UnpauseInitiator"
+	{
+		"bg"		"{olive}%N {default}(Заявил паузата): {green}Готов{default}."
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"bg"		"{olive}И двата отбора са готови{default}. {green}Чакаме потвърждение от администратора{default}."
+	}
+
+	"UnreadySurvivors"
+	{
+		"bg"		"{olive}%N%s{default} — {blue}%s{default}: Не е готов."
+	}
+
+	"UnreadyInfected"
+	{
+		"bg"		"{olive}%N%s{default} — {red}%s{default}: Не е готов."
+	}
+
+	"UnreadyInitiator"
+	{
+		"bg"		"{olive}%N {default}(Заявил паузата): {green}Не е готов{default}."
+	}
+
+	"AsInitiator"
+	{
+		"bg"		" {default}({green}Заявил паузата{default})"
+	}
+
+	"ServerResume"
+	{
+		"bg"		"{default}Сървър — Играта продължава."
+	}
+
+	"ForceUnpause"
+	{
+		"bg"		"{olive}%N {default}— Играта продължава."
+	}
+
+	"PauseLimit"
+	{
+		"bg"		"Използвал си всички паузи."
+	}
+
+	"PauseDeferred"
+	{
+		"bg"		"{red}Паузата ще започне, след като вдигнат оцелелия."
+	}
+
+	"PausePreventSpawn"
+	{
+		"bg"		"{red}ПАУЗА{default} — Spawn: Изключено."
+	}
+
+	"PanelShow"
+	{
+		"bg"		"{blue}Панел включен.{default}"
+	}
+
+	"PanelHide"
+	{
+		"bg"		"{red}Панел деактивиран.{default}"
+	}
+
+	"PanelSlots"
+	{
+		"bg"		"▸ Сървър: %s\n▸ Слотове: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"bg"		"▸ %d.%m.%Y - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"bg"		"▸ Готовност на отборите"
+	}
+
+	"RequireAdmin"
+	{
+		"bg"		"->0. Само администратор може да продължи играта"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"bg"		"->1. Оцелели: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"bg"		"->1. Оцелели: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"bg"		"->2. Заразени: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"bg"		"->2. Заразени: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"bg"		"->0. Заявил паузата: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"bg"		"->0. Заявил паузата: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"bg"		"▸ Сървър · ПАУЗА"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"bg"		"▸ Принудена пауза → %s (Admin)"
+	}
+
+	"InitiatorPause"
+	{
+		"bg"		"▸ Заявил паузата → %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"bg"		"▸ Продължителност: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"bg"		"Отказ: {olive}!unready{default}"
+	}
+
+	"GameisLive"
+	{
+		"bg"		"Играта продължава!"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"bg"		"{blue}Играта продължава след{default}: {olive}%d{default}…"
+	}
+
+	"CountdownCancelled"
+	{
+		"bg"		"{olive}%N{default} — Отброяването е отменено!"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"bg"		"Зрителите не могат да започнат гласуване."
+	}
+
+	"CallvoteNoExploit"
+	{
+		"bg"		"Просто си смени отбора."
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"bg"		"Не можете да премахнете администратори от сървъра."
+	}
+
+	"PanelPlayers"
+	{
+		"bg"		"▸ Сървър: %s\n▸ Играчи: %d"
+	}
+
+	"PanelConfig"
+	{
+		"bg"		"▸ Config: %s"
+	}
+
+	"PanelResuming"
+	{
+		"bg"		"▸ Играта продължава след: %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"bg"		"Оцелели"
+	}
+
+	"SideInfected"
+	{
+		"bg"		"Заразени"
+	}
+
+	"SideSpectator"
+	{
+		"bg"		"Зрител"
+	}
+
+	"SideUnassigned"
+	{
+		"bg"		"Не е назначен"
+	}
+}

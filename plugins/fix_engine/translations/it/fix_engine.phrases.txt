@@ -1,0 +1,26 @@
+"Phrases"
+{
+	"LadderSpeed"
+	{
+		"#format"	"{1:N},{2:s}"
+		"it"		"{1} ({2}) — Tentativo di sfruttare un bug di velocità della scala."
+	}
+
+	"FallDamage"
+	{
+		"#format"	"{1:N},{2:s}"
+		"it"		"{1} ({2}) — Sospetto uso di un insetto per evitare danni da caduta."
+	}
+
+	"HealthBoost"
+	{
+		"#format"	"{1:N},{2:s}"
+		"it"		"{1} ({2}) — Tentativo di sfruttare un bug per ottenere la salute."
+	}
+
+	"LadderReload"
+	{
+		"#format"	"{1:N},{2:s}"
+		"it"		"{1} ({2}) — Tentativo di sfruttare un bug per ricaricare una scala."
+	}
+}

@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"CallVoteDurationPermanent"
+	{
+		"cze"		"Trvalé"
+	}
+
+	"CallVoteDurationMinutes"
+	{
+		"#format"	"{1:d}"
+		"cze"		"{1} min"
+	}
+
+	"CallVoteDurationHours"
+	{
+		"#format"	"{1:d}"
+		"cze"		"{1} h"
+	}
+
+	"CallVoteDurationHoursMinutes"
+	{
+		"#format"	"{1:d},{2:d}"
+		"cze"		"{1} h {2} min"
+	}
+
+	"CallVoteDurationDays"
+	{
+		"#format"	"{1:d}"
+		"cze"		"{1} d"
+	}
+
+	"CallVoteDurationDaysHours"
+	{
+		"#format"	"{1:d},{2:d}"
+		"cze"		"{1} d {2} h"
+	}
+}

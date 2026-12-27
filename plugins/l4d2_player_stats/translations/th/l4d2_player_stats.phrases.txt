@@ -1,0 +1,1063 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"[{olive}Stats{default}]"
+	}
+
+	"PinDamageReport"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"th"		"ความเสียหาย → {red}{1}{default} ({2}): {green}{3}{default}."
+	}
+
+	"StatsUnavailable"
+	{
+		"th"		"ยังไม่มีสถิติของรอบนี้."
+	}
+
+	"CompetitiveCommandOnly"
+	{
+		"th"		"มีให้บริการในรูปแบบเหล่านี้เท่านั้น: Versus / Scavenge."
+	}
+
+	"RoundSnapshotUnavailable"
+	{
+		"th"		"ไม่มีข้อมูลรอบที่บันทึกไว้."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"th"		"ข้อมูลถูกส่งไปยังคอนโซลของคุณ."
+	}
+
+	"HelpHeader"
+	{
+		"th"		"==== L4D2 Player Stats — ความช่วยเหลือ ===="
+	}
+
+	"HelpCoreOnly"
+	{
+		"th"		"PlayerStats — คําสั่งหลัก:"
+	}
+
+	"HelpCommandMVPCurrent"
+	{
+		"th"		"sm_stats_mvp - MVP · รอบ."
+	}
+
+	"HelpCommandMVPRank"
+	{
+		"th"		"sm_stats_rank - การจัดอันดับของคุณและตารางอันดับโลก."
+	}
+
+	"HelpCommandMVPAcc"
+	{
+		"th"		"sm_stats_acc - ความแม่นยำ (รอบ)."
+	}
+
+	"HelpCommandMVPUtils"
+	{
+		"th"		"sm_stats_utils - Molotov / Bile / Pipe."
+	}
+
+	"HelpCommandMVPItems"
+	{
+		"th"		"sm_stats_items - รอบ · ไอเทม."
+	}
+
+	"HelpCommandMVPSupport"
+	{
+		"th"		"sm_stats_support - ทีมสนับสนุนรอบนี้."
+	}
+
+	"HelpCommandMVPScavenge"
+	{
+		"th"		"sm_stats_scavenge - Scavenge · รอบ (คะแนน, เวลา)."
+	}
+
+	"HelpCommandMVPInfect"
+	{
+		"th"		"sm_stats_infect - SI · Pins / Support."
+	}
+
+	"HelpCommandMVPTank"
+	{
+		"th"		"sm_stats_tank - Tank · ความเสียหาย, เวลา."
+	}
+
+	"HelpCommandMVPHelp"
+	{
+		"th"		"sm_stats_help - แสดงตัวช่วยนี้ในคอนโซล."
+	}
+
+	"HelpOptionalSeries"
+	{
+		"th"		"พล็อกอินเลือก: l4d2_player_stats_series (sm_stats_series)."
+	}
+
+	"ModeNameUnknown"
+	{
+		"th"		"ไม่ทราบ"
+	}
+
+	"ModeNameCoop"
+	{
+		"th"		"Coop"
+	}
+
+	"ModeNameVersus"
+	{
+		"th"		"Versus"
+	}
+
+	"ModeNameScavenge"
+	{
+		"th"		"Scavenge"
+	}
+
+	"ModeNameSurvival"
+	{
+		"th"		"Survival"
+	}
+
+	"RoundMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"th"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}ความเสียหาย → SI [{green}{3}%%{blue}]"
+	}
+
+	"RoundMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"th"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (สังหาร) [{green}{3}%%{blue}]."
+	}
+
+	"RoundLVPFF"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"th"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"RoundNoFF"
+	{
+		"th"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+	}
+
+	"RoundMVPInfected"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+	}
+
+	"RoundSupportInfected"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"th"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} ความเสียหายจากกรด."
+	}
+
+	"YourRankDamage"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"th"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} ความเสียหาย [{green}{3}%%{blue}]."
+	}
+
+	"YourRankCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"th"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (สังหาร) [{green}{3}%%{blue}]."
+	}
+
+	"YourRankFF"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"th"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"HistoryTitleCampaignMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"th"		"{1} - Campaign -- ความพยายาม {2} -- {3}"
+	}
+
+	"HistoryTitleCampaignAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{1} - Campaign -- ความพยายาม {2} -- ทุกแผนที่"
+	}
+
+	"HistoryTitleSeriesMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"th"		"{1} - รอบ · ทักษะ -- ซีรี่ย์ {2} -- {3}"
+	}
+
+	"HistoryTitleSeriesAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{1} - รอบ · ทักษะ -- ซีรี่ย์ {2} -- ทุกแผนที่"
+	}
+
+	"HistoryTitleScavengeMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"th"		"{1} - Scavenge · เวลา -- Match {2} -- {3}"
+	}
+
+	"HistoryTitleScavengeAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{1} - Scavenge · เวลา -- Match {2} -- ทุกแผนที่"
+	}
+
+	"HistoryTitleSurvivalMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"th"		"{1} - Survival · ความพยายาม · ทักษะ -- Set {2} -- {3}"
+	}
+
+	"HistoryTitleSurvivalAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{1} - Survival · ความพยายาม · ทักษะ -- Set {2} -- ทุกแผนที่"
+	}
+
+	"HistoryTitleSessionMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"th"		"{1} - รอบ · ทักษะ -- เซสชัน {2} -- {3}"
+	}
+
+	"HistoryTitleSessionAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{1} - รอบ · ทักษะ -- เซสชัน {2} -- ทุกแผนที่"
+	}
+
+	"HistorySummaryCampaign"
+	{
+		"#format"	"{1:d}"
+		"th"		"รายการโครงการ: {1}"
+	}
+
+	"HistorySummarySeries"
+	{
+		"#format"	"{1:d}"
+		"th"		"ซีรี่ย์ · รอบ: {1}"
+	}
+
+	"HistorySummaryScavenge"
+	{
+		"#format"	"{1:d}"
+		"th"		"Scavenge · การเล่นครึ่ง: {1}"
+	}
+
+	"HistorySummarySurvival"
+	{
+		"#format"	"{1:d},{2:s}"
+		"th"		"Survival · ความพยายาม: {1} | เวลาที่ดีที่สุด: {2}"
+	}
+
+	"HistorySummaryGeneric"
+	{
+		"#format"	"{1:d}"
+		"th"		"บันทึกประวัติศาสตร์: {1}"
+	}
+
+	"HistoryCampaignScore"
+	{
+		"#format"	"{1:d},{2:d}"
+		"th"		"คะแนนการประกวด A/B: {1} / {2}"
+	}
+
+	"PanelTitleAccuracyStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{1} - ความแม่นยำ -- รอบ {2}"
+	}
+
+	"PanelLegendAccuracyHitsShotsPercent"
+	{
+		"th"		"ความช่วยเหลือ: ยิงโดน/นัดที่ยิง %"
+	}
+
+	"PanelTitleMolotovStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{1} - Molotov -- รอบ {2}"
+	}
+
+	"PanelTitleBileStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{1} - Bile -- รอบ {2}"
+	}
+
+	"PanelTitlePipeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{1} - Pipe Bomb -- รอบ {2}"
+	}
+
+	"PanelTitleInfectedGrab"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{1} - SI · Pins -- รอบ {2}"
+	}
+
+	"PanelTotalsInfectedGrab"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"th"		"รวม: DMG {1} | ภาษา {2} | Pins {3}"
+	}
+
+	"PanelTitleInfectedSupport"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{1} - SI · การสนับสนุน -- รอบ {2}"
+	}
+
+	"PanelTitleSiKillAssistBreakdown"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{1} - SI · สังหาร/ช่วยเหลือ -- รอบ {2}"
+	}
+
+	"PanelTitleBossDamageDetail"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{1} - ความเสียหาย → Tank/Witch -- รอบ {2}"
+	}
+
+	"PanelTotalsInfectedSupport"
+	{
+		"#format"	"{1:d},{2:d}"
+		"th"		"รวม: Boomer · ยิงโดน {1} | ความเสียหายจากกรด {2}"
+	}
+
+	"PanelTitleTankStats"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"th"		"{1} - Tank · เซสชัน {3} -- รอบ {2}"
+	}
+
+	"PanelTotalsTank"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"th"		"รวม: DMG {1} | Incaps {2} | ตาย {3}"
+	}
+
+	"PanelTitleConsumableStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{1} - อุปกรณ์ใช้ -- รอบ {2}"
+	}
+
+	"PanelTitleSupportStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{1} - การสนับสนุน -- รอบ {2}"
+	}
+
+	"PanelTitleScavengeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{1} - Scavenge -- รอบ {2}"
+	}
+
+	"PanelTitleGlobalRank"
+	{
+		"#format"	"{1:s}"
+		"th"		"{1} - การจัดอันดับโลก"
+	}
+
+	"PanelGlobalRankPlayer"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"ผู้เล่น: {1} | รอบ {2}"
+	}
+
+	"PanelTitleRound"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{1} - รอบ {2}"
+	}
+
+	"PanelTitleRoundTank"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"th"		"{1} - รอบ {2} | Tank x{3}"
+	}
+
+	"PanelTitleRoundWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"th"		"{1} - รอบ {2} | Witch x{3}"
+	}
+
+	"PanelTitleRoundTankWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:d}"
+		"th"		"{1} - รอบ {2} | Tank x{3} | Witch x{4}"
+	}
+
+	"PanelTotalsCombat"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"th"		"รวม: Dmg {1} | SI K# {2} | CI# {3} | FF dmg {4}"
+	}
+
+	"PanelTotalsMolotov"
+	{
+		"#format"	"{1:d},{2:d}"
+		"th"		"รวม: การโยน {1} | ซอมบี้ที่ถูกจุดไฟ {2}"
+	}
+
+	"PanelTotalsBile"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"th"		"รวม: การโยน {1} | ผู้เล่น · Bile {2} | Tank · Bile {3}"
+	}
+
+	"PanelTotalsPipe"
+	{
+		"#format"	"{1:d}"
+		"th"		"รวม: การโยน {1}"
+	}
+
+	"PanelTotalsConsumables"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"th"		"รวม: ยาแก้ปวด# {1} | Adr# {2} | Kits# {3} | Defib# {4}"
+	}
+
+	"PanelTotalsSupport"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"th"		"รวม: รักษา# {1} | ช่วยพยุง# {2} | ช่วยชีวิต# {3}"
+	}
+
+	"PanelTotalsScavenge"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"th"		"รวม: เทแล้ว {1} | ทำตก {2} | ถูกทำลาย {3}"
+	}
+
+	"PanelScavengeGoal"
+	{
+		"#format"	"{1:d}"
+		"th"		"เป้าหมาย: {1}"
+	}
+
+	"PanelScavengeHalfFirst"
+	{
+		"th"		"ครึ่งแรก"
+	}
+
+	"PanelScavengeHalfSecond"
+	{
+		"th"		"ครึ่งหลัง"
+	}
+
+	"PanelScavengeOvertimeYes"
+	{
+		"th"		"ต่อเวลา: ใช่"
+	}
+
+	"PanelScavengeOvertimeNo"
+	{
+		"th"		"ต่อเวลา: ไม่"
+	}
+
+	"PanelScavengeScoreTiedYes"
+	{
+		"th"		"เสมอ: ใช่"
+	}
+
+	"PanelScavengeScoreTiedNo"
+	{
+		"th"		"เสมอ: ไม่"
+	}
+
+	"PanelSupportHeals"
+	{
+		"th"		"รักษา"
+	}
+
+	"PanelSupportRevives"
+	{
+		"th"		"ช่วยพยุง"
+	}
+
+	"PanelSupportRescues"
+	{
+		"th"		"ช่วยชีวิต"
+	}
+
+	"PanelRoundDuration"
+	{
+		"#format"	"{1:s}"
+		"th"		"รอบ · เวลา: {1}"
+	}
+
+	"PanelMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"th"		"CI MVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelFFLVPNone"
+	{
+		"th"		"FF LVP: ไม่มี"
+	}
+
+	"PanelFFLVP"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"th"		"FF LVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"th"		"MVP SI: {1} — {2} ความเสียหาย → SI [{3}%%]"
+	}
+
+	"ColumnRound"
+	{
+		"th"		"รอบ"
+	}
+
+	"ColumnRun"
+	{
+		"th"		"ความพยายาม"
+	}
+
+	"ColumnMap"
+	{
+		"th"		"แผนที่"
+	}
+
+	"ColumnTime"
+	{
+		"th"		"เวลา"
+	}
+
+	"ColumnSIKills"
+	{
+		"th"		"SI K"
+	}
+
+	"ColumnCommon"
+	{
+		"th"		"CI · สังหาร"
+	}
+
+	"ColumnSpecialInfected"
+	{
+		"th"		"ผู้ติดเชื้อพิเศษ"
+	}
+
+	"ColumnCommonInfected"
+	{
+		"th"		"ผู้ติดเชื้อทั่วไป"
+	}
+
+	"ColumnFriendlyFire"
+	{
+		"th"		"ไฟมิตร"
+	}
+
+	"PanelLegendDamageKill"
+	{
+		"th"		"ความช่วยเหลือ: DMG/สังหาร"
+	}
+
+	"PanelLegendSiDamageKillBossDamageShots"
+	{
+		"th"		"ความช่วยเหลือ: SI=DMG/สังหาร, Tank/Witch=DMG/นัดที่ยิง"
+	}
+
+	"PanelLegendBossDamageHit"
+	{
+		"th"		"ความช่วยเหลือ: Tank/Witch=DMG/ยิงโดน"
+	}
+
+	"PanelLegendDamageShots"
+	{
+		"th"		"ความช่วยเหลือ: DMG/นัดที่ยิง"
+	}
+
+	"PanelLegendDamageKillAssistDamage"
+	{
+		"th"		"ความช่วยเหลือ: DMG/สังหาร/ช่วยเหลือ·DMG"
+	}
+
+	"ColumnDeaths"
+	{
+		"th"		"ตาย"
+	}
+
+	"ColumnIncaps"
+	{
+		"th"		"Incaps"
+	}
+
+	"ColumnKits"
+	{
+		"th"		"ชุดช่วยเหลือครั้งแรก"
+	}
+
+	"ColumnPills"
+	{
+		"th"		"ยาแก้ปวด"
+	}
+
+	"ColumnRestarts"
+	{
+		"th"		"เริ่มใหม่"
+	}
+
+	"ColumnPlayer"
+	{
+		"th"		"ผู้เล่น"
+	}
+
+	"ColumnAI"
+	{
+		"th"		"AI"
+	}
+
+	"ColumnMetric"
+	{
+		"th"		"Stat"
+	}
+
+	"ColumnCount"
+	{
+		"th"		"การโยน"
+	}
+
+	"ColumnTotal"
+	{
+		"th"		"รวม"
+	}
+
+	"ColumnPoured"
+	{
+		"th"		"เทแล้ว"
+	}
+
+	"ColumnDropped"
+	{
+		"th"		"ทำตก"
+	}
+
+	"ColumnDestroyed"
+	{
+		"th"		"ถูกทำลาย"
+	}
+
+	"ColumnIgnited"
+	{
+		"th"		"ซอมบี้ที่ถูกจุดไฟ"
+	}
+
+	"ColumnSmoker"
+	{
+		"th"		"Smoker"
+	}
+
+	"ColumnHunter"
+	{
+		"th"		"Hunter"
+	}
+
+	"ColumnJockey"
+	{
+		"th"		"Jockey"
+	}
+
+	"ColumnCharger"
+	{
+		"th"		"Charger"
+	}
+
+	"ColumnTongues"
+	{
+		"th"		"Smoker · Pull"
+	}
+
+	"ColumnPounces"
+	{
+		"th"		"Pounces"
+	}
+
+	"ColumnRides"
+	{
+		"th"		"Jockey · Ride"
+	}
+
+	"ColumnBoomerHits"
+	{
+		"th"		"Boomer ยิงโดน"
+	}
+
+	"ColumnSpit"
+	{
+		"th"		"Spit"
+	}
+
+	"ColumnShotgun"
+	{
+		"th"		"Shotgun"
+	}
+
+	"ColumnSmgRifle"
+	{
+		"th"		"SMG/Rf"
+	}
+
+	"ColumnSmgGroup"
+	{
+		"th"		"SMGs"
+	}
+
+	"ColumnRifleGroup"
+	{
+		"th"		"Rifles"
+	}
+
+	"ColumnSniper"
+	{
+		"th"		"Sniper"
+	}
+
+	"ColumnPistol"
+	{
+		"th"		"Pistol"
+	}
+
+	"ColumnShotgunTotal"
+	{
+		"th"		"รวม · Shotgun"
+	}
+
+	"ColumnSmgTotal"
+	{
+		"th"		"รวม · SMG"
+	}
+
+	"ColumnRifleTotal"
+	{
+		"th"		"รวม · Rifles"
+	}
+
+	"ColumnSniperTotal"
+	{
+		"th"		"รวม · Sniper"
+	}
+
+	"ColumnPistolTotal"
+	{
+		"th"		"รวม · Pistol"
+	}
+
+	"ColumnMolo"
+	{
+		"th"		"Molo"
+	}
+
+	"ColumnPipe"
+	{
+		"th"		"Pipe"
+	}
+
+	"ColumnBile"
+	{
+		"th"		"Bile"
+	}
+
+	"ColumnIgn"
+	{
+		"th"		"Ign"
+	}
+
+	"ColumnPlayers"
+	{
+		"th"		"ผู้เล่น · Bile"
+	}
+
+	"ColumnTank"
+	{
+		"th"		"Tank"
+	}
+
+	"ColumnTanksBiled"
+	{
+		"th"		"Tank · Bile"
+	}
+
+	"ColumnAdr"
+	{
+		"th"		"Adr"
+	}
+
+	"ColumnDefib"
+	{
+		"th"		"Defib"
+	}
+
+	"ColumnHeals"
+	{
+		"th"		"รักษา"
+	}
+
+	"ColumnRev"
+	{
+		"th"		"ช่วยพยุง"
+	}
+
+	"ColumnResc"
+	{
+		"th"		"ช่วยชีวิต"
+	}
+
+	"ColumnDamage"
+	{
+		"th"		"DMG"
+	}
+
+	"ColumnDamageShort"
+	{
+		"th"		"Dmg"
+	}
+
+	"ColumnSI"
+	{
+		"th"		"SI"
+	}
+
+	"ColumnWitch"
+	{
+		"th"		"Witch"
+	}
+
+	"ColumnCI"
+	{
+		"th"		"CI"
+	}
+
+	"ColumnFF"
+	{
+		"th"		"FF"
+	}
+
+	"ColumnWipe"
+	{
+		"th"		"Wipe"
+	}
+
+	"ColumnPunches"
+	{
+		"th"		"Punch"
+	}
+
+	"ColumnRocks"
+	{
+		"th"		"ก้อนหิน"
+	}
+
+	"ColumnHittables"
+	{
+		"th"		"Hittables"
+	}
+
+	"ColumnSIRank"
+	{
+		"th"		"SI Rank"
+	}
+
+	"ColumnCIRank"
+	{
+		"th"		"CI Rank"
+	}
+
+	"ColumnFFRank"
+	{
+		"th"		"FF Rank"
+	}
+
+	"DuelOnly"
+	{
+		"th"		"1v1 — รายงานถูกปิดในโหมดนี้."
+	}
+
+	"DuelHelp"
+	{
+		"th"		"!skeets - 1v1: สังหาร, Skeets, Deadstops, ความแม่นยำ."
+	}
+
+	"DuelTagKills"
+	{
+		"th"		"{green}สังหาร{default}:"
+	}
+
+	"DuelTagSkeet"
+	{
+		"th"		"{green}Skeet{default}:"
+	}
+
+	"DuelTagAcc"
+	{
+		"th"		"{green}ความแม่นยำ{default}:"
+	}
+
+	"DuelDamageKillsCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"th"		"{olive}{1}{default} ความเสียหาย | {olive}{2}{default} สังหาร | {olive}{3}{default} CI"
+	}
+
+	"DuelDamageKills"
+	{
+		"#format"	"{1:d},{2:d}"
+		"th"		"{olive}{1}{default} ความเสียหาย | {olive}{2}{default} สังหาร"
+	}
+
+	"DuelKillsCommon"
+	{
+		"#format"	"{1:d},{2:d}"
+		"th"		"{olive}{1}{default} สังหาร | {olive}{2}{default} CI"
+	}
+
+	"DuelKills"
+	{
+		"#format"	"{1:d}"
+		"th"		"{olive}{1}{default} สังหาร"
+	}
+
+	"DuelSkeets"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"th"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+	}
+
+	"DuelShots"
+	{
+		"#format"	"{1:d}"
+		"th"		"ทั้งหมด ({blue}{1}%%{default})"
+	}
+
+	"DuelPellets"
+	{
+		"#format"	"{1:d}"
+		"th"		" | Shotgun ({blue}{1}%%{default})"
+	}
+
+	"DuelMelee"
+	{
+		"#format"	"{1:d}"
+		"th"		" | melee ({blue}{1}%%{default})"
+	}
+
+	"DuelNoShots"
+	{
+		"th"		"ไม่มีการยิง"
+	}
+
+	"WeaponUnknown"
+	{
+		"th"		"ไม่ทราบ"
+	}
+
+	"WeaponPump"
+	{
+		"th"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"th"		"Auto Shotgun"
+	}
+
+	"WeaponChrome"
+	{
+		"th"		"Chrome"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"th"		"SPAS Shotgun"
+	}
+
+	"WeaponUzi"
+	{
+		"th"		"Uzi"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"th"		"Silenced SMG"
+	}
+
+	"WeaponMP5"
+	{
+		"th"		"MP5"
+	}
+
+	"WeaponM16"
+	{
+		"th"		"M-16"
+	}
+
+	"WeaponAK47"
+	{
+		"th"		"AK-47"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"th"		"Desert Rifle"
+	}
+
+	"WeaponSG552"
+	{
+		"th"		"SG552"
+	}
+
+	"WeaponM60"
+	{
+		"th"		"M60"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"th"		"Hunting Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"th"		"Military Sniper"
+	}
+
+	"WeaponAWP"
+	{
+		"th"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"th"		"Scout"
+	}
+
+	"WeaponPistol"
+	{
+		"th"		"Pistol"
+	}
+
+	"WeaponMagnum"
+	{
+		"th"		"Magnum"
+	}
+}

@@ -25,7 +25,7 @@ public Plugin myinfo =
 	name = "L4D2Lib",
 	author = "Confogl Team",
 	description = "Map data and saferoom queries for L4D2 plugins",
-	version = "3.4.9",
+	version = "3.4.10",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 

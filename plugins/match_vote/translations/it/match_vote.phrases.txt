@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"it"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"it"		"{red}Plugin: Disattivato{default}"
+	}
+
+	"NoConsole"
+	{
+		"it"		"Questo comando non può essere utilizzato dalla console del server."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"it"		"Confogl: {red}Non disponibile{default}."
+	}
+
+	"CedaGame"
+	{
+		"it"		"Questo comando è disabilitato durante la partita ({red}cedapug{default})."
+	}
+
+	"Title_Match"
+	{
+		"it"		"Scegli la modalità di gioco:"
+	}
+
+	"Title_Config"
+	{
+		"it"		"Selezione %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"it"		"Non sono state trovate configurazioni per questa modalità."
+	}
+
+	"NoSpec"
+	{
+		"it"		"Gli spettatori non possono iniziare il voto."
+	}
+
+	"MatchLoaded"
+	{
+		"it"		"Modalità di gioco già caricata!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"it"		"Non è possibile avviare una votazione. {red}Non ci sono abbastanza giocatori{default} ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"it"		"Confogl — Caricare la configurazione '%s'?"
+	}
+
+	"VoteInProgress"
+	{
+		"it"		"{red}La votazione è già in corso{default}. Per favore, aspettate: {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"it"		"Modalità di gioco — Caricamento…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"it"		"{red}Nessuna modalità di gioco caricata{default}."
+	}
+
+	"PlayersConnecting"
+	{
+		"it"		"Non è possibile avviare una votazione."
+	}
+
+	"Title_OffConfogl"
+	{
+		"it"		"Disattivare Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"it"		"Confogl — Disattivazione della configurazione…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"it"		"Confogl — Modificare la configurazione → '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"it"		"Modalità di gioco cambiata…"
+	}
+
+	"VIPOnly"
+	{
+		"it"		"{green}1v1{default} — Riservato ai giocatori VIP"
+	}
+
+	"MatchVoteDesc"
+	{
+		"it"		"Votazione\n{blue}Modalità di gioco{default}: {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"it"		"Indietro"
+	}
+
+	"PanelClose"
+	{
+		"it"		"Esci"
+	}
+
+	"VIPNotAvailable"
+	{
+		"it"		"VIP: {red}Modalità non disponibile{default}."
+	}
+}

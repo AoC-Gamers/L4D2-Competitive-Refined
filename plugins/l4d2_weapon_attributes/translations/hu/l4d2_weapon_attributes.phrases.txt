@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"hu"		"Nincs hozzáférése ehhez a parancshoz."
+	}
+
+	"AttributesUsage"
+	{
+		"hu"		"Használat: sm_weapon_attributes [Fegyver]."
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{blue}[{default}Melee · {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{blue}[{default}Fegyver · {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"hu"		"Nem érvényes fegyvernév: {1}."
+	}
+
+	"Damage"
+	{
+		"hu"		"Sebzés"
+	}
+
+	"Bullets"
+	{
+		"hu"		"Golyók"
+	}
+
+	"Clip Size"
+	{
+		"hu"		"Tárkapacitás"
+	}
+
+	"Default Clip"
+	{
+		"hu"		"Alapértelmezett tárolóméret"
+	}
+
+	"Bucket"
+	{
+		"hu"		"Fegyverhely"
+	}
+
+	"Tier"
+	{
+		"hu"		"Fegyver (Tier)"
+	}
+
+	"Max player speed"
+	{
+		"hu"		"A játékos maximális sebessége"
+	}
+
+	"Spread per shot"
+	{
+		"hu"		"Szórás / Lövés"
+	}
+
+	"Max spread"
+	{
+		"hu"		"Szórás (max)"
+	}
+
+	"Spread decay"
+	{
+		"hu"		"Szórás ↓ / s"
+	}
+
+	"Min ducking spread"
+	{
+		"hu"		"Szórás (min, guggolva)"
+	}
+
+	"Min standing spread"
+	{
+		"hu"		"Szórás (min, állva)"
+	}
+
+	"Min in air spread"
+	{
+		"hu"		"Szórás (min, levegőben)"
+	}
+
+	"Max movement spread"
+	{
+		"hu"		"Szórás (max, mozgás közben)"
+	}
+
+	"Penetration num layers"
+	{
+		"hu"		"A behatolt rétegek száma"
+	}
+
+	"Penetration power"
+	{
+		"hu"		"Behatolási teljesítmény"
+	}
+
+	"Penetration max dist"
+	{
+		"hu"		"Legmagasabb behatolási távolság"
+	}
+
+	"Char penetration max dist"
+	{
+		"hu"		"A karaktereken átnyúló maximális távolság"
+	}
+
+	"Range"
+	{
+		"hu"		"Hatótáv"
+	}
+
+	"Range modifier"
+	{
+		"hu"		"Hatótáv (×)"
+	}
+
+	"Cycle time"
+	{
+		"hu"		"Idő a felvételek között"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"hu"		"Szórás ↕"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"hu"		"Szórás ↔"
+	}
+
+	"Vertical punch"
+	{
+		"hu"		"Visszarúgás ↕"
+	}
+
+	"Horizontal punch"
+	{
+		"hu"		"Visszarúgás ↔"
+	}
+
+	"Gain range"
+	{
+		"hu"		"Hatótáv (+)"
+	}
+
+	"Reload duration"
+	{
+		"hu"		"Újratöltés · Idő"
+	}
+
+	"Tank damage multiplier"
+	{
+		"hu"		"Tank · Kármúltó"
+	}
+
+	"Reload duration multiplier"
+	{
+		"hu"		"Újratöltési idő sokszorozó"
+	}
+
+	"Damage flags"
+	{
+		"hu"		"Sebzés (flags)"
+	}
+
+	"Rumble effect"
+	{
+		"hu"		"Vibrációs hatás"
+	}
+
+	"Decapitates"
+	{
+		"hu"		"Lefejezhet"
+	}
+
+	"Refire delay"
+	{
+		"hu"		"A lövések közötti késedelem"
+	}
+
+	"Weapon idle time"
+	{
+		"hu"		"Fegyver tönkrement ideje"
+	}
+
+	"AttrTrue"
+	{
+		"hu"		"Igen"
+	}
+
+	"AttrFalse"
+	{
+		"hu"		"Nem"
+	}
+}

@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"he"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"he"		"שימוש"
+	}
+
+	"ShowItems"
+	{
+		"he"		"בדוק את הקונסולה שלך עבור רשימת הפריטים"
+	}
+
+	"ItemsInfo"
+	{
+		"he"		"פריט:\nאתה יכול למחוק את העתק 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"he"		"בדוק את הקונסולה שלך עבור רשימת הכיתות נגועות"
+	}
+
+	"InfectedInfo"
+	{
+		"he"		"סוגים נגועים זמינים:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"he"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"he"		"אתה בטח במשחק."
+	}
+
+	"ClientNotInTeam"
+	{
+		"he"		"צוות נדרש: שורדים."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"he"		"קיבלת: {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"he"		"אי אפשר לבחור את הקונסולה כמטרה."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"he"		"השחקן חייב להיות במשחק."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"he"		"צוות נדרש: שורדים."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"he"		"קבלה מהקונסולה: {olive}{1}{default}."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"he"		"צוות נדרש: שורדים."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"he"		"הופיע: {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"he"		"<פריט>"
+	}
+
+	"SpawnClass"
+	{
+		"he"		"<נגועים>"
+	}
+}

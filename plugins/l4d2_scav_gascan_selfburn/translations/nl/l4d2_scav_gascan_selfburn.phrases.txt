@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"nl"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"nl"		"Tank buiten het speelveld: {orange}In brand{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"nl"		"Tank buiten het speelveld: {orange}In brand{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"nl"		"{orange}Beperking bereikt{default}. Er zullen geen brandstofblikjes meer worden aangestoken."
+	}
+}

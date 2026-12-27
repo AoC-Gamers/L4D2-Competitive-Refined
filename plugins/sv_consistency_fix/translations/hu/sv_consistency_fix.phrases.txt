@@ -1,0 +1,39 @@
+"Phrases"
+{
+	"WelcomeServer"
+	{
+		"#format"	"{1:s}"
+		"hu"		"/| --> Üdvözlöm {1} <--"
+	}
+
+	"SoundsChecked"
+	{
+		"hu"		"| A hangfájlokat ellenőriztük."
+	}
+
+	"FairPlay"
+	{
+		"hu"		"| Játssz tisztességesen."
+	}
+
+	"EnjoyStay"
+	{
+		"hu"		"| Élvezd a játékot!"
+	}
+
+	"CheckEveryone"
+	{
+		"hu"		"Minden játékos aktáját ellenőrzöm!"
+	}
+
+	"CheckPlayer"
+	{
+		"#format"	"{1:N},{2:d}"
+		"hu"		"Játékosfájlok ellenőrzése: {1} ({2})"
+	}
+
+	"SoundMServer"
+	{
+		"hu"		"Szolgáltató védve SoundM"
+	}
+}

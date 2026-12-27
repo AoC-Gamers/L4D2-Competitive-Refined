@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"bg"		"Резултатите могат да се променят само преди началото на кръга (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"bg"		"Употреба: sm_setscores <Оцелели> <Заразени>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"bg"		"Зрителите не могат да гласуват за резултатите."
+	}
+
+	"TooFewPlayers"
+	{
+		"bg"		"Не мога да започна гласуване."
+	}
+
+	"VoteUnavailable"
+	{
+		"bg"		"Резултат — Гласуването в момента не е достъпно."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"bg"		"{default}Резултат: {olive}{1} {default}({green}Оцелели{default}) - {olive}{2} {default}({green}Заразени{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"bg"		"{default}Гласуване · Резултат: {olive}{1} {default}({green}Оцелели{default}) - {olive}{2} {default}({green}Заразени{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"bg"		"Промени резултата: {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"bg"		"Актуализиране на резултатите…"
+	}
+}

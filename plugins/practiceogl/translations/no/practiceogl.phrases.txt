@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"no"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"no"		"Bruk"
+	}
+
+	"ShowItems"
+	{
+		"no"		"Sjekk konsollen for listen over elementer"
+	}
+
+	"ItemsInfo"
+	{
+		"no"		"Gjenstand:\nDu kan utelate prefikset 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"no"		"Sjekk konsollen for listen over infiserte klasser"
+	}
+
+	"InfectedInfo"
+	{
+		"no"		"Infiserte klasser:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"no"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"no"		"Du må være i spillet."
+	}
+
+	"ClientNotInTeam"
+	{
+		"no"		"Det kreves et team: Overlevende."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"no"		"Du mottok: {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"no"		"Du kan ikke velge konsollen som mål."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"no"		"Spilleren må være i spillet."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"no"		"Det kreves et team: Overlevende."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"no"		"mottatt fra konsollen: {olive}{1}{default}."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"no"		"Det kreves et team: Overlevende."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"no"		"I spill: {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"no"		"<Gjenstand>"
+	}
+
+	"SpawnClass"
+	{
+		"no"		"<Smittede>"
+	}
+}

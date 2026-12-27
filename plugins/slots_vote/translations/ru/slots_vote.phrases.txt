@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ru"		"{blue}[{default}Slots{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"ru"		"[Slots] Вы должны быть в игре."
+	}
+
+	"LimitSlotsAbove"
+	{
+		"ru"		"Лимит игроков (max): {olive}%i{default}."
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"ru"		"{olive}{1}{default} — Лимит игроков: {blue}{2}{default}"
+	}
+
+	"RequiredPlayers"
+	{
+		"ru"		"Число слотов не может быть меньше требуемого числа игроков."
+	}
+
+	"SlotsUsage"
+	{
+		"ru"		"Использование: {olive}!slots{default} <{olive}Номер{default}> {blue}|{default} Пример: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"ru"		"Зрители не могут голосовать."
+	}
+
+	"LimitSlots"
+	{
+		"ru"		"Лимит игроков → %s?"
+	}
+
+	"CannotBeStarted"
+	{
+		"ru"		"Голосование не доступно."
+	}
+
+	"LimitingSlots"
+	{
+		"ru"		"Лимит игроков…"
+	}
+}

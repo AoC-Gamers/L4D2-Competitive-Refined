@@ -1,0 +1,52 @@
+"Phrases"
+{
+	"TagRage"
+	{
+		"nl"		"{red}<{default}Tank Rage{red}>"
+	}
+
+	"Refilled"
+	{
+		"nl"		"{default}({green}%N{default}) {olive}Besturing {red}100％"
+	}
+
+	"RefilledBot"
+	{
+		"nl"		"{olive}Besturing {red}100％"
+	}
+
+	"TagSelection"
+	{
+		"nl"		"{red}<{default}Tank · Selectie{red}>"
+	}
+
+	"YouBecomeTank"
+	{
+		"nl"		"{green}Volgende {default}({red}Tank{default}): Jij!"
+	}
+
+	"BecomeTank"
+	{
+		"nl"		"{red}Tank {default}— Volgende: {olive}%N{default}!"
+	}
+
+	"TagControl"
+	{
+		"nl"		"{green}[{olive}Tank Control{green}]"
+	}
+
+	"InvalidTarget"
+	{
+		"nl"		"{default}Tank — Overdracht mislukt"
+	}
+
+	"NoInfected"
+	{
+		"nl"		"{olive}%N {default}— Overdracht ✗ (Vereist team: Geïnfecteerden) (Tank)."
+	}
+
+	"HintText"
+	{
+		"nl"		"Besturing: 100％"
+	}
+}

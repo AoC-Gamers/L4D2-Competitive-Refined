@@ -1,0 +1,43 @@
+"Phrases"
+{
+	"HoldoutStart"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ar"		"{default}Holdout — بدأ الحدث (مكافأة: {green}{1}{default} / {olive}{2}{default} s)"
+	}
+
+	"HoldoutTotal"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ar"		"{default}Holdout — مكافأة: {green}{1}{default}/{olive}{2}{default}."
+	}
+
+	"NoHoldout"
+	{
+		"ar"		"Holdout: لا حدث في هذه الجولة."
+	}
+
+	"HoldoutRunning"
+	{
+		"#format"	"{1:i},{2:i},{3:i},{4:i}"
+		"ar"		"{green}{1}{default}/{olive}{2}{default} [{green}{3}{default}/{olive}{4}{default} s]."
+	}
+
+	"HoldoutOver"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ar"		"{green}{1}{default}/{olive}{2}{default} [انتهى الحدث]."
+	}
+
+	"HoldoutPending"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ar"		"{green}{1}{default}/{olive}{2}{default} [لم تبدأ بعد]."
+	}
+
+	"HoldoutStatus"
+	{
+		"#format"	"{1:s}"
+		"ar"		"Holdout — مكافأة: {1}"
+	}
+}

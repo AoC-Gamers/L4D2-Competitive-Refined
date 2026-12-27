@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ViewChanges"
+	{
+		"#format"	"{1:s}"
+		"de"		"{blue}[{green}ChangeLog{blue}]{default} Änderungsprotokoll: {blue}{1}"
+	}
+}

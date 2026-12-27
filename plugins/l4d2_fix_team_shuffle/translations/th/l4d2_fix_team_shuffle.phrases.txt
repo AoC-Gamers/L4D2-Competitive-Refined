@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"[{olive}!{default}]"
+	}
+
+	"WrongTeamDuringOrganization"
+	{
+		"th"		"{green}ทีมกําลังจัดตั้ง{default}. อยู่ในโหมดผู้ชม."
+	}
+
+	"TeamsOrganizationFinished"
+	{
+		"th"		"{green}เวลาในการจัดทีมหมดแล้ว{default}."
+	}
+
+	"WaitingForSurvivorsList"
+	{
+		"th"		"นักเตะที่หายไป ({blue}ผู้รอดชีวิต{default}): {blue}%s{default}."
+	}
+
+	"WaitingForInfectedList"
+	{
+		"th"		"นักเตะที่หายไป ({red}ผู้ติดเชื้อ{default}): {red}%s{default}."
+	}
+
+	"MissingSurvivorsAfterOrganization"
+	{
+		"th"		"นักเตะยังหายไป ({blue}ผู้รอดชีวิต{default}): {blue}%s{default}."
+	}
+
+	"MissingInfectedAfterOrganization"
+	{
+		"th"		"นักเตะยังหายไป ({red}ผู้ติดเชื้อ{default}): {red}%s{default}."
+	}
+}

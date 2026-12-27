@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"lt"		"{red}Plugin: Išjungta{default}"
+	}
+
+	"NoConsole"
+	{
+		"lt"		"Šią komandą negalima naudoti iš serverio konsolės."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"lt"		"Confogl: {red}Neįmanoma{default}."
+	}
+
+	"CedaGame"
+	{
+		"lt"		"Ši komanda yra išjungta rungtynių metu ({red}cedapug{default})."
+	}
+
+	"Title_Match"
+	{
+		"lt"		"Pasirinkite žaidimo režimą:"
+	}
+
+	"Title_Config"
+	{
+		"lt"		"Pasirinkimas %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"lt"		"Šio režimo konfigūracijos nerandamos."
+	}
+
+	"NoSpec"
+	{
+		"lt"		"Žiūrovai negali pradėti balsuoti."
+	}
+
+	"MatchLoaded"
+	{
+		"lt"		"Žaidimo režimas jau įkeltas!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"lt"		"Negalima pradėti balsavimo. {red}Nėra pakankamai žaidėjų{default} ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"lt"		"Confogl — Įkelti konfigūraciją '%s'?"
+	}
+
+	"VoteInProgress"
+	{
+		"lt"		"{red}Balsavimas jau vyksta{default}. Prašau palaukti: {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"lt"		"Žaidimo režimas — Įkeliama…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"lt"		"{red}Neįkeltas joks žaidimo režimas{default}."
+	}
+
+	"PlayersConnecting"
+	{
+		"lt"		"Negalima pradėti balsavimo."
+	}
+
+	"Title_OffConfogl"
+	{
+		"lt"		"Išjungti Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"lt"		"Confogl — Konfigūracija išjungiama…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"lt"		"Confogl — Keisti konfigūraciją → '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"lt"		"Žaidimo režimas pakeistas…"
+	}
+
+	"VIPOnly"
+	{
+		"lt"		"{green}1v1{default} — Paslaptas VIP žaidėjams"
+	}
+
+	"MatchVoteDesc"
+	{
+		"lt"		"Balsavimas\n{blue}Žaidimo režimas{default}: {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"lt"		"Atgal"
+	}
+
+	"PanelClose"
+	{
+		"lt"		"Išeiti"
+	}
+
+	"VIPNotAvailable"
+	{
+		"lt"		"VIP: {red}Neįmanoma naudoti režimą{default}."
+	}
+}

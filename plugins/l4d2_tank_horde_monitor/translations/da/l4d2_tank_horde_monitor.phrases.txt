@@ -1,0 +1,32 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"da"		"<{olive}Horde{default}>"
+	}
+
+	"TankPlay"
+	{
+		"da"		"Tank — {blue}Horden standsede{default}. Afstand indtil horden vender tilbage: {blue}%0.1f%%{default}."
+	}
+
+	"UntilHordeStarts"
+	{
+		"da"		"Afstand indtil horden starter: {blue}%0.1f%%{default}…"
+	}
+
+	"HordeResumed"
+	{
+		"da"		"{blue}Horden er tilbage{default} ({green}%i%%{default}). Fortsættelse gør det stærkere."
+	}
+
+	"HordeStrength"
+	{
+		"da"		"Hordestyrke: {green}%i%%{default}…"
+	}
+
+	"HordeVeryStrength"
+	{
+		"da"		"{red}De overlevende er gået for langt{default}. Hordestyrke: {green}100%%{default}!"
+	}
+}

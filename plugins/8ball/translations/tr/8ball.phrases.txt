@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"{default}[{green}8Ball{default}]"
+	}
+
+	"Usage"
+	{
+		"tr"		"Kullanım: !8ball <Soru>"
+	}
+
+	"Asked"
+	{
+		"tr"		"{teamcolor}%N{default} — Soru: {olive}%s{default}"
+	}
+
+	"WithYes"
+	{
+		"tr"		"{olive}Evet{default}!"
+	}
+
+	"WithNo"
+	{
+		"tr"		"{red}Hayır{default}!"
+	}
+
+	"Yikes"
+	{
+		"tr"		"{red}Olmaz{default}!"
+	}
+
+	"Sure"
+	{
+		"tr"		"Hmm… {olive}Belki{default}?"
+	}
+
+	"AbsolutelyNot"
+	{
+		"tr"		"LOL, {red}Kesinlikle hayır{default}!"
+	}
+
+	"Yeah"
+	{
+		"tr"		"{olive}Tabii ki{default}!"
+	}
+}

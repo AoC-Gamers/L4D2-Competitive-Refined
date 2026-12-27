@@ -1,0 +1,32 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pl"		"<{olive}Horda{default}>"
+	}
+
+	"TankPlay"
+	{
+		"pl"		"Tank — {blue}Horda zatrzymała się{default}. Odległość do powrotu hordy: {blue}%0.1f%%{default}."
+	}
+
+	"UntilHordeStarts"
+	{
+		"pl"		"Odległość do rozpoczęcia hordy: {blue}%0.1f%%{default}…"
+	}
+
+	"HordeResumed"
+	{
+		"pl"		"{blue}Horda wróciła{default} ({green}%i%%{default}). Postęp czyni ją silniejszą."
+	}
+
+	"HordeStrength"
+	{
+		"pl"		"Siła hordy: {green}%i%%{default}…"
+	}
+
+	"HordeVeryStrength"
+	{
+		"pl"		"{red}Ocalali posunęli się za daleko{default}. Siła hordy: {green}100%%{default}!"
+	}
+}

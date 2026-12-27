@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"sk"		"[MI] MapInfo: Nie je k dispozícii."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"sk"		"[MI] Aktualizované: {1}."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"sk"		"[MI] Nedá sa uložiť: {1}."
+	}
+
+	"PositionInGame"
+	{
+		"sk"		"Tento príkaz ukladá vašu pozíciu."
+	}
+
+	"PointLocation"
+	{
+		"sk"		"[MI] Prejdite na súpravy prvej pomoci a uveďte typ umiestnenia: start_point / end_point"
+	}
+
+	"StartDistance"
+	{
+		"sk"		"[MI] Presunúť niekoľko krokov od balíkov prvej pomoci a zopakovať príkaz nastaviť vzdialenosť (start_dist)."
+	}
+
+	"EndDistance"
+	{
+		"sk"		"[MI] Choďte na najvzdialenejší bod v bezpečnej miestnosti a zopakujte príkaz nastaviť vzdialenosť (end_dist)."
+	}
+
+	"PointType"
+	{
+		"sk"		"Uveďte typ umiestnenia: start_point, end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"sk"		"[MI] Choďte na najvzdialenejší bod v bezpečnej miestnosti a zopakujte príkaz nastaviť vzdialenosť (start_extra_dist)."
+	}
+}

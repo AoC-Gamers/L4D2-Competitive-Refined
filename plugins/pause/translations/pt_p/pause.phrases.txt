@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt_p"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"pt_p"		"{olive}%N {default}terminou de carregar o mapa"
+	}
+
+	"PauseCommand"
+	{
+		"pt_p"		"{olive}%N{default} {blue}pausou a partida{default}."
+	}
+
+	"PauseAction"
+	{
+		"pt_p"		"{red}PAUSADO"
+	}
+
+	"PauseDelay"
+	{
+		"pt_p"		"{blue}Pausa em {olive}%d{default} s"
+	}
+
+	"ServerPaused"
+	{
+		"pt_p"		"{default}O servidor {green}pausou a partida{default}."
+	}
+
+	"ForcePause"
+	{
+		"pt_p"		"O {blue}admin{default} {olive}%N{default} {green}forçou uma pausa{default}."
+	}
+
+	"UnpauseSurvivors"
+	{
+		"pt_p"		"{olive}%N%s{default} confirmou que os {blue}%s{default} estão prontos."
+	}
+
+	"UnpauseInfected"
+	{
+		"pt_p"		"{olive}%N%s{default} confirmou que os {red}%s{default} estão prontos."
+	}
+
+	"UnpauseInitiator"
+	{
+		"pt_p"		"{olive}%N{default} ({green}quem pediu a pausa{default}) está pronto para voltar."
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"pt_p"		"{olive}As duas equipas{default} estão prontas. Falta o {blue}admin{default} {green}confirmar{default}."
+	}
+
+	"UnreadySurvivors"
+	{
+		"pt_p"		"{olive}%N%s{default} retirou a confirmação dos {blue}%s{default}."
+	}
+
+	"UnreadyInfected"
+	{
+		"pt_p"		"{olive}%N%s{default} retirou a confirmação dos {red}%s{default}."
+	}
+
+	"UnreadyInitiator"
+	{
+		"pt_p"		"{olive}%N{default} ({green}quem pediu a pausa{default}) retirou a confirmação."
+	}
+
+	"AsInitiator"
+	{
+		"pt_p"		" {default}({green}pediu a pausa{default})"
+	}
+
+	"ServerResume"
+	{
+		"pt_p"		"{default}O servidor autorizou a {green}retoma da partida{default}."
+	}
+
+	"ForceUnpause"
+	{
+		"pt_p"		"{olive}%N{default} autorizou a {green}retoma da partida{default}."
+	}
+
+	"PauseLimit"
+	{
+		"pt_p"		"Já usaste todas as tuas pausas."
+	}
+
+	"PauseDeferred"
+	{
+		"pt_p"		"{red}Pausa adiada! Um sobrevivente está a levantar um colega."
+	}
+
+	"PausePreventSpawn"
+	{
+		"pt_p"		"{default}Não podes {red}spawnar{default} durante a pausa."
+	}
+
+	"PanelShow"
+	{
+		"pt_p"		"Painel de pausa {blue}visível{default}."
+	}
+
+	"PanelHide"
+	{
+		"pt_p"		"Painel de pausa {red}oculto{default}."
+	}
+
+	"PanelSlots"
+	{
+		"pt_p"		"▸ Servidor: %s\n▸ Slots: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"pt_p"		"▸ %d/%m/%Y - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"pt_p"		"▸ Estado das equipas"
+	}
+
+	"RequireAdmin"
+	{
+		"pt_p"		"->0. Só um admin pode retomar a partida"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"pt_p"		"->1. Sobreviventes: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"pt_p"		"->1. Sobreviventes: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"pt_p"		"->2. Infectados: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"pt_p"		"->2. Infectados: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"pt_p"		"->0. Quem pausou: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"pt_p"		"->0. Quem pausou: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"pt_p"		"▸ Pausa do servidor"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"pt_p"		"▸ Pausa forçada -> %s (Admin)"
+	}
+
+	"InitiatorPause"
+	{
+		"pt_p"		"▸ Quem pausou -> %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"pt_p"		"▸ Duração: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"pt_p"		"Escreve {olive}!unready{default} para cancelar a retoma"
+	}
+
+	"GameisLive"
+	{
+		"pt_p"		"Partida retomada!"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"pt_p"		"{blue}A partida volta em {olive}%d{default} s..."
+	}
+
+	"CountdownCancelled"
+	{
+		"pt_p"		"{olive}%N {default}cancelou a contagem regressiva!"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"pt_p"		"Espectadores não podem iniciar votações."
+	}
+
+	"CallvoteNoExploit"
+	{
+		"pt_p"		"Acabaste de trocar de equipa. Espera alguns segundos para votar."
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"pt_p"		"Não podes expulsar um admin."
+	}
+
+	"PanelPlayers"
+	{
+		"pt_p"		"▸ Servidor: %s\n▸ Jogadores: %d"
+	}
+
+	"PanelConfig"
+	{
+		"pt_p"		"▸ Config: %s"
+	}
+
+	"PanelResuming"
+	{
+		"pt_p"		"▸ A retomar em %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"pt_p"		"Sobreviventes"
+	}
+
+	"SideInfected"
+	{
+		"pt_p"		"Infectados"
+	}
+
+	"SideSpectator"
+	{
+		"pt_p"		"Espectador"
+	}
+
+	"SideUnassigned"
+	{
+		"pt_p"		"Sem equipa"
+	}
+}

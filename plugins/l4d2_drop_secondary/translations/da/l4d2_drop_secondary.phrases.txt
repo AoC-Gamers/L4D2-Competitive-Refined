@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"da"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}Fejl{default} — Kan ikke identificere nærkamp våbenskript."
+	}
+}

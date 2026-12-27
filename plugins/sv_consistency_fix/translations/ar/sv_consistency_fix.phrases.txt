@@ -1,0 +1,39 @@
+"Phrases"
+{
+	"WelcomeServer"
+	{
+		"#format"	"{1:s}"
+		"ar"		"/| --> مرحباً بك في {1} <--"
+	}
+
+	"SoundsChecked"
+	{
+		"ar"		"| تم فحص ملفات الصوت الخاصة بك."
+	}
+
+	"FairPlay"
+	{
+		"ar"		"| لعب بإنصاف لا تغش."
+	}
+
+	"EnjoyStay"
+	{
+		"ar"		"| استمتع باللعبة!"
+	}
+
+	"CheckEveryone"
+	{
+		"ar"		"أتفقد ملفات جميع اللاعبين!"
+	}
+
+	"CheckPlayer"
+	{
+		"#format"	"{1:N},{2:d}"
+		"ar"		"فحص ملفات اللاعب: {1} ({2})"
+	}
+
+	"SoundMServer"
+	{
+		"ar"		"خادم محمي بواسطة SoundM"
+	}
+}

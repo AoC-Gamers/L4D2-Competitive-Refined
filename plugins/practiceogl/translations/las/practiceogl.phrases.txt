@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"las"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"las"		"Uso"
+	}
+
+	"ShowItems"
+	{
+		"las"		"Mira la lista de objetos en la consola."
+	}
+
+	"ItemsInfo"
+	{
+		"las"		"Objetos disponibles:\nPuedes omitir el prefijo 'weapon_'."
+	}
+
+	"ShowInfected"
+	{
+		"las"		"Mira la lista de infectados en la consola."
+	}
+
+	"InfectedInfo"
+	{
+		"las"		"Infectados disponibles:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"las"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"las"		"Debes estar en la partida."
+	}
+
+	"ClientNotInTeam"
+	{
+		"las"		"Debes jugar como superviviente."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"las"		"Recibiste: {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"las"		"No puedes seleccionar la consola como objetivo."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"las"		"El jugador debe estar en la partida."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"las"		"El jugador debe ser superviviente."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"las"		"La consola te dio: {olive}{1}{default}."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"las"		"Debes jugar como superviviente."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"las"		"Generaste: {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"las"		"<objeto>"
+	}
+
+	"SpawnClass"
+	{
+		"las"		"<infectado>"
+	}
+}

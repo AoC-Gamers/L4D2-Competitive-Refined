@@ -1,0 +1,52 @@
+"Phrases"
+{
+	"TagRage"
+	{
+		"it"		"{red}<{default}Tank Rage{red}>"
+	}
+
+	"Refilled"
+	{
+		"it"		"{default}({green}%N{default}) {olive}Controllo {red}100％"
+	}
+
+	"RefilledBot"
+	{
+		"it"		"{olive}Controllo {red}100％"
+	}
+
+	"TagSelection"
+	{
+		"it"		"{red}<{default}Tank · Selezione{red}>"
+	}
+
+	"YouBecomeTank"
+	{
+		"it"		"{green}Il prossimo {default}({red}Tank{default}): Tu!"
+	}
+
+	"BecomeTank"
+	{
+		"it"		"{red}Tank {default}— Il prossimo: {olive}%N{default}!"
+	}
+
+	"TagControl"
+	{
+		"it"		"{green}[{olive}Tank Control{green}]"
+	}
+
+	"InvalidTarget"
+	{
+		"it"		"{default}Tank — Trasferimento fallito"
+	}
+
+	"NoInfected"
+	{
+		"it"		"{olive}%N {default}— Passaggio ✗ (Squadra richiesta: Infetti) (Tank)."
+	}
+
+	"HintText"
+	{
+		"it"		"Controllo: 100％"
+	}
+}

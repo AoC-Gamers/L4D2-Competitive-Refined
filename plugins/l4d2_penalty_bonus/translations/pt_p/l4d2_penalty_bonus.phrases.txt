@@ -1,0 +1,31 @@
+"Phrases"
+{
+	"RoundExtra"
+	{
+		"#format"	"{1:i}"
+		"pt_p"		"Bónus extra da ronda {olive}{1}{default}"
+	}
+
+	"CurrentExtra"
+	{
+		"pt_p"		"Bónus extra atual"
+	}
+
+	"DefibPenalty"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		" (- {green}{1}{default} por uso do desfibrilador)"
+	}
+
+	"ExtraSet"
+	{
+		"#format"	"{1:i}"
+		"pt_p"		"Bónus extra definido: {green}{1}{default}"
+	}
+
+	"ExtraChange"
+	{
+		"#format"	"{1:s},{2:i}"
+		"pt_p"		"Variação do bónus extra: {1}{green}{2}{default}"
+	}
+}

@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"las"		"[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"las"		"El {red}Tank{default} {green}seguirá perdiendo{default} control mientras los supervivientes estén en el {olive}refugio{default}."
+	}
+
+	"KeepFrustration"
+	{
+		"las"		"El {red}Tank{default} {green}no perderá{default} control mientras los supervivientes estén en el {olive}refugio{default}."
+	}
+}

@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"cze"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"cze"		"Nádrž s palivem mimo hřiště: {orange}Hoří{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"cze"		"Nádrž s palivem mimo hřiště: {orange}Hoří{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"cze"		"{orange}Dosáhl se limitu{default}. Už nebudou zapáleny žádné konzervy paliva."
+	}
+}

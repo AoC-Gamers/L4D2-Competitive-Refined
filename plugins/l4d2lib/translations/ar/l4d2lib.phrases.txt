@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"ar"		"[MI] MapInfo: غير متوفرة."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"ar"		"[MI] تم تحديثه: {1}."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"ar"		"[MI] غير قادر على حفظ: {1}."
+	}
+
+	"PositionInGame"
+	{
+		"ar"		"هذا الأمر يحفظ موقعك استخدمه في اللعبة."
+	}
+
+	"PointLocation"
+	{
+		"ar"		"[MI] الذهاب إلى علبة الإسعافات الأولية وتحديد نوع الموقع: start_point / end_point"
+	}
+
+	"StartDistance"
+	{
+		"ar"		"[MI] تحرك بضع خطوات بعيدا عن علبة الإسعافات الأولية وتكرار الأمر لضبط المسافة (start_dist)."
+	}
+
+	"EndDistance"
+	{
+		"ar"		"[MI] اذهب إلى أبعد نقطة في الغرفة الآمنة وكرر الأمر لتحديد المسافة (end_dist)."
+	}
+
+	"PointType"
+	{
+		"ar"		"تحديد نوع الموقع: start_point, end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"ar"		"[MI] اذهب إلى أبعد نقطة في الغرفة الآمنة وكرر الأمر لتحديد المسافة (start_extra_dist)."
+	}
+}

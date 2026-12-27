@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"no"		"{default}[{green}8Ball{default}]"
+	}
+
+	"Usage"
+	{
+		"no"		"Bruk: !8ball <Spørsmål>"
+	}
+
+	"Asked"
+	{
+		"no"		"{teamcolor}%N{default} — Spørsmål: {olive}%s{default}"
+	}
+
+	"WithYes"
+	{
+		"no"		"{olive}Ja{default}!"
+	}
+
+	"WithNo"
+	{
+		"no"		"{red}Nei{default}!"
+	}
+
+	"Yikes"
+	{
+		"no"		"{red}Ingen måte{default}!"
+	}
+
+	"Sure"
+	{
+		"no"		"Hmm… {olive}Kanskje{default}?"
+	}
+
+	"AbsolutelyNot"
+	{
+		"no"		"LOL, {red}Absolutt ikke{default}!"
+	}
+
+	"Yeah"
+	{
+		"no"		"{olive}Selvfølgelig{default}!"
+	}
+}

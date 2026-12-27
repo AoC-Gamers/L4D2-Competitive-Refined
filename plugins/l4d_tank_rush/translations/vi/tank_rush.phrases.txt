@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"vi"		"{red}Tank {default}— Đã xuất hiện. {olive}Điểm số khoảng cách tạm dừng{default}!"
+	}
+
+	"unfreeze"
+	{
+		"vi"		"{red}Tank {default}— Đã chết. {olive}Đánh giá khoảng cách tiếp tục{default}!"
+	}
+
+	"saferoom"
+	{
+		"vi"		"{red}Những người sống sót đã đến phòng an toàn{default}. {olive}Đánh giá khoảng cách tiếp tục{default}!"
+	}
+}

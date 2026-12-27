@@ -1,0 +1,52 @@
+"Phrases"
+{
+	"TagRage"
+	{
+		"tr"		"{red}<{default}Tank Rage{red}>"
+	}
+
+	"Refilled"
+	{
+		"tr"		"{default}({green}%N{default}) {olive}Kontrol {red}100％"
+	}
+
+	"RefilledBot"
+	{
+		"tr"		"{olive}Kontrol {red}100％"
+	}
+
+	"TagSelection"
+	{
+		"tr"		"{red}<{default}Tank · Seçim{red}>"
+	}
+
+	"YouBecomeTank"
+	{
+		"tr"		"{green}Sıradaki {default}({red}Tank{default}): Sen!"
+	}
+
+	"BecomeTank"
+	{
+		"tr"		"{red}Tank {default}— Sıradaki: {olive}%N{default}!"
+	}
+
+	"TagControl"
+	{
+		"tr"		"{green}[{olive}Tank Control{green}]"
+	}
+
+	"InvalidTarget"
+	{
+		"tr"		"{default}Tank — Transfer başarısız oldu"
+	}
+
+	"NoInfected"
+	{
+		"tr"		"{olive}%N {default}— Devir ✗ (Gerekli ekip: Enfekteler) (Tank)."
+	}
+
+	"HintText"
+	{
+		"tr"		"Kontrol: 100％"
+	}
+}

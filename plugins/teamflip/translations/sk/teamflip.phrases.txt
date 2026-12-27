@@ -1,0 +1,20 @@
+"Phrases"
+{
+	"SurvivorTeam"
+	{
+		"#format"	"{1:s}"
+		"sk"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default} — Náhodný tím: {lightgreen}Preživší{default}!"
+	}
+
+	"InfectedTeam"
+	{
+		"#format"	"{1:s}"
+		"sk"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default} — Náhodný tím: {lightgreen}Nakazení{default}!"
+	}
+
+	"TeamDelay"
+	{
+		"#format"	"{1:d}"
+		"sk"		"[Teamflip] Počkajte, prosím: {1} s."
+	}
+}

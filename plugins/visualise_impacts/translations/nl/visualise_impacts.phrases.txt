@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"nl"		"[Info] Duidelijke oude inslagmerken in de console: r_removedecals"
+	}
+}

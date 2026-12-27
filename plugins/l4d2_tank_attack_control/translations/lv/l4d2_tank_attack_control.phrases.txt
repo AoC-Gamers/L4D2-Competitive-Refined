@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Title"
+	{
+		"lv"		"{blue}[{default}Tank · Akmeņi{blue}]"
+	}
+
+	"Reload"
+	{
+		"lv"		"{olive}Pārlādēt{default}/{olive}!overhand{default} = {blue}Overhand ×2{default}"
+	}
+
+	"Use"
+	{
+		"lv"		"{olive}Izmantošana{default}/{olive}!underhand{default} = {blue}Underhand{default}"
+	}
+
+	"M2"
+	{
+		"lv"		"{olive}M2{default}/{olive}!overonehand{default} = {blue}Overhand ×1{default}"
+	}
+}

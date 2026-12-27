@@ -1,5 +1,9 @@
 # WitchParty Rework changelog
 
+## 2.4.6 — 2026-12-26
+
+- Add 27 languages for all 7 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 2.4.5 — 2026-12-26
 
 - Clarify messages about Witch spawns, health rewards and bonus limits. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.

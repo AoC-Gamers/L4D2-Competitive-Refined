@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lv"		"[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"lv"		"{red}Tank{default} — Vadība (patvertne): {green}↓{default}."
+	}
+
+	"KeepFrustration"
+	{
+		"lv"		"{red}Tank{default} — Vadība (patvertne): {green}⏸{default}."
+	}
+}

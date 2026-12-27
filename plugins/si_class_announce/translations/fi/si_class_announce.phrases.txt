@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SI"
+	{
+		"fi"		"SI: "
+	}
+
+	"SpecialInfected"
+	{
+		"fi"		"Erikoistartunnan saaneet: "
+	}
+}

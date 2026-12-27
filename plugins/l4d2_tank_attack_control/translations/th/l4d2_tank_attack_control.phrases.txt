@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Title"
+	{
+		"th"		"{blue}[{default}Tank · ก้อนหิน{blue}]"
+	}
+
+	"Reload"
+	{
+		"th"		"{olive}รีโหลด{default}/{olive}!overhand{default} = {blue}Overhand ×2{default}"
+	}
+
+	"Use"
+	{
+		"th"		"{olive}การใช้{default}/{olive}!underhand{default} = {blue}Underhand{default}"
+	}
+
+	"M2"
+	{
+		"th"		"{olive}M2{default}/{olive}!overonehand{default} = {blue}Overhand ×1{default}"
+	}
+}

@@ -1,0 +1,52 @@
+"Phrases"
+{
+	"TagRage"
+	{
+		"ua"		"{red}<{default}Tank Rage{red}>"
+	}
+
+	"Refilled"
+	{
+		"ua"		"{default}({green}%N{default}) {olive}Керування {red}100％"
+	}
+
+	"RefilledBot"
+	{
+		"ua"		"{olive}Керування {red}100％"
+	}
+
+	"TagSelection"
+	{
+		"ua"		"{red}<{default}Tank · Вибір{red}>"
+	}
+
+	"YouBecomeTank"
+	{
+		"ua"		"{green}Наступний {default}({red}Tank{default}): Ти!"
+	}
+
+	"BecomeTank"
+	{
+		"ua"		"{red}Tank {default}— Наступний: {olive}%N{default}!"
+	}
+
+	"TagControl"
+	{
+		"ua"		"{green}[{olive}Tank Control{green}]"
+	}
+
+	"InvalidTarget"
+	{
+		"ua"		"{default}Tank — Переведення не вдалося"
+	}
+
+	"NoInfected"
+	{
+		"ua"		"{olive}%N {default}— Передача ✗ (Необхідна команда: Заражені) (Tank)."
+	}
+
+	"HintText"
+	{
+		"ua"		"Керування: 100％"
+	}
+}

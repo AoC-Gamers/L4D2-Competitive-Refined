@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"zho"		"用法"
+	}
+
+	"ShowItems"
+	{
+		"zho"		"請在主控台檢視物品列表"
+	}
+
+	"ItemsInfo"
+	{
+		"zho"		"可用物品如下：\n可省略字首 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"zho"		"請在主控台檢視感染者列表"
+	}
+
+	"InfectedInfo"
+	{
+		"zho"		"可用感染者如下："
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"zho"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"zho"		"你必須在遊戲中。"
+	}
+
+	"ClientNotInTeam"
+	{
+		"zho"		"你必須是倖存者。"
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"zho"		"你獲得了{olive}{1}{default}。"
+	}
+
+	"TargetConsole"
+	{
+		"zho"		"不能將主控台作為目標。"
+	}
+
+	"ConsoleNotInGame"
+	{
+		"zho"		"目標玩家必須在遊戲中。"
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"zho"		"目標玩家必須是倖存者。"
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"zho"		"主控台向你發放了{olive}{1}{default}。"
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"zho"		"你必須是倖存者。"
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"zho"		"你生成了 {olive}{1}{default}。"
+	}
+
+	"GiveItem"
+	{
+		"zho"		"<物品>"
+	}
+
+	"SpawnClass"
+	{
+		"zho"		"<特感>"
+	}
+}

@@ -1,5 +1,9 @@
 # BeQuiet changelog
 
+## 1.33.11 — 2026-12-26
+
+- Add 27 languages for all 2 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 1.33.10 — 2026-12-26
 
 - Revise the Spanish wording for Survivor and Infected chat labels. Install the updated Spanish phrase file with the plugin.

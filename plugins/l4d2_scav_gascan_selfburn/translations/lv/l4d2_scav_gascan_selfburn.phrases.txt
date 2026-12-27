@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lv"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"lv"		"Degvielas tvertne ārpus spēles zonas: {orange}Deg{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"lv"		"Degvielas tvertne ārpus spēles zonas: {orange}Deg{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"lv"		"{orange}Piepildīta robeža{default}. Neatklāsies vairs degvielas konteineri."
+	}
+}

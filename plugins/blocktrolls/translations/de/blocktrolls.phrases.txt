@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"de"		"[{green}!{default}]"
+	}
+
+	"VotingNotEnabled"
+	{
+		"de"		"Die Abstimmung beginnt nach {olive}40 s{default}."
+	}
+
+	"NotConsoleVote"
+	{
+		"de"		"[!] Mitmachen und abstimmen."
+	}
+
+	"NotSpectatorVote"
+	{
+		"de"		"{olive}Zuschauer dürfen nicht abstimmen{default}."
+	}
+}

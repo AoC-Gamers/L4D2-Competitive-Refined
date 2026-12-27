@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sk"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"sk"		"Scavenge — Hlasovanie (Kolo): Vypnuté"
+	}
+
+	"IsScavengeMode"
+	{
+		"sk"		"Tento príkaz je k dispozícii len v Scavenge."
+	}
+
+	"RoundsEquals"
+	{
+		"sk"		"Kolo ×: %d"
+	}
+
+	"GameMode"
+	{
+		"sk"		"Tento príkaz je k dispozícii len v Scavenge."
+	}
+
+	"InvalidRounds"
+	{
+		"sk"		"Neplatný počet nábojov (1, 3, 5)."
+	}
+
+	"VoteSpect"
+	{
+		"sk"		"Diváci nemôžu hlasovať o počte kol."
+	}
+
+	"VoteInProgress"
+	{
+		"sk"		"Hlasovanie už prebieha."
+	}
+
+	"MatchInProgress"
+	{
+		"sk"		"Počas zápasu nemôžete začať hlasovanie."
+	}
+
+	"Question"
+	{
+		"sk"		"Zmeňte počet nábojov → %d?"
+	}
+
+	"VotePassed"
+	{
+		"sk"		"Zmena počtu nábojov…"
+	}
+
+	"MatchRestarted"
+	{
+		"sk"		"Zápas sa obnoví v: {blue}%d{default}"
+	}
+}

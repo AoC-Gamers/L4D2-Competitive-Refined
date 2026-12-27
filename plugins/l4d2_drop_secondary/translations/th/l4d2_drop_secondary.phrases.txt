@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"th"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}ความผิดพลาด{default} — ไม่สามารถระบุสคริปต์อาวุธต่อสู้กันได้ รายงานเรื่องนี้ให้ผู้เขียนพล็อกอิน."
+	}
+}

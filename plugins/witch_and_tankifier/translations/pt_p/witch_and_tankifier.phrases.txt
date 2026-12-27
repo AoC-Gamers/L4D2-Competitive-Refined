@@ -1,0 +1,34 @@
+"Phrases"
+{
+	"CoopSlot"
+	{
+		"#format"	"{1:d},{2:d}"
+		"pt_p"		"[Tankifier] Slot do Tank no cooperativo: {1}, limite: {2}"
+	}
+
+	"NoCoopDecision"
+	{
+		"pt_p"		"[Tankifier] Nenhum Tank pendente no modo cooperativo."
+	}
+
+	"ProfilerUsage"
+	{
+		"pt_p"		"[SM] Uso: sm_tank_witch_debug_profiler <vezes>"
+	}
+
+	"RulesReloaded"
+	{
+		"pt_p"		"[Tankifier] Regras recarregadas. Elas valem a partir do próximo ajuste de progresso."
+	}
+
+	"RulesMissing"
+	{
+		"pt_p"		"[Tankifier] As regras independentes do Versus não foram carregadas. Consulta o caminho e o log do servidor."
+	}
+
+	"CoopRoster"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:d},{9:d}"
+		"pt_p"		"[Tankifier] Lista {1}, índice {2}. Próximo {3}{4}{5} (após Tank {6}{7}{8}), limite {9}"
+	}
+}

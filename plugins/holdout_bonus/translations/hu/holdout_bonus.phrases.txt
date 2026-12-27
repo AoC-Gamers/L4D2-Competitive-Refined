@@ -1,0 +1,43 @@
+"Phrases"
+{
+	"HoldoutStart"
+	{
+		"#format"	"{1:i},{2:i}"
+		"hu"		"{default}Holdout — Megkezdődött az esemény (Bónusz: {green}{1}{default} / {olive}{2}{default} s)"
+	}
+
+	"HoldoutTotal"
+	{
+		"#format"	"{1:i},{2:i}"
+		"hu"		"{default}Holdout — Bónusz: {green}{1}{default}/{olive}{2}{default}."
+	}
+
+	"NoHoldout"
+	{
+		"hu"		"Holdout: Ebben a fordulóban nincs esemény."
+	}
+
+	"HoldoutRunning"
+	{
+		"#format"	"{1:i},{2:i},{3:i},{4:i}"
+		"hu"		"{green}{1}{default}/{olive}{2}{default} [{green}{3}{default}/{olive}{4}{default} s]."
+	}
+
+	"HoldoutOver"
+	{
+		"#format"	"{1:i},{2:i}"
+		"hu"		"{green}{1}{default}/{olive}{2}{default} [Az esemény véget ért]."
+	}
+
+	"HoldoutPending"
+	{
+		"#format"	"{1:i},{2:i}"
+		"hu"		"{green}{1}{default}/{olive}{2}{default} [Még nem kezdődött]."
+	}
+
+	"HoldoutStatus"
+	{
+		"#format"	"{1:s}"
+		"hu"		"Holdout — Bónusz: {1}"
+	}
+}

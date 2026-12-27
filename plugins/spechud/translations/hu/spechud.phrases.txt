@@ -1,0 +1,373 @@
+"Phrases"
+{
+	"on"
+	{
+		"hu"		"{blue}Bekapcsolva{default}"
+	}
+
+	"off"
+	{
+		"hu"		"{red}Kikapcsolva{default}"
+	}
+
+	"Tag"
+	{
+		"hu"		"[{olive}HUD{default}]"
+	}
+
+	"Notify_SpechudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"hu"		"{1} HUD (Nézők): {2}"
+	}
+
+	"Notify_SpechudStateOn"
+	{
+		"hu"		"[{olive}HUD{default}] Nézők: {blue}Bekapcsolva{default}"
+	}
+
+	"Notify_SpechudStateOff"
+	{
+		"hu"		"[{olive}HUD{default}] Nézők: {red}Kikapcsolva{default}"
+	}
+
+	"Notify_TankhudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"hu"		"{1} Tank HUD: {2}"
+	}
+
+	"Notify_TankhudStateOn"
+	{
+		"hu"		"[{olive}HUD{default}] Tank: {blue}Bekapcsolva{default}"
+	}
+
+	"Notify_TankhudStateOff"
+	{
+		"hu"		"[{olive}HUD{default}] Tank: {red}Kikapcsolva{default}"
+	}
+
+	"Notify_SpechudUsage"
+	{
+		"hu"		"[{olive}HUD{default}] Nézők (Bekapcsolva / Kikapcsolva): {green}!spechud{default}"
+	}
+
+	"Notify_TankhudUsage"
+	{
+		"hu"		"[{olive}HUD{default}] Tank (Bekapcsolva / Kikapcsolva): {green}!tankhud{default}"
+	}
+
+	"Spechud_SurvivorsScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"hu"		"->1. Túlélők [{1}/{2}]"
+	}
+
+	"Spechud_SurvivorsVersusLive"
+	{
+		"#format"	"{1:i}"
+		"hu"		"->1. Túlélők [{1}]"
+	}
+
+	"Spechud_SurvivorsVersus"
+	{
+		"#format"	"{1:i}"
+		"hu"		"->1. Túlélők [{1}]"
+	}
+
+	"Spechud_InfectedScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"hu"		"->2. Fertőzöttek [{1}/{2}]"
+	}
+
+	"Spechud_InfectedVersus"
+	{
+		"#format"	"{1:i}"
+		"hu"		"->2. Fertőzöttek [{1}]"
+	}
+
+	"Spechud_TankHeader"
+	{
+		"hu"		"->3. Tank"
+	}
+
+	"Spechud_GameRoundScavenge"
+	{
+		"#format"	"{1:s},{2:i}"
+		"hu"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_GameRoundVersus"
+	{
+		"#format"	"{1:s},{2:i}"
+		"hu"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_BestOf"
+	{
+		"#format"	"{1:i}"
+		"hu"		"BO{1}"
+	}
+
+	"Spechud_NoSI"
+	{
+		"hu"		"SI — Nincs aktív"
+	}
+
+	"Spechud_ServerHeader"
+	{
+		"#format"	"{1:s},{2:i},{3:i},{4:i}"
+		"hu"		"Szerver: {1} [Férőhelyek {2}/{3} | {4}T]"
+	}
+
+	"Spechud_AccumulatedTime"
+	{
+		"hu"		"> Összesített idő"
+	}
+
+	"Spechud_OpponentDuration"
+	{
+		"hu"		"> Az ellenfél időtartama"
+	}
+
+	"Spechud_TankHudTitle"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{1} :: Tank HUD"
+	}
+
+	"Spechud_ControlPlayer"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"Irányítás : {1} ({2})"
+	}
+
+	"Spechud_ControlAI"
+	{
+		"#format"	"{1:s}"
+		"hu"		"Irányítás : AI ({1})"
+	}
+
+	"Spechud_HealthDead"
+	{
+		"hu"		"Életerő  : Halott"
+	}
+
+	"Spechud_HealthValue"
+	{
+		"#format"	"{1:i},{2:i}"
+		"hu"		"Életerő  : {1} / {2}%"
+	}
+
+	"Spechud_FrustrationValue"
+	{
+		"#format"	"{1:i}"
+		"hu"		"Irányítás : {1}%"
+	}
+
+	"Spechud_FrustrationAI"
+	{
+		"hu"		"Irányítás : AI"
+	}
+
+	"Spechud_NetworkValue"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"hu"		"Hálózat: {1}ms / lerp {2:.0f}"
+	}
+
+	"Spechud_NetworkValueNoLerp"
+	{
+		"#format"	"{1:i}"
+		"hu"		"Hálózat: {1}ms"
+	}
+
+	"Spechud_NetworkAI"
+	{
+		"hu"		"Hálózat: AI"
+	}
+
+	"Spechud_OnFireValue"
+	{
+		"#format"	"{1:i}"
+		"hu"		"Ég : {1}s"
+	}
+
+	"Spechud_SurvivorHanging"
+	{
+		"#format"	"{1:s},{2:i}"
+		"hu"		"{1}: <{2}HP@Peremen lóg>"
+	}
+
+	"Spechud_SurvivorIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s},{5:i}"
+		"hu"		"{1}: <{2}HP@{3}> [{4} {5}]"
+	}
+
+	"Spechud_SurvivorBleeding"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"hu"		"{1}: {2}HP{3} [{4}]"
+	}
+
+	"Spechud_SurvivorBleedingIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"hu"		"{1}: {2}HP ({3}) [{4}]"
+	}
+
+	"Spechud_InfectedDead"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{1}: Halott"
+	}
+
+	"Spechud_InfectedDeadSpawn"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{1}: Halott ({2})"
+	}
+
+	"Spechud_InfectedGhostHealth"
+	{
+		"#format"	"{1:s},{2:s},{3:i}"
+		"hu"		"{1}: {2} (Ghost@{3}HP)"
+	}
+
+	"Spechud_InfectedGhost"
+	{
+		"#format"	"{1:s},{2:s}"
+		"hu"		"{1}: {2} (Ghost)"
+	}
+
+	"Spechud_CooldownSuffix"
+	{
+		"#format"	"{1:i}"
+		"hu"		"{1}s"
+	}
+
+	"Spechud_InfectedOnFire"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"hu"		"{1}: {2} ({3}HP) [Ég]{4}"
+	}
+
+	"Spechud_InfectedAlive"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"hu"		"{1}: {2} ({3}HP){4}"
+	}
+
+	"Spechud_HybridStats"
+	{
+		"#format"	"{1:d},{2:.0f},{3:d},{4:.0f},{5:d},{6:.0f}"
+		"hu"		"> HB: {1} <{2:.0f}%%> | DB: {3} <{4:.0f}%%> | Pirulák: {5} <{6:.0f}%%>"
+	}
+
+	"Spechud_HybridLegacyStats"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"hu"		"> HB: {1} <{2:.0f}%%>"
+	}
+
+	"Spechud_BonusValue"
+	{
+		"#format"	"{1:d},{2:.1f}"
+		"hu"		"> Bónusz: {1} <{2:.1f}%%>"
+	}
+
+	"Spechud_DistanceValue"
+	{
+		"#format"	"{1:d}"
+		"hu"		"> Távolság: {1}"
+	}
+
+	"Spechud_BossFlowTank"
+	{
+		"#format"	"{1:s}"
+		"hu"		"Tank: {1}"
+	}
+
+	"Spechud_BossFlowWitch"
+	{
+		"#format"	"{1:s}"
+		"hu"		"Witch: {1}"
+	}
+
+	"Spechud_BossFlowCurrent"
+	{
+		"#format"	"{1:i}"
+		"hu"		"Haladás: {1}%"
+	}
+
+	"Spechud_BossFlowStatic"
+	{
+		"hu"		"Rögzített"
+	}
+
+	"Spechud_BossFlowEvent"
+	{
+		"hu"		"Esemény"
+	}
+
+	"Spechud_TankSelection"
+	{
+		"#format"	"{1:s}"
+		"hu"		"Tank: {1}"
+	}
+
+	"Spechud_NextStats"
+	{
+		"#format"	"{1:i},{2:i},{3:i}"
+		"hu"		"> Állandó: {1} | Ideiglenes: {2} | Pirulák: {3}"
+	}
+
+	"Spechud_SurvivorDead"
+	{
+		"#format"	"{1:s}"
+		"hu"		"{1}: Halott"
+	}
+
+	"Spechud_Spawning"
+	{
+		"hu"		"Megjelenés…"
+	}
+
+	"Spechud_TankPassNative"
+	{
+		"hu"		"Nincs átadás"
+	}
+
+	"Spechud_TankPass1"
+	{
+		"hu"		"Átadás #1"
+	}
+
+	"Spechud_TankPass2"
+	{
+		"hu"		"Átadás #2"
+	}
+
+	"Spechud_TankPass3"
+	{
+		"hu"		"Átadás #3"
+	}
+
+	"Spechud_TankPassN"
+	{
+		"#format"	"{1:i}"
+		"hu"		"Átadás #{1}"
+	}
+
+	"Spechud_Ordinal1"
+	{
+		"hu"		"Incap 1"
+	}
+
+	"Spechud_Ordinal2"
+	{
+		"hu"		"Incap 2"
+	}
+}

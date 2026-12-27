@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Title"
+	{
+		"he"		"{blue}[{default}Tank · סלעים{blue}]"
+	}
+
+	"Reload"
+	{
+		"he"		"{olive}טעינה מחדש{default}/{olive}!overhand{default} = {blue}Overhand ×2{default}"
+	}
+
+	"Use"
+	{
+		"he"		"{olive}שימוש{default}/{olive}!underhand{default} = {blue}Underhand{default}"
+	}
+
+	"M2"
+	{
+		"he"		"{olive}M2{default}/{olive}!overonehand{default} = {blue}Overhand ×1{default}"
+	}
+}

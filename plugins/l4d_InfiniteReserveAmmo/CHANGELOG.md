@@ -1,5 +1,9 @@
 # Infinite Reserve Ammo changelog
 
+## 1.0.5 — 2026-12-26
+
+- Add 27 languages for the plugin message. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 1.0.4 — 2026-12-26
 
 - Complete the Simplified Chinese, Japanese, Korean and Brazilian Portuguese translations. Install the full translations directory with the plugin.

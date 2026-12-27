@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"bg"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"bg"		"{red}Plugin: Изключено{default}"
+	}
+
+	"NoConsole"
+	{
+		"bg"		"Тази команда не може да се използва от конзолата на сървъра."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"bg"		"Confogl: {red}Недостъпно{default}."
+	}
+
+	"CedaGame"
+	{
+		"bg"		"Тази команда е изключена по време на мача ({red}cedapug{default})."
+	}
+
+	"Title_Match"
+	{
+		"bg"		"Изберете режим на игра:"
+	}
+
+	"Title_Config"
+	{
+		"bg"		"Избор %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"bg"		"Не са намерени конфигурации за този режим."
+	}
+
+	"NoSpec"
+	{
+		"bg"		"Зрителите не могат да започнат гласуване."
+	}
+
+	"MatchLoaded"
+	{
+		"bg"		"Режимът вече е зареден!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"bg"		"Не мога да започна гласуване. {red}Няма достатъчно играчи{default} ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"bg"		"Confogl — Да се зареди ли конфигурацията '%s'?"
+	}
+
+	"VoteInProgress"
+	{
+		"bg"		"{red}Гласуването вече е в ход{default}. Моля, изчакайте: {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"bg"		"Режим на игра — Зареждане…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"bg"		"{red}Няма зареден режим на игра{default}."
+	}
+
+	"PlayersConnecting"
+	{
+		"bg"		"Не мога да започна гласуване."
+	}
+
+	"Title_OffConfogl"
+	{
+		"bg"		"Отключване Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"bg"		"Confogl — Изключване на конфигурацията…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"bg"		"Confogl — Промяна на конфигурацията → '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"bg"		"Режимът на игра е сменен…"
+	}
+
+	"VIPOnly"
+	{
+		"bg"		"{green}1v1{default} — Резервирано за VIP играчи"
+	}
+
+	"MatchVoteDesc"
+	{
+		"bg"		"Гласуване\n{blue}Режим на игра{default}: {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"bg"		"Назад"
+	}
+
+	"PanelClose"
+	{
+		"bg"		"Изход"
+	}
+
+	"VIPNotAvailable"
+	{
+		"bg"		"VIP: {red}Режим недостъпен{default}."
+	}
+}

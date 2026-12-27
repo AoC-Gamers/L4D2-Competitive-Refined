@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SI"
+	{
+		"it"		"SI: "
+	}
+
+	"SpecialInfected"
+	{
+		"it"		"Infetti speciali: "
+	}
+}

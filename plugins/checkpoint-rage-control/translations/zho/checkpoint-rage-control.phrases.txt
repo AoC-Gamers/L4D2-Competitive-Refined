@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"zho"		"即使倖存者都在{olive}安全室{default}，{red}Tank{default} 的控制條也{green}會繼續下降{default}。"
+	}
+
+	"KeepFrustration"
+	{
+		"zho"		"倖存者都在{olive}安全室{default}時，{red}Tank{default} 的控制條{green}不會下降{default}。"
+	}
+}

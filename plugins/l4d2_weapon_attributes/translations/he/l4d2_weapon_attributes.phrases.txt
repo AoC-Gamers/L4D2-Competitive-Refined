@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"he"		"אין לך גישה לפקודה זו."
+	}
+
+	"AttributesUsage"
+	{
+		"he"		"שימוש: sm_weapon_attributes [נשק]."
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"he"		"{blue}[{default}Melee · {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"he"		"{blue}[{default}נשק · {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"he"		"שם נשק לא תקף: {1}."
+	}
+
+	"Damage"
+	{
+		"he"		"נזק"
+	}
+
+	"Bullets"
+	{
+		"he"		"כדורים"
+	}
+
+	"Clip Size"
+	{
+		"he"		"קיבולת מחסנית"
+	}
+
+	"Default Clip"
+	{
+		"he"		"גודל המגזין המקובל"
+	}
+
+	"Bucket"
+	{
+		"he"		"משבצת נשק"
+	}
+
+	"Tier"
+	{
+		"he"		"נשק (Tier)"
+	}
+
+	"Max player speed"
+	{
+		"he"		"מהירות מקסימלית של השחקן"
+	}
+
+	"Spread per shot"
+	{
+		"he"		"פיזור / ירייה"
+	}
+
+	"Max spread"
+	{
+		"he"		"פיזור (max)"
+	}
+
+	"Spread decay"
+	{
+		"he"		"פיזור ↓ / s"
+	}
+
+	"Min ducking spread"
+	{
+		"he"		"פיזור (min, בכריעה)"
+	}
+
+	"Min standing spread"
+	{
+		"he"		"פיזור (min, בעמידה)"
+	}
+
+	"Min in air spread"
+	{
+		"he"		"פיזור (min, באוויר)"
+	}
+
+	"Max movement spread"
+	{
+		"he"		"פיזור (max, בתנועה)"
+	}
+
+	"Penetration num layers"
+	{
+		"he"		"מספר השכבות שנכנסו"
+	}
+
+	"Penetration power"
+	{
+		"he"		"כוח חדירה"
+	}
+
+	"Penetration max dist"
+	{
+		"he"		"מרחק חדירה מקסימלי"
+	}
+
+	"Char penetration max dist"
+	{
+		"he"		"מרחק חדירה מקסימלי דרך אותיות"
+	}
+
+	"Range"
+	{
+		"he"		"טווח"
+	}
+
+	"Range modifier"
+	{
+		"he"		"טווח (×)"
+	}
+
+	"Cycle time"
+	{
+		"he"		"זמן בין זריקות"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"he"		"פיזור ↕"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"he"		"פיזור ↔"
+	}
+
+	"Vertical punch"
+	{
+		"he"		"רתע ↕"
+	}
+
+	"Horizontal punch"
+	{
+		"he"		"רתע ↔"
+	}
+
+	"Gain range"
+	{
+		"he"		"טווח (+)"
+	}
+
+	"Reload duration"
+	{
+		"he"		"טעינה מחדש · זמן"
+	}
+
+	"Tank damage multiplier"
+	{
+		"he"		"Tank · מכפיל נזקים"
+	}
+
+	"Reload duration multiplier"
+	{
+		"he"		"מכפיל זמן טעינה מחדש"
+	}
+
+	"Damage flags"
+	{
+		"he"		"נזק (flags)"
+	}
+
+	"Rumble effect"
+	{
+		"he"		"השפעת הרטטים"
+	}
+
+	"Decapitates"
+	{
+		"he"		"יכול להוריד את ראשו"
+	}
+
+	"Refire delay"
+	{
+		"he"		"עיכוב בין זריקות"
+	}
+
+	"Weapon idle time"
+	{
+		"he"		"זמן הפסקה של הנשק"
+	}
+
+	"AttrTrue"
+	{
+		"he"		"כן"
+	}
+
+	"AttrFalse"
+	{
+		"he"		"לא"
+	}
+}

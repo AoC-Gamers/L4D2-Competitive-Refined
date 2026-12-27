@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sk"		"[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"sk"		"{red}Tank{default} — Ovládanie (úkryt): {green}↓{default}."
+	}
+
+	"KeepFrustration"
+	{
+		"sk"		"{red}Tank{default} — Ovládanie (úkryt): {green}⏸{default}."
+	}
+}

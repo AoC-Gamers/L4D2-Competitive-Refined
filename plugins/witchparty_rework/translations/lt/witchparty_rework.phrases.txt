@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"[{olive}WitchParty{default}]"
+	}
+
+	"HealthLimitReached"
+	{
+		"lt"		"Jūs pasiekėte sveikatos ribą."
+	}
+
+	"Health"
+	{
+		"lt"		"Sveikatos premija: [{blue}+%d{default}] Nuolatinė + [{blue}+%d{default}] Laikina"
+	}
+
+	"Incapacitated"
+	{
+		"lt"		"{red}Incap{default} → Witch ×{red}%d{default}"
+	}
+
+	"AllWitchesKilled"
+	{
+		"lt"		"Witch — Visi pašalinti."
+	}
+
+	"WitchSpawned"
+	{
+		"lt"		"Witch — Pasirodė."
+	}
+
+	"TankSpawned"
+	{
+		"lt"		"Tank — Pasirodė. Witch — {red}Visi pašalinti{default}."
+	}
+}

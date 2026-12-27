@@ -1,0 +1,373 @@
+"Phrases"
+{
+	"on"
+	{
+		"pt_p"		"{blue}ligado{default}"
+	}
+
+	"off"
+	{
+		"pt_p"		"{red}desligado{default}"
+	}
+
+	"Tag"
+	{
+		"pt_p"		"[{olive}HUD{default}]"
+	}
+
+	"Notify_SpechudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"pt_p"		"{1} HUD de espectador: {2}"
+	}
+
+	"Notify_SpechudStateOn"
+	{
+		"pt_p"		"[{olive}HUD{default}] HUD de espectador: {blue}ligado{default}"
+	}
+
+	"Notify_SpechudStateOff"
+	{
+		"pt_p"		"[{olive}HUD{default}] HUD de espectador: {red}desligado{default}"
+	}
+
+	"Notify_TankhudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"pt_p"		"{1} HUD do Tank: {2}"
+	}
+
+	"Notify_TankhudStateOn"
+	{
+		"pt_p"		"[{olive}HUD{default}] HUD do Tank: {blue}ligado{default}"
+	}
+
+	"Notify_TankhudStateOff"
+	{
+		"pt_p"		"[{olive}HUD{default}] HUD do Tank: {red}desligado{default}"
+	}
+
+	"Notify_SpechudUsage"
+	{
+		"pt_p"		"[{olive}HUD{default}] Usa {green}!spechud{default} no chat para ativar ou desativar o {blue}HUD de espectador{default}."
+	}
+
+	"Notify_TankhudUsage"
+	{
+		"pt_p"		"[{olive}HUD{default}] Usa {green}!tankhud{default} no chat para ativar ou desativar o {red}HUD do Tank{default}."
+	}
+
+	"Spechud_SurvivorsScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"pt_p"		"->1. Sobreviventes [{1}/{2}]"
+	}
+
+	"Spechud_SurvivorsVersusLive"
+	{
+		"#format"	"{1:i}"
+		"pt_p"		"->1. Sobreviventes [{1}]"
+	}
+
+	"Spechud_SurvivorsVersus"
+	{
+		"#format"	"{1:i}"
+		"pt_p"		"->1. Sobreviventes [{1}]"
+	}
+
+	"Spechud_InfectedScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"pt_p"		"->2. Infectados [{1}/{2}]"
+	}
+
+	"Spechud_InfectedVersus"
+	{
+		"#format"	"{1:i}"
+		"pt_p"		"->2. Infectados [{1}]"
+	}
+
+	"Spechud_TankHeader"
+	{
+		"pt_p"		"->3. Tank"
+	}
+
+	"Spechud_GameRoundScavenge"
+	{
+		"#format"	"{1:s},{2:i}"
+		"pt_p"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_GameRoundVersus"
+	{
+		"#format"	"{1:s},{2:i}"
+		"pt_p"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_BestOf"
+	{
+		"#format"	"{1:i}"
+		"pt_p"		"Melhor de {1}"
+	}
+
+	"Spechud_NoSI"
+	{
+		"pt_p"		"Nenhum SI em jogo."
+	}
+
+	"Spechud_ServerHeader"
+	{
+		"#format"	"{1:s},{2:i},{3:i},{4:i}"
+		"pt_p"		"Servidor: {1} [Slots {2}/{3} | {4}T]"
+	}
+
+	"Spechud_AccumulatedTime"
+	{
+		"pt_p"		"> Tempo acumulado"
+	}
+
+	"Spechud_OpponentDuration"
+	{
+		"pt_p"		"> Tempo do adversário"
+	}
+
+	"Spechud_TankHudTitle"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"{1} :: HUD do Tank"
+	}
+
+	"Spechud_ControlPlayer"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt_p"		"Jogador: {1} ({2})"
+	}
+
+	"Spechud_ControlAI"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"Jogador: IA ({1})"
+	}
+
+	"Spechud_HealthDead"
+	{
+		"pt_p"		"HP: morto"
+	}
+
+	"Spechud_HealthValue"
+	{
+		"#format"	"{1:i},{2:i}"
+		"pt_p"		"HP: {1} ({2}%)"
+	}
+
+	"Spechud_FrustrationValue"
+	{
+		"#format"	"{1:i}"
+		"pt_p"		"Controlo: {1}%"
+	}
+
+	"Spechud_FrustrationAI"
+	{
+		"pt_p"		"Controlo: IA"
+	}
+
+	"Spechud_NetworkValue"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"pt_p"		"Rede: {1}ms / lerp {2:.0f}"
+	}
+
+	"Spechud_NetworkValueNoLerp"
+	{
+		"#format"	"{1:i}"
+		"pt_p"		"Rede: {1}ms"
+	}
+
+	"Spechud_NetworkAI"
+	{
+		"pt_p"		"Rede: IA"
+	}
+
+	"Spechud_OnFireValue"
+	{
+		"#format"	"{1:i}"
+		"pt_p"		"Em chamas: {1}s"
+	}
+
+	"Spechud_SurvivorHanging"
+	{
+		"#format"	"{1:s},{2:i}"
+		"pt_p"		"{1}: <{2}HP@Pendurado>"
+	}
+
+	"Spechud_SurvivorIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s},{5:i}"
+		"pt_p"		"{1}: <{2}HP@{3}> [{4} {5}]"
+	}
+
+	"Spechud_SurvivorBleeding"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"pt_p"		"{1}: {2}HP{3} [{4}]"
+	}
+
+	"Spechud_SurvivorBleedingIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"pt_p"		"{1}: {2}HP (#{3}) [{4}]"
+	}
+
+	"Spechud_InfectedDead"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"{1}: Morto"
+	}
+
+	"Spechud_InfectedDeadSpawn"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt_p"		"{1}: Morto ({2})"
+	}
+
+	"Spechud_InfectedGhostHealth"
+	{
+		"#format"	"{1:s},{2:s},{3:i}"
+		"pt_p"		"{1}: {2} (Fantasma@{3}HP)"
+	}
+
+	"Spechud_InfectedGhost"
+	{
+		"#format"	"{1:s},{2:s}"
+		"pt_p"		"{1}: {2} (Fantasma)"
+	}
+
+	"Spechud_CooldownSuffix"
+	{
+		"#format"	"{1:i}"
+		"pt_p"		"{1}s"
+	}
+
+	"Spechud_InfectedOnFire"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"pt_p"		"{1}: {2} ({3}HP) [Em chamas]{4}"
+	}
+
+	"Spechud_InfectedAlive"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"pt_p"		"{1}: {2} ({3}HP){4}"
+	}
+
+	"Spechud_HybridStats"
+	{
+		"#format"	"{1:d},{2:.0f},{3:d},{4:.0f},{5:d},{6:.0f}"
+		"pt_p"		"> Vida: {1} <{2:.0f}%%> | Dano: {3} <{4:.0f}%%> | Pills: {5} <{6:.0f}%%>"
+	}
+
+	"Spechud_HybridLegacyStats"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"pt_p"		"> Vida: {1} <{2:.0f}%%>"
+	}
+
+	"Spechud_BonusValue"
+	{
+		"#format"	"{1:d},{2:.1f}"
+		"pt_p"		"> Bónus: {1} <{2:.1f}%%>"
+	}
+
+	"Spechud_DistanceValue"
+	{
+		"#format"	"{1:d}"
+		"pt_p"		"> Distância: {1}"
+	}
+
+	"Spechud_BossFlowTank"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"Tank: {1}"
+	}
+
+	"Spechud_BossFlowWitch"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"Witch: {1}"
+	}
+
+	"Spechud_BossFlowCurrent"
+	{
+		"#format"	"{1:i}"
+		"pt_p"		"Progresso: {1}%"
+	}
+
+	"Spechud_BossFlowStatic"
+	{
+		"pt_p"		"Fixo"
+	}
+
+	"Spechud_BossFlowEvent"
+	{
+		"pt_p"		"Evento"
+	}
+
+	"Spechud_TankSelection"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"Tank: {1}"
+	}
+
+	"Spechud_NextStats"
+	{
+		"#format"	"{1:i},{2:i},{3:i}"
+		"pt_p"		"> HP fixo: {1} | Temp.: {2} | Pills: {3}"
+	}
+
+	"Spechud_SurvivorDead"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"{1}: Morto"
+	}
+
+	"Spechud_Spawning"
+	{
+		"pt_p"		"Respawn em curso..."
+	}
+
+	"Spechud_TankPassNative"
+	{
+		"pt_p"		"sem passe"
+	}
+
+	"Spechud_TankPass1"
+	{
+		"pt_p"		"1º passe"
+	}
+
+	"Spechud_TankPass2"
+	{
+		"pt_p"		"2º passe"
+	}
+
+	"Spechud_TankPass3"
+	{
+		"pt_p"		"3º passe"
+	}
+
+	"Spechud_TankPassN"
+	{
+		"#format"	"{1:i}"
+		"pt_p"		"{1}º passe"
+	}
+
+	"Spechud_Ordinal1"
+	{
+		"pt_p"		"1º"
+	}
+
+	"Spechud_Ordinal2"
+	{
+		"pt_p"		"2º"
+	}
+}

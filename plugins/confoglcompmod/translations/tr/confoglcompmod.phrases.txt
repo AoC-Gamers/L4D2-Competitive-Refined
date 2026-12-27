@@ -1,0 +1,90 @@
+"Phrases"
+{
+	"ModeLoading"
+	{
+		"tr"		"Confogl: Oyun modu — Yükleniyor. Birkaç saniye sonra tekrar bağlan."
+	}
+
+	"MatchLoaded"
+	{
+		"tr"		"{blue}[{default}Confogl{blue}]{default} Oyun modu yüklendi!"
+	}
+
+	"ChangingMap"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{blue}[{default}Confogl{blue}]{default} Harita: {green}{1}{default}!"
+	}
+
+	"RestartingMap"
+	{
+		"tr"		"{blue}[{default}Confogl{blue}]{default} Harita yeniden başlatılıyor!"
+	}
+
+	"ManagerRequired"
+	{
+		"tr"		"{blue}[{default}Confogl{blue}]{default} Oyun modunu yüklemek veya değiştirmek için gerekli: {olive}plugin_manager.smx{default}."
+	}
+
+	"MatchUnloaded"
+	{
+		"tr"		"{blue}[{default}Confogl{blue}]{default} Oyun modu devre dışı!"
+	}
+
+	"LoadingProfile"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{blue}[{default}Confogl{blue}]{default} Yükleniyor '{olive}{1}{default}'."
+	}
+
+	"ProfileUsage"
+	{
+		"tr"		"[Confogl] Bir yapılandırma ve isteğe bağlı olarak bir harita belirtin."
+	}
+
+	"ProfileNotFound"
+	{
+		"#format"	"{1:s}"
+		"tr"		"[Confogl] Yapılandırma bulunamadı: {1}"
+	}
+
+	"MapNotFound"
+	{
+		"#format"	"{1:s}"
+		"tr"		"[Confogl] Harita bulunamadı: {1}"
+	}
+
+	"LobbyUnreserved"
+	{
+		"tr"		"[Confogl] Lobide rezervasyon iptal edildi."
+	}
+
+	"TrackingInactive"
+	{
+		"tr"		"[Confogl] Sunucu değişken izleme engellendi."
+	}
+
+	"TrackedCount"
+	{
+		"#format"	"{1:d}"
+		"tr"		"[Confogl] Zorlayıcı sunucu ayarları (CVars: {1})"
+	}
+
+	"TrackedValues"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"[Confogl] CVar: {1} | Gerekli değer: {2} | Mevcut değer: {3}"
+	}
+
+	"MoreCVars"
+	{
+		"#format"	"{1:s},{2:d}"
+		"tr"		"[Confogl] Daha fazla sunucu ayarlarını göster: {1} {2}"
+	}
+
+	"TrackedChanged"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"{blue}[{default}Confogl{blue}]{default} Sunucu ayarları değiştirildi: {green}{1}{default} ({blue}{2}{default} → {blue}{3}{default})"
+	}
+}

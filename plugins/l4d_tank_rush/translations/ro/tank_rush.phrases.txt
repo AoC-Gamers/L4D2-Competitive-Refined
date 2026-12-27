@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ro"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"ro"		"{red}Tank {default}— În joc. {olive}Scorul distanţei întrerupt{default}!"
+	}
+
+	"unfreeze"
+	{
+		"ro"		"{red}Tank {default}— Mort. {olive}Scorul de distanţă a fost reluat{default}!"
+	}
+
+	"saferoom"
+	{
+		"ro"		"{red}Supravieţuitorii au ajuns în camera sigură{default}. {olive}Scorul de distanţă a fost reluat{default}!"
+	}
+}

@@ -1,0 +1,107 @@
+"Phrases"
+{
+	"TagTank"
+	{
+		"vi"		"<{olive}Tank{default}>"
+	}
+
+	"TagWitch"
+	{
+		"vi"		"<{olive}Witch{default}>"
+	}
+
+	"TagCurrent"
+	{
+		"vi"		"<{olive}Tiến độ{default}>"
+	}
+
+	"Current"
+	{
+		"vi"		"{green}%d%%{default}"
+	}
+
+	"CurrentUnavailable"
+	{
+		"vi"		"Không có sẵn"
+	}
+
+	"NoWitch"
+	{
+		"vi"		"Không có"
+	}
+
+	"TrainTankStatic"
+	{
+		"vi"		"Cố định"
+	}
+
+	"BrideWitchStatic"
+	{
+		"vi"		"Cố định"
+	}
+
+	"WitchValues"
+	{
+		"vi"		"Witch: %s"
+	}
+
+	"TankValues"
+	{
+		"vi"		"Tank: %s"
+	}
+
+	"TankOn"
+	{
+		"vi"		"Tank: %d%%"
+	}
+
+	"WitchOn"
+	{
+		"vi"		"Witch: %d%%"
+	}
+
+	"Disabled"
+	{
+		"vi"		"Tắt"
+	}
+
+	"StaticSpawn"
+	{
+		"vi"		"Cố định"
+	}
+
+	"None"
+	{
+		"vi"		"Không có"
+	}
+
+	"TankDisabled"
+	{
+		"vi"		"Tank: Tắt"
+	}
+
+	"TankStatic"
+	{
+		"vi"		"Tank: Cố định"
+	}
+
+	"TankNone"
+	{
+		"vi"		"Tank: Không có"
+	}
+
+	"WitchDisabled"
+	{
+		"vi"		"Witch: Tắt"
+	}
+
+	"WitchStatic"
+	{
+		"vi"		"Witch: Cố định"
+	}
+
+	"WitchNone"
+	{
+		"vi"		"Witch: Không có"
+	}
+}

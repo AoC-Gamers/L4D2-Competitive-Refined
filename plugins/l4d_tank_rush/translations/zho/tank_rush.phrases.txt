@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"zho"		"{red}Tank{default} 出場，路程分{olive}暫停計算{default}！"
+	}
+
+	"unfreeze"
+	{
+		"zho"		"{red}Tank{default} 死亡，路程分{olive}恢復計算{default}！"
+	}
+
+	"saferoom"
+	{
+		"zho"		"{red}倖存者{default}到達安全室，路程分{olive}恢復計算{default}！"
+	}
+}

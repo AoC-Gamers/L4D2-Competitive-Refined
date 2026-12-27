@@ -1,0 +1,90 @@
+"Phrases"
+{
+	"ModeLoading"
+	{
+		"cze"		"Confogl: Herní režim — Načítání. Za pár sekund se připojte znovu."
+	}
+
+	"MatchLoaded"
+	{
+		"cze"		"{blue}[{default}Confogl{blue}]{default} Herní režim načten!"
+	}
+
+	"ChangingMap"
+	{
+		"#format"	"{1:s}"
+		"cze"		"{blue}[{default}Confogl{blue}]{default} Mapa: {green}{1}{default}!"
+	}
+
+	"RestartingMap"
+	{
+		"cze"		"{blue}[{default}Confogl{blue}]{default} Restartuji mapu!"
+	}
+
+	"ManagerRequired"
+	{
+		"cze"		"{blue}[{default}Confogl{blue}]{default} Požadované pro načítání nebo změnu herního režimu: {olive}plugin_manager.smx{default}."
+	}
+
+	"MatchUnloaded"
+	{
+		"cze"		"{blue}[{default}Confogl{blue}]{default} Herní režim vypnut!"
+	}
+
+	"LoadingProfile"
+	{
+		"#format"	"{1:s}"
+		"cze"		"{blue}[{default}Confogl{blue}]{default} Načítání '{olive}{1}{default}'."
+	}
+
+	"ProfileUsage"
+	{
+		"cze"		"[Confogl] Uveďte konfiguraci a případně mapu."
+	}
+
+	"ProfileNotFound"
+	{
+		"#format"	"{1:s}"
+		"cze"		"[Confogl] Konfigurace nenašla: {1}"
+	}
+
+	"MapNotFound"
+	{
+		"#format"	"{1:s}"
+		"cze"		"[Confogl] Mapa nebyla nalezena: {1}"
+	}
+
+	"LobbyUnreserved"
+	{
+		"cze"		"[Confogl] Rezervace v hale zrušena."
+	}
+
+	"TrackingInactive"
+	{
+		"cze"		"[Confogl] Sledování serverových proměnných je vypnuté."
+	}
+
+	"TrackedCount"
+	{
+		"#format"	"{1:d}"
+		"cze"		"[Confogl] Vynucená nastavení serveru (CVars: {1})"
+	}
+
+	"TrackedValues"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"cze"		"[Confogl] CVar: {1} | Požadovaná hodnota: {2} | Současná hodnota: {3}"
+	}
+
+	"MoreCVars"
+	{
+		"#format"	"{1:s},{2:d}"
+		"cze"		"[Confogl] Zobrazit další nastavení serveru: {1} {2}"
+	}
+
+	"TrackedChanged"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"cze"		"{blue}[{default}Confogl{blue}]{default} Změna nastavení serveru: {green}{1}{default} ({blue}{2}{default} → {blue}{3}{default})"
+	}
+}

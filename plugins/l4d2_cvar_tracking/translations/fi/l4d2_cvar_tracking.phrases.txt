@@ -1,0 +1,112 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"[{olive}CVar Tracking{default}]"
+	}
+
+	"ForbiddenValue"
+	{
+		"fi"		"{olive}%N{default} — Poistettu palvelimesta: {green}%s{default} = %s (%t)."
+	}
+
+	"UnavailableConVar"
+	{
+		"fi"		"{olive}%N{default} — Palvelimesta poistettu %s."
+	}
+
+	"KickForbiddenValue"
+	{
+		"fi"		"Väärä asetus %s = %s"
+	}
+
+	"ExpectedValue"
+	{
+		"fi"		"Odotettu arvo: %s"
+	}
+
+	"AllowedRange"
+	{
+		"fi"		"Sallittu valikoima: %s – %s"
+	}
+
+	"MinimumValue"
+	{
+		"fi"		"Vähimmäismäärä %s"
+	}
+
+	"MaximumValue"
+	{
+		"fi"		"Suurin määrä %s"
+	}
+
+	"KickMissing"
+	{
+		"fi"		"Puuttuva asiakasmuuttuja: %s"
+	}
+
+	"KickProtected"
+	{
+		"fi"		"Suojattu asiakasmuuttuja: %s"
+	}
+
+	"KickNotConVar"
+	{
+		"fi"		"Asiakas raportoi käskyn muuttujan sijasta: %s"
+	}
+
+	"RuleSummary"
+	{
+		"fi"		"Säännöt: %d, %t. Katso konsoli yksityiskohdat."
+	}
+
+	"Enabled"
+	{
+		"fi"		"Käytössä"
+	}
+
+	"Disabled"
+	{
+		"fi"		"Pois käytöstä"
+	}
+
+	"RuleDetails"
+	{
+		"fi"		"%s%s Toiminta: %s"
+	}
+
+	"AddUsage"
+	{
+		"fi"		"Käyttö: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+	}
+
+	"RemoveUsage"
+	{
+		"fi"		"Käyttö: sm_cvar_tracking_remove <cvar>"
+	}
+
+	"RuleExists"
+	{
+		"fi"		"%s — Jo olemassa."
+	}
+
+	"InvalidRule"
+	{
+		"fi"		"Mitätöidyt rajoitukset tai toimenpiteet: %s."
+	}
+
+	"RuleAdded"
+	{
+		"fi"		"Lisätty kunnes lisäosa latautuu uudelleen: %s."
+	}
+
+	"RuleMissing"
+	{
+		"fi"		"Sääntö ei löytynyt: %s."
+	}
+
+	"RuleRemoved"
+	{
+		"fi"		"Poistettu kunnes liitäntä latautuu uudelleen: %s."
+	}
+}

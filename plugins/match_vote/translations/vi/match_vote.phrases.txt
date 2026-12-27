@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"vi"		"{red}Plugin: Tắt{default}"
+	}
+
+	"NoConsole"
+	{
+		"vi"		"Lệnh này không thể được sử dụng từ máy chủ."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"vi"		"Confogl: {red}Không có sẵn{default}."
+	}
+
+	"CedaGame"
+	{
+		"vi"		"Lệnh này bị vô hiệu hóa trong trận đấu ({red}cedapug{default})."
+	}
+
+	"Title_Match"
+	{
+		"vi"		"Chọn chế độ chơi:"
+	}
+
+	"Title_Config"
+	{
+		"vi"		"Lựa chọn %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"vi"		"Không tìm thấy cấu hình cho chế độ này."
+	}
+
+	"NoSpec"
+	{
+		"vi"		"Người xem không thể bắt đầu bỏ phiếu."
+	}
+
+	"MatchLoaded"
+	{
+		"vi"		"Chế độ chơi đã được tải!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"vi"		"Không thể bắt đầu bỏ phiếu. {red}Không đủ cầu thủ{default} ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"vi"		"Confogl — Tải cấu hình '%s'?"
+	}
+
+	"VoteInProgress"
+	{
+		"vi"		"{red}Một cuộc bỏ phiếu đã được tiến hành{default}. Xin hãy chờ: {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"vi"		"Chế độ chơi — Đang tải…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"vi"		"{red}Chưa tải chế độ chơi nào{default}."
+	}
+
+	"PlayersConnecting"
+	{
+		"vi"		"Không thể bắt đầu bỏ phiếu."
+	}
+
+	"Title_OffConfogl"
+	{
+		"vi"		"Khóa Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"vi"		"Confogl — Đang tắt cấu hình…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"vi"		"Confogl — Thay đổi cấu hình → '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"vi"		"Đã đổi chế độ chơi…"
+	}
+
+	"VIPOnly"
+	{
+		"vi"		"{green}1v1{default} — Được dành riêng cho người chơi VIP"
+	}
+
+	"MatchVoteDesc"
+	{
+		"vi"		"Biểu quyết\n{blue}Chế độ chơi{default}: {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"vi"		"Quay lại"
+	}
+
+	"PanelClose"
+	{
+		"vi"		"Thoát"
+	}
+
+	"VIPNotAvailable"
+	{
+		"vi"		"VIP: {red}Chế độ không có sẵn{default}."
+	}
+}

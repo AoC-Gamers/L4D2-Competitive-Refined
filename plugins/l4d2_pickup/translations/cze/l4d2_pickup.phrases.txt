@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"cze"		"{blue}[{default}ItemSwitch{blue}] {default}Přepínám na zbrojní zbraň: {blue}Vypnuto"
+	}
+
+	"SwitchOn"
+	{
+		"cze"		"{blue}[{default}ItemSwitch{blue}] {default}Přepínám na zbrojní zbraň: {blue}Zapnuto"
+	}
+}

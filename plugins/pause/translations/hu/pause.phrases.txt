@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"hu"		"{olive}%N {default}— Teljes betöltés"
+	}
+
+	"PauseCommand"
+	{
+		"hu"		"{olive}%N {blue}— SZÜNET{default}."
+	}
+
+	"PauseAction"
+	{
+		"hu"		"{red}SZÜNET"
+	}
+
+	"PauseDelay"
+	{
+		"hu"		"{blue}SZÜNET{default}: {olive}%d"
+	}
+
+	"ServerPaused"
+	{
+		"hu"		"{default}A szerver leállította a játékot."
+	}
+
+	"ForcePause"
+	{
+		"hu"		"{green}Kényszerített szünet {default}— {blue}Admin {default}({olive}%N{default})"
+	}
+
+	"UnpauseSurvivors"
+	{
+		"hu"		"{olive}%N%s{default} — {blue}%s{default}: Kész."
+	}
+
+	"UnpauseInfected"
+	{
+		"hu"		"{olive}%N%s{default} — {red}%s{default}: Kész."
+	}
+
+	"UnpauseInitiator"
+	{
+		"hu"		"{olive}%N {default}(Szünetet kért): {green}Kész{default}."
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"hu"		"{olive}Mindkét csapat készen áll{default}. {green}Az admin megerősítését várja{default}."
+	}
+
+	"UnreadySurvivors"
+	{
+		"hu"		"{olive}%N%s{default} — {blue}%s{default}: Nem áll készen."
+	}
+
+	"UnreadyInfected"
+	{
+		"hu"		"{olive}%N%s{default} — {red}%s{default}: Nem áll készen."
+	}
+
+	"UnreadyInitiator"
+	{
+		"hu"		"{olive}%N {default}(Szünetet kért): {green}Nem áll készen{default}."
+	}
+
+	"AsInitiator"
+	{
+		"hu"		" {default}({green}Szünetet kért{default})"
+	}
+
+	"ServerResume"
+	{
+		"hu"		"{default}Szerver — A játék folytatódik."
+	}
+
+	"ForceUnpause"
+	{
+		"hu"		"{olive}%N {default}— A játék folytatódik."
+	}
+
+	"PauseLimit"
+	{
+		"hu"		"Minden szünetet kihasználtál."
+	}
+
+	"PauseDeferred"
+	{
+		"hu"		"{red}A szünet akkor kezdődik, ha felsegítették a túlélőt."
+	}
+
+	"PausePreventSpawn"
+	{
+		"hu"		"{red}SZÜNET{default} — Spawn: Kikapcsolva."
+	}
+
+	"PanelShow"
+	{
+		"hu"		"{blue}Panel engedélyezett.{default}"
+	}
+
+	"PanelHide"
+	{
+		"hu"		"{red}Panel letiltva.{default}"
+	}
+
+	"PanelSlots"
+	{
+		"hu"		"▸ Szerver: %s\n▸ Férőhelyek: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"hu"		"▸ %Y-%m-%d - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"hu"		"▸ Csapatok állapota"
+	}
+
+	"RequireAdmin"
+	{
+		"hu"		"->0. Csak admin folytathatja a játékot"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"hu"		"->1. Túlélők: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"hu"		"->1. Túlélők: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"hu"		"->2. Fertőzöttek: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"hu"		"->2. Fertőzöttek: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"hu"		"->0. Szünetet kért: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"hu"		"->0. Szünetet kért: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"hu"		"▸ Szerver · SZÜNET"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"hu"		"▸ Kényszerített szünet → %s (Admin)"
+	}
+
+	"InitiatorPause"
+	{
+		"hu"		"▸ Szünetet kért → %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"hu"		"▸ Időtartam: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"hu"		"Mégse: {olive}!unready{default}"
+	}
+
+	"GameisLive"
+	{
+		"hu"		"Folytatódik a játék!"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"hu"		"{blue}Folytatás{default}: {olive}%d{default}…"
+	}
+
+	"CountdownCancelled"
+	{
+		"hu"		"{olive}%N{default} — Visszaszámlálás megszakítva!"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"hu"		"A nézők nem indulhatnak szavazni."
+	}
+
+	"CallvoteNoExploit"
+	{
+		"hu"		"Most váltottál csapatot, várj pár másodpercet a szavazás előtt."
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"hu"		"Nem távolíthatja el a szervertől az adminisztrátorokat."
+	}
+
+	"PanelPlayers"
+	{
+		"hu"		"▸ Szerver: %s\n▸ Játékosok: %d"
+	}
+
+	"PanelConfig"
+	{
+		"hu"		"▸ Config: %s"
+	}
+
+	"PanelResuming"
+	{
+		"hu"		"▸ Folytatás: %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"hu"		"Túlélők"
+	}
+
+	"SideInfected"
+	{
+		"hu"		"Fertőzöttek"
+	}
+
+	"SideSpectator"
+	{
+		"hu"		"Néző"
+	}
+
+	"SideUnassigned"
+	{
+		"hu"		"Nem megbízott"
+	}
+}

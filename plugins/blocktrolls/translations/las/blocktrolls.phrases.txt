@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"las"		"[{green}!{default}]"
+	}
+
+	"VotingNotEnabled"
+	{
+		"las"		"Puedes votar a partir de los {olive}40 segundos{default} de la ronda."
+	}
+
+	"NotConsoleVote"
+	{
+		"las"		"[!] Entra a la partida para votar."
+	}
+
+	"NotSpectatorVote"
+	{
+		"las"		"Los {olive}espectadores{default} no pueden votar."
+	}
+}

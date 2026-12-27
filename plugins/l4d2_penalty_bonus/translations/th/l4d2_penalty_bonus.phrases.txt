@@ -1,0 +1,31 @@
+"Phrases"
+{
+	"RoundExtra"
+	{
+		"#format"	"{1:i}"
+		"th"		"รอบ {olive}{1}{default} — โบนัสเสริม"
+	}
+
+	"CurrentExtra"
+	{
+		"th"		"โบนัส (+)"
+	}
+
+	"DefibPenalty"
+	{
+		"#format"	"{1:d}"
+		"th"		" (- {green}{1}{default} การลงโทษด้วยเครื่องขับเคลื่อน)"
+	}
+
+	"ExtraSet"
+	{
+		"#format"	"{1:i}"
+		"th"		"โบนัสเสริม: {green}{1}{default}"
+	}
+
+	"ExtraChange"
+	{
+		"#format"	"{1:s},{2:i}"
+		"th"		"โบนัสเสริม: {1}{green}{2}{default}"
+	}
+}

@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pl"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"pl"		"Scavenge — Wybór trybu wyłączony"
+	}
+
+	"GameMode"
+	{
+		"pl"		"To polecenie jest dostępne tylko w Scavenge."
+	}
+
+	"MenuTitle"
+	{
+		"pl"		"Tryb gry:"
+	}
+
+	"ModeNoSupported"
+	{
+		"pl"		"Tryb gry nie obsługiwany"
+	}
+
+	"Error_InvalidMode"
+	{
+		"pl"		"Błąd: Nieważny tryb gry"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"pl"		"Tryb zmieniony na: {blue}{1}{default}"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"pl"		"Zmiana trybu gry → {1}?"
+	}
+
+	"VoteSpect"
+	{
+		"pl"		"Wybór rundy nie może być dokonywany przez widzów."
+	}
+
+	"VoteInProgress"
+	{
+		"pl"		"Głosowanie już trwa."
+	}
+
+	"MatchInProgress"
+	{
+		"pl"		"Nie możesz rozpocząć głosowania podczas meczu."
+	}
+
+	"Usage"
+	{
+		"pl"		"Użycie:"
+	}
+
+	"NoAccess"
+	{
+		"pl"		"Nie masz dostępu do tej komendy."
+	}
+
+	"VotePassed"
+	{
+		"pl"		"Zmiana trybu gry…"
+	}
+}

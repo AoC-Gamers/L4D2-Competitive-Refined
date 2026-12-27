@@ -1,0 +1,128 @@
+"Phrases"
+{
+	"FirstReadyOnly"
+	{
+		"el"		"{blue}[{green}Zone{blue}]{default}: Μπορείς να ξεκινήσεις ψηφοφορία μόνο στο πρώτο ReadyUp του γύρου."
+	}
+
+	"VoteBusy"
+	{
+		"el"		"Η ψηφοφορία δεν είναι διαθέσιμη αυτή τη στιγμή."
+	}
+
+	"FullTeams"
+	{
+		"el"		"{blue}[{green}Zone{blue}]{default}: Και οι δύο ομάδες πρέπει να είναι γεμάτες."
+	}
+
+	"VoteExpired"
+	{
+		"el"		"{blue}[{green}Zone{blue}]{default}: Η ψηφοφορία δεν πέρασε πριν τελειώσει το ReadyUp."
+	}
+
+	"WelcomeHunters"
+	{
+		"el"		"{blue}[{green}Zone{blue}]{default}: Καλώς ήρθατε στο {blue}Zone{green}Hunters{default}."
+	}
+
+	"ModeHint"
+	{
+		"el"		"{blue}[{green}Zone{blue}]{default}: Ψήφισμα για τα όπλα στο chat: {olive}!mode{default}"
+	}
+
+	"HuntersTitle"
+	{
+		"el"		"Hunters vs ???"
+	}
+
+	"WeaponQuestion"
+	{
+		"#format"	"{1:s}"
+		"el"		"Δώστε αυτά τα όπλα στους επιζώντες: {1}?"
+	}
+
+	"WeaponsSet"
+	{
+		"el"		"Επιλεγμένα όπλα επιζώντων!"
+	}
+
+	"MenuPump"
+	{
+		"el"		"Pump Shotgun"
+	}
+
+	"VotePump"
+	{
+		"el"		"Pump Shotguns"
+	}
+
+	"MenuChrome"
+	{
+		"el"		"Chrome Shotgun"
+	}
+
+	"VoteChrome"
+	{
+		"el"		"Chrome Shotguns"
+	}
+
+	"MenuUzi"
+	{
+		"el"		"Uzi"
+	}
+
+	"VoteUzi"
+	{
+		"el"		"Uzis"
+	}
+
+	"MenuSilenced"
+	{
+		"el"		"Silenced Uzi"
+	}
+
+	"VoteSilenced"
+	{
+		"el"		"Silenced Uzis"
+	}
+
+	"MenuScout"
+	{
+		"el"		"Scout"
+	}
+
+	"VoteScout"
+	{
+		"el"		"Scouts"
+	}
+
+	"MenuAWP"
+	{
+		"el"		"AWP"
+	}
+
+	"VoteAWP"
+	{
+		"el"		"AWPs"
+	}
+
+	"MenuGrenade"
+	{
+		"el"		"Αεροβόλο"
+	}
+
+	"VoteGrenade"
+	{
+		"el"		"Αεροβόλο"
+	}
+
+	"MenuDeagle"
+	{
+		"el"		"Deagle"
+	}
+
+	"VoteDeagle"
+	{
+		"el"		"Deagles"
+	}
+}

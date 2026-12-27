@@ -1,0 +1,52 @@
+"Phrases"
+{
+	"TagRage"
+	{
+		"las"		"{red}<{default}Control del Tank{red}>"
+	}
+
+	"Refilled"
+	{
+		"las"		"{green}%N{default} recuperó {olive}toda la barra de control{default}."
+	}
+
+	"RefilledBot"
+	{
+		"las"		"{olive}Barra de control {red}restablecida{default}."
+	}
+
+	"TagSelection"
+	{
+		"las"		"{red}<{default}Selección del Tank{red}>"
+	}
+
+	"YouBecomeTank"
+	{
+		"las"		"¡{green}Te toca {default}jugar de {red}Tank{default}!"
+	}
+
+	"BecomeTank"
+	{
+		"las"		"¡{olive}%N {default}será el {red}Tank{default}!"
+	}
+
+	"TagControl"
+	{
+		"las"		"{green}[{olive}Control del Tank{green}]"
+	}
+
+	"InvalidTarget"
+	{
+		"las"		"{default}No puedes pasarle el Tank a ese jugador."
+	}
+
+	"NoInfected"
+	{
+		"las"		"{olive}%N {default}no está en infectados. No puedes pasarle el Tank."
+	}
+
+	"HintText"
+	{
+		"las"		"Barra de control restablecida"
+	}
+}

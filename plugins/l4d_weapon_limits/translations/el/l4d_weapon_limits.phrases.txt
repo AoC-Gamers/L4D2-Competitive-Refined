@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"el"		"{default}[{olive}Όπλο · Μέγιστο{default}]"
+	}
+
+	"Full"
+	{
+		"el"		"Επιτεύχθηκε όριο ομάδας όπλων: {green}%d{default}!"
+	}
+}

@@ -1,0 +1,27 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sv"		"[{green}!{default}]"
+	}
+
+	"Cvar_Invalid"
+	{
+		"sv"		"Kommando (Invalid / protected): {olive}c_thirdpersonshoulder{default}."
+	}
+
+	"Cvar_Value1"
+	{
+		"sv"		"För att spela in den här i konsolen: {olive}c_thirdpersonshoulder 0{default}."
+	}
+
+	"Cvar_Invalid_Nocolor"
+	{
+		"sv"		"Kommando (Invalid / protected): c_thirdpersonshoulder."
+	}
+
+	"Cvar_Value1_Nocolor"
+	{
+		"sv"		"För att spela in den här i konsolen: c_thirdpersonshoulder 0."
+	}
+}

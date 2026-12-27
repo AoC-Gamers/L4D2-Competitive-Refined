@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"zho"		"已停用清道夫回合數調整。"
+	}
+
+	"IsScavengeMode"
+	{
+		"zho"		"此命令僅限清道夫模式。"
+	}
+
+	"RoundsEquals"
+	{
+		"zho"		"回合數已經是%d"
+	}
+
+	"GameMode"
+	{
+		"zho"		"此命令僅限清道夫模式。"
+	}
+
+	"InvalidRounds"
+	{
+		"zho"		"無效的回合數，必須是1、3或5"
+	}
+
+	"VoteSpect"
+	{
+		"zho"		"旁觀者不能參與回合數投票。"
+	}
+
+	"VoteInProgress"
+	{
+		"zho"		"已經有一個投票正在進行中"
+	}
+
+	"MatchInProgress"
+	{
+		"zho"		"比賽進行中，不能開始投票"
+	}
+
+	"Question"
+	{
+		"zho"		"將回合數更改為%d？"
+	}
+
+	"VotePassed"
+	{
+		"zho"		"更改回合數..."
+	}
+
+	"MatchRestarted"
+	{
+		"zho"		"比賽將在 {blue}%d{default} 秒後重新開始。"
+	}
+}

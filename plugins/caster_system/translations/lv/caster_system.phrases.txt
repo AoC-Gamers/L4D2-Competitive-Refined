@@ -1,0 +1,307 @@
+"Phrases"
+{
+	"Prefix"
+	{
+		"lv"		"{blue}[{default}Caster{blue}]{default}"
+	}
+
+	"Use"
+	{
+		"lv"		"Lietošana"
+	}
+
+	"ForbidAddons"
+	{
+		"lv"		"Komentētāju papildinājumi: {green}Izslēgts{default}."
+	}
+
+	"AllowAddons"
+	{
+		"lv"		"Komentētāju papildinājumi: {green}Ieslēgts{default}."
+	}
+
+	"Reconnect"
+	{
+		"lv"		"Savienošanās ar serveri 3 s."
+	}
+
+	"CasterReconnect"
+	{
+		"lv"		"Atjaunot pieslēgumu, lai piemērotu jaunus komentētāju iestatījumus."
+	}
+
+	"CasterPlay"
+	{
+		"lv"		"Pirms atskaites izlasiet komentētāja režīmu."
+	}
+
+	"UseNoCast"
+	{
+		"lv"		"Atstājiet komentētāja režīmu: {green}!uncast{default}"
+	}
+
+	"AuthIdError"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Steam konta ID nav derīgs ({1}). Pagaidiet, kamēr spēlētājs pabeigs pieslēgšanu."
+	}
+
+	"CasterFound"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Jau reģistrēts kā komentētājs: {1}"
+	}
+
+	"CasterReg"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Reģistrēts kā komentētājs: {1}"
+	}
+
+	"CasterRegFrom"
+	{
+		"#format"	"{1:N}"
+		"lv"		"Administrators reģistrēja tevi kā komentētāju ({1})."
+	}
+
+	"CasterRegError"
+	{
+		"#format"	"{1:d}"
+		"lv"		"Nav iespējams reģistrēt šo komentētāju (AccountID: {1})."
+	}
+
+	"WhitelistFound"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Jau atļauts komentēt: {1}"
+	}
+
+	"WhitelistReg"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Pielikts pilnvaroto komentētāju sarakstā: {1}"
+	}
+
+	"WhitelistRegFrom"
+	{
+		"#format"	"{1:N}"
+		"lv"		"Administrators jūs pievienojis autorizētu komentētāju sarakstam ({1})."
+	}
+
+	"WhitelistRegError"
+	{
+		"#format"	"{1:d}"
+		"lv"		"Nav iespējams atļaut šo komentatoru (AccountID: {1})."
+	}
+
+	"MenuPlayersList"
+	{
+		"lv"		"Izvēlieties spēlētāju reģistrēties:"
+	}
+
+	"ListPrinted"
+	{
+		"lv"		"Saraksts tika nosūtīts uz jūsu konsolu."
+	}
+
+	"CasterReset"
+	{
+		"lv"		"Komentētāju saraksts ir izslēgts."
+	}
+
+	"CasterNoFound"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Nav reģistrēts kā komentētājs: {1}"
+	}
+
+	"CasterRemove"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Izņemts no komentētāju saraksta: {1}"
+	}
+
+	"CasterRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"lv"		"Administrators tevi izdzēš no komentētāju saraksta ({1})."
+	}
+
+	"CasterRemoveError"
+	{
+		"#format"	"{1:d}"
+		"lv"		"Nav iespējams atcelt šo komentatoru (AccountID: {1})."
+	}
+
+	"WhitelistNoFound"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Nav atļautu komentētāju sarakstā: {1}"
+	}
+
+	"WhitelistRemove"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Izņemts no pilnvaroto komentētāju saraksta: {1}"
+	}
+
+	"WhitelistRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"lv"		"Administrators ir izņemis tevi no autorizētu komentētāju saraksta ({1})."
+	}
+
+	"WhitelistRemoveError"
+	{
+		"#format"	"{1:d}"
+		"lv"		"Nav iespējams atsaukt atļauju komentēt (AccountID: {1})."
+	}
+
+	"MenuCastersList"
+	{
+		"lv"		"Izvēliet komentatoru:"
+	}
+
+	"MenuWhitelistList"
+	{
+		"lv"		"Izvēlieties spēlētāju, ko izņem no saraksta:"
+	}
+
+	"NoTargetsToRemove"
+	{
+		"lv"		"Nav spēlētāju, kas būtu jāiznīcina."
+	}
+
+	"WhitelistReset"
+	{
+		"lv"		"Atļaujošu komentētāju saraksts ir atcelts."
+	}
+
+	"SelfRegNoAdmin"
+	{
+		"lv"		"Tikai administratori var reģistrēt citus spēlētājus par komentatoriem."
+	}
+
+	"SelfRegDisabled"
+	{
+		"lv"		"Komentētāji nevar reģistrēties."
+	}
+
+	"WhitelistEmpty"
+	{
+		"lv"		"Atļaujošu komentētāju saraksts ir tukšs."
+	}
+
+	"SelfRegWhitelistNotFound"
+	{
+		"lv"		"Tikai pilnvaroti komentētāji var reģistrēties."
+	}
+
+	"SelfRegCasterFound"
+	{
+		"lv"		"Jūs jau esat reģistrēts kā komentētājs."
+	}
+
+	"SelfRegSuccess"
+	{
+		"lv"		"Jūs tagad esat reģistrēts kā komentētājs."
+	}
+
+	"CasterEmpty"
+	{
+		"lv"		"Komentētāju saraksts ir tukšs."
+	}
+
+	"UnRegCasterNonAdmin"
+	{
+		"lv"		"Tikai administratori var izņemt citus komentārus. Atstājiet komentētāja režīmu: !uncast"
+	}
+
+	"KickSpecsAdmin"
+	{
+		"#format"	"{1:N}"
+		"lv"		"Skatītāji, ko atcēla administrators: {1}."
+	}
+
+	"KickSpecsConsole"
+	{
+		"lv"		"Serveri noņem skatītājus."
+	}
+
+	"KickSpecsVoteSpec"
+	{
+		"lv"		"Skatītāji nevar balsot par citu skatītāju izņemšanu."
+	}
+
+	"VoteInProgress"
+	{
+		"lv"		"Balsošana jau notiek."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"lv"		"Laiks līdz nākamajam balsojumam: {1} s."
+	}
+
+	"KickSpecsVoteTitle"
+	{
+		"lv"		"Noņemt visus skatītājus bez administratora, komentatora vai skatītāju imunitātes?"
+	}
+
+	"KickSpecsVoteSuccess"
+	{
+		"lv"		"Skatītāji tiks izņemti no servera."
+	}
+
+	"KickSpecsReason"
+	{
+		"lv"		"Administrators vai veiksmīgs balsojums atcēla skatītājus."
+	}
+
+	"MenuActive"
+	{
+		"lv"		"Aktīvi komentētāji"
+	}
+
+	"MenuAllowed"
+	{
+		"lv"		"Autorisēti komentētāji"
+	}
+
+	"MenuRegister"
+	{
+		"lv"		"Reģistrēt"
+	}
+
+	"MenuAllow"
+	{
+		"lv"		"Pievieno sarakstam"
+	}
+
+	"MenuList"
+	{
+		"lv"		"Parādiet sarakstu"
+	}
+
+	"MenuRemove"
+	{
+		"lv"		"Izņemt"
+	}
+
+	"MenuClear"
+	{
+		"lv"		"Notīrīt sarakstu"
+	}
+
+	"CasterTarget"
+	{
+		"lv"		"<#userid|nosaukums|SteamID>"
+	}
+
+	"ListCount"
+	{
+		"#format"	"{1:d}"
+		"lv"		"Kopējais: {1}"
+	}
+}

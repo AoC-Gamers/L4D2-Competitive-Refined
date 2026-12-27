@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"las"		"{default}[{green}8Ball{default}]"
+	}
+
+	"Usage"
+	{
+		"las"		"Uso: !8ball <pregunta>"
+	}
+
+	"Asked"
+	{
+		"las"		"{teamcolor}%N{default} preguntó: {olive}%s{default}"
+	}
+
+	"WithYes"
+	{
+		"las"		"¡Yo digo que {olive}sí{default}!"
+	}
+
+	"WithNo"
+	{
+		"las"		"¡Yo digo que {red}no{default}!"
+	}
+
+	"Yikes"
+	{
+		"las"		"Uf... ¡{red}No{default}!"
+	}
+
+	"Sure"
+	{
+		"las"		"Mmm... ¿{olive}Por qué no{default}?"
+	}
+
+	"AbsolutelyNot"
+	{
+		"las"		"Jajaja, ¡{red}ni de broma{default}!"
+	}
+
+	"Yeah"
+	{
+		"las"		"¿Sabes qué? ¡{olive}Sí{default}!"
+	}
+}

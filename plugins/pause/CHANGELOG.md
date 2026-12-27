@@ -1,5 +1,9 @@
 # Pause plugin changelog
 
+## 6.12.12 — 2026-12-26
+
+- Add 27 languages for all 50 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 6.12.11 — 2026-12-26
 
 - Distinguish the pause initiator, team readiness and the countdown to resume play. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.

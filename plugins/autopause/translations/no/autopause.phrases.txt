@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"Unpausing"
+	{
+		"no"		"{blue}[{default}AutoPause{blue}] {default}Alle spillerne er tilbake. {blue}Spillet fortsetter{default}."
+	}
+
+	"Waiting"
+	{
+		"#format"	"{1:i},{2:t}"
+		"no"		"{blue}[{default}AutoPause{blue}] {default}Venter på spillere: {olive}{1} {default}{2}"
+	}
+
+	"PlayerDisconnected"
+	{
+		"#format"	"{1:N}"
+		"no"		"{blue}[{default}AutoPause{blue}] {olive}{1} {default}— Koblet fra."
+	}
+
+	"players"
+	{
+		"no"		"Spillere"
+	}
+
+	"player"
+	{
+		"no"		"Spiller"
+	}
+
+	"PanelInfected"
+	{
+		"no"		"Smittede"
+	}
+
+	"PanelSurvivors"
+	{
+		"no"		"Overlevende"
+	}
+
+	"PanelTrigger"
+	{
+		"no"		"▸ Automatisk pause\nSpiller: %s (%s)"
+	}
+
+	"PanelWaitingPlayer"
+	{
+		"no"		"Å koble igjen: %s"
+	}
+
+	"PanelWaitingTeam"
+	{
+		"no"		"Venter på teamet: %s"
+	}
+
+	"PanelPending"
+	{
+		"no"		"Venter på spillere: %d"
+	}
+}

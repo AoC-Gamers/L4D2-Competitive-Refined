@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"zho"		"本圖不支援投票修改 Boss 重生點。"
+	}
+
+	"Available"
+	{
+		"zho"		"只能在準備階段（ReadyUp）投票修改 Boss 重生點。"
+	}
+
+	"FirstRound"
+	{
+		"zho"		"只能在本圖第一回合投票修改 Boss 重生點。"
+	}
+
+	"NotAvailableForSpec"
+	{
+		"zho"		"旁觀者不能參與 Boss 重生點投票。"
+	}
+
+	"CannotBeCalled"
+	{
+		"zho"		"暫時無法發起 Boss 重生點投票。"
+	}
+
+	"Usage"
+	{
+		"zho"		"用法: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"zho"		"輸入 {blue}0{default} {olive}停用生成{default}，輸入 {blue}-1{default} {olive}保持不變{default}。"
+	}
+
+	"Invalid"
+	{
+		"zho"		"生成進度{olive}無效{default}。"
+	}
+
+	"TankStatic"
+	{
+		"zho"		"本圖的 Tank 重生點固定，無法更改。"
+	}
+
+	"WitchStatic"
+	{
+		"zho"		"本圖的 Witch 重生點固定，無法更改。"
+	}
+
+	"TankBanned"
+	{
+		"zho"		"此進度{blue}禁止{default}生成 Tank。"
+	}
+
+	"WitchBanned"
+	{
+		"zho"		"此進度{blue}禁止{default}生成 Witch。"
+	}
+
+	"SetBosses"
+	{
+		"zho"		"重生點：Tank %s，Witch %s？"
+	}
+
+	"SetTank"
+	{
+		"zho"		"Tank 設為 %s，停用 Witch？"
+	}
+
+	"SetOnlyTank"
+	{
+		"zho"		"Tank 重生點設為 %s？"
+	}
+
+	"SetWitch"
+	{
+		"zho"		"停用 Tank，Witch 設為 %s？"
+	}
+
+	"SetOnlyWitch"
+	{
+		"zho"		"Witch 重生點設為 %s？"
+	}
+
+	"SetBossesDisabled"
+	{
+		"zho"		"停用 Tank 和 Witch？"
+	}
+
+	"SetTankDisabled"
+	{
+		"zho"		"停用 Tank？"
+	}
+
+	"SetWitchDisabled"
+	{
+		"zho"		"停用 Witch？"
+	}
+
+	"OnlyReadyUp"
+	{
+		"zho"		"只能在準備階段（ReadyUp）設定重生點。"
+	}
+
+	"SettingBoss"
+	{
+		"zho"		"正在設定 Boss 重生點……"
+	}
+
+	"SettingTank"
+	{
+		"zho"		"正在設定 Tank 重生點……"
+	}
+
+	"SettingWitch"
+	{
+		"zho"		"正在設定 Witch 重生點……"
+	}
+
+	"SettingBossDisabled"
+	{
+		"zho"		"正在停用 Boss……"
+	}
+
+	"CommandNotAvailable"
+	{
+		"zho"		"此命令在本圖不可用。"
+	}
+
+	"TankSpawnStatic"
+	{
+		"zho"		"本圖的 Tank 重生點固定，無法更改。"
+	}
+
+	"PercentageInvalid"
+	{
+		"zho"		"生成進度{blue}無效{default}。"
+	}
+
+	"Percentagebanned"
+	{
+		"zho"		"此進度{blue}禁止{default}生成。"
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"zho"		"管理員 {blue}{2}{default} 已將 Tank 重生點設為 {olive}{1}%{default}。"
+	}
+
+	"WitchSpawnStatic"
+	{
+		"zho"		"本圖的 Witch 重生點固定，無法更改。"
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"zho"		"管理員 {blue}{2}{default} 已將 Witch 重生點設為 {olive}{1}%{default}。"
+	}
+
+	"VoteInGame"
+	{
+		"zho"		"[Boss Vote] 只有遊戲內的玩家才能使用此命令。"
+	}
+}

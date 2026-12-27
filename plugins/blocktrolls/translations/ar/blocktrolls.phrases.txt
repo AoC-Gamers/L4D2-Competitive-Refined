@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ar"		"[{green}!{default}]"
+	}
+
+	"VotingNotEnabled"
+	{
+		"ar"		"يبدأ التصويت بعد {olive}40 s{default}."
+	}
+
+	"NotConsoleVote"
+	{
+		"ar"		"[!] انضم إلى اللعبة للتصويت."
+	}
+
+	"NotSpectatorVote"
+	{
+		"ar"		"{olive}المشاهدون لا يستطيعون التصويت{default}."
+	}
+}

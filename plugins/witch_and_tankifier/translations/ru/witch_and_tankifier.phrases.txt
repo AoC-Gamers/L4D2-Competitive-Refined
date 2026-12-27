@@ -1,0 +1,34 @@
+"Phrases"
+{
+	"CoopSlot"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ru"		"[Tankifier] Coop · Tank #{1} | Порог: {2}"
+	}
+
+	"NoCoopDecision"
+	{
+		"ru"		"[Tankifier] Coop · Tank — Решение не принято"
+	}
+
+	"ProfilerUsage"
+	{
+		"ru"		"[SM] Использование: sm_tank_witch_debug_profiler <Повторения>"
+	}
+
+	"RulesReloaded"
+	{
+		"ru"		"[Tankifier] Правила перезагружены для следующей корректировки (flow)."
+	}
+
+	"RulesMissing"
+	{
+		"ru"		"[Tankifier] Versus — Не загружены пользовательские правила. Проверьте путь и журнал сервера."
+	}
+
+	"CoopRoster"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:d},{9:d}"
+		"ru"		"[Tankifier] Игроки {1}, Индекс {2}. Следующий: {3}{4}{5} (После Tank {6}{7}{8}), Порог: {9}"
+	}
+}

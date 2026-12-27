@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sk"		"{red}[{default}Tank Rage{red}]{default}"
+	}
+
+	"SurvivorsRunBack"
+	{
+		"sk"		"Tank — Preživší ustúpili: {olive}%i{green}%%{default} → Ovládanie ⏸: {olive}%0.1f {green}s{default}."
+	}
+}

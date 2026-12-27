@@ -1,0 +1,1479 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"[{olive}Skill{default}]"
+	}
+
+	"Tag1"
+	{
+		"th"		"[{olive}★{default}]"
+	}
+
+	"SkillsSummaryHeader"
+	{
+		"#format"	"{1:s}"
+		"th"		"ทักษะบนแผนที่นี้ — {olive}{1}{default}:"
+	}
+
+	"SkillsSummaryEmpty"
+	{
+		"#format"	"{1:s}"
+		"th"		"ไม่มีทักษะที่บันทึกไว้บนแผนที่นี้ — {olive}{1}{default}."
+	}
+
+	"SkillsComparableTableUnavailable"
+	{
+		"th"		"ไม่มีการเปรียบเทียบสําหรับทีมงานนี้."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"th"		"ข้อมูลถูกส่งไปยังคอนโซลของคุณ."
+	}
+
+	"SkillsStatsUsage"
+	{
+		"th"		"วิธีใช้: sm_skills_stats <surv|infect|all>"
+	}
+
+	"SkillsLabelSkeet"
+	{
+		"th"		"Skeet"
+	}
+
+	"SkillsLabelSkeetMelee"
+	{
+		"th"		"Skeet-Melee"
+	}
+
+	"SkillsLabelDeadstop"
+	{
+		"th"		"Deadstop"
+	}
+
+	"SkillsLabelPop"
+	{
+		"th"		"Pop"
+	}
+
+	"SkillsLabelLevel"
+	{
+		"th"		"Level"
+	}
+
+	"SkillsLabelCrown"
+	{
+		"th"		"Crown"
+	}
+
+	"SkillsLabelTongueCut"
+	{
+		"th"		"TongueCut"
+	}
+
+	"SkillsLabelSelfClear"
+	{
+		"th"		"SelfClear"
+	}
+
+	"SkillsLabelInstaKill"
+	{
+		"th"		"InstaKill"
+	}
+
+	"SkillsLabelDeathSetup"
+	{
+		"th"		"DeathSetup"
+	}
+
+	"SkillsLabelPinClear"
+	{
+		"th"		"PinClear"
+	}
+
+	"SkillsLabelBHop"
+	{
+		"th"		"BHop"
+	}
+
+	"SkillsLabelHunterHighPounce"
+	{
+		"th"		"HunterHP"
+	}
+
+	"SkillsLabelJockeyHighLeap"
+	{
+		"th"		"JockeyHL"
+	}
+
+	"SkillsLabelVomit"
+	{
+		"th"		"Vomit"
+	}
+
+	"SkillsLabelCarAlarm"
+	{
+		"th"		"CarAlarm"
+	}
+
+	"SkillsLabelRockSkeet"
+	{
+		"th"		"Skeet-Rock"
+	}
+
+	"SkillsLabelBowl"
+	{
+		"th"		"Bowl"
+	}
+
+	"SkillsLabelJumpStop"
+	{
+		"th"		"JumpStop"
+	}
+
+	"SkillsLabelJockeySkeetMelee"
+	{
+		"th"		"JockeySM"
+	}
+
+	"SkillsLabelJockeySkeet"
+	{
+		"th"		"JockeySkeet"
+	}
+
+	"ShoveAttempt"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+	}
+
+	"SkeetSingleShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), ช่วยโดย {olive}{5}{blue}."
+	}
+
+	"SkeetMultiShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), ช่วยโดย {olive}{5}{blue}."
+	}
+
+	"SkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"SkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}สมบูรณ์แบบ{blue})."
+	}
+
+	"SkeetMeleeStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"SkeetMeleeStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"th"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), ช่วยโดย {olive}{4}{blue}."
+	}
+
+	"HunterSkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}สมบูรณ์แบบ{blue})."
+	}
+
+	"HunterSkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"th"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), ช่วยโดย {olive}{5}{blue}."
+	}
+
+	"HunterSkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"th"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), ช่วยโดย {olive}{5}{blue}."
+	}
+
+	"PerfectSkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}สมบูรณ์แบบ{blue})."
+	}
+
+	"PerfectSkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}สมบูรณ์แบบ{blue})."
+	}
+
+	"HunterDeadstop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+	}
+
+	"HunterHighPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"th"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, ความสูง: {green}{4}{red})."
+	}
+
+	"HunterIncapPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"th"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — เป้าหมายถูกยิงแล้ว {red}({green}{3} Dmg{red}, ความสูง: {green}{4}{red})."
+	}
+
+	"JockeyHighLeap"
+	{
+		"#format"	"{1:s},{2:s},{3:.0f}"
+		"th"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(ความสูง: {green}{3}{red})."
+	}
+
+	"SmokerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {red}→ {olive}{2} {red}(ห้อยขอบ)"
+	}
+
+	"JockeyLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {red}→ {olive}{2} {red}(ห้อยขอบ)"
+	}
+
+	"JockeyJumpStop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}สมบูรณ์แบบ{blue})."
+	}
+
+	"JockeySkeet"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}สมบูรณ์แบบ{blue})."
+	}
+
+	"JockeySkeetAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), ช่วยโดย {olive}{4}{blue}."
+	}
+
+	"JockeySkeetHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"th"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), ช่วยโดย {olive}{4}{blue}."
+	}
+
+	"JockeySkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}สมบูรณ์แบบ{blue})."
+	}
+
+	"JockeySkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"th"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), ช่วยโดย {olive}{5}{blue}."
+	}
+
+	"JockeySkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"th"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"th"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), ช่วยโดย {olive}{5}{blue}."
+	}
+
+	"SpecialPinClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, ช่วยชีวิต: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearShove"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, ช่วยชีวิต: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"th"		"{olive}{1} {blue}สังหาร → {olive}{2} {blue}({green}{3}{blue}), ช่วยชีวิต: {olive}{4}{blue}."
+	}
+
+	"SpecialPinClearKillHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"th"		"{olive}{1} {blue}สังหาร → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), ช่วยชีวิต: {olive}{4}{blue}."
+	}
+
+	"SmokerSpecialPinClearShot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"{olive}{1} {blue}→ {green}Clear {blue}(ยิง) → {olive}{2} {blue}| ช่วยชีวิต: {olive}{3}{blue}."
+	}
+
+	"SmokerSpecialPinClearCut"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"{olive}{1} {blue}→ {green}Clear {blue}(ตัด) → {olive}{2} {blue}| ช่วยชีวิต: {olive}{3}{blue}."
+	}
+
+	"SmokerTongueCut"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerTongueCutShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(ยิง)."
+	}
+
+	"SmokerTongueCutWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"th"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"SmokerSelfClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"th"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearKillAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"th"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), ช่วยโดย {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"th"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"th"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), ช่วยโดย {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearShove"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerSelfClearShoveAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, ช่วยโดย {olive}{3}{blue}."
+	}
+
+	"BoomerPopBot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, ช่วยโดย {olive}{3}{blue}."
+	}
+
+	"BoomerPopBotHeadshot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, ช่วยโดย {olive}{3}{blue}."
+	}
+
+	"BoomerPopPlayer"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"th"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, ช่วยโดย {olive}{4}{blue}."
+	}
+
+	"BoomerPopPlayerHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"th"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, ช่วยโดย {olive}{4}{blue}."
+	}
+
+	"BoomerVomitLandedSingle"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{olive}{1} {red}— ผู้รอดชีวิต · Bile: {green}{2}{red}."
+	}
+
+	"BoomerVomitLandedMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{olive}{1} {red}— ผู้รอดชีวิต · Bile: {green}{2}{red}."
+	}
+
+	"ChargerLevel"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+	}
+
+	"ChargerLevelClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, ช่วยชีวิต: {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, ช่วยโดย {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"th"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, ช่วยชีวิต: {olive}{3}{blue}, ช่วยโดย {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"ChargerLevelStatClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"th"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), ช่วยชีวิต: {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"th"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), ช่วยโดย {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
+		"th"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), ช่วยชีวิต: {olive}{4}{blue}, ช่วยโดย {olive}{5}{blue}."
+	}
+
+	"ChargerLevelPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}สมบูรณ์แบบ{blue})."
+	}
+
+	"ChargerLevelPerfectClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, ช่วยชีวิต: {olive}{3}{blue} ({green}สมบูรณ์แบบ{blue})."
+	}
+
+	"ChargerBowl"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+	}
+
+	"ChargerBowlPair"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"ChargerBowlTeam"
+	{
+		"#format"	"{1:s}"
+		"th"		"{olive}{1} {green}Bowl {blue}→ {green}ทีมงานทั้งหมด{blue}."
+	}
+
+	"ChargerClawSummary"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"th"		"{olive}{1} {blue}— กรงเล็บ · ยิงโดน: {green}{2} {blue}| {olive}{3}{blue}."
+	}
+
+	"SkillAssistSuffix"
+	{
+		"#format"	"{1:s}"
+		"th"		"{blue}, ช่วยโดย {olive}{1}{blue}."
+	}
+
+	"ChargerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {red}→ {olive}{2} {red}(ห้อยขอบ)"
+	}
+
+	"ChargerDeathSetupIncap"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+	}
+
+	"TankLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {red}→ {olive}{2} {red}(ห้อยขอบ)"
+	}
+
+	"CarAlarmTriggered"
+	{
+		"#format"	"{1:s}"
+		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ{blue}."
+	}
+
+	"CarAlarmHit"
+	{
+		"#format"	"{1:s}"
+		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(ผลลัพธ์)."
+	}
+
+	"CarAlarmHitAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(ผลลัพธ์) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmHitIndirect"
+	{
+		"#format"	"{1:s}"
+		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(ผลกระทบโดยตรง)."
+	}
+
+	"CarAlarmHitForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(ผลกระทบโดยตรง) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouched"
+	{
+		"#format"	"{1:s}"
+		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(ติดต่อ)."
+	}
+
+	"CarAlarmTouchedAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(ติดต่อ) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouchedIndirect"
+	{
+		"#format"	"{1:s}"
+		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(การติดต่อโดยตรง)."
+	}
+
+	"CarAlarmTouchedForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(การติดต่อโดยตรง) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosion"
+	{
+		"#format"	"{1:s}"
+		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(Explosion)."
+	}
+
+	"CarAlarmExplosionAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(Explosion) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosionIndirect"
+	{
+		"#format"	"{1:s}"
+		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(การระเบิดโดยตรง)."
+	}
+
+	"CarAlarmExplosionForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}(การระเบิดโดยตรง) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmBoomer"
+	{
+		"#format"	"{1:s}"
+		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}← {olive}Boomer{blue}."
+	}
+
+	"CarAlarmBoomerAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {blue}— {green}สัญญาณกันขโมยรถ {blue}← {olive}{2}{blue}."
+	}
+
+	"BunnyHopStreakSingle"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"th"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| ความเร็ว: {green}{3}{blue}."
+	}
+
+	"BunnyHopStreakMulti"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"th"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| ความเร็ว: {green}{3}{blue}."
+	}
+
+	"WitchCrown"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+	}
+
+	"WitchCrownPerfect"
+	{
+		"#format"	"{1:s}"
+		"th"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}สมบูรณ์แบบ{blue})."
+	}
+
+	"WitchCrownAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), ช่วยโดย {olive}{3}{blue}."
+	}
+
+	"TankRockSkeet"
+	{
+		"#format"	"{1:s}"
+		"th"		"{olive}{1} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockSkeetMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockHit"
+	{
+		"#format"	"{1:s}"
+		"th"		"{olive}{1} {red}— โดนหิน (Tank)."
+	}
+
+	"TankRockHitMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{olive}{1} {red}— โดนหิน (Tank): {green}×{2}{red}."
+	}
+
+	"SpecialInfectedKillLead"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"{olive}{1} {blue}← {olive}{2} {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillLeadHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"{olive}{1} {blue}← {olive}{2} {green}Headshot {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillAssistHead"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{blue}, ช่วยเหลือ: {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"SpecialInfectedKillAssistTail"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{blue}, {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"BossTankHealthRemaining"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{blue}Tank {default}({olive}{1}{default}) — พลังชีวิตที่เหลือ: {green}{2}{default} HP."
+	}
+
+	"BossTankHealthRemainingTime"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"th"		"{blue}Tank {default}({olive}{1}{default}) — พลังชีวิตที่เหลือ: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+	}
+
+	"BossTankHealthRemainingTimeRocks"
+	{
+		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
+		"th"		"{blue}Tank {default}({olive}{1}{default}) — พลังชีวิตที่เหลือ: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}ก้อนหิน {green}{4}/{5}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitle"
+	{
+		"#format"	"{1:s}"
+		"th"		"{blue}ความเสียหาย {default}→ {blue}Tank {default}({olive}{1}{default}):"
+	}
+
+	"BossTankDamageTitleTime"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"{blue}ความเสียหาย {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitleTimeRocks"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"th"		"{blue}ความเสียหาย {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}ก้อนหิน {green}{3}/{4}{blue}]{default}:"
+	}
+
+	"BossWitchHealthRemaining"
+	{
+		"#format"	"{1:d}"
+		"th"		"{blue}Witch — พลังชีวิตที่เหลือ: {green}{1}{blue} HP."
+	}
+
+	"BossWitchHealthRemainingIncap"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"{red}Witch → {olive}{1}{red} (Incap) | พลังชีวิตที่เหลือ: {green}{2}{red} HP."
+	}
+
+	"BossWitchDamageTitle"
+	{
+		"th"		"{blue}ความเสียหาย → Witch:"
+	}
+
+	"BossDamageEntry"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"th"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3}"
+	}
+
+	"BossDamageEntryRockSkeet"
+	{
+		"#format"	"{1:d},{2:d},{3:s},{4:d}"
+		"th"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {blue}[{green}Skeet-Rock {4}{blue}]"
+	}
+
+	"BossDamageEntryCrown"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"th"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {green}(Crown){default}"
+	}
+
+	"BossWitchDamageCombined"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"th"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {green}{3}"
+	}
+
+	"BossWitchDamageCombinedName"
+	{
+		"th"		"ผู้รอดชีวิตอื่นๆ"
+	}
+
+	"WitchKilledByTank"
+	{
+		"#format"	"{1:s}"
+		"th"		"{blue}Tank {default}({olive}{1}{default}) — สังหาร → {olive}Witch{blue}."
+	}
+
+	"WitchKilledByWorld"
+	{
+		"th"		"{olive}Witch {blue}— เสียชีวิตจากความเสียหายต่อสิ่งแวดล้อม."
+	}
+
+	"SurvivorSkills"
+	{
+		"th"		"ทักษะ -- ผู้รอดชีวิต"
+	}
+
+	"InfectedSkills"
+	{
+		"th"		"ทักษะ -- ผู้ติดเชื้อ"
+	}
+
+	"SkillsModeContext"
+	{
+		"#format"	"{1:s},{2:s}"
+		"th"		"รูปแบบ: {1} | เนื้อหา: {2}"
+	}
+
+	"SkillsMode"
+	{
+		"#format"	"{1:s}"
+		"th"		"รูปแบบ: {1}"
+	}
+
+	"SkillsMetric"
+	{
+		"th"		"Stat"
+	}
+
+	"SkillsAI"
+	{
+		"th"		"AI"
+	}
+
+	"MetricSkeets"
+	{
+		"th"		"Skeets"
+	}
+
+	"MetricSkeetPerfect"
+	{
+		"th"		"SkeetPerfect"
+	}
+
+	"MetricSkeetMelees"
+	{
+		"th"		"SkeetMelees"
+	}
+
+	"MetricDeadstops"
+	{
+		"th"		"Deadstops"
+	}
+
+	"MetricJockeyJumpStops"
+	{
+		"th"		"JockeyJumpStops"
+	}
+
+	"MetricJockeySkeetMelees"
+	{
+		"th"		"JockeySkeetMelees"
+	}
+
+	"MetricJockeySkeets"
+	{
+		"th"		"JockeySkeets"
+	}
+
+	"MetricTongueCuts"
+	{
+		"th"		"TongueCuts"
+	}
+
+	"MetricSmokerClears"
+	{
+		"th"		"SmokerClears"
+	}
+
+	"MetricSpecialClears"
+	{
+		"th"		"SpecialClears"
+	}
+
+	"MetricBoomerPops"
+	{
+		"th"		"BoomerPops"
+	}
+
+	"MetricChargerLevels"
+	{
+		"th"		"ChargerLevels"
+	}
+
+	"MetricLevelPerfect"
+	{
+		"th"		"LevelPerfect"
+	}
+
+	"MetricWitchCrowns"
+	{
+		"th"		"WitchCrowns"
+	}
+
+	"MetricTankRockSkeets"
+	{
+		"th"		"TankRockSkeets"
+	}
+
+	"MetricBunnyHopStreaks"
+	{
+		"th"		"BunnyHopStreaks"
+	}
+
+	"MetricCarAlarms"
+	{
+		"th"		"สัญญาณกันขโมยรถ"
+	}
+
+	"MetricSpecialInfectedKills"
+	{
+		"th"		"SI · สังหาร"
+	}
+
+	"MetricHunterPounces"
+	{
+		"th"		"HunterPounces"
+	}
+
+	"MetricHunterPounceBest"
+	{
+		"th"		"Hunter · Best"
+	}
+
+	"MetricJockeyPounces"
+	{
+		"th"		"JockeyPounces"
+	}
+
+	"MetricJockeyPounceBest"
+	{
+		"th"		"Jockey · Best"
+	}
+
+	"MetricJockeyLedgeHangs"
+	{
+		"th"		"Jockey · ขอบ"
+	}
+
+	"MetricSmokerLedgeHangs"
+	{
+		"th"		"Smoker · ขอบ"
+	}
+
+	"MetricBoomerVomit"
+	{
+		"th"		"Boomer · Bile"
+	}
+
+	"MetricBoomerVomitTargets"
+	{
+		"th"		"Boomer · เป้าหมาย"
+	}
+
+	"MetricBoomerVomitPerfect"
+	{
+		"th"		"สมบูรณ์แบบ"
+	}
+
+	"MetricBoomerVomitBest"
+	{
+		"th"		"Boomer · Best"
+	}
+
+	"MetricChargerInstaKills"
+	{
+		"th"		"ChargerInstaKills"
+	}
+
+	"MetricChargerDeathSetups"
+	{
+		"th"		"ChargerDeathSetups"
+	}
+
+	"MetricChargerLedgeHangs"
+	{
+		"th"		"Charger · ขอบ"
+	}
+
+	"MetricChargerBowls"
+	{
+		"th"		"ChargerBowls"
+	}
+
+	"MetricChargerBowlTargets"
+	{
+		"th"		"Bowl · เป้าหมาย"
+	}
+
+	"MetricChargerBowlBest"
+	{
+		"th"		"Bowl · Best"
+	}
+
+	"MetricTankRockHits"
+	{
+		"th"		"โดนหิน"
+	}
+
+	"MetricTankLedgeHangs"
+	{
+		"th"		"Tank · ขอบ"
+	}
+
+	"GroupBosses"
+	{
+		"th"		"[Tank / Witch]"
+	}
+
+	"GroupMisc"
+	{
+		"th"		"[อื่นๆ]"
+	}
+
+	"WeaponNone"
+	{
+		"th"		"ไม่มี"
+	}
+
+	"WeaponPistol"
+	{
+		"th"		"Pistol"
+	}
+
+	"WeaponUzi"
+	{
+		"th"		"Uzi"
+	}
+
+	"WeaponPump"
+	{
+		"th"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"th"		"Auto Shotgun"
+	}
+
+	"WeaponM16"
+	{
+		"th"		"M-16"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"th"		"Hunting Rifle"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"th"		"Silenced SMG"
+	}
+
+	"WeaponChrome"
+	{
+		"th"		"Chrome"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"th"		"Desert Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"th"		"Military Sniper"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"th"		"SPAS Shotgun"
+	}
+
+	"WeaponFirstAidKit"
+	{
+		"th"		"กล่องช่วยเหลือครั้งแรก"
+	}
+
+	"WeaponMolotov"
+	{
+		"th"		"Molotov"
+	}
+
+	"WeaponPipeBomb"
+	{
+		"th"		"Pipe Bomb"
+	}
+
+	"WeaponPills"
+	{
+		"th"		"ยาแก้ปวด"
+	}
+
+	"WeaponGascan"
+	{
+		"th"		"ถังน้ำมัน"
+	}
+
+	"WeaponPropaneTank"
+	{
+		"th"		"ซิลินเดอร์โพรเปาน"
+	}
+
+	"WeaponOxygenTank"
+	{
+		"th"		"กระปุกออกซิเจน"
+	}
+
+	"WeaponMelee"
+	{
+		"th"		"Melee"
+	}
+
+	"WeaponChainsaw"
+	{
+		"th"		"Chainsaw"
+	}
+
+	"WeaponGrenadeLauncher"
+	{
+		"th"		"เครื่องยิงระเบิด"
+	}
+
+	"WeaponAmmoPack"
+	{
+		"th"		"แพ็คกระสุน"
+	}
+
+	"WeaponAdrenaline"
+	{
+		"th"		"แอดรีนาลีน"
+	}
+
+	"WeaponDefibrillator"
+	{
+		"th"		"Defib"
+	}
+
+	"WeaponBileBomb"
+	{
+		"th"		"Bile Bomb"
+	}
+
+	"WeaponAK47"
+	{
+		"th"		"AK-47"
+	}
+
+	"WeaponGnome"
+	{
+		"th"		"Gnome"
+	}
+
+	"WeaponColaBottles"
+	{
+		"th"		"ขวดโคลา"
+	}
+
+	"WeaponFireworks"
+	{
+		"th"		"ไฟฟ้า"
+	}
+
+	"WeaponIncendiaryAmmoPack"
+	{
+		"th"		"กระสุนเผาไหม้"
+	}
+
+	"WeaponExplosiveAmmoPack"
+	{
+		"th"		"กระสุนระเบิด"
+	}
+
+	"WeaponMagnum"
+	{
+		"th"		"Magnum"
+	}
+
+	"WeaponMP5"
+	{
+		"th"		"MP5"
+	}
+
+	"WeaponSG552"
+	{
+		"th"		"SG552"
+	}
+
+	"WeaponAWP"
+	{
+		"th"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"th"		"Scout"
+	}
+
+	"WeaponM60"
+	{
+		"th"		"M60"
+	}
+
+	"WeaponTankClaw"
+	{
+		"th"		"Tank · กรงเล็บ"
+	}
+
+	"WeaponHunterClaw"
+	{
+		"th"		"Hunter · กรงเล็บ"
+	}
+
+	"WeaponChargerClaw"
+	{
+		"th"		"Charger · กรงเล็บ"
+	}
+
+	"WeaponBoomerClaw"
+	{
+		"th"		"Boomer · กรงเล็บ"
+	}
+
+	"WeaponSmokerClaw"
+	{
+		"th"		"Smoker · กรงเล็บ"
+	}
+
+	"WeaponSpitterClaw"
+	{
+		"th"		"Spitter · กรงเล็บ"
+	}
+
+	"WeaponJockeyClaw"
+	{
+		"th"		"Jockey · กรงเล็บ"
+	}
+
+	"WeaponMachinegun"
+	{
+		"th"		"MG"
+	}
+
+	"WeaponVomit"
+	{
+		"th"		"Bile"
+	}
+
+	"WeaponSplat"
+	{
+		"th"		"Splat"
+	}
+
+	"WeaponPounce"
+	{
+		"th"		"Pounce"
+	}
+
+	"WeaponLounge"
+	{
+		"th"		"Charge"
+	}
+
+	"WeaponPull"
+	{
+		"th"		"Pull"
+	}
+
+	"WeaponChoke"
+	{
+		"th"		"การถูกลาก"
+	}
+
+	"WeaponRock"
+	{
+		"th"		"หิน"
+	}
+
+	"WeaponPhysics"
+	{
+		"th"		"Physics"
+	}
+
+	"WeaponAmmo"
+	{
+		"th"		"กระสุน"
+	}
+
+	"WeaponUpgradeItem"
+	{
+		"th"		"การปรับปรุงอาวุธ"
+	}
+
+	"WeaponUnknown"
+	{
+		"th"		"อาวุธ"
+	}
+
+	"SkillsInGame"
+	{
+		"#format"	"{1:s}"
+		"th"		"ใช้คําสั่งนี้ในเกม: {1}."
+	}
+
+	"SkillsDisabled"
+	{
+		"th"		"{red}Plugin: ปิด.{default}"
+	}
+
+	"SkillsOthers"
+	{
+		"th"		"อื่นๆ"
+	}
+
+	"SkillsDisconnected"
+	{
+		"th"		"ตัดการเชื่อมต่อ"
+	}
+
+	"SkillsMultiple"
+	{
+		"th"		"นักเล่นหลายคน"
+	}
+
+	"SkillsCustom"
+	{
+		"th"		"ทีมที่กําหนดเอง"
+	}
+
+	"ChargerImpact"
+	{
+		"th"		"ผลลัพธ์"
+	}
+
+	"ChargerSlam"
+	{
+		"th"		"Slam"
+	}
+
+	"ChargerFall"
+	{
+		"th"		"ล้ม"
+	}
+
+	"ChargerHeight"
+	{
+		"#format"	"{1:.0f}"
+		"th"		"ความสูง: {1}"
+	}
+
+	"ChargerInstant"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+	}
+
+	"ChargerInstantAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"th"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, ช่วยเหลือ: {olive}{4}{red}."
+	}
+
+	"ModeNameUnknown"
+	{
+		"th"		"ไม่ทราบ"
+	}
+
+	"ModeNameVersus"
+	{
+		"th"		"Versus"
+	}
+
+	"ModeNameSurvival"
+	{
+		"th"		"Survival"
+	}
+
+	"ModeNameCoop"
+	{
+		"th"		"Coop"
+	}
+
+	"ModeNameScavenge"
+	{
+		"th"		"Scavenge"
+	}
+
+	"Tag2"
+	{
+		"th"		"[{olive}★★{default}]"
+	}
+
+	"Tag3"
+	{
+		"th"		"[{olive}★★★{default}]"
+	}
+}

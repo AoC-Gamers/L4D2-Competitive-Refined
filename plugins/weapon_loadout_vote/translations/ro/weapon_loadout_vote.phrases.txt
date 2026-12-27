@@ -1,0 +1,128 @@
+"Phrases"
+{
+	"FirstReadyOnly"
+	{
+		"ro"		"{blue}[{green}Zone{blue}]{default}: Poți iniția votul doar în prima etapă ReadyUp a rundei."
+	}
+
+	"VoteBusy"
+	{
+		"ro"		"Votul nu este disponibil în acest moment."
+	}
+
+	"FullTeams"
+	{
+		"ro"		"{blue}[{green}Zone{blue}]{default}: Ambele echipe trebuie să fie pline."
+	}
+
+	"VoteExpired"
+	{
+		"ro"		"{blue}[{green}Zone{blue}]{default}: Propunerea nu a trecut înainte de finalul etapei ReadyUp."
+	}
+
+	"WelcomeHunters"
+	{
+		"ro"		"{blue}[{green}Zone{blue}]{default}: Bine ai venit la {blue}Zone{green}Hunters{default}."
+	}
+
+	"ModeHint"
+	{
+		"ro"		"{blue}[{green}Zone{blue}]{default}: Vot pe arme în chat: {olive}!mode{default}"
+	}
+
+	"HuntersTitle"
+	{
+		"ro"		"Hunters vs ???"
+	}
+
+	"WeaponQuestion"
+	{
+		"#format"	"{1:s}"
+		"ro"		"Daţi aceste arme supravieţuitorilor: {1}?"
+	}
+
+	"WeaponsSet"
+	{
+		"ro"		"Armele supravieţuitorilor selectate!"
+	}
+
+	"MenuPump"
+	{
+		"ro"		"Pump Shotgun"
+	}
+
+	"VotePump"
+	{
+		"ro"		"Pump Shotguns"
+	}
+
+	"MenuChrome"
+	{
+		"ro"		"Chrome Shotgun"
+	}
+
+	"VoteChrome"
+	{
+		"ro"		"Chrome Shotguns"
+	}
+
+	"MenuUzi"
+	{
+		"ro"		"Uzi"
+	}
+
+	"VoteUzi"
+	{
+		"ro"		"Uzis"
+	}
+
+	"MenuSilenced"
+	{
+		"ro"		"Silenced Uzi"
+	}
+
+	"VoteSilenced"
+	{
+		"ro"		"Silenced Uzis"
+	}
+
+	"MenuScout"
+	{
+		"ro"		"Scout"
+	}
+
+	"VoteScout"
+	{
+		"ro"		"Scouts"
+	}
+
+	"MenuAWP"
+	{
+		"ro"		"AWP"
+	}
+
+	"VoteAWP"
+	{
+		"ro"		"AWPs"
+	}
+
+	"MenuGrenade"
+	{
+		"ro"		"Lansoare de grenade"
+	}
+
+	"VoteGrenade"
+	{
+		"ro"		"Lansoare de grenade"
+	}
+
+	"MenuDeagle"
+	{
+		"ro"		"Deagle"
+	}
+
+	"VoteDeagle"
+	{
+		"ro"		"Deagles"
+	}
+}

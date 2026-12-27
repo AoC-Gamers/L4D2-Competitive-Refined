@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"vi"		"Scavenge — Chọn chế độ vô hiệu"
+	}
+
+	"GameMode"
+	{
+		"vi"		"Lệnh này chỉ có sẵn trong Scavenge."
+	}
+
+	"MenuTitle"
+	{
+		"vi"		"Chế độ chơi:"
+	}
+
+	"ModeNoSupported"
+	{
+		"vi"		"Chế độ trò chơi không được hỗ trợ"
+	}
+
+	"Error_InvalidMode"
+	{
+		"vi"		"Lỗi: Chế độ chơi không hợp lệ"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Chế độ thay đổi thành: {blue}{1}{default}"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Thay đổi chế độ trò chơi → {1}?"
+	}
+
+	"VoteSpect"
+	{
+		"vi"		"Khán giả không thể bỏ phiếu về số vòng."
+	}
+
+	"VoteInProgress"
+	{
+		"vi"		"Một cuộc bỏ phiếu đã được tiến hành."
+	}
+
+	"MatchInProgress"
+	{
+		"vi"		"Bạn không thể bắt đầu bỏ phiếu trong trận đấu."
+	}
+
+	"Usage"
+	{
+		"vi"		"Cách dùng:"
+	}
+
+	"NoAccess"
+	{
+		"vi"		"Bạn không có quyền truy cập vào lệnh này."
+	}
+
+	"VotePassed"
+	{
+		"vi"		"Thay đổi chế độ trò chơi…"
+	}
+}

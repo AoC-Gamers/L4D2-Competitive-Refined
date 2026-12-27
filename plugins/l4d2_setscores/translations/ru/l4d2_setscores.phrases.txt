@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"ru"		"Показатели могут быть изменены только до начала раунда (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"ru"		"Использование: sm_setscores <Выжившие> <Заражённые>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"ru"		"Зрители не могут голосовать."
+	}
+
+	"TooFewPlayers"
+	{
+		"ru"		"Не могу начать голосование."
+	}
+
+	"VoteUnavailable"
+	{
+		"ru"		"Счёт — Голосование не доступно."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"ru"		"{default}Счёт: {olive}{1} {default}({green}Выжившие{default}) - {olive}{2} {default}({green}Заражённые{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ru"		"{default}Голосование · Результат: {olive}{1} {default}({green}Выжившие{default}) - {olive}{2} {default}({green}Заражённые{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ru"		"Измени счет: {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"ru"		"Обновление баллов…"
+	}
+}

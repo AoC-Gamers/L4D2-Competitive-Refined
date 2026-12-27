@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"RollDie"
+	{
+		"#format"	"{1:N},{2:d},{3:d}"
+		"he"		"{default}[{olive}Coinflip{default}] {lightgreen}{1}{default} — D{lightgreen}{2}{default}\nתוצאה: {green}{3}{default}!"
+	}
+
+	"FlipDelay"
+	{
+		"#format"	"{1:d}"
+		"he"		"[Coinflip] בבקשה, חכה: {1} s."
+	}
+
+	"FlipCoin"
+	{
+		"he"		"{default}[{olive}Coinflip{default}] {lightgreen}%N{default} — Coinflip\nתוצאה: {green}%t{default}!"
+	}
+
+	"Tails"
+	{
+		"he"		"פלי"
+	}
+
+	"Heads"
+	{
+		"he"		"עץ"
+	}
+}

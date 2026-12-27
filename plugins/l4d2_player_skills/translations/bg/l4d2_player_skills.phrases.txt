@@ -1,0 +1,1479 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"bg"		"[{olive}Skill{default}]"
+	}
+
+	"Tag1"
+	{
+		"bg"		"[{olive}★{default}]"
+	}
+
+	"SkillsSummaryHeader"
+	{
+		"#format"	"{1:s}"
+		"bg"		"Уменията на тази карта — {olive}{1}{default}:"
+	}
+
+	"SkillsSummaryEmpty"
+	{
+		"#format"	"{1:s}"
+		"bg"		"Няма умения, записани на тази карта — {olive}{1}{default}."
+	}
+
+	"SkillsComparableTableUnavailable"
+	{
+		"bg"		"Няма сравнение за този отбор."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"bg"		"Информацията е изпратена на вашата конзола."
+	}
+
+	"SkillsStatsUsage"
+	{
+		"bg"		"Употреба: sm_skills_stats <surv|infect|all>"
+	}
+
+	"SkillsLabelSkeet"
+	{
+		"bg"		"Skeet"
+	}
+
+	"SkillsLabelSkeetMelee"
+	{
+		"bg"		"Skeet-Melee"
+	}
+
+	"SkillsLabelDeadstop"
+	{
+		"bg"		"Deadstop"
+	}
+
+	"SkillsLabelPop"
+	{
+		"bg"		"Pop"
+	}
+
+	"SkillsLabelLevel"
+	{
+		"bg"		"Level"
+	}
+
+	"SkillsLabelCrown"
+	{
+		"bg"		"Crown"
+	}
+
+	"SkillsLabelTongueCut"
+	{
+		"bg"		"TongueCut"
+	}
+
+	"SkillsLabelSelfClear"
+	{
+		"bg"		"SelfClear"
+	}
+
+	"SkillsLabelInstaKill"
+	{
+		"bg"		"InstaKill"
+	}
+
+	"SkillsLabelDeathSetup"
+	{
+		"bg"		"DeathSetup"
+	}
+
+	"SkillsLabelPinClear"
+	{
+		"bg"		"PinClear"
+	}
+
+	"SkillsLabelBHop"
+	{
+		"bg"		"BHop"
+	}
+
+	"SkillsLabelHunterHighPounce"
+	{
+		"bg"		"HunterHP"
+	}
+
+	"SkillsLabelJockeyHighLeap"
+	{
+		"bg"		"JockeyHL"
+	}
+
+	"SkillsLabelVomit"
+	{
+		"bg"		"Vomit"
+	}
+
+	"SkillsLabelCarAlarm"
+	{
+		"bg"		"CarAlarm"
+	}
+
+	"SkillsLabelRockSkeet"
+	{
+		"bg"		"Skeet-Rock"
+	}
+
+	"SkillsLabelBowl"
+	{
+		"bg"		"Bowl"
+	}
+
+	"SkillsLabelJumpStop"
+	{
+		"bg"		"JumpStop"
+	}
+
+	"SkillsLabelJockeySkeetMelee"
+	{
+		"bg"		"JockeySM"
+	}
+
+	"SkillsLabelJockeySkeet"
+	{
+		"bg"		"JockeySkeet"
+	}
+
+	"ShoveAttempt"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+	}
+
+	"SkeetSingleShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"bg"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), с помощта на {olive}{5}{blue}."
+	}
+
+	"SkeetMultiShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"bg"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), с помощта на {olive}{5}{blue}."
+	}
+
+	"SkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"bg"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"bg"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"SkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Перфектно{blue})."
+	}
+
+	"SkeetMeleeStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"bg"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"SkeetMeleeStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"bg"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), с помощта на {olive}{4}{blue}."
+	}
+
+	"HunterSkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"bg"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"bg"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Перфектно{blue})."
+	}
+
+	"HunterSkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"bg"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"bg"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), с помощта на {olive}{5}{blue}."
+	}
+
+	"HunterSkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"bg"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), с помощта на {olive}{5}{blue}."
+	}
+
+	"PerfectSkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Перфектно{blue})."
+	}
+
+	"PerfectSkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Перфектно{blue})."
+	}
+
+	"HunterDeadstop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+	}
+
+	"HunterHighPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"bg"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, Височина: {green}{4}{red})."
+	}
+
+	"HunterIncapPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"bg"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — Целта вече е свалена {red}({green}{3} Dmg{red}, Височина: {green}{4}{red})."
+	}
+
+	"JockeyHighLeap"
+	{
+		"#format"	"{1:s},{2:s},{3:.0f}"
+		"bg"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(Височина: {green}{3}{red})."
+	}
+
+	"SmokerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {red}→ {olive}{2} {red}(Виси на ръба)"
+	}
+
+	"JockeyLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {red}→ {olive}{2} {red}(Виси на ръба)"
+	}
+
+	"JockeyJumpStop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Перфектно{blue})."
+	}
+
+	"JockeySkeet"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"bg"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Перфектно{blue})."
+	}
+
+	"JockeySkeetAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"bg"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), с помощта на {olive}{4}{blue}."
+	}
+
+	"JockeySkeetHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"bg"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"bg"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), с помощта на {olive}{4}{blue}."
+	}
+
+	"JockeySkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"bg"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"bg"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Перфектно{blue})."
+	}
+
+	"JockeySkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"bg"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), с помощта на {olive}{5}{blue}."
+	}
+
+	"JockeySkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"bg"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"bg"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), с помощта на {olive}{5}{blue}."
+	}
+
+	"SpecialPinClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"bg"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, Спасяване: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearShove"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"bg"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, Спасяване: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"bg"		"{olive}{1} {blue}Убийство → {olive}{2} {blue}({green}{3}{blue}), Спасяване: {olive}{4}{blue}."
+	}
+
+	"SpecialPinClearKillHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"bg"		"{olive}{1} {blue}Убийство → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), Спасяване: {olive}{4}{blue}."
+	}
+
+	"SmokerSpecialPinClearShot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"bg"		"{olive}{1} {blue}→ {green}Clear {blue}(Изстрел) → {olive}{2} {blue}| Спасяване: {olive}{3}{blue}."
+	}
+
+	"SmokerSpecialPinClearCut"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"bg"		"{olive}{1} {blue}→ {green}Clear {blue}(Отрязан) → {olive}{2} {blue}| Спасяване: {olive}{3}{blue}."
+	}
+
+	"SmokerTongueCut"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerTongueCutShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(Изстрел)."
+	}
+
+	"SmokerTongueCutWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"bg"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"SmokerSelfClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"bg"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearKillAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"bg"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), с помощта на {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"bg"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"bg"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), с помощта на {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearShove"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerSelfClearShoveAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"bg"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, с помощта на {olive}{3}{blue}."
+	}
+
+	"BoomerPopBot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"bg"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, с помощта на {olive}{3}{blue}."
+	}
+
+	"BoomerPopBotHeadshot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"bg"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, с помощта на {olive}{3}{blue}."
+	}
+
+	"BoomerPopPlayer"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"bg"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"bg"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, с помощта на {olive}{4}{blue}."
+	}
+
+	"BoomerPopPlayerHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"bg"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"bg"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, с помощта на {olive}{4}{blue}."
+	}
+
+	"BoomerVomitLandedSingle"
+	{
+		"#format"	"{1:s},{2:d}"
+		"bg"		"{olive}{1} {red}— Оцелели · Bile: {green}{2}{red}."
+	}
+
+	"BoomerVomitLandedMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"bg"		"{olive}{1} {red}— Оцелели · Bile: {green}{2}{red}."
+	}
+
+	"ChargerLevel"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+	}
+
+	"ChargerLevelClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"bg"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Спасяване: {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"bg"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, с помощта на {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"bg"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Спасяване: {olive}{3}{blue}, с помощта на {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"bg"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"ChargerLevelStatClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"bg"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Спасяване: {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"bg"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), с помощта на {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
+		"bg"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Спасяване: {olive}{4}{blue}, с помощта на {olive}{5}{blue}."
+	}
+
+	"ChargerLevelPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}Перфектно{blue})."
+	}
+
+	"ChargerLevelPerfectClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"bg"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Спасяване: {olive}{3}{blue} ({green}Перфектно{blue})."
+	}
+
+	"ChargerBowl"
+	{
+		"#format"	"{1:s},{2:d}"
+		"bg"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+	}
+
+	"ChargerBowlPair"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"bg"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"ChargerBowlTeam"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{olive}{1} {green}Bowl {blue}→ {green}Целият екип{blue}."
+	}
+
+	"ChargerClawSummary"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"bg"		"{olive}{1} {blue}— Нокът · Попадения: {green}{2} {blue}| {olive}{3}{blue}."
+	}
+
+	"SkillAssistSuffix"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{blue}, с помощта на {olive}{1}{blue}."
+	}
+
+	"ChargerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {red}→ {olive}{2} {red}(Виси на ръба)"
+	}
+
+	"ChargerDeathSetupIncap"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+	}
+
+	"TankLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {red}→ {olive}{2} {red}(Виси на ръба)"
+	}
+
+	"CarAlarmTriggered"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{olive}{1} {blue}— {green}Аларма на кола{blue}."
+	}
+
+	"CarAlarmHit"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{olive}{1} {blue}— {green}Аларма на кола {blue}(Въздействие)."
+	}
+
+	"CarAlarmHitAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {blue}— {green}Аларма на кола {blue}(Въздействие) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmHitIndirect"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{olive}{1} {blue}— {green}Аларма на кола {blue}(Непряк удар)."
+	}
+
+	"CarAlarmHitForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {blue}— {green}Аларма на кола {blue}(Непряк удар) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouched"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{olive}{1} {blue}— {green}Аларма на кола {blue}(Контакт)."
+	}
+
+	"CarAlarmTouchedAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {blue}— {green}Аларма на кола {blue}(Контакт) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouchedIndirect"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{olive}{1} {blue}— {green}Аларма на кола {blue}(Непряк контакт)."
+	}
+
+	"CarAlarmTouchedForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {blue}— {green}Аларма на кола {blue}(Непряк контакт) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosion"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{olive}{1} {blue}— {green}Аларма на кола {blue}(Explosion)."
+	}
+
+	"CarAlarmExplosionAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {blue}— {green}Аларма на кола {blue}(Explosion) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosionIndirect"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{olive}{1} {blue}— {green}Аларма на кола {blue}(Непряка експлозия)."
+	}
+
+	"CarAlarmExplosionForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {blue}— {green}Аларма на кола {blue}(Непряка експлозия) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmBoomer"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{olive}{1} {blue}— {green}Аларма на кола {blue}← {olive}Boomer{blue}."
+	}
+
+	"CarAlarmBoomerAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {blue}— {green}Аларма на кола {blue}← {olive}{2}{blue}."
+	}
+
+	"BunnyHopStreakSingle"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"bg"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Скорост: {green}{3}{blue}."
+	}
+
+	"BunnyHopStreakMulti"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"bg"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| Скорост: {green}{3}{blue}."
+	}
+
+	"WitchCrown"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+	}
+
+	"WitchCrownPerfect"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}Перфектно{blue})."
+	}
+
+	"WitchCrownAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"bg"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), с помощта на {olive}{3}{blue}."
+	}
+
+	"TankRockSkeet"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{olive}{1} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockSkeetMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"bg"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockHit"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{olive}{1} {red}— Удари с камък (Tank)."
+	}
+
+	"TankRockHitMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"bg"		"{olive}{1} {red}— Удари с камък (Tank): {green}×{2}{red}."
+	}
+
+	"SpecialInfectedKillLead"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"bg"		"{olive}{1} {blue}← {olive}{2} {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillLeadHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"bg"		"{olive}{1} {blue}← {olive}{2} {green}Headshot {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillAssistHead"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{blue}, Асистенция: {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"SpecialInfectedKillAssistTail"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{blue}, {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"BossTankHealthRemaining"
+	{
+		"#format"	"{1:s},{2:d}"
+		"bg"		"{blue}Tank {default}({olive}{1}{default}) — Оставащо здраве: {green}{2}{default} HP."
+	}
+
+	"BossTankHealthRemainingTime"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"bg"		"{blue}Tank {default}({olive}{1}{default}) — Оставащо здраве: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+	}
+
+	"BossTankHealthRemainingTimeRocks"
+	{
+		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
+		"bg"		"{blue}Tank {default}({olive}{1}{default}) — Оставащо здраве: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Камъни {green}{4}/{5}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitle"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{blue}Щети {default}→ {blue}Tank {default}({olive}{1}{default}):"
+	}
+
+	"BossTankDamageTitleTime"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"{blue}Щети {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitleTimeRocks"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"bg"		"{blue}Щети {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Камъни {green}{3}/{4}{blue}]{default}:"
+	}
+
+	"BossWitchHealthRemaining"
+	{
+		"#format"	"{1:d}"
+		"bg"		"{blue}Witch — Оставащо здраве: {green}{1}{blue} HP."
+	}
+
+	"BossWitchHealthRemainingIncap"
+	{
+		"#format"	"{1:s},{2:d}"
+		"bg"		"{red}Witch → {olive}{1}{red} (Incap) | Оставащо здраве: {green}{2}{red} HP."
+	}
+
+	"BossWitchDamageTitle"
+	{
+		"bg"		"{blue}Щети → Witch:"
+	}
+
+	"BossDamageEntry"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"bg"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3}"
+	}
+
+	"BossDamageEntryRockSkeet"
+	{
+		"#format"	"{1:d},{2:d},{3:s},{4:d}"
+		"bg"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {blue}[{green}Skeet-Rock {4}{blue}]"
+	}
+
+	"BossDamageEntryCrown"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"bg"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {green}(Crown){default}"
+	}
+
+	"BossWitchDamageCombined"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"bg"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {green}{3}"
+	}
+
+	"BossWitchDamageCombinedName"
+	{
+		"bg"		"Други оцелели"
+	}
+
+	"WitchKilledByTank"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{blue}Tank {default}({olive}{1}{default}) — Убийство → {olive}Witch{blue}."
+	}
+
+	"WitchKilledByWorld"
+	{
+		"bg"		"{olive}Witch {blue}— Убит от увреждане на околната среда."
+	}
+
+	"SurvivorSkills"
+	{
+		"bg"		"Умения -- Оцелели"
+	}
+
+	"InfectedSkills"
+	{
+		"bg"		"Умения -- Заразени"
+	}
+
+	"SkillsModeContext"
+	{
+		"#format"	"{1:s},{2:s}"
+		"bg"		"Режим: {1} | Контекст: {2}"
+	}
+
+	"SkillsMode"
+	{
+		"#format"	"{1:s}"
+		"bg"		"Режим: {1}"
+	}
+
+	"SkillsMetric"
+	{
+		"bg"		"Stat"
+	}
+
+	"SkillsAI"
+	{
+		"bg"		"AI"
+	}
+
+	"MetricSkeets"
+	{
+		"bg"		"Skeets"
+	}
+
+	"MetricSkeetPerfect"
+	{
+		"bg"		"SkeetPerfect"
+	}
+
+	"MetricSkeetMelees"
+	{
+		"bg"		"SkeetMelees"
+	}
+
+	"MetricDeadstops"
+	{
+		"bg"		"Deadstops"
+	}
+
+	"MetricJockeyJumpStops"
+	{
+		"bg"		"JockeyJumpStops"
+	}
+
+	"MetricJockeySkeetMelees"
+	{
+		"bg"		"JockeySkeetMelees"
+	}
+
+	"MetricJockeySkeets"
+	{
+		"bg"		"JockeySkeets"
+	}
+
+	"MetricTongueCuts"
+	{
+		"bg"		"TongueCuts"
+	}
+
+	"MetricSmokerClears"
+	{
+		"bg"		"SmokerClears"
+	}
+
+	"MetricSpecialClears"
+	{
+		"bg"		"SpecialClears"
+	}
+
+	"MetricBoomerPops"
+	{
+		"bg"		"BoomerPops"
+	}
+
+	"MetricChargerLevels"
+	{
+		"bg"		"ChargerLevels"
+	}
+
+	"MetricLevelPerfect"
+	{
+		"bg"		"LevelPerfect"
+	}
+
+	"MetricWitchCrowns"
+	{
+		"bg"		"WitchCrowns"
+	}
+
+	"MetricTankRockSkeets"
+	{
+		"bg"		"TankRockSkeets"
+	}
+
+	"MetricBunnyHopStreaks"
+	{
+		"bg"		"BunnyHopStreaks"
+	}
+
+	"MetricCarAlarms"
+	{
+		"bg"		"Аларма на кола"
+	}
+
+	"MetricSpecialInfectedKills"
+	{
+		"bg"		"SI · Убийства"
+	}
+
+	"MetricHunterPounces"
+	{
+		"bg"		"HunterPounces"
+	}
+
+	"MetricHunterPounceBest"
+	{
+		"bg"		"Hunter · Best"
+	}
+
+	"MetricJockeyPounces"
+	{
+		"bg"		"JockeyPounces"
+	}
+
+	"MetricJockeyPounceBest"
+	{
+		"bg"		"Jockey · Best"
+	}
+
+	"MetricJockeyLedgeHangs"
+	{
+		"bg"		"Jockey · Ръб"
+	}
+
+	"MetricSmokerLedgeHangs"
+	{
+		"bg"		"Smoker · Ръб"
+	}
+
+	"MetricBoomerVomit"
+	{
+		"bg"		"Boomer · Bile"
+	}
+
+	"MetricBoomerVomitTargets"
+	{
+		"bg"		"Boomer · Цели"
+	}
+
+	"MetricBoomerVomitPerfect"
+	{
+		"bg"		"Перфектно"
+	}
+
+	"MetricBoomerVomitBest"
+	{
+		"bg"		"Boomer · Best"
+	}
+
+	"MetricChargerInstaKills"
+	{
+		"bg"		"ChargerInstaKills"
+	}
+
+	"MetricChargerDeathSetups"
+	{
+		"bg"		"ChargerDeathSetups"
+	}
+
+	"MetricChargerLedgeHangs"
+	{
+		"bg"		"Charger · Ръб"
+	}
+
+	"MetricChargerBowls"
+	{
+		"bg"		"ChargerBowls"
+	}
+
+	"MetricChargerBowlTargets"
+	{
+		"bg"		"Bowl · Цели"
+	}
+
+	"MetricChargerBowlBest"
+	{
+		"bg"		"Bowl · Best"
+	}
+
+	"MetricTankRockHits"
+	{
+		"bg"		"Удари с камък"
+	}
+
+	"MetricTankLedgeHangs"
+	{
+		"bg"		"Tank · Ръб"
+	}
+
+	"GroupBosses"
+	{
+		"bg"		"[Tank / Witch]"
+	}
+
+	"GroupMisc"
+	{
+		"bg"		"[Други]"
+	}
+
+	"WeaponNone"
+	{
+		"bg"		"Няма"
+	}
+
+	"WeaponPistol"
+	{
+		"bg"		"Pistol"
+	}
+
+	"WeaponUzi"
+	{
+		"bg"		"Uzi"
+	}
+
+	"WeaponPump"
+	{
+		"bg"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"bg"		"Auto Shotgun"
+	}
+
+	"WeaponM16"
+	{
+		"bg"		"M-16"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"bg"		"Hunting Rifle"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"bg"		"Silenced SMG"
+	}
+
+	"WeaponChrome"
+	{
+		"bg"		"Chrome"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"bg"		"Desert Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"bg"		"Military Sniper"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"bg"		"SPAS Shotgun"
+	}
+
+	"WeaponFirstAidKit"
+	{
+		"bg"		"Комплект за първа помощ"
+	}
+
+	"WeaponMolotov"
+	{
+		"bg"		"Molotov"
+	}
+
+	"WeaponPipeBomb"
+	{
+		"bg"		"Pipe Bomb"
+	}
+
+	"WeaponPills"
+	{
+		"bg"		"Хапчета"
+	}
+
+	"WeaponGascan"
+	{
+		"bg"		"Туби с гориво"
+	}
+
+	"WeaponPropaneTank"
+	{
+		"bg"		"Цилиндър за пропан"
+	}
+
+	"WeaponOxygenTank"
+	{
+		"bg"		"Цилиндър с кислород"
+	}
+
+	"WeaponMelee"
+	{
+		"bg"		"Melee"
+	}
+
+	"WeaponChainsaw"
+	{
+		"bg"		"Chainsaw"
+	}
+
+	"WeaponGrenadeLauncher"
+	{
+		"bg"		"Гранатомет"
+	}
+
+	"WeaponAmmoPack"
+	{
+		"bg"		"Пакет с боеприпаси"
+	}
+
+	"WeaponAdrenaline"
+	{
+		"bg"		"Адреналин"
+	}
+
+	"WeaponDefibrillator"
+	{
+		"bg"		"Defib"
+	}
+
+	"WeaponBileBomb"
+	{
+		"bg"		"Bile Bomb"
+	}
+
+	"WeaponAK47"
+	{
+		"bg"		"AK-47"
+	}
+
+	"WeaponGnome"
+	{
+		"bg"		"Gnome"
+	}
+
+	"WeaponColaBottles"
+	{
+		"bg"		"бутилки от кола"
+	}
+
+	"WeaponFireworks"
+	{
+		"bg"		"Файерверки"
+	}
+
+	"WeaponIncendiaryAmmoPack"
+	{
+		"bg"		"Боеприпаси за подпалване"
+	}
+
+	"WeaponExplosiveAmmoPack"
+	{
+		"bg"		"Взривни боеприпаси"
+	}
+
+	"WeaponMagnum"
+	{
+		"bg"		"Magnum"
+	}
+
+	"WeaponMP5"
+	{
+		"bg"		"MP5"
+	}
+
+	"WeaponSG552"
+	{
+		"bg"		"SG552"
+	}
+
+	"WeaponAWP"
+	{
+		"bg"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"bg"		"Scout"
+	}
+
+	"WeaponM60"
+	{
+		"bg"		"M60"
+	}
+
+	"WeaponTankClaw"
+	{
+		"bg"		"Tank · Нокът"
+	}
+
+	"WeaponHunterClaw"
+	{
+		"bg"		"Hunter · Нокът"
+	}
+
+	"WeaponChargerClaw"
+	{
+		"bg"		"Charger · Нокът"
+	}
+
+	"WeaponBoomerClaw"
+	{
+		"bg"		"Boomer · Нокът"
+	}
+
+	"WeaponSmokerClaw"
+	{
+		"bg"		"Smoker · Нокът"
+	}
+
+	"WeaponSpitterClaw"
+	{
+		"bg"		"Spitter · Нокът"
+	}
+
+	"WeaponJockeyClaw"
+	{
+		"bg"		"Jockey · Нокът"
+	}
+
+	"WeaponMachinegun"
+	{
+		"bg"		"MG"
+	}
+
+	"WeaponVomit"
+	{
+		"bg"		"Bile"
+	}
+
+	"WeaponSplat"
+	{
+		"bg"		"Splat"
+	}
+
+	"WeaponPounce"
+	{
+		"bg"		"Pounce"
+	}
+
+	"WeaponLounge"
+	{
+		"bg"		"Charge"
+	}
+
+	"WeaponPull"
+	{
+		"bg"		"Pull"
+	}
+
+	"WeaponChoke"
+	{
+		"bg"		"Удушаване"
+	}
+
+	"WeaponRock"
+	{
+		"bg"		"Камък"
+	}
+
+	"WeaponPhysics"
+	{
+		"bg"		"Physics"
+	}
+
+	"WeaponAmmo"
+	{
+		"bg"		"Боеприпаси"
+	}
+
+	"WeaponUpgradeItem"
+	{
+		"bg"		"Усъвършенстване на оръжието"
+	}
+
+	"WeaponUnknown"
+	{
+		"bg"		"Оръжие"
+	}
+
+	"SkillsInGame"
+	{
+		"#format"	"{1:s}"
+		"bg"		"Използвай тази команда в играта: {1}."
+	}
+
+	"SkillsDisabled"
+	{
+		"bg"		"{red}Plugin: Изключено.{default}"
+	}
+
+	"SkillsOthers"
+	{
+		"bg"		"Други"
+	}
+
+	"SkillsDisconnected"
+	{
+		"bg"		"Прекъсна връзка"
+	}
+
+	"SkillsMultiple"
+	{
+		"bg"		"Множество играчи"
+	}
+
+	"SkillsCustom"
+	{
+		"bg"		"Специални екипи"
+	}
+
+	"ChargerImpact"
+	{
+		"bg"		"Въздействие"
+	}
+
+	"ChargerSlam"
+	{
+		"bg"		"Slam"
+	}
+
+	"ChargerFall"
+	{
+		"bg"		"Падане"
+	}
+
+	"ChargerHeight"
+	{
+		"#format"	"{1:.0f}"
+		"bg"		"Височина: {1}"
+	}
+
+	"ChargerInstant"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"bg"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+	}
+
+	"ChargerInstantAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"bg"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, Асистенция: {olive}{4}{red}."
+	}
+
+	"ModeNameUnknown"
+	{
+		"bg"		"Неизвестно"
+	}
+
+	"ModeNameVersus"
+	{
+		"bg"		"Versus"
+	}
+
+	"ModeNameSurvival"
+	{
+		"bg"		"Survival"
+	}
+
+	"ModeNameCoop"
+	{
+		"bg"		"Coop"
+	}
+
+	"ModeNameScavenge"
+	{
+		"bg"		"Scavenge"
+	}
+
+	"Tag2"
+	{
+		"bg"		"[{olive}★★{default}]"
+	}
+
+	"Tag3"
+	{
+		"bg"		"[{olive}★★★{default}]"
+	}
+}

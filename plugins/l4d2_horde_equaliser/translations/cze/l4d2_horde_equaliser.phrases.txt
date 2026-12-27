@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"cze"		"<{olive}Horda{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"cze"		"{red}Žádný obyčejný infikovaný nezůstal{default}!"
+	}
+
+	"CommonRemaining"
+	{
+		"cze"		"Běžní nakažení: {red}%i{default}"
+	}
+
+	"FiniteEventStarted"
+	{
+		"cze"		"{blue}Omezená horda{default}: {olive}%i{default} CI. Stiskněte dopředu nebo počkejte, až to skončí!"
+	}
+}

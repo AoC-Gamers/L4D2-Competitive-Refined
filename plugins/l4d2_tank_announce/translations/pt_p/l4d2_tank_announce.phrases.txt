@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt_p"		"{red}[{default}!{red}]"
+	}
+
+	"Spawned"
+	{
+		"pt_p"		"O {olive}Tank{default} spawnou! No controlo: {red}%s{default}"
+	}
+
+	"Spawned2"
+	{
+		"pt_p"		"O {olive}Tank{default} spawnou! No controlo: {red}%N{default}"
+	}
+}

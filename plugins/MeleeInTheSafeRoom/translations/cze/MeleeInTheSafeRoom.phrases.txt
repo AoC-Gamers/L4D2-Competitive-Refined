@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"MeleeCount"
+	{
+		"#format"	"{1:d}"
+		"cze"		"[MITSR] Melee · Celkově: {1}"
+	}
+}

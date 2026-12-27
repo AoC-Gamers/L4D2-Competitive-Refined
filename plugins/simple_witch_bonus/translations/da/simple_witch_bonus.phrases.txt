@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"WitchBonus"
+	{
+		"#format"	"{1:d}"
+		"da"		"Witch — Punkter tildeles for slagtet: {olive}{1}{default}!"
+	}
+}

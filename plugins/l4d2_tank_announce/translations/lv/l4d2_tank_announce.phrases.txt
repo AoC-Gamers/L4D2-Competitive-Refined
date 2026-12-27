@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lv"		"{red}[{default}!{red}]"
+	}
+
+	"Spawned"
+	{
+		"lv"		"{olive}Tank {default}— Parādījās ({red}Vadība: %s{default})!"
+	}
+
+	"Spawned2"
+	{
+		"lv"		"{olive}Tank {default}— Parādījās ({red}Vadība: %N{default})!"
+	}
+}

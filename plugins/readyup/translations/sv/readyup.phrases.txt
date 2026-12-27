@@ -1,0 +1,179 @@
+"Phrases"
+{
+	"PanelHide"
+	{
+		"sv"		"[{olive}Readyup{default}] {red}Panelen inaktiverad{default}"
+	}
+
+	"PanelShow"
+	{
+		"sv"		"[{olive}Readyup{default}] {blue}Panel aktiverat{default}"
+	}
+
+	"ForceStartAdmin"
+	{
+		"#format"	"{1:N}"
+		"sv"		"[{green}!{default}] {green}Tvingad start{default} — {blue}Admin{default} ({olive}{1}{default})"
+	}
+
+	"VoteInProgress"
+	{
+		"sv"		"[{olive}Readyup{default}] {green}En omröstning pågår redan{default}."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"sv"		"[{olive}Readyup{default}] Tiden tills nästa omröstning: {blue}{1} s{default}."
+	}
+
+	"Player marked unready"
+	{
+		"#format"	"{1:N}"
+		"sv"		"{default}[{green}!{default}] {green}Nedräkningen avbröts! {default}({teamcolor}{1} {default}— Inte redo)"
+	}
+
+	"Player switched team"
+	{
+		"#format"	"{1:N}"
+		"sv"		"{default}[{green}!{default}] {green}Nedräkningen avbröts! {default}({teamcolor}{1} {default}— Bytte lag)"
+	}
+
+	"Player disconnected"
+	{
+		"#format"	"{1:N}"
+		"sv"		"{default}[{green}!{default}] {green}Nedräkningen avbröts! {default}({teamcolor}{1} {default}— Frånkopplad)"
+	}
+
+	"Admin aborted"
+	{
+		"#format"	"{1:N}"
+		"sv"		"{default}[{green}!{default}] {green}Tvingstart inställd! {default}({olive}{1}{default})"
+	}
+
+	"HintReady"
+	{
+		"sv"		"Du är redo.\nInte redo: !unready / F2"
+	}
+
+	"HintUnready"
+	{
+		"sv"		"Du är inte redo.\nRedo: !ready / F1"
+	}
+
+	"LiveCountdownBegin"
+	{
+		"sv"		"Spelet börjar!\nAvbryt: !unready / F2"
+	}
+
+	"LiveCountdown"
+	{
+		"#format"	"{1:d}"
+		"sv"		"Start om: {1}\nAvbryt: !unready / F2"
+	}
+
+	"LiveCountdownCancelled"
+	{
+		"sv"		"Nedräkningen avbröts!"
+	}
+
+	"RoundIsLive"
+	{
+		"sv"		"Rundan har börjat!"
+	}
+
+	"InitiateAutoStart"
+	{
+		"sv"		"Spelet börjar automatiskt!"
+	}
+
+	"AutoStartCountdown"
+	{
+		"#format"	"{1:d}"
+		"sv"		"Start om: {1}"
+	}
+
+	"AutoStartWaiting"
+	{
+		"sv"		"Väntar på att spelarna ska vara klara…"
+	}
+
+	"AutoStartNotEnoughPlayers"
+	{
+		"sv"		"Vi behöver fler spelare…"
+	}
+
+	"ReadySlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:s}"
+		"sv"		"▸ Server: {1} \n▸ Platser: {2}/{3}\n▸ Config: {4}"
+	}
+
+	"ReadyPlayers"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"sv"		"▸ Server: {1} \n▸ Spelare: {2}\n▸ Config: {3}"
+	}
+
+	"ReadyCommands"
+	{
+		"sv"		"▸ Kommandon:"
+	}
+
+	"ReadySurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"sv"		"->{1}. Överlevande{2}"
+	}
+
+	"ReadyInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"sv"		"->{1}. Smittade{2}"
+	}
+
+	"ManySpectators"
+	{
+		"#format"	"{1:d}"
+		"sv"		"**Sammanlagt: {1}**"
+	}
+
+	"ReadyCaster"
+	{
+		"#format"	"{1:d}"
+		"sv"		"->{1}. Caster"
+	}
+
+	"ReadyCasters"
+	{
+		"#format"	"{1:d}"
+		"sv"		"->{1}. Casters"
+	}
+
+	"ReadySpectator"
+	{
+		"#format"	"{1:d}"
+		"sv"		"->{1}. Åskådare"
+	}
+
+	"ReadySpectators"
+	{
+		"#format"	"{1:d}"
+		"sv"		"->{1}. Åskådare"
+	}
+
+	"BonesawReady"
+	{
+		"sv"		"BONESAW — Redo!"
+	}
+
+	"ReadyBossHint"
+	{
+		"sv"		"->3. !voteboss <Tank> <Witch>"
+	}
+
+	"ReadyScoresHint"
+	{
+		"sv"		"->6. !setscores <Överlevande> <Smittade>"
+	}
+}

@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"nl"		"{blue}[{default}ItemSwitch{blue}] {default}Schakel over op melee-wapen: {blue}Uit"
+	}
+
+	"SwitchOn"
+	{
+		"nl"		"{blue}[{default}ItemSwitch{blue}] {default}Schakel over op melee-wapen: {blue}Aan"
+	}
+}

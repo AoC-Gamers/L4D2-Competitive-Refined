@@ -1,0 +1,66 @@
+"Phrases"
+{
+	"NotifyKey"
+	{
+		"fi"		"Ghost — Muutetaan tartunnan saaneita luokkia: %t."
+	}
+
+	"LimitsUp"
+	{
+		"#format"	"{1:d},{2:d}"
+		"fi"		"Valitse nykyinen luokanne tai odota. ({1}/{2})"
+	}
+
+	"CooldownWait"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"fi"		"Odotan vapaata paikkaa: {1} ({2}/{3})"
+	}
+
+	"ClassesUpAllow"
+	{
+		"fi"		"Et voi käyttää aiempaa kurssia."
+	}
+
+	"ClassesUpDeny"
+	{
+		"fi"		"Valitse nykyinen kurssisi tai odota."
+	}
+
+	"NotifyLock"
+	{
+		"#format"	"{1:.0f}"
+		"fi"		"Luokan valitsemiseen jäljellä oleva aika: {1} s."
+	}
+
+	"SwitchLock"
+	{
+		"#format"	"{1:.0f}"
+		"fi"		"Luokan valinta lukittu ({1} s)."
+	}
+
+	"MELEE"
+	{
+		"fi"		"MELEE"
+	}
+
+	"RELOAD"
+	{
+		"fi"		"Lataa"
+	}
+
+	"ZOOM"
+	{
+		"fi"		"ZOOM"
+	}
+
+	"None"
+	{
+		"fi"		"Ei mitään"
+	}
+
+	"InfectedLimits"
+	{
+		"fi"		"Tartunnan saaneiden luokkien rajoitukset"
+	}
+}

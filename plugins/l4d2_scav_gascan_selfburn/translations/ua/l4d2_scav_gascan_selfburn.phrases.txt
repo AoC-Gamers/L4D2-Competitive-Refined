@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ua"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"ua"		"Паливо за межами ігрової зони: {orange}У вогні{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ua"		"Паливо за межами ігрової зони: {orange}У вогні{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"ua"		"{orange}Досягнута межа{default}. Більше не буде підпалюватися бензинові баки."
+	}
+}

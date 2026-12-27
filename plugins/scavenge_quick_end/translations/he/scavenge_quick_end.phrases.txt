@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"he"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"he"		"סיבוב {orange}{1}{default} ({blue}מחצית ראשונה{default}): {orange}{2} מכלי דלק {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"he"		"סיבוב {orange}{1}{default} ({red}מחצית שנייה{default}): {orange}{2} מכלי דלק {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"he"		"סיבוב {orange}{1}{default} ({blue}מחצית ראשונה{default}): {orange}{2} מכלי דלק {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"he"		"סיבוב {orange}{1}{default} ({red}מחצית שנייה{default}): {orange}{2} מכלי דלק {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"he"		"סוף הסיבוב: {blue}הניצולים שוותו את הציון של הקבוצה היריבה בזמן קצר יותר{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"he"		"סוף הסיבוב: {blue}הניצולים לא הצליחו להתאים את הציון של הקבוצה היריבה בזמן{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"he"		"סוף הסיבוב: {blue}הניצולים שרדו יותר זמן או המזוהמים לא זכו בסיבוב הקודם{default}."
+	}
+}

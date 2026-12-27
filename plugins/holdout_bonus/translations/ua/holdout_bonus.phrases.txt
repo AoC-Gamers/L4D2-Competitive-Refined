@@ -1,0 +1,43 @@
+"Phrases"
+{
+	"HoldoutStart"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ua"		"{default}Holdout — Початок заходу (Бонус: {green}{1}{default} / {olive}{2}{default} s)"
+	}
+
+	"HoldoutTotal"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ua"		"{default}Holdout — Бонус: {green}{1}{default}/{olive}{2}{default}."
+	}
+
+	"NoHoldout"
+	{
+		"ua"		"Holdout: У цьому раунді ніяких подій."
+	}
+
+	"HoldoutRunning"
+	{
+		"#format"	"{1:i},{2:i},{3:i},{4:i}"
+		"ua"		"{green}{1}{default}/{olive}{2}{default} [{green}{3}{default}/{olive}{4}{default} s]."
+	}
+
+	"HoldoutOver"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ua"		"{green}{1}{default}/{olive}{2}{default} [Подій закінчений]."
+	}
+
+	"HoldoutPending"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ua"		"{green}{1}{default}/{olive}{2}{default} [Ще не розпочато]."
+	}
+
+	"HoldoutStatus"
+	{
+		"#format"	"{1:s}"
+		"ua"		"Holdout — Бонус: {1}"
+	}
+}

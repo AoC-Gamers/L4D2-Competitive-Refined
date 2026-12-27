@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"<{olive}Sürü{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"tr"		"{red}Ortak enfekte olanlar kalmadı{default}!"
+	}
+
+	"CommonRemaining"
+	{
+		"tr"		"Sıradan Enfekteler: {red}%i{default}"
+	}
+
+	"FiniteEventStarted"
+	{
+		"tr"		"{blue}Sınırlı sürü{default}: {olive}%i{default} CI. İlerle ya da bitene kadar bekle!"
+	}
+}

@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"WaterReduced"
+	{
+		"hu"		"{olive}Tank{default} — A víz kevésbé lassít a harc közben."
+	}
+
+	"WaterRestored"
+	{
+		"hu"		"{olive}A vízben a mozgás normális{default}."
+	}
+}

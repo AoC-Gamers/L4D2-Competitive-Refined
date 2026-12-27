@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"BhopAll"
+	{
+		"no"		"BHop: Tillatt for alle!"
+	}
+
+	"SurvivorsAllowed"
+	{
+		"no"		"BHop (Overlevende): På"
+	}
+
+	"SurvivorsBlocked"
+	{
+		"no"		"BHop (Overlevende): Av"
+	}
+
+	"InfectedAllowed"
+	{
+		"#format"	"{1:s}"
+		"no"		"[Smittede] BHop ({1}): På"
+	}
+
+	"InfectedBlocked"
+	{
+		"#format"	"{1:s}"
+		"no"		"[Smittede] BHop ({1}): Av"
+	}
+}

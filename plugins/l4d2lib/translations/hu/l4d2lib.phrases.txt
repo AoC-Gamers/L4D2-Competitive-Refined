@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"hu"		"[MI] MapInfo: Nem elérhető."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"hu"		"[MI] Frissítés: {1}."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"hu"		"[MI] Nem menthető: {1}."
+	}
+
+	"PositionInGame"
+	{
+		"hu"		"Ez a parancs tárolja a helyzetét."
+	}
+
+	"PointLocation"
+	{
+		"hu"		"[MI] Menjen az elsősegélykészlethez, és adja meg a hely típusát: start_point / end_point"
+	}
+
+	"StartDistance"
+	{
+		"hu"		"[MI] Mozgasson néhány lépést el az elsősegély készletek és ismételje meg a parancsot, hogy állítsa be a távolságot (start_dist)."
+	}
+
+	"EndDistance"
+	{
+		"hu"		"[MI] Menj a legmesszebb pontba a biztonsági szobában és ismételje meg a parancsot, hogy állítsa be a távolságot (end_dist)."
+	}
+
+	"PointType"
+	{
+		"hu"		"A helyszín típusa: start_point, end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"hu"		"[MI] Menj a legmesszebb pontba a biztonsági szobában és ismételje meg a parancsot, hogy állítsa be a távolságot (start_extra_dist)."
+	}
+}

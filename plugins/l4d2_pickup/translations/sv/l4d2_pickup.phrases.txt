@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"sv"		"{blue}[{default}ItemSwitch{blue}] {default}Övergå till närstridsvapen vid hämtning: {blue}Av"
+	}
+
+	"SwitchOn"
+	{
+		"sv"		"{blue}[{default}ItemSwitch{blue}] {default}Övergå till närstridsvapen vid hämtning: {blue}På"
+	}
+}

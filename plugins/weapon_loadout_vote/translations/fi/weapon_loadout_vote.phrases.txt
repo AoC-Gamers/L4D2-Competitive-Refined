@@ -1,0 +1,128 @@
+"Phrases"
+{
+	"FirstReadyOnly"
+	{
+		"fi"		"{blue}[{green}Zone{blue}]{default}: Äänestyksen voi aloittaa vain kierroksen ensimmäisen ReadyUp-vaiheen aikana."
+	}
+
+	"VoteBusy"
+	{
+		"fi"		"Äänestys ei ole tällä hetkellä käytettävissä."
+	}
+
+	"FullTeams"
+	{
+		"fi"		"{blue}[{green}Zone{blue}]{default}: Molempien joukkueiden on oltava täynnä."
+	}
+
+	"VoteExpired"
+	{
+		"fi"		"{blue}[{green}Zone{blue}]{default}: Äänestys ei mennyt läpi ennen ReadyUp-vaiheen loppua."
+	}
+
+	"WelcomeHunters"
+	{
+		"fi"		"{blue}[{green}Zone{blue}]{default}: Tervetuloa {blue}Zone{green}Hunters{default}."
+	}
+
+	"ModeHint"
+	{
+		"fi"		"{blue}[{green}Zone{blue}]{default}: Äänestys aseista chatissa: {olive}!mode{default}"
+	}
+
+	"HuntersTitle"
+	{
+		"fi"		"Hunters vs ???"
+	}
+
+	"WeaponQuestion"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Antakaa nämä aseet eloonjääneille: {1}?"
+	}
+
+	"WeaponsSet"
+	{
+		"fi"		"Selviytyjien aseet valittu!"
+	}
+
+	"MenuPump"
+	{
+		"fi"		"Pump Shotgun"
+	}
+
+	"VotePump"
+	{
+		"fi"		"Pump Shotguns"
+	}
+
+	"MenuChrome"
+	{
+		"fi"		"Chrome Shotgun"
+	}
+
+	"VoteChrome"
+	{
+		"fi"		"Chrome Shotguns"
+	}
+
+	"MenuUzi"
+	{
+		"fi"		"Uzi"
+	}
+
+	"VoteUzi"
+	{
+		"fi"		"Uzis"
+	}
+
+	"MenuSilenced"
+	{
+		"fi"		"Silenced Uzi"
+	}
+
+	"VoteSilenced"
+	{
+		"fi"		"Silenced Uzis"
+	}
+
+	"MenuScout"
+	{
+		"fi"		"Scout"
+	}
+
+	"VoteScout"
+	{
+		"fi"		"Scouts"
+	}
+
+	"MenuAWP"
+	{
+		"fi"		"AWP"
+	}
+
+	"VoteAWP"
+	{
+		"fi"		"AWPs"
+	}
+
+	"MenuGrenade"
+	{
+		"fi"		"Granaattilaukaisin"
+	}
+
+	"VoteGrenade"
+	{
+		"fi"		"Granaattilaukaisin"
+	}
+
+	"MenuDeagle"
+	{
+		"fi"		"Deagle"
+	}
+
+	"VoteDeagle"
+	{
+		"fi"		"Deagles"
+	}
+}

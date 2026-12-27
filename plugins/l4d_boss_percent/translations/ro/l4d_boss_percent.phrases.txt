@@ -1,0 +1,107 @@
+"Phrases"
+{
+	"TagTank"
+	{
+		"ro"		"<{olive}Tank{default}>"
+	}
+
+	"TagWitch"
+	{
+		"ro"		"<{olive}Witch{default}>"
+	}
+
+	"TagCurrent"
+	{
+		"ro"		"<{olive}Progres{default}>"
+	}
+
+	"Current"
+	{
+		"ro"		"{green}%d%%{default}"
+	}
+
+	"CurrentUnavailable"
+	{
+		"ro"		"Nu este disponibil"
+	}
+
+	"NoWitch"
+	{
+		"ro"		"Niciunul"
+	}
+
+	"TrainTankStatic"
+	{
+		"ro"		"Fix"
+	}
+
+	"BrideWitchStatic"
+	{
+		"ro"		"Fix"
+	}
+
+	"WitchValues"
+	{
+		"ro"		"Witch: %s"
+	}
+
+	"TankValues"
+	{
+		"ro"		"Tank: %s"
+	}
+
+	"TankOn"
+	{
+		"ro"		"Tank: %d%%"
+	}
+
+	"WitchOn"
+	{
+		"ro"		"Witch: %d%%"
+	}
+
+	"Disabled"
+	{
+		"ro"		"Dezactivat"
+	}
+
+	"StaticSpawn"
+	{
+		"ro"		"Fix"
+	}
+
+	"None"
+	{
+		"ro"		"Niciunul"
+	}
+
+	"TankDisabled"
+	{
+		"ro"		"Tank: Dezactivat"
+	}
+
+	"TankStatic"
+	{
+		"ro"		"Tank: Fix"
+	}
+
+	"TankNone"
+	{
+		"ro"		"Tank: Niciunul"
+	}
+
+	"WitchDisabled"
+	{
+		"ro"		"Witch: Dezactivat"
+	}
+
+	"WitchStatic"
+	{
+		"ro"		"Witch: Fix"
+	}
+
+	"WitchNone"
+	{
+		"ro"		"Witch: Niciunul"
+	}
+}

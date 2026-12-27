@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"{default}[{olive}武器限制{default}]"
+	}
+
+	"Full"
+	{
+		"zho"		"這類武器已達到 {green}%d{default} 把的上限！"
+	}
+}

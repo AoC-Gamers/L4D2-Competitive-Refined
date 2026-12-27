@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"BhopAll"
+	{
+		"de"		"BHop: Erlaubt für alle!"
+	}
+
+	"SurvivorsAllowed"
+	{
+		"de"		"BHop (Überlebende): An"
+	}
+
+	"SurvivorsBlocked"
+	{
+		"de"		"BHop (Überlebende): Aus"
+	}
+
+	"InfectedAllowed"
+	{
+		"#format"	"{1:s}"
+		"de"		"[Infizierte] BHop ({1}): An"
+	}
+
+	"InfectedBlocked"
+	{
+		"#format"	"{1:s}"
+		"de"		"[Infizierte] BHop ({1}): Aus"
+	}
+}

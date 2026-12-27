@@ -1,0 +1,112 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"nl"		"[{olive}CVar Tracking{default}]"
+	}
+
+	"ForbiddenValue"
+	{
+		"nl"		"{olive}%N{default} — Verwijderd van de server: {green}%s{default} = %s (%t)."
+	}
+
+	"UnavailableConVar"
+	{
+		"nl"		"{olive}%N{default} — Verwijderd van de server %s."
+	}
+
+	"KickForbiddenValue"
+	{
+		"nl"		"Ongeldige instelling %s = %s"
+	}
+
+	"ExpectedValue"
+	{
+		"nl"		"Verwachte waarde: %s"
+	}
+
+	"AllowedRange"
+	{
+		"nl"		"Toegelaten bereik: %s – %s"
+	}
+
+	"MinimumValue"
+	{
+		"nl"		"Minimaal %s"
+	}
+
+	"MaximumValue"
+	{
+		"nl"		"Maximaal %s"
+	}
+
+	"KickMissing"
+	{
+		"nl"		"Ontbrekende klantenvariabele: %s"
+	}
+
+	"KickProtected"
+	{
+		"nl"		"Beschermde klantenvariabele: %s"
+	}
+
+	"KickNotConVar"
+	{
+		"nl"		"De client rapporteerde een commando in plaats van een variabele: %s"
+	}
+
+	"RuleSummary"
+	{
+		"nl"		"Regels: %d, %t. Zie de console voor details."
+	}
+
+	"Enabled"
+	{
+		"nl"		"Aan"
+	}
+
+	"Disabled"
+	{
+		"nl"		"Uit"
+	}
+
+	"RuleDetails"
+	{
+		"nl"		"%s%s Actie: %s"
+	}
+
+	"AddUsage"
+	{
+		"nl"		"Gebruik: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+	}
+
+	"RemoveUsage"
+	{
+		"nl"		"Gebruik: sm_cvar_tracking_remove <cvar>"
+	}
+
+	"RuleExists"
+	{
+		"nl"		"%s — Al bestaat."
+	}
+
+	"InvalidRule"
+	{
+		"nl"		"Ongeldige beperkingen of maatregelen: %s."
+	}
+
+	"RuleAdded"
+	{
+		"nl"		"Wordt toegevoegd tot de plugin opnieuw wordt geladen: %s."
+	}
+
+	"RuleMissing"
+	{
+		"nl"		"Geen regel gevonden: %s."
+	}
+
+	"RuleRemoved"
+	{
+		"nl"		"Verwijderd totdat de plug-in opnieuw wordt geladen: %s."
+	}
+}

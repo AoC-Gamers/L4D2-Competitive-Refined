@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"bg"		"<{olive}Орда{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"bg"		"{red}Няма общо заразени{default}!"
+	}
+
+	"CommonRemaining"
+	{
+		"bg"		"Обикновени заразени: {red}%i{default}"
+	}
+
+	"FiniteEventStarted"
+	{
+		"bg"		"{blue}Ограничена орда{default}: {olive}%i{default} CI. Движи напред или чакай да свърши!"
+	}
+}

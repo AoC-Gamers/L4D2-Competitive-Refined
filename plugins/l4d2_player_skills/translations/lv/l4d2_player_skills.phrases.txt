@@ -1,0 +1,1479 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lv"		"[{olive}Skill{default}]"
+	}
+
+	"Tag1"
+	{
+		"lv"		"[{olive}★{default}]"
+	}
+
+	"SkillsSummaryHeader"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Spēki šajā kartē — {olive}{1}{default}:"
+	}
+
+	"SkillsSummaryEmpty"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Šajā kartē nav reģistrētas prasmes — {olive}{1}{default}."
+	}
+
+	"SkillsComparableTableUnavailable"
+	{
+		"lv"		"Šī komanda nav salīdzināma."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"lv"		"Informācija tika nosūtīta uz jūsu konsolu."
+	}
+
+	"SkillsStatsUsage"
+	{
+		"lv"		"Lietošana: sm_skills_stats <surv|infect|all>"
+	}
+
+	"SkillsLabelSkeet"
+	{
+		"lv"		"Skeet"
+	}
+
+	"SkillsLabelSkeetMelee"
+	{
+		"lv"		"Skeet-Melee"
+	}
+
+	"SkillsLabelDeadstop"
+	{
+		"lv"		"Deadstop"
+	}
+
+	"SkillsLabelPop"
+	{
+		"lv"		"Pop"
+	}
+
+	"SkillsLabelLevel"
+	{
+		"lv"		"Level"
+	}
+
+	"SkillsLabelCrown"
+	{
+		"lv"		"Crown"
+	}
+
+	"SkillsLabelTongueCut"
+	{
+		"lv"		"TongueCut"
+	}
+
+	"SkillsLabelSelfClear"
+	{
+		"lv"		"SelfClear"
+	}
+
+	"SkillsLabelInstaKill"
+	{
+		"lv"		"InstaKill"
+	}
+
+	"SkillsLabelDeathSetup"
+	{
+		"lv"		"DeathSetup"
+	}
+
+	"SkillsLabelPinClear"
+	{
+		"lv"		"PinClear"
+	}
+
+	"SkillsLabelBHop"
+	{
+		"lv"		"BHop"
+	}
+
+	"SkillsLabelHunterHighPounce"
+	{
+		"lv"		"HunterHP"
+	}
+
+	"SkillsLabelJockeyHighLeap"
+	{
+		"lv"		"JockeyHL"
+	}
+
+	"SkillsLabelVomit"
+	{
+		"lv"		"Vomit"
+	}
+
+	"SkillsLabelCarAlarm"
+	{
+		"lv"		"CarAlarm"
+	}
+
+	"SkillsLabelRockSkeet"
+	{
+		"lv"		"Skeet-Rock"
+	}
+
+	"SkillsLabelBowl"
+	{
+		"lv"		"Bowl"
+	}
+
+	"SkillsLabelJumpStop"
+	{
+		"lv"		"JumpStop"
+	}
+
+	"SkillsLabelJockeySkeetMelee"
+	{
+		"lv"		"JockeySM"
+	}
+
+	"SkillsLabelJockeySkeet"
+	{
+		"lv"		"JockeySkeet"
+	}
+
+	"ShoveAttempt"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {blue}— Shove: {olive}{2}{blue}."
+	}
+
+	"SkeetSingleShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"lv"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), palīdzēja {olive}{5}{blue}."
+	}
+
+	"SkeetMultiShotAssisted"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"lv"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), palīdzēja {olive}{5}{blue}."
+	}
+
+	"SkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"lv"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"lv"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"SkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Perfekti{blue})."
+	}
+
+	"SkeetMeleeStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lv"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"SkeetMeleeStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"lv"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}{3}{blue}), palīdzēja {olive}{4}{blue}."
+	}
+
+	"HunterSkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"lv"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"lv"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Perfekti{blue})."
+	}
+
+	"HunterSkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"lv"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"HunterSkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"lv"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), palīdzēja {olive}{5}{blue}."
+	}
+
+	"HunterSkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"lv"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), palīdzēja {olive}{5}{blue}."
+	}
+
+	"PerfectSkeetSingleShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Perfekti{blue})."
+	}
+
+	"PerfectSkeetMultiShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Perfekti{blue})."
+	}
+
+	"HunterDeadstop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {green}Deadstop {blue}→ {olive}{2}{blue}."
+	}
+
+	"HunterHighPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"lv"		"{olive}{1} {green}HighPounce {red}→ {olive}{2} {red}({green}{3} Dmg{red}, Augums: {green}{4}{red})."
+	}
+
+	"HunterIncapPounce"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:.0f}"
+		"lv"		"{olive}{1} {green}HighPounce {red}→ {olive}{2}{red} — Mērķis jau nošāvis {red}({green}{3} Dmg{red}, Augums: {green}{4}{red})."
+	}
+
+	"JockeyHighLeap"
+	{
+		"#format"	"{1:s},{2:s},{3:.0f}"
+		"lv"		"{olive}{1} {green}HighLeap {red}→ {olive}{2} {red}(Augums: {green}{3}{red})."
+	}
+
+	"SmokerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {red}→ {olive}{2} {red}(Karājas pie malas)"
+	}
+
+	"JockeyLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {red}→ {olive}{2} {red}(Karājas pie malas)"
+	}
+
+	"JockeyJumpStop"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {green}JumpStop {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMelee"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2}{blue}."
+	}
+
+	"JockeySkeetMeleePerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {green}Skeet-Melee {blue}→ {olive}{2} {blue}({green}Perfekti{blue})."
+	}
+
+	"JockeySkeet"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lv"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}Perfekti{blue})."
+	}
+
+	"JockeySkeetAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"lv"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}({green}{3}{blue}), palīdzēja {olive}{4}{blue}."
+	}
+
+	"JockeySkeetHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lv"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"JockeySkeetHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"lv"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}({green}{3}{blue}), palīdzēja {olive}{4}{blue}."
+	}
+
+	"JockeySkeetWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"lv"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponPerfect"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"lv"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Perfekti{blue})."
+	}
+
+	"JockeySkeetWeaponAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"lv"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), palīdzēja {olive}{5}{blue}."
+	}
+
+	"JockeySkeetWeaponHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s}"
+		"lv"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+	}
+
+	"JockeySkeetWeaponHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
+		"lv"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), palīdzēja {olive}{5}{blue}."
+	}
+
+	"SpecialPinClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lv"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, Izglābts: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearShove"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lv"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, Izglābts: {olive}{3}{blue}."
+	}
+
+	"SpecialPinClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"lv"		"{olive}{1} {blue}Nogalināts → {olive}{2} {blue}({green}{3}{blue}), Izglābts: {olive}{4}{blue}."
+	}
+
+	"SpecialPinClearKillHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"lv"		"{olive}{1} {blue}Nogalināts → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), Izglābts: {olive}{4}{blue}."
+	}
+
+	"SmokerSpecialPinClearShot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lv"		"{olive}{1} {blue}→ {green}Clear {blue}(Šāviens) → {olive}{2} {blue}| Izglābts: {olive}{3}{blue}."
+	}
+
+	"SmokerSpecialPinClearCut"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lv"		"{olive}{1} {blue}→ {green}Clear {blue}(Apgriezt) → {olive}{2} {blue}| Izglābts: {olive}{3}{blue}."
+	}
+
+	"SmokerTongueCut"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerTongueCutShot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}(Šāviens)."
+	}
+
+	"SmokerTongueCutWeapon"
+	{
+		"#format"	"{1:s},{2:s},{3:t}"
+		"lv"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"SmokerSelfClearKill"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"lv"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearKillAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"lv"		"{olive}{1} {green}SelfClear {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), palīdzēja {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"lv"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue})."
+	}
+
+	"SmokerSelfClearHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d},{5:s}"
+		"lv"		"{olive}{1} {green}SelfClear Headshot {blue}→ {olive}{2} {blue}({green}{3}/{4}{blue}), palīdzēja {olive}{5}{blue}."
+	}
+
+	"SmokerSelfClearShove"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}."
+	}
+
+	"SmokerSelfClearShoveAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lv"		"{olive}{1} {green}SelfClear-Shove {blue}→ {olive}{2}{blue}, palīdzēja {olive}{3}{blue}."
+	}
+
+	"BoomerPopBot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lv"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {blue}/ {green}{2}s{blue}, palīdzēja {olive}{3}{blue}."
+	}
+
+	"BoomerPopBotHeadshot"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}."
+	}
+
+	"BoomerPopBotHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lv"		"{olive}{1} {green}Pop {blue}→ {olive}Boomer (AI) {green}Headshot {blue}/ {green}{2}s{blue}, palīdzēja {olive}{3}{blue}."
+	}
+
+	"BoomerPopPlayer"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lv"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"lv"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {blue}/ {green}{3}s{blue}, palīdzēja {olive}{4}{blue}."
+	}
+
+	"BoomerPopPlayerHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lv"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}."
+	}
+
+	"BoomerPopPlayerHeadshotAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"lv"		"{olive}{1} {green}Pop {blue}→ {olive}{2} {green}Headshot {blue}/ {green}{3}s{blue}, palīdzēja {olive}{4}{blue}."
+	}
+
+	"BoomerVomitLandedSingle"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{olive}{1} {red}— Izdzīvojušie · Bile: {green}{2}{red}."
+	}
+
+	"BoomerVomitLandedMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{olive}{1} {red}— Izdzīvojušie · Bile: {green}{2}{red}."
+	}
+
+	"ChargerLevel"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}."
+	}
+
+	"ChargerLevelClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lv"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Izglābts: {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lv"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, palīdzēja {olive}{3}{blue}."
+	}
+
+	"ChargerLevelAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"lv"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Izglābts: {olive}{3}{blue}, palīdzēja {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStat"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lv"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue})."
+	}
+
+	"ChargerLevelStatClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"lv"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Izglābts: {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"lv"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), palīdzēja {olive}{4}{blue}."
+	}
+
+	"ChargerLevelStatAssistClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
+		"lv"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Izglābts: {olive}{4}{blue}, palīdzēja {olive}{5}{blue}."
+	}
+
+	"ChargerLevelPerfect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue} ({green}Perfekti{blue})."
+	}
+
+	"ChargerLevelPerfectClear"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lv"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Izglābts: {olive}{3}{blue} ({green}Perfekti{blue})."
+	}
+
+	"ChargerBowl"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{olive}{1} {green}Bowl {blue}→ {green}{2}{blue}."
+	}
+
+	"ChargerBowlPair"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lv"		"{olive}{1} {green}Bowl {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+	}
+
+	"ChargerBowlTeam"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{olive}{1} {green}Bowl {blue}→ {green}Visa komanda{blue}."
+	}
+
+	"ChargerClawSummary"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"lv"		"{olive}{1} {blue}— Nags · Trāpījumi: {green}{2} {blue}| {olive}{3}{blue}."
+	}
+
+	"SkillAssistSuffix"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{blue}, palīdzēja {olive}{1}{blue}."
+	}
+
+	"ChargerLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {red}→ {olive}{2} {red}(Karājas pie malas)"
+	}
+
+	"ChargerDeathSetupIncap"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {red}→ {olive}{2} {red}(Incap)"
+	}
+
+	"TankLedgeHang"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {red}→ {olive}{2} {red}(Karājas pie malas)"
+	}
+
+	"CarAlarmTriggered"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{olive}{1} {blue}— {green}Auto signalizācija{blue}."
+	}
+
+	"CarAlarmHit"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{olive}{1} {blue}— {green}Auto signalizācija {blue}(Ietekme)."
+	}
+
+	"CarAlarmHitAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {blue}— {green}Auto signalizācija {blue}(Ietekme) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmHitIndirect"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{olive}{1} {blue}— {green}Auto signalizācija {blue}(Netiešs trieciens)."
+	}
+
+	"CarAlarmHitForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {blue}— {green}Auto signalizācija {blue}(Netiešs trieciens) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouched"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{olive}{1} {blue}— {green}Auto signalizācija {blue}(Kontakts)."
+	}
+
+	"CarAlarmTouchedAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {blue}— {green}Auto signalizācija {blue}(Kontakts) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmTouchedIndirect"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{olive}{1} {blue}— {green}Auto signalizācija {blue}(Netiešs kontakts)."
+	}
+
+	"CarAlarmTouchedForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {blue}— {green}Auto signalizācija {blue}(Netiešs kontakts) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosion"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{olive}{1} {blue}— {green}Auto signalizācija {blue}(Explosion)."
+	}
+
+	"CarAlarmExplosionAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {blue}— {green}Auto signalizācija {blue}(Explosion) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmExplosionIndirect"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{olive}{1} {blue}— {green}Auto signalizācija {blue}(Netieša sprādziena)."
+	}
+
+	"CarAlarmExplosionForcedIndirect"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {blue}— {green}Auto signalizācija {blue}(Netieša sprādziena) ← {olive}{2}{blue}."
+	}
+
+	"CarAlarmBoomer"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{olive}{1} {blue}— {green}Auto signalizācija {blue}← {olive}Boomer{blue}."
+	}
+
+	"CarAlarmBoomerAssist"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {blue}— {green}Auto signalizācija {blue}← {olive}{2}{blue}."
+	}
+
+	"BunnyHopStreakSingle"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"lv"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| ātrums: {green}{3}{blue}."
+	}
+
+	"BunnyHopStreakMulti"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"lv"		"{olive}{1} {blue}— {green}BHop ×{2} {blue}| ātrums: {green}{3}{blue}."
+	}
+
+	"WitchCrown"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue})."
+	}
+
+	"WitchCrownPerfect"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}Perfekti{blue})."
+	}
+
+	"WitchCrownAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lv"		"{olive}{1} {green}Crown {blue}→ {olive}Witch {blue}({green}{2}{blue}), palīdzēja {olive}{3}{blue}."
+	}
+
+	"TankRockSkeet"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{olive}{1} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockSkeetMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{olive}{1} {green}[x{2}]{blue} {green}Skeet-Rock{blue}."
+	}
+
+	"TankRockHit"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{olive}{1} {red}— Trāpījumi ar akmeni (Tank)."
+	}
+
+	"TankRockHitMulti"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{olive}{1} {red}— Trāpījumi ar akmeni (Tank): {green}×{2}{red}."
+	}
+
+	"SpecialInfectedKillLead"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lv"		"{olive}{1} {blue}← {olive}{2} {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillLeadHeadshot"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lv"		"{olive}{1} {blue}← {olive}{2} {green}Headshot {blue}({green}{3}{blue})"
+	}
+
+	"SpecialInfectedKillAssistHead"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{blue}, Palīdzība: {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"SpecialInfectedKillAssistTail"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{blue}, {olive}{1} {blue}({green}{2}{blue})"
+	}
+
+	"BossTankHealthRemaining"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{blue}Tank {default}({olive}{1}{default}) — Atlikusī veselība: {green}{2}{default} HP."
+	}
+
+	"BossTankHealthRemainingTime"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"lv"		"{blue}Tank {default}({olive}{1}{default}) — Atlikusī veselība: {green}{2}{default} HP {blue}[{green}{3}{blue}]{default}:"
+	}
+
+	"BossTankHealthRemainingTimeRocks"
+	{
+		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:d}"
+		"lv"		"{blue}Tank {default}({olive}{1}{default}) — Atlikusī veselība: {green}{2}{default} HP {blue}[{green}{3}{blue}] [{blue}Akmeņi {green}{4}/{5}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitle"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{blue}Bojājumi {default}→ {blue}Tank {default}({olive}{1}{default}):"
+	}
+
+	"BossTankDamageTitleTime"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{blue}Bojājumi {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}]{default}:"
+	}
+
+	"BossTankDamageTitleTimeRocks"
+	{
+		"#format"	"{1:s},{2:s},{3:d},{4:d}"
+		"lv"		"{blue}Bojājumi {default}→ {blue}Tank {default}({olive}{1}{default}) {blue}[{green}{2}{blue}] [{blue}Akmeņi {green}{3}/{4}{blue}]{default}:"
+	}
+
+	"BossWitchHealthRemaining"
+	{
+		"#format"	"{1:d}"
+		"lv"		"{blue}Witch — Atlikusī veselība: {green}{1}{blue} HP."
+	}
+
+	"BossWitchHealthRemainingIncap"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lv"		"{red}Witch → {olive}{1}{red} (Incap) | Atlikusī veselība: {green}{2}{red} HP."
+	}
+
+	"BossWitchDamageTitle"
+	{
+		"lv"		"{blue}Bojājumi → Witch:"
+	}
+
+	"BossDamageEntry"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"lv"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3}"
+	}
+
+	"BossDamageEntryRockSkeet"
+	{
+		"#format"	"{1:d},{2:d},{3:s},{4:d}"
+		"lv"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {blue}[{green}Skeet-Rock {4}{blue}]"
+	}
+
+	"BossDamageEntryCrown"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"lv"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {olive}{3} {green}(Crown){default}"
+	}
+
+	"BossWitchDamageCombined"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"lv"		"{blue}[{green}{1}{blue}] ({green}{2}%%{blue}) {green}{3}"
+	}
+
+	"BossWitchDamageCombinedName"
+	{
+		"lv"		"Citi dzīvnieki"
+	}
+
+	"WitchKilledByTank"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{blue}Tank {default}({olive}{1}{default}) — Nogalināts → {olive}Witch{blue}."
+	}
+
+	"WitchKilledByWorld"
+	{
+		"lv"		"{olive}Witch {blue}— Nelaidās no vides bojājumiem."
+	}
+
+	"SurvivorSkills"
+	{
+		"lv"		"Spēks -- Izdzīvojušie"
+	}
+
+	"InfectedSkills"
+	{
+		"lv"		"Spēks -- Inficētie"
+	}
+
+	"SkillsModeContext"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"Režims: {1} | Konteksts: {2}"
+	}
+
+	"SkillsMode"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Režims: {1}"
+	}
+
+	"SkillsMetric"
+	{
+		"lv"		"Stat"
+	}
+
+	"SkillsAI"
+	{
+		"lv"		"AI"
+	}
+
+	"MetricSkeets"
+	{
+		"lv"		"Skeets"
+	}
+
+	"MetricSkeetPerfect"
+	{
+		"lv"		"SkeetPerfect"
+	}
+
+	"MetricSkeetMelees"
+	{
+		"lv"		"SkeetMelees"
+	}
+
+	"MetricDeadstops"
+	{
+		"lv"		"Deadstops"
+	}
+
+	"MetricJockeyJumpStops"
+	{
+		"lv"		"JockeyJumpStops"
+	}
+
+	"MetricJockeySkeetMelees"
+	{
+		"lv"		"JockeySkeetMelees"
+	}
+
+	"MetricJockeySkeets"
+	{
+		"lv"		"JockeySkeets"
+	}
+
+	"MetricTongueCuts"
+	{
+		"lv"		"TongueCuts"
+	}
+
+	"MetricSmokerClears"
+	{
+		"lv"		"SmokerClears"
+	}
+
+	"MetricSpecialClears"
+	{
+		"lv"		"SpecialClears"
+	}
+
+	"MetricBoomerPops"
+	{
+		"lv"		"BoomerPops"
+	}
+
+	"MetricChargerLevels"
+	{
+		"lv"		"ChargerLevels"
+	}
+
+	"MetricLevelPerfect"
+	{
+		"lv"		"LevelPerfect"
+	}
+
+	"MetricWitchCrowns"
+	{
+		"lv"		"WitchCrowns"
+	}
+
+	"MetricTankRockSkeets"
+	{
+		"lv"		"TankRockSkeets"
+	}
+
+	"MetricBunnyHopStreaks"
+	{
+		"lv"		"BunnyHopStreaks"
+	}
+
+	"MetricCarAlarms"
+	{
+		"lv"		"Auto signalizācija"
+	}
+
+	"MetricSpecialInfectedKills"
+	{
+		"lv"		"SI · Nogalinātie"
+	}
+
+	"MetricHunterPounces"
+	{
+		"lv"		"HunterPounces"
+	}
+
+	"MetricHunterPounceBest"
+	{
+		"lv"		"Hunter · Best"
+	}
+
+	"MetricJockeyPounces"
+	{
+		"lv"		"JockeyPounces"
+	}
+
+	"MetricJockeyPounceBest"
+	{
+		"lv"		"Jockey · Best"
+	}
+
+	"MetricJockeyLedgeHangs"
+	{
+		"lv"		"Jockey · Mala"
+	}
+
+	"MetricSmokerLedgeHangs"
+	{
+		"lv"		"Smoker · Mala"
+	}
+
+	"MetricBoomerVomit"
+	{
+		"lv"		"Boomer · Bile"
+	}
+
+	"MetricBoomerVomitTargets"
+	{
+		"lv"		"Boomer · Mērķi"
+	}
+
+	"MetricBoomerVomitPerfect"
+	{
+		"lv"		"Perfekti"
+	}
+
+	"MetricBoomerVomitBest"
+	{
+		"lv"		"Boomer · Best"
+	}
+
+	"MetricChargerInstaKills"
+	{
+		"lv"		"ChargerInstaKills"
+	}
+
+	"MetricChargerDeathSetups"
+	{
+		"lv"		"ChargerDeathSetups"
+	}
+
+	"MetricChargerLedgeHangs"
+	{
+		"lv"		"Charger · Mala"
+	}
+
+	"MetricChargerBowls"
+	{
+		"lv"		"ChargerBowls"
+	}
+
+	"MetricChargerBowlTargets"
+	{
+		"lv"		"Bowl · Mērķi"
+	}
+
+	"MetricChargerBowlBest"
+	{
+		"lv"		"Bowl · Best"
+	}
+
+	"MetricTankRockHits"
+	{
+		"lv"		"Trāpījumi ar akmeni"
+	}
+
+	"MetricTankLedgeHangs"
+	{
+		"lv"		"Tank · Mala"
+	}
+
+	"GroupBosses"
+	{
+		"lv"		"[Tank / Witch]"
+	}
+
+	"GroupMisc"
+	{
+		"lv"		"[citi]"
+	}
+
+	"WeaponNone"
+	{
+		"lv"		"Nav"
+	}
+
+	"WeaponPistol"
+	{
+		"lv"		"Pistol"
+	}
+
+	"WeaponUzi"
+	{
+		"lv"		"Uzi"
+	}
+
+	"WeaponPump"
+	{
+		"lv"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"lv"		"Auto Shotgun"
+	}
+
+	"WeaponM16"
+	{
+		"lv"		"M-16"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"lv"		"Hunting Rifle"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"lv"		"Silenced SMG"
+	}
+
+	"WeaponChrome"
+	{
+		"lv"		"Chrome"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"lv"		"Desert Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"lv"		"Military Sniper"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"lv"		"SPAS Shotgun"
+	}
+
+	"WeaponFirstAidKit"
+	{
+		"lv"		"Pirmās palīdzības komplekts"
+	}
+
+	"WeaponMolotov"
+	{
+		"lv"		"Molotov"
+	}
+
+	"WeaponPipeBomb"
+	{
+		"lv"		"Pipe Bomb"
+	}
+
+	"WeaponPills"
+	{
+		"lv"		"Tabletes"
+	}
+
+	"WeaponGascan"
+	{
+		"lv"		"Degvielas kannas"
+	}
+
+	"WeaponPropaneTank"
+	{
+		"lv"		"Propāna cilindrs"
+	}
+
+	"WeaponOxygenTank"
+	{
+		"lv"		"Skābekļa cilindrs"
+	}
+
+	"WeaponMelee"
+	{
+		"lv"		"Melee"
+	}
+
+	"WeaponChainsaw"
+	{
+		"lv"		"Chainsaw"
+	}
+
+	"WeaponGrenadeLauncher"
+	{
+		"lv"		"Granātu izmetējs"
+	}
+
+	"WeaponAmmoPack"
+	{
+		"lv"		"Munīcijas komplekts"
+	}
+
+	"WeaponAdrenaline"
+	{
+		"lv"		"Adrenalīns"
+	}
+
+	"WeaponDefibrillator"
+	{
+		"lv"		"Defib"
+	}
+
+	"WeaponBileBomb"
+	{
+		"lv"		"Bile Bomb"
+	}
+
+	"WeaponAK47"
+	{
+		"lv"		"AK-47"
+	}
+
+	"WeaponGnome"
+	{
+		"lv"		"Gnome"
+	}
+
+	"WeaponColaBottles"
+	{
+		"lv"		"Coca-Cola pudelītes"
+	}
+
+	"WeaponFireworks"
+	{
+		"lv"		"ugunsdrošības pasākumi"
+	}
+
+	"WeaponIncendiaryAmmoPack"
+	{
+		"lv"		"Apdedzinošas munīcijas"
+	}
+
+	"WeaponExplosiveAmmoPack"
+	{
+		"lv"		"Sprāgstvielu munīcijas"
+	}
+
+	"WeaponMagnum"
+	{
+		"lv"		"Magnum"
+	}
+
+	"WeaponMP5"
+	{
+		"lv"		"MP5"
+	}
+
+	"WeaponSG552"
+	{
+		"lv"		"SG552"
+	}
+
+	"WeaponAWP"
+	{
+		"lv"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"lv"		"Scout"
+	}
+
+	"WeaponM60"
+	{
+		"lv"		"M60"
+	}
+
+	"WeaponTankClaw"
+	{
+		"lv"		"Tank · Nags"
+	}
+
+	"WeaponHunterClaw"
+	{
+		"lv"		"Hunter · Nags"
+	}
+
+	"WeaponChargerClaw"
+	{
+		"lv"		"Charger · Nags"
+	}
+
+	"WeaponBoomerClaw"
+	{
+		"lv"		"Boomer · Nags"
+	}
+
+	"WeaponSmokerClaw"
+	{
+		"lv"		"Smoker · Nags"
+	}
+
+	"WeaponSpitterClaw"
+	{
+		"lv"		"Spitter · Nags"
+	}
+
+	"WeaponJockeyClaw"
+	{
+		"lv"		"Jockey · Nags"
+	}
+
+	"WeaponMachinegun"
+	{
+		"lv"		"MG"
+	}
+
+	"WeaponVomit"
+	{
+		"lv"		"Bile"
+	}
+
+	"WeaponSplat"
+	{
+		"lv"		"Splat"
+	}
+
+	"WeaponPounce"
+	{
+		"lv"		"Pounce"
+	}
+
+	"WeaponLounge"
+	{
+		"lv"		"Charge"
+	}
+
+	"WeaponPull"
+	{
+		"lv"		"Pull"
+	}
+
+	"WeaponChoke"
+	{
+		"lv"		"Strangulation"
+	}
+
+	"WeaponRock"
+	{
+		"lv"		"Akmens"
+	}
+
+	"WeaponPhysics"
+	{
+		"lv"		"Physics"
+	}
+
+	"WeaponAmmo"
+	{
+		"lv"		"Munīcijas"
+	}
+
+	"WeaponUpgradeItem"
+	{
+		"lv"		"Ražotāja modernizācija"
+	}
+
+	"WeaponUnknown"
+	{
+		"lv"		"Ierocis"
+	}
+
+	"SkillsInGame"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Izmantojiet šo komandu spēlē: {1}."
+	}
+
+	"SkillsDisabled"
+	{
+		"lv"		"{red}Plugin: Izslēgts.{default}"
+	}
+
+	"SkillsOthers"
+	{
+		"lv"		"Citi"
+	}
+
+	"SkillsDisconnected"
+	{
+		"lv"		"Atvienojās"
+	}
+
+	"SkillsMultiple"
+	{
+		"lv"		"Daudzi spēlētāji"
+	}
+
+	"SkillsCustom"
+	{
+		"lv"		"Personalizētas komandas"
+	}
+
+	"ChargerImpact"
+	{
+		"lv"		"Ietekme"
+	}
+
+	"ChargerSlam"
+	{
+		"lv"		"Slam"
+	}
+
+	"ChargerFall"
+	{
+		"lv"		"Nolidojums"
+	}
+
+	"ChargerHeight"
+	{
+		"#format"	"{1:.0f}"
+		"lv"		"Augums: {1}"
+	}
+
+	"ChargerInstant"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lv"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}."
+	}
+
+	"ChargerInstantAssist"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"lv"		"{olive}{1} {green}InstaKill {red}→ {olive}{2}{3}{red}, Palīdzība: {olive}{4}{red}."
+	}
+
+	"ModeNameUnknown"
+	{
+		"lv"		"Nezināms"
+	}
+
+	"ModeNameVersus"
+	{
+		"lv"		"Versus"
+	}
+
+	"ModeNameSurvival"
+	{
+		"lv"		"Survival"
+	}
+
+	"ModeNameCoop"
+	{
+		"lv"		"Coop"
+	}
+
+	"ModeNameScavenge"
+	{
+		"lv"		"Scavenge"
+	}
+
+	"Tag2"
+	{
+		"lv"		"[{olive}★★{default}]"
+	}
+
+	"Tag3"
+	{
+		"lv"		"[{olive}★★★{default}]"
+	}
+}

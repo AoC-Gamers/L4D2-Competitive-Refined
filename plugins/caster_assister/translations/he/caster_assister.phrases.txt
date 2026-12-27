@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"SetSpeedUsage"
+	{
+		"he"		"שימוש: sm_set_specspeed_multi # (ערך ברירת המחדל: 1.0)"
+	}
+
+	"IncrementUsage"
+	{
+		"he"		"שימוש: sm_set_specspeed_increment # (ערך ברירת המחדל: 0.1)"
+	}
+
+	"VerticalUsage"
+	{
+		"he"		"שימוש: sm_set_vertical_increment # (ערך ברירת המחדל: 450.0)"
+	}
+}

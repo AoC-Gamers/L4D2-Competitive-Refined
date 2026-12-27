@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"ru"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}Ошибка{default} — Не удалось определить сценарий оружия ближнего боя."
+	}
+}

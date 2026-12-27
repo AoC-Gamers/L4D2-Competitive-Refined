@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{1} Šo komandu nevar izmantot no serveris konsols."
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{1} {green}Šī komanda ir izslēgta{default}."
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"lv"		"{1} Lūdzu, pagaidiet: {green}{2}{default} s."
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{1} {green}Nav atrasti dzīvnieki{default}."
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"lv"		"{1} Lietošana: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lv"		"{1} Lietošana: {green}{2}{default} <Izdzīvojušais> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{1} {green}Izdzīvojušais nav atrasts{default}."
+	}
+
+	"InvalidIndex"
+	{
+		"lv"		"{green}Invalidā pārdzīvojošā numurs{default}."
+	}
+
+	"InvalidName"
+	{
+		"lv"		"{green}Invalidā pārdzīvojošā vārds{default}."
+	}
+
+	"RandomWarp"
+	{
+		"lv"		"{green}Teleportēties uz nejaušu izdzīvojošo{default}!"
+	}
+}

@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"Unpausing"
+	{
+		"th"		"{blue}[{default}AutoPause{blue}] {default}นักเตะทุกคนกลับมาแล้ว. {blue}กำลังเล่นต่อ{default}."
+	}
+
+	"Waiting"
+	{
+		"#format"	"{1:i},{2:t}"
+		"th"		"{blue}[{default}AutoPause{blue}] {default}รอผู้เล่น: {olive}{1} {default}{2}"
+	}
+
+	"PlayerDisconnected"
+	{
+		"#format"	"{1:N}"
+		"th"		"{blue}[{default}AutoPause{blue}] {olive}{1} {default}— ตัดการเชื่อมต่อ."
+	}
+
+	"players"
+	{
+		"th"		"ผู้เล่น"
+	}
+
+	"player"
+	{
+		"th"		"ผู้เล่น"
+	}
+
+	"PanelInfected"
+	{
+		"th"		"ผู้ติดเชื้อ"
+	}
+
+	"PanelSurvivors"
+	{
+		"th"		"ผู้รอดชีวิต"
+	}
+
+	"PanelTrigger"
+	{
+		"th"		"▸ การหยุดโดยอัตโนมัติ\nผู้เล่น: %s (%s)"
+	}
+
+	"PanelWaitingPlayer"
+	{
+		"th"		"การเชื่อมต่อใหม่: %s"
+	}
+
+	"PanelWaitingTeam"
+	{
+		"th"		"รอทีม: %s"
+	}
+
+	"PanelPending"
+	{
+		"th"		"รอผู้เล่น: %d"
+	}
+}

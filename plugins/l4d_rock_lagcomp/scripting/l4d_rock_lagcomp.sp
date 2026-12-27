@@ -141,7 +141,7 @@ public Plugin myinfo =
     name = "L4D(2) Tank Rock Lag Compensation",
     author = "Luckylockm,harry,Silvers",
     description = "Provides lag compensation for tank rock entities",
-    version = "1.13.1",
+    version = "1.13.2",
     url = "https://github.com/LuckyServ/"
 };
 

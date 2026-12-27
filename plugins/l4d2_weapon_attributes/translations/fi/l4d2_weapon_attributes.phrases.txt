@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"fi"		"Sinulla ei ole pääsyä tähän komentoon."
+	}
+
+	"AttributesUsage"
+	{
+		"fi"		"Käyttö: sm_weapon_attributes [Ase]."
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{blue}[{default}Melee · {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{blue}[{default}Ase · {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Väärä aseen nimi: {1}."
+	}
+
+	"Damage"
+	{
+		"fi"		"Vahinko"
+	}
+
+	"Bullets"
+	{
+		"fi"		"Luodit"
+	}
+
+	"Clip Size"
+	{
+		"fi"		"Lippaan koko"
+	}
+
+	"Default Clip"
+	{
+		"fi"		"Säännöllinen lehden koko"
+	}
+
+	"Bucket"
+	{
+		"fi"		"Asepaikka"
+	}
+
+	"Tier"
+	{
+		"fi"		"Ase (Tier)"
+	}
+
+	"Max player speed"
+	{
+		"fi"		"Pelaajan suurin nopeus"
+	}
+
+	"Spread per shot"
+	{
+		"fi"		"Hajonta / Laukaus"
+	}
+
+	"Max spread"
+	{
+		"fi"		"Hajonta (max)"
+	}
+
+	"Spread decay"
+	{
+		"fi"		"Hajonta ↓ / s"
+	}
+
+	"Min ducking spread"
+	{
+		"fi"		"Hajonta (min, kyykyssä)"
+	}
+
+	"Min standing spread"
+	{
+		"fi"		"Hajonta (min, seisten)"
+	}
+
+	"Min in air spread"
+	{
+		"fi"		"Hajonta (min, ilmassa)"
+	}
+
+	"Max movement spread"
+	{
+		"fi"		"Hajonta (max, liikkeessä)"
+	}
+
+	"Penetration num layers"
+	{
+		"fi"		"Sisäännoitettujen kertojen lukumäärä"
+	}
+
+	"Penetration power"
+	{
+		"fi"		"Tunkeutumisvoima"
+	}
+
+	"Penetration max dist"
+	{
+		"fi"		"Suurin tunkeutumisetäisyys"
+	}
+
+	"Char penetration max dist"
+	{
+		"fi"		"Maksimi läpäisemisetäisyys merkkien läpi"
+	}
+
+	"Range"
+	{
+		"fi"		"Kantama"
+	}
+
+	"Range modifier"
+	{
+		"fi"		"Kantama (×)"
+	}
+
+	"Cycle time"
+	{
+		"fi"		"Aika laukausten välissä"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"fi"		"Hajonta ↕"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"fi"		"Hajonta ↔"
+	}
+
+	"Vertical punch"
+	{
+		"fi"		"Rekyyli ↕"
+	}
+
+	"Horizontal punch"
+	{
+		"fi"		"Rekyyli ↔"
+	}
+
+	"Gain range"
+	{
+		"fi"		"Kantama (+)"
+	}
+
+	"Reload duration"
+	{
+		"fi"		"Lataa · Aika"
+	}
+
+	"Tank damage multiplier"
+	{
+		"fi"		"Tank · Vahinkojen kertoin"
+	}
+
+	"Reload duration multiplier"
+	{
+		"fi"		"Uudelleenkäyttöajan moninkertaisin"
+	}
+
+	"Damage flags"
+	{
+		"fi"		"Vahinko (flags)"
+	}
+
+	"Rumble effect"
+	{
+		"fi"		"Tärinävaikutus"
+	}
+
+	"Decapitates"
+	{
+		"fi"		"Voiko katkaista päänsä"
+	}
+
+	"Refire delay"
+	{
+		"fi"		"Laukausten välinen viivästys"
+	}
+
+	"Weapon idle time"
+	{
+		"fi"		"Aseen työttömyysaika"
+	}
+
+	"AttrTrue"
+	{
+		"fi"		"Kyllä"
+	}
+
+	"AttrFalse"
+	{
+		"fi"		"Ei"
+	}
+}

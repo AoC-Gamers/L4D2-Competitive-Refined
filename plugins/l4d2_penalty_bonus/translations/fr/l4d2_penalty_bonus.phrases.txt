@@ -1,0 +1,31 @@
+"Phrases"
+{
+	"RoundExtra"
+	{
+		"#format"	"{1:i}"
+		"fr"		"Manche {olive}{1}{default} — Bonus supplémentaire"
+	}
+
+	"CurrentExtra"
+	{
+		"fr"		"Bonus (+)"
+	}
+
+	"DefibPenalty"
+	{
+		"#format"	"{1:d}"
+		"fr"		" (- {green}{1}{default} Pénalité par défibrillateur)"
+	}
+
+	"ExtraSet"
+	{
+		"#format"	"{1:i}"
+		"fr"		"Bonus supplémentaire: {green}{1}{default}"
+	}
+
+	"ExtraChange"
+	{
+		"#format"	"{1:s},{2:i}"
+		"fr"		"Bonus supplémentaire: {1}{green}{2}{default}"
+	}
+}

@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"fr"		"Les scores ne peuvent être modifiés qu'avant le début du tour (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"fr"		"Utilisation: sm_setscores <Survivants> <Infectés>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"fr"		"Les spectateurs ne peuvent pas voter sur les scores."
+	}
+
+	"TooFewPlayers"
+	{
+		"fr"		"Pas assez de joueurs."
+	}
+
+	"VoteUnavailable"
+	{
+		"fr"		"Score — Le vote n'est pas disponible."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"fr"		"{default}Score: {olive}{1} {default}({green}Survivants{default}) - {olive}{2} {default}({green}Infectés{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"fr"		"{default}Vote · Résultat: {olive}{1} {default}({green}Survivants{default}) - {olive}{2} {default}({green}Infectés{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"fr"		"Changer le score: {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"fr"		"Mise à jour des scores…"
+	}
+}

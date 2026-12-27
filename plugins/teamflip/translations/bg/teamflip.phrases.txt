@@ -1,0 +1,20 @@
+"Phrases"
+{
+	"SurvivorTeam"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default} — Случаен екип: {lightgreen}Оцелели{default}!"
+	}
+
+	"InfectedTeam"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default} — Случаен екип: {lightgreen}Заразени{default}!"
+	}
+
+	"TeamDelay"
+	{
+		"#format"	"{1:d}"
+		"bg"		"[Teamflip] Моля, изчакайте: {1} s."
+	}
+}

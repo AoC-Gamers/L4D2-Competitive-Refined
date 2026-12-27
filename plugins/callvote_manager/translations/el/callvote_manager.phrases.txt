@@ -1,0 +1,211 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"el"		"[{olive}CallVote{default}]"
+	}
+
+	"ValidClientOnly"
+	{
+		"el"		"Μόνο οι παίκτες μπορούν να ξεκινήσουν την ψηφοφορία."
+	}
+
+	"TryAgain"
+	{
+		"#format"	"{1:i}"
+		"el"		"Η ψηφοφορία δεν είναι διαθέσιμη {1} s."
+	}
+
+	"ChangeDifficulty"
+	{
+		"#format"	"{1:N},{2:s}"
+		"el"		"{green}{1}{default} — Ψηφοφορία: {olive}Αλλαγή δυσκολίας{default}: {green}{2}{default}"
+	}
+
+	"ChangeMission"
+	{
+		"#format"	"{1:N},{2:s}"
+		"el"		"{green}{1}{default} — Ψηφοφορία: {olive}Αλλαγή εκστρατείας{default}: {green}{2}{default}"
+	}
+
+	"ChangeChapter"
+	{
+		"#format"	"{1:N},{2:s}"
+		"el"		"{green}{1}{default} — Ψηφοφορία: {olive}Αλλαγή κεφαλαίου{default}: {green}{2}{default}"
+	}
+
+	"ChangeAllTalk"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"el"		"{green}{1}{default} Άρχισε η ψηφοφορία για {olive}{2}{default}: {green}{3}{default}"
+	}
+
+	"VoteDisabled"
+	{
+		"el"		"{red}Αυτός ο τύπος ψηφοφορίας είναι απενεργοποιημένος{default}."
+	}
+
+	"SourceTVKick"
+	{
+		"el"		"{olive}SourceTV{default}: {red}Αυτό το bot δεν μπορεί να αφαιρεθεί από τον διακομιστή{default}."
+	}
+
+	"BotKick"
+	{
+		"el"		"{red}Δεν μπορείτε να αφαιρέσετε bots από τον διακομιστή{default}."
+	}
+
+	"KickSelf"
+	{
+		"el"		"{red}Δεν μπορείς να αποβάλεις τον εαυτό σου{default}."
+	}
+
+	"KickDifferentTeam"
+	{
+		"el"		"{red}Μπορείτε να ψηφίσετε μόνο για την απομάκρυνση ενός παίκτη από την ομάδα σας{default}."
+	}
+
+	"Immunity"
+	{
+		"el"		"{red}Δεν μπορείτε να αφαιρέσετε αυτό το παίχτη από τον διακομιστή{default}."
+	}
+
+	"ImmunityTarget"
+	{
+		"#format"	"{1:N}"
+		"el"		"{1} — {red}Προσπάθησαν να σε αφαιρέσουν από τον διακομιστή{default}."
+	}
+
+	"SpecVote"
+	{
+		"el"		"{olive}Οι θεατές δεν μπορούν να ξεκινήσουν την ψηφοφορία{default}."
+	}
+
+	"SameDifficulty"
+	{
+		"el"		"Η δυσκολία έχει ήδη οριστεί σε αυτό το επίπεδο"
+	}
+
+	"VoteCastAnon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}{1}{default}: {2}"
+	}
+
+	"VoteCast"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"el"		"{green}{1}{default} ({olive}{2}{default}): {3}"
+	}
+
+	"InvalidTarget"
+	{
+		"el"		"Ανεπαρκής παίκτης επιλεγμένος για απομάκρυνση"
+	}
+
+	"VoteNotAllowedInGameMode"
+	{
+		"el"		"Αυτή η ψηφοφορία είναι απενεργοποιημένη σε αυτή τη λειτουργία παιχνιδιού"
+	}
+
+	"KickVote"
+	{
+		"#format"	"{1:N},{2:N}"
+		"el"		"{green}{1}{default} — Ψηφοφορία: {olive}Αποβολή:{default} {green}{2}{default}"
+	}
+
+	"RestartVote"
+	{
+		"#format"	"{1:N},{2:s}"
+		"el"		"{green}{1}{default} — Ψηφοφορία: {olive}{2}{default}"
+	}
+
+	"LobbyVote"
+	{
+		"#format"	"{1:N}"
+		"el"		"{green}{1}{default} — Ψηφοφορία: {olive}Επιστρέψτε στην είσοδο{default}"
+	}
+
+	"AllTalkLabel"
+	{
+		"el"		"AllTalk (Ενεργό / Ανενεργό)"
+	}
+
+	"StateEnabled"
+	{
+		"el"		"Ενεργό"
+	}
+
+	"StateDisabled"
+	{
+		"el"		"Ανενεργό"
+	}
+
+	"RestartCampaignLabel"
+	{
+		"el"		"Ξεκινήστε εκστρατεία"
+	}
+
+	"RestartRoundLabel"
+	{
+		"el"		"Ξεκινήστε ξανά τον γύρο"
+	}
+
+	"RestartChapterLabel"
+	{
+		"el"		"Ξεκινήστε ξανά το κεφάλαιο"
+	}
+
+	"RestartGameLabel"
+	{
+		"el"		"Ξαναξεκινήστε το παιχνίδι"
+	}
+
+	"TeamSurvivor"
+	{
+		"el"		"Επιζών"
+	}
+
+	"TeamInfected"
+	{
+		"el"		"Μολυσμένοι"
+	}
+
+	"TeamSpectator"
+	{
+		"el"		"Θεατής"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"el"		"{1} | Τρόπος εγκατάστασης: {2} | Έκδοση API: {3}"
+	}
+
+	"LocalizerStart"
+	{
+		"el"		"Μετατροπή αρχείων γλώσσας…"
+	}
+
+	"LocalizerWait"
+	{
+		"el"		"Ο διακομιστής μπορεί να παγώσει για λίγο."
+	}
+
+	"LocalizerOnce"
+	{
+		"el"		"Αυτό συμβαίνει μόνο μια φορά."
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"el"		"Αρχεία προς επεξεργασία: {1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"el"		"Αποκωδικοποιημένο [{1}/{2}]: {3}"
+	}
+}

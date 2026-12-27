@@ -1,5 +1,9 @@
 # Call Vote Manager changelog
 
+## 2.2.28 — 2026-12-26
+
+- Add 27 languages for all 45 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 2.2.27 — 2026-12-26
 
 - Localize the shared Localizer progress notices and consumer details. Install the updated translations with the plugin.

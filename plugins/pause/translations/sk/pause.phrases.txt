@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sk"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"sk"		"{olive}%N {default}— Nakladanie dokončené"
+	}
+
+	"PauseCommand"
+	{
+		"sk"		"{olive}%N {blue}— PAUZA{default}."
+	}
+
+	"PauseAction"
+	{
+		"sk"		"{red}PAUZA"
+	}
+
+	"PauseDelay"
+	{
+		"sk"		"{blue}PAUZA{default}: {olive}%d"
+	}
+
+	"ServerPaused"
+	{
+		"sk"		"{default}Server zastavil hru."
+	}
+
+	"ForcePause"
+	{
+		"sk"		"{green}Nútená pauza {default}— {blue}Admin {default}({olive}%N{default})"
+	}
+
+	"UnpauseSurvivors"
+	{
+		"sk"		"{olive}%N%s{default} — {blue}%s{default}: Pripravený."
+	}
+
+	"UnpauseInfected"
+	{
+		"sk"		"{olive}%N%s{default} — {red}%s{default}: Pripravený."
+	}
+
+	"UnpauseInitiator"
+	{
+		"sk"		"{olive}%N {default}(Požiadal o pauzu): {green}Pripravený{default}."
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"sk"		"{olive}Oba tímy sú pripravené{default}. {green}Čakajú na potvrdenie správcu{default}."
+	}
+
+	"UnreadySurvivors"
+	{
+		"sk"		"{olive}%N%s{default} — {blue}%s{default}: Nepripravený."
+	}
+
+	"UnreadyInfected"
+	{
+		"sk"		"{olive}%N%s{default} — {red}%s{default}: Nepripravený."
+	}
+
+	"UnreadyInitiator"
+	{
+		"sk"		"{olive}%N {default}(Požiadal o pauzu): {green}Nepripravený{default}."
+	}
+
+	"AsInitiator"
+	{
+		"sk"		" {default}({green}Požiadal o pauzu{default})"
+	}
+
+	"ServerResume"
+	{
+		"sk"		"{default}Server — Pokračovanie hry."
+	}
+
+	"ForceUnpause"
+	{
+		"sk"		"{olive}%N {default}— Pokračovanie hry."
+	}
+
+	"PauseLimit"
+	{
+		"sk"		"Využil si všetky svoje prestávky."
+	}
+
+	"PauseDeferred"
+	{
+		"sk"		"{red}Pauza začne, keď spoluhráči pomôžu preživšiemu na nohy."
+	}
+
+	"PausePreventSpawn"
+	{
+		"sk"		"{red}PAUZA{default} — Spawn: Vypnuté."
+	}
+
+	"PanelShow"
+	{
+		"sk"		"{blue}Panel povolený.{default}"
+	}
+
+	"PanelHide"
+	{
+		"sk"		"{red}Panel je vypnutý.{default}"
+	}
+
+	"PanelSlots"
+	{
+		"sk"		"▸ Server: %s\n▸ Sloty: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"sk"		"▸ %d.%m.%Y - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"sk"		"▸ Pripravenosť tímov"
+	}
+
+	"RequireAdmin"
+	{
+		"sk"		"->0. Len správca môže pokračovať v hraní"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"sk"		"->1. Preživší: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"sk"		"->1. Preživší: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"sk"		"->2. Nakazení: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"sk"		"->2. Nakazení: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"sk"		"->0. Požiadal o pauzu: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"sk"		"->0. Požiadal o pauzu: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"sk"		"▸ Server · PAUZA"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"sk"		"▸ Nútená pauza → %s (Admin)"
+	}
+
+	"InitiatorPause"
+	{
+		"sk"		"▸ Požiadal o pauzu → %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"sk"		"▸ Trvanie: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"sk"		"Zrušiť: {olive}!unready{default}"
+	}
+
+	"GameisLive"
+	{
+		"sk"		"Hra pokračuje!"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"sk"		"{blue}Pokračujeme o{default}: {olive}%d{default}…"
+	}
+
+	"CountdownCancelled"
+	{
+		"sk"		"{olive}%N{default} — Odpočet zrušený!"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"sk"		"Diváci nemôžu začať hlasovanie."
+	}
+
+	"CallvoteNoExploit"
+	{
+		"sk"		"Práve ste si zmenili tím."
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"sk"		"Nemôžete odstrániť správcov zo servera."
+	}
+
+	"PanelPlayers"
+	{
+		"sk"		"▸ Server: %s\n▸ Hráči: %d"
+	}
+
+	"PanelConfig"
+	{
+		"sk"		"▸ Config: %s"
+	}
+
+	"PanelResuming"
+	{
+		"sk"		"▸ Pokračujeme o: %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"sk"		"Preživší"
+	}
+
+	"SideInfected"
+	{
+		"sk"		"Nakazení"
+	}
+
+	"SideSpectator"
+	{
+		"sk"		"Divák"
+	}
+
+	"SideUnassigned"
+	{
+		"sk"		"Nepripísaný"
+	}
+}

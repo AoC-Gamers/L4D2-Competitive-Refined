@@ -1,0 +1,112 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pl"		"[{olive}CVar Tracking{default}]"
+	}
+
+	"ForbiddenValue"
+	{
+		"pl"		"{olive}%N{default} — Usunięte z serwera: {green}%s{default} = %s (%t)."
+	}
+
+	"UnavailableConVar"
+	{
+		"pl"		"{olive}%N{default} — Usunięte z serwera %s."
+	}
+
+	"KickForbiddenValue"
+	{
+		"pl"		"Nieprawidłowe ustawienie %s = %s"
+	}
+
+	"ExpectedValue"
+	{
+		"pl"		"Oczekiwana wartość: %s"
+	}
+
+	"AllowedRange"
+	{
+		"pl"		"Dozwolony zakres: %s – %s"
+	}
+
+	"MinimumValue"
+	{
+		"pl"		"Minimalne %s"
+	}
+
+	"MaximumValue"
+	{
+		"pl"		"Maksymalny %s"
+	}
+
+	"KickMissing"
+	{
+		"pl"		"Brakująca zmienna klienta: %s"
+	}
+
+	"KickProtected"
+	{
+		"pl"		"Chroniona zmienna klienta: %s"
+	}
+
+	"KickNotConVar"
+	{
+		"pl"		"Klient zgłosił polecenie zamiast zmiennej: %s"
+	}
+
+	"RuleSummary"
+	{
+		"pl"		"Regulamin: %d, %t. Szczegóły w konsoli."
+	}
+
+	"Enabled"
+	{
+		"pl"		"Włączone"
+	}
+
+	"Disabled"
+	{
+		"pl"		"Wyłączone"
+	}
+
+	"RuleDetails"
+	{
+		"pl"		"%s%s Działania: %s"
+	}
+
+	"AddUsage"
+	{
+		"pl"		"Użycie: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+	}
+
+	"RemoveUsage"
+	{
+		"pl"		"Użycie: sm_cvar_tracking_remove <cvar>"
+	}
+
+	"RuleExists"
+	{
+		"pl"		"%s — Już istnieje."
+	}
+
+	"InvalidRule"
+	{
+		"pl"		"Nieważne ograniczenia lub działanie: %s."
+	}
+
+	"RuleAdded"
+	{
+		"pl"		"Dodane do czasu ponownego ładowania wtyczki: %s."
+	}
+
+	"RuleMissing"
+	{
+		"pl"		"Nie znaleziono reguły: %s."
+	}
+
+	"RuleRemoved"
+	{
+		"pl"		"Usunięte do ponownego ładowania wtyczki: %s."
+	}
+}

@@ -1,0 +1,66 @@
+"Phrases"
+{
+	"NotifyKey"
+	{
+		"sv"		"Ghost — Ändra infekterad klass: %t."
+	}
+
+	"LimitsUp"
+	{
+		"#format"	"{1:d},{2:d}"
+		"sv"		"Välj din nuvarande klass eller vänta. ({1}/{2})"
+	}
+
+	"CooldownWait"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"sv"		"Väntar på en ledig plats: {1} ({2}/{3})"
+	}
+
+	"ClassesUpAllow"
+	{
+		"sv"		"Inga klasser tillgängliga."
+	}
+
+	"ClassesUpDeny"
+	{
+		"sv"		"Välj din nuvarande klass eller vänta."
+	}
+
+	"NotifyLock"
+	{
+		"#format"	"{1:.0f}"
+		"sv"		"Tid kvar för att välja klass: {1} s."
+	}
+
+	"SwitchLock"
+	{
+		"#format"	"{1:.0f}"
+		"sv"		"Klassval låst ({1} s)."
+	}
+
+	"MELEE"
+	{
+		"sv"		"MELEE"
+	}
+
+	"RELOAD"
+	{
+		"sv"		"Ladda om"
+	}
+
+	"ZOOM"
+	{
+		"sv"		"ZOOM"
+	}
+
+	"None"
+	{
+		"sv"		"Ingen"
+	}
+
+	"InfectedLimits"
+	{
+		"sv"		"Inficerade klassgränser"
+	}
+}

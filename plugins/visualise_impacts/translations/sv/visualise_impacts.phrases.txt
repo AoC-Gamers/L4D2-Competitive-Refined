@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"sv"		"[Info] Tydliga gamla slagmärken i konsolen: r_removedecals"
+	}
+}

@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"RateChange"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:s}"
+		"tr"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Ağ ayarları değiştirildi: {teamcolor}{2}/{3}/{4} {default}→ {teamcolor}{5}/{6}/{7} {olive}{8}"
+	}
+
+	"RateInitial"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d}"
+		"tr"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Ağ Ayarları {teamcolor}{2}/{3}/{4}"
+	}
+
+	"RestoreRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"tr"		"{default}<{olive}Rates{default}> Ağ ayarlarınızı geri yükleyin: {teamcolor}{1}/{2}/{3}"
+	}
+
+	"RestoreKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"tr"		"Sadece rakamları kullanın: {1}/{2}/{3}"
+	}
+
+	"RateList"
+	{
+		"tr"		"Ağ Ayarları"
+	}
+
+	"InvalidRates"
+	{
+		"tr"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Geçersiz ağ ayarları: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"InvalidChange"
+	{
+		"tr"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Oyun sırasında ağ ayarlarına yetkisiz değişiklik: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateSpectator"
+	{
+		"tr"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ İzleyiciler (Geçersiz ağ ayarları): {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateKick"
+	{
+		"tr"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Geçersiz ağ ayarları için kaldırıldı: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateChangeKick"
+	{
+		"tr"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Ağ ayarlarını değiştirmek için kaldırıldı: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"BadDigits"
+	{
+		"tr"		"[Geçersiz cmd/upd]"
+	}
+
+	"LowRates"
+	{
+		"tr"		"[Çok düşük cmd/update/rate]"
+	}
+
+	"ChangeCount"
+	{
+		"#format"	"{1:d},{2:d}"
+		"tr"		"[{1}/{2}]"
+	}
+
+	"AdjustRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"tr"		"{default}<{olive}Rates{default}> Ağ ücretlerini yukarıda ayarlayın {olive}{1}/{2}/{3}"
+	}
+
+	"AdjustRatesDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"tr"		"{default}<{olive}Rates{default}> Ağ ücretlerini yukarıda ayarlayın {olive}{1}/{2}/{3} (Sadece rakamları kullan)"
+	}
+
+	"AdjustKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"tr"		"Ağ ücretlerini yukarıda ayarlayın {1}/{2}/{3}"
+	}
+
+	"AdjustKickDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"tr"		"Ağ ücretlerini yukarıda ayarlayın {1}/{2}/{3} (Sadece rakamları kullan)"
+	}
+}

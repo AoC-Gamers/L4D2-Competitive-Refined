@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ru"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"ru"		"Контейнер с топливом за пределами игровой зоны: {orange}В огне{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ru"		"Контейнер с топливом за пределами игровой зоны: {orange}В огне{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"ru"		"{orange}Предел достигнут{default}. Больше не будет зажигания топливных банок."
+	}
+}

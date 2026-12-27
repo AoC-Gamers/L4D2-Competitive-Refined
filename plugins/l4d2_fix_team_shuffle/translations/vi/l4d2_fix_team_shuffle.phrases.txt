@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"[{olive}!{default}]"
+	}
+
+	"WrongTeamDuringOrganization"
+	{
+		"vi"		"{green}Các đội đang được thành lập{default}. Ở lại chế độ khán giả."
+	}
+
+	"TeamsOrganizationFinished"
+	{
+		"vi"		"{green}Thời gian tổ chức đội đã hết{default}."
+	}
+
+	"WaitingForSurvivorsList"
+	{
+		"vi"		"Các cầu thủ bị mất tích ({blue}Người sống sót{default}): {blue}%s{default}."
+	}
+
+	"WaitingForInfectedList"
+	{
+		"vi"		"Các cầu thủ bị mất tích ({red}Phe nhiễm{default}): {red}%s{default}."
+	}
+
+	"MissingSurvivorsAfterOrganization"
+	{
+		"vi"		"Các cầu thủ vẫn còn mất tích ({blue}Người sống sót{default}): {blue}%s{default}."
+	}
+
+	"MissingInfectedAfterOrganization"
+	{
+		"vi"		"Các cầu thủ vẫn còn mất tích ({red}Phe nhiễm{default}): {red}%s{default}."
+	}
+}

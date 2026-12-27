@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"hu"		"Használat"
+	}
+
+	"ShowItems"
+	{
+		"hu"		"Ellenőrizze a konzolon az elemek listáját"
+	}
+
+	"ItemsInfo"
+	{
+		"hu"		"Tárgy:\nKihagyhatja az előtagot 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"hu"		"Ellenőrizze a konzolát a fertőzött osztályok listájára"
+	}
+
+	"InfectedInfo"
+	{
+		"hu"		"A rendelkezésre álló fertőzött osztályok:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"hu"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"hu"		"Biztos benne vagy a játékban."
+	}
+
+	"ClientNotInTeam"
+	{
+		"hu"		"Szükséges csapat: Túlélők."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"hu"		"Megkapta: {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"hu"		"Nem lehet kiválasztani a konzolot célpontként."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"hu"		"A játékosnak a játékban kell lennie."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"hu"		"Szükséges csapat: Túlélők."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"hu"		"A konzolból érkezett: {olive}{1}{default}."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"hu"		"Szükséges csapat: Túlélők."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"hu"		"Megjelent: {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"hu"		"<Tárgy>"
+	}
+
+	"SpawnClass"
+	{
+		"hu"		"<Fertőzöttek>"
+	}
+}

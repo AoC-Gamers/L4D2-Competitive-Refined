@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"he"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"he"		"Scavenge — הצבעה (סיבוב): כבוי"
+	}
+
+	"IsScavengeMode"
+	{
+		"he"		"פקודה זו זמינה רק ב Scavenge."
+	}
+
+	"RoundsEquals"
+	{
+		"he"		"סיבוב ×: %d"
+	}
+
+	"GameMode"
+	{
+		"he"		"פקודה זו זמינה רק ב Scavenge."
+	}
+
+	"InvalidRounds"
+	{
+		"he"		"מספר סיבובים לא חוקי (1, 3, 5)."
+	}
+
+	"VoteSpect"
+	{
+		"he"		"צופים לא יכולים להצביע על מספר הסיבובים."
+	}
+
+	"VoteInProgress"
+	{
+		"he"		"ההצבעה כבר מתקיימת."
+	}
+
+	"MatchInProgress"
+	{
+		"he"		"אתה לא יכול להתחיל הצבעה במהלך המשחק."
+	}
+
+	"Question"
+	{
+		"he"		"לשנות את מספר הקליעים → %d?"
+	}
+
+	"VotePassed"
+	{
+		"he"		"שינוי מספר הסיבובים…"
+	}
+
+	"MatchRestarted"
+	{
+		"he"		"המשחק יחזור: {blue}%d{default}"
+	}
+}

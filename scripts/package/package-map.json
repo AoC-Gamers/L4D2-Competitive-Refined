@@ -23,7 +23,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/left4dhooks": {
-    "translations": ["left4dhooks.phrases.txt", "chi/left4dhooks.phrases.txt", "es/left4dhooks.phrases.txt", "jp/left4dhooks.phrases.txt", "ko/left4dhooks.phrases.txt", "pt/left4dhooks.phrases.txt"],
+    "translations": ["left4dhooks.phrases.txt", "ar/left4dhooks.phrases.txt", "bg/left4dhooks.phrases.txt", "chi/left4dhooks.phrases.txt", "cze/left4dhooks.phrases.txt", "da/left4dhooks.phrases.txt", "de/left4dhooks.phrases.txt", "el/left4dhooks.phrases.txt", "es/left4dhooks.phrases.txt", "fi/left4dhooks.phrases.txt", "fr/left4dhooks.phrases.txt", "he/left4dhooks.phrases.txt", "hu/left4dhooks.phrases.txt", "it/left4dhooks.phrases.txt", "jp/left4dhooks.phrases.txt", "ko/left4dhooks.phrases.txt", "las/left4dhooks.phrases.txt", "lt/left4dhooks.phrases.txt", "lv/left4dhooks.phrases.txt", "nl/left4dhooks.phrases.txt", "no/left4dhooks.phrases.txt", "pl/left4dhooks.phrases.txt", "pt/left4dhooks.phrases.txt", "pt_p/left4dhooks.phrases.txt", "ro/left4dhooks.phrases.txt", "ru/left4dhooks.phrases.txt", "sk/left4dhooks.phrases.txt", "sv/left4dhooks.phrases.txt", "th/left4dhooks.phrases.txt", "tr/left4dhooks.phrases.txt", "ua/left4dhooks.phrases.txt", "vi/left4dhooks.phrases.txt", "zho/left4dhooks.phrases.txt"],
     "gamedata": ["left4dhooks.l4d2.txt", "lux_library.txt"],
     "data": ["left4dhooks.l4d2.cfg"],
     "cfg": ["left4dhooks.cfg"],
@@ -34,7 +34,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/confoglcompmod": {
-    "translations": ["confoglcompmod.phrases.txt", "chi/confoglcompmod.phrases.txt", "es/confoglcompmod.phrases.txt", "jp/confoglcompmod.phrases.txt", "ko/confoglcompmod.phrases.txt", "pt/confoglcompmod.phrases.txt"],
+    "translations": ["confoglcompmod.phrases.txt", "ar/confoglcompmod.phrases.txt", "bg/confoglcompmod.phrases.txt", "chi/confoglcompmod.phrases.txt", "cze/confoglcompmod.phrases.txt", "da/confoglcompmod.phrases.txt", "de/confoglcompmod.phrases.txt", "el/confoglcompmod.phrases.txt", "es/confoglcompmod.phrases.txt", "fi/confoglcompmod.phrases.txt", "fr/confoglcompmod.phrases.txt", "he/confoglcompmod.phrases.txt", "hu/confoglcompmod.phrases.txt", "it/confoglcompmod.phrases.txt", "jp/confoglcompmod.phrases.txt", "ko/confoglcompmod.phrases.txt", "las/confoglcompmod.phrases.txt", "lt/confoglcompmod.phrases.txt", "lv/confoglcompmod.phrases.txt", "nl/confoglcompmod.phrases.txt", "no/confoglcompmod.phrases.txt", "pl/confoglcompmod.phrases.txt", "pt/confoglcompmod.phrases.txt", "pt_p/confoglcompmod.phrases.txt", "ro/confoglcompmod.phrases.txt", "ru/confoglcompmod.phrases.txt", "sk/confoglcompmod.phrases.txt", "sv/confoglcompmod.phrases.txt", "th/confoglcompmod.phrases.txt", "tr/confoglcompmod.phrases.txt", "ua/confoglcompmod.phrases.txt", "vi/confoglcompmod.phrases.txt", "zho/confoglcompmod.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "libraries/steamidtools": {
@@ -100,15 +100,15 @@
     "licenses": ["LICENSE", "licenses/SirPlease-GPLv3.txt"]
   },
   "plugins/1v1": {
-    "translations": ["1v1.phrases.txt", "chi/1v1.phrases.txt", "es/1v1.phrases.txt", "jp/1v1.phrases.txt", "ko/1v1.phrases.txt", "pt/1v1.phrases.txt"],
+    "translations": ["1v1.phrases.txt", "ar/1v1.phrases.txt", "bg/1v1.phrases.txt", "chi/1v1.phrases.txt", "cze/1v1.phrases.txt", "da/1v1.phrases.txt", "de/1v1.phrases.txt", "el/1v1.phrases.txt", "es/1v1.phrases.txt", "fi/1v1.phrases.txt", "fr/1v1.phrases.txt", "he/1v1.phrases.txt", "hu/1v1.phrases.txt", "it/1v1.phrases.txt", "jp/1v1.phrases.txt", "ko/1v1.phrases.txt", "las/1v1.phrases.txt", "lt/1v1.phrases.txt", "lv/1v1.phrases.txt", "nl/1v1.phrases.txt", "no/1v1.phrases.txt", "pl/1v1.phrases.txt", "pt/1v1.phrases.txt", "pt_p/1v1.phrases.txt", "ro/1v1.phrases.txt", "ru/1v1.phrases.txt", "sk/1v1.phrases.txt", "sv/1v1.phrases.txt", "th/1v1.phrases.txt", "tr/1v1.phrases.txt", "ua/1v1.phrases.txt", "vi/1v1.phrases.txt", "zho/1v1.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/8ball": {
-    "translations": ["8ball.phrases.txt", "chi/8ball.phrases.txt", "es/8ball.phrases.txt", "jp/8ball.phrases.txt", "ko/8ball.phrases.txt", "pt/8ball.phrases.txt"],
+    "translations": ["8ball.phrases.txt", "ar/8ball.phrases.txt", "bg/8ball.phrases.txt", "chi/8ball.phrases.txt", "cze/8ball.phrases.txt", "da/8ball.phrases.txt", "de/8ball.phrases.txt", "el/8ball.phrases.txt", "es/8ball.phrases.txt", "fi/8ball.phrases.txt", "fr/8ball.phrases.txt", "he/8ball.phrases.txt", "hu/8ball.phrases.txt", "it/8ball.phrases.txt", "jp/8ball.phrases.txt", "ko/8ball.phrases.txt", "las/8ball.phrases.txt", "lt/8ball.phrases.txt", "lv/8ball.phrases.txt", "nl/8ball.phrases.txt", "no/8ball.phrases.txt", "pl/8ball.phrases.txt", "pt/8ball.phrases.txt", "pt_p/8ball.phrases.txt", "ro/8ball.phrases.txt", "ru/8ball.phrases.txt", "sk/8ball.phrases.txt", "sv/8ball.phrases.txt", "th/8ball.phrases.txt", "tr/8ball.phrases.txt", "ua/8ball.phrases.txt", "vi/8ball.phrases.txt", "zho/8ball.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/MeleeInTheSafeRoom": {
-    "translations": ["MeleeInTheSafeRoom.phrases.txt", "chi/MeleeInTheSafeRoom.phrases.txt", "es/MeleeInTheSafeRoom.phrases.txt", "jp/MeleeInTheSafeRoom.phrases.txt", "ko/MeleeInTheSafeRoom.phrases.txt", "pt/MeleeInTheSafeRoom.phrases.txt"],
+    "translations": ["MeleeInTheSafeRoom.phrases.txt", "ar/MeleeInTheSafeRoom.phrases.txt", "bg/MeleeInTheSafeRoom.phrases.txt", "chi/MeleeInTheSafeRoom.phrases.txt", "cze/MeleeInTheSafeRoom.phrases.txt", "da/MeleeInTheSafeRoom.phrases.txt", "de/MeleeInTheSafeRoom.phrases.txt", "el/MeleeInTheSafeRoom.phrases.txt", "es/MeleeInTheSafeRoom.phrases.txt", "fi/MeleeInTheSafeRoom.phrases.txt", "fr/MeleeInTheSafeRoom.phrases.txt", "he/MeleeInTheSafeRoom.phrases.txt", "hu/MeleeInTheSafeRoom.phrases.txt", "it/MeleeInTheSafeRoom.phrases.txt", "jp/MeleeInTheSafeRoom.phrases.txt", "ko/MeleeInTheSafeRoom.phrases.txt", "las/MeleeInTheSafeRoom.phrases.txt", "lt/MeleeInTheSafeRoom.phrases.txt", "lv/MeleeInTheSafeRoom.phrases.txt", "nl/MeleeInTheSafeRoom.phrases.txt", "no/MeleeInTheSafeRoom.phrases.txt", "pl/MeleeInTheSafeRoom.phrases.txt", "pt/MeleeInTheSafeRoom.phrases.txt", "pt_p/MeleeInTheSafeRoom.phrases.txt", "ro/MeleeInTheSafeRoom.phrases.txt", "ru/MeleeInTheSafeRoom.phrases.txt", "sk/MeleeInTheSafeRoom.phrases.txt", "sv/MeleeInTheSafeRoom.phrases.txt", "th/MeleeInTheSafeRoom.phrases.txt", "tr/MeleeInTheSafeRoom.phrases.txt", "ua/MeleeInTheSafeRoom.phrases.txt", "vi/MeleeInTheSafeRoom.phrases.txt", "zho/MeleeInTheSafeRoom.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/TickrateFixes": {
@@ -121,22 +121,22 @@
     "licenses": ["LICENSE"]
   },
   "plugins/annoyance_exploit_fixes": {
-    "translations": ["annoyance_exploit_fixes.phrases.txt", "chi/annoyance_exploit_fixes.phrases.txt", "es/annoyance_exploit_fixes.phrases.txt", "jp/annoyance_exploit_fixes.phrases.txt", "ko/annoyance_exploit_fixes.phrases.txt", "pt/annoyance_exploit_fixes.phrases.txt"],
+    "translations": ["annoyance_exploit_fixes.phrases.txt", "ar/annoyance_exploit_fixes.phrases.txt", "bg/annoyance_exploit_fixes.phrases.txt", "chi/annoyance_exploit_fixes.phrases.txt", "cze/annoyance_exploit_fixes.phrases.txt", "da/annoyance_exploit_fixes.phrases.txt", "de/annoyance_exploit_fixes.phrases.txt", "el/annoyance_exploit_fixes.phrases.txt", "es/annoyance_exploit_fixes.phrases.txt", "fi/annoyance_exploit_fixes.phrases.txt", "fr/annoyance_exploit_fixes.phrases.txt", "he/annoyance_exploit_fixes.phrases.txt", "hu/annoyance_exploit_fixes.phrases.txt", "it/annoyance_exploit_fixes.phrases.txt", "jp/annoyance_exploit_fixes.phrases.txt", "ko/annoyance_exploit_fixes.phrases.txt", "las/annoyance_exploit_fixes.phrases.txt", "lt/annoyance_exploit_fixes.phrases.txt", "lv/annoyance_exploit_fixes.phrases.txt", "nl/annoyance_exploit_fixes.phrases.txt", "no/annoyance_exploit_fixes.phrases.txt", "pl/annoyance_exploit_fixes.phrases.txt", "pt/annoyance_exploit_fixes.phrases.txt", "pt_p/annoyance_exploit_fixes.phrases.txt", "ro/annoyance_exploit_fixes.phrases.txt", "ru/annoyance_exploit_fixes.phrases.txt", "sk/annoyance_exploit_fixes.phrases.txt", "sv/annoyance_exploit_fixes.phrases.txt", "th/annoyance_exploit_fixes.phrases.txt", "tr/annoyance_exploit_fixes.phrases.txt", "ua/annoyance_exploit_fixes.phrases.txt", "vi/annoyance_exploit_fixes.phrases.txt", "zho/annoyance_exploit_fixes.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/autopause": {
-    "translations": ["autopause.phrases.txt", "chi/autopause.phrases.txt", "es/autopause.phrases.txt", "jp/autopause.phrases.txt", "ko/autopause.phrases.txt", "pt/autopause.phrases.txt"],
+    "translations": ["autopause.phrases.txt", "ar/autopause.phrases.txt", "bg/autopause.phrases.txt", "chi/autopause.phrases.txt", "cze/autopause.phrases.txt", "da/autopause.phrases.txt", "de/autopause.phrases.txt", "el/autopause.phrases.txt", "es/autopause.phrases.txt", "fi/autopause.phrases.txt", "fr/autopause.phrases.txt", "he/autopause.phrases.txt", "hu/autopause.phrases.txt", "it/autopause.phrases.txt", "jp/autopause.phrases.txt", "ko/autopause.phrases.txt", "las/autopause.phrases.txt", "lt/autopause.phrases.txt", "lv/autopause.phrases.txt", "nl/autopause.phrases.txt", "no/autopause.phrases.txt", "pl/autopause.phrases.txt", "pt/autopause.phrases.txt", "pt_p/autopause.phrases.txt", "ro/autopause.phrases.txt", "ru/autopause.phrases.txt", "sk/autopause.phrases.txt", "sv/autopause.phrases.txt", "th/autopause.phrases.txt", "tr/autopause.phrases.txt", "ua/autopause.phrases.txt", "vi/autopause.phrases.txt", "zho/autopause.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/bequiet": {
-    "translations": ["bequiet.phrases.txt", "chi/bequiet.phrases.txt", "es/bequiet.phrases.txt", "jp/bequiet.phrases.txt", "ko/bequiet.phrases.txt", "pt/bequiet.phrases.txt"],
+    "translations": ["bequiet.phrases.txt", "ar/bequiet.phrases.txt", "bg/bequiet.phrases.txt", "chi/bequiet.phrases.txt", "cze/bequiet.phrases.txt", "da/bequiet.phrases.txt", "de/bequiet.phrases.txt", "el/bequiet.phrases.txt", "es/bequiet.phrases.txt", "fi/bequiet.phrases.txt", "fr/bequiet.phrases.txt", "he/bequiet.phrases.txt", "hu/bequiet.phrases.txt", "it/bequiet.phrases.txt", "jp/bequiet.phrases.txt", "ko/bequiet.phrases.txt", "las/bequiet.phrases.txt", "lt/bequiet.phrases.txt", "lv/bequiet.phrases.txt", "nl/bequiet.phrases.txt", "no/bequiet.phrases.txt", "pl/bequiet.phrases.txt", "pt/bequiet.phrases.txt", "pt_p/bequiet.phrases.txt", "ro/bequiet.phrases.txt", "ru/bequiet.phrases.txt", "sk/bequiet.phrases.txt", "sv/bequiet.phrases.txt", "th/bequiet.phrases.txt", "tr/bequiet.phrases.txt", "ua/bequiet.phrases.txt", "vi/bequiet.phrases.txt", "zho/bequiet.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/blockheatseekingchargers": {
     "licenses": ["LICENSE"]
   },
   "plugins/blocktrolls": {
-    "translations": ["blocktrolls.phrases.txt", "chi/blocktrolls.phrases.txt", "es/blocktrolls.phrases.txt", "jp/blocktrolls.phrases.txt", "ko/blocktrolls.phrases.txt", "pt/blocktrolls.phrases.txt"],
+    "translations": ["blocktrolls.phrases.txt", "ar/blocktrolls.phrases.txt", "bg/blocktrolls.phrases.txt", "chi/blocktrolls.phrases.txt", "cze/blocktrolls.phrases.txt", "da/blocktrolls.phrases.txt", "de/blocktrolls.phrases.txt", "el/blocktrolls.phrases.txt", "es/blocktrolls.phrases.txt", "fi/blocktrolls.phrases.txt", "fr/blocktrolls.phrases.txt", "he/blocktrolls.phrases.txt", "hu/blocktrolls.phrases.txt", "it/blocktrolls.phrases.txt", "jp/blocktrolls.phrases.txt", "ko/blocktrolls.phrases.txt", "las/blocktrolls.phrases.txt", "lt/blocktrolls.phrases.txt", "lv/blocktrolls.phrases.txt", "nl/blocktrolls.phrases.txt", "no/blocktrolls.phrases.txt", "pl/blocktrolls.phrases.txt", "pt/blocktrolls.phrases.txt", "pt_p/blocktrolls.phrases.txt", "ro/blocktrolls.phrases.txt", "ru/blocktrolls.phrases.txt", "sk/blocktrolls.phrases.txt", "sv/blocktrolls.phrases.txt", "th/blocktrolls.phrases.txt", "tr/blocktrolls.phrases.txt", "ua/blocktrolls.phrases.txt", "vi/blocktrolls.phrases.txt", "zho/blocktrolls.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/boomer_horde_equalizer": {
@@ -150,7 +150,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/caster_assister": {
-    "translations": ["caster_assister.phrases.txt", "chi/caster_assister.phrases.txt", "es/caster_assister.phrases.txt", "jp/caster_assister.phrases.txt", "ko/caster_assister.phrases.txt", "pt/caster_assister.phrases.txt"],
+    "translations": ["caster_assister.phrases.txt", "ar/caster_assister.phrases.txt", "bg/caster_assister.phrases.txt", "chi/caster_assister.phrases.txt", "cze/caster_assister.phrases.txt", "da/caster_assister.phrases.txt", "de/caster_assister.phrases.txt", "el/caster_assister.phrases.txt", "es/caster_assister.phrases.txt", "fi/caster_assister.phrases.txt", "fr/caster_assister.phrases.txt", "he/caster_assister.phrases.txt", "hu/caster_assister.phrases.txt", "it/caster_assister.phrases.txt", "jp/caster_assister.phrases.txt", "ko/caster_assister.phrases.txt", "las/caster_assister.phrases.txt", "lt/caster_assister.phrases.txt", "lv/caster_assister.phrases.txt", "nl/caster_assister.phrases.txt", "no/caster_assister.phrases.txt", "pl/caster_assister.phrases.txt", "pt/caster_assister.phrases.txt", "pt_p/caster_assister.phrases.txt", "ro/caster_assister.phrases.txt", "ru/caster_assister.phrases.txt", "sk/caster_assister.phrases.txt", "sv/caster_assister.phrases.txt", "th/caster_assister.phrases.txt", "tr/caster_assister.phrases.txt", "ua/caster_assister.phrases.txt", "vi/caster_assister.phrases.txt", "zho/caster_assister.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/callvote_core": {
@@ -158,18 +158,18 @@
     "licenses": ["LICENSE"]
   },
   "plugins/callvote_manager": {
-    "translations": ["callvote_common.phrases.txt", "callvote_manager.phrases.txt", "chi/callvote_common.phrases.txt", "chi/callvote_manager.phrases.txt", "es/callvote_common.phrases.txt", "es/callvote_manager.phrases.txt", "jp/callvote_common.phrases.txt", "jp/callvote_manager.phrases.txt", "ko/callvote_common.phrases.txt", "ko/callvote_manager.phrases.txt", "pt/callvote_common.phrases.txt", "pt/callvote_manager.phrases.txt"],
+    "translations": ["callvote_common.phrases.txt", "callvote_manager.phrases.txt", "ar/callvote_common.phrases.txt", "ar/callvote_manager.phrases.txt", "bg/callvote_common.phrases.txt", "bg/callvote_manager.phrases.txt", "chi/callvote_common.phrases.txt", "chi/callvote_manager.phrases.txt", "cze/callvote_common.phrases.txt", "cze/callvote_manager.phrases.txt", "da/callvote_common.phrases.txt", "da/callvote_manager.phrases.txt", "de/callvote_common.phrases.txt", "de/callvote_manager.phrases.txt", "el/callvote_common.phrases.txt", "el/callvote_manager.phrases.txt", "es/callvote_common.phrases.txt", "es/callvote_manager.phrases.txt", "fi/callvote_common.phrases.txt", "fi/callvote_manager.phrases.txt", "fr/callvote_common.phrases.txt", "fr/callvote_manager.phrases.txt", "he/callvote_common.phrases.txt", "he/callvote_manager.phrases.txt", "hu/callvote_common.phrases.txt", "hu/callvote_manager.phrases.txt", "it/callvote_common.phrases.txt", "it/callvote_manager.phrases.txt", "jp/callvote_common.phrases.txt", "jp/callvote_manager.phrases.txt", "ko/callvote_common.phrases.txt", "ko/callvote_manager.phrases.txt", "las/callvote_common.phrases.txt", "las/callvote_manager.phrases.txt", "lt/callvote_common.phrases.txt", "lt/callvote_manager.phrases.txt", "lv/callvote_common.phrases.txt", "lv/callvote_manager.phrases.txt", "nl/callvote_common.phrases.txt", "nl/callvote_manager.phrases.txt", "no/callvote_common.phrases.txt", "no/callvote_manager.phrases.txt", "pl/callvote_common.phrases.txt", "pl/callvote_manager.phrases.txt", "pt/callvote_common.phrases.txt", "pt/callvote_manager.phrases.txt", "pt_p/callvote_common.phrases.txt", "pt_p/callvote_manager.phrases.txt", "ro/callvote_common.phrases.txt", "ro/callvote_manager.phrases.txt", "ru/callvote_common.phrases.txt", "ru/callvote_manager.phrases.txt", "sk/callvote_common.phrases.txt", "sk/callvote_manager.phrases.txt", "sv/callvote_common.phrases.txt", "sv/callvote_manager.phrases.txt", "th/callvote_common.phrases.txt", "th/callvote_manager.phrases.txt", "tr/callvote_common.phrases.txt", "tr/callvote_manager.phrases.txt", "ua/callvote_common.phrases.txt", "ua/callvote_manager.phrases.txt", "vi/callvote_common.phrases.txt", "vi/callvote_manager.phrases.txt", "zho/callvote_common.phrases.txt", "zho/callvote_manager.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/caster_system": {
-    "translations": ["caster_system.phrases.txt", "chi/caster_system.phrases.txt", "es/caster_system.phrases.txt", "jp/caster_system.phrases.txt", "ko/caster_system.phrases.txt", "pt/caster_system.phrases.txt"],
+    "translations": ["caster_system.phrases.txt", "ar/caster_system.phrases.txt", "bg/caster_system.phrases.txt", "chi/caster_system.phrases.txt", "cze/caster_system.phrases.txt", "da/caster_system.phrases.txt", "de/caster_system.phrases.txt", "el/caster_system.phrases.txt", "es/caster_system.phrases.txt", "fi/caster_system.phrases.txt", "fr/caster_system.phrases.txt", "he/caster_system.phrases.txt", "hu/caster_system.phrases.txt", "it/caster_system.phrases.txt", "jp/caster_system.phrases.txt", "ko/caster_system.phrases.txt", "las/caster_system.phrases.txt", "lt/caster_system.phrases.txt", "lv/caster_system.phrases.txt", "nl/caster_system.phrases.txt", "no/caster_system.phrases.txt", "pl/caster_system.phrases.txt", "pt/caster_system.phrases.txt", "pt_p/caster_system.phrases.txt", "ro/caster_system.phrases.txt", "ru/caster_system.phrases.txt", "sk/caster_system.phrases.txt", "sv/caster_system.phrases.txt", "th/caster_system.phrases.txt", "tr/caster_system.phrases.txt", "ua/caster_system.phrases.txt", "vi/caster_system.phrases.txt", "zho/caster_system.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/cfg_motd": {
     "licenses": ["LICENSE"]
   },
   "plugins/changelog": {
-    "translations": ["changelog.phrases.txt", "chi/changelog.phrases.txt", "es/changelog.phrases.txt", "jp/changelog.phrases.txt", "ko/changelog.phrases.txt", "pt/changelog.phrases.txt"],
+    "translations": ["changelog.phrases.txt", "ar/changelog.phrases.txt", "bg/changelog.phrases.txt", "chi/changelog.phrases.txt", "cze/changelog.phrases.txt", "da/changelog.phrases.txt", "de/changelog.phrases.txt", "el/changelog.phrases.txt", "es/changelog.phrases.txt", "fi/changelog.phrases.txt", "fr/changelog.phrases.txt", "he/changelog.phrases.txt", "hu/changelog.phrases.txt", "it/changelog.phrases.txt", "jp/changelog.phrases.txt", "ko/changelog.phrases.txt", "las/changelog.phrases.txt", "lt/changelog.phrases.txt", "lv/changelog.phrases.txt", "nl/changelog.phrases.txt", "no/changelog.phrases.txt", "pl/changelog.phrases.txt", "pt/changelog.phrases.txt", "pt_p/changelog.phrases.txt", "ro/changelog.phrases.txt", "ru/changelog.phrases.txt", "sk/changelog.phrases.txt", "sv/changelog.phrases.txt", "th/changelog.phrases.txt", "tr/changelog.phrases.txt", "ua/changelog.phrases.txt", "vi/changelog.phrases.txt", "zho/changelog.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/charger_incap_damage": {
@@ -177,14 +177,14 @@
   },
   "plugins/checkpoint-rage-control": {
     "gamedata": ["checkpoint-rage-control.txt"],
-    "translations": ["checkpoint-rage-control.phrases.txt", "chi/checkpoint-rage-control.phrases.txt", "es/checkpoint-rage-control.phrases.txt", "jp/checkpoint-rage-control.phrases.txt", "ko/checkpoint-rage-control.phrases.txt", "pt/checkpoint-rage-control.phrases.txt"],
+    "translations": ["checkpoint-rage-control.phrases.txt", "ar/checkpoint-rage-control.phrases.txt", "bg/checkpoint-rage-control.phrases.txt", "chi/checkpoint-rage-control.phrases.txt", "cze/checkpoint-rage-control.phrases.txt", "da/checkpoint-rage-control.phrases.txt", "de/checkpoint-rage-control.phrases.txt", "el/checkpoint-rage-control.phrases.txt", "es/checkpoint-rage-control.phrases.txt", "fi/checkpoint-rage-control.phrases.txt", "fr/checkpoint-rage-control.phrases.txt", "he/checkpoint-rage-control.phrases.txt", "hu/checkpoint-rage-control.phrases.txt", "it/checkpoint-rage-control.phrases.txt", "jp/checkpoint-rage-control.phrases.txt", "ko/checkpoint-rage-control.phrases.txt", "las/checkpoint-rage-control.phrases.txt", "lt/checkpoint-rage-control.phrases.txt", "lv/checkpoint-rage-control.phrases.txt", "nl/checkpoint-rage-control.phrases.txt", "no/checkpoint-rage-control.phrases.txt", "pl/checkpoint-rage-control.phrases.txt", "pt/checkpoint-rage-control.phrases.txt", "pt_p/checkpoint-rage-control.phrases.txt", "ro/checkpoint-rage-control.phrases.txt", "ru/checkpoint-rage-control.phrases.txt", "sk/checkpoint-rage-control.phrases.txt", "sv/checkpoint-rage-control.phrases.txt", "th/checkpoint-rage-control.phrases.txt", "tr/checkpoint-rage-control.phrases.txt", "ua/checkpoint-rage-control.phrases.txt", "vi/checkpoint-rage-control.phrases.txt", "zho/checkpoint-rage-control.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/christmas_surprise": {
     "licenses": ["LICENSE"]
   },
   "plugins/coinflip": {
-    "translations": ["coinflip.phrases.txt", "chi/coinflip.phrases.txt", "es/coinflip.phrases.txt", "jp/coinflip.phrases.txt", "ko/coinflip.phrases.txt", "pt/coinflip.phrases.txt"],
+    "translations": ["coinflip.phrases.txt", "ar/coinflip.phrases.txt", "bg/coinflip.phrases.txt", "chi/coinflip.phrases.txt", "cze/coinflip.phrases.txt", "da/coinflip.phrases.txt", "de/coinflip.phrases.txt", "el/coinflip.phrases.txt", "es/coinflip.phrases.txt", "fi/coinflip.phrases.txt", "fr/coinflip.phrases.txt", "he/coinflip.phrases.txt", "hu/coinflip.phrases.txt", "it/coinflip.phrases.txt", "jp/coinflip.phrases.txt", "ko/coinflip.phrases.txt", "las/coinflip.phrases.txt", "lt/coinflip.phrases.txt", "lv/coinflip.phrases.txt", "nl/coinflip.phrases.txt", "no/coinflip.phrases.txt", "pl/coinflip.phrases.txt", "pt/coinflip.phrases.txt", "pt_p/coinflip.phrases.txt", "ro/coinflip.phrases.txt", "ru/coinflip.phrases.txt", "sk/coinflip.phrases.txt", "sv/coinflip.phrases.txt", "th/coinflip.phrases.txt", "tr/coinflip.phrases.txt", "ua/coinflip.phrases.txt", "vi/coinflip.phrases.txt", "zho/coinflip.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/despawn_health": {
@@ -204,7 +204,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/fix_engine": {
-    "translations": ["fix_engine.phrases.txt", "chi/fix_engine.phrases.txt", "es/fix_engine.phrases.txt", "jp/fix_engine.phrases.txt", "ko/fix_engine.phrases.txt", "pt/fix_engine.phrases.txt"],
+    "translations": ["fix_engine.phrases.txt", "ar/fix_engine.phrases.txt", "bg/fix_engine.phrases.txt", "chi/fix_engine.phrases.txt", "cze/fix_engine.phrases.txt", "da/fix_engine.phrases.txt", "de/fix_engine.phrases.txt", "el/fix_engine.phrases.txt", "es/fix_engine.phrases.txt", "fi/fix_engine.phrases.txt", "fr/fix_engine.phrases.txt", "he/fix_engine.phrases.txt", "hu/fix_engine.phrases.txt", "it/fix_engine.phrases.txt", "jp/fix_engine.phrases.txt", "ko/fix_engine.phrases.txt", "las/fix_engine.phrases.txt", "lt/fix_engine.phrases.txt", "lv/fix_engine.phrases.txt", "nl/fix_engine.phrases.txt", "no/fix_engine.phrases.txt", "pl/fix_engine.phrases.txt", "pt/fix_engine.phrases.txt", "pt_p/fix_engine.phrases.txt", "ro/fix_engine.phrases.txt", "ru/fix_engine.phrases.txt", "sk/fix_engine.phrases.txt", "sv/fix_engine.phrases.txt", "th/fix_engine.phrases.txt", "tr/fix_engine.phrases.txt", "ua/fix_engine.phrases.txt", "vi/fix_engine.phrases.txt", "zho/fix_engine.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/fix_fastmelee": {
@@ -221,7 +221,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/holdout_bonus": {
-    "translations": ["holdout_bonus.phrases.txt", "chi/holdout_bonus.phrases.txt", "es/holdout_bonus.phrases.txt", "jp/holdout_bonus.phrases.txt", "ko/holdout_bonus.phrases.txt", "pt/holdout_bonus.phrases.txt"],
+    "translations": ["holdout_bonus.phrases.txt", "ar/holdout_bonus.phrases.txt", "bg/holdout_bonus.phrases.txt", "chi/holdout_bonus.phrases.txt", "cze/holdout_bonus.phrases.txt", "da/holdout_bonus.phrases.txt", "de/holdout_bonus.phrases.txt", "el/holdout_bonus.phrases.txt", "es/holdout_bonus.phrases.txt", "fi/holdout_bonus.phrases.txt", "fr/holdout_bonus.phrases.txt", "he/holdout_bonus.phrases.txt", "hu/holdout_bonus.phrases.txt", "it/holdout_bonus.phrases.txt", "jp/holdout_bonus.phrases.txt", "ko/holdout_bonus.phrases.txt", "las/holdout_bonus.phrases.txt", "lt/holdout_bonus.phrases.txt", "lv/holdout_bonus.phrases.txt", "nl/holdout_bonus.phrases.txt", "no/holdout_bonus.phrases.txt", "pl/holdout_bonus.phrases.txt", "pt/holdout_bonus.phrases.txt", "pt_p/holdout_bonus.phrases.txt", "ro/holdout_bonus.phrases.txt", "ru/holdout_bonus.phrases.txt", "sk/holdout_bonus.phrases.txt", "sv/holdout_bonus.phrases.txt", "th/holdout_bonus.phrases.txt", "tr/holdout_bonus.phrases.txt", "ua/holdout_bonus.phrases.txt", "vi/holdout_bonus.phrases.txt", "zho/holdout_bonus.phrases.txt"],
     "configs": ["holdoutmapinfo.txt"],
     "licenses": ["LICENSE"]
   },
@@ -233,7 +233,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_antibaiter": {
-    "translations": ["l4d2_antibaiter.phrases.txt", "chi/l4d2_antibaiter.phrases.txt", "es/l4d2_antibaiter.phrases.txt", "jp/l4d2_antibaiter.phrases.txt", "ko/l4d2_antibaiter.phrases.txt", "pt/l4d2_antibaiter.phrases.txt"],
+    "translations": ["l4d2_antibaiter.phrases.txt", "ar/l4d2_antibaiter.phrases.txt", "bg/l4d2_antibaiter.phrases.txt", "chi/l4d2_antibaiter.phrases.txt", "cze/l4d2_antibaiter.phrases.txt", "da/l4d2_antibaiter.phrases.txt", "de/l4d2_antibaiter.phrases.txt", "el/l4d2_antibaiter.phrases.txt", "es/l4d2_antibaiter.phrases.txt", "fi/l4d2_antibaiter.phrases.txt", "fr/l4d2_antibaiter.phrases.txt", "he/l4d2_antibaiter.phrases.txt", "hu/l4d2_antibaiter.phrases.txt", "it/l4d2_antibaiter.phrases.txt", "jp/l4d2_antibaiter.phrases.txt", "ko/l4d2_antibaiter.phrases.txt", "las/l4d2_antibaiter.phrases.txt", "lt/l4d2_antibaiter.phrases.txt", "lv/l4d2_antibaiter.phrases.txt", "nl/l4d2_antibaiter.phrases.txt", "no/l4d2_antibaiter.phrases.txt", "pl/l4d2_antibaiter.phrases.txt", "pt/l4d2_antibaiter.phrases.txt", "pt_p/l4d2_antibaiter.phrases.txt", "ro/l4d2_antibaiter.phrases.txt", "ru/l4d2_antibaiter.phrases.txt", "sk/l4d2_antibaiter.phrases.txt", "sv/l4d2_antibaiter.phrases.txt", "th/l4d2_antibaiter.phrases.txt", "tr/l4d2_antibaiter.phrases.txt", "ua/l4d2_antibaiter.phrases.txt", "vi/l4d2_antibaiter.phrases.txt", "zho/l4d2_antibaiter.phrases.txt"],
     "gamedata": ["l4d2_cdirector.txt"],
     "licenses": ["LICENSE"]
   },
@@ -286,7 +286,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_drop_secondary": {
-    "translations": ["l4d2_drop_secondary.phrases.txt", "chi/l4d2_drop_secondary.phrases.txt", "es/l4d2_drop_secondary.phrases.txt", "jp/l4d2_drop_secondary.phrases.txt", "ko/l4d2_drop_secondary.phrases.txt", "pt/l4d2_drop_secondary.phrases.txt"],
+    "translations": ["l4d2_drop_secondary.phrases.txt", "ar/l4d2_drop_secondary.phrases.txt", "bg/l4d2_drop_secondary.phrases.txt", "chi/l4d2_drop_secondary.phrases.txt", "cze/l4d2_drop_secondary.phrases.txt", "da/l4d2_drop_secondary.phrases.txt", "de/l4d2_drop_secondary.phrases.txt", "el/l4d2_drop_secondary.phrases.txt", "es/l4d2_drop_secondary.phrases.txt", "fi/l4d2_drop_secondary.phrases.txt", "fr/l4d2_drop_secondary.phrases.txt", "he/l4d2_drop_secondary.phrases.txt", "hu/l4d2_drop_secondary.phrases.txt", "it/l4d2_drop_secondary.phrases.txt", "jp/l4d2_drop_secondary.phrases.txt", "ko/l4d2_drop_secondary.phrases.txt", "las/l4d2_drop_secondary.phrases.txt", "lt/l4d2_drop_secondary.phrases.txt", "lv/l4d2_drop_secondary.phrases.txt", "nl/l4d2_drop_secondary.phrases.txt", "no/l4d2_drop_secondary.phrases.txt", "pl/l4d2_drop_secondary.phrases.txt", "pt/l4d2_drop_secondary.phrases.txt", "pt_p/l4d2_drop_secondary.phrases.txt", "ro/l4d2_drop_secondary.phrases.txt", "ru/l4d2_drop_secondary.phrases.txt", "sk/l4d2_drop_secondary.phrases.txt", "sv/l4d2_drop_secondary.phrases.txt", "th/l4d2_drop_secondary.phrases.txt", "tr/l4d2_drop_secondary.phrases.txt", "ua/l4d2_drop_secondary.phrases.txt", "vi/l4d2_drop_secondary.phrases.txt", "zho/l4d2_drop_secondary.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_ellis_hunter_bandaid_fix": {
@@ -316,7 +316,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_fix_team_shuffle": {
-    "translations": ["l4d2_fix_team_shuffle.phrases.txt", "chi/l4d2_fix_team_shuffle.phrases.txt", "es/l4d2_fix_team_shuffle.phrases.txt", "jp/l4d2_fix_team_shuffle.phrases.txt", "ko/l4d2_fix_team_shuffle.phrases.txt", "pt/l4d2_fix_team_shuffle.phrases.txt"],
+    "translations": ["l4d2_fix_team_shuffle.phrases.txt", "ar/l4d2_fix_team_shuffle.phrases.txt", "bg/l4d2_fix_team_shuffle.phrases.txt", "chi/l4d2_fix_team_shuffle.phrases.txt", "cze/l4d2_fix_team_shuffle.phrases.txt", "da/l4d2_fix_team_shuffle.phrases.txt", "de/l4d2_fix_team_shuffle.phrases.txt", "el/l4d2_fix_team_shuffle.phrases.txt", "es/l4d2_fix_team_shuffle.phrases.txt", "fi/l4d2_fix_team_shuffle.phrases.txt", "fr/l4d2_fix_team_shuffle.phrases.txt", "he/l4d2_fix_team_shuffle.phrases.txt", "hu/l4d2_fix_team_shuffle.phrases.txt", "it/l4d2_fix_team_shuffle.phrases.txt", "jp/l4d2_fix_team_shuffle.phrases.txt", "ko/l4d2_fix_team_shuffle.phrases.txt", "las/l4d2_fix_team_shuffle.phrases.txt", "lt/l4d2_fix_team_shuffle.phrases.txt", "lv/l4d2_fix_team_shuffle.phrases.txt", "nl/l4d2_fix_team_shuffle.phrases.txt", "no/l4d2_fix_team_shuffle.phrases.txt", "pl/l4d2_fix_team_shuffle.phrases.txt", "pt/l4d2_fix_team_shuffle.phrases.txt", "pt_p/l4d2_fix_team_shuffle.phrases.txt", "ro/l4d2_fix_team_shuffle.phrases.txt", "ru/l4d2_fix_team_shuffle.phrases.txt", "sk/l4d2_fix_team_shuffle.phrases.txt", "sv/l4d2_fix_team_shuffle.phrases.txt", "th/l4d2_fix_team_shuffle.phrases.txt", "tr/l4d2_fix_team_shuffle.phrases.txt", "ua/l4d2_fix_team_shuffle.phrases.txt", "vi/l4d2_fix_team_shuffle.phrases.txt", "zho/l4d2_fix_team_shuffle.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_fullupdate_fix": {
@@ -331,7 +331,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_ghost_warp": {
-    "translations": ["l4d2_ghost_warp.phrases.txt", "chi/l4d2_ghost_warp.phrases.txt", "es/l4d2_ghost_warp.phrases.txt", "jp/l4d2_ghost_warp.phrases.txt", "ko/l4d2_ghost_warp.phrases.txt", "pt/l4d2_ghost_warp.phrases.txt"],
+    "translations": ["l4d2_ghost_warp.phrases.txt", "ar/l4d2_ghost_warp.phrases.txt", "bg/l4d2_ghost_warp.phrases.txt", "chi/l4d2_ghost_warp.phrases.txt", "cze/l4d2_ghost_warp.phrases.txt", "da/l4d2_ghost_warp.phrases.txt", "de/l4d2_ghost_warp.phrases.txt", "el/l4d2_ghost_warp.phrases.txt", "es/l4d2_ghost_warp.phrases.txt", "fi/l4d2_ghost_warp.phrases.txt", "fr/l4d2_ghost_warp.phrases.txt", "he/l4d2_ghost_warp.phrases.txt", "hu/l4d2_ghost_warp.phrases.txt", "it/l4d2_ghost_warp.phrases.txt", "jp/l4d2_ghost_warp.phrases.txt", "ko/l4d2_ghost_warp.phrases.txt", "las/l4d2_ghost_warp.phrases.txt", "lt/l4d2_ghost_warp.phrases.txt", "lv/l4d2_ghost_warp.phrases.txt", "nl/l4d2_ghost_warp.phrases.txt", "no/l4d2_ghost_warp.phrases.txt", "pl/l4d2_ghost_warp.phrases.txt", "pt/l4d2_ghost_warp.phrases.txt", "pt_p/l4d2_ghost_warp.phrases.txt", "ro/l4d2_ghost_warp.phrases.txt", "ru/l4d2_ghost_warp.phrases.txt", "sk/l4d2_ghost_warp.phrases.txt", "sv/l4d2_ghost_warp.phrases.txt", "th/l4d2_ghost_warp.phrases.txt", "tr/l4d2_ghost_warp.phrases.txt", "ua/l4d2_ghost_warp.phrases.txt", "vi/l4d2_ghost_warp.phrases.txt", "zho/l4d2_ghost_warp.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_godframes_control_merge": {
@@ -350,14 +350,14 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_horde_equaliser": {
-    "translations": ["l4d2_horde_equaliser.phrases.txt", "chi/l4d2_horde_equaliser.phrases.txt", "es/l4d2_horde_equaliser.phrases.txt", "jp/l4d2_horde_equaliser.phrases.txt", "ko/l4d2_horde_equaliser.phrases.txt", "pt/l4d2_horde_equaliser.phrases.txt"],
+    "translations": ["l4d2_horde_equaliser.phrases.txt", "ar/l4d2_horde_equaliser.phrases.txt", "bg/l4d2_horde_equaliser.phrases.txt", "chi/l4d2_horde_equaliser.phrases.txt", "cze/l4d2_horde_equaliser.phrases.txt", "da/l4d2_horde_equaliser.phrases.txt", "de/l4d2_horde_equaliser.phrases.txt", "el/l4d2_horde_equaliser.phrases.txt", "es/l4d2_horde_equaliser.phrases.txt", "fi/l4d2_horde_equaliser.phrases.txt", "fr/l4d2_horde_equaliser.phrases.txt", "he/l4d2_horde_equaliser.phrases.txt", "hu/l4d2_horde_equaliser.phrases.txt", "it/l4d2_horde_equaliser.phrases.txt", "jp/l4d2_horde_equaliser.phrases.txt", "ko/l4d2_horde_equaliser.phrases.txt", "las/l4d2_horde_equaliser.phrases.txt", "lt/l4d2_horde_equaliser.phrases.txt", "lv/l4d2_horde_equaliser.phrases.txt", "nl/l4d2_horde_equaliser.phrases.txt", "no/l4d2_horde_equaliser.phrases.txt", "pl/l4d2_horde_equaliser.phrases.txt", "pt/l4d2_horde_equaliser.phrases.txt", "pt_p/l4d2_horde_equaliser.phrases.txt", "ro/l4d2_horde_equaliser.phrases.txt", "ru/l4d2_horde_equaliser.phrases.txt", "sk/l4d2_horde_equaliser.phrases.txt", "sv/l4d2_horde_equaliser.phrases.txt", "th/l4d2_horde_equaliser.phrases.txt", "tr/l4d2_horde_equaliser.phrases.txt", "ua/l4d2_horde_equaliser.phrases.txt", "vi/l4d2_horde_equaliser.phrases.txt", "zho/l4d2_horde_equaliser.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_hunter_no_deadstops": {
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_hybrid_scoremod": {
-    "translations": ["l4d2_hybrid_scoremod.phrases.txt", "chi/l4d2_hybrid_scoremod.phrases.txt", "es/l4d2_hybrid_scoremod.phrases.txt", "jp/l4d2_hybrid_scoremod.phrases.txt", "ko/l4d2_hybrid_scoremod.phrases.txt", "pt/l4d2_hybrid_scoremod.phrases.txt"],
+    "translations": ["l4d2_hybrid_scoremod.phrases.txt", "ar/l4d2_hybrid_scoremod.phrases.txt", "bg/l4d2_hybrid_scoremod.phrases.txt", "chi/l4d2_hybrid_scoremod.phrases.txt", "cze/l4d2_hybrid_scoremod.phrases.txt", "da/l4d2_hybrid_scoremod.phrases.txt", "de/l4d2_hybrid_scoremod.phrases.txt", "el/l4d2_hybrid_scoremod.phrases.txt", "es/l4d2_hybrid_scoremod.phrases.txt", "fi/l4d2_hybrid_scoremod.phrases.txt", "fr/l4d2_hybrid_scoremod.phrases.txt", "he/l4d2_hybrid_scoremod.phrases.txt", "hu/l4d2_hybrid_scoremod.phrases.txt", "it/l4d2_hybrid_scoremod.phrases.txt", "jp/l4d2_hybrid_scoremod.phrases.txt", "ko/l4d2_hybrid_scoremod.phrases.txt", "las/l4d2_hybrid_scoremod.phrases.txt", "lt/l4d2_hybrid_scoremod.phrases.txt", "lv/l4d2_hybrid_scoremod.phrases.txt", "nl/l4d2_hybrid_scoremod.phrases.txt", "no/l4d2_hybrid_scoremod.phrases.txt", "pl/l4d2_hybrid_scoremod.phrases.txt", "pt/l4d2_hybrid_scoremod.phrases.txt", "pt_p/l4d2_hybrid_scoremod.phrases.txt", "ro/l4d2_hybrid_scoremod.phrases.txt", "ru/l4d2_hybrid_scoremod.phrases.txt", "sk/l4d2_hybrid_scoremod.phrases.txt", "sv/l4d2_hybrid_scoremod.phrases.txt", "th/l4d2_hybrid_scoremod.phrases.txt", "tr/l4d2_hybrid_scoremod.phrases.txt", "ua/l4d2_hybrid_scoremod.phrases.txt", "vi/l4d2_hybrid_scoremod.phrases.txt", "zho/l4d2_hybrid_scoremod.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_incap_fire_fix": {
@@ -370,7 +370,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_jockey_skeet": {
-    "translations": ["l4d2_jockey_skeet.phrases.txt", "chi/l4d2_jockey_skeet.phrases.txt", "es/l4d2_jockey_skeet.phrases.txt", "jp/l4d2_jockey_skeet.phrases.txt", "ko/l4d2_jockey_skeet.phrases.txt", "pt/l4d2_jockey_skeet.phrases.txt"],
+    "translations": ["l4d2_jockey_skeet.phrases.txt", "ar/l4d2_jockey_skeet.phrases.txt", "bg/l4d2_jockey_skeet.phrases.txt", "chi/l4d2_jockey_skeet.phrases.txt", "cze/l4d2_jockey_skeet.phrases.txt", "da/l4d2_jockey_skeet.phrases.txt", "de/l4d2_jockey_skeet.phrases.txt", "el/l4d2_jockey_skeet.phrases.txt", "es/l4d2_jockey_skeet.phrases.txt", "fi/l4d2_jockey_skeet.phrases.txt", "fr/l4d2_jockey_skeet.phrases.txt", "he/l4d2_jockey_skeet.phrases.txt", "hu/l4d2_jockey_skeet.phrases.txt", "it/l4d2_jockey_skeet.phrases.txt", "jp/l4d2_jockey_skeet.phrases.txt", "ko/l4d2_jockey_skeet.phrases.txt", "las/l4d2_jockey_skeet.phrases.txt", "lt/l4d2_jockey_skeet.phrases.txt", "lv/l4d2_jockey_skeet.phrases.txt", "nl/l4d2_jockey_skeet.phrases.txt", "no/l4d2_jockey_skeet.phrases.txt", "pl/l4d2_jockey_skeet.phrases.txt", "pt/l4d2_jockey_skeet.phrases.txt", "pt_p/l4d2_jockey_skeet.phrases.txt", "ro/l4d2_jockey_skeet.phrases.txt", "ru/l4d2_jockey_skeet.phrases.txt", "sk/l4d2_jockey_skeet.phrases.txt", "sv/l4d2_jockey_skeet.phrases.txt", "th/l4d2_jockey_skeet.phrases.txt", "tr/l4d2_jockey_skeet.phrases.txt", "ua/l4d2_jockey_skeet.phrases.txt", "vi/l4d2_jockey_skeet.phrases.txt", "zho/l4d2_jockey_skeet.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_jockeyed_ladder_fix": {
@@ -384,7 +384,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_lagcomp_manager": {
-    "translations": ["l4d2_lagcomp_manager.phrases.txt", "chi/l4d2_lagcomp_manager.phrases.txt", "es/l4d2_lagcomp_manager.phrases.txt", "jp/l4d2_lagcomp_manager.phrases.txt", "ko/l4d2_lagcomp_manager.phrases.txt", "pt/l4d2_lagcomp_manager.phrases.txt"],
+    "translations": ["l4d2_lagcomp_manager.phrases.txt", "ar/l4d2_lagcomp_manager.phrases.txt", "bg/l4d2_lagcomp_manager.phrases.txt", "chi/l4d2_lagcomp_manager.phrases.txt", "cze/l4d2_lagcomp_manager.phrases.txt", "da/l4d2_lagcomp_manager.phrases.txt", "de/l4d2_lagcomp_manager.phrases.txt", "el/l4d2_lagcomp_manager.phrases.txt", "es/l4d2_lagcomp_manager.phrases.txt", "fi/l4d2_lagcomp_manager.phrases.txt", "fr/l4d2_lagcomp_manager.phrases.txt", "he/l4d2_lagcomp_manager.phrases.txt", "hu/l4d2_lagcomp_manager.phrases.txt", "it/l4d2_lagcomp_manager.phrases.txt", "jp/l4d2_lagcomp_manager.phrases.txt", "ko/l4d2_lagcomp_manager.phrases.txt", "las/l4d2_lagcomp_manager.phrases.txt", "lt/l4d2_lagcomp_manager.phrases.txt", "lv/l4d2_lagcomp_manager.phrases.txt", "nl/l4d2_lagcomp_manager.phrases.txt", "no/l4d2_lagcomp_manager.phrases.txt", "pl/l4d2_lagcomp_manager.phrases.txt", "pt/l4d2_lagcomp_manager.phrases.txt", "pt_p/l4d2_lagcomp_manager.phrases.txt", "ro/l4d2_lagcomp_manager.phrases.txt", "ru/l4d2_lagcomp_manager.phrases.txt", "sk/l4d2_lagcomp_manager.phrases.txt", "sv/l4d2_lagcomp_manager.phrases.txt", "th/l4d2_lagcomp_manager.phrases.txt", "tr/l4d2_lagcomp_manager.phrases.txt", "ua/l4d2_lagcomp_manager.phrases.txt", "vi/l4d2_lagcomp_manager.phrases.txt", "zho/l4d2_lagcomp_manager.phrases.txt"],
     "gamedata": ["l4d2_lagcomp_manager.txt"],
     "licenses": ["LICENSE"]
   },
@@ -398,7 +398,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_map_transitions": {
-    "translations": ["l4d2_map_transitions.phrases.txt", "chi/l4d2_map_transitions.phrases.txt", "es/l4d2_map_transitions.phrases.txt", "jp/l4d2_map_transitions.phrases.txt", "ko/l4d2_map_transitions.phrases.txt", "pt/l4d2_map_transitions.phrases.txt"],
+    "translations": ["l4d2_map_transitions.phrases.txt", "ar/l4d2_map_transitions.phrases.txt", "bg/l4d2_map_transitions.phrases.txt", "chi/l4d2_map_transitions.phrases.txt", "cze/l4d2_map_transitions.phrases.txt", "da/l4d2_map_transitions.phrases.txt", "de/l4d2_map_transitions.phrases.txt", "el/l4d2_map_transitions.phrases.txt", "es/l4d2_map_transitions.phrases.txt", "fi/l4d2_map_transitions.phrases.txt", "fr/l4d2_map_transitions.phrases.txt", "he/l4d2_map_transitions.phrases.txt", "hu/l4d2_map_transitions.phrases.txt", "it/l4d2_map_transitions.phrases.txt", "jp/l4d2_map_transitions.phrases.txt", "ko/l4d2_map_transitions.phrases.txt", "las/l4d2_map_transitions.phrases.txt", "lt/l4d2_map_transitions.phrases.txt", "lv/l4d2_map_transitions.phrases.txt", "nl/l4d2_map_transitions.phrases.txt", "no/l4d2_map_transitions.phrases.txt", "pl/l4d2_map_transitions.phrases.txt", "pt/l4d2_map_transitions.phrases.txt", "pt_p/l4d2_map_transitions.phrases.txt", "ro/l4d2_map_transitions.phrases.txt", "ru/l4d2_map_transitions.phrases.txt", "sk/l4d2_map_transitions.phrases.txt", "sv/l4d2_map_transitions.phrases.txt", "th/l4d2_map_transitions.phrases.txt", "tr/l4d2_map_transitions.phrases.txt", "ua/l4d2_map_transitions.phrases.txt", "vi/l4d2_map_transitions.phrases.txt", "zho/l4d2_map_transitions.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_melee_damage_control": {
@@ -424,12 +424,12 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_nobhaps": {
-    "translations": ["l4d2_nobhaps.phrases.txt", "chi/l4d2_nobhaps.phrases.txt", "es/l4d2_nobhaps.phrases.txt", "jp/l4d2_nobhaps.phrases.txt", "ko/l4d2_nobhaps.phrases.txt", "pt/l4d2_nobhaps.phrases.txt"],
+    "translations": ["l4d2_nobhaps.phrases.txt", "ar/l4d2_nobhaps.phrases.txt", "bg/l4d2_nobhaps.phrases.txt", "chi/l4d2_nobhaps.phrases.txt", "cze/l4d2_nobhaps.phrases.txt", "da/l4d2_nobhaps.phrases.txt", "de/l4d2_nobhaps.phrases.txt", "el/l4d2_nobhaps.phrases.txt", "es/l4d2_nobhaps.phrases.txt", "fi/l4d2_nobhaps.phrases.txt", "fr/l4d2_nobhaps.phrases.txt", "he/l4d2_nobhaps.phrases.txt", "hu/l4d2_nobhaps.phrases.txt", "it/l4d2_nobhaps.phrases.txt", "jp/l4d2_nobhaps.phrases.txt", "ko/l4d2_nobhaps.phrases.txt", "las/l4d2_nobhaps.phrases.txt", "lt/l4d2_nobhaps.phrases.txt", "lv/l4d2_nobhaps.phrases.txt", "nl/l4d2_nobhaps.phrases.txt", "no/l4d2_nobhaps.phrases.txt", "pl/l4d2_nobhaps.phrases.txt", "pt/l4d2_nobhaps.phrases.txt", "pt_p/l4d2_nobhaps.phrases.txt", "ro/l4d2_nobhaps.phrases.txt", "ru/l4d2_nobhaps.phrases.txt", "sk/l4d2_nobhaps.phrases.txt", "sv/l4d2_nobhaps.phrases.txt", "th/l4d2_nobhaps.phrases.txt", "tr/l4d2_nobhaps.phrases.txt", "ua/l4d2_nobhaps.phrases.txt", "vi/l4d2_nobhaps.phrases.txt", "zho/l4d2_nobhaps.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_cvar_tracking": {
     "data": ["cvar_tracking.txt"],
-    "translations": ["l4d2_cvar_tracking.phrases.txt", "chi/l4d2_cvar_tracking.phrases.txt", "es/l4d2_cvar_tracking.phrases.txt", "jp/l4d2_cvar_tracking.phrases.txt", "ko/l4d2_cvar_tracking.phrases.txt", "pt/l4d2_cvar_tracking.phrases.txt"],
+    "translations": ["l4d2_cvar_tracking.phrases.txt", "ar/l4d2_cvar_tracking.phrases.txt", "bg/l4d2_cvar_tracking.phrases.txt", "chi/l4d2_cvar_tracking.phrases.txt", "cze/l4d2_cvar_tracking.phrases.txt", "da/l4d2_cvar_tracking.phrases.txt", "de/l4d2_cvar_tracking.phrases.txt", "el/l4d2_cvar_tracking.phrases.txt", "es/l4d2_cvar_tracking.phrases.txt", "fi/l4d2_cvar_tracking.phrases.txt", "fr/l4d2_cvar_tracking.phrases.txt", "he/l4d2_cvar_tracking.phrases.txt", "hu/l4d2_cvar_tracking.phrases.txt", "it/l4d2_cvar_tracking.phrases.txt", "jp/l4d2_cvar_tracking.phrases.txt", "ko/l4d2_cvar_tracking.phrases.txt", "las/l4d2_cvar_tracking.phrases.txt", "lt/l4d2_cvar_tracking.phrases.txt", "lv/l4d2_cvar_tracking.phrases.txt", "nl/l4d2_cvar_tracking.phrases.txt", "no/l4d2_cvar_tracking.phrases.txt", "pl/l4d2_cvar_tracking.phrases.txt", "pt/l4d2_cvar_tracking.phrases.txt", "pt_p/l4d2_cvar_tracking.phrases.txt", "ro/l4d2_cvar_tracking.phrases.txt", "ru/l4d2_cvar_tracking.phrases.txt", "sk/l4d2_cvar_tracking.phrases.txt", "sv/l4d2_cvar_tracking.phrases.txt", "th/l4d2_cvar_tracking.phrases.txt", "tr/l4d2_cvar_tracking.phrases.txt", "ua/l4d2_cvar_tracking.phrases.txt", "vi/l4d2_cvar_tracking.phrases.txt", "zho/l4d2_cvar_tracking.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_noghostcheat": {
@@ -450,11 +450,11 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_penalty_bonus": {
-    "translations": ["l4d2_penalty_bonus.phrases.txt", "chi/l4d2_penalty_bonus.phrases.txt", "es/l4d2_penalty_bonus.phrases.txt", "jp/l4d2_penalty_bonus.phrases.txt", "ko/l4d2_penalty_bonus.phrases.txt", "pt/l4d2_penalty_bonus.phrases.txt"],
+    "translations": ["l4d2_penalty_bonus.phrases.txt", "ar/l4d2_penalty_bonus.phrases.txt", "bg/l4d2_penalty_bonus.phrases.txt", "chi/l4d2_penalty_bonus.phrases.txt", "cze/l4d2_penalty_bonus.phrases.txt", "da/l4d2_penalty_bonus.phrases.txt", "de/l4d2_penalty_bonus.phrases.txt", "el/l4d2_penalty_bonus.phrases.txt", "es/l4d2_penalty_bonus.phrases.txt", "fi/l4d2_penalty_bonus.phrases.txt", "fr/l4d2_penalty_bonus.phrases.txt", "he/l4d2_penalty_bonus.phrases.txt", "hu/l4d2_penalty_bonus.phrases.txt", "it/l4d2_penalty_bonus.phrases.txt", "jp/l4d2_penalty_bonus.phrases.txt", "ko/l4d2_penalty_bonus.phrases.txt", "las/l4d2_penalty_bonus.phrases.txt", "lt/l4d2_penalty_bonus.phrases.txt", "lv/l4d2_penalty_bonus.phrases.txt", "nl/l4d2_penalty_bonus.phrases.txt", "no/l4d2_penalty_bonus.phrases.txt", "pl/l4d2_penalty_bonus.phrases.txt", "pt/l4d2_penalty_bonus.phrases.txt", "pt_p/l4d2_penalty_bonus.phrases.txt", "ro/l4d2_penalty_bonus.phrases.txt", "ru/l4d2_penalty_bonus.phrases.txt", "sk/l4d2_penalty_bonus.phrases.txt", "sv/l4d2_penalty_bonus.phrases.txt", "th/l4d2_penalty_bonus.phrases.txt", "tr/l4d2_penalty_bonus.phrases.txt", "ua/l4d2_penalty_bonus.phrases.txt", "vi/l4d2_penalty_bonus.phrases.txt", "zho/l4d2_penalty_bonus.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_pickup": {
-    "translations": ["l4d2_pickup.phrases.txt", "chi/l4d2_pickup.phrases.txt", "es/l4d2_pickup.phrases.txt", "jp/l4d2_pickup.phrases.txt", "ko/l4d2_pickup.phrases.txt", "pt/l4d2_pickup.phrases.txt"],
+    "translations": ["l4d2_pickup.phrases.txt", "ar/l4d2_pickup.phrases.txt", "bg/l4d2_pickup.phrases.txt", "chi/l4d2_pickup.phrases.txt", "cze/l4d2_pickup.phrases.txt", "da/l4d2_pickup.phrases.txt", "de/l4d2_pickup.phrases.txt", "el/l4d2_pickup.phrases.txt", "es/l4d2_pickup.phrases.txt", "fi/l4d2_pickup.phrases.txt", "fr/l4d2_pickup.phrases.txt", "he/l4d2_pickup.phrases.txt", "hu/l4d2_pickup.phrases.txt", "it/l4d2_pickup.phrases.txt", "jp/l4d2_pickup.phrases.txt", "ko/l4d2_pickup.phrases.txt", "las/l4d2_pickup.phrases.txt", "lt/l4d2_pickup.phrases.txt", "lv/l4d2_pickup.phrases.txt", "nl/l4d2_pickup.phrases.txt", "no/l4d2_pickup.phrases.txt", "pl/l4d2_pickup.phrases.txt", "pt/l4d2_pickup.phrases.txt", "pt_p/l4d2_pickup.phrases.txt", "ro/l4d2_pickup.phrases.txt", "ru/l4d2_pickup.phrases.txt", "sk/l4d2_pickup.phrases.txt", "sv/l4d2_pickup.phrases.txt", "th/l4d2_pickup.phrases.txt", "tr/l4d2_pickup.phrases.txt", "ua/l4d2_pickup.phrases.txt", "vi/l4d2_pickup.phrases.txt", "zho/l4d2_pickup.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_pistol_delay": {
@@ -462,11 +462,11 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_player_skills": {
-    "translations": ["l4d2_player_skills.phrases.txt", "chi/l4d2_player_skills.phrases.txt", "es/l4d2_player_skills.phrases.txt", "jp/l4d2_player_skills.phrases.txt", "ko/l4d2_player_skills.phrases.txt", "pt/l4d2_player_skills.phrases.txt"],
+    "translations": ["l4d2_player_skills.phrases.txt", "ar/l4d2_player_skills.phrases.txt", "bg/l4d2_player_skills.phrases.txt", "chi/l4d2_player_skills.phrases.txt", "cze/l4d2_player_skills.phrases.txt", "da/l4d2_player_skills.phrases.txt", "de/l4d2_player_skills.phrases.txt", "el/l4d2_player_skills.phrases.txt", "es/l4d2_player_skills.phrases.txt", "fi/l4d2_player_skills.phrases.txt", "fr/l4d2_player_skills.phrases.txt", "he/l4d2_player_skills.phrases.txt", "hu/l4d2_player_skills.phrases.txt", "it/l4d2_player_skills.phrases.txt", "jp/l4d2_player_skills.phrases.txt", "ko/l4d2_player_skills.phrases.txt", "las/l4d2_player_skills.phrases.txt", "lt/l4d2_player_skills.phrases.txt", "lv/l4d2_player_skills.phrases.txt", "nl/l4d2_player_skills.phrases.txt", "no/l4d2_player_skills.phrases.txt", "pl/l4d2_player_skills.phrases.txt", "pt/l4d2_player_skills.phrases.txt", "pt_p/l4d2_player_skills.phrases.txt", "ro/l4d2_player_skills.phrases.txt", "ru/l4d2_player_skills.phrases.txt", "sk/l4d2_player_skills.phrases.txt", "sv/l4d2_player_skills.phrases.txt", "th/l4d2_player_skills.phrases.txt", "tr/l4d2_player_skills.phrases.txt", "ua/l4d2_player_skills.phrases.txt", "vi/l4d2_player_skills.phrases.txt", "zho/l4d2_player_skills.phrases.txt"],
     "licenses": ["LICENSE", "NOTICES.md"]
   },
   "plugins/l4d2_player_stats": {
-    "translations": ["l4d2_player_stats.phrases.txt", "chi/l4d2_player_stats.phrases.txt", "es/l4d2_player_stats.phrases.txt", "jp/l4d2_player_stats.phrases.txt", "ko/l4d2_player_stats.phrases.txt", "pt/l4d2_player_stats.phrases.txt"],
+    "translations": ["l4d2_player_stats.phrases.txt", "ar/l4d2_player_stats.phrases.txt", "bg/l4d2_player_stats.phrases.txt", "chi/l4d2_player_stats.phrases.txt", "cze/l4d2_player_stats.phrases.txt", "da/l4d2_player_stats.phrases.txt", "de/l4d2_player_stats.phrases.txt", "el/l4d2_player_stats.phrases.txt", "es/l4d2_player_stats.phrases.txt", "fi/l4d2_player_stats.phrases.txt", "fr/l4d2_player_stats.phrases.txt", "he/l4d2_player_stats.phrases.txt", "hu/l4d2_player_stats.phrases.txt", "it/l4d2_player_stats.phrases.txt", "jp/l4d2_player_stats.phrases.txt", "ko/l4d2_player_stats.phrases.txt", "las/l4d2_player_stats.phrases.txt", "lt/l4d2_player_stats.phrases.txt", "lv/l4d2_player_stats.phrases.txt", "nl/l4d2_player_stats.phrases.txt", "no/l4d2_player_stats.phrases.txt", "pl/l4d2_player_stats.phrases.txt", "pt/l4d2_player_stats.phrases.txt", "pt_p/l4d2_player_stats.phrases.txt", "ro/l4d2_player_stats.phrases.txt", "ru/l4d2_player_stats.phrases.txt", "sk/l4d2_player_stats.phrases.txt", "sv/l4d2_player_stats.phrases.txt", "th/l4d2_player_stats.phrases.txt", "tr/l4d2_player_stats.phrases.txt", "ua/l4d2_player_stats.phrases.txt", "vi/l4d2_player_stats.phrases.txt", "zho/l4d2_player_stats.phrases.txt"],
     "licenses": ["LICENSE", "NOTICES.md"]
   },
   "plugins/l4d2_profitless_ai_tank": {
@@ -491,7 +491,7 @@
   },
   "plugins/l4d2_scav_gascan_selfburn": {
     "data": ["l4d2_scav_gascan_selfburn.cfg"],
-    "translations": ["l4d2_scav_gascan_selfburn.phrases.txt", "chi/l4d2_scav_gascan_selfburn.phrases.txt", "es/l4d2_scav_gascan_selfburn.phrases.txt", "jp/l4d2_scav_gascan_selfburn.phrases.txt", "ko/l4d2_scav_gascan_selfburn.phrases.txt", "pt/l4d2_scav_gascan_selfburn.phrases.txt"],
+    "translations": ["l4d2_scav_gascan_selfburn.phrases.txt", "ar/l4d2_scav_gascan_selfburn.phrases.txt", "bg/l4d2_scav_gascan_selfburn.phrases.txt", "chi/l4d2_scav_gascan_selfburn.phrases.txt", "cze/l4d2_scav_gascan_selfburn.phrases.txt", "da/l4d2_scav_gascan_selfburn.phrases.txt", "de/l4d2_scav_gascan_selfburn.phrases.txt", "el/l4d2_scav_gascan_selfburn.phrases.txt", "es/l4d2_scav_gascan_selfburn.phrases.txt", "fi/l4d2_scav_gascan_selfburn.phrases.txt", "fr/l4d2_scav_gascan_selfburn.phrases.txt", "he/l4d2_scav_gascan_selfburn.phrases.txt", "hu/l4d2_scav_gascan_selfburn.phrases.txt", "it/l4d2_scav_gascan_selfburn.phrases.txt", "jp/l4d2_scav_gascan_selfburn.phrases.txt", "ko/l4d2_scav_gascan_selfburn.phrases.txt", "las/l4d2_scav_gascan_selfburn.phrases.txt", "lt/l4d2_scav_gascan_selfburn.phrases.txt", "lv/l4d2_scav_gascan_selfburn.phrases.txt", "nl/l4d2_scav_gascan_selfburn.phrases.txt", "no/l4d2_scav_gascan_selfburn.phrases.txt", "pl/l4d2_scav_gascan_selfburn.phrases.txt", "pt/l4d2_scav_gascan_selfburn.phrases.txt", "pt_p/l4d2_scav_gascan_selfburn.phrases.txt", "ro/l4d2_scav_gascan_selfburn.phrases.txt", "ru/l4d2_scav_gascan_selfburn.phrases.txt", "sk/l4d2_scav_gascan_selfburn.phrases.txt", "sv/l4d2_scav_gascan_selfburn.phrases.txt", "th/l4d2_scav_gascan_selfburn.phrases.txt", "tr/l4d2_scav_gascan_selfburn.phrases.txt", "ua/l4d2_scav_gascan_selfburn.phrases.txt", "vi/l4d2_scav_gascan_selfburn.phrases.txt", "zho/l4d2_scav_gascan_selfburn.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_script_cmd_swap": {
@@ -502,7 +502,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_setscores": {
-    "translations": ["l4d2_setscores.phrases.txt", "chi/l4d2_setscores.phrases.txt", "es/l4d2_setscores.phrases.txt", "jp/l4d2_setscores.phrases.txt", "ko/l4d2_setscores.phrases.txt", "pt/l4d2_setscores.phrases.txt"],
+    "translations": ["l4d2_setscores.phrases.txt", "ar/l4d2_setscores.phrases.txt", "bg/l4d2_setscores.phrases.txt", "chi/l4d2_setscores.phrases.txt", "cze/l4d2_setscores.phrases.txt", "da/l4d2_setscores.phrases.txt", "de/l4d2_setscores.phrases.txt", "el/l4d2_setscores.phrases.txt", "es/l4d2_setscores.phrases.txt", "fi/l4d2_setscores.phrases.txt", "fr/l4d2_setscores.phrases.txt", "he/l4d2_setscores.phrases.txt", "hu/l4d2_setscores.phrases.txt", "it/l4d2_setscores.phrases.txt", "jp/l4d2_setscores.phrases.txt", "ko/l4d2_setscores.phrases.txt", "las/l4d2_setscores.phrases.txt", "lt/l4d2_setscores.phrases.txt", "lv/l4d2_setscores.phrases.txt", "nl/l4d2_setscores.phrases.txt", "no/l4d2_setscores.phrases.txt", "pl/l4d2_setscores.phrases.txt", "pt/l4d2_setscores.phrases.txt", "pt_p/l4d2_setscores.phrases.txt", "ro/l4d2_setscores.phrases.txt", "ru/l4d2_setscores.phrases.txt", "sk/l4d2_setscores.phrases.txt", "sv/l4d2_setscores.phrases.txt", "th/l4d2_setscores.phrases.txt", "tr/l4d2_setscores.phrases.txt", "ua/l4d2_setscores.phrases.txt", "vi/l4d2_setscores.phrases.txt", "zho/l4d2_setscores.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_sg552_zoom_fix": {
@@ -521,7 +521,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_slowdown_control": {
-    "translations": ["l4d2_slowdown_control.phrases.txt", "chi/l4d2_slowdown_control.phrases.txt", "es/l4d2_slowdown_control.phrases.txt", "jp/l4d2_slowdown_control.phrases.txt", "ko/l4d2_slowdown_control.phrases.txt", "pt/l4d2_slowdown_control.phrases.txt"],
+    "translations": ["l4d2_slowdown_control.phrases.txt", "ar/l4d2_slowdown_control.phrases.txt", "bg/l4d2_slowdown_control.phrases.txt", "chi/l4d2_slowdown_control.phrases.txt", "cze/l4d2_slowdown_control.phrases.txt", "da/l4d2_slowdown_control.phrases.txt", "de/l4d2_slowdown_control.phrases.txt", "el/l4d2_slowdown_control.phrases.txt", "es/l4d2_slowdown_control.phrases.txt", "fi/l4d2_slowdown_control.phrases.txt", "fr/l4d2_slowdown_control.phrases.txt", "he/l4d2_slowdown_control.phrases.txt", "hu/l4d2_slowdown_control.phrases.txt", "it/l4d2_slowdown_control.phrases.txt", "jp/l4d2_slowdown_control.phrases.txt", "ko/l4d2_slowdown_control.phrases.txt", "las/l4d2_slowdown_control.phrases.txt", "lt/l4d2_slowdown_control.phrases.txt", "lv/l4d2_slowdown_control.phrases.txt", "nl/l4d2_slowdown_control.phrases.txt", "no/l4d2_slowdown_control.phrases.txt", "pl/l4d2_slowdown_control.phrases.txt", "pt/l4d2_slowdown_control.phrases.txt", "pt_p/l4d2_slowdown_control.phrases.txt", "ro/l4d2_slowdown_control.phrases.txt", "ru/l4d2_slowdown_control.phrases.txt", "sk/l4d2_slowdown_control.phrases.txt", "sv/l4d2_slowdown_control.phrases.txt", "th/l4d2_slowdown_control.phrases.txt", "tr/l4d2_slowdown_control.phrases.txt", "ua/l4d2_slowdown_control.phrases.txt", "vi/l4d2_slowdown_control.phrases.txt", "zho/l4d2_slowdown_control.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_smoker_drag_damage_interval": {
@@ -555,11 +555,11 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_tank_announce": {
-    "translations": ["l4d2_tank_announce.phrases.txt", "chi/l4d2_tank_announce.phrases.txt", "es/l4d2_tank_announce.phrases.txt", "jp/l4d2_tank_announce.phrases.txt", "ko/l4d2_tank_announce.phrases.txt", "pt/l4d2_tank_announce.phrases.txt"],
+    "translations": ["l4d2_tank_announce.phrases.txt", "ar/l4d2_tank_announce.phrases.txt", "bg/l4d2_tank_announce.phrases.txt", "chi/l4d2_tank_announce.phrases.txt", "cze/l4d2_tank_announce.phrases.txt", "da/l4d2_tank_announce.phrases.txt", "de/l4d2_tank_announce.phrases.txt", "el/l4d2_tank_announce.phrases.txt", "es/l4d2_tank_announce.phrases.txt", "fi/l4d2_tank_announce.phrases.txt", "fr/l4d2_tank_announce.phrases.txt", "he/l4d2_tank_announce.phrases.txt", "hu/l4d2_tank_announce.phrases.txt", "it/l4d2_tank_announce.phrases.txt", "jp/l4d2_tank_announce.phrases.txt", "ko/l4d2_tank_announce.phrases.txt", "las/l4d2_tank_announce.phrases.txt", "lt/l4d2_tank_announce.phrases.txt", "lv/l4d2_tank_announce.phrases.txt", "nl/l4d2_tank_announce.phrases.txt", "no/l4d2_tank_announce.phrases.txt", "pl/l4d2_tank_announce.phrases.txt", "pt/l4d2_tank_announce.phrases.txt", "pt_p/l4d2_tank_announce.phrases.txt", "ro/l4d2_tank_announce.phrases.txt", "ru/l4d2_tank_announce.phrases.txt", "sk/l4d2_tank_announce.phrases.txt", "sv/l4d2_tank_announce.phrases.txt", "th/l4d2_tank_announce.phrases.txt", "tr/l4d2_tank_announce.phrases.txt", "ua/l4d2_tank_announce.phrases.txt", "vi/l4d2_tank_announce.phrases.txt", "zho/l4d2_tank_announce.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_tank_attack_control": {
-    "translations": ["l4d2_tank_attack_control.phrases.txt", "chi/l4d2_tank_attack_control.phrases.txt", "es/l4d2_tank_attack_control.phrases.txt", "jp/l4d2_tank_attack_control.phrases.txt", "ko/l4d2_tank_attack_control.phrases.txt", "pt/l4d2_tank_attack_control.phrases.txt"],
+    "translations": ["l4d2_tank_attack_control.phrases.txt", "ar/l4d2_tank_attack_control.phrases.txt", "bg/l4d2_tank_attack_control.phrases.txt", "chi/l4d2_tank_attack_control.phrases.txt", "cze/l4d2_tank_attack_control.phrases.txt", "da/l4d2_tank_attack_control.phrases.txt", "de/l4d2_tank_attack_control.phrases.txt", "el/l4d2_tank_attack_control.phrases.txt", "es/l4d2_tank_attack_control.phrases.txt", "fi/l4d2_tank_attack_control.phrases.txt", "fr/l4d2_tank_attack_control.phrases.txt", "he/l4d2_tank_attack_control.phrases.txt", "hu/l4d2_tank_attack_control.phrases.txt", "it/l4d2_tank_attack_control.phrases.txt", "jp/l4d2_tank_attack_control.phrases.txt", "ko/l4d2_tank_attack_control.phrases.txt", "las/l4d2_tank_attack_control.phrases.txt", "lt/l4d2_tank_attack_control.phrases.txt", "lv/l4d2_tank_attack_control.phrases.txt", "nl/l4d2_tank_attack_control.phrases.txt", "no/l4d2_tank_attack_control.phrases.txt", "pl/l4d2_tank_attack_control.phrases.txt", "pt/l4d2_tank_attack_control.phrases.txt", "pt_p/l4d2_tank_attack_control.phrases.txt", "ro/l4d2_tank_attack_control.phrases.txt", "ru/l4d2_tank_attack_control.phrases.txt", "sk/l4d2_tank_attack_control.phrases.txt", "sv/l4d2_tank_attack_control.phrases.txt", "th/l4d2_tank_attack_control.phrases.txt", "tr/l4d2_tank_attack_control.phrases.txt", "ua/l4d2_tank_attack_control.phrases.txt", "vi/l4d2_tank_attack_control.phrases.txt", "zho/l4d2_tank_attack_control.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_tank_charger_m2_fix": {
@@ -572,7 +572,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_tank_horde_monitor": {
-    "translations": ["l4d2_tank_horde_monitor.phrases.txt", "chi/l4d2_tank_horde_monitor.phrases.txt", "es/l4d2_tank_horde_monitor.phrases.txt", "jp/l4d2_tank_horde_monitor.phrases.txt", "ko/l4d2_tank_horde_monitor.phrases.txt", "pt/l4d2_tank_horde_monitor.phrases.txt"],
+    "translations": ["l4d2_tank_horde_monitor.phrases.txt", "ar/l4d2_tank_horde_monitor.phrases.txt", "bg/l4d2_tank_horde_monitor.phrases.txt", "chi/l4d2_tank_horde_monitor.phrases.txt", "cze/l4d2_tank_horde_monitor.phrases.txt", "da/l4d2_tank_horde_monitor.phrases.txt", "de/l4d2_tank_horde_monitor.phrases.txt", "el/l4d2_tank_horde_monitor.phrases.txt", "es/l4d2_tank_horde_monitor.phrases.txt", "fi/l4d2_tank_horde_monitor.phrases.txt", "fr/l4d2_tank_horde_monitor.phrases.txt", "he/l4d2_tank_horde_monitor.phrases.txt", "hu/l4d2_tank_horde_monitor.phrases.txt", "it/l4d2_tank_horde_monitor.phrases.txt", "jp/l4d2_tank_horde_monitor.phrases.txt", "ko/l4d2_tank_horde_monitor.phrases.txt", "las/l4d2_tank_horde_monitor.phrases.txt", "lt/l4d2_tank_horde_monitor.phrases.txt", "lv/l4d2_tank_horde_monitor.phrases.txt", "nl/l4d2_tank_horde_monitor.phrases.txt", "no/l4d2_tank_horde_monitor.phrases.txt", "pl/l4d2_tank_horde_monitor.phrases.txt", "pt/l4d2_tank_horde_monitor.phrases.txt", "pt_p/l4d2_tank_horde_monitor.phrases.txt", "ro/l4d2_tank_horde_monitor.phrases.txt", "ru/l4d2_tank_horde_monitor.phrases.txt", "sk/l4d2_tank_horde_monitor.phrases.txt", "sv/l4d2_tank_horde_monitor.phrases.txt", "th/l4d2_tank_horde_monitor.phrases.txt", "tr/l4d2_tank_horde_monitor.phrases.txt", "ua/l4d2_tank_horde_monitor.phrases.txt", "vi/l4d2_tank_horde_monitor.phrases.txt", "zho/l4d2_tank_horde_monitor.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_tank_melee_fury": {
@@ -585,11 +585,11 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_tankrage": {
-    "translations": ["l4d2_tankrage.phrases.txt", "chi/l4d2_tankrage.phrases.txt", "es/l4d2_tankrage.phrases.txt", "jp/l4d2_tankrage.phrases.txt", "ko/l4d2_tankrage.phrases.txt", "pt/l4d2_tankrage.phrases.txt"],
+    "translations": ["l4d2_tankrage.phrases.txt", "ar/l4d2_tankrage.phrases.txt", "bg/l4d2_tankrage.phrases.txt", "chi/l4d2_tankrage.phrases.txt", "cze/l4d2_tankrage.phrases.txt", "da/l4d2_tankrage.phrases.txt", "de/l4d2_tankrage.phrases.txt", "el/l4d2_tankrage.phrases.txt", "es/l4d2_tankrage.phrases.txt", "fi/l4d2_tankrage.phrases.txt", "fr/l4d2_tankrage.phrases.txt", "he/l4d2_tankrage.phrases.txt", "hu/l4d2_tankrage.phrases.txt", "it/l4d2_tankrage.phrases.txt", "jp/l4d2_tankrage.phrases.txt", "ko/l4d2_tankrage.phrases.txt", "las/l4d2_tankrage.phrases.txt", "lt/l4d2_tankrage.phrases.txt", "lv/l4d2_tankrage.phrases.txt", "nl/l4d2_tankrage.phrases.txt", "no/l4d2_tankrage.phrases.txt", "pl/l4d2_tankrage.phrases.txt", "pt/l4d2_tankrage.phrases.txt", "pt_p/l4d2_tankrage.phrases.txt", "ro/l4d2_tankrage.phrases.txt", "ru/l4d2_tankrage.phrases.txt", "sk/l4d2_tankrage.phrases.txt", "sv/l4d2_tankrage.phrases.txt", "th/l4d2_tankrage.phrases.txt", "tr/l4d2_tankrage.phrases.txt", "ua/l4d2_tankrage.phrases.txt", "vi/l4d2_tankrage.phrases.txt", "zho/l4d2_tankrage.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_thirdperson": {
-    "translations": ["l4d2_thirdperson.phrases.txt", "chi/l4d2_thirdperson.phrases.txt", "es/l4d2_thirdperson.phrases.txt", "jp/l4d2_thirdperson.phrases.txt", "ko/l4d2_thirdperson.phrases.txt", "pt/l4d2_thirdperson.phrases.txt"],
+    "translations": ["l4d2_thirdperson.phrases.txt", "ar/l4d2_thirdperson.phrases.txt", "bg/l4d2_thirdperson.phrases.txt", "chi/l4d2_thirdperson.phrases.txt", "cze/l4d2_thirdperson.phrases.txt", "da/l4d2_thirdperson.phrases.txt", "de/l4d2_thirdperson.phrases.txt", "el/l4d2_thirdperson.phrases.txt", "es/l4d2_thirdperson.phrases.txt", "fi/l4d2_thirdperson.phrases.txt", "fr/l4d2_thirdperson.phrases.txt", "he/l4d2_thirdperson.phrases.txt", "hu/l4d2_thirdperson.phrases.txt", "it/l4d2_thirdperson.phrases.txt", "jp/l4d2_thirdperson.phrases.txt", "ko/l4d2_thirdperson.phrases.txt", "las/l4d2_thirdperson.phrases.txt", "lt/l4d2_thirdperson.phrases.txt", "lv/l4d2_thirdperson.phrases.txt", "nl/l4d2_thirdperson.phrases.txt", "no/l4d2_thirdperson.phrases.txt", "pl/l4d2_thirdperson.phrases.txt", "pt/l4d2_thirdperson.phrases.txt", "pt_p/l4d2_thirdperson.phrases.txt", "ro/l4d2_thirdperson.phrases.txt", "ru/l4d2_thirdperson.phrases.txt", "sk/l4d2_thirdperson.phrases.txt", "sv/l4d2_thirdperson.phrases.txt", "th/l4d2_thirdperson.phrases.txt", "tr/l4d2_thirdperson.phrases.txt", "ua/l4d2_thirdperson.phrases.txt", "vi/l4d2_thirdperson.phrases.txt", "zho/l4d2_thirdperson.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_tongue_timer": {
@@ -600,7 +600,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_uncommon_blocker": {
-    "translations": ["l4d2_uncommon_blocker.phrases.txt", "chi/l4d2_uncommon_blocker.phrases.txt", "es/l4d2_uncommon_blocker.phrases.txt", "jp/l4d2_uncommon_blocker.phrases.txt", "ko/l4d2_uncommon_blocker.phrases.txt", "pt/l4d2_uncommon_blocker.phrases.txt"],
+    "translations": ["l4d2_uncommon_blocker.phrases.txt", "ar/l4d2_uncommon_blocker.phrases.txt", "bg/l4d2_uncommon_blocker.phrases.txt", "chi/l4d2_uncommon_blocker.phrases.txt", "cze/l4d2_uncommon_blocker.phrases.txt", "da/l4d2_uncommon_blocker.phrases.txt", "de/l4d2_uncommon_blocker.phrases.txt", "el/l4d2_uncommon_blocker.phrases.txt", "es/l4d2_uncommon_blocker.phrases.txt", "fi/l4d2_uncommon_blocker.phrases.txt", "fr/l4d2_uncommon_blocker.phrases.txt", "he/l4d2_uncommon_blocker.phrases.txt", "hu/l4d2_uncommon_blocker.phrases.txt", "it/l4d2_uncommon_blocker.phrases.txt", "jp/l4d2_uncommon_blocker.phrases.txt", "ko/l4d2_uncommon_blocker.phrases.txt", "las/l4d2_uncommon_blocker.phrases.txt", "lt/l4d2_uncommon_blocker.phrases.txt", "lv/l4d2_uncommon_blocker.phrases.txt", "nl/l4d2_uncommon_blocker.phrases.txt", "no/l4d2_uncommon_blocker.phrases.txt", "pl/l4d2_uncommon_blocker.phrases.txt", "pt/l4d2_uncommon_blocker.phrases.txt", "pt_p/l4d2_uncommon_blocker.phrases.txt", "ro/l4d2_uncommon_blocker.phrases.txt", "ru/l4d2_uncommon_blocker.phrases.txt", "sk/l4d2_uncommon_blocker.phrases.txt", "sv/l4d2_uncommon_blocker.phrases.txt", "th/l4d2_uncommon_blocker.phrases.txt", "tr/l4d2_uncommon_blocker.phrases.txt", "ua/l4d2_uncommon_blocker.phrases.txt", "vi/l4d2_uncommon_blocker.phrases.txt", "zho/l4d2_uncommon_blocker.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_uniform_spit": {
@@ -621,7 +621,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_weapon_attributes": {
-    "translations": ["l4d2_weapon_attributes.phrases.txt", "chi/l4d2_weapon_attributes.phrases.txt", "es/l4d2_weapon_attributes.phrases.txt", "jp/l4d2_weapon_attributes.phrases.txt", "ko/l4d2_weapon_attributes.phrases.txt", "pt/l4d2_weapon_attributes.phrases.txt"],
+    "translations": ["l4d2_weapon_attributes.phrases.txt", "ar/l4d2_weapon_attributes.phrases.txt", "bg/l4d2_weapon_attributes.phrases.txt", "chi/l4d2_weapon_attributes.phrases.txt", "cze/l4d2_weapon_attributes.phrases.txt", "da/l4d2_weapon_attributes.phrases.txt", "de/l4d2_weapon_attributes.phrases.txt", "el/l4d2_weapon_attributes.phrases.txt", "es/l4d2_weapon_attributes.phrases.txt", "fi/l4d2_weapon_attributes.phrases.txt", "fr/l4d2_weapon_attributes.phrases.txt", "he/l4d2_weapon_attributes.phrases.txt", "hu/l4d2_weapon_attributes.phrases.txt", "it/l4d2_weapon_attributes.phrases.txt", "jp/l4d2_weapon_attributes.phrases.txt", "ko/l4d2_weapon_attributes.phrases.txt", "las/l4d2_weapon_attributes.phrases.txt", "lt/l4d2_weapon_attributes.phrases.txt", "lv/l4d2_weapon_attributes.phrases.txt", "nl/l4d2_weapon_attributes.phrases.txt", "no/l4d2_weapon_attributes.phrases.txt", "pl/l4d2_weapon_attributes.phrases.txt", "pt/l4d2_weapon_attributes.phrases.txt", "pt_p/l4d2_weapon_attributes.phrases.txt", "ro/l4d2_weapon_attributes.phrases.txt", "ru/l4d2_weapon_attributes.phrases.txt", "sk/l4d2_weapon_attributes.phrases.txt", "sv/l4d2_weapon_attributes.phrases.txt", "th/l4d2_weapon_attributes.phrases.txt", "tr/l4d2_weapon_attributes.phrases.txt", "ua/l4d2_weapon_attributes.phrases.txt", "vi/l4d2_weapon_attributes.phrases.txt", "zho/l4d2_weapon_attributes.phrases.txt"],
     "gamedata": ["l4d2_weapon_attributes.txt"],
     "licenses": ["LICENSE"]
   },
@@ -632,17 +632,17 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2_zcs": {
-    "translations": ["l4d2_zcs.phrases.txt", "chi/l4d2_zcs.phrases.txt", "es/l4d2_zcs.phrases.txt", "jp/l4d2_zcs.phrases.txt", "ko/l4d2_zcs.phrases.txt", "pt/l4d2_zcs.phrases.txt"],
+    "translations": ["l4d2_zcs.phrases.txt", "ar/l4d2_zcs.phrases.txt", "bg/l4d2_zcs.phrases.txt", "chi/l4d2_zcs.phrases.txt", "cze/l4d2_zcs.phrases.txt", "da/l4d2_zcs.phrases.txt", "de/l4d2_zcs.phrases.txt", "el/l4d2_zcs.phrases.txt", "es/l4d2_zcs.phrases.txt", "fi/l4d2_zcs.phrases.txt", "fr/l4d2_zcs.phrases.txt", "he/l4d2_zcs.phrases.txt", "hu/l4d2_zcs.phrases.txt", "it/l4d2_zcs.phrases.txt", "jp/l4d2_zcs.phrases.txt", "ko/l4d2_zcs.phrases.txt", "las/l4d2_zcs.phrases.txt", "lt/l4d2_zcs.phrases.txt", "lv/l4d2_zcs.phrases.txt", "nl/l4d2_zcs.phrases.txt", "no/l4d2_zcs.phrases.txt", "pl/l4d2_zcs.phrases.txt", "pt/l4d2_zcs.phrases.txt", "pt_p/l4d2_zcs.phrases.txt", "ro/l4d2_zcs.phrases.txt", "ru/l4d2_zcs.phrases.txt", "sk/l4d2_zcs.phrases.txt", "sv/l4d2_zcs.phrases.txt", "th/l4d2_zcs.phrases.txt", "tr/l4d2_zcs.phrases.txt", "ua/l4d2_zcs.phrases.txt", "vi/l4d2_zcs.phrases.txt", "zho/l4d2_zcs.phrases.txt"],
     "gamedata": ["l4d2_zcs.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d2lib": {
-    "translations": ["l4d2lib.phrases.txt", "chi/l4d2lib.phrases.txt", "es/l4d2lib.phrases.txt", "jp/l4d2lib.phrases.txt", "ko/l4d2lib.phrases.txt", "pt/l4d2lib.phrases.txt"],
+    "translations": ["l4d2lib.phrases.txt", "ar/l4d2lib.phrases.txt", "bg/l4d2lib.phrases.txt", "chi/l4d2lib.phrases.txt", "cze/l4d2lib.phrases.txt", "da/l4d2lib.phrases.txt", "de/l4d2lib.phrases.txt", "el/l4d2lib.phrases.txt", "es/l4d2lib.phrases.txt", "fi/l4d2lib.phrases.txt", "fr/l4d2lib.phrases.txt", "he/l4d2lib.phrases.txt", "hu/l4d2lib.phrases.txt", "it/l4d2lib.phrases.txt", "jp/l4d2lib.phrases.txt", "ko/l4d2lib.phrases.txt", "las/l4d2lib.phrases.txt", "lt/l4d2lib.phrases.txt", "lv/l4d2lib.phrases.txt", "nl/l4d2lib.phrases.txt", "no/l4d2lib.phrases.txt", "pl/l4d2lib.phrases.txt", "pt/l4d2lib.phrases.txt", "pt_p/l4d2lib.phrases.txt", "ro/l4d2lib.phrases.txt", "ru/l4d2lib.phrases.txt", "sk/l4d2lib.phrases.txt", "sv/l4d2lib.phrases.txt", "th/l4d2lib.phrases.txt", "tr/l4d2lib.phrases.txt", "ua/l4d2lib.phrases.txt", "vi/l4d2lib.phrases.txt", "zho/l4d2lib.phrases.txt"],
     "configs": ["l4d2lib/mapinfo.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_InfiniteReserveAmmo": {
-    "translations": ["l4d_InfiniteReserveAmmo.phrases.txt", "chi/l4d_InfiniteReserveAmmo.phrases.txt", "es/l4d_InfiniteReserveAmmo.phrases.txt", "jp/l4d_InfiniteReserveAmmo.phrases.txt", "ko/l4d_InfiniteReserveAmmo.phrases.txt", "pt/l4d_InfiniteReserveAmmo.phrases.txt"],
+    "translations": ["l4d_InfiniteReserveAmmo.phrases.txt", "ar/l4d_InfiniteReserveAmmo.phrases.txt", "bg/l4d_InfiniteReserveAmmo.phrases.txt", "chi/l4d_InfiniteReserveAmmo.phrases.txt", "cze/l4d_InfiniteReserveAmmo.phrases.txt", "da/l4d_InfiniteReserveAmmo.phrases.txt", "de/l4d_InfiniteReserveAmmo.phrases.txt", "el/l4d_InfiniteReserveAmmo.phrases.txt", "es/l4d_InfiniteReserveAmmo.phrases.txt", "fi/l4d_InfiniteReserveAmmo.phrases.txt", "fr/l4d_InfiniteReserveAmmo.phrases.txt", "he/l4d_InfiniteReserveAmmo.phrases.txt", "hu/l4d_InfiniteReserveAmmo.phrases.txt", "it/l4d_InfiniteReserveAmmo.phrases.txt", "jp/l4d_InfiniteReserveAmmo.phrases.txt", "ko/l4d_InfiniteReserveAmmo.phrases.txt", "las/l4d_InfiniteReserveAmmo.phrases.txt", "lt/l4d_InfiniteReserveAmmo.phrases.txt", "lv/l4d_InfiniteReserveAmmo.phrases.txt", "nl/l4d_InfiniteReserveAmmo.phrases.txt", "no/l4d_InfiniteReserveAmmo.phrases.txt", "pl/l4d_InfiniteReserveAmmo.phrases.txt", "pt/l4d_InfiniteReserveAmmo.phrases.txt", "pt_p/l4d_InfiniteReserveAmmo.phrases.txt", "ro/l4d_InfiniteReserveAmmo.phrases.txt", "ru/l4d_InfiniteReserveAmmo.phrases.txt", "sk/l4d_InfiniteReserveAmmo.phrases.txt", "sv/l4d_InfiniteReserveAmmo.phrases.txt", "th/l4d_InfiniteReserveAmmo.phrases.txt", "tr/l4d_InfiniteReserveAmmo.phrases.txt", "ua/l4d_InfiniteReserveAmmo.phrases.txt", "vi/l4d_InfiniteReserveAmmo.phrases.txt", "zho/l4d_InfiniteReserveAmmo.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_backjump_fix": {
@@ -652,15 +652,15 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_blackandwhite": {
-    "translations": ["l4d_blackandwhite.phrases.txt", "chi/l4d_blackandwhite.phrases.txt", "es/l4d_blackandwhite.phrases.txt", "jp/l4d_blackandwhite.phrases.txt", "ko/l4d_blackandwhite.phrases.txt", "pt/l4d_blackandwhite.phrases.txt"],
+    "translations": ["l4d_blackandwhite.phrases.txt", "ar/l4d_blackandwhite.phrases.txt", "bg/l4d_blackandwhite.phrases.txt", "chi/l4d_blackandwhite.phrases.txt", "cze/l4d_blackandwhite.phrases.txt", "da/l4d_blackandwhite.phrases.txt", "de/l4d_blackandwhite.phrases.txt", "el/l4d_blackandwhite.phrases.txt", "es/l4d_blackandwhite.phrases.txt", "fi/l4d_blackandwhite.phrases.txt", "fr/l4d_blackandwhite.phrases.txt", "he/l4d_blackandwhite.phrases.txt", "hu/l4d_blackandwhite.phrases.txt", "it/l4d_blackandwhite.phrases.txt", "jp/l4d_blackandwhite.phrases.txt", "ko/l4d_blackandwhite.phrases.txt", "las/l4d_blackandwhite.phrases.txt", "lt/l4d_blackandwhite.phrases.txt", "lv/l4d_blackandwhite.phrases.txt", "nl/l4d_blackandwhite.phrases.txt", "no/l4d_blackandwhite.phrases.txt", "pl/l4d_blackandwhite.phrases.txt", "pt/l4d_blackandwhite.phrases.txt", "pt_p/l4d_blackandwhite.phrases.txt", "ro/l4d_blackandwhite.phrases.txt", "ru/l4d_blackandwhite.phrases.txt", "sk/l4d_blackandwhite.phrases.txt", "sv/l4d_blackandwhite.phrases.txt", "th/l4d_blackandwhite.phrases.txt", "tr/l4d_blackandwhite.phrases.txt", "ua/l4d_blackandwhite.phrases.txt", "vi/l4d_blackandwhite.phrases.txt", "zho/l4d_blackandwhite.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_boss_percent": {
-    "translations": ["l4d_boss_percent.phrases.txt", "chi/l4d_boss_percent.phrases.txt", "es/l4d_boss_percent.phrases.txt", "jp/l4d_boss_percent.phrases.txt", "ko/l4d_boss_percent.phrases.txt", "pt/l4d_boss_percent.phrases.txt"],
+    "translations": ["l4d_boss_percent.phrases.txt", "ar/l4d_boss_percent.phrases.txt", "bg/l4d_boss_percent.phrases.txt", "chi/l4d_boss_percent.phrases.txt", "cze/l4d_boss_percent.phrases.txt", "da/l4d_boss_percent.phrases.txt", "de/l4d_boss_percent.phrases.txt", "el/l4d_boss_percent.phrases.txt", "es/l4d_boss_percent.phrases.txt", "fi/l4d_boss_percent.phrases.txt", "fr/l4d_boss_percent.phrases.txt", "he/l4d_boss_percent.phrases.txt", "hu/l4d_boss_percent.phrases.txt", "it/l4d_boss_percent.phrases.txt", "jp/l4d_boss_percent.phrases.txt", "ko/l4d_boss_percent.phrases.txt", "las/l4d_boss_percent.phrases.txt", "lt/l4d_boss_percent.phrases.txt", "lv/l4d_boss_percent.phrases.txt", "nl/l4d_boss_percent.phrases.txt", "no/l4d_boss_percent.phrases.txt", "pl/l4d_boss_percent.phrases.txt", "pt/l4d_boss_percent.phrases.txt", "pt_p/l4d_boss_percent.phrases.txt", "ro/l4d_boss_percent.phrases.txt", "ru/l4d_boss_percent.phrases.txt", "sk/l4d_boss_percent.phrases.txt", "sv/l4d_boss_percent.phrases.txt", "th/l4d_boss_percent.phrases.txt", "tr/l4d_boss_percent.phrases.txt", "ua/l4d_boss_percent.phrases.txt", "vi/l4d_boss_percent.phrases.txt", "zho/l4d_boss_percent.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_boss_vote": {
-    "translations": ["l4d_boss_vote.phrases.txt", "chi/l4d_boss_vote.phrases.txt", "es/l4d_boss_vote.phrases.txt", "jp/l4d_boss_vote.phrases.txt", "ko/l4d_boss_vote.phrases.txt", "pt/l4d_boss_vote.phrases.txt"],
+    "translations": ["l4d_boss_vote.phrases.txt", "ar/l4d_boss_vote.phrases.txt", "bg/l4d_boss_vote.phrases.txt", "chi/l4d_boss_vote.phrases.txt", "cze/l4d_boss_vote.phrases.txt", "da/l4d_boss_vote.phrases.txt", "de/l4d_boss_vote.phrases.txt", "el/l4d_boss_vote.phrases.txt", "es/l4d_boss_vote.phrases.txt", "fi/l4d_boss_vote.phrases.txt", "fr/l4d_boss_vote.phrases.txt", "he/l4d_boss_vote.phrases.txt", "hu/l4d_boss_vote.phrases.txt", "it/l4d_boss_vote.phrases.txt", "jp/l4d_boss_vote.phrases.txt", "ko/l4d_boss_vote.phrases.txt", "las/l4d_boss_vote.phrases.txt", "lt/l4d_boss_vote.phrases.txt", "lv/l4d_boss_vote.phrases.txt", "nl/l4d_boss_vote.phrases.txt", "no/l4d_boss_vote.phrases.txt", "pl/l4d_boss_vote.phrases.txt", "pt/l4d_boss_vote.phrases.txt", "pt_p/l4d_boss_vote.phrases.txt", "ro/l4d_boss_vote.phrases.txt", "ru/l4d_boss_vote.phrases.txt", "sk/l4d_boss_vote.phrases.txt", "sv/l4d_boss_vote.phrases.txt", "th/l4d_boss_vote.phrases.txt", "tr/l4d_boss_vote.phrases.txt", "ua/l4d_boss_vote.phrases.txt", "vi/l4d_boss_vote.phrases.txt", "zho/l4d_boss_vote.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_ci_ffblock": {
@@ -747,7 +747,7 @@
   },
   "plugins/l4d_rock_lagcomp": {
     "gamedata": ["rock_lagcomp.txt"],
-    "translations": ["l4d_rock_lagcomp.phrases.txt", "chi/l4d_rock_lagcomp.phrases.txt", "es/l4d_rock_lagcomp.phrases.txt", "jp/l4d_rock_lagcomp.phrases.txt", "ko/l4d_rock_lagcomp.phrases.txt", "pt/l4d_rock_lagcomp.phrases.txt"],
+    "translations": ["l4d_rock_lagcomp.phrases.txt", "ar/l4d_rock_lagcomp.phrases.txt", "bg/l4d_rock_lagcomp.phrases.txt", "chi/l4d_rock_lagcomp.phrases.txt", "cze/l4d_rock_lagcomp.phrases.txt", "da/l4d_rock_lagcomp.phrases.txt", "de/l4d_rock_lagcomp.phrases.txt", "el/l4d_rock_lagcomp.phrases.txt", "es/l4d_rock_lagcomp.phrases.txt", "fi/l4d_rock_lagcomp.phrases.txt", "fr/l4d_rock_lagcomp.phrases.txt", "he/l4d_rock_lagcomp.phrases.txt", "hu/l4d_rock_lagcomp.phrases.txt", "it/l4d_rock_lagcomp.phrases.txt", "jp/l4d_rock_lagcomp.phrases.txt", "ko/l4d_rock_lagcomp.phrases.txt", "las/l4d_rock_lagcomp.phrases.txt", "lt/l4d_rock_lagcomp.phrases.txt", "lv/l4d_rock_lagcomp.phrases.txt", "nl/l4d_rock_lagcomp.phrases.txt", "no/l4d_rock_lagcomp.phrases.txt", "pl/l4d_rock_lagcomp.phrases.txt", "pt/l4d_rock_lagcomp.phrases.txt", "pt_p/l4d_rock_lagcomp.phrases.txt", "ro/l4d_rock_lagcomp.phrases.txt", "ru/l4d_rock_lagcomp.phrases.txt", "sk/l4d_rock_lagcomp.phrases.txt", "sv/l4d_rock_lagcomp.phrases.txt", "th/l4d_rock_lagcomp.phrases.txt", "tr/l4d_rock_lagcomp.phrases.txt", "ua/l4d_rock_lagcomp.phrases.txt", "vi/l4d_rock_lagcomp.phrases.txt", "zho/l4d_rock_lagcomp.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_skip_intro": {
@@ -758,25 +758,25 @@
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_tank_control_eq": {
-    "translations": ["l4d_tank_control_eq.phrases.txt", "chi/l4d_tank_control_eq.phrases.txt", "es/l4d_tank_control_eq.phrases.txt", "jp/l4d_tank_control_eq.phrases.txt", "ko/l4d_tank_control_eq.phrases.txt", "pt/l4d_tank_control_eq.phrases.txt"],
+    "translations": ["l4d_tank_control_eq.phrases.txt", "ar/l4d_tank_control_eq.phrases.txt", "bg/l4d_tank_control_eq.phrases.txt", "chi/l4d_tank_control_eq.phrases.txt", "cze/l4d_tank_control_eq.phrases.txt", "da/l4d_tank_control_eq.phrases.txt", "de/l4d_tank_control_eq.phrases.txt", "el/l4d_tank_control_eq.phrases.txt", "es/l4d_tank_control_eq.phrases.txt", "fi/l4d_tank_control_eq.phrases.txt", "fr/l4d_tank_control_eq.phrases.txt", "he/l4d_tank_control_eq.phrases.txt", "hu/l4d_tank_control_eq.phrases.txt", "it/l4d_tank_control_eq.phrases.txt", "jp/l4d_tank_control_eq.phrases.txt", "ko/l4d_tank_control_eq.phrases.txt", "las/l4d_tank_control_eq.phrases.txt", "lt/l4d_tank_control_eq.phrases.txt", "lv/l4d_tank_control_eq.phrases.txt", "nl/l4d_tank_control_eq.phrases.txt", "no/l4d_tank_control_eq.phrases.txt", "pl/l4d_tank_control_eq.phrases.txt", "pt/l4d_tank_control_eq.phrases.txt", "pt_p/l4d_tank_control_eq.phrases.txt", "ro/l4d_tank_control_eq.phrases.txt", "ru/l4d_tank_control_eq.phrases.txt", "sk/l4d_tank_control_eq.phrases.txt", "sv/l4d_tank_control_eq.phrases.txt", "th/l4d_tank_control_eq.phrases.txt", "tr/l4d_tank_control_eq.phrases.txt", "ua/l4d_tank_control_eq.phrases.txt", "vi/l4d_tank_control_eq.phrases.txt", "zho/l4d_tank_control_eq.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_tank_painfade": {
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_tank_rush": {
-    "translations": ["tank_rush.phrases.txt", "chi/tank_rush.phrases.txt", "es/tank_rush.phrases.txt", "jp/tank_rush.phrases.txt", "ko/tank_rush.phrases.txt", "pt/tank_rush.phrases.txt"],
+    "translations": ["tank_rush.phrases.txt", "ar/tank_rush.phrases.txt", "bg/tank_rush.phrases.txt", "chi/tank_rush.phrases.txt", "cze/tank_rush.phrases.txt", "da/tank_rush.phrases.txt", "de/tank_rush.phrases.txt", "el/tank_rush.phrases.txt", "es/tank_rush.phrases.txt", "fi/tank_rush.phrases.txt", "fr/tank_rush.phrases.txt", "he/tank_rush.phrases.txt", "hu/tank_rush.phrases.txt", "it/tank_rush.phrases.txt", "jp/tank_rush.phrases.txt", "ko/tank_rush.phrases.txt", "las/tank_rush.phrases.txt", "lt/tank_rush.phrases.txt", "lv/tank_rush.phrases.txt", "nl/tank_rush.phrases.txt", "no/tank_rush.phrases.txt", "pl/tank_rush.phrases.txt", "pt/tank_rush.phrases.txt", "pt_p/tank_rush.phrases.txt", "ro/tank_rush.phrases.txt", "ru/tank_rush.phrases.txt", "sk/tank_rush.phrases.txt", "sv/tank_rush.phrases.txt", "th/tank_rush.phrases.txt", "tr/tank_rush.phrases.txt", "ua/tank_rush.phrases.txt", "vi/tank_rush.phrases.txt", "zho/tank_rush.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_tankpunchstuckfix": {
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_texture_manager_block": {
-    "translations": ["l4d_texture_manager_block.phrases.txt", "chi/l4d_texture_manager_block.phrases.txt", "es/l4d_texture_manager_block.phrases.txt", "jp/l4d_texture_manager_block.phrases.txt", "ko/l4d_texture_manager_block.phrases.txt", "pt/l4d_texture_manager_block.phrases.txt"],
+    "translations": ["l4d_texture_manager_block.phrases.txt", "ar/l4d_texture_manager_block.phrases.txt", "bg/l4d_texture_manager_block.phrases.txt", "chi/l4d_texture_manager_block.phrases.txt", "cze/l4d_texture_manager_block.phrases.txt", "da/l4d_texture_manager_block.phrases.txt", "de/l4d_texture_manager_block.phrases.txt", "el/l4d_texture_manager_block.phrases.txt", "es/l4d_texture_manager_block.phrases.txt", "fi/l4d_texture_manager_block.phrases.txt", "fr/l4d_texture_manager_block.phrases.txt", "he/l4d_texture_manager_block.phrases.txt", "hu/l4d_texture_manager_block.phrases.txt", "it/l4d_texture_manager_block.phrases.txt", "jp/l4d_texture_manager_block.phrases.txt", "ko/l4d_texture_manager_block.phrases.txt", "las/l4d_texture_manager_block.phrases.txt", "lt/l4d_texture_manager_block.phrases.txt", "lv/l4d_texture_manager_block.phrases.txt", "nl/l4d_texture_manager_block.phrases.txt", "no/l4d_texture_manager_block.phrases.txt", "pl/l4d_texture_manager_block.phrases.txt", "pt/l4d_texture_manager_block.phrases.txt", "pt_p/l4d_texture_manager_block.phrases.txt", "ro/l4d_texture_manager_block.phrases.txt", "ru/l4d_texture_manager_block.phrases.txt", "sk/l4d_texture_manager_block.phrases.txt", "sv/l4d_texture_manager_block.phrases.txt", "th/l4d_texture_manager_block.phrases.txt", "tr/l4d_texture_manager_block.phrases.txt", "ua/l4d_texture_manager_block.phrases.txt", "vi/l4d_texture_manager_block.phrases.txt", "zho/l4d_texture_manager_block.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_thirdpersonshoulderblock": {
-    "translations": ["tpsblock.phrases.txt", "chi/tpsblock.phrases.txt", "es/tpsblock.phrases.txt", "jp/tpsblock.phrases.txt", "ko/tpsblock.phrases.txt", "pt/tpsblock.phrases.txt"],
+    "translations": ["tpsblock.phrases.txt", "ar/tpsblock.phrases.txt", "bg/tpsblock.phrases.txt", "chi/tpsblock.phrases.txt", "cze/tpsblock.phrases.txt", "da/tpsblock.phrases.txt", "de/tpsblock.phrases.txt", "el/tpsblock.phrases.txt", "es/tpsblock.phrases.txt", "fi/tpsblock.phrases.txt", "fr/tpsblock.phrases.txt", "he/tpsblock.phrases.txt", "hu/tpsblock.phrases.txt", "it/tpsblock.phrases.txt", "jp/tpsblock.phrases.txt", "ko/tpsblock.phrases.txt", "las/tpsblock.phrases.txt", "lt/tpsblock.phrases.txt", "lv/tpsblock.phrases.txt", "nl/tpsblock.phrases.txt", "no/tpsblock.phrases.txt", "pl/tpsblock.phrases.txt", "pt/tpsblock.phrases.txt", "pt_p/tpsblock.phrases.txt", "ro/tpsblock.phrases.txt", "ru/tpsblock.phrases.txt", "sk/tpsblock.phrases.txt", "sv/tpsblock.phrases.txt", "th/tpsblock.phrases.txt", "tr/tpsblock.phrases.txt", "ua/tpsblock.phrases.txt", "vi/tpsblock.phrases.txt", "zho/tpsblock.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4d_tongue_bend_fix": {
@@ -795,18 +795,18 @@
   },
   "plugins/l4d_weapon_limits": {
     "gamedata": ["l4d_wlimits.txt"],
-    "translations": ["l4d_weapon_limits.phrases.txt", "chi/l4d_weapon_limits.phrases.txt", "es/l4d_weapon_limits.phrases.txt", "jp/l4d_weapon_limits.phrases.txt", "ko/l4d_weapon_limits.phrases.txt", "pt/l4d_weapon_limits.phrases.txt"],
+    "translations": ["l4d_weapon_limits.phrases.txt", "ar/l4d_weapon_limits.phrases.txt", "bg/l4d_weapon_limits.phrases.txt", "chi/l4d_weapon_limits.phrases.txt", "cze/l4d_weapon_limits.phrases.txt", "da/l4d_weapon_limits.phrases.txt", "de/l4d_weapon_limits.phrases.txt", "el/l4d_weapon_limits.phrases.txt", "es/l4d_weapon_limits.phrases.txt", "fi/l4d_weapon_limits.phrases.txt", "fr/l4d_weapon_limits.phrases.txt", "he/l4d_weapon_limits.phrases.txt", "hu/l4d_weapon_limits.phrases.txt", "it/l4d_weapon_limits.phrases.txt", "jp/l4d_weapon_limits.phrases.txt", "ko/l4d_weapon_limits.phrases.txt", "las/l4d_weapon_limits.phrases.txt", "lt/l4d_weapon_limits.phrases.txt", "lv/l4d_weapon_limits.phrases.txt", "nl/l4d_weapon_limits.phrases.txt", "no/l4d_weapon_limits.phrases.txt", "pl/l4d_weapon_limits.phrases.txt", "pt/l4d_weapon_limits.phrases.txt", "pt_p/l4d_weapon_limits.phrases.txt", "ro/l4d_weapon_limits.phrases.txt", "ru/l4d_weapon_limits.phrases.txt", "sk/l4d_weapon_limits.phrases.txt", "sv/l4d_weapon_limits.phrases.txt", "th/l4d_weapon_limits.phrases.txt", "tr/l4d_weapon_limits.phrases.txt", "ua/l4d_weapon_limits.phrases.txt", "vi/l4d_weapon_limits.phrases.txt", "zho/l4d_weapon_limits.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/l4dhots": {
     "licenses": ["LICENSE"]
   },
   "plugins/lerpmonitor": {
-    "translations": ["lerpmonitor.phrases.txt", "chi/lerpmonitor.phrases.txt", "es/lerpmonitor.phrases.txt", "jp/lerpmonitor.phrases.txt", "ko/lerpmonitor.phrases.txt", "pt/lerpmonitor.phrases.txt"],
+    "translations": ["lerpmonitor.phrases.txt", "ar/lerpmonitor.phrases.txt", "bg/lerpmonitor.phrases.txt", "chi/lerpmonitor.phrases.txt", "cze/lerpmonitor.phrases.txt", "da/lerpmonitor.phrases.txt", "de/lerpmonitor.phrases.txt", "el/lerpmonitor.phrases.txt", "es/lerpmonitor.phrases.txt", "fi/lerpmonitor.phrases.txt", "fr/lerpmonitor.phrases.txt", "he/lerpmonitor.phrases.txt", "hu/lerpmonitor.phrases.txt", "it/lerpmonitor.phrases.txt", "jp/lerpmonitor.phrases.txt", "ko/lerpmonitor.phrases.txt", "las/lerpmonitor.phrases.txt", "lt/lerpmonitor.phrases.txt", "lv/lerpmonitor.phrases.txt", "nl/lerpmonitor.phrases.txt", "no/lerpmonitor.phrases.txt", "pl/lerpmonitor.phrases.txt", "pt/lerpmonitor.phrases.txt", "pt_p/lerpmonitor.phrases.txt", "ro/lerpmonitor.phrases.txt", "ru/lerpmonitor.phrases.txt", "sk/lerpmonitor.phrases.txt", "sv/lerpmonitor.phrases.txt", "th/lerpmonitor.phrases.txt", "tr/lerpmonitor.phrases.txt", "ua/lerpmonitor.phrases.txt", "vi/lerpmonitor.phrases.txt", "zho/lerpmonitor.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/match_vote": {
-    "translations": ["match_vote.phrases.txt", "chi/match_vote.phrases.txt", "es/match_vote.phrases.txt", "jp/match_vote.phrases.txt", "ko/match_vote.phrases.txt", "pt/match_vote.phrases.txt"],
+    "translations": ["match_vote.phrases.txt", "ar/match_vote.phrases.txt", "bg/match_vote.phrases.txt", "chi/match_vote.phrases.txt", "cze/match_vote.phrases.txt", "da/match_vote.phrases.txt", "de/match_vote.phrases.txt", "el/match_vote.phrases.txt", "es/match_vote.phrases.txt", "fi/match_vote.phrases.txt", "fr/match_vote.phrases.txt", "he/match_vote.phrases.txt", "hu/match_vote.phrases.txt", "it/match_vote.phrases.txt", "jp/match_vote.phrases.txt", "ko/match_vote.phrases.txt", "las/match_vote.phrases.txt", "lt/match_vote.phrases.txt", "lv/match_vote.phrases.txt", "nl/match_vote.phrases.txt", "no/match_vote.phrases.txt", "pl/match_vote.phrases.txt", "pt/match_vote.phrases.txt", "pt_p/match_vote.phrases.txt", "ro/match_vote.phrases.txt", "ru/match_vote.phrases.txt", "sk/match_vote.phrases.txt", "sv/match_vote.phrases.txt", "th/match_vote.phrases.txt", "tr/match_vote.phrases.txt", "ua/match_vote.phrases.txt", "vi/match_vote.phrases.txt", "zho/match_vote.phrases.txt"],
     "configs": ["matchmodes.txt"],
     "licenses": ["LICENSE"]
   },
@@ -814,7 +814,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/nodeathcamskip": {
-    "translations": ["nodeathcamskip.phrases.txt", "chi/nodeathcamskip.phrases.txt", "es/nodeathcamskip.phrases.txt", "jp/nodeathcamskip.phrases.txt", "ko/nodeathcamskip.phrases.txt", "pt/nodeathcamskip.phrases.txt"],
+    "translations": ["nodeathcamskip.phrases.txt", "ar/nodeathcamskip.phrases.txt", "bg/nodeathcamskip.phrases.txt", "chi/nodeathcamskip.phrases.txt", "cze/nodeathcamskip.phrases.txt", "da/nodeathcamskip.phrases.txt", "de/nodeathcamskip.phrases.txt", "el/nodeathcamskip.phrases.txt", "es/nodeathcamskip.phrases.txt", "fi/nodeathcamskip.phrases.txt", "fr/nodeathcamskip.phrases.txt", "he/nodeathcamskip.phrases.txt", "hu/nodeathcamskip.phrases.txt", "it/nodeathcamskip.phrases.txt", "jp/nodeathcamskip.phrases.txt", "ko/nodeathcamskip.phrases.txt", "las/nodeathcamskip.phrases.txt", "lt/nodeathcamskip.phrases.txt", "lv/nodeathcamskip.phrases.txt", "nl/nodeathcamskip.phrases.txt", "no/nodeathcamskip.phrases.txt", "pl/nodeathcamskip.phrases.txt", "pt/nodeathcamskip.phrases.txt", "pt_p/nodeathcamskip.phrases.txt", "ro/nodeathcamskip.phrases.txt", "ru/nodeathcamskip.phrases.txt", "sk/nodeathcamskip.phrases.txt", "sv/nodeathcamskip.phrases.txt", "th/nodeathcamskip.phrases.txt", "tr/nodeathcamskip.phrases.txt", "ua/nodeathcamskip.phrases.txt", "vi/nodeathcamskip.phrases.txt", "zho/nodeathcamskip.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/nosaferoomkits": {
@@ -827,7 +827,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/pause": {
-    "translations": ["pause.phrases.txt", "chi/pause.phrases.txt", "es/pause.phrases.txt", "jp/pause.phrases.txt", "ko/pause.phrases.txt", "pt/pause.phrases.txt"],
+    "translations": ["pause.phrases.txt", "ar/pause.phrases.txt", "bg/pause.phrases.txt", "chi/pause.phrases.txt", "cze/pause.phrases.txt", "da/pause.phrases.txt", "de/pause.phrases.txt", "el/pause.phrases.txt", "es/pause.phrases.txt", "fi/pause.phrases.txt", "fr/pause.phrases.txt", "he/pause.phrases.txt", "hu/pause.phrases.txt", "it/pause.phrases.txt", "jp/pause.phrases.txt", "ko/pause.phrases.txt", "las/pause.phrases.txt", "lt/pause.phrases.txt", "lv/pause.phrases.txt", "nl/pause.phrases.txt", "no/pause.phrases.txt", "pl/pause.phrases.txt", "pt/pause.phrases.txt", "pt_p/pause.phrases.txt", "ro/pause.phrases.txt", "ru/pause.phrases.txt", "sk/pause.phrases.txt", "sv/pause.phrases.txt", "th/pause.phrases.txt", "tr/pause.phrases.txt", "ua/pause.phrases.txt", "vi/pause.phrases.txt", "zho/pause.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/pill_passer": {
@@ -835,26 +835,26 @@
   },
   "plugins/playermanagement": {
     "gamedata": ["l4d2_si_ability.txt"],
-    "translations": ["playermanagement.phrases.txt", "chi/playermanagement.phrases.txt", "es/playermanagement.phrases.txt", "jp/playermanagement.phrases.txt", "ko/playermanagement.phrases.txt", "pt/playermanagement.phrases.txt"],
+    "translations": ["playermanagement.phrases.txt", "ar/playermanagement.phrases.txt", "bg/playermanagement.phrases.txt", "chi/playermanagement.phrases.txt", "cze/playermanagement.phrases.txt", "da/playermanagement.phrases.txt", "de/playermanagement.phrases.txt", "el/playermanagement.phrases.txt", "es/playermanagement.phrases.txt", "fi/playermanagement.phrases.txt", "fr/playermanagement.phrases.txt", "he/playermanagement.phrases.txt", "hu/playermanagement.phrases.txt", "it/playermanagement.phrases.txt", "jp/playermanagement.phrases.txt", "ko/playermanagement.phrases.txt", "las/playermanagement.phrases.txt", "lt/playermanagement.phrases.txt", "lv/playermanagement.phrases.txt", "nl/playermanagement.phrases.txt", "no/playermanagement.phrases.txt", "pl/playermanagement.phrases.txt", "pt/playermanagement.phrases.txt", "pt_p/playermanagement.phrases.txt", "ro/playermanagement.phrases.txt", "ru/playermanagement.phrases.txt", "sk/playermanagement.phrases.txt", "sv/playermanagement.phrases.txt", "th/playermanagement.phrases.txt", "tr/playermanagement.phrases.txt", "ua/playermanagement.phrases.txt", "vi/playermanagement.phrases.txt", "zho/playermanagement.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/practiceogl": {
-    "translations": ["practiceogl.phrases.txt", "chi/practiceogl.phrases.txt", "es/practiceogl.phrases.txt", "jp/practiceogl.phrases.txt", "ko/practiceogl.phrases.txt", "pt/practiceogl.phrases.txt"],
+    "translations": ["practiceogl.phrases.txt", "ar/practiceogl.phrases.txt", "bg/practiceogl.phrases.txt", "chi/practiceogl.phrases.txt", "cze/practiceogl.phrases.txt", "da/practiceogl.phrases.txt", "de/practiceogl.phrases.txt", "el/practiceogl.phrases.txt", "es/practiceogl.phrases.txt", "fi/practiceogl.phrases.txt", "fr/practiceogl.phrases.txt", "he/practiceogl.phrases.txt", "hu/practiceogl.phrases.txt", "it/practiceogl.phrases.txt", "jp/practiceogl.phrases.txt", "ko/practiceogl.phrases.txt", "las/practiceogl.phrases.txt", "lt/practiceogl.phrases.txt", "lv/practiceogl.phrases.txt", "nl/practiceogl.phrases.txt", "no/practiceogl.phrases.txt", "pl/practiceogl.phrases.txt", "pt/practiceogl.phrases.txt", "pt_p/practiceogl.phrases.txt", "ro/practiceogl.phrases.txt", "ru/practiceogl.phrases.txt", "sk/practiceogl.phrases.txt", "sv/practiceogl.phrases.txt", "th/practiceogl.phrases.txt", "tr/practiceogl.phrases.txt", "ua/practiceogl.phrases.txt", "vi/practiceogl.phrases.txt", "zho/practiceogl.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/ratemonitor": {
-    "translations": ["ratemonitor.phrases.txt", "chi/ratemonitor.phrases.txt", "es/ratemonitor.phrases.txt", "jp/ratemonitor.phrases.txt", "ko/ratemonitor.phrases.txt", "pt/ratemonitor.phrases.txt"],
+    "translations": ["ratemonitor.phrases.txt", "ar/ratemonitor.phrases.txt", "bg/ratemonitor.phrases.txt", "chi/ratemonitor.phrases.txt", "cze/ratemonitor.phrases.txt", "da/ratemonitor.phrases.txt", "de/ratemonitor.phrases.txt", "el/ratemonitor.phrases.txt", "es/ratemonitor.phrases.txt", "fi/ratemonitor.phrases.txt", "fr/ratemonitor.phrases.txt", "he/ratemonitor.phrases.txt", "hu/ratemonitor.phrases.txt", "it/ratemonitor.phrases.txt", "jp/ratemonitor.phrases.txt", "ko/ratemonitor.phrases.txt", "las/ratemonitor.phrases.txt", "lt/ratemonitor.phrases.txt", "lv/ratemonitor.phrases.txt", "nl/ratemonitor.phrases.txt", "no/ratemonitor.phrases.txt", "pl/ratemonitor.phrases.txt", "pt/ratemonitor.phrases.txt", "pt_p/ratemonitor.phrases.txt", "ro/ratemonitor.phrases.txt", "ru/ratemonitor.phrases.txt", "sk/ratemonitor.phrases.txt", "sv/ratemonitor.phrases.txt", "th/ratemonitor.phrases.txt", "tr/ratemonitor.phrases.txt", "ua/ratemonitor.phrases.txt", "vi/ratemonitor.phrases.txt", "zho/ratemonitor.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/readyup": {
-    "translations": ["readyup.phrases.txt", "chi/readyup.phrases.txt", "es/readyup.phrases.txt", "jp/readyup.phrases.txt", "ko/readyup.phrases.txt", "pt/readyup.phrases.txt"],
+    "translations": ["readyup.phrases.txt", "ar/readyup.phrases.txt", "bg/readyup.phrases.txt", "chi/readyup.phrases.txt", "cze/readyup.phrases.txt", "da/readyup.phrases.txt", "de/readyup.phrases.txt", "el/readyup.phrases.txt", "es/readyup.phrases.txt", "fi/readyup.phrases.txt", "fr/readyup.phrases.txt", "he/readyup.phrases.txt", "hu/readyup.phrases.txt", "it/readyup.phrases.txt", "jp/readyup.phrases.txt", "ko/readyup.phrases.txt", "las/readyup.phrases.txt", "lt/readyup.phrases.txt", "lv/readyup.phrases.txt", "nl/readyup.phrases.txt", "no/readyup.phrases.txt", "pl/readyup.phrases.txt", "pt/readyup.phrases.txt", "pt_p/readyup.phrases.txt", "ro/readyup.phrases.txt", "ru/readyup.phrases.txt", "sk/readyup.phrases.txt", "sv/readyup.phrases.txt", "th/readyup.phrases.txt", "tr/readyup.phrases.txt", "ua/readyup.phrases.txt", "vi/readyup.phrases.txt", "zho/readyup.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/rock_stumble_block": {
     "licenses": ["LICENSE"]
   },
   "plugins/scavenge_gamemode": {
-    "translations": ["scavenge_gamemode.phrases.txt", "chi/scavenge_gamemode.phrases.txt", "es/scavenge_gamemode.phrases.txt", "jp/scavenge_gamemode.phrases.txt", "ko/scavenge_gamemode.phrases.txt", "pt/scavenge_gamemode.phrases.txt"],
+    "translations": ["scavenge_gamemode.phrases.txt", "ar/scavenge_gamemode.phrases.txt", "bg/scavenge_gamemode.phrases.txt", "chi/scavenge_gamemode.phrases.txt", "cze/scavenge_gamemode.phrases.txt", "da/scavenge_gamemode.phrases.txt", "de/scavenge_gamemode.phrases.txt", "el/scavenge_gamemode.phrases.txt", "es/scavenge_gamemode.phrases.txt", "fi/scavenge_gamemode.phrases.txt", "fr/scavenge_gamemode.phrases.txt", "he/scavenge_gamemode.phrases.txt", "hu/scavenge_gamemode.phrases.txt", "it/scavenge_gamemode.phrases.txt", "jp/scavenge_gamemode.phrases.txt", "ko/scavenge_gamemode.phrases.txt", "las/scavenge_gamemode.phrases.txt", "lt/scavenge_gamemode.phrases.txt", "lv/scavenge_gamemode.phrases.txt", "nl/scavenge_gamemode.phrases.txt", "no/scavenge_gamemode.phrases.txt", "pl/scavenge_gamemode.phrases.txt", "pt/scavenge_gamemode.phrases.txt", "pt_p/scavenge_gamemode.phrases.txt", "ro/scavenge_gamemode.phrases.txt", "ru/scavenge_gamemode.phrases.txt", "sk/scavenge_gamemode.phrases.txt", "sv/scavenge_gamemode.phrases.txt", "th/scavenge_gamemode.phrases.txt", "tr/scavenge_gamemode.phrases.txt", "ua/scavenge_gamemode.phrases.txt", "vi/scavenge_gamemode.phrases.txt", "zho/scavenge_gamemode.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/scavenge_no_starting_items": {
@@ -862,36 +862,36 @@
     "licenses": ["LICENSE"]
   },
   "plugins/scavenge_quick_end": {
-    "translations": ["scavenge_quick_end.phrases.txt", "chi/scavenge_quick_end.phrases.txt", "es/scavenge_quick_end.phrases.txt", "jp/scavenge_quick_end.phrases.txt", "ko/scavenge_quick_end.phrases.txt", "pt/scavenge_quick_end.phrases.txt"],
+    "translations": ["scavenge_quick_end.phrases.txt", "ar/scavenge_quick_end.phrases.txt", "bg/scavenge_quick_end.phrases.txt", "chi/scavenge_quick_end.phrases.txt", "cze/scavenge_quick_end.phrases.txt", "da/scavenge_quick_end.phrases.txt", "de/scavenge_quick_end.phrases.txt", "el/scavenge_quick_end.phrases.txt", "es/scavenge_quick_end.phrases.txt", "fi/scavenge_quick_end.phrases.txt", "fr/scavenge_quick_end.phrases.txt", "he/scavenge_quick_end.phrases.txt", "hu/scavenge_quick_end.phrases.txt", "it/scavenge_quick_end.phrases.txt", "jp/scavenge_quick_end.phrases.txt", "ko/scavenge_quick_end.phrases.txt", "las/scavenge_quick_end.phrases.txt", "lt/scavenge_quick_end.phrases.txt", "lv/scavenge_quick_end.phrases.txt", "nl/scavenge_quick_end.phrases.txt", "no/scavenge_quick_end.phrases.txt", "pl/scavenge_quick_end.phrases.txt", "pt/scavenge_quick_end.phrases.txt", "pt_p/scavenge_quick_end.phrases.txt", "ro/scavenge_quick_end.phrases.txt", "ru/scavenge_quick_end.phrases.txt", "sk/scavenge_quick_end.phrases.txt", "sv/scavenge_quick_end.phrases.txt", "th/scavenge_quick_end.phrases.txt", "tr/scavenge_quick_end.phrases.txt", "ua/scavenge_quick_end.phrases.txt", "vi/scavenge_quick_end.phrases.txt", "zho/scavenge_quick_end.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/scavenge_readyup_meds": {
     "licenses": ["LICENSE"]
   },
   "plugins/scavenge_rounds": {
-    "translations": ["scavenge_rounds.phrases.txt", "chi/scavenge_rounds.phrases.txt", "es/scavenge_rounds.phrases.txt", "jp/scavenge_rounds.phrases.txt", "ko/scavenge_rounds.phrases.txt", "pt/scavenge_rounds.phrases.txt"],
+    "translations": ["scavenge_rounds.phrases.txt", "ar/scavenge_rounds.phrases.txt", "bg/scavenge_rounds.phrases.txt", "chi/scavenge_rounds.phrases.txt", "cze/scavenge_rounds.phrases.txt", "da/scavenge_rounds.phrases.txt", "de/scavenge_rounds.phrases.txt", "el/scavenge_rounds.phrases.txt", "es/scavenge_rounds.phrases.txt", "fi/scavenge_rounds.phrases.txt", "fr/scavenge_rounds.phrases.txt", "he/scavenge_rounds.phrases.txt", "hu/scavenge_rounds.phrases.txt", "it/scavenge_rounds.phrases.txt", "jp/scavenge_rounds.phrases.txt", "ko/scavenge_rounds.phrases.txt", "las/scavenge_rounds.phrases.txt", "lt/scavenge_rounds.phrases.txt", "lv/scavenge_rounds.phrases.txt", "nl/scavenge_rounds.phrases.txt", "no/scavenge_rounds.phrases.txt", "pl/scavenge_rounds.phrases.txt", "pt/scavenge_rounds.phrases.txt", "pt_p/scavenge_rounds.phrases.txt", "ro/scavenge_rounds.phrases.txt", "ru/scavenge_rounds.phrases.txt", "sk/scavenge_rounds.phrases.txt", "sv/scavenge_rounds.phrases.txt", "th/scavenge_rounds.phrases.txt", "tr/scavenge_rounds.phrases.txt", "ua/scavenge_rounds.phrases.txt", "vi/scavenge_rounds.phrases.txt", "zho/scavenge_rounds.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/si_class_announce": {
-    "translations": ["si_class_announce.phrases.txt", "chi/si_class_announce.phrases.txt", "es/si_class_announce.phrases.txt", "jp/si_class_announce.phrases.txt", "ko/si_class_announce.phrases.txt", "pt/si_class_announce.phrases.txt"],
+    "translations": ["si_class_announce.phrases.txt", "ar/si_class_announce.phrases.txt", "bg/si_class_announce.phrases.txt", "chi/si_class_announce.phrases.txt", "cze/si_class_announce.phrases.txt", "da/si_class_announce.phrases.txt", "de/si_class_announce.phrases.txt", "el/si_class_announce.phrases.txt", "es/si_class_announce.phrases.txt", "fi/si_class_announce.phrases.txt", "fr/si_class_announce.phrases.txt", "he/si_class_announce.phrases.txt", "hu/si_class_announce.phrases.txt", "it/si_class_announce.phrases.txt", "jp/si_class_announce.phrases.txt", "ko/si_class_announce.phrases.txt", "las/si_class_announce.phrases.txt", "lt/si_class_announce.phrases.txt", "lv/si_class_announce.phrases.txt", "nl/si_class_announce.phrases.txt", "no/si_class_announce.phrases.txt", "pl/si_class_announce.phrases.txt", "pt/si_class_announce.phrases.txt", "pt_p/si_class_announce.phrases.txt", "ro/si_class_announce.phrases.txt", "ru/si_class_announce.phrases.txt", "sk/si_class_announce.phrases.txt", "sv/si_class_announce.phrases.txt", "th/si_class_announce.phrases.txt", "tr/si_class_announce.phrases.txt", "ua/si_class_announce.phrases.txt", "vi/si_class_announce.phrases.txt", "zho/si_class_announce.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/si_fire_immunity": {
     "licenses": ["LICENSE"]
   },
   "plugins/simple_witch_bonus": {
-    "translations": ["simple_witch_bonus.phrases.txt", "chi/simple_witch_bonus.phrases.txt", "es/simple_witch_bonus.phrases.txt", "jp/simple_witch_bonus.phrases.txt", "ko/simple_witch_bonus.phrases.txt", "pt/simple_witch_bonus.phrases.txt"],
+    "translations": ["simple_witch_bonus.phrases.txt", "ar/simple_witch_bonus.phrases.txt", "bg/simple_witch_bonus.phrases.txt", "chi/simple_witch_bonus.phrases.txt", "cze/simple_witch_bonus.phrases.txt", "da/simple_witch_bonus.phrases.txt", "de/simple_witch_bonus.phrases.txt", "el/simple_witch_bonus.phrases.txt", "es/simple_witch_bonus.phrases.txt", "fi/simple_witch_bonus.phrases.txt", "fr/simple_witch_bonus.phrases.txt", "he/simple_witch_bonus.phrases.txt", "hu/simple_witch_bonus.phrases.txt", "it/simple_witch_bonus.phrases.txt", "jp/simple_witch_bonus.phrases.txt", "ko/simple_witch_bonus.phrases.txt", "las/simple_witch_bonus.phrases.txt", "lt/simple_witch_bonus.phrases.txt", "lv/simple_witch_bonus.phrases.txt", "nl/simple_witch_bonus.phrases.txt", "no/simple_witch_bonus.phrases.txt", "pl/simple_witch_bonus.phrases.txt", "pt/simple_witch_bonus.phrases.txt", "pt_p/simple_witch_bonus.phrases.txt", "ro/simple_witch_bonus.phrases.txt", "ru/simple_witch_bonus.phrases.txt", "sk/simple_witch_bonus.phrases.txt", "sv/simple_witch_bonus.phrases.txt", "th/simple_witch_bonus.phrases.txt", "tr/simple_witch_bonus.phrases.txt", "ua/simple_witch_bonus.phrases.txt", "vi/simple_witch_bonus.phrases.txt", "zho/simple_witch_bonus.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/slots_vote": {
-    "translations": ["slots_vote.phrases.txt", "chi/slots_vote.phrases.txt", "es/slots_vote.phrases.txt", "jp/slots_vote.phrases.txt", "ko/slots_vote.phrases.txt", "pt/slots_vote.phrases.txt"],
+    "translations": ["slots_vote.phrases.txt", "ar/slots_vote.phrases.txt", "bg/slots_vote.phrases.txt", "chi/slots_vote.phrases.txt", "cze/slots_vote.phrases.txt", "da/slots_vote.phrases.txt", "de/slots_vote.phrases.txt", "el/slots_vote.phrases.txt", "es/slots_vote.phrases.txt", "fi/slots_vote.phrases.txt", "fr/slots_vote.phrases.txt", "he/slots_vote.phrases.txt", "hu/slots_vote.phrases.txt", "it/slots_vote.phrases.txt", "jp/slots_vote.phrases.txt", "ko/slots_vote.phrases.txt", "las/slots_vote.phrases.txt", "lt/slots_vote.phrases.txt", "lv/slots_vote.phrases.txt", "nl/slots_vote.phrases.txt", "no/slots_vote.phrases.txt", "pl/slots_vote.phrases.txt", "pt/slots_vote.phrases.txt", "pt_p/slots_vote.phrases.txt", "ro/slots_vote.phrases.txt", "ru/slots_vote.phrases.txt", "sk/slots_vote.phrases.txt", "sv/slots_vote.phrases.txt", "th/slots_vote.phrases.txt", "tr/slots_vote.phrases.txt", "ua/slots_vote.phrases.txt", "vi/slots_vote.phrases.txt", "zho/slots_vote.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/smart_ai_rock": {
     "licenses": ["LICENSE"]
   },
   "plugins/spechud": {
-    "translations": ["spechud.phrases.txt", "chi/spechud.phrases.txt", "es/spechud.phrases.txt", "jp/spechud.phrases.txt", "ko/spechud.phrases.txt", "pt/spechud.phrases.txt"],
+    "translations": ["spechud.phrases.txt", "ar/spechud.phrases.txt", "bg/spechud.phrases.txt", "chi/spechud.phrases.txt", "cze/spechud.phrases.txt", "da/spechud.phrases.txt", "de/spechud.phrases.txt", "el/spechud.phrases.txt", "es/spechud.phrases.txt", "fi/spechud.phrases.txt", "fr/spechud.phrases.txt", "he/spechud.phrases.txt", "hu/spechud.phrases.txt", "it/spechud.phrases.txt", "jp/spechud.phrases.txt", "ko/spechud.phrases.txt", "las/spechud.phrases.txt", "lt/spechud.phrases.txt", "lv/spechud.phrases.txt", "nl/spechud.phrases.txt", "no/spechud.phrases.txt", "pl/spechud.phrases.txt", "pt/spechud.phrases.txt", "pt_p/spechud.phrases.txt", "ro/spechud.phrases.txt", "ru/spechud.phrases.txt", "sk/spechud.phrases.txt", "sv/spechud.phrases.txt", "th/spechud.phrases.txt", "tr/spechud.phrases.txt", "ua/spechud.phrases.txt", "vi/spechud.phrases.txt", "zho/spechud.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/specrates": {
@@ -904,22 +904,22 @@
     "licenses": ["LICENSE"]
   },
   "plugins/sv_consistency_fix": {
-    "translations": ["sv_consistency_fix.phrases.txt", "chi/sv_consistency_fix.phrases.txt", "es/sv_consistency_fix.phrases.txt", "jp/sv_consistency_fix.phrases.txt", "ko/sv_consistency_fix.phrases.txt", "pt/sv_consistency_fix.phrases.txt"],
+    "translations": ["sv_consistency_fix.phrases.txt", "ar/sv_consistency_fix.phrases.txt", "bg/sv_consistency_fix.phrases.txt", "chi/sv_consistency_fix.phrases.txt", "cze/sv_consistency_fix.phrases.txt", "da/sv_consistency_fix.phrases.txt", "de/sv_consistency_fix.phrases.txt", "el/sv_consistency_fix.phrases.txt", "es/sv_consistency_fix.phrases.txt", "fi/sv_consistency_fix.phrases.txt", "fr/sv_consistency_fix.phrases.txt", "he/sv_consistency_fix.phrases.txt", "hu/sv_consistency_fix.phrases.txt", "it/sv_consistency_fix.phrases.txt", "jp/sv_consistency_fix.phrases.txt", "ko/sv_consistency_fix.phrases.txt", "las/sv_consistency_fix.phrases.txt", "lt/sv_consistency_fix.phrases.txt", "lv/sv_consistency_fix.phrases.txt", "nl/sv_consistency_fix.phrases.txt", "no/sv_consistency_fix.phrases.txt", "pl/sv_consistency_fix.phrases.txt", "pt/sv_consistency_fix.phrases.txt", "pt_p/sv_consistency_fix.phrases.txt", "ro/sv_consistency_fix.phrases.txt", "ru/sv_consistency_fix.phrases.txt", "sk/sv_consistency_fix.phrases.txt", "sv/sv_consistency_fix.phrases.txt", "th/sv_consistency_fix.phrases.txt", "tr/sv_consistency_fix.phrases.txt", "ua/sv_consistency_fix.phrases.txt", "vi/sv_consistency_fix.phrases.txt", "zho/sv_consistency_fix.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/teamflip": {
-    "translations": ["teamflip.phrases.txt", "chi/teamflip.phrases.txt", "es/teamflip.phrases.txt", "jp/teamflip.phrases.txt", "ko/teamflip.phrases.txt", "pt/teamflip.phrases.txt"],
+    "translations": ["teamflip.phrases.txt", "ar/teamflip.phrases.txt", "bg/teamflip.phrases.txt", "chi/teamflip.phrases.txt", "cze/teamflip.phrases.txt", "da/teamflip.phrases.txt", "de/teamflip.phrases.txt", "el/teamflip.phrases.txt", "es/teamflip.phrases.txt", "fi/teamflip.phrases.txt", "fr/teamflip.phrases.txt", "he/teamflip.phrases.txt", "hu/teamflip.phrases.txt", "it/teamflip.phrases.txt", "jp/teamflip.phrases.txt", "ko/teamflip.phrases.txt", "las/teamflip.phrases.txt", "lt/teamflip.phrases.txt", "lv/teamflip.phrases.txt", "nl/teamflip.phrases.txt", "no/teamflip.phrases.txt", "pl/teamflip.phrases.txt", "pt/teamflip.phrases.txt", "pt_p/teamflip.phrases.txt", "ro/teamflip.phrases.txt", "ru/teamflip.phrases.txt", "sk/teamflip.phrases.txt", "sv/teamflip.phrases.txt", "th/teamflip.phrases.txt", "tr/teamflip.phrases.txt", "ua/teamflip.phrases.txt", "vi/teamflip.phrases.txt", "zho/teamflip.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/temphealthfix": {
     "licenses": ["LICENSE"]
   },
   "plugins/visualise_impacts": {
-    "translations": ["visualise_impacts.phrases.txt", "chi/visualise_impacts.phrases.txt", "es/visualise_impacts.phrases.txt", "jp/visualise_impacts.phrases.txt", "ko/visualise_impacts.phrases.txt", "pt/visualise_impacts.phrases.txt"],
+    "translations": ["visualise_impacts.phrases.txt", "ar/visualise_impacts.phrases.txt", "bg/visualise_impacts.phrases.txt", "chi/visualise_impacts.phrases.txt", "cze/visualise_impacts.phrases.txt", "da/visualise_impacts.phrases.txt", "de/visualise_impacts.phrases.txt", "el/visualise_impacts.phrases.txt", "es/visualise_impacts.phrases.txt", "fi/visualise_impacts.phrases.txt", "fr/visualise_impacts.phrases.txt", "he/visualise_impacts.phrases.txt", "hu/visualise_impacts.phrases.txt", "it/visualise_impacts.phrases.txt", "jp/visualise_impacts.phrases.txt", "ko/visualise_impacts.phrases.txt", "las/visualise_impacts.phrases.txt", "lt/visualise_impacts.phrases.txt", "lv/visualise_impacts.phrases.txt", "nl/visualise_impacts.phrases.txt", "no/visualise_impacts.phrases.txt", "pl/visualise_impacts.phrases.txt", "pt/visualise_impacts.phrases.txt", "pt_p/visualise_impacts.phrases.txt", "ro/visualise_impacts.phrases.txt", "ru/visualise_impacts.phrases.txt", "sk/visualise_impacts.phrases.txt", "sv/visualise_impacts.phrases.txt", "th/visualise_impacts.phrases.txt", "tr/visualise_impacts.phrases.txt", "ua/visualise_impacts.phrases.txt", "vi/visualise_impacts.phrases.txt", "zho/visualise_impacts.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/weapon_loadout_vote": {
-    "translations": ["weapon_loadout_vote.phrases.txt", "chi/weapon_loadout_vote.phrases.txt", "es/weapon_loadout_vote.phrases.txt", "jp/weapon_loadout_vote.phrases.txt", "ko/weapon_loadout_vote.phrases.txt", "pt/weapon_loadout_vote.phrases.txt"],
+    "translations": ["weapon_loadout_vote.phrases.txt", "ar/weapon_loadout_vote.phrases.txt", "bg/weapon_loadout_vote.phrases.txt", "chi/weapon_loadout_vote.phrases.txt", "cze/weapon_loadout_vote.phrases.txt", "da/weapon_loadout_vote.phrases.txt", "de/weapon_loadout_vote.phrases.txt", "el/weapon_loadout_vote.phrases.txt", "es/weapon_loadout_vote.phrases.txt", "fi/weapon_loadout_vote.phrases.txt", "fr/weapon_loadout_vote.phrases.txt", "he/weapon_loadout_vote.phrases.txt", "hu/weapon_loadout_vote.phrases.txt", "it/weapon_loadout_vote.phrases.txt", "jp/weapon_loadout_vote.phrases.txt", "ko/weapon_loadout_vote.phrases.txt", "las/weapon_loadout_vote.phrases.txt", "lt/weapon_loadout_vote.phrases.txt", "lv/weapon_loadout_vote.phrases.txt", "nl/weapon_loadout_vote.phrases.txt", "no/weapon_loadout_vote.phrases.txt", "pl/weapon_loadout_vote.phrases.txt", "pt/weapon_loadout_vote.phrases.txt", "pt_p/weapon_loadout_vote.phrases.txt", "ro/weapon_loadout_vote.phrases.txt", "ru/weapon_loadout_vote.phrases.txt", "sk/weapon_loadout_vote.phrases.txt", "sv/weapon_loadout_vote.phrases.txt", "th/weapon_loadout_vote.phrases.txt", "tr/weapon_loadout_vote.phrases.txt", "ua/weapon_loadout_vote.phrases.txt", "vi/weapon_loadout_vote.phrases.txt", "zho/weapon_loadout_vote.phrases.txt"],
     "licenses": ["LICENSE"]
   },
   "plugins/weapon_spawn_duplicate_fix": {
@@ -931,7 +931,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/witch_and_tankifier": {
-    "translations": ["witch_and_tankifier.phrases.txt", "chi/witch_and_tankifier.phrases.txt", "es/witch_and_tankifier.phrases.txt", "jp/witch_and_tankifier.phrases.txt", "ko/witch_and_tankifier.phrases.txt", "pt/witch_and_tankifier.phrases.txt"],
+    "translations": ["witch_and_tankifier.phrases.txt", "ar/witch_and_tankifier.phrases.txt", "bg/witch_and_tankifier.phrases.txt", "chi/witch_and_tankifier.phrases.txt", "cze/witch_and_tankifier.phrases.txt", "da/witch_and_tankifier.phrases.txt", "de/witch_and_tankifier.phrases.txt", "el/witch_and_tankifier.phrases.txt", "es/witch_and_tankifier.phrases.txt", "fi/witch_and_tankifier.phrases.txt", "fr/witch_and_tankifier.phrases.txt", "he/witch_and_tankifier.phrases.txt", "hu/witch_and_tankifier.phrases.txt", "it/witch_and_tankifier.phrases.txt", "jp/witch_and_tankifier.phrases.txt", "ko/witch_and_tankifier.phrases.txt", "las/witch_and_tankifier.phrases.txt", "lt/witch_and_tankifier.phrases.txt", "lv/witch_and_tankifier.phrases.txt", "nl/witch_and_tankifier.phrases.txt", "no/witch_and_tankifier.phrases.txt", "pl/witch_and_tankifier.phrases.txt", "pt/witch_and_tankifier.phrases.txt", "pt_p/witch_and_tankifier.phrases.txt", "ro/witch_and_tankifier.phrases.txt", "ru/witch_and_tankifier.phrases.txt", "sk/witch_and_tankifier.phrases.txt", "sv/witch_and_tankifier.phrases.txt", "th/witch_and_tankifier.phrases.txt", "tr/witch_and_tankifier.phrases.txt", "ua/witch_and_tankifier.phrases.txt", "vi/witch_and_tankifier.phrases.txt", "zho/witch_and_tankifier.phrases.txt"],
     "gamedata": ["witch_and_tankifier.txt"],
     "licenses": ["LICENSE"]
   },
@@ -943,7 +943,7 @@
     "licenses": ["LICENSE"]
   },
   "plugins/witchparty_rework": {
-    "translations": ["witchparty_rework.phrases.txt", "chi/witchparty_rework.phrases.txt", "es/witchparty_rework.phrases.txt", "jp/witchparty_rework.phrases.txt", "ko/witchparty_rework.phrases.txt", "pt/witchparty_rework.phrases.txt"],
+    "translations": ["witchparty_rework.phrases.txt", "ar/witchparty_rework.phrases.txt", "bg/witchparty_rework.phrases.txt", "chi/witchparty_rework.phrases.txt", "cze/witchparty_rework.phrases.txt", "da/witchparty_rework.phrases.txt", "de/witchparty_rework.phrases.txt", "el/witchparty_rework.phrases.txt", "es/witchparty_rework.phrases.txt", "fi/witchparty_rework.phrases.txt", "fr/witchparty_rework.phrases.txt", "he/witchparty_rework.phrases.txt", "hu/witchparty_rework.phrases.txt", "it/witchparty_rework.phrases.txt", "jp/witchparty_rework.phrases.txt", "ko/witchparty_rework.phrases.txt", "las/witchparty_rework.phrases.txt", "lt/witchparty_rework.phrases.txt", "lv/witchparty_rework.phrases.txt", "nl/witchparty_rework.phrases.txt", "no/witchparty_rework.phrases.txt", "pl/witchparty_rework.phrases.txt", "pt/witchparty_rework.phrases.txt", "pt_p/witchparty_rework.phrases.txt", "ro/witchparty_rework.phrases.txt", "ru/witchparty_rework.phrases.txt", "sk/witchparty_rework.phrases.txt", "sv/witchparty_rework.phrases.txt", "th/witchparty_rework.phrases.txt", "tr/witchparty_rework.phrases.txt", "ua/witchparty_rework.phrases.txt", "vi/witchparty_rework.phrases.txt", "zho/witchparty_rework.phrases.txt"],
     "licenses": ["LICENSE"]
   }
 }

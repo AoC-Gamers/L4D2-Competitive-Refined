@@ -1,0 +1,211 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"[{olive}CallVote{default}]"
+	}
+
+	"ValidClientOnly"
+	{
+		"vi"		"Chỉ có người chơi mới có thể bắt đầu bỏ phiếu."
+	}
+
+	"TryAgain"
+	{
+		"#format"	"{1:i}"
+		"vi"		"Không thể bỏ phiếu được {1} s."
+	}
+
+	"ChangeDifficulty"
+	{
+		"#format"	"{1:N},{2:s}"
+		"vi"		"{green}{1}{default} — Biểu quyết: {olive}Đổi độ khó{default}: {green}{2}{default}"
+	}
+
+	"ChangeMission"
+	{
+		"#format"	"{1:N},{2:s}"
+		"vi"		"{green}{1}{default} — Biểu quyết: {olive}Đổi chiến dịch{default}: {green}{2}{default}"
+	}
+
+	"ChangeChapter"
+	{
+		"#format"	"{1:N},{2:s}"
+		"vi"		"{green}{1}{default} — Biểu quyết: {olive}Thay đổi chương{default}: {green}{2}{default}"
+	}
+
+	"ChangeAllTalk"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"vi"		"{green}{1}{default} bắt đầu bỏ phiếu cho {olive}{2}{default}: {green}{3}{default}"
+	}
+
+	"VoteDisabled"
+	{
+		"vi"		"{red}Loại bỏ phiếu này bị vô hiệu hóa{default}."
+	}
+
+	"SourceTVKick"
+	{
+		"vi"		"{olive}SourceTV{default}: {red}Bot này không thể được xóa khỏi máy chủ{default}."
+	}
+
+	"BotKick"
+	{
+		"vi"		"{red}Bạn không thể xóa bot khỏi máy chủ{default}."
+	}
+
+	"KickSelf"
+	{
+		"vi"		"{red}Bạn không thể tự đuổi mình{default}."
+	}
+
+	"KickDifferentTeam"
+	{
+		"vi"		"{red}Bạn chỉ có thể bỏ phiếu để loại bỏ một cầu thủ từ đội của riêng bạn{default}."
+	}
+
+	"Immunity"
+	{
+		"vi"		"{red}Bạn không thể loại bỏ người chơi này khỏi máy chủ{default}."
+	}
+
+	"ImmunityTarget"
+	{
+		"#format"	"{1:N}"
+		"vi"		"{1} — {red}Cố gắng xóa bạn khỏi máy chủ{default}."
+	}
+
+	"SpecVote"
+	{
+		"vi"		"{olive}Người xem không thể bắt đầu bỏ phiếu{default}."
+	}
+
+	"SameDifficulty"
+	{
+		"vi"		"Khó khăn đã được thiết lập ở mức này"
+	}
+
+	"VoteCastAnon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}{1}{default}: {2}"
+	}
+
+	"VoteCast"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"vi"		"{green}{1}{default} ({olive}{2}{default}): {3}"
+	}
+
+	"InvalidTarget"
+	{
+		"vi"		"Người chơi vô hiệu được chọn để loại bỏ"
+	}
+
+	"VoteNotAllowedInGameMode"
+	{
+		"vi"		"Cuộc bỏ phiếu này bị vô hiệu hóa trong chế độ trò chơi này"
+	}
+
+	"KickVote"
+	{
+		"#format"	"{1:N},{2:N}"
+		"vi"		"{green}{1}{default} — Biểu quyết: {olive}Đuổi:{default} {green}{2}{default}"
+	}
+
+	"RestartVote"
+	{
+		"#format"	"{1:N},{2:s}"
+		"vi"		"{green}{1}{default} — Biểu quyết: {olive}{2}{default}"
+	}
+
+	"LobbyVote"
+	{
+		"#format"	"{1:N}"
+		"vi"		"{green}{1}{default} — Biểu quyết: {olive}Quay lại hành lang{default}"
+	}
+
+	"AllTalkLabel"
+	{
+		"vi"		"AllTalk (Bật / Tắt)"
+	}
+
+	"StateEnabled"
+	{
+		"vi"		"Bật"
+	}
+
+	"StateDisabled"
+	{
+		"vi"		"Tắt"
+	}
+
+	"RestartCampaignLabel"
+	{
+		"vi"		"Bắt đầu lại chiến dịch"
+	}
+
+	"RestartRoundLabel"
+	{
+		"vi"		"Bắt đầu lại vòng"
+	}
+
+	"RestartChapterLabel"
+	{
+		"vi"		"Bắt đầu lại chương"
+	}
+
+	"RestartGameLabel"
+	{
+		"vi"		"Bắt đầu lại trò chơi"
+	}
+
+	"TeamSurvivor"
+	{
+		"vi"		"Người sống sót"
+	}
+
+	"TeamInfected"
+	{
+		"vi"		"Phe nhiễm"
+	}
+
+	"TeamSpectator"
+	{
+		"vi"		"Khán giả"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"vi"		"{1} | Chế độ cài đặt: {2} | Phiên bản API: {3}"
+	}
+
+	"LocalizerStart"
+	{
+		"vi"		"Chuyển đổi tệp ngôn ngữ…"
+	}
+
+	"LocalizerWait"
+	{
+		"vi"		"Máy chủ có thể đóng băng một thời gian ngắn."
+	}
+
+	"LocalizerOnce"
+	{
+		"vi"		"Chuyện này chỉ xảy ra một lần."
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"vi"		"Các tệp để xử lý: {1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"vi"		"Giải mã [{1}/{2}]: {3}"
+	}
+}

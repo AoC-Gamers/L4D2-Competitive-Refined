@@ -1,5 +1,9 @@
 # Zombie Character Select changelog
 
+## 0.9.12 — 2026-12-26
+
+- Add 27 languages for all 12 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 0.9.11 — 2026-12-26
 
 - Clarify messages about class selection, limits and cooldowns in ghost mode. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.

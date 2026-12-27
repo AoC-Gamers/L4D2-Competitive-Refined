@@ -1,0 +1,24 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"it"		"[{olive}1v1{default}]"
+	}
+
+	"HealthRemaining"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"it"		"{red}{1}{default} ({green}{2}{default}) — Salute residua: {olive}{3}{default} HP"
+	}
+
+	"HealthRemainingAI"
+	{
+		"#format"	"{1:s},{2:d}"
+		"it"		"{blue}[{default}BOT{blue}]{default} {green}{1}{default} — Salute residua: {olive}{2}{default} HP"
+	}
+
+	"UMad"
+	{
+		"it"		"Non ti arrabbiare…"
+	}
+}

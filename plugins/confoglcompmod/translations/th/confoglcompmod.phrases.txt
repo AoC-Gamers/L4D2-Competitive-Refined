@@ -1,0 +1,90 @@
+"Phrases"
+{
+	"ModeLoading"
+	{
+		"th"		"Confogl: โหมดเกม — กำลังโหลด. โปรดเชื่อมต่อใหม่ในอีกไม่กี่วินาที."
+	}
+
+	"MatchLoaded"
+	{
+		"th"		"{blue}[{default}Confogl{blue}]{default} โหลดโหมดเกมแล้ว!"
+	}
+
+	"ChangingMap"
+	{
+		"#format"	"{1:s}"
+		"th"		"{blue}[{default}Confogl{blue}]{default} แผนที่: {green}{1}{default}!"
+	}
+
+	"RestartingMap"
+	{
+		"th"		"{blue}[{default}Confogl{blue}]{default} กำลังเริ่มแผนที่ใหม่!"
+	}
+
+	"ManagerRequired"
+	{
+		"th"		"{blue}[{default}Confogl{blue}]{default} จําเป็นในการลากหรือเปลี่ยนโหมดเกม: {olive}plugin_manager.smx{default}."
+	}
+
+	"MatchUnloaded"
+	{
+		"th"		"{blue}[{default}Confogl{blue}]{default} ปิดโหมดเกมแล้ว!"
+	}
+
+	"LoadingProfile"
+	{
+		"#format"	"{1:s}"
+		"th"		"{blue}[{default}Confogl{blue}]{default} กำลังโหลด '{olive}{1}{default}'."
+	}
+
+	"ProfileUsage"
+	{
+		"th"		"[Confogl] กําหนดการตั้งค่า และเป็นตัวเลือก แผนที่."
+	}
+
+	"ProfileNotFound"
+	{
+		"#format"	"{1:s}"
+		"th"		"[Confogl] การตั้งค่าไม่พบ: {1}"
+	}
+
+	"MapNotFound"
+	{
+		"#format"	"{1:s}"
+		"th"		"[Confogl] แผนที่ไม่พบ: {1}"
+	}
+
+	"LobbyUnreserved"
+	{
+		"th"		"[Confogl] จองล็อบบี้ถูกยกเลิก."
+	}
+
+	"TrackingInactive"
+	{
+		"th"		"[Confogl] การติดตามตัวแปรของเซอร์เวอร์ปิด."
+	}
+
+	"TrackedCount"
+	{
+		"#format"	"{1:d}"
+		"th"		"[Confogl] การตั้งค่าเซอร์เวอร์ที่บังคับ (CVars: {1})"
+	}
+
+	"TrackedValues"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"[Confogl] CVar: {1} | ค่าที่ต้องการ: {2} | ค่าปัจจุบัน: {3}"
+	}
+
+	"MoreCVars"
+	{
+		"#format"	"{1:s},{2:d}"
+		"th"		"[Confogl] แสดงการตั้งค่าเซอร์เวอร์เพิ่มเติม: {1} {2}"
+	}
+
+	"TrackedChanged"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"th"		"{blue}[{default}Confogl{blue}]{default} การตั้งค่าเซอร์เวอร์เปลี่ยน: {green}{1}{default} ({blue}{2}{default} → {blue}{3}{default})"
+	}
+}

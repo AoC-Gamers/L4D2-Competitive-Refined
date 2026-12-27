@@ -1,0 +1,179 @@
+"Phrases"
+{
+	"PanelHide"
+	{
+		"fi"		"[{olive}Readyup{default}] {red}Paneeli pois päältä{default}"
+	}
+
+	"PanelShow"
+	{
+		"fi"		"[{olive}Readyup{default}] {blue}Paneeli aktivoitu{default}"
+	}
+
+	"ForceStartAdmin"
+	{
+		"#format"	"{1:N}"
+		"fi"		"[{green}!{default}] {green}Pakko käynnistää{default} — {blue}Admin{default} ({olive}{1}{default})"
+	}
+
+	"VoteInProgress"
+	{
+		"fi"		"[{olive}Readyup{default}] {green}Äänestys on jo käynnissä{default}."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"fi"		"[{olive}Readyup{default}] Aika seuraavaan äänestykseen: {blue}{1} s{default}."
+	}
+
+	"Player marked unready"
+	{
+		"#format"	"{1:N}"
+		"fi"		"{default}[{green}!{default}] {green}Lähtölaskenta peruttu! {default}({teamcolor}{1} {default}— Ei valmis)"
+	}
+
+	"Player switched team"
+	{
+		"#format"	"{1:N}"
+		"fi"		"{default}[{green}!{default}] {green}Lähtölaskenta peruttu! {default}({teamcolor}{1} {default}— Vaihtoi joukkuetta)"
+	}
+
+	"Player disconnected"
+	{
+		"#format"	"{1:N}"
+		"fi"		"{default}[{green}!{default}] {green}Lähtölaskenta peruttu! {default}({teamcolor}{1} {default}— Yhteys katkesi)"
+	}
+
+	"Admin aborted"
+	{
+		"#format"	"{1:N}"
+		"fi"		"{default}[{green}!{default}] {green}Pakko käynnistys peruutettu! {default}({olive}{1}{default})"
+	}
+
+	"HintReady"
+	{
+		"fi"		"Olet valmis.\nEi valmis: !unready / F2"
+	}
+
+	"HintUnready"
+	{
+		"fi"		"Et ole valmis.\nValmis: !ready / F1"
+	}
+
+	"LiveCountdownBegin"
+	{
+		"fi"		"Peli alkaa!\nPeruuta: !unready / F2"
+	}
+
+	"LiveCountdown"
+	{
+		"#format"	"{1:d}"
+		"fi"		"Peli alkaa: {1}\nPeruuta: !unready / F2"
+	}
+
+	"LiveCountdownCancelled"
+	{
+		"fi"		"Lähtölaskenta peruttu!"
+	}
+
+	"RoundIsLive"
+	{
+		"fi"		"Kierros alkoi!"
+	}
+
+	"InitiateAutoStart"
+	{
+		"fi"		"Peli alkaa automaattisesti!"
+	}
+
+	"AutoStartCountdown"
+	{
+		"#format"	"{1:d}"
+		"fi"		"Peli alkaa: {1}"
+	}
+
+	"AutoStartWaiting"
+	{
+		"fi"		"Odotetaan pelaajien latausta…"
+	}
+
+	"AutoStartNotEnoughPlayers"
+	{
+		"fi"		"Tarvitaan lisää pelaajia…"
+	}
+
+	"ReadySlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:s}"
+		"fi"		"▸ Palvelin: {1} \n▸ Paikat: {2}/{3}\n▸ Config: {4}"
+	}
+
+	"ReadyPlayers"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"fi"		"▸ Palvelin: {1} \n▸ Pelaajat: {2}\n▸ Config: {3}"
+	}
+
+	"ReadyCommands"
+	{
+		"fi"		"▸ Käskyt:"
+	}
+
+	"ReadySurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"fi"		"->{1}. Selviytyjät{2}"
+	}
+
+	"ReadyInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"fi"		"->{1}. Tartunnan saaneet{2}"
+	}
+
+	"ManySpectators"
+	{
+		"#format"	"{1:d}"
+		"fi"		"**Yhteensä: {1}**"
+	}
+
+	"ReadyCaster"
+	{
+		"#format"	"{1:d}"
+		"fi"		"->{1}. Caster"
+	}
+
+	"ReadyCasters"
+	{
+		"#format"	"{1:d}"
+		"fi"		"->{1}. Casters"
+	}
+
+	"ReadySpectator"
+	{
+		"#format"	"{1:d}"
+		"fi"		"->{1}. Katsoja"
+	}
+
+	"ReadySpectators"
+	{
+		"#format"	"{1:d}"
+		"fi"		"->{1}. Katsojat"
+	}
+
+	"BonesawReady"
+	{
+		"fi"		"BONESAW — Valmis!"
+	}
+
+	"ReadyBossHint"
+	{
+		"fi"		"->3. !voteboss <Tank> <Witch>"
+	}
+
+	"ReadyScoresHint"
+	{
+		"fi"		"->6. !setscores <Selviytyjät> <Tartunnan saaneet>"
+	}
+}

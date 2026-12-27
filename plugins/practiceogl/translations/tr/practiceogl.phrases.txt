@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"tr"		"Kullanım"
+	}
+
+	"ShowItems"
+	{
+		"tr"		"Eşya listesi için konsolunu kontrol et"
+	}
+
+	"ItemsInfo"
+	{
+		"tr"		"Eşya:\nÖn eklemeyi bırakabilirsiniz 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"tr"		"Enfekte sınıflar listesi için konsolunuzu kontrol edin"
+	}
+
+	"InfectedInfo"
+	{
+		"tr"		"Kullanılabilir enfekte sınıfları:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"tr"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"tr"		"Oyunda olmalısın."
+	}
+
+	"ClientNotInTeam"
+	{
+		"tr"		"Gerekli ekip: Hayatta Kalanlar."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Aldın mı: {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"tr"		"Konsol hedefi olarak seçilemez."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"tr"		"Oyuncu oyunda olmalı."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"tr"		"Gerekli ekip: Hayatta Kalanlar."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Konsoldan alınmış: {olive}{1}{default}."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"tr"		"Gerekli ekip: Hayatta Kalanlar."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Oyunda: {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"tr"		"<Eşya>"
+	}
+
+	"SpawnClass"
+	{
+		"tr"		"<Enfekteler>"
+	}
+}

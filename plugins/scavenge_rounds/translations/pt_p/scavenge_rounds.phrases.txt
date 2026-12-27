@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt_p"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"pt_p"		"A alteração do número de rondas do Scavenge está desativada."
+	}
+
+	"IsScavengeMode"
+	{
+		"pt_p"		"Este comando só funciona no Scavenge."
+	}
+
+	"RoundsEquals"
+	{
+		"pt_p"		"A partida já tem %d rondas"
+	}
+
+	"GameMode"
+	{
+		"pt_p"		"Este comando só funciona no Scavenge."
+	}
+
+	"InvalidRounds"
+	{
+		"pt_p"		"Número inválido de rondas. Usa 1, 3 ou 5"
+	}
+
+	"VoteSpect"
+	{
+		"pt_p"		"Espectadores não podem votar no número de rondas."
+	}
+
+	"VoteInProgress"
+	{
+		"pt_p"		"Já há uma votação em curso"
+	}
+
+	"MatchInProgress"
+	{
+		"pt_p"		"Não é possível iniciar votações durante a partida"
+	}
+
+	"Question"
+	{
+		"pt_p"		"Mudar para %d rondas?"
+	}
+
+	"VotePassed"
+	{
+		"pt_p"		"A alterar o número de rondas…"
+	}
+
+	"MatchRestarted"
+	{
+		"pt_p"		"A partida recomeça em {blue}%d{default} s."
+	}
+}

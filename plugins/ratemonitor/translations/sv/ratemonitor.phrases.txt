@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"RateChange"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:s}"
+		"sv"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Nätverksinställningar ändrade: {teamcolor}{2}/{3}/{4} {default}→ {teamcolor}{5}/{6}/{7} {olive}{8}"
+	}
+
+	"RateInitial"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d}"
+		"sv"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Nätverksinställningar {teamcolor}{2}/{3}/{4}"
+	}
+
+	"RestoreRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"sv"		"{default}<{olive}Rates{default}> Återställ nätverksinställningarna: {teamcolor}{1}/{2}/{3}"
+	}
+
+	"RestoreKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"sv"		"Använd bara siffror: {1}/{2}/{3}"
+	}
+
+	"RateList"
+	{
+		"sv"		"Nätverksinställningar"
+	}
+
+	"InvalidRates"
+	{
+		"sv"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Invalid nätverksinställning: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"InvalidChange"
+	{
+		"sv"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Otillåten ändring av nätverksinställningar under spelning: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateSpectator"
+	{
+		"sv"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Åskådare (Invalid nätverksinställning): {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateKick"
+	{
+		"sv"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Avlägsnas för ogiltiga nätverksinställningar: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateChangeKick"
+	{
+		"sv"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Avlägsnas för att ändra nätverksinställningar: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"BadDigits"
+	{
+		"sv"		"[Invalid cmd/upd]"
+	}
+
+	"LowRates"
+	{
+		"sv"		"[För lågt cmd/update/rate]"
+	}
+
+	"ChangeCount"
+	{
+		"#format"	"{1:d},{2:d}"
+		"sv"		"[{1}/{2}]"
+	}
+
+	"AdjustRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"sv"		"{default}<{olive}Rates{default}> Ställ in nätverkspriser ovanför {olive}{1}/{2}/{3}"
+	}
+
+	"AdjustRatesDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"sv"		"{default}<{olive}Rates{default}> Ställ in nätverkspriser ovanför {olive}{1}/{2}/{3} (Använd bara siffror)"
+	}
+
+	"AdjustKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"sv"		"Ställ in nätverkspriser ovanför {1}/{2}/{3}"
+	}
+
+	"AdjustKickDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"sv"		"Ställ in nätverkspriser ovanför {1}/{2}/{3} (Använd bara siffror)"
+	}
+}

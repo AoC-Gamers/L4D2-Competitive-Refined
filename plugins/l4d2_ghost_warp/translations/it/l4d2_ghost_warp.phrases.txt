@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"it"		"{1} Questo comando non può essere utilizzato dalla console del server."
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"it"		"{1} {green}Questo comando è disabilitato{default}."
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"it"		"{1} Per favore, aspettate: {green}{2}{default} s."
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"it"		"{1} {green}Non sono stati trovati sopravvissuti{default}."
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"it"		"{1} Uso: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"it"		"{1} Uso: {green}{2}{default} <Sopravvissuto> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"it"		"{1} {green}Non è stato trovato un sopravvissuto{default}."
+	}
+
+	"InvalidIndex"
+	{
+		"it"		"{green}Numero di sopravvissuto invalido{default}."
+	}
+
+	"InvalidName"
+	{
+		"it"		"{green}Nome del sopravvissuto invalido{default}."
+	}
+
+	"RandomWarp"
+	{
+		"it"		"{green}Teletrasporto a un sopravvissuto casuale{default}!"
+	}
+}

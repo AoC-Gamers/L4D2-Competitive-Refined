@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"RateChange"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:s}"
+		"zho"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default}的 rates 從{teamcolor}{2}/{3}/{4}{default}變為{teamcolor}{5}/{6}/{7}{default} {olive}{8}{default}"
+	}
+
+	"RateInitial"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d}"
+		"zho"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default}的 rates：{teamcolor}{2}/{3}/{4}{default}"
+	}
+
+	"RestoreRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"zho"		"{default}<{olive}Rates{default}> 請恢復原 rates ：{teamcolor}{1}/{2}/{3}{default}"
+	}
+
+	"RestoreKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"zho"		"請恢復之前的 rates 並去除非數字字元：{1}/{2}/{3}"
+	}
+
+	"RateList"
+	{
+		"zho"		"玩家 rates 列表"
+	}
+
+	"InvalidRates"
+	{
+		"zho"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}的 rates 違規: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"InvalidChange"
+	{
+		"zho"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}在比賽中違規修改 rates： {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateSpectator"
+	{
+		"zho"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}因 rates 違規被移至旁觀席: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateKick"
+	{
+		"zho"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}因 rates 違規被踢出: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateChangeKick"
+	{
+		"zho"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}因違規修改 rates 被踢出: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"BadDigits"
+	{
+		"zho"		"[cmd/upd 無效]"
+	}
+
+	"LowRates"
+	{
+		"zho"		"[cmd/update/rate 過低]"
+	}
+
+	"ChangeCount"
+	{
+		"#format"	"{1:d},{2:d}"
+		"zho"		"[{1}/{2}]"
+	}
+
+	"AdjustRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"zho"		"{default}<{olive}Rates{default}> 請將 rates 設為高於{olive}{1}/{2}/{3}{default}的值"
+	}
+
+	"AdjustRatesDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"zho"		"{default}<{olive}Rates{default}> 請將 rates 設為高於{olive}{1}/{2}/{3}{default}的值，並去除非數字字元"
+	}
+
+	"AdjustKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"zho"		"請將 rates 設為高於{1}/{2}/{3}的值"
+	}
+
+	"AdjustKickDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"zho"		"請將 rates 設為高於{1}/{2}/{3}的值，並去除非數字字元"
+	}
+}

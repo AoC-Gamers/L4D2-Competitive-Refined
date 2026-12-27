@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"ro"		"{1} Această comandă nu poate fi utilizată de pe consola serverului."
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"ro"		"{1} {green}Această comandă este dezactivată{default}."
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"ro"		"{1} Vă rog să aşteptaţi: {green}{2}{default} s."
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"ro"		"{1} {green}Nu s-au găsit supravieţuitori{default}."
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"ro"		"{1} Utilizare: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ro"		"{1} Utilizare: {green}{2}{default} <Supravieţuitor> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"ro"		"{1} {green}Supravieţuitorul nu a fost găsit{default}."
+	}
+
+	"InvalidIndex"
+	{
+		"ro"		"{green}Numărul supraviețuitorului invalid{default}."
+	}
+
+	"InvalidName"
+	{
+		"ro"		"{green}Numele supraviețuitorului invalid{default}."
+	}
+
+	"RandomWarp"
+	{
+		"ro"		"{green}Teleportaţi-vă la un supravieţuitor{default}!"
+	}
+}

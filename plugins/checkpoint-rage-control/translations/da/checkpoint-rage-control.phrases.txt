@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"da"		"[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"da"		"{red}Tank{default} — Kontrol (sikkert rum): {green}↓{default}."
+	}
+
+	"KeepFrustration"
+	{
+		"da"		"{red}Tank{default} — Kontrol (sikkert rum): {green}⏸{default}."
+	}
+}

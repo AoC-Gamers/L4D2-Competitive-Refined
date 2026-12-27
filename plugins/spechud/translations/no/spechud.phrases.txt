@@ -1,0 +1,373 @@
+"Phrases"
+{
+	"on"
+	{
+		"no"		"{blue}På{default}"
+	}
+
+	"off"
+	{
+		"no"		"{red}Av{default}"
+	}
+
+	"Tag"
+	{
+		"no"		"[{olive}HUD{default}]"
+	}
+
+	"Notify_SpechudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"no"		"{1} HUD (Tilskuere): {2}"
+	}
+
+	"Notify_SpechudStateOn"
+	{
+		"no"		"[{olive}HUD{default}] Tilskuere: {blue}På{default}"
+	}
+
+	"Notify_SpechudStateOff"
+	{
+		"no"		"[{olive}HUD{default}] Tilskuere: {red}Av{default}"
+	}
+
+	"Notify_TankhudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"no"		"{1} Tank HUD: {2}"
+	}
+
+	"Notify_TankhudStateOn"
+	{
+		"no"		"[{olive}HUD{default}] Tank: {blue}På{default}"
+	}
+
+	"Notify_TankhudStateOff"
+	{
+		"no"		"[{olive}HUD{default}] Tank: {red}Av{default}"
+	}
+
+	"Notify_SpechudUsage"
+	{
+		"no"		"[{olive}HUD{default}] Tilskuere (På / Av): {green}!spechud{default}"
+	}
+
+	"Notify_TankhudUsage"
+	{
+		"no"		"[{olive}HUD{default}] Tank (På / Av): {green}!tankhud{default}"
+	}
+
+	"Spechud_SurvivorsScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"no"		"->1. Overlevende [{1}/{2}]"
+	}
+
+	"Spechud_SurvivorsVersusLive"
+	{
+		"#format"	"{1:i}"
+		"no"		"->1. Overlevende [{1}]"
+	}
+
+	"Spechud_SurvivorsVersus"
+	{
+		"#format"	"{1:i}"
+		"no"		"->1. Overlevende [{1}]"
+	}
+
+	"Spechud_InfectedScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"no"		"->2. Smittede [{1}/{2}]"
+	}
+
+	"Spechud_InfectedVersus"
+	{
+		"#format"	"{1:i}"
+		"no"		"->2. Smittede [{1}]"
+	}
+
+	"Spechud_TankHeader"
+	{
+		"no"		"->3. Tank"
+	}
+
+	"Spechud_GameRoundScavenge"
+	{
+		"#format"	"{1:s},{2:i}"
+		"no"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_GameRoundVersus"
+	{
+		"#format"	"{1:s},{2:i}"
+		"no"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_BestOf"
+	{
+		"#format"	"{1:i}"
+		"no"		"BO{1}"
+	}
+
+	"Spechud_NoSI"
+	{
+		"no"		"SI — Ingen aktive"
+	}
+
+	"Spechud_ServerHeader"
+	{
+		"#format"	"{1:s},{2:i},{3:i},{4:i}"
+		"no"		"Server: {1} [Plasser {2}/{3} | {4}T]"
+	}
+
+	"Spechud_AccumulatedTime"
+	{
+		"no"		"> Akkumulert tid"
+	}
+
+	"Spechud_OpponentDuration"
+	{
+		"no"		"> Motstanderens varighet"
+	}
+
+	"Spechud_TankHudTitle"
+	{
+		"#format"	"{1:s}"
+		"no"		"{1} :: Tank HUD"
+	}
+
+	"Spechud_ControlPlayer"
+	{
+		"#format"	"{1:s},{2:s}"
+		"no"		"Kontroll : {1} ({2})"
+	}
+
+	"Spechud_ControlAI"
+	{
+		"#format"	"{1:s}"
+		"no"		"Kontroll : AI ({1})"
+	}
+
+	"Spechud_HealthDead"
+	{
+		"no"		"Helse  : Død"
+	}
+
+	"Spechud_HealthValue"
+	{
+		"#format"	"{1:i},{2:i}"
+		"no"		"Helse  : {1} / {2}%"
+	}
+
+	"Spechud_FrustrationValue"
+	{
+		"#format"	"{1:i}"
+		"no"		"Kontroll : {1}%"
+	}
+
+	"Spechud_FrustrationAI"
+	{
+		"no"		"Kontroll : AI"
+	}
+
+	"Spechud_NetworkValue"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"no"		"Nettverk: {1}ms / lerp {2:.0f}"
+	}
+
+	"Spechud_NetworkValueNoLerp"
+	{
+		"#format"	"{1:i}"
+		"no"		"Nettverk: {1}ms"
+	}
+
+	"Spechud_NetworkAI"
+	{
+		"no"		"Nettverk: AI"
+	}
+
+	"Spechud_OnFireValue"
+	{
+		"#format"	"{1:i}"
+		"no"		"I brann : {1}s"
+	}
+
+	"Spechud_SurvivorHanging"
+	{
+		"#format"	"{1:s},{2:i}"
+		"no"		"{1}: <{2}HP@Henger på kanten>"
+	}
+
+	"Spechud_SurvivorIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s},{5:i}"
+		"no"		"{1}: <{2}HP@{3}> [{4} {5}]"
+	}
+
+	"Spechud_SurvivorBleeding"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"no"		"{1}: {2}HP{3} [{4}]"
+	}
+
+	"Spechud_SurvivorBleedingIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"no"		"{1}: {2}HP ({3}) [{4}]"
+	}
+
+	"Spechud_InfectedDead"
+	{
+		"#format"	"{1:s}"
+		"no"		"{1}: Død"
+	}
+
+	"Spechud_InfectedDeadSpawn"
+	{
+		"#format"	"{1:s},{2:s}"
+		"no"		"{1}: Død ({2})"
+	}
+
+	"Spechud_InfectedGhostHealth"
+	{
+		"#format"	"{1:s},{2:s},{3:i}"
+		"no"		"{1}: {2} (Ghost@{3}HP)"
+	}
+
+	"Spechud_InfectedGhost"
+	{
+		"#format"	"{1:s},{2:s}"
+		"no"		"{1}: {2} (Ghost)"
+	}
+
+	"Spechud_CooldownSuffix"
+	{
+		"#format"	"{1:i}"
+		"no"		"{1}s"
+	}
+
+	"Spechud_InfectedOnFire"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"no"		"{1}: {2} ({3}HP) [I brann]{4}"
+	}
+
+	"Spechud_InfectedAlive"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"no"		"{1}: {2} ({3}HP){4}"
+	}
+
+	"Spechud_HybridStats"
+	{
+		"#format"	"{1:d},{2:.0f},{3:d},{4:.0f},{5:d},{6:.0f}"
+		"no"		"> HB: {1} <{2:.0f}%%> | DB: {3} <{4:.0f}%%> | Piller: {5} <{6:.0f}%%>"
+	}
+
+	"Spechud_HybridLegacyStats"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"no"		"> HB: {1} <{2:.0f}%%>"
+	}
+
+	"Spechud_BonusValue"
+	{
+		"#format"	"{1:d},{2:.1f}"
+		"no"		"> Bonus: {1} <{2:.1f}%%>"
+	}
+
+	"Spechud_DistanceValue"
+	{
+		"#format"	"{1:d}"
+		"no"		"> Avstand: {1}"
+	}
+
+	"Spechud_BossFlowTank"
+	{
+		"#format"	"{1:s}"
+		"no"		"Tank: {1}"
+	}
+
+	"Spechud_BossFlowWitch"
+	{
+		"#format"	"{1:s}"
+		"no"		"Witch: {1}"
+	}
+
+	"Spechud_BossFlowCurrent"
+	{
+		"#format"	"{1:i}"
+		"no"		"Fremdrift: {1}%"
+	}
+
+	"Spechud_BossFlowStatic"
+	{
+		"no"		"Fast"
+	}
+
+	"Spechud_BossFlowEvent"
+	{
+		"no"		"Begivenhet"
+	}
+
+	"Spechud_TankSelection"
+	{
+		"#format"	"{1:s}"
+		"no"		"Tank: {1}"
+	}
+
+	"Spechud_NextStats"
+	{
+		"#format"	"{1:i},{2:i},{3:i}"
+		"no"		"> Permanent: {1} | Midlertidig: {2} | Piller: {3}"
+	}
+
+	"Spechud_SurvivorDead"
+	{
+		"#format"	"{1:s}"
+		"no"		"{1}: Død"
+	}
+
+	"Spechud_Spawning"
+	{
+		"no"		"Spawner…"
+	}
+
+	"Spechud_TankPassNative"
+	{
+		"no"		"Ikke overført"
+	}
+
+	"Spechud_TankPass1"
+	{
+		"no"		"Overføring #1"
+	}
+
+	"Spechud_TankPass2"
+	{
+		"no"		"Overføring #2"
+	}
+
+	"Spechud_TankPass3"
+	{
+		"no"		"Overføring #3"
+	}
+
+	"Spechud_TankPassN"
+	{
+		"#format"	"{1:i}"
+		"no"		"Overføring #{1}"
+	}
+
+	"Spechud_Ordinal1"
+	{
+		"no"		"Incap 1"
+	}
+
+	"Spechud_Ordinal2"
+	{
+		"no"		"Incap 2"
+	}
+}

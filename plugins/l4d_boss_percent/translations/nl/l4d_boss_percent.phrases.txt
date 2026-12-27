@@ -1,0 +1,107 @@
+"Phrases"
+{
+	"TagTank"
+	{
+		"nl"		"<{olive}Tank{default}>"
+	}
+
+	"TagWitch"
+	{
+		"nl"		"<{olive}Witch{default}>"
+	}
+
+	"TagCurrent"
+	{
+		"nl"		"<{olive}Voortgang{default}>"
+	}
+
+	"Current"
+	{
+		"nl"		"{green}%d%%{default}"
+	}
+
+	"CurrentUnavailable"
+	{
+		"nl"		"Niet beschikbaar"
+	}
+
+	"NoWitch"
+	{
+		"nl"		"Geen"
+	}
+
+	"TrainTankStatic"
+	{
+		"nl"		"Vast"
+	}
+
+	"BrideWitchStatic"
+	{
+		"nl"		"Vast"
+	}
+
+	"WitchValues"
+	{
+		"nl"		"Witch: %s"
+	}
+
+	"TankValues"
+	{
+		"nl"		"Tank: %s"
+	}
+
+	"TankOn"
+	{
+		"nl"		"Tank: %d%%"
+	}
+
+	"WitchOn"
+	{
+		"nl"		"Witch: %d%%"
+	}
+
+	"Disabled"
+	{
+		"nl"		"Uit"
+	}
+
+	"StaticSpawn"
+	{
+		"nl"		"Vast"
+	}
+
+	"None"
+	{
+		"nl"		"Geen"
+	}
+
+	"TankDisabled"
+	{
+		"nl"		"Tank: Uit"
+	}
+
+	"TankStatic"
+	{
+		"nl"		"Tank: Vast"
+	}
+
+	"TankNone"
+	{
+		"nl"		"Tank: Geen"
+	}
+
+	"WitchDisabled"
+	{
+		"nl"		"Witch: Uit"
+	}
+
+	"WitchStatic"
+	{
+		"nl"		"Witch: Vast"
+	}
+
+	"WitchNone"
+	{
+		"nl"		"Witch: Geen"
+	}
+}

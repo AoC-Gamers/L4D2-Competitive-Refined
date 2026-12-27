@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"[{olive}!{default}]"
+	}
+
+	"WrongTeamDuringOrganization"
+	{
+		"zho"		"正在{green}分隊{default}，請在旁觀席等待。"
+	}
+
+	"TeamsOrganizationFinished"
+	{
+		"zho"		"{green}分隊時間{default}已結束。"
+	}
+
+	"WaitingForSurvivorsList"
+	{
+		"zho"		"缺少{blue}倖存者{default}：{blue}%s{default}。"
+	}
+
+	"WaitingForInfectedList"
+	{
+		"zho"		"缺少{red}感染者{default}：{red}%s{default}。"
+	}
+
+	"MissingSurvivorsAfterOrganization"
+	{
+		"zho"		"分隊後仍缺{blue}倖存者{default}：{blue}%s{default}。"
+	}
+
+	"MissingInfectedAfterOrganization"
+	{
+		"zho"		"分隊後仍缺{red}感染者{default}：{red}%s{default}。"
+	}
+}

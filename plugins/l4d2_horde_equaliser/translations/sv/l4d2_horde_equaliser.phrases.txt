@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sv"		"<{olive}Hord{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"sv"		"{red}Inga vanliga smittade kvar{default}!"
+	}
+
+	"CommonRemaining"
+	{
+		"sv"		"Vanliga smittade: {red}%i{default}"
+	}
+
+	"FiniteEventStarted"
+	{
+		"sv"		"{blue}Begränsad häst{default}: {olive}%i{default} CI. Tryck framåt eller vänta tills det är över!"
+	}
+}

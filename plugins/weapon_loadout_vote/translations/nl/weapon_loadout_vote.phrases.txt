@@ -1,0 +1,128 @@
+"Phrases"
+{
+	"FirstReadyOnly"
+	{
+		"nl"		"{blue}[{green}Zone{blue}]{default}: Je kunt alleen tijdens de eerste ReadyUp van de ronde een stemming starten."
+	}
+
+	"VoteBusy"
+	{
+		"nl"		"Stemmen is momenteel niet beschikbaar."
+	}
+
+	"FullTeams"
+	{
+		"nl"		"{blue}[{green}Zone{blue}]{default}: Beide teams moeten vol zijn."
+	}
+
+	"VoteExpired"
+	{
+		"nl"		"{blue}[{green}Zone{blue}]{default}: De stemming haalde het niet voor het einde van ReadyUp."
+	}
+
+	"WelcomeHunters"
+	{
+		"nl"		"{blue}[{green}Zone{blue}]{default}: Welkom bij {blue}Zone{green}Hunters{default}."
+	}
+
+	"ModeHint"
+	{
+		"nl"		"{blue}[{green}Zone{blue}]{default}: Stemmen over wapens in chat: {olive}!mode{default}"
+	}
+
+	"HuntersTitle"
+	{
+		"nl"		"Hunters vs ???"
+	}
+
+	"WeaponQuestion"
+	{
+		"#format"	"{1:s}"
+		"nl"		"Geef deze wapens aan de overlevenden: {1}?"
+	}
+
+	"WeaponsSet"
+	{
+		"nl"		"Wapens voor overlevenden geselecteerd!"
+	}
+
+	"MenuPump"
+	{
+		"nl"		"Pump Shotgun"
+	}
+
+	"VotePump"
+	{
+		"nl"		"Pump Shotguns"
+	}
+
+	"MenuChrome"
+	{
+		"nl"		"Chrome Shotgun"
+	}
+
+	"VoteChrome"
+	{
+		"nl"		"Chrome Shotguns"
+	}
+
+	"MenuUzi"
+	{
+		"nl"		"Uzi"
+	}
+
+	"VoteUzi"
+	{
+		"nl"		"Uzis"
+	}
+
+	"MenuSilenced"
+	{
+		"nl"		"Silenced Uzi"
+	}
+
+	"VoteSilenced"
+	{
+		"nl"		"Silenced Uzis"
+	}
+
+	"MenuScout"
+	{
+		"nl"		"Scout"
+	}
+
+	"VoteScout"
+	{
+		"nl"		"Scouts"
+	}
+
+	"MenuAWP"
+	{
+		"nl"		"AWP"
+	}
+
+	"VoteAWP"
+	{
+		"nl"		"AWPs"
+	}
+
+	"MenuGrenade"
+	{
+		"nl"		"Granaatwerper"
+	}
+
+	"VoteGrenade"
+	{
+		"nl"		"Granaatwerper"
+	}
+
+	"MenuDeagle"
+	{
+		"nl"		"Deagle"
+	}
+
+	"VoteDeagle"
+	{
+		"nl"		"Deagles"
+	}
+}

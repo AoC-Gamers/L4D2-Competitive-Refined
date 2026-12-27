@@ -1,0 +1,32 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ar"		"<{olive}الحشد{default}>"
+	}
+
+	"TankPlay"
+	{
+		"ar"		"Tank — {blue}تم إيقاف المجموعة{default}. المسافة حتى يعود الحشد: {blue}%0.1f%%{default}."
+	}
+
+	"UntilHordeStarts"
+	{
+		"ar"		"المسافة حتى يبدأ الحشد: {blue}%0.1f%%{default}…"
+	}
+
+	"HordeResumed"
+	{
+		"ar"		"{blue}العصابة عادت{default} ({green}%i%%{default}). التقدم يجعله أقوى."
+	}
+
+	"HordeStrength"
+	{
+		"ar"		"قوة المجموعة: {green}%i%%{default}…"
+	}
+
+	"HordeVeryStrength"
+	{
+		"ar"		"{red}الناجين قد تقدموا بعيداً جداً{default}. قوة المجموعة: {green}100%%{default}!"
+	}
+}

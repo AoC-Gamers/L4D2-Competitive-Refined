@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ru"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"ru"		"Использование"
+	}
+
+	"ShowItems"
+	{
+		"ru"		"Проверьте на консоли список элементов"
+	}
+
+	"ItemsInfo"
+	{
+		"ru"		"Предмет:\nВы можете пропустить префикс 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"ru"		"Проверьте консоль на список зараженных классов"
+	}
+
+	"InfectedInfo"
+	{
+		"ru"		"Доступные инфицированные классы:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"ru"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"ru"		"Вы должны быть в игре."
+	}
+
+	"ClientNotInTeam"
+	{
+		"ru"		"Требуется команда: Выжившие."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"ru"		"Вы получили: {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"ru"		"Вы не можете выбрать консоль в качестве цели."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"ru"		"Игрок должен быть в игре."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"ru"		"Требуется команда: Выжившие."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"ru"		"Принято с консоли: {olive}{1}{default}."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"ru"		"Требуется команда: Выжившие."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"ru"		"В игре: {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"ru"		"<Предмет>"
+	}
+
+	"SpawnClass"
+	{
+		"ru"		"<Заражённые>"
+	}
+}

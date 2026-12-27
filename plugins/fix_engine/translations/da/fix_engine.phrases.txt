@@ -1,0 +1,26 @@
+"Phrases"
+{
+	"LadderSpeed"
+	{
+		"#format"	"{1:N},{2:s}"
+		"da"		"{1} ({2}) — Forsøg på at udnytte en ladder hastigheds bug."
+	}
+
+	"FallDamage"
+	{
+		"#format"	"{1:N},{2:s}"
+		"da"		"{1} ({2}) — Mistanke om brug af en bug for at undgå faldskader."
+	}
+
+	"HealthBoost"
+	{
+		"#format"	"{1:N},{2:s}"
+		"da"		"{1} ({2}) — Forsøg på at udnytte en fejl for at opnå sundhed."
+	}
+
+	"LadderReload"
+	{
+		"#format"	"{1:N},{2:s}"
+		"da"		"{1} ({2}) — Forsøg på at udnytte en fejl til at genoplade en stige."
+	}
+}

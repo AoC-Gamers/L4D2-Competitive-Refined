@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"{red}[{default}!{red}]"
+	}
+
+	"Spawned"
+	{
+		"vi"		"{olive}Tank {default}— Đã xuất hiện ({red}Điều khiển: %s{default})!"
+	}
+
+	"Spawned2"
+	{
+		"vi"		"{olive}Tank {default}— Đã xuất hiện ({red}Điều khiển: %N{default})!"
+	}
+}

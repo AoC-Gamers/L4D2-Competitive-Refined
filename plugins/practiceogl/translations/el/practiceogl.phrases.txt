@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"el"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"el"		"Χρήση"
+	}
+
+	"ShowItems"
+	{
+		"el"		"Ελέγξτε την κονσόλα σας για τη λίστα των στοιχείων"
+	}
+
+	"ItemsInfo"
+	{
+		"el"		"Αντικείμενο:\nΜπορείτε να παραλείψετε το πρόθεμα 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"el"		"Ελέγξτε την κονσόλα σας για τη λίστα των μολυσμένων τάξεων"
+	}
+
+	"InfectedInfo"
+	{
+		"el"		"Διαθέσιμες μολυσμένες τάξεις:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"el"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"el"		"Πρέπει να είσαι στο παιχνίδι."
+	}
+
+	"ClientNotInTeam"
+	{
+		"el"		"Απαιτούμενη ομάδα: Επιζώντες."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"el"		"Έχετε λάβει: {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"el"		"Δεν μπορείτε να επιλέξετε την κονσόλα ως στόχο."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"el"		"Ο παίκτης πρέπει να είναι στο παιχνίδι."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"el"		"Απαιτούμενη ομάδα: Επιζώντες."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"el"		"Λαμβάνεται από την κονσόλα: {olive}{1}{default}."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"el"		"Απαιτούμενη ομάδα: Επιζώντες."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"el"		"Εμφανίστηκε: {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"el"		"<Αντικείμενο>"
+	}
+
+	"SpawnClass"
+	{
+		"el"		"<Μολυσμένοι>"
+	}
+}

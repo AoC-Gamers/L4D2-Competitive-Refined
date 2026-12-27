@@ -1,0 +1,26 @@
+"Phrases"
+{
+	"LadderSpeed"
+	{
+		"#format"	"{1:N},{2:s}"
+		"cze"		"{1} ({2}) — Pokouší se využít chybu rychlosti žebříku."
+	}
+
+	"FallDamage"
+	{
+		"#format"	"{1:N},{2:s}"
+		"cze"		"{1} ({2}) — Podezření na použití štěnice k zabránění poškození pádem."
+	}
+
+	"HealthBoost"
+	{
+		"#format"	"{1:N},{2:s}"
+		"cze"		"{1} ({2}) — Pokoušet se využít chyby k získání zdraví."
+	}
+
+	"LadderReload"
+	{
+		"#format"	"{1:N},{2:s}"
+		"cze"		"{1} ({2}) — Pokouší se využít chybu pro přeložení na žebřík."
+	}
+}

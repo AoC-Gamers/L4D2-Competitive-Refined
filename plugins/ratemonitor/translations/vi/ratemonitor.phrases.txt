@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"RateChange"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:s}"
+		"vi"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Thay đổi cài đặt mạng: {teamcolor}{2}/{3}/{4} {default}→ {teamcolor}{5}/{6}/{7} {olive}{8}"
+	}
+
+	"RateInitial"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d}"
+		"vi"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Cài đặt mạng {teamcolor}{2}/{3}/{4}"
+	}
+
+	"RestoreRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"vi"		"{default}<{olive}Rates{default}> Khôi phục cài đặt mạng của bạn: {teamcolor}{1}/{2}/{3}"
+	}
+
+	"RestoreKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"vi"		"Khôi phục tỷ lệ trước đó. Chỉ sử dụng chữ số: {1}/{2}/{3}"
+	}
+
+	"RateList"
+	{
+		"vi"		"Cài đặt mạng"
+	}
+
+	"InvalidRates"
+	{
+		"vi"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Cài đặt mạng không hợp lệ: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"InvalidChange"
+	{
+		"vi"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Thay đổi không được phép vào cài đặt mạng trong khi chơi: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateSpectator"
+	{
+		"vi"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Khán giả (Cài đặt mạng không hợp lệ): {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateKick"
+	{
+		"vi"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Loại bỏ cho cài đặt mạng không hợp lệ: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateChangeKick"
+	{
+		"vi"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Loại bỏ để thay đổi cài đặt mạng: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"BadDigits"
+	{
+		"vi"		"[Không hợp lệ cmd/upd]"
+	}
+
+	"LowRates"
+	{
+		"vi"		"[Quá thấp cmd/update/rate]"
+	}
+
+	"ChangeCount"
+	{
+		"#format"	"{1:d},{2:d}"
+		"vi"		"[{1}/{2}]"
+	}
+
+	"AdjustRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"vi"		"{default}<{olive}Rates{default}> Đặt tỷ lệ mạng trên {olive}{1}/{2}/{3}"
+	}
+
+	"AdjustRatesDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"vi"		"{default}<{olive}Rates{default}> Đặt tỷ lệ mạng trên {olive}{1}/{2}/{3} (Chỉ sử dụng chữ số)"
+	}
+
+	"AdjustKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"vi"		"Đặt tỷ lệ mạng trên {1}/{2}/{3}"
+	}
+
+	"AdjustKickDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"vi"		"Đặt tỷ lệ mạng trên {1}/{2}/{3} (Chỉ sử dụng chữ số)"
+	}
+}

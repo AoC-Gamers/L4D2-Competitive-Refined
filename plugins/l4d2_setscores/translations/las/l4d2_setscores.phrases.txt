@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"las"		"Solo puedes cambiar el marcador durante el ReadyUp."
+	}
+
+	"SetScoresUsage"
+	{
+		"las"		"Uso: sm_setscores <puntos de supervivientes> <puntos de infectados>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"las"		"Los espectadores no pueden votar para cambiar el marcador."
+	}
+
+	"TooFewPlayers"
+	{
+		"las"		"Faltan jugadores para votar el cambio de marcador."
+	}
+
+	"VoteUnavailable"
+	{
+		"las"		"Ahora no se puede votar el cambio de marcador."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"las"		"{lightgreen}{3}{default} cambió el marcador a {olive}{1} {default}({green}Sup.{default}) - {olive}{2} {default}({green}Inf.{default})."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"las"		"{default}Nuevo marcador por votación: {olive}{1} {default}({green}Sup.{default}) - {olive}{2} {default}({green}Inf.{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"las"		"¿Cambiar el marcador a {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"las"		"Cambiando el marcador..."
+	}
+}

@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ro"		"[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"ro"		"{red}Tank{default} — Control (adăpost): {green}↓{default}."
+	}
+
+	"KeepFrustration"
+	{
+		"ro"		"{red}Tank{default} — Control (adăpost): {green}⏸{default}."
+	}
+}

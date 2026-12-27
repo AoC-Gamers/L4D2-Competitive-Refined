@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"SetSpeedUsage"
+	{
+		"ro"		"Utilizare: sm_set_specspeed_multi # (Valoarea implicită: 1.0)"
+	}
+
+	"IncrementUsage"
+	{
+		"ro"		"Utilizare: sm_set_specspeed_increment # (Valoarea implicită: 0.1)"
+	}
+
+	"VerticalUsage"
+	{
+		"ro"		"Utilizare: sm_set_vertical_increment # (Valoarea implicită: 450.0)"
+	}
+}

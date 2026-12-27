@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"{default}[{olive}Ginklas · Didžiausia{default}]"
+	}
+
+	"Full"
+	{
+		"lt"		"Pasiektas ginklų grupės ribinis dydis: {green}%d{default}!"
+	}
+}

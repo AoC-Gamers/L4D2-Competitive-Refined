@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"ro"		"[MI] MapInfo: Nu este disponibil."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"ro"		"[MI] Actualizate: {1}."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"ro"		"[MI] Nu se poate salva: {1}."
+	}
+
+	"PositionInGame"
+	{
+		"ro"		"Această comandă îţi salvează poziţia."
+	}
+
+	"PointLocation"
+	{
+		"ro"		"[MI] Mergeți la trusa de prim ajutor și specificați tipul de locație: start_point / end_point"
+	}
+
+	"StartDistance"
+	{
+		"ro"		"[MI] Mișcați câțiva pași departe de trusa de prim ajutor și repetați comanda pentru a seta distanța (start_dist)."
+	}
+
+	"EndDistance"
+	{
+		"ro"		"[MI] Du-te la cel mai îndepărtat punct din camera sigură şi repetă comanda de a seta distanţa (end_dist)."
+	}
+
+	"PointType"
+	{
+		"ro"		"Specificați tipul de locație: start_point, end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"ro"		"[MI] Du-te la cel mai îndepărtat punct din camera sigură şi repetă comanda de a seta distanţa (start_extra_dist)."
+	}
+}

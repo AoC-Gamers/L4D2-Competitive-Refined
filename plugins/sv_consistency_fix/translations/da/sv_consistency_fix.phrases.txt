@@ -1,0 +1,39 @@
+"Phrases"
+{
+	"WelcomeServer"
+	{
+		"#format"	"{1:s}"
+		"da"		"/| --> Velkommen til {1} <--"
+	}
+
+	"SoundsChecked"
+	{
+		"da"		"| Dine lydfiler er blevet kontrolleret."
+	}
+
+	"FairPlay"
+	{
+		"da"		"| Spil retfærdigt."
+	}
+
+	"EnjoyStay"
+	{
+		"da"		"| Nyd spillet!"
+	}
+
+	"CheckEveryone"
+	{
+		"da"		"Jeg tjekker alle spillernes filer!"
+	}
+
+	"CheckPlayer"
+	{
+		"#format"	"{1:N},{2:d}"
+		"da"		"Kontrol af spillerfilerne: {1} ({2})"
+	}
+
+	"SoundMServer"
+	{
+		"da"		"Server beskyttet af SoundM"
+	}
+}

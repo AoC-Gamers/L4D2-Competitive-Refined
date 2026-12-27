@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SI"
+	{
+		"lv"		"SI: "
+	}
+
+	"SpecialInfected"
+	{
+		"lv"		"Īpašie inficētie: "
+	}
+}

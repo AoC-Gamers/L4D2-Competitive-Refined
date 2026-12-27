@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"Unpausing"
+	{
+		"bg"		"{blue}[{default}AutoPause{blue}] {default}Всички играчи се върнаха. {blue}Играта продължава{default}."
+	}
+
+	"Waiting"
+	{
+		"#format"	"{1:i},{2:t}"
+		"bg"		"{blue}[{default}AutoPause{blue}] {default}Чакаме играчите: {olive}{1} {default}{2}"
+	}
+
+	"PlayerDisconnected"
+	{
+		"#format"	"{1:N}"
+		"bg"		"{blue}[{default}AutoPause{blue}] {olive}{1} {default}— Прекъсна връзка."
+	}
+
+	"players"
+	{
+		"bg"		"Играчи"
+	}
+
+	"player"
+	{
+		"bg"		"Играч"
+	}
+
+	"PanelInfected"
+	{
+		"bg"		"Заразени"
+	}
+
+	"PanelSurvivors"
+	{
+		"bg"		"Оцелели"
+	}
+
+	"PanelTrigger"
+	{
+		"bg"		"▸ Автоматична пауза\nИграч: %s (%s)"
+	}
+
+	"PanelWaitingPlayer"
+	{
+		"bg"		"Възстановяване на връзката: %s"
+	}
+
+	"PanelWaitingTeam"
+	{
+		"bg"		"Чакаме екипа: %s"
+	}
+
+	"PanelPending"
+	{
+		"bg"		"Чакаме играчите: %d"
+	}
+}

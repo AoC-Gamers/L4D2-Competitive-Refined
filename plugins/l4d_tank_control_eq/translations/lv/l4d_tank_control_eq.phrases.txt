@@ -1,0 +1,52 @@
+"Phrases"
+{
+	"TagRage"
+	{
+		"lv"		"{red}<{default}Tank Rage{red}>"
+	}
+
+	"Refilled"
+	{
+		"lv"		"{default}({green}%N{default}) {olive}Vadība {red}100％"
+	}
+
+	"RefilledBot"
+	{
+		"lv"		"{olive}Vadība {red}100％"
+	}
+
+	"TagSelection"
+	{
+		"lv"		"{red}<{default}Tank · Izvēle{red}>"
+	}
+
+	"YouBecomeTank"
+	{
+		"lv"		"{green}Nākamais {default}({red}Tank{default}): Tu!"
+	}
+
+	"BecomeTank"
+	{
+		"lv"		"{red}Tank {default}— Nākamais: {olive}%N{default}!"
+	}
+
+	"TagControl"
+	{
+		"lv"		"{green}[{olive}Tank Control{green}]"
+	}
+
+	"InvalidTarget"
+	{
+		"lv"		"{default}Tank — Pārvedums neveiksmīgs"
+	}
+
+	"NoInfected"
+	{
+		"lv"		"{olive}%N {default}— Nodošana ✗ (Vajadzīga komanda: Inficētie) (Tank)."
+	}
+
+	"HintText"
+	{
+		"lv"		"Vadība: 100％"
+	}
+}

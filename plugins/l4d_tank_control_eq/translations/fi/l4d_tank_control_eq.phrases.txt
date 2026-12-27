@@ -1,0 +1,52 @@
+"Phrases"
+{
+	"TagRage"
+	{
+		"fi"		"{red}<{default}Tank Rage{red}>"
+	}
+
+	"Refilled"
+	{
+		"fi"		"{default}({green}%N{default}) {olive}Hallinta {red}100％"
+	}
+
+	"RefilledBot"
+	{
+		"fi"		"{olive}Hallinta {red}100％"
+	}
+
+	"TagSelection"
+	{
+		"fi"		"{red}<{default}Tank · Valinta{red}>"
+	}
+
+	"YouBecomeTank"
+	{
+		"fi"		"{green}Seuraava {default}({red}Tank{default}): Sinä!"
+	}
+
+	"BecomeTank"
+	{
+		"fi"		"{red}Tank {default}— Seuraava: {olive}%N{default}!"
+	}
+
+	"TagControl"
+	{
+		"fi"		"{green}[{olive}Tank Control{green}]"
+	}
+
+	"InvalidTarget"
+	{
+		"fi"		"{default}Tank — Siirto epäonnistui"
+	}
+
+	"NoInfected"
+	{
+		"fi"		"{olive}%N {default}— Siirto ✗ (Tarvitaan tiimiä: Tartunnan saaneet) (Tank)."
+	}
+
+	"HintText"
+	{
+		"fi"		"Hallinta: 100％"
+	}
+}

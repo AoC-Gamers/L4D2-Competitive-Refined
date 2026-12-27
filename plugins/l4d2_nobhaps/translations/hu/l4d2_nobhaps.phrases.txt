@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"BhopAll"
+	{
+		"hu"		"BHop: Mindenkinek megengedett!"
+	}
+
+	"SurvivorsAllowed"
+	{
+		"hu"		"BHop (Túlélők): Bekapcsolva"
+	}
+
+	"SurvivorsBlocked"
+	{
+		"hu"		"BHop (Túlélők): Kikapcsolva"
+	}
+
+	"InfectedAllowed"
+	{
+		"#format"	"{1:s}"
+		"hu"		"[Fertőzöttek] BHop ({1}): Bekapcsolva"
+	}
+
+	"InfectedBlocked"
+	{
+		"#format"	"{1:s}"
+		"hu"		"[Fertőzöttek] BHop ({1}): Kikapcsolva"
+	}
+}

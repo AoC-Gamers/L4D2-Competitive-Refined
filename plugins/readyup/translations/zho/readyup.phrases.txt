@@ -1,0 +1,179 @@
+"Phrases"
+{
+	"PanelHide"
+	{
+		"zho"		"[{olive}ReadyUp{default}] 準備面板已{red}隱藏{default}。"
+	}
+
+	"PanelShow"
+	{
+		"zho"		"[{olive}ReadyUp{default}] 準備面板已{blue}顯示{default}。"
+	}
+
+	"ForceStartAdmin"
+	{
+		"#format"	"{1:N}"
+		"zho"		"[{green}!{default}] {blue}管理員{default} {olive}{1}{default} {green}強制開始{default}了本回合。"
+	}
+
+	"VoteInProgress"
+	{
+		"zho"		"[{olive}ReadyUp{default}] 已有{olive}投票{default}正在{green}進行中{default}。"
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"zho"		"[{olive}ReadyUp{default}] 請再等 {blue}{1} 秒{default}才能發起投票。"
+	}
+
+	"Player marked unready"
+	{
+		"#format"	"{1:N}"
+		"zho"		"{default}[{green}!{default}] {green}倒計時已取消{default}！{teamcolor}{1}{default} 取消了準備。"
+	}
+
+	"Player switched team"
+	{
+		"#format"	"{1:N}"
+		"zho"		"{default}[{green}!{default}] {green}倒計時已取消{default}！{teamcolor}{1}{default} {olive}換了隊{default}。"
+	}
+
+	"Player disconnected"
+	{
+		"#format"	"{1:N}"
+		"zho"		"{default}[{green}!{default}] {green}倒計時已取消{default}！{teamcolor}{1}{default} 離開了遊戲。"
+	}
+
+	"Admin aborted"
+	{
+		"#format"	"{1:N}"
+		"zho"		"{default}[{green}!{default}] {olive}{1}{default} 取消了{green}強制開始{default}！"
+	}
+
+	"HintReady"
+	{
+		"zho"		"已準備\n輸入 !unready 或按 F2 取消準備"
+	}
+
+	"HintUnready"
+	{
+		"zho"		"尚未準備\n輸入 !ready 或按 F1 準備"
+	}
+
+	"LiveCountdownBegin"
+	{
+		"zho"		"回合即將開始！\n輸入 !unready 或按 F2 取消倒計時"
+	}
+
+	"LiveCountdown"
+	{
+		"#format"	"{1:d}"
+		"zho"		"{1} 秒後開始！\n輸入 !unready 或按 F2 取消倒計時"
+	}
+
+	"LiveCountdownCancelled"
+	{
+		"zho"		"倒計時已取消！"
+	}
+
+	"RoundIsLive"
+	{
+		"zho"		"回合開始！"
+	}
+
+	"InitiateAutoStart"
+	{
+		"zho"		"回合將自動開始！"
+	}
+
+	"AutoStartCountdown"
+	{
+		"#format"	"{1:d}"
+		"zho"		"{1} 秒後開始！"
+	}
+
+	"AutoStartWaiting"
+	{
+		"zho"		"等待所有玩家載入完畢……"
+	}
+
+	"AutoStartNotEnoughPlayers"
+	{
+		"zho"		"等待更多玩家加入……"
+	}
+
+	"ReadySlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:s}"
+		"zho"		"▸ 伺服器：{1}\n▸ 人數：{2}/{3}\n▸ 設定：{4}"
+	}
+
+	"ReadyPlayers"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"zho"		"▸ 伺服器：{1}\n▸ 玩家：{2}\n▸ 設定：{3}"
+	}
+
+	"ReadyCommands"
+	{
+		"zho"		"▸ 命令："
+	}
+
+	"ReadySurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"zho"		"->{1}. 倖存者{2}"
+	}
+
+	"ReadyInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"zho"		"->{1}. 感染者{2}"
+	}
+
+	"ManySpectators"
+	{
+		"#format"	"{1:d}"
+		"zho"		"**多人** ({1})"
+	}
+
+	"ReadyCaster"
+	{
+		"#format"	"{1:d}"
+		"zho"		"->{1}. 解說員"
+	}
+
+	"ReadyCasters"
+	{
+		"#format"	"{1:d}"
+		"zho"		"->{1}. 解說員"
+	}
+
+	"ReadySpectator"
+	{
+		"#format"	"{1:d}"
+		"zho"		"->{1}. 旁觀者"
+	}
+
+	"ReadySpectators"
+	{
+		"#format"	"{1:d}"
+		"zho"		"->{1}. 旁觀者"
+	}
+
+	"BonesawReady"
+	{
+		"zho"		"BONESAW 準備好了！"
+	}
+
+	"ReadyBossHint"
+	{
+		"zho"		"->3. !voteboss <坦克> <女巫>"
+	}
+
+	"ReadyScoresHint"
+	{
+		"zho"		"->6. !setscores <倖存者> <感染者>"
+	}
+}

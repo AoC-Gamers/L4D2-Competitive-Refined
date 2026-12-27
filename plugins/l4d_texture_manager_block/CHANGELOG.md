@@ -1,5 +1,9 @@
 # Mathack Block changelog
 
+## 1.1.6 — 2026-12-26
+
+- Add 27 languages for all 5 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 1.1.5 — 2026-12-26
 
 - Explain texture list query failures to the affected player. Install the updated translations with the plugin.

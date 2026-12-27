@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"RockRange"
+	{
+		"#format"	"{1:s},{2:.2f}"
+		"lt"		"Ginklas: {1} | Nuotolis: {2}"
+	}
+
+	"RockHealth"
+	{
+		"#format"	"{1:d}"
+		"lt"		"Akmuo HP: {1}%%"
+	}
+}

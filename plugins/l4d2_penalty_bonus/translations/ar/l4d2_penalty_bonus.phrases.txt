@@ -1,0 +1,31 @@
+"Phrases"
+{
+	"RoundExtra"
+	{
+		"#format"	"{1:i}"
+		"ar"		"الجولة {olive}{1}{default} — مكافأة إضافية"
+	}
+
+	"CurrentExtra"
+	{
+		"ar"		"مكافأة (+)"
+	}
+
+	"DefibPenalty"
+	{
+		"#format"	"{1:d}"
+		"ar"		" (- {green}{1}{default} عقوبة الجهاز)"
+	}
+
+	"ExtraSet"
+	{
+		"#format"	"{1:i}"
+		"ar"		"مكافأة إضافية: {green}{1}{default}"
+	}
+
+	"ExtraChange"
+	{
+		"#format"	"{1:s},{2:i}"
+		"ar"		"مكافأة إضافية: {1}{green}{2}{default}"
+	}
+}

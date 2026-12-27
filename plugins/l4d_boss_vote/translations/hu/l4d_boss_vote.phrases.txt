@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"hu"		"Tank/Witch — E térképen nem lehet szavazni."
+	}
+
+	"Available"
+	{
+		"hu"		"Tank/Witch — A szavazás csak a kör kezdete előtt lehetséges (ReadyUp)."
+	}
+
+	"FirstRound"
+	{
+		"hu"		"Tank/Witch — A szavazás csak a térkép első fordulójában lehetséges."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"hu"		"Tank/Witch — A nézők nem szavazhatnak."
+	}
+
+	"CannotBeCalled"
+	{
+		"hu"		"Tank/Witch — A szavazás jelenleg nem elérhető."
+	}
+
+	"Usage"
+	{
+		"hu"		"Használat: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"hu"		"{default}\"{blue}0{default}\" = {olive}Kikapcsolva{default}, \"{blue}-1{default}\" = {olive}Változatlan{default}."
+	}
+
+	"Invalid"
+	{
+		"hu"		"{olive}Nem érvényes százalékok{default}."
+	}
+
+	"TankStatic"
+	{
+		"hu"		"Tank — Ezen a pályán rögzített a megjelenési pont."
+	}
+
+	"WitchStatic"
+	{
+		"hu"		"Witch — Ezen a pályán rögzített a megjelenési pont."
+	}
+
+	"TankBanned"
+	{
+		"hu"		"Tank — {blue}Ez a százalék nem engedélyezett{default}."
+	}
+
+	"WitchBanned"
+	{
+		"hu"		"Witch — {blue}Ez a százalék nem engedélyezett{default}."
+	}
+
+	"SetBosses"
+	{
+		"hu"		"Megjelenési pontok — Tank: %s, Witch: %s?"
+	}
+
+	"SetTank"
+	{
+		"hu"		"Megjelenési pontok — Tank: %s, Witch: Kikapcsolva?"
+	}
+
+	"SetOnlyTank"
+	{
+		"hu"		"Megjelenési pont — Tank: %s?"
+	}
+
+	"SetWitch"
+	{
+		"hu"		"Megjelenési pontok — Tank: Kikapcsolva, Witch: %s?"
+	}
+
+	"SetOnlyWitch"
+	{
+		"hu"		"Megjelenési pont — Witch: %s?"
+	}
+
+	"SetBossesDisabled"
+	{
+		"hu"		"Kiiktatni (Tank/Witch)?"
+	}
+
+	"SetTankDisabled"
+	{
+		"hu"		"Kiiktatni (Tank)?"
+	}
+
+	"SetWitchDisabled"
+	{
+		"hu"		"Kiiktatni (Witch)?"
+	}
+
+	"OnlyReadyUp"
+	{
+		"hu"		"A szavazás csak a kör kezdete előtt lehetséges (ReadyUp)."
+	}
+
+	"SettingBoss"
+	{
+		"hu"		"Tank/Witch — Megjelenési pontok…"
+	}
+
+	"SettingTank"
+	{
+		"hu"		"Tank — Megjelenési pont…"
+	}
+
+	"SettingWitch"
+	{
+		"hu"		"Witch — Megjelenési pont…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"hu"		"Tank/Witch — Kikapcsolva…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"hu"		"Parancs nem elérhető ezen a térképen."
+	}
+
+	"TankSpawnStatic"
+	{
+		"hu"		"Tank — Ezen a pályán rögzített a megjelenési pont."
+	}
+
+	"PercentageInvalid"
+	{
+		"hu"		"{blue}Nem érvényes százalék{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"hu"		"{blue}Ez a százalék nem engedélyezett{default}."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"hu"		"Tank — Megjelenési pont: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"hu"		"Witch — Ezen a pályán rögzített a megjelenési pont."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"hu"		"Witch — Megjelenési pont: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"VoteInGame"
+	{
+		"hu"		"[Boss Vote] Használd ezt a parancsot a játékban."
+	}
+}

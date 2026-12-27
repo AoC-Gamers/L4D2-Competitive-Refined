@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fr"		"{default}[{olive}Arme · Nombre maximal{default}]"
+	}
+
+	"Full"
+	{
+		"fr"		"La limite du groupe d'armes atteinte: {green}%d{default}!"
+	}
+}

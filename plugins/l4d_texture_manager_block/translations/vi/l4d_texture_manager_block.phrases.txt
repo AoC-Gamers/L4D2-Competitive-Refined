@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— Bị loại vì gian lận (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"vi"		"Bị loại vì gian lận."
+	}
+
+	"TextureMissing"
+	{
+		"vi"		"Variable khách hàng bị thiếu: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"vi"		"Giá trị không hợp lệ được trả về mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"vi"		"Khách hàng của bạn chặn truy vấn cho mat_texture_list."
+	}
+}

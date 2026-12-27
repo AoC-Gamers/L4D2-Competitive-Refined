@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"SetSpeedUsage"
+	{
+		"vi"		"Cách dùng: sm_set_specspeed_multi # (Giá trị mặc định: 1.0)"
+	}
+
+	"IncrementUsage"
+	{
+		"vi"		"Cách dùng: sm_set_specspeed_increment # (Giá trị mặc định: 0.1)"
+	}
+
+	"VerticalUsage"
+	{
+		"vi"		"Cách dùng: sm_set_vertical_increment # (Giá trị mặc định: 450.0)"
+	}
+}

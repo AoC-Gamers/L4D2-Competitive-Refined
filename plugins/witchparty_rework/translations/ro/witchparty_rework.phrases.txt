@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ro"		"[{olive}WitchParty{default}]"
+	}
+
+	"HealthLimitReached"
+	{
+		"ro"		"Ai ajuns la limita sănătăţii."
+	}
+
+	"Health"
+	{
+		"ro"		"Sănătate în plus: [{blue}+%d{default}] Permanent + [{blue}+%d{default}] Temporar"
+	}
+
+	"Incapacitated"
+	{
+		"ro"		"{red}Incap{default} → Witch ×{red}%d{default}"
+	}
+
+	"AllWitchesKilled"
+	{
+		"ro"		"Witch — Toate eliminate."
+	}
+
+	"WitchSpawned"
+	{
+		"ro"		"Witch — În joc."
+	}
+
+	"TankSpawned"
+	{
+		"ro"		"Tank — În joc. Witch — {red}Toate eliminate{default}."
+	}
+}

@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sk"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"sk"		"Nádrž s palivom mimo ihriska: {orange}Horí{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"sk"		"Nádrž s palivom mimo ihriska: {orange}Horí{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"sk"		"{orange}Dosiahnutý limit{default}. Už nebudú horieť žiadne palivové fľaše."
+	}
+}

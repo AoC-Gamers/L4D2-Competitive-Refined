@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lv"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"lv"		"{blue}Lietošana{default}"
+	}
+
+	"NoSnoop"
+	{
+		"lv"		"Tank — {red}Nespiežot otru komandu{default}!"
+	}
+
+	"BecomeSpectator"
+	{
+		"lv"		"{teamcolor}%N{default} → Skatītāji!"
+	}
+
+	"WhileCapped"
+	{
+		"lv"		"{red}Jūs nevarat pārvietot skatītāju režīmā, kamēr esat piestiprināts{default}!"
+	}
+
+	"FixBot"
+	{
+		"lv"		"{teamcolor}%N{default} — Botu skaita pielāgošana"
+	}
+
+	"FixBotConsole"
+	{
+		"lv"		"Konzola: {red}Botu skaita pielāgošana{default}"
+	}
+
+	"ValidTeams"
+	{
+		"lv"		"Komanda: %d = Skatītāji, %d = Izdzīvojušie, %d = Inficētie"
+	}
+
+	"CouldNotSwitched"
+	{
+		"lv"		"{teamcolor}%N{default} — Nav iespējams pārvietot komandu."
+	}
+
+	"SwapTargets"
+	{
+		"lv"		"<Spēlētājs1> <Spēlētājs2> ... <SpēlētājsN>"
+	}
+
+	"SwapTeam"
+	{
+		"lv"		"<Komandu numurs>"
+	}
+}

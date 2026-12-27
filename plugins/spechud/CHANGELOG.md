@@ -1,5 +1,9 @@
 # Hyper-V HUD Manager changelog
 
+## 3.10.7 — 2026-12-26
+
+- Add 27 languages for all 66 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 3.10.6 — 2026-12-26
 
 - Distinguish the Tank controller, pass count and remaining control in the spectator HUD. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.

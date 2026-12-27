@@ -1,0 +1,32 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"it"		"<{olive}Orda{default}>"
+	}
+
+	"TankPlay"
+	{
+		"it"		"Tank — {blue}Orda in pausa{default}. Distanza fino al ritorno dell'orda: {blue}%0.1f%%{default}."
+	}
+
+	"UntilHordeStarts"
+	{
+		"it"		"Distanza fino alla partenza dell'orda: {blue}%0.1f%%{default}…"
+	}
+
+	"HordeResumed"
+	{
+		"it"		"{blue}L'orda è tornata{default} ({green}%i%%{default}). Avanzare lo rende più forte."
+	}
+
+	"HordeStrength"
+	{
+		"it"		"Forza dell'orda: {green}%i%%{default}…"
+	}
+
+	"HordeVeryStrength"
+	{
+		"it"		"{red}I sopravvissuti sono andati troppo lontano{default}. Forza dell'orda: {green}100%%{default}!"
+	}
+}

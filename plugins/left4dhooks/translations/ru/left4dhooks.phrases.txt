@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ReloadTime"
+	{
+		"#format"	"{1:f}"
+		"ru"		"[Left4DHooks] Detours — Перезагрузка завершена ({1} s)."
+	}
+}

@@ -69,7 +69,7 @@ public Plugin myinfo =
 	name = "L4D2 Pick-up Changes",
 	author = "Sir, A1m`",
 	description = "Alters a few things regarding picking up/giving items and incapped Players.",
-	version = "1.2.7",
+	version = "1.2.8",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework/"
 }
 

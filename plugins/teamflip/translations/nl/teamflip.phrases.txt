@@ -1,0 +1,20 @@
+"Phrases"
+{
+	"SurvivorTeam"
+	{
+		"#format"	"{1:s}"
+		"nl"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default} — Willekeurig team: {lightgreen}Overlevenden{default}!"
+	}
+
+	"InfectedTeam"
+	{
+		"#format"	"{1:s}"
+		"nl"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default} — Willekeurig team: {lightgreen}Geïnfecteerden{default}!"
+	}
+
+	"TeamDelay"
+	{
+		"#format"	"{1:d}"
+		"nl"		"[Teamflip] Wacht alsjeblieft: {1} s."
+	}
+}

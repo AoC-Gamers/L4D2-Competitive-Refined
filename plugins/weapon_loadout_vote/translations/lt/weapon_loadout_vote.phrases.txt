@@ -1,0 +1,128 @@
+"Phrases"
+{
+	"FirstReadyOnly"
+	{
+		"lt"		"{blue}[{green}Zone{blue}]{default}: Balsavimą galima pradėti tik per pirmąjį raundo ReadyUp etapą."
+	}
+
+	"VoteBusy"
+	{
+		"lt"		"Balsavimas šiuo metu neįmanomas. Bandykite vėl per kelias sekundes."
+	}
+
+	"FullTeams"
+	{
+		"lt"		"{blue}[{green}Zone{blue}]{default}: Abi komandos turi būti pilnos."
+	}
+
+	"VoteExpired"
+	{
+		"lt"		"{blue}[{green}Zone{blue}]{default}: Iki ReadyUp pabaigos pasiūlymas nesurinko pakankamai balsų."
+	}
+
+	"WelcomeHunters"
+	{
+		"lt"		"{blue}[{green}Zone{blue}]{default}: Sveiki atvykę {blue}Zone{green}Hunters{default}."
+	}
+
+	"ModeHint"
+	{
+		"lt"		"{blue}[{green}Zone{blue}]{default}: Balsavimas dėl ginklų pokalbyje: {olive}!mode{default}"
+	}
+
+	"HuntersTitle"
+	{
+		"lt"		"Hunters vs ???"
+	}
+
+	"WeaponQuestion"
+	{
+		"#format"	"{1:s}"
+		"lt"		"Duok šiuos ginklus išgyvenusiems: {1}?"
+	}
+
+	"WeaponsSet"
+	{
+		"lt"		"Pasirinktas išgyvenusiųjų ginklas!"
+	}
+
+	"MenuPump"
+	{
+		"lt"		"Pump Shotgun"
+	}
+
+	"VotePump"
+	{
+		"lt"		"Pump Shotguns"
+	}
+
+	"MenuChrome"
+	{
+		"lt"		"Chrome Shotgun"
+	}
+
+	"VoteChrome"
+	{
+		"lt"		"Chrome Shotguns"
+	}
+
+	"MenuUzi"
+	{
+		"lt"		"Uzi"
+	}
+
+	"VoteUzi"
+	{
+		"lt"		"Uzis"
+	}
+
+	"MenuSilenced"
+	{
+		"lt"		"Silenced Uzi"
+	}
+
+	"VoteSilenced"
+	{
+		"lt"		"Silenced Uzis"
+	}
+
+	"MenuScout"
+	{
+		"lt"		"Scout"
+	}
+
+	"VoteScout"
+	{
+		"lt"		"Scouts"
+	}
+
+	"MenuAWP"
+	{
+		"lt"		"AWP"
+	}
+
+	"VoteAWP"
+	{
+		"lt"		"AWPs"
+	}
+
+	"MenuGrenade"
+	{
+		"lt"		"Granatų paleistuvas"
+	}
+
+	"VoteGrenade"
+	{
+		"lt"		"Granatų paleistuvas"
+	}
+
+	"MenuDeagle"
+	{
+		"lt"		"Deagle"
+	}
+
+	"VoteDeagle"
+	{
+		"lt"		"Deagles"
+	}
+}

@@ -1,0 +1,373 @@
+"Phrases"
+{
+	"on"
+	{
+		"zho"		"{blue}開啟{default}"
+	}
+
+	"off"
+	{
+		"zho"		"{red}關閉{default}"
+	}
+
+	"Tag"
+	{
+		"zho"		"[{olive}HUD{default}]"
+	}
+
+	"Notify_SpechudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"zho"		"{1} 旁觀 HUD 已{2}"
+	}
+
+	"Notify_SpechudStateOn"
+	{
+		"zho"		"[{olive}HUD{default}] 旁觀 HUD 已{blue}開啟{default}"
+	}
+
+	"Notify_SpechudStateOff"
+	{
+		"zho"		"[{olive}HUD{default}] 旁觀 HUD 已{red}關閉{default}"
+	}
+
+	"Notify_TankhudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"zho"		"{1} Tank HUD 已{2}"
+	}
+
+	"Notify_TankhudStateOn"
+	{
+		"zho"		"[{olive}HUD{default}] Tank HUD 已{blue}開啟{default}"
+	}
+
+	"Notify_TankhudStateOff"
+	{
+		"zho"		"[{olive}HUD{default}] Tank HUD 已{red}關閉{default}"
+	}
+
+	"Notify_SpechudUsage"
+	{
+		"zho"		"[{olive}HUD{default}] 在聊天欄輸入 {green}!spechud{default} 開關{blue}旁觀 HUD{default}。"
+	}
+
+	"Notify_TankhudUsage"
+	{
+		"zho"		"[{olive}HUD{default}] 在聊天欄輸入 {green}!tankhud{default} 開關 {red}Tank HUD{default}。"
+	}
+
+	"Spechud_SurvivorsScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"zho"		"->1. 倖存者 [{1}/{2}]"
+	}
+
+	"Spechud_SurvivorsVersusLive"
+	{
+		"#format"	"{1:i}"
+		"zho"		"->1. 倖存者 [{1}]"
+	}
+
+	"Spechud_SurvivorsVersus"
+	{
+		"#format"	"{1:i}"
+		"zho"		"->1. 倖存者 [{1}]"
+	}
+
+	"Spechud_InfectedScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"zho"		"->2. 感染者 [{1}/{2}]"
+	}
+
+	"Spechud_InfectedVersus"
+	{
+		"#format"	"{1:i}"
+		"zho"		"->2. 感染者 [{1}]"
+	}
+
+	"Spechud_TankHeader"
+	{
+		"zho"		"->3. Tank"
+	}
+
+	"Spechud_GameRoundScavenge"
+	{
+		"#format"	"{1:s},{2:i}"
+		"zho"		"->3. {1} (第{2}回合)"
+	}
+
+	"Spechud_GameRoundVersus"
+	{
+		"#format"	"{1:s},{2:i}"
+		"zho"		"->3. {1} (第{2}回合)"
+	}
+
+	"Spechud_BestOf"
+	{
+		"#format"	"{1:i}"
+		"zho"		"{1}局制"
+	}
+
+	"Spechud_NoSI"
+	{
+		"zho"		"目前沒有特感。"
+	}
+
+	"Spechud_ServerHeader"
+	{
+		"#format"	"{1:s},{2:i},{3:i},{4:i}"
+		"zho"		"伺服器: {1} [人數 {2}/{3} | {4}T]"
+	}
+
+	"Spechud_AccumulatedTime"
+	{
+		"zho"		"> 累計時間"
+	}
+
+	"Spechud_OpponentDuration"
+	{
+		"zho"		"> 對手用時"
+	}
+
+	"Spechud_TankHudTitle"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{1} :: Tank HUD"
+	}
+
+	"Spechud_ControlPlayer"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"操控者: {1} ({2})"
+	}
+
+	"Spechud_ControlAI"
+	{
+		"#format"	"{1:s}"
+		"zho"		"操控者: AI ({1})"
+	}
+
+	"Spechud_HealthDead"
+	{
+		"zho"		"HP: 已死亡"
+	}
+
+	"Spechud_HealthValue"
+	{
+		"#format"	"{1:i},{2:i}"
+		"zho"		"HP: {1} ({2}%)"
+	}
+
+	"Spechud_FrustrationValue"
+	{
+		"#format"	"{1:i}"
+		"zho"		"控制條: {1}%"
+	}
+
+	"Spechud_FrustrationAI"
+	{
+		"zho"		"控制條: AI"
+	}
+
+	"Spechud_NetworkValue"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"zho"		"網路: {1}ms / lerp {2:.0f}"
+	}
+
+	"Spechud_NetworkValueNoLerp"
+	{
+		"#format"	"{1:i}"
+		"zho"		"網路: {1}ms"
+	}
+
+	"Spechud_NetworkAI"
+	{
+		"zho"		"網路: 電腦"
+	}
+
+	"Spechud_OnFireValue"
+	{
+		"#format"	"{1:i}"
+		"zho"		"燃燒: {1}秒"
+	}
+
+	"Spechud_SurvivorHanging"
+	{
+		"#format"	"{1:s},{2:i}"
+		"zho"		"{1}: <{2}HP@掛邊>"
+	}
+
+	"Spechud_SurvivorIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s},{5:i}"
+		"zho"		"{1}: <{2}HP@{3}> [{4} {5}]"
+	}
+
+	"Spechud_SurvivorBleeding"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"zho"		"{1}: {2}HP{3} [{4}]"
+	}
+
+	"Spechud_SurvivorBleedingIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"zho"		"{1}: {2}HP (#{3}) [{4}]"
+	}
+
+	"Spechud_InfectedDead"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{1}: 已死亡"
+	}
+
+	"Spechud_InfectedDeadSpawn"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{1}: 已死亡 ({2})"
+	}
+
+	"Spechud_InfectedGhostHealth"
+	{
+		"#format"	"{1:s},{2:s},{3:i}"
+		"zho"		"{1}: {2} (幽靈@{3}HP)"
+	}
+
+	"Spechud_InfectedGhost"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{1}: {2} (幽靈)"
+	}
+
+	"Spechud_CooldownSuffix"
+	{
+		"#format"	"{1:i}"
+		"zho"		"{1}秒"
+	}
+
+	"Spechud_InfectedOnFire"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"zho"		"{1}: {2} ({3}HP) [燃燒]{4}"
+	}
+
+	"Spechud_InfectedAlive"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"zho"		"{1}: {2} ({3}HP){4}"
+	}
+
+	"Spechud_HybridStats"
+	{
+		"#format"	"{1:d},{2:.0f},{3:d},{4:.0f},{5:d},{6:.0f}"
+		"zho"		"> 血量: {1} <{2:.0f}%%> | 傷害: {3} <{4:.0f}%%> | 止痛藥: {5} <{6:.0f}%%>"
+	}
+
+	"Spechud_HybridLegacyStats"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"zho"		"> 血量: {1} <{2:.0f}%%>"
+	}
+
+	"Spechud_BonusValue"
+	{
+		"#format"	"{1:d},{2:.1f}"
+		"zho"		"> 獎勵分: {1} <{2:.1f}%%>"
+	}
+
+	"Spechud_DistanceValue"
+	{
+		"#format"	"{1:d}"
+		"zho"		"> 距離分: {1}"
+	}
+
+	"Spechud_BossFlowTank"
+	{
+		"#format"	"{1:s}"
+		"zho"		"Tank: {1}"
+	}
+
+	"Spechud_BossFlowWitch"
+	{
+		"#format"	"{1:s}"
+		"zho"		"Witch: {1}"
+	}
+
+	"Spechud_BossFlowCurrent"
+	{
+		"#format"	"{1:i}"
+		"zho"		"目前進度: {1}%"
+	}
+
+	"Spechud_BossFlowStatic"
+	{
+		"zho"		"固定"
+	}
+
+	"Spechud_BossFlowEvent"
+	{
+		"zho"		"事件"
+	}
+
+	"Spechud_TankSelection"
+	{
+		"#format"	"{1:s}"
+		"zho"		"Tank: {1}"
+	}
+
+	"Spechud_NextStats"
+	{
+		"#format"	"{1:i},{2:i},{3:i}"
+		"zho"		"> 實血: {1} | 虛血: {2} | 止痛藥: {3}"
+	}
+
+	"Spechud_SurvivorDead"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{1}: 已死亡"
+	}
+
+	"Spechud_Spawning"
+	{
+		"zho"		"正在重生……"
+	}
+
+	"Spechud_TankPassNative"
+	{
+		"zho"		"未傳遞"
+	}
+
+	"Spechud_TankPass1"
+	{
+		"zho"		"第1傳"
+	}
+
+	"Spechud_TankPass2"
+	{
+		"zho"		"第2傳"
+	}
+
+	"Spechud_TankPass3"
+	{
+		"zho"		"第3傳"
+	}
+
+	"Spechud_TankPassN"
+	{
+		"#format"	"{1:i}"
+		"zho"		"第{1}傳"
+	}
+
+	"Spechud_Ordinal1"
+	{
+		"zho"		"1倒"
+	}
+
+	"Spechud_Ordinal2"
+	{
+		"zho"		"2倒"
+	}
+}

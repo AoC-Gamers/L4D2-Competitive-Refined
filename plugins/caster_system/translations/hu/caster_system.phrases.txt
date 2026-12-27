@@ -1,0 +1,307 @@
+"Phrases"
+{
+	"Prefix"
+	{
+		"hu"		"{blue}[{default}Caster{blue}]{default}"
+	}
+
+	"Use"
+	{
+		"hu"		"Használat"
+	}
+
+	"ForbidAddons"
+	{
+		"hu"		"Kommentátor kiegészítők: {green}Kikapcsolva{default}."
+	}
+
+	"AllowAddons"
+	{
+		"hu"		"Kommentátor kiegészítők: {green}Bekapcsolva{default}."
+	}
+
+	"Reconnect"
+	{
+		"hu"		"Újra csatlakozik a kiszolgálóhoz 3 s."
+	}
+
+	"CasterReconnect"
+	{
+		"hu"		"Újra csatlakoztatni a kommentátorok új beállításainak alkalmazásához."
+	}
+
+	"CasterPlay"
+	{
+		"hu"		"Nyomás előtt hagyja el a kommentátor módot."
+	}
+
+	"UseNoCast"
+	{
+		"hu"		"Hagyja el a kommentátor módot: {green}!uncast{default}"
+	}
+
+	"AuthIdError"
+	{
+		"#format"	"{1:s}"
+		"hu"		"Nem érvényes Steam fiók azonosító ({1}). Várja meg, amíg a játékos befejezi a csatlakozást."
+	}
+
+	"CasterFound"
+	{
+		"#format"	"{1:s}"
+		"hu"		"Már regisztrált kommentátorként: {1}"
+	}
+
+	"CasterReg"
+	{
+		"#format"	"{1:s}"
+		"hu"		"Feljegyzett kommentátorként: {1}"
+	}
+
+	"CasterRegFrom"
+	{
+		"#format"	"{1:N}"
+		"hu"		"Egy adminisztrátor regisztrált téged kommentátorként ({1})."
+	}
+
+	"CasterRegError"
+	{
+		"#format"	"{1:d}"
+		"hu"		"Nem sikerült regisztrálni ezt a kommentátort (AccountID: {1})."
+	}
+
+	"WhitelistFound"
+	{
+		"#format"	"{1:s}"
+		"hu"		"Már felhatalmazást kaptam észrevételekre: {1}"
+	}
+
+	"WhitelistReg"
+	{
+		"#format"	"{1:s}"
+		"hu"		"A felhatalmazott kommentátorok listájába került: {1}"
+	}
+
+	"WhitelistRegFrom"
+	{
+		"#format"	"{1:N}"
+		"hu"		"Egy adminisztrátor hozzáadott az engedélyezett kommentátorok listájához ({1})."
+	}
+
+	"WhitelistRegError"
+	{
+		"#format"	"{1:d}"
+		"hu"		"Nem engedélyezhetem ezt a kommentátort (AccountID: {1})."
+	}
+
+	"MenuPlayersList"
+	{
+		"hu"		"Válassza ki a regisztrálandó játékosokat:"
+	}
+
+	"ListPrinted"
+	{
+		"hu"		"A listát elküldték a konzoljára."
+	}
+
+	"CasterReset"
+	{
+		"hu"		"A kommentátorok listáját törölték."
+	}
+
+	"CasterNoFound"
+	{
+		"#format"	"{1:s}"
+		"hu"		"Nem regisztrált kommentátorként: {1}"
+	}
+
+	"CasterRemove"
+	{
+		"#format"	"{1:s}"
+		"hu"		"A kommentátorok listájáról eltávolítva: {1}"
+	}
+
+	"CasterRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"hu"		"Az adminisztrátor eltávolította Önt a kommentálók listájáról ({1})."
+	}
+
+	"CasterRemoveError"
+	{
+		"#format"	"{1:d}"
+		"hu"		"Nem sikerült eltávolítani ezt a kommentátort (AccountID: {1})."
+	}
+
+	"WhitelistNoFound"
+	{
+		"#format"	"{1:s}"
+		"hu"		"Nem szerepel a felhatalmazott kommentátorok listáján: {1}"
+	}
+
+	"WhitelistRemove"
+	{
+		"#format"	"{1:s}"
+		"hu"		"A felhatalmazott kommentátorok listájáról eltávolították: {1}"
+	}
+
+	"WhitelistRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"hu"		"Egy admin eltávolította Önt az engedélyezett kommentátorok listájáról ({1})."
+	}
+
+	"WhitelistRemoveError"
+	{
+		"#format"	"{1:d}"
+		"hu"		"Nem lehetett visszavonni a kommentálási engedélyt (AccountID: {1})."
+	}
+
+	"MenuCastersList"
+	{
+		"hu"		"Válassza ki az eltávolítandó kommentátort:"
+	}
+
+	"MenuWhitelistList"
+	{
+		"hu"		"Válassza ki a listából eltávolítandó játékost:"
+	}
+
+	"NoTargetsToRemove"
+	{
+		"hu"		"Nincsenek játékosok, akiket eltávolítsunk."
+	}
+
+	"WhitelistReset"
+	{
+		"hu"		"A felhatalmazott kommentátorok listája tisztázva van."
+	}
+
+	"SelfRegNoAdmin"
+	{
+		"hu"		"Csak az adminisztrátorok regisztrálhatnak más játékosokat kommentátorként."
+	}
+
+	"SelfRegDisabled"
+	{
+		"hu"		"A kommentátorok nem regisztrálhatnak."
+	}
+
+	"WhitelistEmpty"
+	{
+		"hu"		"Az engedélyezett kommentátorok listája üres."
+	}
+
+	"SelfRegWhitelistNotFound"
+	{
+		"hu"		"Csak engedélyezett kommentátorok regisztrálhatnak."
+	}
+
+	"SelfRegCasterFound"
+	{
+		"hu"		"Már regisztrált kommentátorként."
+	}
+
+	"SelfRegSuccess"
+	{
+		"hu"		"Most már kommentátorként regisztrált."
+	}
+
+	"CasterEmpty"
+	{
+		"hu"		"A kommentátorok listája üres."
+	}
+
+	"UnRegCasterNonAdmin"
+	{
+		"hu"		"Csak az adminisztrátorok törölhetik a többi hozzászólót. Hagyja el a kommentátor módot: !uncast"
+	}
+
+	"KickSpecsAdmin"
+	{
+		"#format"	"{1:N}"
+		"hu"		"Nézők, akiket az adminisztrátor eltávolított: {1}."
+	}
+
+	"KickSpecsConsole"
+	{
+		"hu"		"A szerver eltávolította a nézőket."
+	}
+
+	"KickSpecsVoteSpec"
+	{
+		"hu"		"A nézők nem szavazhatnak más nézők eltávolítására."
+	}
+
+	"VoteInProgress"
+	{
+		"hu"		"A szavazás már folyik."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"hu"		"Idő a következő szavazásig: {1} s."
+	}
+
+	"KickSpecsVoteTitle"
+	{
+		"hu"		"Minden nézőt eltávolítunk admin, kommentátor vagy nézőmentesség nélkül?"
+	}
+
+	"KickSpecsVoteSuccess"
+	{
+		"hu"		"A nézőket eltávolítják a szervertől."
+	}
+
+	"KickSpecsReason"
+	{
+		"hu"		"Egy adminisztrátor vagy egy sikeres szavazás eltávolította a nézőket."
+	}
+
+	"MenuActive"
+	{
+		"hu"		"Aktív kommentátorok"
+	}
+
+	"MenuAllowed"
+	{
+		"hu"		"Felhatalmazott kommentátorok"
+	}
+
+	"MenuRegister"
+	{
+		"hu"		"Regisztrálás"
+	}
+
+	"MenuAllow"
+	{
+		"hu"		"Hozzáadás a listához"
+	}
+
+	"MenuList"
+	{
+		"hu"		"Megmutatni a listát"
+	}
+
+	"MenuRemove"
+	{
+		"hu"		"Eltávolítani"
+	}
+
+	"MenuClear"
+	{
+		"hu"		"Lista törlése"
+	}
+
+	"CasterTarget"
+	{
+		"hu"		"<#userid|név|SteamID>"
+	}
+
+	"ListCount"
+	{
+		"#format"	"{1:d}"
+		"hu"		"Összesen: {1}"
+	}
+}

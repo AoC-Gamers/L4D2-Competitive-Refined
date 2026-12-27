@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ar"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"ar"		"{red}Plugin: معطّل{default}"
+	}
+
+	"NoConsole"
+	{
+		"ar"		"لا يمكن استخدام هذه الأوامر من وحدة تحكم الخادم."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"ar"		"Confogl: {red}غير متوفرة{default}."
+	}
+
+	"CedaGame"
+	{
+		"ar"		"هذه الأوامر معطلة أثناء المباراة ({red}cedapug{default})."
+	}
+
+	"Title_Match"
+	{
+		"ar"		"اختر نمط اللعب:"
+	}
+
+	"Title_Config"
+	{
+		"ar"		"الاختيار %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"ar"		"لم يتم العثور على تكوينات لهذا الوضع."
+	}
+
+	"NoSpec"
+	{
+		"ar"		"لا يمكن للمشاهدين أن يبدأوا التصويت."
+	}
+
+	"MatchLoaded"
+	{
+		"ar"		"نمط اللعب محمّل بالفعل!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"ar"		"لا يمكنني بدء التصويت. {red}لا يوجد ما يكفي من اللاعبين{default} ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"ar"		"Confogl — تحميل الإعدادات '%s'؟"
+	}
+
+	"VoteInProgress"
+	{
+		"ar"		"{red}التصويت يجري بالفعل{default}. من فضلك انتظر: {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"ar"		"نمط اللعب — جارٍ التحميل…"
+	}
+
+	"MatchNotLoaded"
+	{
+		"ar"		"{red}لم يُحمّل أي نمط لعب{default}."
+	}
+
+	"PlayersConnecting"
+	{
+		"ar"		"لا أستطيع بدء التصويت اللاعبون يتصلون."
+	}
+
+	"Title_OffConfogl"
+	{
+		"ar"		"قم بإيقاف Confogl؟"
+	}
+
+	"VotePass_Unloading"
+	{
+		"ar"		"Confogl — جارٍ إيقاف الإعدادات…"
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"ar"		"Confogl — تغيير التكوين → '%s'؟"
+	}
+
+	"VotePass_Changed"
+	{
+		"ar"		"تم تغيير نمط اللعب…"
+	}
+
+	"VIPOnly"
+	{
+		"ar"		"{green}1v1{default} — محجوز للاعبين VIP"
+	}
+
+	"MatchVoteDesc"
+	{
+		"ar"		"تصويت\n{blue}نمط اللعب{default}: {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"ar"		"رجوع"
+	}
+
+	"PanelClose"
+	{
+		"ar"		"خروج"
+	}
+
+	"VIPNotAvailable"
+	{
+		"ar"		"VIP: {red}الوضع غير متاح{default}."
+	}
+}

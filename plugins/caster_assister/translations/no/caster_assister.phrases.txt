@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"SetSpeedUsage"
+	{
+		"no"		"Bruk: sm_set_specspeed_multi # (Standardverdi: 1.0)"
+	}
+
+	"IncrementUsage"
+	{
+		"no"		"Bruk: sm_set_specspeed_increment # (Standardverdi: 0.1)"
+	}
+
+	"VerticalUsage"
+	{
+		"no"		"Bruk: sm_set_vertical_increment # (Standardverdi: 450.0)"
+	}
+}

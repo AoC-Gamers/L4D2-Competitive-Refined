@@ -1,0 +1,26 @@
+"Phrases"
+{
+	"LadderSpeed"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ro"		"{1} ({2}) — Încercare de exploatare a unui bug de viteză pe scară."
+	}
+
+	"FallDamage"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ro"		"{1} ({2}) — Utilizarea suspectată a unui bug pentru a evita deteriorarea cazurilor de cădere."
+	}
+
+	"HealthBoost"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ro"		"{1} ({2}) — Încercarea de a exploata un bug pentru a obține sănătate."
+	}
+
+	"LadderReload"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ro"		"{1} ({2}) — Încercarea de a exploata un bug pentru a reîncărca pe o scară."
+	}
+}

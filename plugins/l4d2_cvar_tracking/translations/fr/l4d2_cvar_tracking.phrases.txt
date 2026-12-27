@@ -1,0 +1,112 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fr"		"[{olive}CVar Tracking{default}]"
+	}
+
+	"ForbiddenValue"
+	{
+		"fr"		"{olive}%N{default} — Supprimé du serveur: {green}%s{default} = %s (%t)."
+	}
+
+	"UnavailableConVar"
+	{
+		"fr"		"{olive}%N{default} — Aucune valeur n'est retournée pour %s."
+	}
+
+	"KickForbiddenValue"
+	{
+		"fr"		"Réglage invalide %s = %s"
+	}
+
+	"ExpectedValue"
+	{
+		"fr"		"Valeur prévue: %s"
+	}
+
+	"AllowedRange"
+	{
+		"fr"		"Plage autorisée: %s – %s"
+	}
+
+	"MinimumValue"
+	{
+		"fr"		"Nombre minimum %s"
+	}
+
+	"MaximumValue"
+	{
+		"fr"		"Nombre maximal %s"
+	}
+
+	"KickMissing"
+	{
+		"fr"		"Variable client manquante: %s"
+	}
+
+	"KickProtected"
+	{
+		"fr"		"Variable client protégée: %s"
+	}
+
+	"KickNotConVar"
+	{
+		"fr"		"Le client a signalé une commande au lieu d'une variable: %s"
+	}
+
+	"RuleSummary"
+	{
+		"fr"		"Règlement: %d, %t. Voir la console pour plus de détails."
+	}
+
+	"Enabled"
+	{
+		"fr"		"Activé"
+	}
+
+	"Disabled"
+	{
+		"fr"		"Désactivé"
+	}
+
+	"RuleDetails"
+	{
+		"fr"		"%s%s Les actions: %s"
+	}
+
+	"AddUsage"
+	{
+		"fr"		"Utilisation: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+	}
+
+	"RemoveUsage"
+	{
+		"fr"		"Utilisation: sm_cvar_tracking_remove <cvar>"
+	}
+
+	"RuleExists"
+	{
+		"fr"		"%s — Il existe déjà."
+	}
+
+	"InvalidRule"
+	{
+		"fr"		"Limite ou mesure invalide: %s."
+	}
+
+	"RuleAdded"
+	{
+		"fr"		"Ajouté jusqu'à ce que le plugin soit rechargé: %s."
+	}
+
+	"RuleMissing"
+	{
+		"fr"		"Aucune règle trouvée: %s."
+	}
+
+	"RuleRemoved"
+	{
+		"fr"		"Supprimé jusqu'à ce que le plugin soit rechargé: %s."
+	}
+}

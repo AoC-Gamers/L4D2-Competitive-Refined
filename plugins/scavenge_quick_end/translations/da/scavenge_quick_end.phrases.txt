@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"da"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"da"		"Runde {orange}{1}{default} ({blue}Første halvleg{default}): {orange}{2} Benzindunke {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"da"		"Runde {orange}{1}{default} ({red}Anden halvleg{default}): {orange}{2} Benzindunke {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"da"		"Runde {orange}{1}{default} ({blue}Første halvleg{default}): {orange}{2} Benzindunke {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"da"		"Runde {orange}{1}{default} ({red}Anden halvleg{default}): {orange}{2} Benzindunke {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"da"		"Runde slut: {blue}De overlevende matchede modstanderholdets score på kortere tid{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"da"		"Runde slut: {blue}De overlevende kunne ikke matche modstanderholdets score i tide{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"da"		"Runde slut: {blue}De overlevende varede længere eller de inficerede scorede ikke i den foregående runde{default}."
+	}
+}

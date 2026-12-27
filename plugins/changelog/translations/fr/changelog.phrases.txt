@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ViewChanges"
+	{
+		"#format"	"{1:s}"
+		"fr"		"{blue}[{green}ChangeLog{blue}]{default} Journaux des modifications: {blue}{1}"
+	}
+}

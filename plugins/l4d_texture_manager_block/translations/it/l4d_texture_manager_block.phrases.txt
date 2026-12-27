@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"it"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— Eliminato per imbroglio (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"it"		"Eliminato per imbroglio."
+	}
+
+	"TextureMissing"
+	{
+		"it"		"Variabile client mancante: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"it"		"Valore non valido restituito per mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"it"		"Il tuo cliente blocca le query per mat_texture_list."
+	}
+}

@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"sv"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— Bortförd för fusk (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"sv"		"Bortförd för fusk."
+	}
+
+	"TextureMissing"
+	{
+		"sv"		"Bristande klientvariabel: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"sv"		"Invalidt returnerat värde för mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"sv"		"Din klient blockerar frågor för mat_texture_list."
+	}
+}

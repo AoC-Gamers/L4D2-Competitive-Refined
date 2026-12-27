@@ -1,0 +1,31 @@
+"Phrases"
+{
+	"RoundExtra"
+	{
+		"#format"	"{1:i}"
+		"hu"		"Kör {olive}{1}{default} — Kiegészítő bónusz"
+	}
+
+	"CurrentExtra"
+	{
+		"hu"		"Bónusz (+)"
+	}
+
+	"DefibPenalty"
+	{
+		"#format"	"{1:d}"
+		"hu"		" (- {green}{1}{default} Defibrillátor büntetés)"
+	}
+
+	"ExtraSet"
+	{
+		"#format"	"{1:i}"
+		"hu"		"Kiegészítő bónusz: {green}{1}{default}"
+	}
+
+	"ExtraChange"
+	{
+		"#format"	"{1:s},{2:i}"
+		"hu"		"Kiegészítő bónusz: {1}{green}{2}{default}"
+	}
+}

@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"las"		"{blue}[{default}Slots{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"las"		"[Slots] Debes estar en la partida."
+	}
+
+	"LimitSlotsAbove"
+	{
+		"las"		"Este servidor admite un máximo de {olive}%i{default} slots."
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"las"		"{olive}{1}{default} limitó el servidor a {blue}{2}{default} slots."
+	}
+
+	"RequiredPlayers"
+	{
+		"las"		"No puedes poner menos slots que el mínimo de jugadores del modo."
+	}
+
+	"SlotsUsage"
+	{
+		"las"		"Uso: {olive}!slots{default} <{olive}número{default}> {blue}|{default} Ejemplo: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"las"		"Los espectadores no pueden votar."
+	}
+
+	"LimitSlots"
+	{
+		"las"		"¿Limitar el servidor a %s slots?"
+	}
+
+	"CannotBeStarted"
+	{
+		"las"		"Ahora no se puede iniciar una votación."
+	}
+
+	"LimitingSlots"
+	{
+		"las"		"Ajustando el límite de slots..."
+	}
+}

@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"fi"		"Käyttö"
+	}
+
+	"ShowItems"
+	{
+		"fi"		"Tarkista konsolilta kohteiden luettelo"
+	}
+
+	"ItemsInfo"
+	{
+		"fi"		"Esine:\nVoit jättää prefiksin pois 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"fi"		"Tarkista ohjaimellasi tartunnan saaneiden luokkien lista"
+	}
+
+	"InfectedInfo"
+	{
+		"fi"		"Käytettävissä olevat tartunnan saaneet luokat:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"fi"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"fi"		"Olet varmasti mukana pelissä."
+	}
+
+	"ClientNotInTeam"
+	{
+		"fi"		"Tarvitaan tiimiä: Selviytyjät."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Sait sen: {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"fi"		"Et voi valita konsolia kohteeksi."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"fi"		"Pelaajan täytyy olla pelissä."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"fi"		"Tarvitaan tiimiä: Selviytyjät."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Konsolista vastaanotettu: {olive}{1}{default}."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"fi"		"Tarvitaan tiimiä: Selviytyjät."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"fi"		"Pelissä: {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"fi"		"<Esine>"
+	}
+
+	"SpawnClass"
+	{
+		"fi"		"<Tartunnan saaneet>"
+	}
+}

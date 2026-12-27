@@ -1,0 +1,66 @@
+"Phrases"
+{
+	"NotifyKey"
+	{
+		"zho"		"幽靈狀態下按 %t 切換特感。"
+	}
+
+	"LimitsUp"
+	{
+		"#format"	"{1:d},{2:d}"
+		"zho"		"已達上限（{1}/{2}）。請保留目前特感或稍等。"
+	}
+
+	"CooldownWait"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"zho"		"正在等待 {1} 空出名額（{2}/{3}）。"
+	}
+
+	"ClassesUpAllow"
+	{
+		"zho"		"沒有其他特感可選，可以繼續用上一次的特感。"
+	}
+
+	"ClassesUpDeny"
+	{
+		"zho"		"沒有其他特感可選，請保留目前特感或稍等。"
+	}
+
+	"NotifyLock"
+	{
+		"#format"	"{1:.0f}"
+		"zho"		"還有 {1} 秒鎖定特感。"
+	}
+
+	"SwitchLock"
+	{
+		"#format"	"{1:.0f}"
+		"zho"		"已過 {1} 秒，特感已鎖定。"
+	}
+
+	"MELEE"
+	{
+		"zho"		"推擊"
+	}
+
+	"RELOAD"
+	{
+		"zho"		"換彈"
+	}
+
+	"ZOOM"
+	{
+		"zho"		"開鏡"
+	}
+
+	"None"
+	{
+		"zho"		"無"
+	}
+
+	"InfectedLimits"
+	{
+		"zho"		"特感數量上限"
+	}
+}

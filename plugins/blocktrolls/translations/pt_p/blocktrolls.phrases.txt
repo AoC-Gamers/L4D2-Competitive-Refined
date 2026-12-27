@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt_p"		"{default}[{green}!{default}]"
+	}
+
+	"VotingNotEnabled"
+	{
+		"pt_p"		"Só é possível votar {olive}40 s{default} após o início da ronda."
+	}
+
+	"NotConsoleVote"
+	{
+		"pt_p"		"[!] Tens de estar no jogo para votar."
+	}
+
+	"NotSpectatorVote"
+	{
+		"pt_p"		"{olive}Espectadores{default} não podem votar."
+	}
+}

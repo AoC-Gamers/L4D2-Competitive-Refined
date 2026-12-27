@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"tr"		"Tank/Witch — Bu haritada oy kullanılamaz."
+	}
+
+	"Available"
+	{
+		"tr"		"Tank/Witch — Oylama sadece tur başlamadan önce yapılabilir (ReadyUp)."
+	}
+
+	"FirstRound"
+	{
+		"tr"		"Tank/Witch — Oylama sadece haritanın ilk turunda yapılabilir."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"tr"		"Tank/Witch — Seyirciler oy kullanamaz."
+	}
+
+	"CannotBeCalled"
+	{
+		"tr"		"Tank/Witch — Oylama şu anda mümkün değil."
+	}
+
+	"Usage"
+	{
+		"tr"		"Kullanım: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"tr"		"{default}\"{blue}0{default}\" = {olive}Kapalı{default}, \"{blue}-1{default}\" = {olive}Değiştirme{default}."
+	}
+
+	"Invalid"
+	{
+		"tr"		"{olive}Geçersiz oranlar{default}."
+	}
+
+	"TankStatic"
+	{
+		"tr"		"Tank — Bu haritada doğma noktası sabit."
+	}
+
+	"WitchStatic"
+	{
+		"tr"		"Witch — Bu haritada doğma noktası sabit."
+	}
+
+	"TankBanned"
+	{
+		"tr"		"Tank — {blue}Bu yüzdelere izin verilmiyor{default}."
+	}
+
+	"WitchBanned"
+	{
+		"tr"		"Witch — {blue}Bu yüzdelere izin verilmiyor{default}."
+	}
+
+	"SetBosses"
+	{
+		"tr"		"Doğma noktaları — Tank: %s, Witch: %s?"
+	}
+
+	"SetTank"
+	{
+		"tr"		"Doğma noktaları — Tank: %s, Witch: Kapalı?"
+	}
+
+	"SetOnlyTank"
+	{
+		"tr"		"Doğma noktası — Tank: %s?"
+	}
+
+	"SetWitch"
+	{
+		"tr"		"Doğma noktaları — Tank: Kapalı, Witch: %s?"
+	}
+
+	"SetOnlyWitch"
+	{
+		"tr"		"Doğma noktası — Witch: %s?"
+	}
+
+	"SetBossesDisabled"
+	{
+		"tr"		"Etkisizleştir (Tank/Witch)?"
+	}
+
+	"SetTankDisabled"
+	{
+		"tr"		"Etkisizleştir (Tank)?"
+	}
+
+	"SetWitchDisabled"
+	{
+		"tr"		"Etkisizleştir (Witch)?"
+	}
+
+	"OnlyReadyUp"
+	{
+		"tr"		"Oylama sadece tur başlamadan önce yapılabilir (ReadyUp)."
+	}
+
+	"SettingBoss"
+	{
+		"tr"		"Tank/Witch — Doğma noktaları…"
+	}
+
+	"SettingTank"
+	{
+		"tr"		"Tank — Doğma noktası…"
+	}
+
+	"SettingWitch"
+	{
+		"tr"		"Witch — Doğma noktası…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"tr"		"Tank/Witch — Kapalı…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"tr"		"Bu haritada komut kullanılamaz."
+	}
+
+	"TankSpawnStatic"
+	{
+		"tr"		"Tank — Bu haritada doğma noktası sabit."
+	}
+
+	"PercentageInvalid"
+	{
+		"tr"		"{blue}Geçersiz yüzde{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"tr"		"{blue}Bu yüzdelere izin verilmiyor{default}."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"tr"		"Tank — Doğma noktası: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"tr"		"Witch — Bu haritada doğma noktası sabit."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"tr"		"Witch — Doğma noktası: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"VoteInGame"
+	{
+		"tr"		"[Boss Vote] Bu komutu oyunda kullan."
+	}
+}

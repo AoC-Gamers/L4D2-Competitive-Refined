@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"el"		"{1} Αυτή η εντολή δεν μπορεί να χρησιμοποιηθεί από την κονσόλα του διακομιστή."
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"el"		"{1} {green}Αυτή η εντολή είναι απενεργοποιημένη{default}."
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"el"		"{1} Παρακαλώ περιμένετε: {green}{2}{default} s."
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"el"		"{1} {green}Δεν βρέθηκαν επιζώντες{default}."
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"el"		"{1} Χρήση: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{1} Χρήση: {green}{2}{default} <Επιζών> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"el"		"{1} {green}Δεν βρέθηκε επιζών{default}."
+	}
+
+	"InvalidIndex"
+	{
+		"el"		"{green}Αριθμός επιζώντος με αναπηρία{default}."
+	}
+
+	"InvalidName"
+	{
+		"el"		"{green}Άκυρο όνομα επιζώντος{default}."
+	}
+
+	"RandomWarp"
+	{
+		"el"		"{green}Τηλεμεταφορά σε τυχαίο επιζών{default}!"
+	}
+}

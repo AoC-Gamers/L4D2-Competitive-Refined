@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"el"		"{blue}[{default}ItemSwitch{blue}] {default}Κάντε μετατόπιση σε κοντινό όπλο: {blue}Ανενεργό"
+	}
+
+	"SwitchOn"
+	{
+		"el"		"{blue}[{default}ItemSwitch{blue}] {default}Κάντε μετατόπιση σε κοντινό όπλο: {blue}Ενεργό"
+	}
+}

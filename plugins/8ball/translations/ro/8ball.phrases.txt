@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ro"		"{default}[{green}8Ball{default}]"
+	}
+
+	"Usage"
+	{
+		"ro"		"Utilizare: !8ball <Întrebare>"
+	}
+
+	"Asked"
+	{
+		"ro"		"{teamcolor}%N{default} — Întrebare: {olive}%s{default}"
+	}
+
+	"WithYes"
+	{
+		"ro"		"{olive}Da{default}!"
+	}
+
+	"WithNo"
+	{
+		"ro"		"{red}Nu{default}!"
+	}
+
+	"Yikes"
+	{
+		"ro"		"{red}Nici o şansă{default}!"
+	}
+
+	"Sure"
+	{
+		"ro"		"Hmm… {olive}Poate{default}?"
+	}
+
+	"AbsolutelyNot"
+	{
+		"ro"		"LOL, {red}Nu, deloc{default}!"
+	}
+
+	"Yeah"
+	{
+		"ro"		"{olive}Bineînţeles{default}!"
+	}
+}

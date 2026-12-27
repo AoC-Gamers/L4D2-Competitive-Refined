@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"no"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"no"		"Tank/Witch — Stemmen er ikke tilgjengelig på dette kartet."
+	}
+
+	"Available"
+	{
+		"no"		"Tank/Witch — Stemmer kun før runden begynner (ReadyUp)."
+	}
+
+	"FirstRound"
+	{
+		"no"		"Tank/Witch — Stemmen er bare tilgjengelig i første runde av kartet."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"no"		"Tank/Witch — Tilskuere kan ikke stemme."
+	}
+
+	"CannotBeCalled"
+	{
+		"no"		"Tank/Witch — Stemmer for øyeblikket ikke tilgjengelig."
+	}
+
+	"Usage"
+	{
+		"no"		"Bruk: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"no"		"{default}\"{blue}0{default}\" = {olive}Av{default}, \"{blue}-1{default}\" = {olive}Uendret{default}."
+	}
+
+	"Invalid"
+	{
+		"no"		"{olive}Ugyldig prosentandel{default}."
+	}
+
+	"TankStatic"
+	{
+		"no"		"Tank — Spawnpunktet er fast på dette kartet."
+	}
+
+	"WitchStatic"
+	{
+		"no"		"Witch — Spawnpunktet er fast på dette kartet."
+	}
+
+	"TankBanned"
+	{
+		"no"		"Tank — {blue}Denne prosentandelen er ikke tillatt{default}."
+	}
+
+	"WitchBanned"
+	{
+		"no"		"Witch — {blue}Denne prosentandelen er ikke tillatt{default}."
+	}
+
+	"SetBosses"
+	{
+		"no"		"Spawnpunkter — Tank: %s, Witch: %s?"
+	}
+
+	"SetTank"
+	{
+		"no"		"Spawnpunkter — Tank: %s, Witch: Av?"
+	}
+
+	"SetOnlyTank"
+	{
+		"no"		"Spawnpunkt — Tank: %s?"
+	}
+
+	"SetWitch"
+	{
+		"no"		"Spawnpunkter — Tank: Av, Witch: %s?"
+	}
+
+	"SetOnlyWitch"
+	{
+		"no"		"Spawnpunkt — Witch: %s?"
+	}
+
+	"SetBossesDisabled"
+	{
+		"no"		"Deaktivert (Tank/Witch)?"
+	}
+
+	"SetTankDisabled"
+	{
+		"no"		"Deaktivert (Tank)?"
+	}
+
+	"SetWitchDisabled"
+	{
+		"no"		"Deaktivert (Witch)?"
+	}
+
+	"OnlyReadyUp"
+	{
+		"no"		"Stemmer kun før runden begynner (ReadyUp)."
+	}
+
+	"SettingBoss"
+	{
+		"no"		"Tank/Witch — Spawnpunkter…"
+	}
+
+	"SettingTank"
+	{
+		"no"		"Tank — Spawnpunkt…"
+	}
+
+	"SettingWitch"
+	{
+		"no"		"Witch — Spawnpunkt…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"no"		"Tank/Witch — Av…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"no"		"Kommando ikke tilgjengelig på dette kartet."
+	}
+
+	"TankSpawnStatic"
+	{
+		"no"		"Tank — Spawnpunktet er fast på dette kartet."
+	}
+
+	"PercentageInvalid"
+	{
+		"no"		"{blue}Ugyldig prosentandel{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"no"		"{blue}Denne prosentandelen er ikke tillatt{default}."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"no"		"Tank — Spawnpunkt: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"no"		"Witch — Spawnpunktet er fast på dette kartet."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"no"		"Witch — Spawnpunkt: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"VoteInGame"
+	{
+		"no"		"[Boss Vote] Bruk denne kommandoen i spillet."
+	}
+}

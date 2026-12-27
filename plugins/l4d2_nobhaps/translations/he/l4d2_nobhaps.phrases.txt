@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"BhopAll"
+	{
+		"he"		"BHop: מותר לכולם!"
+	}
+
+	"SurvivorsAllowed"
+	{
+		"he"		"BHop (שורדים): פעיל"
+	}
+
+	"SurvivorsBlocked"
+	{
+		"he"		"BHop (שורדים): כבוי"
+	}
+
+	"InfectedAllowed"
+	{
+		"#format"	"{1:s}"
+		"he"		"[נגועים] BHop ({1}): פעיל"
+	}
+
+	"InfectedBlocked"
+	{
+		"#format"	"{1:s}"
+		"he"		"[נגועים] BHop ({1}): כבוי"
+	}
+}

@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"da"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"da"		"{blue}Brug{default}"
+	}
+
+	"NoSnoop"
+	{
+		"da"		"Tank — {red}Du skal ikke spionere på det andet hold{default}!"
+	}
+
+	"BecomeSpectator"
+	{
+		"da"		"{teamcolor}%N{default} → Tilskuere!"
+	}
+
+	"WhileCapped"
+	{
+		"da"		"{red}Du kan ikke skifte til tilskuertilstand, mens du er fastlåst{default}!"
+	}
+
+	"FixBot"
+	{
+		"da"		"{teamcolor}%N{default} — Indstilling af antallet af bots"
+	}
+
+	"FixBotConsole"
+	{
+		"da"		"Konsol: {red}Indstilling af antallet af bots{default}"
+	}
+
+	"ValidTeams"
+	{
+		"da"		"Hold: %d = Tilskuere, %d = Overlevende, %d = Smittede"
+	}
+
+	"CouldNotSwitched"
+	{
+		"da"		"{teamcolor}%N{default} — Holdet er fyldt eller der er ingen bot at erstatte."
+	}
+
+	"SwapTargets"
+	{
+		"da"		"<Spiller1> <Spiller2> ... <SpillerN>"
+	}
+
+	"SwapTeam"
+	{
+		"da"		"<Holdnummer>"
+	}
+}

@@ -17,7 +17,7 @@ public Plugin myinfo =
 	name        = "Slots?! Voter",
 	description = "Slots Voter",
 	author      = "Sir",
-	version     = "1.0.3",
+	version     = "1.0.4",
 	url         = "https://github.com/SirPlease/L4D2-Competitive-Rework/"
 };
 

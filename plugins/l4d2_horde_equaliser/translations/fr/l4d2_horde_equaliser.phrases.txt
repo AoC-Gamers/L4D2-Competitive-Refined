@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fr"		"<{olive}Horde{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"fr"		"{red}Il n'y a plus aucun infecté commun{default}!"
+	}
+
+	"CommonRemaining"
+	{
+		"fr"		"Infectés ordinaires: {red}%i{default}"
+	}
+
+	"FiniteEventStarted"
+	{
+		"fr"		"{blue}Horde limitée{default}: {olive}%i{default} CI. Poussez vers l'avant ou attendez qu'il se termine!"
+	}
+}

@@ -1,0 +1,373 @@
+"Phrases"
+{
+	"on"
+	{
+		"ro"		"{blue}Activat{default}"
+	}
+
+	"off"
+	{
+		"ro"		"{red}Dezactivat{default}"
+	}
+
+	"Tag"
+	{
+		"ro"		"[{olive}HUD{default}]"
+	}
+
+	"Notify_SpechudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"ro"		"{1} HUD (Spectatori): {2}"
+	}
+
+	"Notify_SpechudStateOn"
+	{
+		"ro"		"[{olive}HUD{default}] Spectatori: {blue}Activat{default}"
+	}
+
+	"Notify_SpechudStateOff"
+	{
+		"ro"		"[{olive}HUD{default}] Spectatori: {red}Dezactivat{default}"
+	}
+
+	"Notify_TankhudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"ro"		"{1} Tank HUD: {2}"
+	}
+
+	"Notify_TankhudStateOn"
+	{
+		"ro"		"[{olive}HUD{default}] Tank: {blue}Activat{default}"
+	}
+
+	"Notify_TankhudStateOff"
+	{
+		"ro"		"[{olive}HUD{default}] Tank: {red}Dezactivat{default}"
+	}
+
+	"Notify_SpechudUsage"
+	{
+		"ro"		"[{olive}HUD{default}] Spectatori (Activat / Dezactivat): {green}!spechud{default}"
+	}
+
+	"Notify_TankhudUsage"
+	{
+		"ro"		"[{olive}HUD{default}] Tank (Activat / Dezactivat): {green}!tankhud{default}"
+	}
+
+	"Spechud_SurvivorsScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ro"		"->1. Supraviețuitori [{1}/{2}]"
+	}
+
+	"Spechud_SurvivorsVersusLive"
+	{
+		"#format"	"{1:i}"
+		"ro"		"->1. Supraviețuitori [{1}]"
+	}
+
+	"Spechud_SurvivorsVersus"
+	{
+		"#format"	"{1:i}"
+		"ro"		"->1. Supraviețuitori [{1}]"
+	}
+
+	"Spechud_InfectedScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ro"		"->2. Infectați [{1}/{2}]"
+	}
+
+	"Spechud_InfectedVersus"
+	{
+		"#format"	"{1:i}"
+		"ro"		"->2. Infectați [{1}]"
+	}
+
+	"Spechud_TankHeader"
+	{
+		"ro"		"->3. Tank"
+	}
+
+	"Spechud_GameRoundScavenge"
+	{
+		"#format"	"{1:s},{2:i}"
+		"ro"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_GameRoundVersus"
+	{
+		"#format"	"{1:s},{2:i}"
+		"ro"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_BestOf"
+	{
+		"#format"	"{1:i}"
+		"ro"		"BO{1}"
+	}
+
+	"Spechud_NoSI"
+	{
+		"ro"		"SI — Niciuna activă"
+	}
+
+	"Spechud_ServerHeader"
+	{
+		"#format"	"{1:s},{2:i},{3:i},{4:i}"
+		"ro"		"Server: {1} [Locuri {2}/{3} | {4}T]"
+	}
+
+	"Spechud_AccumulatedTime"
+	{
+		"ro"		"> Timp acumulat"
+	}
+
+	"Spechud_OpponentDuration"
+	{
+		"ro"		"> Durata oponentului"
+	}
+
+	"Spechud_TankHudTitle"
+	{
+		"#format"	"{1:s}"
+		"ro"		"{1} :: Tank HUD"
+	}
+
+	"Spechud_ControlPlayer"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ro"		"Control : {1} ({2})"
+	}
+
+	"Spechud_ControlAI"
+	{
+		"#format"	"{1:s}"
+		"ro"		"Control : AI ({1})"
+	}
+
+	"Spechud_HealthDead"
+	{
+		"ro"		"Viață  : Mort"
+	}
+
+	"Spechud_HealthValue"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ro"		"Viață  : {1} / {2}%"
+	}
+
+	"Spechud_FrustrationValue"
+	{
+		"#format"	"{1:i}"
+		"ro"		"Control : {1}%"
+	}
+
+	"Spechud_FrustrationAI"
+	{
+		"ro"		"Control : AI"
+	}
+
+	"Spechud_NetworkValue"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"ro"		"Rețea: {1}ms / lerp {2:.0f}"
+	}
+
+	"Spechud_NetworkValueNoLerp"
+	{
+		"#format"	"{1:i}"
+		"ro"		"Rețea: {1}ms"
+	}
+
+	"Spechud_NetworkAI"
+	{
+		"ro"		"Rețea: AI"
+	}
+
+	"Spechud_OnFireValue"
+	{
+		"#format"	"{1:i}"
+		"ro"		"În flăcări : {1}s"
+	}
+
+	"Spechud_SurvivorHanging"
+	{
+		"#format"	"{1:s},{2:i}"
+		"ro"		"{1}: <{2}HP@Atârnă de margine>"
+	}
+
+	"Spechud_SurvivorIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s},{5:i}"
+		"ro"		"{1}: <{2}HP@{3}> [{4} {5}]"
+	}
+
+	"Spechud_SurvivorBleeding"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"ro"		"{1}: {2}HP{3} [{4}]"
+	}
+
+	"Spechud_SurvivorBleedingIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"ro"		"{1}: {2}HP ({3}) [{4}]"
+	}
+
+	"Spechud_InfectedDead"
+	{
+		"#format"	"{1:s}"
+		"ro"		"{1}: Mort"
+	}
+
+	"Spechud_InfectedDeadSpawn"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ro"		"{1}: Mort ({2})"
+	}
+
+	"Spechud_InfectedGhostHealth"
+	{
+		"#format"	"{1:s},{2:s},{3:i}"
+		"ro"		"{1}: {2} (Ghost@{3}HP)"
+	}
+
+	"Spechud_InfectedGhost"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ro"		"{1}: {2} (Ghost)"
+	}
+
+	"Spechud_CooldownSuffix"
+	{
+		"#format"	"{1:i}"
+		"ro"		"{1}s"
+	}
+
+	"Spechud_InfectedOnFire"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"ro"		"{1}: {2} ({3}HP) [În flăcări]{4}"
+	}
+
+	"Spechud_InfectedAlive"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"ro"		"{1}: {2} ({3}HP){4}"
+	}
+
+	"Spechud_HybridStats"
+	{
+		"#format"	"{1:d},{2:.0f},{3:d},{4:.0f},{5:d},{6:.0f}"
+		"ro"		"> HB: {1} <{2:.0f}%%> | DB: {3} <{4:.0f}%%> | Pastile: {5} <{6:.0f}%%>"
+	}
+
+	"Spechud_HybridLegacyStats"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"ro"		"> HB: {1} <{2:.0f}%%>"
+	}
+
+	"Spechud_BonusValue"
+	{
+		"#format"	"{1:d},{2:.1f}"
+		"ro"		"> Bonus: {1} <{2:.1f}%%>"
+	}
+
+	"Spechud_DistanceValue"
+	{
+		"#format"	"{1:d}"
+		"ro"		"> Distanţa: {1}"
+	}
+
+	"Spechud_BossFlowTank"
+	{
+		"#format"	"{1:s}"
+		"ro"		"Tank: {1}"
+	}
+
+	"Spechud_BossFlowWitch"
+	{
+		"#format"	"{1:s}"
+		"ro"		"Witch: {1}"
+	}
+
+	"Spechud_BossFlowCurrent"
+	{
+		"#format"	"{1:i}"
+		"ro"		"Progres: {1}%"
+	}
+
+	"Spechud_BossFlowStatic"
+	{
+		"ro"		"Fix"
+	}
+
+	"Spechud_BossFlowEvent"
+	{
+		"ro"		"Eveniment"
+	}
+
+	"Spechud_TankSelection"
+	{
+		"#format"	"{1:s}"
+		"ro"		"Tank: {1}"
+	}
+
+	"Spechud_NextStats"
+	{
+		"#format"	"{1:i},{2:i},{3:i}"
+		"ro"		"> Permanent: {1} | Temporar: {2} | Pastile: {3}"
+	}
+
+	"Spechud_SurvivorDead"
+	{
+		"#format"	"{1:s}"
+		"ro"		"{1}: Mort"
+	}
+
+	"Spechud_Spawning"
+	{
+		"ro"		"Apare…"
+	}
+
+	"Spechud_TankPassNative"
+	{
+		"ro"		"Fără transfer"
+	}
+
+	"Spechud_TankPass1"
+	{
+		"ro"		"Transfer #1"
+	}
+
+	"Spechud_TankPass2"
+	{
+		"ro"		"Transfer #2"
+	}
+
+	"Spechud_TankPass3"
+	{
+		"ro"		"Transfer #3"
+	}
+
+	"Spechud_TankPassN"
+	{
+		"#format"	"{1:i}"
+		"ro"		"Transfer #{1}"
+	}
+
+	"Spechud_Ordinal1"
+	{
+		"ro"		"Incap 1"
+	}
+
+	"Spechud_Ordinal2"
+	{
+		"ro"		"Incap 2"
+	}
+}

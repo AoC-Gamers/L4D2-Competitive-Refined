@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"fr"		"{blue}[{default}ItemSwitch{blue}] {default}Passez à l'arme au corps à corps: {blue}Désactivé"
+	}
+
+	"SwitchOn"
+	{
+		"fr"		"{blue}[{default}ItemSwitch{blue}] {default}Passez à l'arme au corps à corps: {blue}Activé"
+	}
+}

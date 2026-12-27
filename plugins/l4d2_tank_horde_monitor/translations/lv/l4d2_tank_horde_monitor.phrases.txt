@@ -1,0 +1,32 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lv"		"<{olive}Orda{default}>"
+	}
+
+	"TankPlay"
+	{
+		"lv"		"Tank — {blue}Horde pārtraukta{default}. Distance līdz horda atgriežas: {blue}%0.1f%%{default}."
+	}
+
+	"UntilHordeStarts"
+	{
+		"lv"		"Distance līdz horde sāk: {blue}%0.1f%%{default}…"
+	}
+
+	"HordeResumed"
+	{
+		"lv"		"{blue}Horda ir atgriezies{default} ({green}%i%%{default}). Turpinājums padara to spēcīgāku."
+	}
+
+	"HordeStrength"
+	{
+		"lv"		"Hordas spēks: {green}%i%%{default}…"
+	}
+
+	"HordeVeryStrength"
+	{
+		"lv"		"{red}Izdzīvojušie ir aizbraukuši pārāk tālu{default}. Hordas spēks: {green}100%%{default}!"
+	}
+}

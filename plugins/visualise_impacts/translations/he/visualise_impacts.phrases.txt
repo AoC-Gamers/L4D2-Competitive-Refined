@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"he"		"[Info] נקי סימני פגיעה ישנים בקונסולה: r_removedecals"
+	}
+}

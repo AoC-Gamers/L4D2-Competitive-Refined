@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"tr"		"Tur {orange}{1}{default} ({blue}İlk yarı{default}): {orange}{2} Benzin bidonları {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"tr"		"Tur {orange}{1}{default} ({red}İkinci yarı{default}): {orange}{2} Benzin bidonları {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"tr"		"Tur {orange}{1}{default} ({blue}İlk yarı{default}): {orange}{2} Benzin bidonları {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"tr"		"Tur {orange}{1}{default} ({red}İkinci yarı{default}): {orange}{2} Benzin bidonları {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"tr"		"Tur bitti: {blue}Hayatta kalanlar daha kısa sürede rakip takımın skoruna denk geldi{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"tr"		"Tur bitti: {blue}Hayatta kalanlar rakip takımın skorunu zamanında karşılayamadılar{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"tr"		"Tur bitti: {blue}Hayatta kalanlar daha uzun sürdü ya da enfekte olanlar önceki turda puan alamadı{default}."
+	}
+}

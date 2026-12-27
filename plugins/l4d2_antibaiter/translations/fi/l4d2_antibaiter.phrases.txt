@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"HordeIncoming"
+	{
+		"fi"		"{blue}[{default}Anti-baiter{blue}]{default} Valmistautukaa hordalle!"
+	}
+}

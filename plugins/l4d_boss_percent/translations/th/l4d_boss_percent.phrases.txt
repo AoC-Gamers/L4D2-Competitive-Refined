@@ -1,0 +1,107 @@
+"Phrases"
+{
+	"TagTank"
+	{
+		"th"		"<{olive}Tank{default}>"
+	}
+
+	"TagWitch"
+	{
+		"th"		"<{olive}Witch{default}>"
+	}
+
+	"TagCurrent"
+	{
+		"th"		"<{olive}ความคืบหน้า{default}>"
+	}
+
+	"Current"
+	{
+		"th"		"{green}%d%%{default}"
+	}
+
+	"CurrentUnavailable"
+	{
+		"th"		"ไม่สามารถใช้ได้"
+	}
+
+	"NoWitch"
+	{
+		"th"		"ไม่มี"
+	}
+
+	"TrainTankStatic"
+	{
+		"th"		"คงที่"
+	}
+
+	"BrideWitchStatic"
+	{
+		"th"		"คงที่"
+	}
+
+	"WitchValues"
+	{
+		"th"		"Witch: %s"
+	}
+
+	"TankValues"
+	{
+		"th"		"Tank: %s"
+	}
+
+	"TankOn"
+	{
+		"th"		"Tank: %d%%"
+	}
+
+	"WitchOn"
+	{
+		"th"		"Witch: %d%%"
+	}
+
+	"Disabled"
+	{
+		"th"		"ปิด"
+	}
+
+	"StaticSpawn"
+	{
+		"th"		"คงที่"
+	}
+
+	"None"
+	{
+		"th"		"ไม่มี"
+	}
+
+	"TankDisabled"
+	{
+		"th"		"Tank: ปิด"
+	}
+
+	"TankStatic"
+	{
+		"th"		"Tank: คงที่"
+	}
+
+	"TankNone"
+	{
+		"th"		"Tank: ไม่มี"
+	}
+
+	"WitchDisabled"
+	{
+		"th"		"Witch: ปิด"
+	}
+
+	"WitchStatic"
+	{
+		"th"		"Witch: คงที่"
+	}
+
+	"WitchNone"
+	{
+		"th"		"Witch: ไม่มี"
+	}
+}

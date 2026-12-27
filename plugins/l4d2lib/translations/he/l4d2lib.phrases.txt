@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"he"		"[MI] MapInfo: לא זמין."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"he"		"[MI] עדכון: {1}."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"he"		"[MI] לא ניתן להציל: {1}."
+	}
+
+	"PositionInGame"
+	{
+		"he"		"הפקודה הזאת שומרת את המיקום שלך."
+	}
+
+	"PointLocation"
+	{
+		"he"		"[MI] ללכת לקופסאות עזרה ראשונה ולציין את סוג המיקום: start_point / end_point"
+	}
+
+	"StartDistance"
+	{
+		"he"		"[MI] להזיז כמה צעדים מרחק ערכות עזרה ראשונה ולחזור על הפקודה להגדיר את המרחק (start_dist)."
+	}
+
+	"EndDistance"
+	{
+		"he"		"[MI] לכו לנקודה הרחוקה ביותר בחדר הבטוח וחזרו את הפקודה להגדיר את המרחק (end_dist)."
+	}
+
+	"PointType"
+	{
+		"he"		"ציין את סוג המיקום: start_point, end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"he"		"[MI] לכו לנקודה הרחוקה ביותר בחדר הבטוח וחזרו את הפקודה להגדיר את המרחק (start_extra_dist)."
+	}
+}

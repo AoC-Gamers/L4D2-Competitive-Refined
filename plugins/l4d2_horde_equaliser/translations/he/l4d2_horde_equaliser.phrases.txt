@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"he"		"<{olive}נחיל{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"he"		"{red}לא נותרו נגועים נפוצים{default}!"
+	}
+
+	"CommonRemaining"
+	{
+		"he"		"נגועים רגילים: {red}%i{default}"
+	}
+
+	"FiniteEventStarted"
+	{
+		"he"		"{blue}חבורה מוגבלת{default}: {olive}%i{default} CI. דחוף קדימה או לחכות שזה ייגמר!"
+	}
+}

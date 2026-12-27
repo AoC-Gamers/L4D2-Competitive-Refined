@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"it"		"[{olive}!{default}]"
+	}
+
+	"WrongTeamDuringOrganization"
+	{
+		"it"		"{green}Le squadre si stanno formando{default}. Rimani in modalità spettatore."
+	}
+
+	"TeamsOrganizationFinished"
+	{
+		"it"		"{green}Il tempo per organizzare le squadre è scaduto{default}."
+	}
+
+	"WaitingForSurvivorsList"
+	{
+		"it"		"Giocatori mancanti ({blue}Sopravvissuti{default}): {blue}%s{default}."
+	}
+
+	"WaitingForInfectedList"
+	{
+		"it"		"Giocatori mancanti ({red}Infetti{default}): {red}%s{default}."
+	}
+
+	"MissingSurvivorsAfterOrganization"
+	{
+		"it"		"Giocatori ancora mancanti ({blue}Sopravvissuti{default}): {blue}%s{default}."
+	}
+
+	"MissingInfectedAfterOrganization"
+	{
+		"it"		"Giocatori ancora mancanti ({red}Infetti{default}): {red}%s{default}."
+	}
+}

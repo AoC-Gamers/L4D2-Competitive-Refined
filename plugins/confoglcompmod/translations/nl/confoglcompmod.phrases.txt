@@ -1,0 +1,90 @@
+"Phrases"
+{
+	"ModeLoading"
+	{
+		"nl"		"Confogl: Spelmodus — Laden. Maak over een paar seconden opnieuw verbinding."
+	}
+
+	"MatchLoaded"
+	{
+		"nl"		"{blue}[{default}Confogl{blue}]{default} Spelmodus geladen!"
+	}
+
+	"ChangingMap"
+	{
+		"#format"	"{1:s}"
+		"nl"		"{blue}[{default}Confogl{blue}]{default} Map: {green}{1}{default}!"
+	}
+
+	"RestartingMap"
+	{
+		"nl"		"{blue}[{default}Confogl{blue}]{default} Map wordt opnieuw gestart!"
+	}
+
+	"ManagerRequired"
+	{
+		"nl"		"{blue}[{default}Confogl{blue}]{default} Vereist om de spelmodus te laden of te wijzigen: {olive}plugin_manager.smx{default}."
+	}
+
+	"MatchUnloaded"
+	{
+		"nl"		"{blue}[{default}Confogl{blue}]{default} Spelmodus uitgeschakeld!"
+	}
+
+	"LoadingProfile"
+	{
+		"#format"	"{1:s}"
+		"nl"		"{blue}[{default}Confogl{blue}]{default} Laden '{olive}{1}{default}'."
+	}
+
+	"ProfileUsage"
+	{
+		"nl"		"[Confogl] Specificeer een configuratie en eventueel een kaart."
+	}
+
+	"ProfileNotFound"
+	{
+		"#format"	"{1:s}"
+		"nl"		"[Confogl] Configuratie niet gevonden: {1}"
+	}
+
+	"MapNotFound"
+	{
+		"#format"	"{1:s}"
+		"nl"		"[Confogl] Kaart niet gevonden: {1}"
+	}
+
+	"LobbyUnreserved"
+	{
+		"nl"		"[Confogl] Lobby reservering geannuleerd."
+	}
+
+	"TrackingInactive"
+	{
+		"nl"		"[Confogl] Servervariabele monitoring uitgeschakeld."
+	}
+
+	"TrackedCount"
+	{
+		"#format"	"{1:d}"
+		"nl"		"[Confogl] Geforceerde serverinstellingen (CVars: {1})"
+	}
+
+	"TrackedValues"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"nl"		"[Confogl] CVar: {1} | Vereiste waarde: {2} | Huidige waarde: {3}"
+	}
+
+	"MoreCVars"
+	{
+		"#format"	"{1:s},{2:d}"
+		"nl"		"[Confogl] Toon meer serverinstellingen: {1} {2}"
+	}
+
+	"TrackedChanged"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"nl"		"{blue}[{default}Confogl{blue}]{default} Serverinstellingen gewijzigd: {green}{1}{default} ({blue}{2}{default} → {blue}{3}{default})"
+	}
+}

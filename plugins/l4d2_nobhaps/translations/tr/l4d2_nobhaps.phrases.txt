@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"BhopAll"
+	{
+		"tr"		"BHop: Herkese izin veriliyor!"
+	}
+
+	"SurvivorsAllowed"
+	{
+		"tr"		"BHop (Hayatta Kalanlar): Açık"
+	}
+
+	"SurvivorsBlocked"
+	{
+		"tr"		"BHop (Hayatta Kalanlar): Kapalı"
+	}
+
+	"InfectedAllowed"
+	{
+		"#format"	"{1:s}"
+		"tr"		"[Enfekteler] BHop ({1}): Açık"
+	}
+
+	"InfectedBlocked"
+	{
+		"#format"	"{1:s}"
+		"tr"		"[Enfekteler] BHop ({1}): Kapalı"
+	}
+}

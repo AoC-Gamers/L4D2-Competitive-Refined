@@ -1,0 +1,34 @@
+"Phrases"
+{
+	"CoopSlot"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ro"		"[Tankifier] Coop · Tank #{1} | Pragul: {2}"
+	}
+
+	"NoCoopDecision"
+	{
+		"ro"		"[Tankifier] Coop · Tank — Nici o decizie în așteptare"
+	}
+
+	"ProfilerUsage"
+	{
+		"ro"		"[SM] Utilizare: sm_tank_witch_debug_profiler <Repetări>"
+	}
+
+	"RulesReloaded"
+	{
+		"ro"		"[Tankifier] Reguli reîncărcate pentru următoarea ajustare (flow)."
+	}
+
+	"RulesMissing"
+	{
+		"ro"		"[Tankifier] Versus — Nu au fost încărcate reguli personalizate."
+	}
+
+	"CoopRoster"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:d},{9:d}"
+		"ro"		"[Tankifier] Jucători {1}, Indicele {2}. Următorul: {3}{4}{5} (După Tank {6}{7}{8}), Pragul: {9}"
+	}
+}

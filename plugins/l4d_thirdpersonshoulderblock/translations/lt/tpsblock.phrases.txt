@@ -1,0 +1,27 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"[{green}!{default}]"
+	}
+
+	"Cvar_Invalid"
+	{
+		"lt"		"Komanda (Negaliojantis / protected): {olive}c_thirdpersonshoulder{default}."
+	}
+
+	"Cvar_Value1"
+	{
+		"lt"		"Norėdami žaisti, įveskite tai į konsolę: {olive}c_thirdpersonshoulder 0{default}."
+	}
+
+	"Cvar_Invalid_Nocolor"
+	{
+		"lt"		"Komanda (Negaliojantis / protected): c_thirdpersonshoulder."
+	}
+
+	"Cvar_Value1_Nocolor"
+	{
+		"lt"		"Norėdami žaisti, įveskite tai į konsolę: c_thirdpersonshoulder 0."
+	}
+}

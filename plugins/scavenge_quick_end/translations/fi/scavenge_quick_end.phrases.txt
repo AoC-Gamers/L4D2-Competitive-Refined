@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"fi"		"Kierros {orange}{1}{default} ({blue}1. puolisko{default}): {orange}{2} Bensakanisterit {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"fi"		"Kierros {orange}{1}{default} ({red}2. puolisko{default}): {orange}{2} Bensakanisterit {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"fi"		"Kierros {orange}{1}{default} ({blue}1. puolisko{default}): {orange}{2} Bensakanisterit {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"fi"		"Kierros {orange}{1}{default} ({red}2. puolisko{default}): {orange}{2} Bensakanisterit {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"fi"		"Kierros päättyi: {blue}Selviytyjät vastasivat vastustajien pisteitä lyhyessä ajassa{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"fi"		"Kierros päättyi: {blue}Selviytyjät eivät onnistuneet ottamaan vastustajien pisteitä ajoissa{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"fi"		"Kierros päättyi: {blue}Selviytyjät elivät pidempään tai tartunnan saaneet eivät saaneet pistettä edellisessä kierroksessa{default}."
+	}
+}

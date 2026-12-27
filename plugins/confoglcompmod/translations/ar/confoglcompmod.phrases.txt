@@ -1,0 +1,90 @@
+"Phrases"
+{
+	"ModeLoading"
+	{
+		"ar"		"Confogl: نمط اللعب — جارٍ التحميل. أعد الاتصال بعد بضع ثوانٍ."
+	}
+
+	"MatchLoaded"
+	{
+		"ar"		"{blue}[{default}Confogl{blue}]{default} تم تحميل نمط اللعب!"
+	}
+
+	"ChangingMap"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{blue}[{default}Confogl{blue}]{default} الخريطة: {green}{1}{default}!"
+	}
+
+	"RestartingMap"
+	{
+		"ar"		"{blue}[{default}Confogl{blue}]{default} جارٍ إعادة تشغيل الخريطة!"
+	}
+
+	"ManagerRequired"
+	{
+		"ar"		"{blue}[{default}Confogl{blue}]{default} مطلوب لتحميل أو تغيير وضع اللعبة: {olive}plugin_manager.smx{default}."
+	}
+
+	"MatchUnloaded"
+	{
+		"ar"		"{blue}[{default}Confogl{blue}]{default} تم إيقاف نمط اللعب!"
+	}
+
+	"LoadingProfile"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{blue}[{default}Confogl{blue}]{default} جارٍ التحميل '{olive}{1}{default}'."
+	}
+
+	"ProfileUsage"
+	{
+		"ar"		"[Confogl] تحديد تكوين وخريطة اختيارية."
+	}
+
+	"ProfileNotFound"
+	{
+		"#format"	"{1:s}"
+		"ar"		"[Confogl] لا يوجد تكوين: {1}"
+	}
+
+	"MapNotFound"
+	{
+		"#format"	"{1:s}"
+		"ar"		"[Confogl] الخريطة غير موجودة: {1}"
+	}
+
+	"LobbyUnreserved"
+	{
+		"ar"		"[Confogl] تم إلغاء حجز الردهة."
+	}
+
+	"TrackingInactive"
+	{
+		"ar"		"[Confogl] تم تعطيل مراقبة متغير الخادم."
+	}
+
+	"TrackedCount"
+	{
+		"#format"	"{1:d}"
+		"ar"		"[Confogl] إعدادات الخادم القسرية (CVars: {1})"
+	}
+
+	"TrackedValues"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"[Confogl] CVar: {1} | القيمة المطلوبة: {2} | القيمة الحالية: {3}"
+	}
+
+	"MoreCVars"
+	{
+		"#format"	"{1:s},{2:d}"
+		"ar"		"[Confogl] عرض إعدادات الخادم: {1} {2}"
+	}
+
+	"TrackedChanged"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"{blue}[{default}Confogl{blue}]{default} تم تغيير إعدادات الخادم: {green}{1}{default} ({blue}{2}{default} → {blue}{3}{default})"
+	}
+}

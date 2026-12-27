@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"da"		"{1} Denne kommando kan ikke bruges fra serverkonsollen."
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"da"		"{1} {green}Denne kommando er deaktiveret{default}."
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"da"		"{1} Vent venligst: {green}{2}{default} s."
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"da"		"{1} {green}Ingen overlevende fundet{default}."
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"da"		"{1} Brug: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"da"		"{1} Brug: {green}{2}{default} <Overlevende> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"da"		"{1} {green}Overlevende ikke fundet{default}."
+	}
+
+	"InvalidIndex"
+	{
+		"da"		"{green}Invalid overlevingsnummer{default}."
+	}
+
+	"InvalidName"
+	{
+		"da"		"{green}Ugyldigt efterladte navn{default}."
+	}
+
+	"RandomWarp"
+	{
+		"da"		"{green}Teleporter til en tilfældig overlevende{default}!"
+	}
+}

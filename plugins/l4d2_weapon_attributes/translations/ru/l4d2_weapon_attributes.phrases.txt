@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"ru"		"У вас нет доступа к этой команде."
+	}
+
+	"AttributesUsage"
+	{
+		"ru"		"Использование: sm_weapon_attributes [Оружие]."
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"ru"		"{blue}[{default}Melee · {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"ru"		"{blue}[{default}Оружие · {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"ru"		"Недействительное название оружия: {1}."
+	}
+
+	"Damage"
+	{
+		"ru"		"Урон"
+	}
+
+	"Bullets"
+	{
+		"ru"		"Пули"
+	}
+
+	"Clip Size"
+	{
+		"ru"		"Ёмкость магазина"
+	}
+
+	"Default Clip"
+	{
+		"ru"		"Размер журнала по умолчанию"
+	}
+
+	"Bucket"
+	{
+		"ru"		"Слот оружия"
+	}
+
+	"Tier"
+	{
+		"ru"		"Оружие (Tier)"
+	}
+
+	"Max player speed"
+	{
+		"ru"		"Максимальная скорость играющего"
+	}
+
+	"Spread per shot"
+	{
+		"ru"		"Разброс / Выстрел"
+	}
+
+	"Max spread"
+	{
+		"ru"		"Разброс (max)"
+	}
+
+	"Spread decay"
+	{
+		"ru"		"Разброс ↓ / s"
+	}
+
+	"Min ducking spread"
+	{
+		"ru"		"Разброс (min, сидя)"
+	}
+
+	"Min standing spread"
+	{
+		"ru"		"Разброс (min, стоя)"
+	}
+
+	"Min in air spread"
+	{
+		"ru"		"Разброс (min, в воздухе)"
+	}
+
+	"Max movement spread"
+	{
+		"ru"		"Разброс (max, в движении)"
+	}
+
+	"Penetration num layers"
+	{
+		"ru"		"Количество проникших слоев"
+	}
+
+	"Penetration power"
+	{
+		"ru"		"Сила проникновения"
+	}
+
+	"Penetration max dist"
+	{
+		"ru"		"Максимальное расстояние проникновения"
+	}
+
+	"Char penetration max dist"
+	{
+		"ru"		"Максимальное расстояние проникновения через символы"
+	}
+
+	"Range"
+	{
+		"ru"		"Дальность"
+	}
+
+	"Range modifier"
+	{
+		"ru"		"Дальность (×)"
+	}
+
+	"Cycle time"
+	{
+		"ru"		"Время между выстрелами"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"ru"		"Разброс ↕"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"ru"		"Разброс ↔"
+	}
+
+	"Vertical punch"
+	{
+		"ru"		"Отдача ↕"
+	}
+
+	"Horizontal punch"
+	{
+		"ru"		"Отдача ↔"
+	}
+
+	"Gain range"
+	{
+		"ru"		"Дальность (+)"
+	}
+
+	"Reload duration"
+	{
+		"ru"		"Перезарядка · Время"
+	}
+
+	"Tank damage multiplier"
+	{
+		"ru"		"Tank · Умножитель ущерба"
+	}
+
+	"Reload duration multiplier"
+	{
+		"ru"		"Умножитель времени перезагрузки"
+	}
+
+	"Damage flags"
+	{
+		"ru"		"Урон (flags)"
+	}
+
+	"Rumble effect"
+	{
+		"ru"		"Эффект вибрации"
+	}
+
+	"Decapitates"
+	{
+		"ru"		"Может обезглавить"
+	}
+
+	"Refire delay"
+	{
+		"ru"		"Задержка между выстрелами"
+	}
+
+	"Weapon idle time"
+	{
+		"ru"		"Время бездействия оружия"
+	}
+
+	"AttrTrue"
+	{
+		"ru"		"Да"
+	}
+
+	"AttrFalse"
+	{
+		"ru"		"Нет"
+	}
+}

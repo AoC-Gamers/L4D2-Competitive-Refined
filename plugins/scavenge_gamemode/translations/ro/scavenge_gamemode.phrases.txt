@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ro"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"ro"		"Scavenge — Selecția modului dezactivată"
+	}
+
+	"GameMode"
+	{
+		"ro"		"Această comandă este disponibilă doar în Scavenge."
+	}
+
+	"MenuTitle"
+	{
+		"ro"		"Mod de joc:"
+	}
+
+	"ModeNoSupported"
+	{
+		"ro"		"Modul de joc nu este suportat"
+	}
+
+	"Error_InvalidMode"
+	{
+		"ro"		"Erori: Mod de joc invalid"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"ro"		"Modificarea la: {blue}{1}{default}"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"ro"		"Schimbă modul de joc → {1}?"
+	}
+
+	"VoteSpect"
+	{
+		"ro"		"Spectatorii nu pot vota pentru numărul de runde."
+	}
+
+	"VoteInProgress"
+	{
+		"ro"		"Un vot este deja în desfăşurare."
+	}
+
+	"MatchInProgress"
+	{
+		"ro"		"Nu puteţi începe votul în timpul meciului."
+	}
+
+	"Usage"
+	{
+		"ro"		"Utilizare:"
+	}
+
+	"NoAccess"
+	{
+		"ro"		"Nu aveți acces la această comandă."
+	}
+
+	"VotePassed"
+	{
+		"ro"		"Modificarea modului de joc…"
+	}
+}

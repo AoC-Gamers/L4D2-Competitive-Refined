@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"he"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"he"		"קופסת דלק מחוץ לאזור המשחק: {orange}בוער{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"he"		"קופסת דלק מחוץ לאזור המשחק: {orange}בוער{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"he"		"{orange}הגבול הגיע{default}. לא יישרפו יותר פחיות דלק."
+	}
+}

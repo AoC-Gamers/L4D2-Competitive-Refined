@@ -1,0 +1,211 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"[{olive}CallVote{default}]"
+	}
+
+	"ValidClientOnly"
+	{
+		"tr"		"Sadece oyuncular oylama başlatabilir."
+	}
+
+	"TryAgain"
+	{
+		"#format"	"{1:i}"
+		"tr"		"Oy kullanılamıyor {1} s."
+	}
+
+	"ChangeDifficulty"
+	{
+		"#format"	"{1:N},{2:s}"
+		"tr"		"{green}{1}{default} — Oylama: {olive}Zorluğu değiştir{default}: {green}{2}{default}"
+	}
+
+	"ChangeMission"
+	{
+		"#format"	"{1:N},{2:s}"
+		"tr"		"{green}{1}{default} — Oylama: {olive}Seferi değiştir{default}: {green}{2}{default}"
+	}
+
+	"ChangeChapter"
+	{
+		"#format"	"{1:N},{2:s}"
+		"tr"		"{green}{1}{default} — Oylama: {olive}Bölüm değiştir{default}: {green}{2}{default}"
+	}
+
+	"ChangeAllTalk"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"tr"		"{green}{1}{default} Oylama başladı {olive}{2}{default}: {green}{3}{default}"
+	}
+
+	"VoteDisabled"
+	{
+		"tr"		"{red}Bu oylama türü devre dışı{default}."
+	}
+
+	"SourceTVKick"
+	{
+		"tr"		"{olive}SourceTV{default}: {red}Bu bot sunucudan kaldırılamaz{default}."
+	}
+
+	"BotKick"
+	{
+		"tr"		"{red}Sunucudan botları kaldıramazsınız{default}."
+	}
+
+	"KickSelf"
+	{
+		"tr"		"{red}Kendini sunucudan atamazsın{default}."
+	}
+
+	"KickDifferentTeam"
+	{
+		"tr"		"{red}Sadece kendi takımınızdan bir oyuncuyu çıkarmak için oy kullanabilirsiniz{default}."
+	}
+
+	"Immunity"
+	{
+		"tr"		"{red}Bu oyuncuyu sunucudan kaldıramazsınız{default}."
+	}
+
+	"ImmunityTarget"
+	{
+		"#format"	"{1:N}"
+		"tr"		"{1} — {red}Seni sunucudan kaldırmaya çalıştım{default}."
+	}
+
+	"SpecVote"
+	{
+		"tr"		"{olive}Seyirciler oylama başlatamaz{default}."
+	}
+
+	"SameDifficulty"
+	{
+		"tr"		"Zorluk zaten bu seviyeye ayarlandı"
+	}
+
+	"VoteCastAnon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{olive}{1}{default}: {2}"
+	}
+
+	"VoteCast"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"tr"		"{green}{1}{default} ({olive}{2}{default}): {3}"
+	}
+
+	"InvalidTarget"
+	{
+		"tr"		"Çekilmek için seçilen geçersiz oyuncu"
+	}
+
+	"VoteNotAllowedInGameMode"
+	{
+		"tr"		"Oylama bu oyun modunda devre dışı bırakıldı"
+	}
+
+	"KickVote"
+	{
+		"#format"	"{1:N},{2:N}"
+		"tr"		"{green}{1}{default} — Oylama: {olive}Sunucudan at:{default} {green}{2}{default}"
+	}
+
+	"RestartVote"
+	{
+		"#format"	"{1:N},{2:s}"
+		"tr"		"{green}{1}{default} — Oylama: {olive}{2}{default}"
+	}
+
+	"LobbyVote"
+	{
+		"#format"	"{1:N}"
+		"tr"		"{green}{1}{default} — Oylama: {olive}Lobide geri dön{default}"
+	}
+
+	"AllTalkLabel"
+	{
+		"tr"		"AllTalk (Açık / Kapalı)"
+	}
+
+	"StateEnabled"
+	{
+		"tr"		"Açık"
+	}
+
+	"StateDisabled"
+	{
+		"tr"		"Kapalı"
+	}
+
+	"RestartCampaignLabel"
+	{
+		"tr"		"Kampanyayı yeniden başlat"
+	}
+
+	"RestartRoundLabel"
+	{
+		"tr"		"Dönemi yeniden başlat"
+	}
+
+	"RestartChapterLabel"
+	{
+		"tr"		"Bölümü Yeniden Başlat"
+	}
+
+	"RestartGameLabel"
+	{
+		"tr"		"Oyunu yeniden başlat"
+	}
+
+	"TeamSurvivor"
+	{
+		"tr"		"Hayatta kalmış"
+	}
+
+	"TeamInfected"
+	{
+		"tr"		"Enfekteler"
+	}
+
+	"TeamSpectator"
+	{
+		"tr"		"İzleyici"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"tr"		"{1} | Kurulum modu: {2} | API sürümü: {3}"
+	}
+
+	"LocalizerStart"
+	{
+		"tr"		"Dil dosyalarını dönüştür…"
+	}
+
+	"LocalizerWait"
+	{
+		"tr"		"Sunucu kısa süreliğine dondurulabilir."
+	}
+
+	"LocalizerOnce"
+	{
+		"tr"		"Bu sadece bir kere olur."
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"tr"		"İşlem yapılacak dosyalar: {1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"tr"		"Çözülmüş [{1}/{2}]: {3}"
+	}
+}

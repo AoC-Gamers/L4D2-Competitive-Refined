@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"bg"		"[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"bg"		"{red}Tank{default} — Контрол (убежище): {green}↓{default}."
+	}
+
+	"KeepFrustration"
+	{
+		"bg"		"{red}Tank{default} — Контрол (убежище): {green}⏸{default}."
+	}
+}

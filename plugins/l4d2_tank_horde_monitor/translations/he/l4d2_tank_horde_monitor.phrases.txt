@@ -1,0 +1,32 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"he"		"<{olive}נחיל{default}>"
+	}
+
+	"TankPlay"
+	{
+		"he"		"Tank — {blue}ההורדה עצרה{default}. מרחק עד שהרכב יחזור: {blue}%0.1f%%{default}."
+	}
+
+	"UntilHordeStarts"
+	{
+		"he"		"מרחק עד שהרכב יתחיל: {blue}%0.1f%%{default}…"
+	}
+
+	"HordeResumed"
+	{
+		"he"		"{blue}הלהקה חזרה{default} ({green}%i%%{default}). ההתקדמות מחזקת אותה."
+	}
+
+	"HordeStrength"
+	{
+		"he"		"כוח ההורדה: {green}%i%%{default}…"
+	}
+
+	"HordeVeryStrength"
+	{
+		"he"		"{red}הניצולים התקדמו רחוק מדי{default}. כוח ההורדה: {green}100%%{default}!"
+	}
+}

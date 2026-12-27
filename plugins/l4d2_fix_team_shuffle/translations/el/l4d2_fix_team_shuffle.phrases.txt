@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"el"		"[{olive}!{default}]"
+	}
+
+	"WrongTeamDuringOrganization"
+	{
+		"el"		"{green}Οι ομάδες σχηματίζονται{default}. Μείνετε σε κατάσταση θεατή."
+	}
+
+	"TeamsOrganizationFinished"
+	{
+		"el"		"{green}Ο χρόνος για την οργάνωση των ομάδων έχει λήξει{default}."
+	}
+
+	"WaitingForSurvivorsList"
+	{
+		"el"		"Λείπουν παίκτες ({blue}Επιζώντες{default}): {blue}%s{default}."
+	}
+
+	"WaitingForInfectedList"
+	{
+		"el"		"Λείπουν παίκτες ({red}Μολυσμένοι{default}): {red}%s{default}."
+	}
+
+	"MissingSurvivorsAfterOrganization"
+	{
+		"el"		"Οι παίκτες εξακολουθούν να λείπουν ({blue}Επιζώντες{default}): {blue}%s{default}."
+	}
+
+	"MissingInfectedAfterOrganization"
+	{
+		"el"		"Οι παίκτες εξακολουθούν να λείπουν ({red}Μολυσμένοι{default}): {red}%s{default}."
+	}
+}

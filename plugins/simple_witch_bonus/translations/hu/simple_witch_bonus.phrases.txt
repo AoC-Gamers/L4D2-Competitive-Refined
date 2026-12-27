@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"WitchBonus"
+	{
+		"#format"	"{1:d}"
+		"hu"		"Witch — A vágásért juttatott pontok: {olive}{1}{default}!"
+	}
+}

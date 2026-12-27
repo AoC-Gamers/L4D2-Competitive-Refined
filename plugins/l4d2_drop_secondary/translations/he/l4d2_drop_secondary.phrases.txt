@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"he"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}טעות{default} — לא הצליח לזהות את התסריט של הנשק. לדווח על זה לכותב התוסף."
+	}
+}

@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"it"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"it"		"{blue}Uso{default}"
+	}
+
+	"NoSnoop"
+	{
+		"it"		"Tank — {red}Non spiare l'altra squadra{default}!"
+	}
+
+	"BecomeSpectator"
+	{
+		"it"		"{teamcolor}%N{default} → Spettatori!"
+	}
+
+	"WhileCapped"
+	{
+		"it"		"{red}Non è possibile passare in modalità spettatore mentre si è bloccati{default}!"
+	}
+
+	"FixBot"
+	{
+		"it"		"{teamcolor}%N{default} — Aggiustare il numero di bot"
+	}
+
+	"FixBotConsole"
+	{
+		"it"		"Console: {red}Aggiustare il numero di bot{default}"
+	}
+
+	"ValidTeams"
+	{
+		"it"		"Squadra: %d = Spettatori, %d = Sopravvissuti, %d = Infetti"
+	}
+
+	"CouldNotSwitched"
+	{
+		"it"		"{teamcolor}%N{default} — Non è possibile cambiare squadra. La squadra è piena o non c'è bot da sostituire."
+	}
+
+	"SwapTargets"
+	{
+		"it"		"<Giocatore1> <Giocatore2> ... <GiocatoreN>"
+	}
+
+	"SwapTeam"
+	{
+		"it"		"<Numero di squadra>"
+	}
+}

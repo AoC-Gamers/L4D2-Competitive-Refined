@@ -1,5 +1,9 @@
 # Player Management Plugin changelog
 
+## 7.1.9 — 2026-12-26
+
+- Add 27 languages for all 11 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 7.1.8 — 2026-12-26
 
 - Translate swap command arguments and team numbers. Install the updated translations with the plugin.

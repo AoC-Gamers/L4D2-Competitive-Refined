@@ -1,0 +1,31 @@
+"Phrases"
+{
+	"RoundExtra"
+	{
+		"#format"	"{1:i}"
+		"vi"		"Vòng {olive}{1}{default} — Tiền thưởng bổ sung"
+	}
+
+	"CurrentExtra"
+	{
+		"vi"		"Tiền thưởng (+)"
+	}
+
+	"DefibPenalty"
+	{
+		"#format"	"{1:d}"
+		"vi"		" (- {green}{1}{default} Hình phạt máy chống rung)"
+	}
+
+	"ExtraSet"
+	{
+		"#format"	"{1:i}"
+		"vi"		"Tiền thưởng bổ sung: {green}{1}{default}"
+	}
+
+	"ExtraChange"
+	{
+		"#format"	"{1:s},{2:i}"
+		"vi"		"Tiền thưởng bổ sung: {1}{green}{2}{default}"
+	}
+}

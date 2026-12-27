@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ReloadTime"
+	{
+		"#format"	"{1:f}"
+		"he"		"[Left4DHooks] Detours — נטען מחדש ({1} s)."
+	}
+}

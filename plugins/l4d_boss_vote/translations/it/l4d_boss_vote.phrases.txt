@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"it"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"it"		"Tank/Witch — Non è possibile votare su questa mappa."
+	}
+
+	"Available"
+	{
+		"it"		"Tank/Witch — La votazione è disponibile solo prima dell'inizio del turno (ReadyUp)."
+	}
+
+	"FirstRound"
+	{
+		"it"		"Tank/Witch — Il voto è disponibile solo nel primo turno della mappa."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"it"		"Tank/Witch — Gli spettatori non possono votare."
+	}
+
+	"CannotBeCalled"
+	{
+		"it"		"Tank/Witch — Votazione attualmente non disponibile."
+	}
+
+	"Usage"
+	{
+		"it"		"Uso: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"it"		"{default}\"{blue}0{default}\" = {olive}Disattivato{default}, \"{blue}-1{default}\" = {olive}Lascia invariato{default}."
+	}
+
+	"Invalid"
+	{
+		"it"		"{olive}Percentuali invalide{default}."
+	}
+
+	"TankStatic"
+	{
+		"it"		"Tank — Il punto di spawn è fisso su questa mappa."
+	}
+
+	"WitchStatic"
+	{
+		"it"		"Witch — Il punto di spawn è fisso su questa mappa."
+	}
+
+	"TankBanned"
+	{
+		"it"		"Tank — {blue}Questa percentuale non è consentita{default}."
+	}
+
+	"WitchBanned"
+	{
+		"it"		"Witch — {blue}Questa percentuale non è consentita{default}."
+	}
+
+	"SetBosses"
+	{
+		"it"		"Punti di spawn — Tank: %s, Witch: %s?"
+	}
+
+	"SetTank"
+	{
+		"it"		"Punti di spawn — Tank: %s, Witch: Disattivato?"
+	}
+
+	"SetOnlyTank"
+	{
+		"it"		"Punto di spawn — Tank: %s?"
+	}
+
+	"SetWitch"
+	{
+		"it"		"Punti di spawn — Tank: Disattivato, Witch: %s?"
+	}
+
+	"SetOnlyWitch"
+	{
+		"it"		"Punto di spawn — Witch: %s?"
+	}
+
+	"SetBossesDisabled"
+	{
+		"it"		"Disattivare (Tank/Witch)?"
+	}
+
+	"SetTankDisabled"
+	{
+		"it"		"Disattivare (Tank)?"
+	}
+
+	"SetWitchDisabled"
+	{
+		"it"		"Disattivare (Witch)?"
+	}
+
+	"OnlyReadyUp"
+	{
+		"it"		"La votazione è disponibile solo prima dell'inizio del turno (ReadyUp)."
+	}
+
+	"SettingBoss"
+	{
+		"it"		"Tank/Witch — Punti di spawn…"
+	}
+
+	"SettingTank"
+	{
+		"it"		"Tank — Punto di spawn…"
+	}
+
+	"SettingWitch"
+	{
+		"it"		"Witch — Punto di spawn…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"it"		"Tank/Witch — Disattivato…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"it"		"Comando non disponibile su questa mappa."
+	}
+
+	"TankSpawnStatic"
+	{
+		"it"		"Tank — Il punto di spawn è fisso su questa mappa."
+	}
+
+	"PercentageInvalid"
+	{
+		"it"		"{blue}Percentuale invalida{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"it"		"{blue}Questa percentuale non è consentita{default}."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"it"		"Tank — Punto di spawn: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"it"		"Witch — Il punto di spawn è fisso su questa mappa."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"it"		"Witch — Punto di spawn: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"VoteInGame"
+	{
+		"it"		"[Boss Vote] Usa questo comando nel gioco."
+	}
+}

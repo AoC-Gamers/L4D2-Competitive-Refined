@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"[{green}!{default}]"
+	}
+
+	"VotingNotEnabled"
+	{
+		"zho"		"回合開始 {olive}40 秒{default}後才能投票。"
+	}
+
+	"NotConsoleVote"
+	{
+		"zho"		"[!] 請先進入遊戲再投票。"
+	}
+
+	"NotSpectatorVote"
+	{
+		"zho"		"{olive}旁觀者{default}不能投票。"
+	}
+}

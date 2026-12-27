@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"RateChange"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:s}"
+		"ar"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — تم تغيير إعدادات الشبكة: {teamcolor}{2}/{3}/{4} {default}→ {teamcolor}{5}/{6}/{7} {olive}{8}"
+	}
+
+	"RateInitial"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d}"
+		"ar"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — إعدادات الشبكة {teamcolor}{2}/{3}/{4}"
+	}
+
+	"RestoreRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ar"		"{default}<{olive}Rates{default}> استعيد إعدادات الشبكة: {teamcolor}{1}/{2}/{3}"
+	}
+
+	"RestoreKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ar"		"استعيد المعدلات السابقة استخدم الأرقام فقط: {1}/{2}/{3}"
+	}
+
+	"RateList"
+	{
+		"ar"		"إعدادات الشبكة"
+	}
+
+	"InvalidRates"
+	{
+		"ar"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — إعدادات الشبكة غير صالحة: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"InvalidChange"
+	{
+		"ar"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — تغيير غير مصرح به لإعدادات الشبكة أثناء اللعب: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateSpectator"
+	{
+		"ar"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ المشاهدون (إعدادات الشبكة غير صالحة): {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateKick"
+	{
+		"ar"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— إزالة لإعدادات الشبكة غير صالحة: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateChangeKick"
+	{
+		"ar"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— تم إزالتها لتغيير إعدادات الشبكة: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"BadDigits"
+	{
+		"ar"		"[غير صالح cmd/upd]"
+	}
+
+	"LowRates"
+	{
+		"ar"		"[منخفض جداً cmd/update/rate]"
+	}
+
+	"ChangeCount"
+	{
+		"#format"	"{1:d},{2:d}"
+		"ar"		"[{1}/{2}]"
+	}
+
+	"AdjustRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ar"		"{default}<{olive}Rates{default}> حدد أسعار الشبكة أعلى {olive}{1}/{2}/{3}"
+	}
+
+	"AdjustRatesDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ar"		"{default}<{olive}Rates{default}> حدد أسعار الشبكة أعلى {olive}{1}/{2}/{3} (استخدم الأرقام فقط)"
+	}
+
+	"AdjustKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ar"		"حدد أسعار الشبكة أعلى {1}/{2}/{3}"
+	}
+
+	"AdjustKickDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"ar"		"حدد أسعار الشبكة أعلى {1}/{2}/{3} (استخدم الأرقام فقط)"
+	}
+}

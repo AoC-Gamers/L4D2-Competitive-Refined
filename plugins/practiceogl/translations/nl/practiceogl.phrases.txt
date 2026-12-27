@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"nl"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"nl"		"Gebruik"
+	}
+
+	"ShowItems"
+	{
+		"nl"		"Controleer uw console voor de lijst met items"
+	}
+
+	"ItemsInfo"
+	{
+		"nl"		"Voorwerp:\nU kunt het voorvoegsel weglaten 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"nl"		"Controleer uw console voor de lijst van geïnfecteerde klassen"
+	}
+
+	"InfectedInfo"
+	{
+		"nl"		"Besmette klassen:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"nl"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"nl"		"Je moet in het spel zijn."
+	}
+
+	"ClientNotInTeam"
+	{
+		"nl"		"Vereist team: Overlevenden."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"nl"		"Heb je ontvangen: {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"nl"		"U kunt de console niet als doel kiezen."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"nl"		"De speler moet in het spel zijn."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"nl"		"Vereist team: Overlevenden."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"nl"		"Ontvangen van de console: {olive}{1}{default}."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"nl"		"Vereist team: Overlevenden."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"nl"		"In het spel: {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"nl"		"<Voorwerp>"
+	}
+
+	"SpawnClass"
+	{
+		"nl"		"<Geïnfecteerden>"
+	}
+}

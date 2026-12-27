@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"de"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"de"		"Runde {orange}{1}{default} ({blue}Erste Hälfte{default}): {orange}{2} Benzinkanister {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"de"		"Runde {orange}{1}{default} ({red}Zweite Hälfte{default}): {orange}{2} Benzinkanister {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"de"		"Runde {orange}{1}{default} ({blue}Erste Hälfte{default}): {orange}{2} Benzinkanister {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"de"		"Runde {orange}{1}{default} ({red}Zweite Hälfte{default}): {orange}{2} Benzinkanister {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"de"		"Rundenende: {blue}Die Überlebenden haben die gegnerische Punktzahl schneller erreicht{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"de"		"Rundenende: {blue}Die Überlebenden haben die gegnerische Punktzahl nicht rechtzeitig erreicht{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"de"		"Rundenende: {blue}Die Überlebenden haben länger durchgehalten oder die Infizierten haben in der letzten Runde keine Punkte erzielt{default}."
+	}
+}

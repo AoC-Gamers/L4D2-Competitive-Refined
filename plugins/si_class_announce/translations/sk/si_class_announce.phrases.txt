@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SI"
+	{
+		"sk"		"SI: "
+	}
+
+	"SpecialInfected"
+	{
+		"sk"		"Špeciálni nakazení: "
+	}
+}

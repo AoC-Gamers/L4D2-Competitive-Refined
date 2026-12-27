@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"no"		"[MI] MapInfo: Ikke tilgjengelig."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"no"		"[MI] Oppdatert: {1}."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"no"		"[MI] Kan ikke lagre: {1}."
+	}
+
+	"PositionInGame"
+	{
+		"no"		"Denne kommandoen lagrer posisjonen din."
+	}
+
+	"PointLocation"
+	{
+		"no"		"[MI] Gå til førstehjelpsutstyr og spesifisere typen plassering: start_point / end_point"
+	}
+
+	"StartDistance"
+	{
+		"no"		"[MI] Flytt et par skritt unna førstehjelpsutstyr og gjenta kommandoen for å sette avstanden (start_dist)."
+	}
+
+	"EndDistance"
+	{
+		"no"		"[MI] Gå til det fjerneste punktet i sikker rom og gjenta kommandoen for å sette avstanden (end_dist)."
+	}
+
+	"PointType"
+	{
+		"no"		"Angi type plassering: start_point, end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"no"		"[MI] Gå til det fjerneste punktet i sikker rom og gjenta kommandoen for å sette avstanden (start_extra_dist)."
+	}
+}

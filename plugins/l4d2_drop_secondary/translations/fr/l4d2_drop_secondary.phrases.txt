@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"MeleeScriptError"
+	{
+		"fr"		"{blue}[{default}L4D2 Drop Secondary{blue}]{default}: {green}Erreur{default} — Je n'ai pas pu identifier le script de l'arme de mêlée."
+	}
+}

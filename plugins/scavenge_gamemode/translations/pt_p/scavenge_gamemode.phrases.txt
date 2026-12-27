@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt_p"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"pt_p"		"A troca de modo no Scavenge está desativada."
+	}
+
+	"GameMode"
+	{
+		"pt_p"		"Este comando só funciona no Scavenge."
+	}
+
+	"MenuTitle"
+	{
+		"pt_p"		"Seleciona o modo:"
+	}
+
+	"ModeNoSupported"
+	{
+		"pt_p"		"Modo atual não compatível"
+	}
+
+	"Error_InvalidMode"
+	{
+		"pt_p"		"Erro: modo inválido"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"Modo alterado para {blue}{1}{default}"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"Mudar o modo para {1}?"
+	}
+
+	"VoteSpect"
+	{
+		"pt_p"		"Espectadores não podem votar na mudança de modo."
+	}
+
+	"VoteInProgress"
+	{
+		"pt_p"		"Já há uma votação em curso"
+	}
+
+	"MatchInProgress"
+	{
+		"pt_p"		"Não é possível iniciar votações durante a partida"
+	}
+
+	"Usage"
+	{
+		"pt_p"		"Uso:"
+	}
+
+	"NoAccess"
+	{
+		"pt_p"		"Não tens acesso a este comando"
+	}
+
+	"VotePassed"
+	{
+		"pt_p"		"A mudar o modo de jogo..."
+	}
+}

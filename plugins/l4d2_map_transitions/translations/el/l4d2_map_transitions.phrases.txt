@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"MapTransition"
+	{
+		"#format"	"{1:s},{2:s}"
+		"el"		"{olive}[MT]{default} Αλλαγή χάρτη: {blue}{1}{default} → {blue}{2}"
+	}
+}

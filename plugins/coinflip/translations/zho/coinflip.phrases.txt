@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"RollDie"
+	{
+		"#format"	"{1:N},{2:d},{3:d}"
+		"zho"		"{default}[{olive}Coinflip{default}] {lightgreen}{1}{default}擲出了{lightgreen}{2}{default}面骰子！\n結果是{green}{3}{default}！"
+	}
+
+	"FlipDelay"
+	{
+		"#format"	"{1:d}"
+		"zho"		"[Coinflip] 別急，請至少等待{1}秒。"
+	}
+
+	"FlipCoin"
+	{
+		"zho"		"{default}[{olive}Coinflip{default}] {lightgreen}%N{default}拋了枚硬幣！\n結果是{green}%t{default}！"
+	}
+
+	"Tails"
+	{
+		"zho"		"反面"
+	}
+
+	"Heads"
+	{
+		"zho"		"正面"
+	}
+}

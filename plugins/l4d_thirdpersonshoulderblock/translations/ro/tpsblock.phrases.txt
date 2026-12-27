@@ -1,0 +1,27 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ro"		"[{green}!{default}]"
+	}
+
+	"Cvar_Invalid"
+	{
+		"ro"		"Comandă (Invalidă / protected): {olive}c_thirdpersonshoulder{default}."
+	}
+
+	"Cvar_Value1"
+	{
+		"ro"		"Pentru a juca, introduce acest lucru în consola: {olive}c_thirdpersonshoulder 0{default}."
+	}
+
+	"Cvar_Invalid_Nocolor"
+	{
+		"ro"		"Comandă (Invalidă / protected): c_thirdpersonshoulder."
+	}
+
+	"Cvar_Value1_Nocolor"
+	{
+		"ro"		"Pentru a juca, introduce acest lucru în consola: c_thirdpersonshoulder 0."
+	}
+}

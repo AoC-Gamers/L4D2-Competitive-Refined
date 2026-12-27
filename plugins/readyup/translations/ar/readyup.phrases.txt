@@ -1,0 +1,179 @@
+"Phrases"
+{
+	"PanelHide"
+	{
+		"ar"		"[{olive}Readyup{default}] {red}تم تعطيل اللوحة{default}"
+	}
+
+	"PanelShow"
+	{
+		"ar"		"[{olive}Readyup{default}] {blue}تم تفعيل اللوحة{default}"
+	}
+
+	"ForceStartAdmin"
+	{
+		"#format"	"{1:N}"
+		"ar"		"[{green}!{default}] {green}بدء القسري{default} — {blue}Admin{default} ({olive}{1}{default})"
+	}
+
+	"VoteInProgress"
+	{
+		"ar"		"[{olive}Readyup{default}] {green}التصويت يجري بالفعل{default}."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"ar"		"[{olive}Readyup{default}] الوقت حتى التصويت القادم: {blue}{1} s{default}."
+	}
+
+	"Player marked unready"
+	{
+		"#format"	"{1:N}"
+		"ar"		"{default}[{green}!{default}] {green}أُلغي العد التنازلي! {default}({teamcolor}{1} {default}— غير جاهز)"
+	}
+
+	"Player switched team"
+	{
+		"#format"	"{1:N}"
+		"ar"		"{default}[{green}!{default}] {green}أُلغي العد التنازلي! {default}({teamcolor}{1} {default}— غيّر الفريق)"
+	}
+
+	"Player disconnected"
+	{
+		"#format"	"{1:N}"
+		"ar"		"{default}[{green}!{default}] {green}أُلغي العد التنازلي! {default}({teamcolor}{1} {default}— انقطع الاتصال)"
+	}
+
+	"Admin aborted"
+	{
+		"#format"	"{1:N}"
+		"ar"		"{default}[{green}!{default}] {green}تم إلغاء البدء القسري! {default}({olive}{1}{default})"
+	}
+
+	"HintReady"
+	{
+		"ar"		"أنت جاهز.\nغير جاهز: !unready / F2"
+	}
+
+	"HintUnready"
+	{
+		"ar"		"أنت غير جاهز.\nجاهز: !ready / F1"
+	}
+
+	"LiveCountdownBegin"
+	{
+		"ar"		"المباراة ستبدأ!\nإلغاء: !unready / F2"
+	}
+
+	"LiveCountdown"
+	{
+		"#format"	"{1:d}"
+		"ar"		"تبدأ المباراة خلال: {1}\nإلغاء: !unready / F2"
+	}
+
+	"LiveCountdownCancelled"
+	{
+		"ar"		"أُلغي العد التنازلي!"
+	}
+
+	"RoundIsLive"
+	{
+		"ar"		"بدأت الجولة!"
+	}
+
+	"InitiateAutoStart"
+	{
+		"ar"		"اللعبة ستبدأ تلقائياً!"
+	}
+
+	"AutoStartCountdown"
+	{
+		"#format"	"{1:d}"
+		"ar"		"تبدأ المباراة خلال: {1}"
+	}
+
+	"AutoStartWaiting"
+	{
+		"ar"		"ينتظر اللاعبين لإنهاء التحميل…"
+	}
+
+	"AutoStartNotEnoughPlayers"
+	{
+		"ar"		"هناك حاجة لمزيد من اللاعبين…"
+	}
+
+	"ReadySlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:s}"
+		"ar"		"▸ الخادم: {1} \n▸ الخانات: {2}/{3}\n▸ Config: {4}"
+	}
+
+	"ReadyPlayers"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"ar"		"▸ الخادم: {1} \n▸ اللاعبون: {2}\n▸ Config: {3}"
+	}
+
+	"ReadyCommands"
+	{
+		"ar"		"▸ الأوامر:"
+	}
+
+	"ReadySurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"ar"		"->{1}. الناجون{2}"
+	}
+
+	"ReadyInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"ar"		"->{1}. المصابون{2}"
+	}
+
+	"ManySpectators"
+	{
+		"#format"	"{1:d}"
+		"ar"		"**الإجمالي: {1}**"
+	}
+
+	"ReadyCaster"
+	{
+		"#format"	"{1:d}"
+		"ar"		"->{1}. Caster"
+	}
+
+	"ReadyCasters"
+	{
+		"#format"	"{1:d}"
+		"ar"		"->{1}. Casters"
+	}
+
+	"ReadySpectator"
+	{
+		"#format"	"{1:d}"
+		"ar"		"->{1}. مشاهد"
+	}
+
+	"ReadySpectators"
+	{
+		"#format"	"{1:d}"
+		"ar"		"->{1}. المشاهدون"
+	}
+
+	"BonesawReady"
+	{
+		"ar"		"BONESAW — جاهز!"
+	}
+
+	"ReadyBossHint"
+	{
+		"ar"		"->3. !voteboss <Tank> <Witch>"
+	}
+
+	"ReadyScoresHint"
+	{
+		"ar"		"->6. !setscores <الناجون> <المصابون>"
+	}
+}

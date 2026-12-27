@@ -1,0 +1,52 @@
+"Phrases"
+{
+	"TagRage"
+	{
+		"ar"		"{red}<{default}Tank Rage{red}>"
+	}
+
+	"Refilled"
+	{
+		"ar"		"{default}({green}%N{default}) {olive}التحكم {red}100％"
+	}
+
+	"RefilledBot"
+	{
+		"ar"		"{olive}التحكم {red}100％"
+	}
+
+	"TagSelection"
+	{
+		"ar"		"{red}<{default}Tank · الاختيار{red}>"
+	}
+
+	"YouBecomeTank"
+	{
+		"ar"		"{green}التالي {default}({red}Tank{default}): أنت!"
+	}
+
+	"BecomeTank"
+	{
+		"ar"		"{red}Tank {default}— التالي: {olive}%N{default}!"
+	}
+
+	"TagControl"
+	{
+		"ar"		"{green}[{olive}Tank Control{green}]"
+	}
+
+	"InvalidTarget"
+	{
+		"ar"		"{default}Tank — النقل فشل لاعب غير صالح"
+	}
+
+	"NoInfected"
+	{
+		"ar"		"{olive}%N {default}— تمرير ✗ (فريق مطلوب: المصابون) (Tank)."
+	}
+
+	"HintText"
+	{
+		"ar"		"التحكم: 100％"
+	}
+}

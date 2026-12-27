@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"RockRange"
+	{
+		"#format"	"{1:s},{2:.2f}"
+		"cze"		"Zbraň: {1} | Dostřel: {2}"
+	}
+
+	"RockHealth"
+	{
+		"#format"	"{1:d}"
+		"cze"		"Kámen HP: {1}%%"
+	}
+}

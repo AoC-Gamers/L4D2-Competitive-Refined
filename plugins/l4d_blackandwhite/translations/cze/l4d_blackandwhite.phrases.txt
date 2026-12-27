@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"LastLife"
+	{
+		"#format"	"{1:s}"
+		"cze"		"{blue}[{default}!{blue}]{default} {olive}{1}{default} — Poslední život (B&W)."
+	}
+
+	"LastLifeHint"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"cze"		"{1} ({2}{3}{4}) — Poslední život (B&W)."
+	}
+}

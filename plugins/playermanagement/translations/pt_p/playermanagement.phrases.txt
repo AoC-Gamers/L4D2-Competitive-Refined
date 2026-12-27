@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt_p"		"{default}[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"pt_p"		"{blue}Uso{default}"
+	}
+
+	"NoSnoop"
+	{
+		"pt_p"		"Não vale {red}espiar{default} a posição do Tank!"
+	}
+
+	"BecomeSpectator"
+	{
+		"pt_p"		"{teamcolor}%N{default} virou espectador!"
+	}
+
+	"WhileCapped"
+	{
+		"pt_p"		"{red}Não podes ir para spec{default} enquanto estiveres preso por um infectado!"
+	}
+
+	"FixBot"
+	{
+		"pt_p"		"{teamcolor}%N{default} está a tentar corrigir a contagem de bots"
+	}
+
+	"FixBotConsole"
+	{
+		"pt_p"		"{default}A consola está a tentar {red}corrigir a contagem de bots{default}"
+	}
+
+	"ValidTeams"
+	{
+		"pt_p"		"Equipas válidas: %d = Espectadores, %d = Sobreviventes, %d = Infectados"
+	}
+
+	"CouldNotSwitched"
+	{
+		"pt_p"		"{teamcolor}%N{default} não pôde trocar de equipa. A outra equipa está cheia ou não há bot disponível."
+	}
+
+	"SwapTargets"
+	{
+		"pt_p"		"<jogador1> <jogador2> ... <jogadorN>"
+	}
+
+	"SwapTeam"
+	{
+		"pt_p"		"<número da equipa>"
+	}
+}

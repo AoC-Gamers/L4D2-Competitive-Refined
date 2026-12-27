@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pl"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"pl"		"{blue}Użycie{default}"
+	}
+
+	"NoSnoop"
+	{
+		"pl"		"Tank — {red}Nie szpieguj drugiej drużyny{default}!"
+	}
+
+	"BecomeSpectator"
+	{
+		"pl"		"{teamcolor}%N{default} → Widzowie!"
+	}
+
+	"WhileCapped"
+	{
+		"pl"		"{red}Nie można przełączać się na tryb widzowski podczas przypięcia{default}!"
+	}
+
+	"FixBot"
+	{
+		"pl"		"{teamcolor}%N{default} — Dostosowanie liczby botów"
+	}
+
+	"FixBotConsole"
+	{
+		"pl"		"Konsola: {red}Dostosowanie liczby botów{default}"
+	}
+
+	"ValidTeams"
+	{
+		"pl"		"Drużyna: %d = Widzowie, %d = Ocalali, %d = Zarażeni"
+	}
+
+	"CouldNotSwitched"
+	{
+		"pl"		"{teamcolor}%N{default} — Nie można zmienić zespołu. Zespół jest pełny lub nie ma robota do zastąpienia."
+	}
+
+	"SwapTargets"
+	{
+		"pl"		"<Gracz1> <Gracz2> ... <GraczN>"
+	}
+
+	"SwapTeam"
+	{
+		"pl"		"<Numer zespołu>"
+	}
+}

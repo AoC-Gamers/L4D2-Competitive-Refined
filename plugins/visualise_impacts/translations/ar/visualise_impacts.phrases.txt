@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"ar"		"[Info] واضحة علامات تأثير القديمة في وحدة التحكم: r_removedecals"
+	}
+}

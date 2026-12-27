@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"it"		"[Info] Chiari vecchi segni di impatto nella console: r_removedecals"
+	}
+}

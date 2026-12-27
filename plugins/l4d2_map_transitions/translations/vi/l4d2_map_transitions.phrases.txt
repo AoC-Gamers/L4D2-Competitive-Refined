@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"MapTransition"
+	{
+		"#format"	"{1:s},{2:s}"
+		"vi"		"{olive}[MT]{default} Đổi bản đồ: {blue}{1}{default} → {blue}{2}"
+	}
+}

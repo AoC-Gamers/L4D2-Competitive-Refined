@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"WaterReduced"
+	{
+		"tr"		"{olive}Tank{default} — Savaş sırasında su sizi daha az yavaşlatır."
+	}
+
+	"WaterRestored"
+	{
+		"tr"		"{olive}Su hareketleri normale döndü{default}."
+	}
+}

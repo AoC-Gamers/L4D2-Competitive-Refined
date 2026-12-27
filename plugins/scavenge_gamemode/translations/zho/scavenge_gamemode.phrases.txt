@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"zho"		"已停用清道夫模式切換。"
+	}
+
+	"GameMode"
+	{
+		"zho"		"此命令僅限清道夫模式。"
+	}
+
+	"MenuTitle"
+	{
+		"zho"		"選擇模式："
+	}
+
+	"ModeNoSupported"
+	{
+		"zho"		"目前遊戲模式不支援"
+	}
+
+	"Error_InvalidMode"
+	{
+		"zho"		"錯誤：無效模式"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"zho"		"模式已更改為：{blue}{1}{default}"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"zho"		"更改遊戲模式為 {1}？"
+	}
+
+	"VoteSpect"
+	{
+		"zho"		"旁觀者不能參與模式投票。"
+	}
+
+	"VoteInProgress"
+	{
+		"zho"		"投票已經在進行中"
+	}
+
+	"MatchInProgress"
+	{
+		"zho"		"比賽進行中，不能發起投票"
+	}
+
+	"Usage"
+	{
+		"zho"		"用法："
+	}
+
+	"NoAccess"
+	{
+		"zho"		"你無權使用此命令。"
+	}
+
+	"VotePassed"
+	{
+		"zho"		"正在切換遊戲模式……"
+	}
+}

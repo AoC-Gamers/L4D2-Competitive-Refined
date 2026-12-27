@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Title"
+	{
+		"it"		"{blue}[{default}Tank · Rocce{blue}]"
+	}
+
+	"Reload"
+	{
+		"it"		"{olive}Ricarica{default}/{olive}!overhand{default} = {blue}Overhand ×2{default}"
+	}
+
+	"Use"
+	{
+		"it"		"{olive}Utilizzo{default}/{olive}!underhand{default} = {blue}Underhand{default}"
+	}
+
+	"M2"
+	{
+		"it"		"{olive}M2{default}/{olive}!overonehand{default} = {blue}Overhand ×1{default}"
+	}
+}

@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"HordeIncoming"
+	{
+		"el"		"{blue}[{default}Anti-baiter{blue}]{default} Ετοιμαστείτε για την ορδή!"
+	}
+}

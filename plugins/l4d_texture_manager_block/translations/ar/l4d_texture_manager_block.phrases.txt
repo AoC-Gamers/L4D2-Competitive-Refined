@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— تم إزالته بسبب الغش (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"ar"		"تم إزالته بسبب الغش."
+	}
+
+	"TextureMissing"
+	{
+		"ar"		"متغير العميل المفقود: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"ar"		"قيمة غير صالحة أعيدت لل mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"ar"		"عميلك يمنع الاستفسارات mat_texture_list."
+	}
+}

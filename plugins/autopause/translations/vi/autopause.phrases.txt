@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"Unpausing"
+	{
+		"vi"		"{blue}[{default}AutoPause{blue}] {default}Tất cả các cầu thủ đã trở lại. {blue}Tiếp tục trận đấu{default}."
+	}
+
+	"Waiting"
+	{
+		"#format"	"{1:i},{2:t}"
+		"vi"		"{blue}[{default}AutoPause{blue}] {default}Chờ người chơi: {olive}{1} {default}{2}"
+	}
+
+	"PlayerDisconnected"
+	{
+		"#format"	"{1:N}"
+		"vi"		"{blue}[{default}AutoPause{blue}] {olive}{1} {default}— Đã ngắt kết nối."
+	}
+
+	"players"
+	{
+		"vi"		"Người chơi"
+	}
+
+	"player"
+	{
+		"vi"		"Người chơi"
+	}
+
+	"PanelInfected"
+	{
+		"vi"		"Phe nhiễm"
+	}
+
+	"PanelSurvivors"
+	{
+		"vi"		"Người sống sót"
+	}
+
+	"PanelTrigger"
+	{
+		"vi"		"▸ Tự động tạm dừng\nNgười chơi: %s (%s)"
+	}
+
+	"PanelWaitingPlayer"
+	{
+		"vi"		"Kết nối lại: %s"
+	}
+
+	"PanelWaitingTeam"
+	{
+		"vi"		"Chờ đội: %s"
+	}
+
+	"PanelPending"
+	{
+		"vi"		"Chờ người chơi: %d"
+	}
+}

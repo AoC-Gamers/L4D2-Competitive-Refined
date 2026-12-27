@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ro"		"{default}[{olive}Armă · Valoarea maximă{default}]"
+	}
+
+	"Full"
+	{
+		"ro"		"Limită a grupului de arme atinsă: {green}%d{default}!"
+	}
+}

@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"[{olive}WitchParty{default}]"
+	}
+
+	"HealthLimitReached"
+	{
+		"zho"		"血量已滿。"
+	}
+
+	"Health"
+	{
+		"zho"		"血量獎勵：實血 [{blue}+%d{default}]，虛血 [{blue}+%d{default}]"
+	}
+
+	"Incapacitated"
+	{
+		"zho"		"每有一名倖存者{red}倒地{default}，就會重新刷出 {red}%d{default} 只 Witch。"
+	}
+
+	"AllWitchesKilled"
+	{
+		"zho"		"所有 Witch 已被擊殺。"
+	}
+
+	"WitchSpawned"
+	{
+		"zho"		"一隻 Witch 出現了。"
+	}
+
+	"TankSpawned"
+	{
+		"zho"		"Tank 出場，{red}所有 Witch 已死亡{default}。"
+	}
+}

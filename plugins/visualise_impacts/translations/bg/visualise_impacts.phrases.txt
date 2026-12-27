@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"bg"		"[Info] Изчистете старите следи от удара в конзолата: r_removedecals"
+	}
+}

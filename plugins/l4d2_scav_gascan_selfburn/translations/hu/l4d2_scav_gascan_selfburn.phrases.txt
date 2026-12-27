@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"hu"		"Tüzelőanyag tartály a játékterületen kívül: {orange}Ég{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"hu"		"Tüzelőanyag tartály a játékterületen kívül: {orange}Ég{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"hu"		"{orange}A határérték elérése{default}. Nincs több tüzelőanyagtartályt felgyújtani."
+	}
+}

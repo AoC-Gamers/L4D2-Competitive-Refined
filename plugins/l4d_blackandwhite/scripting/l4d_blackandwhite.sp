@@ -1,7 +1,7 @@
 #include <sourcemod>
 #include <colors>
 #pragma semicolon 1
-#define PLUGIN_VERSION "1.31.3"
+#define PLUGIN_VERSION "1.31.4"
 
 #define ZOEY 0
 #define LOUIS 1

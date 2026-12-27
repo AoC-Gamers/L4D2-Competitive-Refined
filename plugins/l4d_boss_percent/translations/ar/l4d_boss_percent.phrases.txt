@@ -1,0 +1,107 @@
+"Phrases"
+{
+	"TagTank"
+	{
+		"ar"		"<{olive}Tank{default}>"
+	}
+
+	"TagWitch"
+	{
+		"ar"		"<{olive}Witch{default}>"
+	}
+
+	"TagCurrent"
+	{
+		"ar"		"<{olive}التقدم{default}>"
+	}
+
+	"Current"
+	{
+		"ar"		"{green}%d%%{default}"
+	}
+
+	"CurrentUnavailable"
+	{
+		"ar"		"غير متوفرة"
+	}
+
+	"NoWitch"
+	{
+		"ar"		"لا يوجد"
+	}
+
+	"TrainTankStatic"
+	{
+		"ar"		"ثابت"
+	}
+
+	"BrideWitchStatic"
+	{
+		"ar"		"ثابت"
+	}
+
+	"WitchValues"
+	{
+		"ar"		"Witch: %s"
+	}
+
+	"TankValues"
+	{
+		"ar"		"Tank: %s"
+	}
+
+	"TankOn"
+	{
+		"ar"		"Tank: %d%%"
+	}
+
+	"WitchOn"
+	{
+		"ar"		"Witch: %d%%"
+	}
+
+	"Disabled"
+	{
+		"ar"		"معطّل"
+	}
+
+	"StaticSpawn"
+	{
+		"ar"		"ثابت"
+	}
+
+	"None"
+	{
+		"ar"		"لا يوجد"
+	}
+
+	"TankDisabled"
+	{
+		"ar"		"Tank: معطّل"
+	}
+
+	"TankStatic"
+	{
+		"ar"		"Tank: ثابت"
+	}
+
+	"TankNone"
+	{
+		"ar"		"Tank: لا يوجد"
+	}
+
+	"WitchDisabled"
+	{
+		"ar"		"Witch: معطّل"
+	}
+
+	"WitchStatic"
+	{
+		"ar"		"Witch: ثابت"
+	}
+
+	"WitchNone"
+	{
+		"ar"		"Witch: لا يوجد"
+	}
+}

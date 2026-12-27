@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"{blue}[{default}Slots{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"vi"		"[Slots] Chắc anh đang chơi."
+	}
+
+	"LimitSlotsAbove"
+	{
+		"vi"		"Giới hạn người chơi (max): {olive}%i{default}."
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"vi"		"{olive}{1}{default} — Giới hạn người chơi: {blue}{2}{default}"
+	}
+
+	"RequiredPlayers"
+	{
+		"vi"		"Số slot không được ít hơn số người chơi tối thiểu."
+	}
+
+	"SlotsUsage"
+	{
+		"vi"		"Cách dùng: {olive}!slots{default} <{olive}số{default}> {blue}|{default} Ví dụ: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"vi"		"Người xem không thể bỏ phiếu."
+	}
+
+	"LimitSlots"
+	{
+		"vi"		"Giới hạn người chơi → %s?"
+	}
+
+	"CannotBeStarted"
+	{
+		"vi"		"Việc bỏ phiếu hiện tại không có sẵn."
+	}
+
+	"LimitingSlots"
+	{
+		"vi"		"Giới hạn người chơi…"
+	}
+}

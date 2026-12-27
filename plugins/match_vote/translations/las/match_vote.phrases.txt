@@ -1,0 +1,127 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"las"		"[{olive}MatchVote{default}]"
+	}
+
+	"Disabled"
+	{
+		"las"		"El plugin está {red}desactivado{default}."
+	}
+
+	"NoConsole"
+	{
+		"las"		"No puedes usar este comando desde la consola."
+	}
+
+	"ConfoglNotAvailable"
+	{
+		"las"		"Confogl {red}no está disponible{default}."
+	}
+
+	"CedaGame"
+	{
+		"las"		"No puedes usar este comando en una {red}partida de CedaPug{default}."
+	}
+
+	"Title_Match"
+	{
+		"las"		"Elige el modo de juego:"
+	}
+
+	"Title_Config"
+	{
+		"las"		"Elige una config de %s:"
+	}
+
+	"ConfigNotFound"
+	{
+		"las"		"No hay configs para este modo."
+	}
+
+	"NoSpec"
+	{
+		"las"		"Los espectadores no pueden iniciar votaciones."
+	}
+
+	"MatchLoaded"
+	{
+		"las"		"¡Ya hay un modo competitivo cargado!"
+	}
+
+	"NotEnoughPlayers"
+	{
+		"las"		"{red}Faltan jugadores{default} para iniciar la votación ({red}%d{default}/{green}%d{default})."
+	}
+
+	"Title_LoadConfig"
+	{
+		"las"		"¿Cargar la config '%s' de Confogl?"
+	}
+
+	"VoteInProgress"
+	{
+		"las"		"{red}Ya hay una votación en curso{default}. Espera {green}%d{default} s."
+	}
+
+	"VotePass_Loading"
+	{
+		"las"		"Cargando el modo competitivo..."
+	}
+
+	"MatchNotLoaded"
+	{
+		"las"		"{red}No hay ningún modo competitivo{default} cargado."
+	}
+
+	"PlayersConnecting"
+	{
+		"las"		"Espera a que todos se conecten para iniciar la votación."
+	}
+
+	"Title_OffConfogl"
+	{
+		"las"		"¿Desactivar Confogl?"
+	}
+
+	"VotePass_Unloading"
+	{
+		"las"		"Desactivando Confogl..."
+	}
+
+	"Title_ChangeConfogl"
+	{
+		"las"		"¿Cambiar la config de Confogl a '%s'?"
+	}
+
+	"VotePass_Changed"
+	{
+		"las"		"Se cambió el modo competitivo."
+	}
+
+	"VIPOnly"
+	{
+		"las"		"El modo {green}1v1{default} es exclusivo para jugadores {blue}VIP{default}."
+	}
+
+	"MatchVoteDesc"
+	{
+		"las"		"Puedes {blue}iniciar una votación{default}\npara jugar en modo {green}1v1{default}."
+	}
+
+	"PanelBack"
+	{
+		"las"		"Volver"
+	}
+
+	"PanelClose"
+	{
+		"las"		"Salir"
+	}
+
+	"VIPNotAvailable"
+	{
+		"las"		"El modo VIP {red}no está disponible{default}."
+	}
+}

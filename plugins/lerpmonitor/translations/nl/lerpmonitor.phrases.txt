@@ -1,0 +1,54 @@
+"Phrases"
+{
+	"LerpList"
+	{
+		"nl"		"[!] Lerp — Spelers:"
+	}
+
+	"EmptyList"
+	{
+		"nl"		"De lijst is leeg!"
+	}
+
+	"LerpKick"
+	{
+		"#format"	"{1:.01f},{2:.01f}"
+		"nl"		"Lerp: Niet geldige waarde (min: {1}, max: {2})"
+	}
+
+	"MovedForLerp"
+	{
+		"#format"	"{1:N},{2:.01f}"
+		"nl"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}→ Toeschouwers (lerp {teamcolor}{2}{default})"
+	}
+
+	"LerpRange"
+	{
+		"#format"	"{1:.01f},{2:.01f}"
+		"nl"		"{default}<{olive}Lerp{default}> Niet geldige waarde (min: {teamcolor}{1}{default}, max: {teamcolor}{2}{default})"
+	}
+
+	"KickedForLerp"
+	{
+		"#format"	"{1:N},{2:.01f}"
+		"nl"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}— Verwijderd van de server (lerp {teamcolor}{2}{default})"
+	}
+
+	"LerpChanges"
+	{
+		"#format"	"{1:N},{2:.01f},{3:.01f},{4:s},{5:d},{6:d}"
+		"nl"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}@ {teamcolor}{2} {default}<== {green}{3} {default}[{4}{5}{default}/{6} {olive}Veranderingen]"
+	}
+
+	"MovedForChange"
+	{
+		"#format"	"{1:N}"
+		"nl"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}→ Toeschouwers (Ongeautoriseerde wijziging)!"
+	}
+
+	"RestoreLerp"
+	{
+		"#format"	"{1:.01f}"
+		"nl"		"{default}<{olive}Lerp{default}> U kunt dit niet wijzigen tijdens het spelen: {teamcolor}{1}"
+	}
+}

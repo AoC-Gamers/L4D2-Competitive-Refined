@@ -1,0 +1,27 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pl"		"[{green}!{default}]"
+	}
+
+	"Cvar_Invalid"
+	{
+		"pl"		"Polecenie (Nieprawidłowy / protected): {olive}c_thirdpersonshoulder{default}."
+	}
+
+	"Cvar_Value1"
+	{
+		"pl"		"Aby zagrać, wprowadź to na konsoli: {olive}c_thirdpersonshoulder 0{default}."
+	}
+
+	"Cvar_Invalid_Nocolor"
+	{
+		"pl"		"Polecenie (Nieprawidłowy / protected): c_thirdpersonshoulder."
+	}
+
+	"Cvar_Value1_Nocolor"
+	{
+		"pl"		"Aby zagrać, wprowadź to na konsoli: c_thirdpersonshoulder 0."
+	}
+}

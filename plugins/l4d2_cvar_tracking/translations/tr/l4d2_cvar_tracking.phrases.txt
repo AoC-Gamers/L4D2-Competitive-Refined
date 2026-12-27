@@ -1,0 +1,112 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"[{olive}CVar Tracking{default}]"
+	}
+
+	"ForbiddenValue"
+	{
+		"tr"		"{olive}%N{default} — Sunucudan kaldırıldı: {green}%s{default} = %s (%t)."
+	}
+
+	"UnavailableConVar"
+	{
+		"tr"		"{olive}%N{default} — Sunucudan kaldırıldı %s."
+	}
+
+	"KickForbiddenValue"
+	{
+		"tr"		"Geçersiz ayar %s = %s"
+	}
+
+	"ExpectedValue"
+	{
+		"tr"		"Beklenen değer: %s"
+	}
+
+	"AllowedRange"
+	{
+		"tr"		"İzin verilen aralık: %s – %s"
+	}
+
+	"MinimumValue"
+	{
+		"tr"		"En az %s"
+	}
+
+	"MaximumValue"
+	{
+		"tr"		"Maksimum %s"
+	}
+
+	"KickMissing"
+	{
+		"tr"		"Kayıp müşteri değişkeni: %s"
+	}
+
+	"KickProtected"
+	{
+		"tr"		"Korumalı müşteri değişkeni: %s"
+	}
+
+	"KickNotConVar"
+	{
+		"tr"		"Müşteri değişken yerine bir komut rapor etti: %s"
+	}
+
+	"RuleSummary"
+	{
+		"tr"		"Kurallar: %d, %t. Ayrıntılar için konsola bakın."
+	}
+
+	"Enabled"
+	{
+		"tr"		"Açık"
+	}
+
+	"Disabled"
+	{
+		"tr"		"Kapalı"
+	}
+
+	"RuleDetails"
+	{
+		"tr"		"%s%s Hareket: %s"
+	}
+
+	"AddUsage"
+	{
+		"tr"		"Kullanım: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+	}
+
+	"RemoveUsage"
+	{
+		"tr"		"Kullanım: sm_cvar_tracking_remove <cvar>"
+	}
+
+	"RuleExists"
+	{
+		"tr"		"%s — Zaten var."
+	}
+
+	"InvalidRule"
+	{
+		"tr"		"Geçersiz sınırlar veya eylemler: %s."
+	}
+
+	"RuleAdded"
+	{
+		"tr"		"Eklenti yeniden yüklenene kadar eklendi: %s."
+	}
+
+	"RuleMissing"
+	{
+		"tr"		"Kural bulunamadı: %s."
+	}
+
+	"RuleRemoved"
+	{
+		"tr"		"Eklenti yeniden yüklenene kadar kaldırıldı: %s."
+	}
+}

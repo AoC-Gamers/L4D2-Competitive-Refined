@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"ua"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— Знято за шахрайство (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"ua"		"Знято за шахрайство."
+	}
+
+	"TextureMissing"
+	{
+		"ua"		"Відсутність змінної клієнта: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"ua"		"Недійсна вартість, що повертається для mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"ua"		"Ваш клієнт блокує запити для mat_texture_list."
+	}
+}

@@ -1,0 +1,128 @@
+"Phrases"
+{
+	"FirstReadyOnly"
+	{
+		"th"		"{blue}[{green}Zone{blue}]{default}: เริ่มโหวตได้เฉพาะช่วง ReadyUp ครั้งแรกของรอบ."
+	}
+
+	"VoteBusy"
+	{
+		"th"		"การลงคะแนนไม่สามารถใช้ได้ ตอนนี้ ลองอีกครั้งในไม่กี่วินาที."
+	}
+
+	"FullTeams"
+	{
+		"th"		"{blue}[{green}Zone{blue}]{default}: ทั้งสองทีมต้องเต็ม."
+	}
+
+	"VoteExpired"
+	{
+		"th"		"{blue}[{green}Zone{blue}]{default}: โหวตไม่ผ่านก่อนจบช่วง ReadyUp."
+	}
+
+	"WelcomeHunters"
+	{
+		"th"		"{blue}[{green}Zone{blue}]{default}: ยินดีต้อนรับ {blue}Zone{green}Hunters{default}."
+	}
+
+	"ModeHint"
+	{
+		"th"		"{blue}[{green}Zone{blue}]{default}: การลงคะแนนเรื่องอาวุธในแชท: {olive}!mode{default}"
+	}
+
+	"HuntersTitle"
+	{
+		"th"		"Hunters vs ???"
+	}
+
+	"WeaponQuestion"
+	{
+		"#format"	"{1:s}"
+		"th"		"ส่งอาวุธนี้ให้ผู้รอดชีวิต: {1}?"
+	}
+
+	"WeaponsSet"
+	{
+		"th"		"เลือกอาวุธผู้รอดชีวิต!"
+	}
+
+	"MenuPump"
+	{
+		"th"		"Pump Shotgun"
+	}
+
+	"VotePump"
+	{
+		"th"		"Pump Shotguns"
+	}
+
+	"MenuChrome"
+	{
+		"th"		"Chrome Shotgun"
+	}
+
+	"VoteChrome"
+	{
+		"th"		"Chrome Shotguns"
+	}
+
+	"MenuUzi"
+	{
+		"th"		"Uzi"
+	}
+
+	"VoteUzi"
+	{
+		"th"		"Uzis"
+	}
+
+	"MenuSilenced"
+	{
+		"th"		"Silenced Uzi"
+	}
+
+	"VoteSilenced"
+	{
+		"th"		"Silenced Uzis"
+	}
+
+	"MenuScout"
+	{
+		"th"		"Scout"
+	}
+
+	"VoteScout"
+	{
+		"th"		"Scouts"
+	}
+
+	"MenuAWP"
+	{
+		"th"		"AWP"
+	}
+
+	"VoteAWP"
+	{
+		"th"		"AWPs"
+	}
+
+	"MenuGrenade"
+	{
+		"th"		"เครื่องยิงระเบิด"
+	}
+
+	"VoteGrenade"
+	{
+		"th"		"เครื่องยิงระเบิด"
+	}
+
+	"MenuDeagle"
+	{
+		"th"		"Deagle"
+	}
+
+	"VoteDeagle"
+	{
+		"th"		"Deagles"
+	}
+}

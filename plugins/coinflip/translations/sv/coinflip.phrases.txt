@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"RollDie"
+	{
+		"#format"	"{1:N},{2:d},{3:d}"
+		"sv"		"{default}[{olive}Coinflip{default}] {lightgreen}{1}{default} — D{lightgreen}{2}{default}\nResultat: {green}{3}{default}!"
+	}
+
+	"FlipDelay"
+	{
+		"#format"	"{1:d}"
+		"sv"		"[Coinflip] Vänta: {1} s."
+	}
+
+	"FlipCoin"
+	{
+		"sv"		"{default}[{olive}Coinflip{default}] {lightgreen}%N{default} — Coinflip\nResultat: {green}%t{default}!"
+	}
+
+	"Tails"
+	{
+		"sv"		"Klave"
+	}
+
+	"Heads"
+	{
+		"sv"		"Krona"
+	}
+}

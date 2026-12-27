@@ -1,0 +1,211 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ro"		"[{olive}CallVote{default}]"
+	}
+
+	"ValidClientOnly"
+	{
+		"ro"		"Numai jucătorii pot începe votul."
+	}
+
+	"TryAgain"
+	{
+		"#format"	"{1:i}"
+		"ro"		"Votul nu este disponibil {1} s."
+	}
+
+	"ChangeDifficulty"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ro"		"{green}{1}{default} — Vot: {olive}Schimbă dificultatea{default}: {green}{2}{default}"
+	}
+
+	"ChangeMission"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ro"		"{green}{1}{default} — Vot: {olive}Schimbă campania{default}: {green}{2}{default}"
+	}
+
+	"ChangeChapter"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ro"		"{green}{1}{default} — Vot: {olive}Schimbarea capitolului{default}: {green}{2}{default}"
+	}
+
+	"ChangeAllTalk"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"ro"		"{green}{1}{default} a început un vot pentru {olive}{2}{default}: {green}{3}{default}"
+	}
+
+	"VoteDisabled"
+	{
+		"ro"		"{red}Acest tip de vot este dezactivat{default}."
+	}
+
+	"SourceTVKick"
+	{
+		"ro"		"{olive}SourceTV{default}: {red}Acest bot nu poate fi eliminat de pe server{default}."
+	}
+
+	"BotKick"
+	{
+		"ro"		"{red}Nu puteți elimina roboții de pe server{default}."
+	}
+
+	"KickSelf"
+	{
+		"ro"		"{red}Nu te poți da afară singur{default}."
+	}
+
+	"KickDifferentTeam"
+	{
+		"ro"		"{red}Puteţi vota doar pentru a elimina un jucător din propria echipă{default}."
+	}
+
+	"Immunity"
+	{
+		"ro"		"{red}Nu puteți elimina acest jucător de pe server{default}."
+	}
+
+	"ImmunityTarget"
+	{
+		"#format"	"{1:N}"
+		"ro"		"{1} — {red}Am încercat să te elimin de pe server{default}."
+	}
+
+	"SpecVote"
+	{
+		"ro"		"{olive}Spectatorii nu pot începe votul{default}."
+	}
+
+	"SameDifficulty"
+	{
+		"ro"		"Dificultatea este deja stabilită la acest nivel"
+	}
+
+	"VoteCastAnon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ro"		"{olive}{1}{default}: {2}"
+	}
+
+	"VoteCast"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"ro"		"{green}{1}{default} ({olive}{2}{default}): {3}"
+	}
+
+	"InvalidTarget"
+	{
+		"ro"		"Jucător invalid selectat pentru eliminare"
+	}
+
+	"VoteNotAllowedInGameMode"
+	{
+		"ro"		"Acest vot este dezactivat în acest mod de joc"
+	}
+
+	"KickVote"
+	{
+		"#format"	"{1:N},{2:N}"
+		"ro"		"{green}{1}{default} — Vot: {olive}Elimină:{default} {green}{2}{default}"
+	}
+
+	"RestartVote"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ro"		"{green}{1}{default} — Vot: {olive}{2}{default}"
+	}
+
+	"LobbyVote"
+	{
+		"#format"	"{1:N}"
+		"ro"		"{green}{1}{default} — Vot: {olive}Întoarceţi-vă în hol{default}"
+	}
+
+	"AllTalkLabel"
+	{
+		"ro"		"AllTalk (Activat / Dezactivat)"
+	}
+
+	"StateEnabled"
+	{
+		"ro"		"Activat"
+	}
+
+	"StateDisabled"
+	{
+		"ro"		"Dezactivat"
+	}
+
+	"RestartCampaignLabel"
+	{
+		"ro"		"Reluarea campaniei"
+	}
+
+	"RestartRoundLabel"
+	{
+		"ro"		"Începe din nou runda"
+	}
+
+	"RestartChapterLabel"
+	{
+		"ro"		"Reluarea capitolului"
+	}
+
+	"RestartGameLabel"
+	{
+		"ro"		"Reluarea jocului"
+	}
+
+	"TeamSurvivor"
+	{
+		"ro"		"Supravieţuitor"
+	}
+
+	"TeamInfected"
+	{
+		"ro"		"Infectați"
+	}
+
+	"TeamSpectator"
+	{
+		"ro"		"Spectator"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ro"		"{1} | Mod de instalare: {2} | Versiunea API: {3}"
+	}
+
+	"LocalizerStart"
+	{
+		"ro"		"Convertirea fișierelor de limbă…"
+	}
+
+	"LocalizerWait"
+	{
+		"ro"		"Serverul se poate bloca pentru o scurtă perioadă."
+	}
+
+	"LocalizerOnce"
+	{
+		"ro"		"Asta se întâmplă o singură dată."
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"ro"		"Fișiere de procesat: {1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"ro"		"Decodată [{1}/{2}]: {3}"
+	}
+}

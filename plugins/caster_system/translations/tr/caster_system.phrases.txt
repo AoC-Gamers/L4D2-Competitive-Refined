@@ -1,0 +1,307 @@
+"Phrases"
+{
+	"Prefix"
+	{
+		"tr"		"{blue}[{default}Caster{blue}]{default}"
+	}
+
+	"Use"
+	{
+		"tr"		"Kullanım"
+	}
+
+	"ForbidAddons"
+	{
+		"tr"		"Yorumcular için eklentiler: {green}Kapalı{default}."
+	}
+
+	"AllowAddons"
+	{
+		"tr"		"Yorumcular için eklentiler: {green}Açık{default}."
+	}
+
+	"Reconnect"
+	{
+		"tr"		"Sunucuya yeniden bağlanmak 3 s."
+	}
+
+	"CasterReconnect"
+	{
+		"tr"		"Yorumcular için yeni ayarları uygulamak için yeniden bağlan."
+	}
+
+	"CasterPlay"
+	{
+		"tr"		"Oynatmadan önce yorumcu modundan çık."
+	}
+
+	"UseNoCast"
+	{
+		"tr"		"Yorumcu modundan çık: {green}!uncast{default}"
+	}
+
+	"AuthIdError"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Geçersiz Steam hesap kimliği ({1}). Oyuncu bağlantıyı bitirene kadar bekle."
+	}
+
+	"CasterFound"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Şimdiden yorumcu olarak kayıtlı: {1}"
+	}
+
+	"CasterReg"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Yorumcu olarak kayıtlı: {1}"
+	}
+
+	"CasterRegFrom"
+	{
+		"#format"	"{1:N}"
+		"tr"		"Bir yönetici sizi yorumcu olarak kaydetti ({1})."
+	}
+
+	"CasterRegError"
+	{
+		"#format"	"{1:d}"
+		"tr"		"Bu yorumcu kayıt edilemedi (AccountID: {1})."
+	}
+
+	"WhitelistFound"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Yorum yapma yetkisi verildi: {1}"
+	}
+
+	"WhitelistReg"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Yetkili yorumcuların listesine eklendi: {1}"
+	}
+
+	"WhitelistRegFrom"
+	{
+		"#format"	"{1:N}"
+		"tr"		"Bir yönetici sizi yetkili yorumcular listesine ekledi ({1})."
+	}
+
+	"WhitelistRegError"
+	{
+		"#format"	"{1:d}"
+		"tr"		"Bu yorumcuyu onaylayamadım (AccountID: {1})."
+	}
+
+	"MenuPlayersList"
+	{
+		"tr"		"Kaydolmak için bir oyuncu seçin:"
+	}
+
+	"ListPrinted"
+	{
+		"tr"		"Liste konsoluna gönderildi."
+	}
+
+	"CasterReset"
+	{
+		"tr"		"Yorumcu listesi temizlendi."
+	}
+
+	"CasterNoFound"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Yorumcu olarak kayıtlı değil: {1}"
+	}
+
+	"CasterRemove"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Yorumcu listesinden kaldırıldı: {1}"
+	}
+
+	"CasterRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"tr"		"Bir yönetici sizi yorumcu listesinden kaldırdı ({1})."
+	}
+
+	"CasterRemoveError"
+	{
+		"#format"	"{1:d}"
+		"tr"		"Bu yorumcuyu kaldırılamadı (AccountID: {1})."
+	}
+
+	"WhitelistNoFound"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Yetkili yorumcuların listesinde değil: {1}"
+	}
+
+	"WhitelistRemove"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Yetkili yorumcuların listesinden kaldırıldı: {1}"
+	}
+
+	"WhitelistRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"tr"		"Bir yönetici sizi yetkili yorumcular listesinden kaldırdı ({1})."
+	}
+
+	"WhitelistRemoveError"
+	{
+		"#format"	"{1:d}"
+		"tr"		"Yorum yapma izni iptal edilemedi (AccountID: {1})."
+	}
+
+	"MenuCastersList"
+	{
+		"tr"		"Kaldırmak için bir yorumcu seç:"
+	}
+
+	"MenuWhitelistList"
+	{
+		"tr"		"Listeden kaldırmak için bir oyuncu seçin:"
+	}
+
+	"NoTargetsToRemove"
+	{
+		"tr"		"Çıkarılacak oyuncu yok."
+	}
+
+	"WhitelistReset"
+	{
+		"tr"		"Yetkili yorumcuların listesi temizlendi."
+	}
+
+	"SelfRegNoAdmin"
+	{
+		"tr"		"Sadece yöneticiler diğer oyuncuları yorumcu olarak kaydedebilir."
+	}
+
+	"SelfRegDisabled"
+	{
+		"tr"		"Yorum yapanlar kendilerini kaydetemezler."
+	}
+
+	"WhitelistEmpty"
+	{
+		"tr"		"Yetkili yorumcuların listesi boş. Kaydolmak için bir yöneticisiyle iletişime geçin."
+	}
+
+	"SelfRegWhitelistNotFound"
+	{
+		"tr"		"Sadece yetkili yorumcular kayıt olabilir. Yöneticisiyle iletişime geçin."
+	}
+
+	"SelfRegCasterFound"
+	{
+		"tr"		"Siz zaten yorumcu olarak kayıtlısınız."
+	}
+
+	"SelfRegSuccess"
+	{
+		"tr"		"Artık yorumcu olarak kayıtlısınız."
+	}
+
+	"CasterEmpty"
+	{
+		"tr"		"Yorumcu listesi boş."
+	}
+
+	"UnRegCasterNonAdmin"
+	{
+		"tr"		"Sadece yöneticiler diğer yorumcuları kaldırabilir. Yorumcu modundan çık: !uncast"
+	}
+
+	"KickSpecsAdmin"
+	{
+		"#format"	"{1:N}"
+		"tr"		"Bir yöneticinin kaldırdığı izleyiciler: {1}."
+	}
+
+	"KickSpecsConsole"
+	{
+		"tr"		"Sunucu izleyicileri kaldırdı."
+	}
+
+	"KickSpecsVoteSpec"
+	{
+		"tr"		"İzleyiciler diğer izleyicileri kaldırmak için oy kullanamazlar."
+	}
+
+	"VoteInProgress"
+	{
+		"tr"		"Oylama zaten devam ediyor."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"tr"		"Bir sonraki oylamaya kadar süre: {1} s."
+	}
+
+	"KickSpecsVoteTitle"
+	{
+		"tr"		"Yönetici, yorumcu veya izleyici dokunulmazlığı olmayan tüm izleyicileri kaldırın?"
+	}
+
+	"KickSpecsVoteSuccess"
+	{
+		"tr"		"Seyirciler sunucudan kaldırılacak."
+	}
+
+	"KickSpecsReason"
+	{
+		"tr"		"Bir yönetici veya başarılı bir oylama izleyicileri kaldırdı."
+	}
+
+	"MenuActive"
+	{
+		"tr"		"Aktif yorumcular"
+	}
+
+	"MenuAllowed"
+	{
+		"tr"		"Yetkili yorumcular"
+	}
+
+	"MenuRegister"
+	{
+		"tr"		"Kaydet"
+	}
+
+	"MenuAllow"
+	{
+		"tr"		"Listeye ekle"
+	}
+
+	"MenuList"
+	{
+		"tr"		"Listeyi göster"
+	}
+
+	"MenuRemove"
+	{
+		"tr"		"Kaldır"
+	}
+
+	"MenuClear"
+	{
+		"tr"		"Listeyi temizle"
+	}
+
+	"CasterTarget"
+	{
+		"tr"		"<#userid|Adı|SteamID>"
+	}
+
+	"ListCount"
+	{
+		"#format"	"{1:d}"
+		"tr"		"Toplam: {1}"
+	}
+}

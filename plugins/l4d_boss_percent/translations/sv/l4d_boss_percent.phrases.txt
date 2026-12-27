@@ -1,0 +1,107 @@
+"Phrases"
+{
+	"TagTank"
+	{
+		"sv"		"<{olive}Tank{default}>"
+	}
+
+	"TagWitch"
+	{
+		"sv"		"<{olive}Witch{default}>"
+	}
+
+	"TagCurrent"
+	{
+		"sv"		"<{olive}Framsteg{default}>"
+	}
+
+	"Current"
+	{
+		"sv"		"{green}%d%%{default}"
+	}
+
+	"CurrentUnavailable"
+	{
+		"sv"		"Inte tillgänglig"
+	}
+
+	"NoWitch"
+	{
+		"sv"		"Ingen"
+	}
+
+	"TrainTankStatic"
+	{
+		"sv"		"Fast"
+	}
+
+	"BrideWitchStatic"
+	{
+		"sv"		"Fast"
+	}
+
+	"WitchValues"
+	{
+		"sv"		"Witch: %s"
+	}
+
+	"TankValues"
+	{
+		"sv"		"Tank: %s"
+	}
+
+	"TankOn"
+	{
+		"sv"		"Tank: %d%%"
+	}
+
+	"WitchOn"
+	{
+		"sv"		"Witch: %d%%"
+	}
+
+	"Disabled"
+	{
+		"sv"		"Av"
+	}
+
+	"StaticSpawn"
+	{
+		"sv"		"Fast"
+	}
+
+	"None"
+	{
+		"sv"		"Ingen"
+	}
+
+	"TankDisabled"
+	{
+		"sv"		"Tank: Av"
+	}
+
+	"TankStatic"
+	{
+		"sv"		"Tank: Fast"
+	}
+
+	"TankNone"
+	{
+		"sv"		"Tank: Ingen"
+	}
+
+	"WitchDisabled"
+	{
+		"sv"		"Witch: Av"
+	}
+
+	"WitchStatic"
+	{
+		"sv"		"Witch: Fast"
+	}
+
+	"WitchNone"
+	{
+		"sv"		"Witch: Ingen"
+	}
+}

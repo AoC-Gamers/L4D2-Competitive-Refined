@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sv"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"sv"		"Användning"
+	}
+
+	"ShowItems"
+	{
+		"sv"		"Kontrollera din konsol för listan över objekt"
+	}
+
+	"ItemsInfo"
+	{
+		"sv"		"Föremål:\nDu kan utelämna prefixet 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"sv"		"Kontrollera din konsol för listan över infekterade klasser"
+	}
+
+	"InfectedInfo"
+	{
+		"sv"		"Tillgängliga infekterade klasser:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"sv"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"sv"		"Du måste vara med."
+	}
+
+	"ClientNotInTeam"
+	{
+		"sv"		"Det krävs ett team: Överlevande."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"sv"		"Du fick: {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"sv"		"Du kan inte välja konsolen som mål."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"sv"		"Spelaren måste vara i spelet."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"sv"		"Det krävs ett team: Överlevande."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"sv"		"Mottagna från konsolen: {olive}{1}{default}."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"sv"		"Det krävs ett team: Överlevande."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"sv"		"I spel: {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"sv"		"<Föremål>"
+	}
+
+	"SpawnClass"
+	{
+		"sv"		"<Smittade>"
+	}
+}

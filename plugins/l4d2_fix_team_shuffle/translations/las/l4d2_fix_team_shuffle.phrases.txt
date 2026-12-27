@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"las"		"[{olive}!{default}]"
+	}
+
+	"WrongTeamDuringOrganization"
+	{
+		"las"		"Aún se están {green}armando los equipos{default}. Espera como espectador."
+	}
+
+	"TeamsOrganizationFinished"
+	{
+		"las"		"Se acabó el {green}tiempo para armar los equipos{default}."
+	}
+
+	"WaitingForSurvivorsList"
+	{
+		"las"		"Faltan en {blue}supervivientes{default}: {blue}%s{default}."
+	}
+
+	"WaitingForInfectedList"
+	{
+		"las"		"Faltan en {red}infectados{default}: {red}%s{default}."
+	}
+
+	"MissingSurvivorsAfterOrganization"
+	{
+		"las"		"Siguen faltando en {blue}supervivientes{default}: {blue}%s{default}."
+	}
+
+	"MissingInfectedAfterOrganization"
+	{
+		"las"		"Siguen faltando en {red}infectados{default}: {red}%s{default}."
+	}
+}

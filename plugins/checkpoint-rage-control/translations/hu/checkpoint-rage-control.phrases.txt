@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"hu"		"[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"hu"		"{red}Tank{default} — Irányítás (menedék): {green}↓{default}."
+	}
+
+	"KeepFrustration"
+	{
+		"hu"		"{red}Tank{default} — Irányítás (menedék): {green}⏸{default}."
+	}
+}

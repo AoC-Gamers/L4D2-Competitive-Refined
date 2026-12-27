@@ -1,0 +1,39 @@
+"Phrases"
+{
+	"WelcomeServer"
+	{
+		"#format"	"{1:s}"
+		"cze"		"/| --> Vítejte na {1} <--"
+	}
+
+	"SoundsChecked"
+	{
+		"cze"		"| Vaše zvukové soubory byly zkontrolovány."
+	}
+
+	"FairPlay"
+	{
+		"cze"		"| Hraj fér, nepodváděj."
+	}
+
+	"EnjoyStay"
+	{
+		"cze"		"| Užijte si hru!"
+	}
+
+	"CheckEveryone"
+	{
+		"cze"		"Zkontroluji soubory všech hráčů!"
+	}
+
+	"CheckPlayer"
+	{
+		"#format"	"{1:N},{2:d}"
+		"cze"		"Kontrola souborů hráče: {1} ({2})"
+	}
+
+	"SoundMServer"
+	{
+		"cze"		"Server chráněný SoundM"
+	}
+}

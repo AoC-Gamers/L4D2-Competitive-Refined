@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"bg"		"Нямате достъп до тази команда."
+	}
+
+	"AttributesUsage"
+	{
+		"bg"		"Употреба: sm_weapon_attributes [Оръжие]."
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{blue}[{default}Melee · {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"bg"		"{blue}[{default}Оръжие · {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"bg"		"Недействително име на оръжието: {1}."
+	}
+
+	"Damage"
+	{
+		"bg"		"Щети"
+	}
+
+	"Bullets"
+	{
+		"bg"		"Куршуми"
+	}
+
+	"Clip Size"
+	{
+		"bg"		"Капацитет на пълнителя"
+	}
+
+	"Default Clip"
+	{
+		"bg"		"Размер на магазина по подразбиране"
+	}
+
+	"Bucket"
+	{
+		"bg"		"Слот за оръжие"
+	}
+
+	"Tier"
+	{
+		"bg"		"Оръжие (Tier)"
+	}
+
+	"Max player speed"
+	{
+		"bg"		"Максимална скорост на играча"
+	}
+
+	"Spread per shot"
+	{
+		"bg"		"Разсейване / Изстрел"
+	}
+
+	"Max spread"
+	{
+		"bg"		"Разсейване (max)"
+	}
+
+	"Spread decay"
+	{
+		"bg"		"Разсейване ↓ / s"
+	}
+
+	"Min ducking spread"
+	{
+		"bg"		"Разсейване (min, клекнал)"
+	}
+
+	"Min standing spread"
+	{
+		"bg"		"Разсейване (min, изправен)"
+	}
+
+	"Min in air spread"
+	{
+		"bg"		"Разсейване (min, във въздуха)"
+	}
+
+	"Max movement spread"
+	{
+		"bg"		"Разсейване (max, в движение)"
+	}
+
+	"Penetration num layers"
+	{
+		"bg"		"Брой проникнали слоеве"
+	}
+
+	"Penetration power"
+	{
+		"bg"		"Мощност на проникване"
+	}
+
+	"Penetration max dist"
+	{
+		"bg"		"Максимално разстояние на проникване"
+	}
+
+	"Char penetration max dist"
+	{
+		"bg"		"Максимално разстояние на проникване през символите"
+	}
+
+	"Range"
+	{
+		"bg"		"Обсег"
+	}
+
+	"Range modifier"
+	{
+		"bg"		"Обсег (×)"
+	}
+
+	"Cycle time"
+	{
+		"bg"		"Времето между изстрелите"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"bg"		"Разсейване ↕"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"bg"		"Разсейване ↔"
+	}
+
+	"Vertical punch"
+	{
+		"bg"		"Откат ↕"
+	}
+
+	"Horizontal punch"
+	{
+		"bg"		"Откат ↔"
+	}
+
+	"Gain range"
+	{
+		"bg"		"Обсег (+)"
+	}
+
+	"Reload duration"
+	{
+		"bg"		"Презареждане · Време"
+	}
+
+	"Tank damage multiplier"
+	{
+		"bg"		"Tank · Умножител на щетите"
+	}
+
+	"Reload duration multiplier"
+	{
+		"bg"		"Умножител на времето за презареждане"
+	}
+
+	"Damage flags"
+	{
+		"bg"		"Щети (flags)"
+	}
+
+	"Rumble effect"
+	{
+		"bg"		"Ефект от вибрации"
+	}
+
+	"Decapitates"
+	{
+		"bg"		"Може да обезглави"
+	}
+
+	"Refire delay"
+	{
+		"bg"		"Закъснение между изстрелите"
+	}
+
+	"Weapon idle time"
+	{
+		"bg"		"Времето на бездействие на оръжието"
+	}
+
+	"AttrTrue"
+	{
+		"bg"		"Да"
+	}
+
+	"AttrFalse"
+	{
+		"bg"		"Не"
+	}
+}

@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"no"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"no"		"{blue}Bruk{default}"
+	}
+
+	"NoSnoop"
+	{
+		"no"		"Tank — {red}Ikke spionere på det andre laget{default}!"
+	}
+
+	"BecomeSpectator"
+	{
+		"no"		"{teamcolor}%N{default} → Tilskuere!"
+	}
+
+	"WhileCapped"
+	{
+		"no"		"{red}Du kan ikke bytte til tilskuermodus mens du er festet{default}!"
+	}
+
+	"FixBot"
+	{
+		"no"		"{teamcolor}%N{default} — Justere antall bots"
+	}
+
+	"FixBotConsole"
+	{
+		"no"		"Konsoll: {red}Justere antall bots{default}"
+	}
+
+	"ValidTeams"
+	{
+		"no"		"Lag: %d = Tilskuere, %d = Overlevende, %d = Smittede"
+	}
+
+	"CouldNotSwitched"
+	{
+		"no"		"{teamcolor}%N{default} — Teamet er fullt eller det er ingen bot å erstatte."
+	}
+
+	"SwapTargets"
+	{
+		"no"		"<Spiller1> <Spiller2> ... <SpillerN>"
+	}
+
+	"SwapTeam"
+	{
+		"no"		"<Lagnummer>"
+	}
+}

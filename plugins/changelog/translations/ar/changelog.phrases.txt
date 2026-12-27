@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"ViewChanges"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{blue}[{green}ChangeLog{blue}]{default} سجل التغييرات: {blue}{1}"
+	}
+}

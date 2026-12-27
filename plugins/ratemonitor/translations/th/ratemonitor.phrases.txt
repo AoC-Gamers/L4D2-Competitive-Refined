@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"RateChange"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:s}"
+		"th"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — เปลี่ยนการตั้งค่าเครือข่าย: {teamcolor}{2}/{3}/{4} {default}→ {teamcolor}{5}/{6}/{7} {olive}{8}"
+	}
+
+	"RateInitial"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d}"
+		"th"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — การตั้งค่าเครือข่าย {teamcolor}{2}/{3}/{4}"
+	}
+
+	"RestoreRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"th"		"{default}<{olive}Rates{default}> คืนตั้งค่าเครือข่ายของคุณ: {teamcolor}{1}/{2}/{3}"
+	}
+
+	"RestoreKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"th"		"คืนอัตราเดิม ใช้แค่ตัวเลข: {1}/{2}/{3}"
+	}
+
+	"RateList"
+	{
+		"th"		"การตั้งค่าเครือข่าย"
+	}
+
+	"InvalidRates"
+	{
+		"th"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — การตั้งค่าเครือข่ายที่ไม่ถูกต้อง: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"InvalidChange"
+	{
+		"th"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — การเปลี่ยนแปลงที่ไม่อนุมัติในการตั้งค่าเครือข่ายระหว่างการเล่น: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateSpectator"
+	{
+		"th"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ ผู้ชม (การตั้งค่าเครือข่ายที่ไม่ถูกต้อง): {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateKick"
+	{
+		"th"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— กําจัดสําหรับการตั้งค่าเครือข่ายที่ไม่ถูกต้อง: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateChangeKick"
+	{
+		"th"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— กําจัดสําหรับการเปลี่ยนการตั้งค่าเครือข่าย: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"BadDigits"
+	{
+		"th"		"[ไม่ใช้งาน cmd/upd]"
+	}
+
+	"LowRates"
+	{
+		"th"		"[ต่ําเกินไป cmd/update/rate]"
+	}
+
+	"ChangeCount"
+	{
+		"#format"	"{1:d},{2:d}"
+		"th"		"[{1}/{2}]"
+	}
+
+	"AdjustRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"th"		"{default}<{olive}Rates{default}> กําหนดอัตราค่าบริการบนเครือข่าย {olive}{1}/{2}/{3}"
+	}
+
+	"AdjustRatesDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"th"		"{default}<{olive}Rates{default}> กําหนดอัตราค่าบริการบนเครือข่าย {olive}{1}/{2}/{3} (ใช้แค่ตัวเลข)"
+	}
+
+	"AdjustKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"th"		"กําหนดอัตราค่าบริการบนเครือข่าย {1}/{2}/{3}"
+	}
+
+	"AdjustKickDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"th"		"กําหนดอัตราค่าบริการบนเครือข่าย {1}/{2}/{3} (ใช้แค่ตัวเลข)"
+	}
+}

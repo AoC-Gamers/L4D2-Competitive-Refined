@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"{red}[{default}!{red}]"
+	}
+
+	"Spawned"
+	{
+		"lt"		"{olive}Tank {default}— Pasirodė ({red}Valdymas: %s{default})!"
+	}
+
+	"Spawned2"
+	{
+		"lt"		"{olive}Tank {default}— Pasirodė ({red}Valdymas: %N{default})!"
+	}
+}

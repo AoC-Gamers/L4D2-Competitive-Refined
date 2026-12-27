@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lv"		"[{olive}!{default}]"
+	}
+
+	"WrongTeamDuringOrganization"
+	{
+		"lv"		"{green}Ir veidojamas komandas{default}. Turpiniet skatītāju režīmā."
+	}
+
+	"TeamsOrganizationFinished"
+	{
+		"lv"		"{green}Laiks organizēt komandas ir beidzies{default}."
+	}
+
+	"WaitingForSurvivorsList"
+	{
+		"lv"		"Neatrodami spēlētāji ({blue}Izdzīvojušie{default}): {blue}%s{default}."
+	}
+
+	"WaitingForInfectedList"
+	{
+		"lv"		"Neatrodami spēlētāji ({red}Inficētie{default}): {red}%s{default}."
+	}
+
+	"MissingSurvivorsAfterOrganization"
+	{
+		"lv"		"Spēlēji joprojām pazūd ({blue}Izdzīvojušie{default}): {blue}%s{default}."
+	}
+
+	"MissingInfectedAfterOrganization"
+	{
+		"lv"		"Spēlēji joprojām pazūd ({red}Inficētie{default}): {red}%s{default}."
+	}
+}

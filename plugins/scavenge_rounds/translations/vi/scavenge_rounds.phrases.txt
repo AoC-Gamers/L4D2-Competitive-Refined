@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"vi"		"Scavenge — Biểu quyết (Vòng): Tắt"
+	}
+
+	"IsScavengeMode"
+	{
+		"vi"		"Lệnh này chỉ có sẵn trong Scavenge."
+	}
+
+	"RoundsEquals"
+	{
+		"vi"		"Vòng ×: %d"
+	}
+
+	"GameMode"
+	{
+		"vi"		"Lệnh này chỉ có sẵn trong Scavenge."
+	}
+
+	"InvalidRounds"
+	{
+		"vi"		"Số lần bắn không hợp lệ (1, 3, 5)."
+	}
+
+	"VoteSpect"
+	{
+		"vi"		"Khán giả không thể bỏ phiếu về số vòng."
+	}
+
+	"VoteInProgress"
+	{
+		"vi"		"Một cuộc bỏ phiếu đã được tiến hành."
+	}
+
+	"MatchInProgress"
+	{
+		"vi"		"Bạn không thể bắt đầu bỏ phiếu trong trận đấu."
+	}
+
+	"Question"
+	{
+		"vi"		"Thay đổi số lượng đạn → %d?"
+	}
+
+	"VotePassed"
+	{
+		"vi"		"Thay đổi số lần bắn…"
+	}
+
+	"MatchRestarted"
+	{
+		"vi"		"Trận đấu sẽ bắt đầu lại vào: {blue}%d{default}"
+	}
+}

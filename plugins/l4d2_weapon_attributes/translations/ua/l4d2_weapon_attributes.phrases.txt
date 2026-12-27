@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"ua"		"Ви не маєте доступу до цієї команди."
+	}
+
+	"AttributesUsage"
+	{
+		"ua"		"Використання: sm_weapon_attributes [Зброя]."
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"ua"		"{blue}[{default}Melee · {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"ua"		"{blue}[{default}Зброя · {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"ua"		"Недійсна назва зброї: {1}."
+	}
+
+	"Damage"
+	{
+		"ua"		"Шкода"
+	}
+
+	"Bullets"
+	{
+		"ua"		"Кулі"
+	}
+
+	"Clip Size"
+	{
+		"ua"		"Місткість магазина"
+	}
+
+	"Default Clip"
+	{
+		"ua"		"Розмір журналу за замовчуванням"
+	}
+
+	"Bucket"
+	{
+		"ua"		"Слот зброї"
+	}
+
+	"Tier"
+	{
+		"ua"		"Зброя (Tier)"
+	}
+
+	"Max player speed"
+	{
+		"ua"		"Максимальна швидкість гравця"
+	}
+
+	"Spread per shot"
+	{
+		"ua"		"Розкид / Постріл"
+	}
+
+	"Max spread"
+	{
+		"ua"		"Розкид (max)"
+	}
+
+	"Spread decay"
+	{
+		"ua"		"Розкид ↓ / s"
+	}
+
+	"Min ducking spread"
+	{
+		"ua"		"Розкид (min, сидячи)"
+	}
+
+	"Min standing spread"
+	{
+		"ua"		"Розкид (min, стоячи)"
+	}
+
+	"Min in air spread"
+	{
+		"ua"		"Розкид (min, у повітрі)"
+	}
+
+	"Max movement spread"
+	{
+		"ua"		"Розкид (max, у русі)"
+	}
+
+	"Penetration num layers"
+	{
+		"ua"		"Кількість прониклих шарів"
+	}
+
+	"Penetration power"
+	{
+		"ua"		"Можливість проникнення"
+	}
+
+	"Penetration max dist"
+	{
+		"ua"		"Максимальна відстань проникнення"
+	}
+
+	"Char penetration max dist"
+	{
+		"ua"		"Максимальна відстань проникнення через символи"
+	}
+
+	"Range"
+	{
+		"ua"		"Дальність"
+	}
+
+	"Range modifier"
+	{
+		"ua"		"Дальність (×)"
+	}
+
+	"Cycle time"
+	{
+		"ua"		"Час між стрічками"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"ua"		"Розкид ↕"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"ua"		"Розкид ↔"
+	}
+
+	"Vertical punch"
+	{
+		"ua"		"Відбій ↕"
+	}
+
+	"Horizontal punch"
+	{
+		"ua"		"Відбій ↔"
+	}
+
+	"Gain range"
+	{
+		"ua"		"Дальність (+)"
+	}
+
+	"Reload duration"
+	{
+		"ua"		"Перезаряджання · Час"
+	}
+
+	"Tank damage multiplier"
+	{
+		"ua"		"Tank · Мультиплікатор збитку"
+	}
+
+	"Reload duration multiplier"
+	{
+		"ua"		"Помножитель часу перезавантаження"
+	}
+
+	"Damage flags"
+	{
+		"ua"		"Шкода (flags)"
+	}
+
+	"Rumble effect"
+	{
+		"ua"		"Ефект вібрації"
+	}
+
+	"Decapitates"
+	{
+		"ua"		"Може обезглавити"
+	}
+
+	"Refire delay"
+	{
+		"ua"		"Запізнення між стрілками"
+	}
+
+	"Weapon idle time"
+	{
+		"ua"		"Час бездіяльності зброї"
+	}
+
+	"AttrTrue"
+	{
+		"ua"		"Так"
+	}
+
+	"AttrFalse"
+	{
+		"ua"		"Ні"
+	}
+}

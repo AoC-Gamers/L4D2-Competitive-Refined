@@ -1,0 +1,31 @@
+"Phrases"
+{
+	"RoundExtra"
+	{
+		"#format"	"{1:i}"
+		"cze"		"Kolo {olive}{1}{default} — Další bonus"
+	}
+
+	"CurrentExtra"
+	{
+		"cze"		"Bonus (+)"
+	}
+
+	"DefibPenalty"
+	{
+		"#format"	"{1:d}"
+		"cze"		" (- {green}{1}{default} Trest za defibrilátor)"
+	}
+
+	"ExtraSet"
+	{
+		"#format"	"{1:i}"
+		"cze"		"Další bonus: {green}{1}{default}"
+	}
+
+	"ExtraChange"
+	{
+		"#format"	"{1:s},{2:i}"
+		"cze"		"Další bonus: {1}{green}{2}{default}"
+	}
+}

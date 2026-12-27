@@ -1,0 +1,1063 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"[{olive}Stats{default}]"
+	}
+
+	"PinDamageReport"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"vi"		"Sát thương → {red}{1}{default} ({2}): {green}{3}{default}."
+	}
+
+	"StatsUnavailable"
+	{
+		"vi"		"Chưa có thống kê cho vòng này."
+	}
+
+	"CompetitiveCommandOnly"
+	{
+		"vi"		"Chỉ có trong các chế độ này: Versus / Scavenge."
+	}
+
+	"RoundSnapshotUnavailable"
+	{
+		"vi"		"Không có dữ liệu đã lưu cho vòng này."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"vi"		"Thông tin đã được gửi đến bảng điều khiển của bạn."
+	}
+
+	"HelpHeader"
+	{
+		"vi"		"==== L4D2 Player Stats — Giúp ===="
+	}
+
+	"HelpCoreOnly"
+	{
+		"vi"		"PlayerStats — Các lệnh chính:"
+	}
+
+	"HelpCommandMVPCurrent"
+	{
+		"vi"		"sm_stats_mvp - MVP · Vòng."
+	}
+
+	"HelpCommandMVPRank"
+	{
+		"vi"		"sm_stats_rank - Xếp hạng của bạn và bảng xếp hạng toàn cầu."
+	}
+
+	"HelpCommandMVPAcc"
+	{
+		"vi"		"sm_stats_acc - Độ chính xác (Vòng)."
+	}
+
+	"HelpCommandMVPUtils"
+	{
+		"vi"		"sm_stats_utils - Molotov / Bile / Pipe."
+	}
+
+	"HelpCommandMVPItems"
+	{
+		"vi"		"sm_stats_items - Vòng · Vật phẩm."
+	}
+
+	"HelpCommandMVPSupport"
+	{
+		"vi"		"sm_stats_support - Đội hỗ trợ vòng này."
+	}
+
+	"HelpCommandMVPScavenge"
+	{
+		"vi"		"sm_stats_scavenge - Scavenge · Vòng (Điểm, Thời gian)."
+	}
+
+	"HelpCommandMVPInfect"
+	{
+		"vi"		"sm_stats_infect - SI · Pins / Support."
+	}
+
+	"HelpCommandMVPTank"
+	{
+		"vi"		"sm_stats_tank - Tank · Sát thương, Thời gian."
+	}
+
+	"HelpCommandMVPHelp"
+	{
+		"vi"		"sm_stats_help - Hiển thị trợ giúp này trong bảng điều khiển."
+	}
+
+	"HelpOptionalSeries"
+	{
+		"vi"		"Plugin tùy chọn: l4d2_player_stats_series (sm_stats_series)."
+	}
+
+	"ModeNameUnknown"
+	{
+		"vi"		"Không rõ"
+	}
+
+	"ModeNameCoop"
+	{
+		"vi"		"Coop"
+	}
+
+	"ModeNameVersus"
+	{
+		"vi"		"Versus"
+	}
+
+	"ModeNameScavenge"
+	{
+		"vi"		"Scavenge"
+	}
+
+	"ModeNameSurvival"
+	{
+		"vi"		"Survival"
+	}
+
+	"RoundMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"vi"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Sát thương → SI [{green}{3}%%{blue}]"
+	}
+
+	"RoundMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"vi"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Hạ gục) [{green}{3}%%{blue}]."
+	}
+
+	"RoundLVPFF"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"vi"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"RoundNoFF"
+	{
+		"vi"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+	}
+
+	"RoundMVPInfected"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+	}
+
+	"RoundSupportInfected"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"vi"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Thiệt hại do axit."
+	}
+
+	"YourRankDamage"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"vi"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Sát thương [{green}{3}%%{blue}]."
+	}
+
+	"YourRankCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"vi"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Hạ gục) [{green}{3}%%{blue}]."
+	}
+
+	"YourRankFF"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"vi"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"HistoryTitleCampaignMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"vi"		"{1} - Campaign -- Các nỗ lực {2} -- {3}"
+	}
+
+	"HistoryTitleCampaignAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{1} - Campaign -- Các nỗ lực {2} -- Mọi bản đồ"
+	}
+
+	"HistoryTitleSeriesMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"vi"		"{1} - Vòng · Kỹ năng -- Dòng {2} -- {3}"
+	}
+
+	"HistoryTitleSeriesAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{1} - Vòng · Kỹ năng -- Dòng {2} -- Mọi bản đồ"
+	}
+
+	"HistoryTitleScavengeMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"vi"		"{1} - Scavenge · Thời gian -- Match {2} -- {3}"
+	}
+
+	"HistoryTitleScavengeAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{1} - Scavenge · Thời gian -- Match {2} -- Mọi bản đồ"
+	}
+
+	"HistoryTitleSurvivalMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"vi"		"{1} - Survival · Các nỗ lực · Kỹ năng -- Set {2} -- {3}"
+	}
+
+	"HistoryTitleSurvivalAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{1} - Survival · Các nỗ lực · Kỹ năng -- Set {2} -- Mọi bản đồ"
+	}
+
+	"HistoryTitleSessionMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"vi"		"{1} - Vòng · Kỹ năng -- Phiên {2} -- {3}"
+	}
+
+	"HistoryTitleSessionAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{1} - Vòng · Kỹ năng -- Phiên {2} -- Mọi bản đồ"
+	}
+
+	"HistorySummaryCampaign"
+	{
+		"#format"	"{1:d}"
+		"vi"		"Các mục tham gia chiến dịch: {1}"
+	}
+
+	"HistorySummarySeries"
+	{
+		"#format"	"{1:d}"
+		"vi"		"Dòng · Vòng: {1}"
+	}
+
+	"HistorySummaryScavenge"
+	{
+		"#format"	"{1:d}"
+		"vi"		"Scavenge · Một nửa được chơi: {1}"
+	}
+
+	"HistorySummarySurvival"
+	{
+		"#format"	"{1:d},{2:s}"
+		"vi"		"Survival · Các nỗ lực: {1} | Thời điểm tốt nhất: {2}"
+	}
+
+	"HistorySummaryGeneric"
+	{
+		"#format"	"{1:d}"
+		"vi"		"Các mục trong lịch sử: {1}"
+	}
+
+	"HistoryCampaignScore"
+	{
+		"#format"	"{1:d},{2:d}"
+		"vi"		"Điểm số chiến dịch A/B: {1} / {2}"
+	}
+
+	"PanelTitleAccuracyStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{1} - Độ chính xác -- Vòng {2}"
+	}
+
+	"PanelLegendAccuracyHitsShotsPercent"
+	{
+		"vi"		"Giúp: Trúng đích/Phát bắn %"
+	}
+
+	"PanelTitleMolotovStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{1} - Molotov -- Vòng {2}"
+	}
+
+	"PanelTitleBileStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{1} - Bile -- Vòng {2}"
+	}
+
+	"PanelTitlePipeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{1} - Pipe Bomb -- Vòng {2}"
+	}
+
+	"PanelTitleInfectedGrab"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{1} - SI · Pins -- Vòng {2}"
+	}
+
+	"PanelTotalsInfectedGrab"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"vi"		"Tổng số: DMG {1} | Ngôn ngữ {2} | Pins {3}"
+	}
+
+	"PanelTitleInfectedSupport"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{1} - SI · Hỗ trợ -- Vòng {2}"
+	}
+
+	"PanelTitleSiKillAssistBreakdown"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{1} - SI · Hạ gục/Hỗ trợ -- Vòng {2}"
+	}
+
+	"PanelTitleBossDamageDetail"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{1} - Sát thương → Tank/Witch -- Vòng {2}"
+	}
+
+	"PanelTotalsInfectedSupport"
+	{
+		"#format"	"{1:d},{2:d}"
+		"vi"		"Tổng số: Boomer · Trúng đích {1} | Thiệt hại do axit {2}"
+	}
+
+	"PanelTitleTankStats"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"vi"		"{1} - Tank · Phiên {3} -- Vòng {2}"
+	}
+
+	"PanelTotalsTank"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"vi"		"Tổng số: DMG {1} | Incaps {2} | Lần chết {3}"
+	}
+
+	"PanelTitleConsumableStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{1} - Các sản phẩm tiêu thụ -- Vòng {2}"
+	}
+
+	"PanelTitleSupportStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{1} - Hỗ trợ -- Vòng {2}"
+	}
+
+	"PanelTitleScavengeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{1} - Scavenge -- Vòng {2}"
+	}
+
+	"PanelTitleGlobalRank"
+	{
+		"#format"	"{1:s}"
+		"vi"		"{1} - Xếp hạng toàn cầu"
+	}
+
+	"PanelGlobalRankPlayer"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"Người chơi: {1} | Vòng {2}"
+	}
+
+	"PanelTitleRound"
+	{
+		"#format"	"{1:s},{2:d}"
+		"vi"		"{1} - Vòng {2}"
+	}
+
+	"PanelTitleRoundTank"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"vi"		"{1} - Vòng {2} | Tank x{3}"
+	}
+
+	"PanelTitleRoundWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"vi"		"{1} - Vòng {2} | Witch x{3}"
+	}
+
+	"PanelTitleRoundTankWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:d}"
+		"vi"		"{1} - Vòng {2} | Tank x{3} | Witch x{4}"
+	}
+
+	"PanelTotalsCombat"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"vi"		"Tổng số: Dmg {1} | SI K# {2} | CI# {3} | FF dmg {4}"
+	}
+
+	"PanelTotalsMolotov"
+	{
+		"#format"	"{1:d},{2:d}"
+		"vi"		"Tổng số: Nhảy {1} | Số zombie bị đốt {2}"
+	}
+
+	"PanelTotalsBile"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"vi"		"Tổng số: Nhảy {1} | Người chơi · Bile {2} | Tank · Bile {3}"
+	}
+
+	"PanelTotalsPipe"
+	{
+		"#format"	"{1:d}"
+		"vi"		"Tổng số: Nhảy {1}"
+	}
+
+	"PanelTotalsConsumables"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"vi"		"Tổng số: Thuốc# {1} | Adr# {2} | Kits# {3} | Defib# {4}"
+	}
+
+	"PanelTotalsSupport"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"vi"		"Tổng số: Hồi máu# {1} | Đỡ dậy# {2} | Giải cứu# {3}"
+	}
+
+	"PanelTotalsScavenge"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"vi"		"Tổng số: Đã đổ {1} | Đánh rơi {2} | Bị phá hủy {3}"
+	}
+
+	"PanelScavengeGoal"
+	{
+		"#format"	"{1:d}"
+		"vi"		"Mục tiêu: {1}"
+	}
+
+	"PanelScavengeHalfFirst"
+	{
+		"vi"		"Hiệp một"
+	}
+
+	"PanelScavengeHalfSecond"
+	{
+		"vi"		"Hiệp hai"
+	}
+
+	"PanelScavengeOvertimeYes"
+	{
+		"vi"		"Hiệp phụ: Có"
+	}
+
+	"PanelScavengeOvertimeNo"
+	{
+		"vi"		"Hiệp phụ: Không"
+	}
+
+	"PanelScavengeScoreTiedYes"
+	{
+		"vi"		"Hòa: Có"
+	}
+
+	"PanelScavengeScoreTiedNo"
+	{
+		"vi"		"Hòa: Không"
+	}
+
+	"PanelSupportHeals"
+	{
+		"vi"		"Hồi máu"
+	}
+
+	"PanelSupportRevives"
+	{
+		"vi"		"Đỡ dậy"
+	}
+
+	"PanelSupportRescues"
+	{
+		"vi"		"Giải cứu"
+	}
+
+	"PanelRoundDuration"
+	{
+		"#format"	"{1:s}"
+		"vi"		"Vòng · Thời gian: {1}"
+	}
+
+	"PanelMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"vi"		"CI MVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelFFLVPNone"
+	{
+		"vi"		"FF LVP: Không có"
+	}
+
+	"PanelFFLVP"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"vi"		"FF LVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"vi"		"MVP SI: {1} — {2} Sát thương → SI [{3}%%]"
+	}
+
+	"ColumnRound"
+	{
+		"vi"		"Vòng"
+	}
+
+	"ColumnRun"
+	{
+		"vi"		"Các nỗ lực"
+	}
+
+	"ColumnMap"
+	{
+		"vi"		"Bản đồ"
+	}
+
+	"ColumnTime"
+	{
+		"vi"		"Thời gian"
+	}
+
+	"ColumnSIKills"
+	{
+		"vi"		"SI K"
+	}
+
+	"ColumnCommon"
+	{
+		"vi"		"CI · Hạ gục"
+	}
+
+	"ColumnSpecialInfected"
+	{
+		"vi"		"Nhiễm đặc biệt"
+	}
+
+	"ColumnCommonInfected"
+	{
+		"vi"		"Nhiễm thường"
+	}
+
+	"ColumnFriendlyFire"
+	{
+		"vi"		"Lửa thân thiện"
+	}
+
+	"PanelLegendDamageKill"
+	{
+		"vi"		"Giúp: DMG/Hạ gục"
+	}
+
+	"PanelLegendSiDamageKillBossDamageShots"
+	{
+		"vi"		"Giúp: SI=DMG/Hạ gục, Tank/Witch=DMG/Phát bắn"
+	}
+
+	"PanelLegendBossDamageHit"
+	{
+		"vi"		"Giúp: Tank/Witch=DMG/Trúng đích"
+	}
+
+	"PanelLegendDamageShots"
+	{
+		"vi"		"Giúp: DMG/Phát bắn"
+	}
+
+	"PanelLegendDamageKillAssistDamage"
+	{
+		"vi"		"Giúp: DMG/Hạ gục/Hỗ trợ·DMG"
+	}
+
+	"ColumnDeaths"
+	{
+		"vi"		"Lần chết"
+	}
+
+	"ColumnIncaps"
+	{
+		"vi"		"Incaps"
+	}
+
+	"ColumnKits"
+	{
+		"vi"		"Bộ dụng cụ sơ cứu"
+	}
+
+	"ColumnPills"
+	{
+		"vi"		"Thuốc"
+	}
+
+	"ColumnRestarts"
+	{
+		"vi"		"Khởi động lại"
+	}
+
+	"ColumnPlayer"
+	{
+		"vi"		"Người chơi"
+	}
+
+	"ColumnAI"
+	{
+		"vi"		"AI"
+	}
+
+	"ColumnMetric"
+	{
+		"vi"		"Stat"
+	}
+
+	"ColumnCount"
+	{
+		"vi"		"Nhảy"
+	}
+
+	"ColumnTotal"
+	{
+		"vi"		"Tổng số"
+	}
+
+	"ColumnPoured"
+	{
+		"vi"		"Đã đổ"
+	}
+
+	"ColumnDropped"
+	{
+		"vi"		"Đánh rơi"
+	}
+
+	"ColumnDestroyed"
+	{
+		"vi"		"Bị phá hủy"
+	}
+
+	"ColumnIgnited"
+	{
+		"vi"		"Số zombie bị đốt"
+	}
+
+	"ColumnSmoker"
+	{
+		"vi"		"Smoker"
+	}
+
+	"ColumnHunter"
+	{
+		"vi"		"Hunter"
+	}
+
+	"ColumnJockey"
+	{
+		"vi"		"Jockey"
+	}
+
+	"ColumnCharger"
+	{
+		"vi"		"Charger"
+	}
+
+	"ColumnTongues"
+	{
+		"vi"		"Smoker · Pull"
+	}
+
+	"ColumnPounces"
+	{
+		"vi"		"Pounces"
+	}
+
+	"ColumnRides"
+	{
+		"vi"		"Jockey · Ride"
+	}
+
+	"ColumnBoomerHits"
+	{
+		"vi"		"Boomer Trúng đích"
+	}
+
+	"ColumnSpit"
+	{
+		"vi"		"Spit"
+	}
+
+	"ColumnShotgun"
+	{
+		"vi"		"Shotgun"
+	}
+
+	"ColumnSmgRifle"
+	{
+		"vi"		"SMG/Rf"
+	}
+
+	"ColumnSmgGroup"
+	{
+		"vi"		"SMGs"
+	}
+
+	"ColumnRifleGroup"
+	{
+		"vi"		"Rifles"
+	}
+
+	"ColumnSniper"
+	{
+		"vi"		"Sniper"
+	}
+
+	"ColumnPistol"
+	{
+		"vi"		"Pistol"
+	}
+
+	"ColumnShotgunTotal"
+	{
+		"vi"		"Tổng số · Shotgun"
+	}
+
+	"ColumnSmgTotal"
+	{
+		"vi"		"Tổng số · SMG"
+	}
+
+	"ColumnRifleTotal"
+	{
+		"vi"		"Tổng số · Rifles"
+	}
+
+	"ColumnSniperTotal"
+	{
+		"vi"		"Tổng số · Sniper"
+	}
+
+	"ColumnPistolTotal"
+	{
+		"vi"		"Tổng số · Pistol"
+	}
+
+	"ColumnMolo"
+	{
+		"vi"		"Molo"
+	}
+
+	"ColumnPipe"
+	{
+		"vi"		"Pipe"
+	}
+
+	"ColumnBile"
+	{
+		"vi"		"Bile"
+	}
+
+	"ColumnIgn"
+	{
+		"vi"		"Ign"
+	}
+
+	"ColumnPlayers"
+	{
+		"vi"		"Người chơi · Bile"
+	}
+
+	"ColumnTank"
+	{
+		"vi"		"Tank"
+	}
+
+	"ColumnTanksBiled"
+	{
+		"vi"		"Tank · Bile"
+	}
+
+	"ColumnAdr"
+	{
+		"vi"		"Adr"
+	}
+
+	"ColumnDefib"
+	{
+		"vi"		"Defib"
+	}
+
+	"ColumnHeals"
+	{
+		"vi"		"Hồi máu"
+	}
+
+	"ColumnRev"
+	{
+		"vi"		"Đỡ dậy"
+	}
+
+	"ColumnResc"
+	{
+		"vi"		"Giải cứu"
+	}
+
+	"ColumnDamage"
+	{
+		"vi"		"DMG"
+	}
+
+	"ColumnDamageShort"
+	{
+		"vi"		"Dmg"
+	}
+
+	"ColumnSI"
+	{
+		"vi"		"SI"
+	}
+
+	"ColumnWitch"
+	{
+		"vi"		"Witch"
+	}
+
+	"ColumnCI"
+	{
+		"vi"		"CI"
+	}
+
+	"ColumnFF"
+	{
+		"vi"		"FF"
+	}
+
+	"ColumnWipe"
+	{
+		"vi"		"Wipe"
+	}
+
+	"ColumnPunches"
+	{
+		"vi"		"Punch"
+	}
+
+	"ColumnRocks"
+	{
+		"vi"		"Đá"
+	}
+
+	"ColumnHittables"
+	{
+		"vi"		"Hittables"
+	}
+
+	"ColumnSIRank"
+	{
+		"vi"		"SI Rank"
+	}
+
+	"ColumnCIRank"
+	{
+		"vi"		"CI Rank"
+	}
+
+	"ColumnFFRank"
+	{
+		"vi"		"FF Rank"
+	}
+
+	"DuelOnly"
+	{
+		"vi"		"1v1 — Báo cáo bị vô hiệu hóa trong chế độ này."
+	}
+
+	"DuelHelp"
+	{
+		"vi"		"!skeets - 1v1: Hạ gục, Skeets, Deadstops, Độ chính xác."
+	}
+
+	"DuelTagKills"
+	{
+		"vi"		"{green}Hạ gục{default}:"
+	}
+
+	"DuelTagSkeet"
+	{
+		"vi"		"{green}Skeet{default}:"
+	}
+
+	"DuelTagAcc"
+	{
+		"vi"		"{green}Độ chính xác{default}:"
+	}
+
+	"DuelDamageKillsCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"vi"		"{olive}{1}{default} Sát thương | {olive}{2}{default} Hạ gục | {olive}{3}{default} CI"
+	}
+
+	"DuelDamageKills"
+	{
+		"#format"	"{1:d},{2:d}"
+		"vi"		"{olive}{1}{default} Sát thương | {olive}{2}{default} Hạ gục"
+	}
+
+	"DuelKillsCommon"
+	{
+		"#format"	"{1:d},{2:d}"
+		"vi"		"{olive}{1}{default} Hạ gục | {olive}{2}{default} CI"
+	}
+
+	"DuelKills"
+	{
+		"#format"	"{1:d}"
+		"vi"		"{olive}{1}{default} Hạ gục"
+	}
+
+	"DuelSkeets"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"vi"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+	}
+
+	"DuelShots"
+	{
+		"#format"	"{1:d}"
+		"vi"		"Tất cả các bức ảnh ({blue}{1}%%{default})"
+	}
+
+	"DuelPellets"
+	{
+		"#format"	"{1:d}"
+		"vi"		" | Shotgun ({blue}{1}%%{default})"
+	}
+
+	"DuelMelee"
+	{
+		"#format"	"{1:d}"
+		"vi"		" | melee ({blue}{1}%%{default})"
+	}
+
+	"DuelNoShots"
+	{
+		"vi"		"Không có tiếng súng"
+	}
+
+	"WeaponUnknown"
+	{
+		"vi"		"Không rõ"
+	}
+
+	"WeaponPump"
+	{
+		"vi"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"vi"		"Auto Shotgun"
+	}
+
+	"WeaponChrome"
+	{
+		"vi"		"Chrome"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"vi"		"SPAS Shotgun"
+	}
+
+	"WeaponUzi"
+	{
+		"vi"		"Uzi"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"vi"		"Silenced SMG"
+	}
+
+	"WeaponMP5"
+	{
+		"vi"		"MP5"
+	}
+
+	"WeaponM16"
+	{
+		"vi"		"M-16"
+	}
+
+	"WeaponAK47"
+	{
+		"vi"		"AK-47"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"vi"		"Desert Rifle"
+	}
+
+	"WeaponSG552"
+	{
+		"vi"		"SG552"
+	}
+
+	"WeaponM60"
+	{
+		"vi"		"M60"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"vi"		"Hunting Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"vi"		"Military Sniper"
+	}
+
+	"WeaponAWP"
+	{
+		"vi"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"vi"		"Scout"
+	}
+
+	"WeaponPistol"
+	{
+		"vi"		"Pistol"
+	}
+
+	"WeaponMagnum"
+	{
+		"vi"		"Magnum"
+	}
+}

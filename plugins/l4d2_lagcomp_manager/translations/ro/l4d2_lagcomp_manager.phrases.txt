@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"LagCompPrinted"
+	{
+		"#format"	"{1:s}"
+		"ro"		"[{1}] Lagcomp: Verificaţi consola serverului pentru detalii."
+	}
+}

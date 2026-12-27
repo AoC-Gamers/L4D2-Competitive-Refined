@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ru"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"ru"		"Tank/Witch — Голосование не доступно на этой карте."
+	}
+
+	"Available"
+	{
+		"ru"		"Tank/Witch — Голосование доступно только до начала тура (ReadyUp)."
+	}
+
+	"FirstRound"
+	{
+		"ru"		"Tank/Witch — Голосование доступно только в первом туре карты."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"ru"		"Tank/Witch — Зрители не могут голосовать."
+	}
+
+	"CannotBeCalled"
+	{
+		"ru"		"Tank/Witch — Голосование не доступно."
+	}
+
+	"Usage"
+	{
+		"ru"		"Использование: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"ru"		"{default}\"{blue}0{default}\" = {olive}Выкл{default}, \"{blue}-1{default}\" = {olive}Без изменений{default}."
+	}
+
+	"Invalid"
+	{
+		"ru"		"{olive}Недействительные проценты{default}."
+	}
+
+	"TankStatic"
+	{
+		"ru"		"Tank — На этой карте место спавна фиксировано."
+	}
+
+	"WitchStatic"
+	{
+		"ru"		"Witch — На этой карте место спавна фиксировано."
+	}
+
+	"TankBanned"
+	{
+		"ru"		"Tank — {blue}Этот процент не допускается{default}."
+	}
+
+	"WitchBanned"
+	{
+		"ru"		"Witch — {blue}Этот процент не допускается{default}."
+	}
+
+	"SetBosses"
+	{
+		"ru"		"Места спавна — Tank: %s, Witch: %s?"
+	}
+
+	"SetTank"
+	{
+		"ru"		"Места спавна — Tank: %s, Witch: Выкл?"
+	}
+
+	"SetOnlyTank"
+	{
+		"ru"		"Место спавна — Tank: %s?"
+	}
+
+	"SetWitch"
+	{
+		"ru"		"Места спавна — Tank: Выкл, Witch: %s?"
+	}
+
+	"SetOnlyWitch"
+	{
+		"ru"		"Место спавна — Witch: %s?"
+	}
+
+	"SetBossesDisabled"
+	{
+		"ru"		"Отключить (Tank/Witch)?"
+	}
+
+	"SetTankDisabled"
+	{
+		"ru"		"Отключить (Tank)?"
+	}
+
+	"SetWitchDisabled"
+	{
+		"ru"		"Отключить (Witch)?"
+	}
+
+	"OnlyReadyUp"
+	{
+		"ru"		"Голосование доступно только до начала тура (ReadyUp)."
+	}
+
+	"SettingBoss"
+	{
+		"ru"		"Tank/Witch — Места спавна…"
+	}
+
+	"SettingTank"
+	{
+		"ru"		"Tank — Место спавна…"
+	}
+
+	"SettingWitch"
+	{
+		"ru"		"Witch — Место спавна…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"ru"		"Tank/Witch — Выкл…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"ru"		"Команда недоступна на этой карте."
+	}
+
+	"TankSpawnStatic"
+	{
+		"ru"		"Tank — На этой карте место спавна фиксировано."
+	}
+
+	"PercentageInvalid"
+	{
+		"ru"		"{blue}Недействительный процент{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"ru"		"{blue}Этот процент не допускается{default}."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"ru"		"Tank — Место спавна: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"ru"		"Witch — На этой карте место спавна фиксировано."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"ru"		"Witch — Место спавна: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"VoteInGame"
+	{
+		"ru"		"[Boss Vote] Используйте эту команду в игре."
+	}
+}

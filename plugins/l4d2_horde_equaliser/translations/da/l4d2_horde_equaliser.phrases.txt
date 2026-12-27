@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"da"		"<{olive}Horde{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"da"		"{red}Der er ingen almindelige inficerede tilbage{default}!"
+	}
+
+	"CommonRemaining"
+	{
+		"da"		"Almindelige smittede: {red}%i{default}"
+	}
+
+	"FiniteEventStarted"
+	{
+		"da"		"{blue}Begrænset horde{default}: {olive}%i{default} CI. Tryk frem eller vent til det er slut!"
+	}
+}

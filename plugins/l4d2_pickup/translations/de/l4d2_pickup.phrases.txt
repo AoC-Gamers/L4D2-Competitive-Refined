@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"de"		"{blue}[{default}ItemSwitch{blue}] {default}Wechseln Sie zur Nahkampfwaffe bei Abholung: {blue}Aus"
+	}
+
+	"SwitchOn"
+	{
+		"de"		"{blue}[{default}ItemSwitch{blue}] {default}Wechseln Sie zur Nahkampfwaffe bei Abholung: {blue}An"
+	}
+}

@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"pt_p"		"{blue}[{default}ItemSwitch{blue}] {default}Equipar melee ao apanhar: {blue}Não"
+	}
+
+	"SwitchOn"
+	{
+		"pt_p"		"{blue}[{default}ItemSwitch{blue}] {default}Equipar melee ao apanhar: {blue}Sim"
+	}
+}

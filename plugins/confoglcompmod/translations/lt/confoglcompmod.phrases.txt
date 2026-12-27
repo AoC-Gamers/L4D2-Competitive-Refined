@@ -1,0 +1,90 @@
+"Phrases"
+{
+	"ModeLoading"
+	{
+		"lt"		"Confogl: Žaidimo režimas — Įkeliama. Prisijunkite iš naujo po kelių sekundžių."
+	}
+
+	"MatchLoaded"
+	{
+		"lt"		"{blue}[{default}Confogl{blue}]{default} Žaidimo režimas įkeltas!"
+	}
+
+	"ChangingMap"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{blue}[{default}Confogl{blue}]{default} Žemėlapis: {green}{1}{default}!"
+	}
+
+	"RestartingMap"
+	{
+		"lt"		"{blue}[{default}Confogl{blue}]{default} Žemėlapis paleidžiamas iš naujo!"
+	}
+
+	"ManagerRequired"
+	{
+		"lt"		"{blue}[{default}Confogl{blue}]{default} Reikalinga įkrauti ar pakeisti žaidimo režimą: {olive}plugin_manager.smx{default}."
+	}
+
+	"MatchUnloaded"
+	{
+		"lt"		"{blue}[{default}Confogl{blue}]{default} Žaidimo režimas išjungtas!"
+	}
+
+	"LoadingProfile"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{blue}[{default}Confogl{blue}]{default} Įkeliama '{olive}{1}{default}'."
+	}
+
+	"ProfileUsage"
+	{
+		"lt"		"[Confogl] Nurodykite konfigūraciją ir, jei norite, žemėlapį."
+	}
+
+	"ProfileNotFound"
+	{
+		"#format"	"{1:s}"
+		"lt"		"[Confogl] Konfiguracija nerasta: {1}"
+	}
+
+	"MapNotFound"
+	{
+		"#format"	"{1:s}"
+		"lt"		"[Confogl] Neatrastas žemėlapis: {1}"
+	}
+
+	"LobbyUnreserved"
+	{
+		"lt"		"[Confogl] Rezervacija atšaukta."
+	}
+
+	"TrackingInactive"
+	{
+		"lt"		"[Confogl] Serverių kintamųjų stebėjimas išjungtas."
+	}
+
+	"TrackedCount"
+	{
+		"#format"	"{1:d}"
+		"lt"		"[Confogl] Privalomi serverio nustatymai (CVars: {1})"
+	}
+
+	"TrackedValues"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"[Confogl] CVar: {1} | Reikalaujama vertė: {2} | Dabartinė vertė: {3}"
+	}
+
+	"MoreCVars"
+	{
+		"#format"	"{1:s},{2:d}"
+		"lt"		"[Confogl] Parodyti daugiau serverio nustatymų: {1} {2}"
+	}
+
+	"TrackedChanged"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"lt"		"{blue}[{default}Confogl{blue}]{default} Pasikeitė serverio nustatymas: {green}{1}{default} ({blue}{2}{default} → {blue}{3}{default})"
+	}
+}

@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"cze"		"{default}[{olive}Zbraň · Maximální{default}]"
+	}
+
+	"Full"
+	{
+		"cze"		"Limit skupiny zbraní dosažen: {green}%d{default}!"
+	}
+}

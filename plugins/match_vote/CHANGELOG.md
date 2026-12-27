@@ -1,5 +1,9 @@
 # Match Vote changelog
 
+## 1.6.7 — 2026-12-26
+
+- Add 27 languages for all 25 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.
+
 ## 1.6.6 — 2026-12-26
 
 - Clarify competitive config votes and Confogl availability. Install the updated Simplified Chinese, Brazilian Portuguese, Japanese and Korean phrase files with the plugin.

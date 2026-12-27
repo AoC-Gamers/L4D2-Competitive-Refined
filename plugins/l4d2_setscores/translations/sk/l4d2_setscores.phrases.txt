@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"sk"		"Hodnoty sa môžu meniť len pred začiatkom kola (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"sk"		"Použitie: sm_setscores <Preživší> <Nakazení>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"sk"		"Diváci nemôžu hlasovať o skóre."
+	}
+
+	"TooFewPlayers"
+	{
+		"sk"		"Nemôžem začať hlasovanie."
+	}
+
+	"VoteUnavailable"
+	{
+		"sk"		"Skóre — Hlasovanie momentálne nedostupné."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"sk"		"{default}Skóre: {olive}{1} {default}({green}Preživší{default}) - {olive}{2} {default}({green}Nakazení{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"sk"		"{default}Hlasovanie · Výsledok: {olive}{1} {default}({green}Preživší{default}) - {olive}{2} {default}({green}Nakazení{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"sk"		"Zmeňte skóre: {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"sk"		"Aktualizácia skóre…"
+	}
+}

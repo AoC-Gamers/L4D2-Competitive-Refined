@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"<{olive}ฝูงซอมบี้{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"th"		"{red}ไม่มีผู้ติดเชื้อทั่วไปเหลือ{default}!"
+	}
+
+	"CommonRemaining"
+	{
+		"th"		"ผู้ติดเชื้อทั่วไป: {red}%i{default}"
+	}
+
+	"FiniteEventStarted"
+	{
+		"th"		"{blue}กลุ่มจํากัด{default}: {olive}%i{default} CI. ดันไปข้างหน้า หรือรอให้มันจบ!"
+	}
+}

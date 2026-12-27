@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"Unpausing"
+	{
+		"ar"		"{blue}[{default}AutoPause{blue}] {default}جميع اللاعبين عادوا. {blue}استئناف اللعب{default}."
+	}
+
+	"Waiting"
+	{
+		"#format"	"{1:i},{2:t}"
+		"ar"		"{blue}[{default}AutoPause{blue}] {default}في انتظار اللاعبين: {olive}{1} {default}{2}"
+	}
+
+	"PlayerDisconnected"
+	{
+		"#format"	"{1:N}"
+		"ar"		"{blue}[{default}AutoPause{blue}] {olive}{1} {default}— انقطع الاتصال."
+	}
+
+	"players"
+	{
+		"ar"		"اللاعبون"
+	}
+
+	"player"
+	{
+		"ar"		"لاعب"
+	}
+
+	"PanelInfected"
+	{
+		"ar"		"المصابون"
+	}
+
+	"PanelSurvivors"
+	{
+		"ar"		"الناجون"
+	}
+
+	"PanelTrigger"
+	{
+		"ar"		"▸ توقف تلقائي\nلاعب: %s (%s)"
+	}
+
+	"PanelWaitingPlayer"
+	{
+		"ar"		"إعادة التواصل: %s"
+	}
+
+	"PanelWaitingTeam"
+	{
+		"ar"		"ننتظر الفريق: %s"
+	}
+
+	"PanelPending"
+	{
+		"ar"		"في انتظار اللاعبين: %d"
+	}
+}

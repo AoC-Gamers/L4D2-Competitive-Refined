@@ -1,0 +1,112 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ro"		"[{olive}CVar Tracking{default}]"
+	}
+
+	"ForbiddenValue"
+	{
+		"ro"		"{olive}%N{default} — Eliminate de pe server: {green}%s{default} = %s (%t)."
+	}
+
+	"UnavailableConVar"
+	{
+		"ro"		"{olive}%N{default} — Nu a fost returnată nici o valoare pentru %s."
+	}
+
+	"KickForbiddenValue"
+	{
+		"ro"		"Setare invalidă %s = %s"
+	}
+
+	"ExpectedValue"
+	{
+		"ro"		"Valoarea preconizată: %s"
+	}
+
+	"AllowedRange"
+	{
+		"ro"		"Intervalul permis: %s – %s"
+	}
+
+	"MinimumValue"
+	{
+		"ro"		"Numărul minim %s"
+	}
+
+	"MaximumValue"
+	{
+		"ro"		"Valoarea maximă %s"
+	}
+
+	"KickMissing"
+	{
+		"ro"		"Variabilă client lipsă: %s"
+	}
+
+	"KickProtected"
+	{
+		"ro"		"Variabilă client protejată: %s"
+	}
+
+	"KickNotConVar"
+	{
+		"ro"		"Clientul a raportat o comandă în loc de o variabilă: %s"
+	}
+
+	"RuleSummary"
+	{
+		"ro"		"Reglementări: %d, %t. Vezi consola pentru detalii."
+	}
+
+	"Enabled"
+	{
+		"ro"		"Activat"
+	}
+
+	"Disabled"
+	{
+		"ro"		"Dezactivat"
+	}
+
+	"RuleDetails"
+	{
+		"ro"		"%s%s Acţiune: %s"
+	}
+
+	"AddUsage"
+	{
+		"ro"		"Utilizare: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+	}
+
+	"RemoveUsage"
+	{
+		"ro"		"Utilizare: sm_cvar_tracking_remove <cvar>"
+	}
+
+	"RuleExists"
+	{
+		"ro"		"%s — Există deja."
+	}
+
+	"InvalidRule"
+	{
+		"ro"		"Limite sau măsuri invalide: %s."
+	}
+
+	"RuleAdded"
+	{
+		"ro"		"Adăugat până când plugin-ul este reîncărcat: %s."
+	}
+
+	"RuleMissing"
+	{
+		"ro"		"Nu s-a găsit nici o regulă: %s."
+	}
+
+	"RuleRemoved"
+	{
+		"ro"		"Îndepărtat până când plugin-ul este reîncărcat: %s."
+	}
+}

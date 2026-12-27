@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"lt"		"[MI] MapInfo: Neįmanoma."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"lt"		"[MI] Atnaujintas: {1}."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"lt"		"[MI] Negalima išsaugoti: {1}."
+	}
+
+	"PositionInGame"
+	{
+		"lt"		"Ši komanda saugo jūsų poziciją."
+	}
+
+	"PointLocation"
+	{
+		"lt"		"[MI] Eikite į pirmosios pagalbos rinkinius ir nurodykite vietos tipą: start_point / end_point"
+	}
+
+	"StartDistance"
+	{
+		"lt"		"[MI] Perkelti keletą žingsnių nuo pirmosios pagalbos rinkinių ir pakartoti komandą nustatyti atstumą (start_dist)."
+	}
+
+	"EndDistance"
+	{
+		"lt"		"[MI] Eikite į tolimiausią tašką saugiame kambaryje ir pakartokite komandą nustatyti atstumą (end_dist)."
+	}
+
+	"PointType"
+	{
+		"lt"		"Nurodykite vietos tipą: start_point, end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"lt"		"[MI] Eikite į tolimiausią tašką saugiame kambaryje ir pakartokite komandą nustatyti atstumą (start_extra_dist)."
+	}
+}

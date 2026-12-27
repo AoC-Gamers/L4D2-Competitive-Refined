@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"nl"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"nl"		"Scavenge — Stemming (Ronde): Uit"
+	}
+
+	"IsScavengeMode"
+	{
+		"nl"		"Dit commando is alleen beschikbaar in Scavenge."
+	}
+
+	"RoundsEquals"
+	{
+		"nl"		"Ronde ×: %d"
+	}
+
+	"GameMode"
+	{
+		"nl"		"Dit commando is alleen beschikbaar in Scavenge."
+	}
+
+	"InvalidRounds"
+	{
+		"nl"		"Invalid aantal rondes (1, 3, 5)."
+	}
+
+	"VoteSpect"
+	{
+		"nl"		"Toeschouwers kunnen niet stemmen over het aantal rondes."
+	}
+
+	"VoteInProgress"
+	{
+		"nl"		"De stemming is al aan de gang."
+	}
+
+	"MatchInProgress"
+	{
+		"nl"		"Je mag niet stemmen tijdens de wedstrijd."
+	}
+
+	"Question"
+	{
+		"nl"		"Verander het aantal kogels → %d?"
+	}
+
+	"VotePassed"
+	{
+		"nl"		"Het aantal rondes wijzigen…"
+	}
+
+	"MatchRestarted"
+	{
+		"nl"		"De wedstrijd hervat in: {blue}%d{default}"
+	}
+}

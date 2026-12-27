@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"pl"		"[MI] MapInfo: Nie dostępne."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"pl"		"[MI] Aktualizacja: {1}."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"pl"		"[MI] Nie można zapisać: {1}."
+	}
+
+	"PositionInGame"
+	{
+		"pl"		"To polecenie zapisuje twoją pozycję."
+	}
+
+	"PointLocation"
+	{
+		"pl"		"[MI] Przejdź do apteczki i określić rodzaj lokalizacji: start_point / end_point"
+	}
+
+	"StartDistance"
+	{
+		"pl"		"[MI] Odsuń się o kilka kroków od apteczki i powtórz polecenie ustawienia odległości (start_dist)."
+	}
+
+	"EndDistance"
+	{
+		"pl"		"[MI] Idź do najdalszego punktu w bezpiecznym pokoju i powtórz polecenie ustawienia odległości (end_dist)."
+	}
+
+	"PointType"
+	{
+		"pl"		"Określ rodzaj lokalizacji: start_point, end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"pl"		"[MI] Idź do najdalszego punktu w bezpiecznym pokoju i powtórz polecenie ustawienia odległości (start_extra_dist)."
+	}
+}

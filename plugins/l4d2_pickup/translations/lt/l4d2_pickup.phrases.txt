@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"lt"		"{blue}[{default}ItemSwitch{blue}] {default}Perkelti į artimo mūšio ginklą: {blue}Išjungta"
+	}
+
+	"SwitchOn"
+	{
+		"lt"		"{blue}[{default}ItemSwitch{blue}] {default}Perkelti į artimo mūšio ginklą: {blue}Įjungta"
+	}
+}

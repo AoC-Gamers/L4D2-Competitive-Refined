@@ -1,0 +1,43 @@
+"Phrases"
+{
+	"HoldoutStart"
+	{
+		"#format"	"{1:i},{2:i}"
+		"tr"		"{default}Holdout — Etkinlik başladı (Bonus: {green}{1}{default} / {olive}{2}{default} s)"
+	}
+
+	"HoldoutTotal"
+	{
+		"#format"	"{1:i},{2:i}"
+		"tr"		"{default}Holdout — Bonus: {green}{1}{default}/{olive}{2}{default}."
+	}
+
+	"NoHoldout"
+	{
+		"tr"		"Holdout: Bu turda olay yok."
+	}
+
+	"HoldoutRunning"
+	{
+		"#format"	"{1:i},{2:i},{3:i},{4:i}"
+		"tr"		"{green}{1}{default}/{olive}{2}{default} [{green}{3}{default}/{olive}{4}{default} s]."
+	}
+
+	"HoldoutOver"
+	{
+		"#format"	"{1:i},{2:i}"
+		"tr"		"{green}{1}{default}/{olive}{2}{default} [Etkinlik bitti]."
+	}
+
+	"HoldoutPending"
+	{
+		"#format"	"{1:i},{2:i}"
+		"tr"		"{green}{1}{default}/{olive}{2}{default} [Henüz başlamadı]."
+	}
+
+	"HoldoutStatus"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Holdout — Bonus: {1}"
+	}
+}

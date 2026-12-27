@@ -1,0 +1,373 @@
+"Phrases"
+{
+	"on"
+	{
+		"ar"		"{blue}مفعّل{default}"
+	}
+
+	"off"
+	{
+		"ar"		"{red}معطّل{default}"
+	}
+
+	"Tag"
+	{
+		"ar"		"[{olive}HUD{default}]"
+	}
+
+	"Notify_SpechudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"ar"		"{1} HUD (المشاهدون): {2}"
+	}
+
+	"Notify_SpechudStateOn"
+	{
+		"ar"		"[{olive}HUD{default}] المشاهدون: {blue}مفعّل{default}"
+	}
+
+	"Notify_SpechudStateOff"
+	{
+		"ar"		"[{olive}HUD{default}] المشاهدون: {red}معطّل{default}"
+	}
+
+	"Notify_TankhudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"ar"		"{1} Tank HUD: {2}"
+	}
+
+	"Notify_TankhudStateOn"
+	{
+		"ar"		"[{olive}HUD{default}] Tank: {blue}مفعّل{default}"
+	}
+
+	"Notify_TankhudStateOff"
+	{
+		"ar"		"[{olive}HUD{default}] Tank: {red}معطّل{default}"
+	}
+
+	"Notify_SpechudUsage"
+	{
+		"ar"		"[{olive}HUD{default}] المشاهدون (مفعّل / معطّل): {green}!spechud{default}"
+	}
+
+	"Notify_TankhudUsage"
+	{
+		"ar"		"[{olive}HUD{default}] Tank (مفعّل / معطّل): {green}!tankhud{default}"
+	}
+
+	"Spechud_SurvivorsScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ar"		"->1. الناجون [{1}/{2}]"
+	}
+
+	"Spechud_SurvivorsVersusLive"
+	{
+		"#format"	"{1:i}"
+		"ar"		"->1. الناجون [{1}]"
+	}
+
+	"Spechud_SurvivorsVersus"
+	{
+		"#format"	"{1:i}"
+		"ar"		"->1. الناجون [{1}]"
+	}
+
+	"Spechud_InfectedScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ar"		"->2. المصابون [{1}/{2}]"
+	}
+
+	"Spechud_InfectedVersus"
+	{
+		"#format"	"{1:i}"
+		"ar"		"->2. المصابون [{1}]"
+	}
+
+	"Spechud_TankHeader"
+	{
+		"ar"		"->3. Tank"
+	}
+
+	"Spechud_GameRoundScavenge"
+	{
+		"#format"	"{1:s},{2:i}"
+		"ar"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_GameRoundVersus"
+	{
+		"#format"	"{1:s},{2:i}"
+		"ar"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_BestOf"
+	{
+		"#format"	"{1:i}"
+		"ar"		"BO{1}"
+	}
+
+	"Spechud_NoSI"
+	{
+		"ar"		"SI — لا شيء نشط"
+	}
+
+	"Spechud_ServerHeader"
+	{
+		"#format"	"{1:s},{2:i},{3:i},{4:i}"
+		"ar"		"الخادم: {1} [الخانات {2}/{3} | {4}T]"
+	}
+
+	"Spechud_AccumulatedTime"
+	{
+		"ar"		"> الوقت المتراكم"
+	}
+
+	"Spechud_OpponentDuration"
+	{
+		"ar"		"> مدة المعارضة"
+	}
+
+	"Spechud_TankHudTitle"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{1} :: Tank HUD"
+	}
+
+	"Spechud_ControlPlayer"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"التحكم : {1} ({2})"
+	}
+
+	"Spechud_ControlAI"
+	{
+		"#format"	"{1:s}"
+		"ar"		"التحكم : AI ({1})"
+	}
+
+	"Spechud_HealthDead"
+	{
+		"ar"		"الصحة  : ميت"
+	}
+
+	"Spechud_HealthValue"
+	{
+		"#format"	"{1:i},{2:i}"
+		"ar"		"الصحة  : {1} / {2}%"
+	}
+
+	"Spechud_FrustrationValue"
+	{
+		"#format"	"{1:i}"
+		"ar"		"التحكم : {1}%"
+	}
+
+	"Spechud_FrustrationAI"
+	{
+		"ar"		"التحكم : AI"
+	}
+
+	"Spechud_NetworkValue"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"ar"		"الشبكة: {1}ms / lerp {2:.0f}"
+	}
+
+	"Spechud_NetworkValueNoLerp"
+	{
+		"#format"	"{1:i}"
+		"ar"		"الشبكة: {1}ms"
+	}
+
+	"Spechud_NetworkAI"
+	{
+		"ar"		"الشبكة: AI"
+	}
+
+	"Spechud_OnFireValue"
+	{
+		"#format"	"{1:i}"
+		"ar"		"يحترق : {1}s"
+	}
+
+	"Spechud_SurvivorHanging"
+	{
+		"#format"	"{1:s},{2:i}"
+		"ar"		"{1}: <{2}HP@معلّق بالحافة>"
+	}
+
+	"Spechud_SurvivorIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s},{5:i}"
+		"ar"		"{1}: <{2}HP@{3}> [{4} {5}]"
+	}
+
+	"Spechud_SurvivorBleeding"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"ar"		"{1}: {2}HP{3} [{4}]"
+	}
+
+	"Spechud_SurvivorBleedingIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"ar"		"{1}: {2}HP ({3}) [{4}]"
+	}
+
+	"Spechud_InfectedDead"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{1}: ميت"
+	}
+
+	"Spechud_InfectedDeadSpawn"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{1}: ميت ({2})"
+	}
+
+	"Spechud_InfectedGhostHealth"
+	{
+		"#format"	"{1:s},{2:s},{3:i}"
+		"ar"		"{1}: {2} (Ghost@{3}HP)"
+	}
+
+	"Spechud_InfectedGhost"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{1}: {2} (Ghost)"
+	}
+
+	"Spechud_CooldownSuffix"
+	{
+		"#format"	"{1:i}"
+		"ar"		"{1}s"
+	}
+
+	"Spechud_InfectedOnFire"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"ar"		"{1}: {2} ({3}HP) [يحترق]{4}"
+	}
+
+	"Spechud_InfectedAlive"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"ar"		"{1}: {2} ({3}HP){4}"
+	}
+
+	"Spechud_HybridStats"
+	{
+		"#format"	"{1:d},{2:.0f},{3:d},{4:.0f},{5:d},{6:.0f}"
+		"ar"		"> HB: {1} <{2:.0f}%%> | DB: {3} <{4:.0f}%%> | مسكنات: {5} <{6:.0f}%%>"
+	}
+
+	"Spechud_HybridLegacyStats"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"ar"		"> HB: {1} <{2:.0f}%%>"
+	}
+
+	"Spechud_BonusValue"
+	{
+		"#format"	"{1:d},{2:.1f}"
+		"ar"		"> مكافأة: {1} <{2:.1f}%%>"
+	}
+
+	"Spechud_DistanceValue"
+	{
+		"#format"	"{1:d}"
+		"ar"		"> المسافة: {1}"
+	}
+
+	"Spechud_BossFlowTank"
+	{
+		"#format"	"{1:s}"
+		"ar"		"Tank: {1}"
+	}
+
+	"Spechud_BossFlowWitch"
+	{
+		"#format"	"{1:s}"
+		"ar"		"Witch: {1}"
+	}
+
+	"Spechud_BossFlowCurrent"
+	{
+		"#format"	"{1:i}"
+		"ar"		"التقدم: {1}%"
+	}
+
+	"Spechud_BossFlowStatic"
+	{
+		"ar"		"ثابت"
+	}
+
+	"Spechud_BossFlowEvent"
+	{
+		"ar"		"الحدث"
+	}
+
+	"Spechud_TankSelection"
+	{
+		"#format"	"{1:s}"
+		"ar"		"Tank: {1}"
+	}
+
+	"Spechud_NextStats"
+	{
+		"#format"	"{1:i},{2:i},{3:i}"
+		"ar"		"> دائم: {1} | مؤقت: {2} | مسكنات: {3}"
+	}
+
+	"Spechud_SurvivorDead"
+	{
+		"#format"	"{1:s}"
+		"ar"		"{1}: ميت"
+	}
+
+	"Spechud_Spawning"
+	{
+		"ar"		"جارٍ الظهور…"
+	}
+
+	"Spechud_TankPassNative"
+	{
+		"ar"		"بلا تمرير"
+	}
+
+	"Spechud_TankPass1"
+	{
+		"ar"		"تمرير #1"
+	}
+
+	"Spechud_TankPass2"
+	{
+		"ar"		"تمرير #2"
+	}
+
+	"Spechud_TankPass3"
+	{
+		"ar"		"تمرير #3"
+	}
+
+	"Spechud_TankPassN"
+	{
+		"#format"	"{1:i}"
+		"ar"		"تمرير #{1}"
+	}
+
+	"Spechud_Ordinal1"
+	{
+		"ar"		"Incap 1"
+	}
+
+	"Spechud_Ordinal2"
+	{
+		"ar"		"Incap 2"
+	}
+}

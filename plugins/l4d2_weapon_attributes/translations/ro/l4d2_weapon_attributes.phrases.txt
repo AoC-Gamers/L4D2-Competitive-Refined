@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"ro"		"Nu aveți acces la această comandă."
+	}
+
+	"AttributesUsage"
+	{
+		"ro"		"Utilizare: sm_weapon_attributes [Armă]."
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"ro"		"{blue}[{default}Melee · {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"ro"		"{blue}[{default}Armă · {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"ro"		"Numele invalid al armei: {1}."
+	}
+
+	"Damage"
+	{
+		"ro"		"Daune"
+	}
+
+	"Bullets"
+	{
+		"ro"		"Gloanţe"
+	}
+
+	"Clip Size"
+	{
+		"ro"		"Capacitatea încărcătorului"
+	}
+
+	"Default Clip"
+	{
+		"ro"		"Dimensiunea magazinului implicită"
+	}
+
+	"Bucket"
+	{
+		"ro"		"Slot armă"
+	}
+
+	"Tier"
+	{
+		"ro"		"Armă (Tier)"
+	}
+
+	"Max player speed"
+	{
+		"ro"		"Viteza maximă a jucătorului"
+	}
+
+	"Spread per shot"
+	{
+		"ro"		"Dispersie / Foc"
+	}
+
+	"Max spread"
+	{
+		"ro"		"Dispersie (max)"
+	}
+
+	"Spread decay"
+	{
+		"ro"		"Dispersie ↓ / s"
+	}
+
+	"Min ducking spread"
+	{
+		"ro"		"Dispersie (min, ghemuit)"
+	}
+
+	"Min standing spread"
+	{
+		"ro"		"Dispersie (min, în picioare)"
+	}
+
+	"Min in air spread"
+	{
+		"ro"		"Dispersie (min, în aer)"
+	}
+
+	"Max movement spread"
+	{
+		"ro"		"Dispersie (max, în mișcare)"
+	}
+
+	"Penetration num layers"
+	{
+		"ro"		"Numărul de straturi penetrate"
+	}
+
+	"Penetration power"
+	{
+		"ro"		"Puterea de penetrare"
+	}
+
+	"Penetration max dist"
+	{
+		"ro"		"Distanța maximă de penetrare"
+	}
+
+	"Char penetration max dist"
+	{
+		"ro"		"Distanța maximă de penetrare prin caractere"
+	}
+
+	"Range"
+	{
+		"ro"		"Rază de acțiune"
+	}
+
+	"Range modifier"
+	{
+		"ro"		"Rază de acțiune (×)"
+	}
+
+	"Cycle time"
+	{
+		"ro"		"Timpul dintre fotografii"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"ro"		"Dispersie ↕"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"ro"		"Dispersie ↔"
+	}
+
+	"Vertical punch"
+	{
+		"ro"		"Recul ↕"
+	}
+
+	"Horizontal punch"
+	{
+		"ro"		"Recul ↔"
+	}
+
+	"Gain range"
+	{
+		"ro"		"Rază de acțiune (+)"
+	}
+
+	"Reload duration"
+	{
+		"ro"		"Reîncarcă · Timp"
+	}
+
+	"Tank damage multiplier"
+	{
+		"ro"		"Tank · Multiplicator de daune"
+	}
+
+	"Reload duration multiplier"
+	{
+		"ro"		"Multiplicatorul timpului de reîncărcare"
+	}
+
+	"Damage flags"
+	{
+		"ro"		"Daune (flags)"
+	}
+
+	"Rumble effect"
+	{
+		"ro"		"Efectul vibrațiilor"
+	}
+
+	"Decapitates"
+	{
+		"ro"		"Poate decapita"
+	}
+
+	"Refire delay"
+	{
+		"ro"		"Întârziere între fotografii"
+	}
+
+	"Weapon idle time"
+	{
+		"ro"		"Timpul de inactivitate al armei"
+	}
+
+	"AttrTrue"
+	{
+		"ro"		"Da"
+	}
+
+	"AttrFalse"
+	{
+		"ro"		"Nu"
+	}
+}

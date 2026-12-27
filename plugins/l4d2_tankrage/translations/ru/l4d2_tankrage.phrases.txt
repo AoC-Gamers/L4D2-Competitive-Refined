@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ru"		"{red}[{default}Tank Rage{red}]{default}"
+	}
+
+	"SurvivorsRunBack"
+	{
+		"ru"		"Tank — Выжившие отступают: {olive}%i{green}%%{default} → Контроль ⏸: {olive}%0.1f {green}s{default}."
+	}
+}

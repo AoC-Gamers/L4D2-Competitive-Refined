@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{1} Tätä komentoa ei voi käyttää palvelimen konsolista."
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{1} {green}Tämä komento on suljettu{default}."
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"fi"		"{1} Odottakaa: {green}{2}{default} s."
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{1} {green}Kukaan ei selvinnyt hengissä{default}."
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"fi"		"{1} Käyttö: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"fi"		"{1} Käyttö: {green}{2}{default} <Selviytyjä> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{1} {green}Selviytyjää ei löytynyt{default}."
+	}
+
+	"InvalidIndex"
+	{
+		"fi"		"{green}Vammaisen elossa olevan henkilön numero{default}."
+	}
+
+	"InvalidName"
+	{
+		"fi"		"{green}Vammaisen elossa olevan henkilön nimi{default}."
+	}
+
+	"RandomWarp"
+	{
+		"fi"		"{green}Teleporttautukaa satunnaiseen selviytyjään{default}!"
+	}
+}

@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ar"		"<{olive}الحشد{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"ar"		"{red}لم يتبق أي مصابين شائعين{default}!"
+	}
+
+	"CommonRemaining"
+	{
+		"ar"		"المصابون العاديون: {red}%i{default}"
+	}
+
+	"FiniteEventStarted"
+	{
+		"ar"		"{blue}مجموعة محدودة{default}: {olive}%i{default} CI. ادفع للأمام أو انتظر حتى تنتهي!"
+	}
+}

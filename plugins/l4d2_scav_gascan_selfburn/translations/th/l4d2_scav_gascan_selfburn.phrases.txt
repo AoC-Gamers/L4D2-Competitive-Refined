@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"th"		"ถังน้ํามันนอกพื้นที่เล่น: {orange}ติดไฟ{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"th"		"ถังน้ํามันนอกพื้นที่เล่น: {orange}ติดไฟ{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"th"		"{orange}ขั้นต่ํา{default}. ไม่ต้องเผากระป๋องน้ํามันอีก."
+	}
+}

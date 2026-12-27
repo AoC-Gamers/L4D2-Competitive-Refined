@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"lt"		"{olive}%N {default}— Įkrovimas baigtas"
+	}
+
+	"PauseCommand"
+	{
+		"lt"		"{olive}%N {blue}— PAUZĖ{default}."
+	}
+
+	"PauseAction"
+	{
+		"lt"		"{red}PAUZĖ"
+	}
+
+	"PauseDelay"
+	{
+		"lt"		"{blue}PAUZĖ{default}: {olive}%d"
+	}
+
+	"ServerPaused"
+	{
+		"lt"		"{default}Serverius sustabdė žaidimą."
+	}
+
+	"ForcePause"
+	{
+		"lt"		"{green}Priverstinė pertrauka {default}— {blue}Admin {default}({olive}%N{default})"
+	}
+
+	"UnpauseSurvivors"
+	{
+		"lt"		"{olive}%N%s{default} — {blue}%s{default}: Pasiruošta."
+	}
+
+	"UnpauseInfected"
+	{
+		"lt"		"{olive}%N%s{default} — {red}%s{default}: Pasiruošta."
+	}
+
+	"UnpauseInitiator"
+	{
+		"lt"		"{olive}%N {default}(Pauzės prašė): {green}Pasiruošta{default}."
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"lt"		"{olive}Abi komandos pasiruošusios{default}. {green}Laukiama administratoriaus patvirtinimo{default}."
+	}
+
+	"UnreadySurvivors"
+	{
+		"lt"		"{olive}%N%s{default} — {blue}%s{default}: Nepasiruošta."
+	}
+
+	"UnreadyInfected"
+	{
+		"lt"		"{olive}%N%s{default} — {red}%s{default}: Nepasiruošta."
+	}
+
+	"UnreadyInitiator"
+	{
+		"lt"		"{olive}%N {default}(Pauzės prašė): {green}Nepasiruošta{default}."
+	}
+
+	"AsInitiator"
+	{
+		"lt"		" {default}({green}Pauzės prašė{default})"
+	}
+
+	"ServerResume"
+	{
+		"lt"		"{default}Serveris — Žaidimas tęsiamas."
+	}
+
+	"ForceUnpause"
+	{
+		"lt"		"{olive}%N {default}— Žaidimas tęsiamas."
+	}
+
+	"PauseLimit"
+	{
+		"lt"		"Pasinaudojai visomis pauzėmis."
+	}
+
+	"PauseDeferred"
+	{
+		"lt"		"{red}Pauzė prasidės, kai komanda pakels išgyvenusįjį."
+	}
+
+	"PausePreventSpawn"
+	{
+		"lt"		"{red}PAUZĖ{default} — Spawn: Išjungta."
+	}
+
+	"PanelShow"
+	{
+		"lt"		"{blue}Panelė įjungta.{default}"
+	}
+
+	"PanelHide"
+	{
+		"lt"		"{red}Panelė išjungta.{default}"
+	}
+
+	"PanelSlots"
+	{
+		"lt"		"▸ Serveris: %s\n▸ Vietos: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"lt"		"▸ %d.%m.%Y - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"lt"		"▸ Komandų pasirengimas"
+	}
+
+	"RequireAdmin"
+	{
+		"lt"		"->0. Tik adminas gali atnaujinti žaidimą"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"lt"		"->1. Išgyvenusieji: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"lt"		"->1. Išgyvenusieji: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"lt"		"->2. Užkrėstieji: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"lt"		"->2. Užkrėstieji: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"lt"		"->0. Pauzės prašė: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"lt"		"->0. Pauzės prašė: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"lt"		"▸ Serveris · PAUZĖ"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"lt"		"▸ Priverstinė pertrauka → %s (Admin)"
+	}
+
+	"InitiatorPause"
+	{
+		"lt"		"▸ Pauzės prašė → %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"lt"		"▸ Laikotarpis: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"lt"		"Atšaukti: {olive}!unready{default}"
+	}
+
+	"GameisLive"
+	{
+		"lt"		"Žaidimas tęsiamas!"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"lt"		"{blue}Tęsiama po{default}: {olive}%d{default}…"
+	}
+
+	"CountdownCancelled"
+	{
+		"lt"		"{olive}%N{default} — Atgalinis skaičiavimas atšauktas!"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"lt"		"Žiūrovai negali pradėti balsuoti."
+	}
+
+	"CallvoteNoExploit"
+	{
+		"lt"		"Jūs ką tik pakeitėte komandą."
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"lt"		"Negalima pašalinti administratorių iš serverio."
+	}
+
+	"PanelPlayers"
+	{
+		"lt"		"▸ Serveris: %s\n▸ Žaidėjai: %d"
+	}
+
+	"PanelConfig"
+	{
+		"lt"		"▸ Config: %s"
+	}
+
+	"PanelResuming"
+	{
+		"lt"		"▸ Tęsiama po: %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"lt"		"Išgyvenusieji"
+	}
+
+	"SideInfected"
+	{
+		"lt"		"Užkrėstieji"
+	}
+
+	"SideSpectator"
+	{
+		"lt"		"Žiūrovas"
+	}
+
+	"SideUnassigned"
+	{
+		"lt"		"Neprivalomas"
+	}
+}

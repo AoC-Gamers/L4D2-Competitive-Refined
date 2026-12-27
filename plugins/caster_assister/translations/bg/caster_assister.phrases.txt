@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"SetSpeedUsage"
+	{
+		"bg"		"Употреба: sm_set_specspeed_multi # (Стойност по подразбиране: 1.0)"
+	}
+
+	"IncrementUsage"
+	{
+		"bg"		"Употреба: sm_set_specspeed_increment # (Стойност по подразбиране: 0.1)"
+	}
+
+	"VerticalUsage"
+	{
+		"bg"		"Употреба: sm_set_vertical_increment # (Стойност по подразбиране: 450.0)"
+	}
+}

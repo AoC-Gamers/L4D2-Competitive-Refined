@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ar"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"ar"		"Tank/Witch — التصويت غير متاح على هذه الخريطة."
+	}
+
+	"Available"
+	{
+		"ar"		"Tank/Witch — التصويت متاح فقط قبل بدء الجولة (ReadyUp)."
+	}
+
+	"FirstRound"
+	{
+		"ar"		"Tank/Witch — التصويت متاح فقط في الجولة الأولى من الخريطة."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"ar"		"Tank/Witch — المشاهدون لا يستطيعون التصويت."
+	}
+
+	"CannotBeCalled"
+	{
+		"ar"		"Tank/Witch — التصويت غير متاح حالياً."
+	}
+
+	"Usage"
+	{
+		"ar"		"الاستخدام: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"ar"		"{default}\"{blue}0{default}\" = {olive}معطّل{default}, \"{blue}-1{default}\" = {olive}دون تغيير{default}."
+	}
+
+	"Invalid"
+	{
+		"ar"		"{olive}النسب المئوية غير صالحة{default}."
+	}
+
+	"TankStatic"
+	{
+		"ar"		"Tank — نقطة الظهور ثابتة في هذه الخريطة."
+	}
+
+	"WitchStatic"
+	{
+		"ar"		"Witch — نقطة الظهور ثابتة في هذه الخريطة."
+	}
+
+	"TankBanned"
+	{
+		"ar"		"Tank — {blue}هذه النسبة غير مسموح بها{default}."
+	}
+
+	"WitchBanned"
+	{
+		"ar"		"Witch — {blue}هذه النسبة غير مسموح بها{default}."
+	}
+
+	"SetBosses"
+	{
+		"ar"		"نقاط الظهور — Tank: %s, Witch: %s؟"
+	}
+
+	"SetTank"
+	{
+		"ar"		"نقاط الظهور — Tank: %s, Witch: معطّل؟"
+	}
+
+	"SetOnlyTank"
+	{
+		"ar"		"نقطة الظهور — Tank: %s؟"
+	}
+
+	"SetWitch"
+	{
+		"ar"		"نقاط الظهور — Tank: معطّل, Witch: %s؟"
+	}
+
+	"SetOnlyWitch"
+	{
+		"ar"		"نقطة الظهور — Witch: %s؟"
+	}
+
+	"SetBossesDisabled"
+	{
+		"ar"		"قم بإيقاف (Tank/Witch)؟"
+	}
+
+	"SetTankDisabled"
+	{
+		"ar"		"قم بإيقاف (Tank)؟"
+	}
+
+	"SetWitchDisabled"
+	{
+		"ar"		"قم بإيقاف (Witch)؟"
+	}
+
+	"OnlyReadyUp"
+	{
+		"ar"		"التصويت متاح فقط قبل بدء الجولة (ReadyUp)."
+	}
+
+	"SettingBoss"
+	{
+		"ar"		"Tank/Witch — نقاط الظهور…"
+	}
+
+	"SettingTank"
+	{
+		"ar"		"Tank — نقطة الظهور…"
+	}
+
+	"SettingWitch"
+	{
+		"ar"		"Witch — نقطة الظهور…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"ar"		"Tank/Witch — معطّل…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"ar"		"أمر غير متوفر على هذه الخريطة."
+	}
+
+	"TankSpawnStatic"
+	{
+		"ar"		"Tank — نقطة الظهور ثابتة في هذه الخريطة."
+	}
+
+	"PercentageInvalid"
+	{
+		"ar"		"{blue}نسبة غير صالحة{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"ar"		"{blue}هذه النسبة غير مسموح بها{default}."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"ar"		"Tank — نقطة الظهور: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"ar"		"Witch — نقطة الظهور ثابتة في هذه الخريطة."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"ar"		"Witch — نقطة الظهور: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"VoteInGame"
+	{
+		"ar"		"[Boss Vote] استخدم هذه الأوامر في اللعبة."
+	}
+}

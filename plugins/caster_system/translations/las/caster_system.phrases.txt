@@ -1,0 +1,307 @@
+"Phrases"
+{
+	"Prefix"
+	{
+		"las"		"{blue}[{default}Caster{blue}]{default}"
+	}
+
+	"Use"
+	{
+		"las"		"Uso"
+	}
+
+	"ForbidAddons"
+	{
+		"las"		"Los casters ya {green}no pueden{default} usar addons."
+	}
+
+	"AllowAddons"
+	{
+		"las"		"Los casters ya {green}pueden{default} usar addons."
+	}
+
+	"Reconnect"
+	{
+		"las"		"Volverás a conectarte al servidor en 3 segundos."
+	}
+
+	"CasterReconnect"
+	{
+		"las"		"Vuelve a conectarte para aplicar los ajustes de addons para casters."
+	}
+
+	"CasterPlay"
+	{
+		"las"		"Para jugar, primero debes dejar de ser caster."
+	}
+
+	"UseNoCast"
+	{
+		"las"		"Usa {green}!uncast{default} para dejar de ser caster."
+	}
+
+	"AuthIdError"
+	{
+		"#format"	"{1:s}"
+		"las"		"No se pudo obtener un AccountID de Steam válido ({1}). Espera a que el jugador termine de conectarse."
+	}
+
+	"CasterFound"
+	{
+		"#format"	"{1:s}"
+		"las"		"{1} ya está registrado como caster."
+	}
+
+	"CasterReg"
+	{
+		"#format"	"{1:s}"
+		"las"		"Se registró a {1} como caster."
+	}
+
+	"CasterRegFrom"
+	{
+		"#format"	"{1:N}"
+		"las"		"El admin {1} te registró como caster."
+	}
+
+	"CasterRegError"
+	{
+		"#format"	"{1:d}"
+		"las"		"No se pudo registrar el AccountID {1} como caster."
+	}
+
+	"WhitelistFound"
+	{
+		"#format"	"{1:s}"
+		"las"		"{1} ya figura en la lista de casters autorizados."
+	}
+
+	"WhitelistReg"
+	{
+		"#format"	"{1:s}"
+		"las"		"Se agregó a {1} a la lista de casters autorizados."
+	}
+
+	"WhitelistRegFrom"
+	{
+		"#format"	"{1:N}"
+		"las"		"El admin {1} te agregó a la lista de casters autorizados."
+	}
+
+	"WhitelistRegError"
+	{
+		"#format"	"{1:d}"
+		"las"		"No se pudo agregar el AccountID {1} a la lista de casters autorizados."
+	}
+
+	"MenuPlayersList"
+	{
+		"las"		"Elige a quién registrar como caster:"
+	}
+
+	"ListPrinted"
+	{
+		"las"		"Revisa la lista en tu consola."
+	}
+
+	"CasterReset"
+	{
+		"las"		"Se vació la lista de casters."
+	}
+
+	"CasterNoFound"
+	{
+		"#format"	"{1:s}"
+		"las"		"{1} no está registrado como caster."
+	}
+
+	"CasterRemove"
+	{
+		"#format"	"{1:s}"
+		"las"		"Se eliminó a {1} de la lista de casters."
+	}
+
+	"CasterRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"las"		"El admin {1} te eliminó de la lista de casters."
+	}
+
+	"CasterRemoveError"
+	{
+		"#format"	"{1:d}"
+		"las"		"No se pudo eliminar el AccountID {1} de la lista de casters."
+	}
+
+	"WhitelistNoFound"
+	{
+		"#format"	"{1:s}"
+		"las"		"{1} no está en la lista de casters autorizados."
+	}
+
+	"WhitelistRemove"
+	{
+		"#format"	"{1:s}"
+		"las"		"Se eliminó a {1} de la lista de casters autorizados."
+	}
+
+	"WhitelistRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"las"		"El admin {1} te eliminó de la lista de casters autorizados."
+	}
+
+	"WhitelistRemoveError"
+	{
+		"#format"	"{1:d}"
+		"las"		"No se pudo eliminar el AccountID {1} de la lista de casters autorizados."
+	}
+
+	"MenuCastersList"
+	{
+		"las"		"Elige al caster que quieres quitar:"
+	}
+
+	"MenuWhitelistList"
+	{
+		"las"		"Elige a quién quitar de la lista de casters autorizados:"
+	}
+
+	"NoTargetsToRemove"
+	{
+		"las"		"No hay jugadores para quitar de la lista."
+	}
+
+	"WhitelistReset"
+	{
+		"las"		"Se vació la lista de casters autorizados."
+	}
+
+	"SelfRegNoAdmin"
+	{
+		"las"		"Solo los admins pueden registrar a otros jugadores como casters."
+	}
+
+	"SelfRegDisabled"
+	{
+		"las"		"No puedes registrarte como caster por tu cuenta."
+	}
+
+	"WhitelistEmpty"
+	{
+		"las"		"La lista de casters autorizados está vacía. Pídele a un admin que te registre."
+	}
+
+	"SelfRegWhitelistNotFound"
+	{
+		"las"		"Para registrarte, pídele a un admin que te agregue a la lista de casters autorizados."
+	}
+
+	"SelfRegCasterFound"
+	{
+		"las"		"Ya estás registrado como caster."
+	}
+
+	"SelfRegSuccess"
+	{
+		"las"		"Te registraste como caster."
+	}
+
+	"CasterEmpty"
+	{
+		"las"		"La lista de casters está vacía."
+	}
+
+	"UnRegCasterNonAdmin"
+	{
+		"las"		"Solo los admins pueden quitar a otros casters. Para dejar de ser caster, usa !uncast sin argumentos."
+	}
+
+	"KickSpecsAdmin"
+	{
+		"#format"	"{1:N}"
+		"las"		"El admin {1} expulsó a los espectadores."
+	}
+
+	"KickSpecsConsole"
+	{
+		"las"		"El servidor expulsó a los espectadores."
+	}
+
+	"KickSpecsVoteSpec"
+	{
+		"las"		"Como espectador, no puedes iniciar una votación para expulsar a otros espectadores."
+	}
+
+	"VoteInProgress"
+	{
+		"las"		"Ya hay una votación en curso."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"las"		"Espera {1} s antes de iniciar otra votación."
+	}
+
+	"KickSpecsVoteTitle"
+	{
+		"las"		"¿Expulsar a los espectadores sin inmunidad, excepto admins y casters?"
+	}
+
+	"KickSpecsVoteSuccess"
+	{
+		"las"		"Se expulsará a los espectadores."
+	}
+
+	"KickSpecsReason"
+	{
+		"las"		"Te expulsaron de la partida por votación o por decisión de un admin."
+	}
+
+	"MenuActive"
+	{
+		"las"		"Casters activos"
+	}
+
+	"MenuAllowed"
+	{
+		"las"		"Casters autorizados"
+	}
+
+	"MenuRegister"
+	{
+		"las"		"Registrar"
+	}
+
+	"MenuAllow"
+	{
+		"las"		"Añadir a la lista"
+	}
+
+	"MenuList"
+	{
+		"las"		"Ver lista"
+	}
+
+	"MenuRemove"
+	{
+		"las"		"Quitar"
+	}
+
+	"MenuClear"
+	{
+		"las"		"Vaciar lista"
+	}
+
+	"CasterTarget"
+	{
+		"las"		"<#userid|nombre|SteamID>"
+	}
+
+	"ListCount"
+	{
+		"#format"	"{1:d}"
+		"las"		"Total: {1}"
+	}
+}

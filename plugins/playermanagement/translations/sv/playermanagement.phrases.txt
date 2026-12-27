@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sv"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"sv"		"{blue}Användning{default}"
+	}
+
+	"NoSnoop"
+	{
+		"sv"		"Tank — {red}Spionera inte på det andra laget{default}!"
+	}
+
+	"BecomeSpectator"
+	{
+		"sv"		"{teamcolor}%N{default} → Åskådare!"
+	}
+
+	"WhileCapped"
+	{
+		"sv"		"{red}Du kan inte byta till åskådare när du är fast{default}!"
+	}
+
+	"FixBot"
+	{
+		"sv"		"{teamcolor}%N{default} — Justera antalet bots"
+	}
+
+	"FixBotConsole"
+	{
+		"sv"		"Konsol: {red}Justera antalet bots{default}"
+	}
+
+	"ValidTeams"
+	{
+		"sv"		"Lag: %d = Åskådare, %d = Överlevande, %d = Smittade"
+	}
+
+	"CouldNotSwitched"
+	{
+		"sv"		"{teamcolor}%N{default} — Det går inte att byta lag."
+	}
+
+	"SwapTargets"
+	{
+		"sv"		"<Spelare1> <Spelare2> ... <SpelareN>"
+	}
+
+	"SwapTeam"
+	{
+		"sv"		"<Lagnummer>"
+	}
+}

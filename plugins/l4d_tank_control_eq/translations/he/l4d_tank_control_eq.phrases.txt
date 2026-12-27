@@ -1,0 +1,52 @@
+"Phrases"
+{
+	"TagRage"
+	{
+		"he"		"{red}<{default}Tank Rage{red}>"
+	}
+
+	"Refilled"
+	{
+		"he"		"{default}({green}%N{default}) {olive}שליטה {red}100％"
+	}
+
+	"RefilledBot"
+	{
+		"he"		"{olive}שליטה {red}100％"
+	}
+
+	"TagSelection"
+	{
+		"he"		"{red}<{default}Tank · בחירה{red}>"
+	}
+
+	"YouBecomeTank"
+	{
+		"he"		"{green}הבא בתור {default}({red}Tank{default}): אתה!"
+	}
+
+	"BecomeTank"
+	{
+		"he"		"{red}Tank {default}— הבא בתור: {olive}%N{default}!"
+	}
+
+	"TagControl"
+	{
+		"he"		"{green}[{olive}Tank Control{green}]"
+	}
+
+	"InvalidTarget"
+	{
+		"he"		"{default}Tank — העברה נכשלה"
+	}
+
+	"NoInfected"
+	{
+		"he"		"{olive}%N {default}— העברה ✗ (צוות נדרש: נגועים) (Tank)."
+	}
+
+	"HintText"
+	{
+		"he"		"שליטה: 100％"
+	}
+}

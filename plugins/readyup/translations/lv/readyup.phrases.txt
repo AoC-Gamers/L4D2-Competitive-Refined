@@ -1,0 +1,179 @@
+"Phrases"
+{
+	"PanelHide"
+	{
+		"lv"		"[{olive}Readyup{default}] {red}Paneļa darbības pārtraukšana{default}"
+	}
+
+	"PanelShow"
+	{
+		"lv"		"[{olive}Readyup{default}] {blue}Paneļa aktivizēta{default}"
+	}
+
+	"ForceStartAdmin"
+	{
+		"#format"	"{1:N}"
+		"lv"		"[{green}!{default}] {green}Piespriests starts{default} — {blue}Admin{default} ({olive}{1}{default})"
+	}
+
+	"VoteInProgress"
+	{
+		"lv"		"[{olive}Readyup{default}] {green}Balsošana jau notiek{default}."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"lv"		"[{olive}Readyup{default}] Laiks līdz nākamajam balsojumam: {blue}{1} s{default}."
+	}
+
+	"Player marked unready"
+	{
+		"#format"	"{1:N}"
+		"lv"		"{default}[{green}!{default}] {green}Atpakaļskaitīšana atcelta! {default}({teamcolor}{1} {default}— Nav gatavs)"
+	}
+
+	"Player switched team"
+	{
+		"#format"	"{1:N}"
+		"lv"		"{default}[{green}!{default}] {green}Atpakaļskaitīšana atcelta! {default}({teamcolor}{1} {default}— Nomainīja komandu)"
+	}
+
+	"Player disconnected"
+	{
+		"#format"	"{1:N}"
+		"lv"		"{default}[{green}!{default}] {green}Atpakaļskaitīšana atcelta! {default}({teamcolor}{1} {default}— Atvienojās)"
+	}
+
+	"Admin aborted"
+	{
+		"#format"	"{1:N}"
+		"lv"		"{default}[{green}!{default}] {green}Piespriests starts atcelts! {default}({olive}{1}{default})"
+	}
+
+	"HintReady"
+	{
+		"lv"		"Tu esi gatavs.\nNav gatavs: !unready / F2"
+	}
+
+	"HintUnready"
+	{
+		"lv"		"Tu neesi gatavs.\nGatavs: !ready / F1"
+	}
+
+	"LiveCountdownBegin"
+	{
+		"lv"		"Spēle sākas!\nAtcelt: !unready / F2"
+	}
+
+	"LiveCountdown"
+	{
+		"#format"	"{1:d}"
+		"lv"		"Spēle sāksies pēc: {1}\nAtcelt: !unready / F2"
+	}
+
+	"LiveCountdownCancelled"
+	{
+		"lv"		"Atpakaļskaitīšana atcelta!"
+	}
+
+	"RoundIsLive"
+	{
+		"lv"		"Raunds sācies!"
+	}
+
+	"InitiateAutoStart"
+	{
+		"lv"		"Spēle sāksies automātiski!"
+	}
+
+	"AutoStartCountdown"
+	{
+		"#format"	"{1:d}"
+		"lv"		"Spēle sāksies pēc: {1}"
+	}
+
+	"AutoStartWaiting"
+	{
+		"lv"		"Gaidot spēlētājus pabeigt iekraušanu…"
+	}
+
+	"AutoStartNotEnoughPlayers"
+	{
+		"lv"		"Vajag vairāk spēlētāju…"
+	}
+
+	"ReadySlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:s}"
+		"lv"		"▸ Serveris: {1} \n▸ Vietas: {2}/{3}\n▸ Config: {4}"
+	}
+
+	"ReadyPlayers"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"lv"		"▸ Serveris: {1} \n▸ Spēlētāji: {2}\n▸ Config: {3}"
+	}
+
+	"ReadyCommands"
+	{
+		"lv"		"▸ Komandoti:"
+	}
+
+	"ReadySurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"lv"		"->{1}. Izdzīvojušie{2}"
+	}
+
+	"ReadyInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"lv"		"->{1}. Inficētie{2}"
+	}
+
+	"ManySpectators"
+	{
+		"#format"	"{1:d}"
+		"lv"		"**Kopējais: {1}**"
+	}
+
+	"ReadyCaster"
+	{
+		"#format"	"{1:d}"
+		"lv"		"->{1}. Caster"
+	}
+
+	"ReadyCasters"
+	{
+		"#format"	"{1:d}"
+		"lv"		"->{1}. Casters"
+	}
+
+	"ReadySpectator"
+	{
+		"#format"	"{1:d}"
+		"lv"		"->{1}. Skatītājs"
+	}
+
+	"ReadySpectators"
+	{
+		"#format"	"{1:d}"
+		"lv"		"->{1}. Skatītāji"
+	}
+
+	"BonesawReady"
+	{
+		"lv"		"BONESAW — Gatavs!"
+	}
+
+	"ReadyBossHint"
+	{
+		"lv"		"->3. !voteboss <Tank> <Witch>"
+	}
+
+	"ReadyScoresHint"
+	{
+		"lv"		"->6. !setscores <Izdzīvojušie> <Inficētie>"
+	}
+}

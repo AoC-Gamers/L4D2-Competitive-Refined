@@ -1,0 +1,32 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ru"		"<{olive}Орда{default}>"
+	}
+
+	"TankPlay"
+	{
+		"ru"		"Tank — {blue}Орда остановилась{default}. Расстояние до возвращения орды: {blue}%0.1f%%{default}."
+	}
+
+	"UntilHordeStarts"
+	{
+		"ru"		"Расстояние до старта орды: {blue}%0.1f%%{default}…"
+	}
+
+	"HordeResumed"
+	{
+		"ru"		"{blue}Орда вернулась{default} ({green}%i%%{default}). Продвижение делает его сильнее."
+	}
+
+	"HordeStrength"
+	{
+		"ru"		"Сила орды: {green}%i%%{default}…"
+	}
+
+	"HordeVeryStrength"
+	{
+		"ru"		"{red}Выжившие продвинулись слишком далеко{default}. Сила орды: {green}100%%{default}!"
+	}
+}

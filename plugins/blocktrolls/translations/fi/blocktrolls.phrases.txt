@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"[{green}!{default}]"
+	}
+
+	"VotingNotEnabled"
+	{
+		"fi"		"Äänestys alkaa {olive}40 s{default}."
+	}
+
+	"NotConsoleVote"
+	{
+		"fi"		"[!] Liity peliin äänestämään."
+	}
+
+	"NotSpectatorVote"
+	{
+		"fi"		"{olive}Katsojat eivät voi äänestää{default}."
+	}
+}

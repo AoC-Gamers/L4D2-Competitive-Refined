@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"no"		"{default}[{olive}Våpen · Maksimalt{default}]"
+	}
+
+	"Full"
+	{
+		"no"		"Våpengruppens grense er nådd: {green}%d{default}!"
+	}
+}

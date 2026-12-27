@@ -1,0 +1,1063 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"el"		"[{olive}Stats{default}]"
+	}
+
+	"PinDamageReport"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"el"		"Ζημιά → {red}{1}{default} ({2}): {green}{3}{default}."
+	}
+
+	"StatsUnavailable"
+	{
+		"el"		"Δεν υπάρχουν ακόμα στατιστικά για τον γύρο."
+	}
+
+	"CompetitiveCommandOnly"
+	{
+		"el"		"Διατίθεται μόνο σε αυτές τις λειτουργίες: Versus / Scavenge."
+	}
+
+	"RoundSnapshotUnavailable"
+	{
+		"el"		"Δεν υπάρχουν αποθηκευμένα δεδομένα γύρου."
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"el"		"Η πληροφορία στάλθηκε στην κονσόλα σας."
+	}
+
+	"HelpHeader"
+	{
+		"el"		"==== L4D2 Player Stats — Βοήθεια ===="
+	}
+
+	"HelpCoreOnly"
+	{
+		"el"		"PlayerStats — Κύριες εντολές:"
+	}
+
+	"HelpCommandMVPCurrent"
+	{
+		"el"		"sm_stats_mvp - MVP · Γύρος."
+	}
+
+	"HelpCommandMVPRank"
+	{
+		"el"		"sm_stats_rank - Η κατάταξή σου και η παγκόσμια κατάταξη."
+	}
+
+	"HelpCommandMVPAcc"
+	{
+		"el"		"sm_stats_acc - Ευστοχία (Γύρος)."
+	}
+
+	"HelpCommandMVPUtils"
+	{
+		"el"		"sm_stats_utils - Molotov / Bile / Pipe."
+	}
+
+	"HelpCommandMVPItems"
+	{
+		"el"		"sm_stats_items - Γύρος · Αντικείμενο."
+	}
+
+	"HelpCommandMVPSupport"
+	{
+		"el"		"sm_stats_support - Υποστήριξη της ομάδας σε αυτόν τον γύρο."
+	}
+
+	"HelpCommandMVPScavenge"
+	{
+		"el"		"sm_stats_scavenge - Scavenge · Γύρος (Σκορ, Χρόνος)."
+	}
+
+	"HelpCommandMVPInfect"
+	{
+		"el"		"sm_stats_infect - SI · Pins / Support."
+	}
+
+	"HelpCommandMVPTank"
+	{
+		"el"		"sm_stats_tank - Tank · Ζημιά, Χρόνος."
+	}
+
+	"HelpCommandMVPHelp"
+	{
+		"el"		"sm_stats_help - Δείξε αυτή τη βοήθεια στην κονσόλα."
+	}
+
+	"HelpOptionalSeries"
+	{
+		"el"		"Προαιρετικό πρόσθετο: l4d2_player_stats_series (sm_stats_series)."
+	}
+
+	"ModeNameUnknown"
+	{
+		"el"		"Άγνωστο"
+	}
+
+	"ModeNameCoop"
+	{
+		"el"		"Coop"
+	}
+
+	"ModeNameVersus"
+	{
+		"el"		"Versus"
+	}
+
+	"ModeNameScavenge"
+	{
+		"el"		"Scavenge"
+	}
+
+	"ModeNameSurvival"
+	{
+		"el"		"Survival"
+	}
+
+	"RoundMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"el"		"{blue}[{olive}SI MVP{blue}] {olive}{1} {blue}— {green}{2} {blue}Ζημιά → SI [{green}{3}%%{blue}]"
+	}
+
+	"RoundMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"el"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} — {green}{2}{blue} CI (Εξοντώσεις) [{green}{3}%%{blue}]."
+	}
+
+	"RoundLVPFF"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"el"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"RoundNoFF"
+	{
+		"el"		"{blue}[{olive}FF LVP{blue}] {green}0 FF."
+	}
+
+	"RoundMVPInfected"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Pin DMG."
+	}
+
+	"RoundSupportInfected"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"el"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} — {green}{2}{blue} Bile + {green}{3}{blue} Βλάβη από οξύ."
+	}
+
+	"YourRankDamage"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"el"		"{blue}[{olive}SI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} Ζημιά [{green}{3}%%{blue}]."
+	}
+
+	"YourRankCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"el"		"{blue}[{olive}CI Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} CI (Εξοντώσεις) [{green}{3}%%{blue}]."
+	}
+
+	"YourRankFF"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"el"		"{blue}[{olive}FF Rank{blue}] {green}#{1}{blue} — {green}{2}{blue} FF [{green}{3}%%{blue}]."
+	}
+
+	"HistoryTitleCampaignMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"el"		"{1} - Campaign -- Προσπάθειες {2} -- {3}"
+	}
+
+	"HistoryTitleCampaignAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{1} - Campaign -- Προσπάθειες {2} -- Όλοι οι χάρτες"
+	}
+
+	"HistoryTitleSeriesMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"el"		"{1} - Γύρος · Ικανότητες -- Σειρά {2} -- {3}"
+	}
+
+	"HistoryTitleSeriesAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{1} - Γύρος · Ικανότητες -- Σειρά {2} -- Όλοι οι χάρτες"
+	}
+
+	"HistoryTitleScavengeMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"el"		"{1} - Scavenge · Χρόνος -- Match {2} -- {3}"
+	}
+
+	"HistoryTitleScavengeAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{1} - Scavenge · Χρόνος -- Match {2} -- Όλοι οι χάρτες"
+	}
+
+	"HistoryTitleSurvivalMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"el"		"{1} - Survival · Προσπάθειες · Ικανότητες -- Set {2} -- {3}"
+	}
+
+	"HistoryTitleSurvivalAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{1} - Survival · Προσπάθειες · Ικανότητες -- Set {2} -- Όλοι οι χάρτες"
+	}
+
+	"HistoryTitleSessionMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"el"		"{1} - Γύρος · Ικανότητες -- Συνεδρία {2} -- {3}"
+	}
+
+	"HistoryTitleSessionAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{1} - Γύρος · Ικανότητες -- Συνεδρία {2} -- Όλοι οι χάρτες"
+	}
+
+	"HistorySummaryCampaign"
+	{
+		"#format"	"{1:d}"
+		"el"		"Καταχωρήσεις εκστρατείας: {1}"
+	}
+
+	"HistorySummarySeries"
+	{
+		"#format"	"{1:d}"
+		"el"		"Σειρά · Γύρος: {1}"
+	}
+
+	"HistorySummaryScavenge"
+	{
+		"#format"	"{1:d}"
+		"el"		"Scavenge · Πρωταθλήματα: {1}"
+	}
+
+	"HistorySummarySurvival"
+	{
+		"#format"	"{1:d},{2:s}"
+		"el"		"Survival · Προσπάθειες: {1} | Καλύτερη στιγμή: {2}"
+	}
+
+	"HistorySummaryGeneric"
+	{
+		"#format"	"{1:d}"
+		"el"		"Καταχωρήσεις ιστορίας: {1}"
+	}
+
+	"HistoryCampaignScore"
+	{
+		"#format"	"{1:d},{2:d}"
+		"el"		"Σκορ εκστρατείας A/B: {1} / {2}"
+	}
+
+	"PanelTitleAccuracyStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{1} - Ευστοχία -- Γύρος {2}"
+	}
+
+	"PanelLegendAccuracyHitsShotsPercent"
+	{
+		"el"		"Βοήθεια: Επιτυχίες/Βολές %"
+	}
+
+	"PanelTitleMolotovStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{1} - Molotov -- Γύρος {2}"
+	}
+
+	"PanelTitleBileStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{1} - Bile -- Γύρος {2}"
+	}
+
+	"PanelTitlePipeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{1} - Pipe Bomb -- Γύρος {2}"
+	}
+
+	"PanelTitleInfectedGrab"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{1} - SI · Pins -- Γύρος {2}"
+	}
+
+	"PanelTotalsInfectedGrab"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"el"		"Συνολικά: DMG {1} | Γλώσσες {2} | Pins {3}"
+	}
+
+	"PanelTitleInfectedSupport"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{1} - SI · Υποστήριξη -- Γύρος {2}"
+	}
+
+	"PanelTitleSiKillAssistBreakdown"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{1} - SI · Εξοντώσεις/Ασίστ -- Γύρος {2}"
+	}
+
+	"PanelTitleBossDamageDetail"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{1} - Ζημιά → Tank/Witch -- Γύρος {2}"
+	}
+
+	"PanelTotalsInfectedSupport"
+	{
+		"#format"	"{1:d},{2:d}"
+		"el"		"Συνολικά: Boomer · Επιτυχίες {1} | Βλάβη από οξύ {2}"
+	}
+
+	"PanelTitleTankStats"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"el"		"{1} - Tank · Συνεδρία {3} -- Γύρος {2}"
+	}
+
+	"PanelTotalsTank"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"el"		"Συνολικά: DMG {1} | Incaps {2} | Θάνατοι {3}"
+	}
+
+	"PanelTitleConsumableStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{1} - Καταναλωτικά -- Γύρος {2}"
+	}
+
+	"PanelTitleSupportStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{1} - Υποστήριξη -- Γύρος {2}"
+	}
+
+	"PanelTitleScavengeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{1} - Scavenge -- Γύρος {2}"
+	}
+
+	"PanelTitleGlobalRank"
+	{
+		"#format"	"{1:s}"
+		"el"		"{1} - Παγκόσμια κατάταξη"
+	}
+
+	"PanelGlobalRankPlayer"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"Παίκτης: {1} | Γύρος {2}"
+	}
+
+	"PanelTitleRound"
+	{
+		"#format"	"{1:s},{2:d}"
+		"el"		"{1} - Γύρος {2}"
+	}
+
+	"PanelTitleRoundTank"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"el"		"{1} - Γύρος {2} | Tank x{3}"
+	}
+
+	"PanelTitleRoundWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"el"		"{1} - Γύρος {2} | Witch x{3}"
+	}
+
+	"PanelTitleRoundTankWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:d}"
+		"el"		"{1} - Γύρος {2} | Tank x{3} | Witch x{4}"
+	}
+
+	"PanelTotalsCombat"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"el"		"Συνολικά: Dmg {1} | SI K# {2} | CI# {3} | FF dmg {4}"
+	}
+
+	"PanelTotalsMolotov"
+	{
+		"#format"	"{1:d},{2:d}"
+		"el"		"Συνολικά: Ρίχνει {1} | Ζόμπι που πήραν φωτιά {2}"
+	}
+
+	"PanelTotalsBile"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"el"		"Συνολικά: Ρίχνει {1} | Παίκτες · Bile {2} | Tank · Bile {3}"
+	}
+
+	"PanelTotalsPipe"
+	{
+		"#format"	"{1:d}"
+		"el"		"Συνολικά: Ρίχνει {1}"
+	}
+
+	"PanelTotalsConsumables"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"el"		"Συνολικά: Χάπια# {1} | Adr# {2} | Kits# {3} | Defib# {4}"
+	}
+
+	"PanelTotalsSupport"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"el"		"Συνολικά: Θεραπείες# {1} | Επαναφορές# {2} | Διάσωση# {3}"
+	}
+
+	"PanelTotalsScavenge"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"el"		"Συνολικά: Αδειάστηκαν {1} | Έπεσαν {2} | Καταστράφηκαν {3}"
+	}
+
+	"PanelScavengeGoal"
+	{
+		"#format"	"{1:d}"
+		"el"		"Στόχος: {1}"
+	}
+
+	"PanelScavengeHalfFirst"
+	{
+		"el"		"Πρώτο ημίχρονο"
+	}
+
+	"PanelScavengeHalfSecond"
+	{
+		"el"		"Δεύτερο ημίχρονο"
+	}
+
+	"PanelScavengeOvertimeYes"
+	{
+		"el"		"Παράταση: Ναι"
+	}
+
+	"PanelScavengeOvertimeNo"
+	{
+		"el"		"Παράταση: Όχι"
+	}
+
+	"PanelScavengeScoreTiedYes"
+	{
+		"el"		"Ισοπαλία: Ναι"
+	}
+
+	"PanelScavengeScoreTiedNo"
+	{
+		"el"		"Ισοπαλία: Όχι"
+	}
+
+	"PanelSupportHeals"
+	{
+		"el"		"Θεραπείες"
+	}
+
+	"PanelSupportRevives"
+	{
+		"el"		"Επαναφορές"
+	}
+
+	"PanelSupportRescues"
+	{
+		"el"		"Διάσωση"
+	}
+
+	"PanelRoundDuration"
+	{
+		"#format"	"{1:s}"
+		"el"		"Γύρος · Χρόνος: {1}"
+	}
+
+	"PanelMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"el"		"CI MVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelFFLVPNone"
+	{
+		"el"		"FF LVP: Κανένα"
+	}
+
+	"PanelFFLVP"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"el"		"FF LVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"el"		"MVP SI: {1} — {2} Ζημιά → SI [{3}%%]"
+	}
+
+	"ColumnRound"
+	{
+		"el"		"Γύρος"
+	}
+
+	"ColumnRun"
+	{
+		"el"		"Προσπάθειες"
+	}
+
+	"ColumnMap"
+	{
+		"el"		"Χάρτης"
+	}
+
+	"ColumnTime"
+	{
+		"el"		"Χρόνος"
+	}
+
+	"ColumnSIKills"
+	{
+		"el"		"SI K"
+	}
+
+	"ColumnCommon"
+	{
+		"el"		"CI · Εξοντώσεις"
+	}
+
+	"ColumnSpecialInfected"
+	{
+		"el"		"Ειδικοί μολυσμένοι"
+	}
+
+	"ColumnCommonInfected"
+	{
+		"el"		"Κοινοί μολυσμένοι"
+	}
+
+	"ColumnFriendlyFire"
+	{
+		"el"		"Φιλική φωτιά"
+	}
+
+	"PanelLegendDamageKill"
+	{
+		"el"		"Βοήθεια: DMG/Εξοντώσεις"
+	}
+
+	"PanelLegendSiDamageKillBossDamageShots"
+	{
+		"el"		"Βοήθεια: SI=DMG/Εξοντώσεις, Tank/Witch=DMG/Βολές"
+	}
+
+	"PanelLegendBossDamageHit"
+	{
+		"el"		"Βοήθεια: Tank/Witch=DMG/Επιτυχίες"
+	}
+
+	"PanelLegendDamageShots"
+	{
+		"el"		"Βοήθεια: DMG/Βολές"
+	}
+
+	"PanelLegendDamageKillAssistDamage"
+	{
+		"el"		"Βοήθεια: DMG/Εξοντώσεις/Ασίστ·DMG"
+	}
+
+	"ColumnDeaths"
+	{
+		"el"		"Θάνατοι"
+	}
+
+	"ColumnIncaps"
+	{
+		"el"		"Incaps"
+	}
+
+	"ColumnKits"
+	{
+		"el"		"Συσκευές πρώτων βοηθειών"
+	}
+
+	"ColumnPills"
+	{
+		"el"		"Χάπια"
+	}
+
+	"ColumnRestarts"
+	{
+		"el"		"Επανεκκίνηση"
+	}
+
+	"ColumnPlayer"
+	{
+		"el"		"Παίκτης"
+	}
+
+	"ColumnAI"
+	{
+		"el"		"AI"
+	}
+
+	"ColumnMetric"
+	{
+		"el"		"Stat"
+	}
+
+	"ColumnCount"
+	{
+		"el"		"Ρίχνει"
+	}
+
+	"ColumnTotal"
+	{
+		"el"		"Συνολικά"
+	}
+
+	"ColumnPoured"
+	{
+		"el"		"Αδειάστηκαν"
+	}
+
+	"ColumnDropped"
+	{
+		"el"		"Έπεσαν"
+	}
+
+	"ColumnDestroyed"
+	{
+		"el"		"Καταστράφηκαν"
+	}
+
+	"ColumnIgnited"
+	{
+		"el"		"Ζόμπι που πήραν φωτιά"
+	}
+
+	"ColumnSmoker"
+	{
+		"el"		"Smoker"
+	}
+
+	"ColumnHunter"
+	{
+		"el"		"Hunter"
+	}
+
+	"ColumnJockey"
+	{
+		"el"		"Jockey"
+	}
+
+	"ColumnCharger"
+	{
+		"el"		"Charger"
+	}
+
+	"ColumnTongues"
+	{
+		"el"		"Smoker · Pull"
+	}
+
+	"ColumnPounces"
+	{
+		"el"		"Pounces"
+	}
+
+	"ColumnRides"
+	{
+		"el"		"Jockey · Ride"
+	}
+
+	"ColumnBoomerHits"
+	{
+		"el"		"Boomer Επιτυχίες"
+	}
+
+	"ColumnSpit"
+	{
+		"el"		"Spit"
+	}
+
+	"ColumnShotgun"
+	{
+		"el"		"Shotgun"
+	}
+
+	"ColumnSmgRifle"
+	{
+		"el"		"SMG/Rf"
+	}
+
+	"ColumnSmgGroup"
+	{
+		"el"		"SMGs"
+	}
+
+	"ColumnRifleGroup"
+	{
+		"el"		"Rifles"
+	}
+
+	"ColumnSniper"
+	{
+		"el"		"Sniper"
+	}
+
+	"ColumnPistol"
+	{
+		"el"		"Pistol"
+	}
+
+	"ColumnShotgunTotal"
+	{
+		"el"		"Συνολικά · Shotgun"
+	}
+
+	"ColumnSmgTotal"
+	{
+		"el"		"Συνολικά · SMG"
+	}
+
+	"ColumnRifleTotal"
+	{
+		"el"		"Συνολικά · Rifles"
+	}
+
+	"ColumnSniperTotal"
+	{
+		"el"		"Συνολικά · Sniper"
+	}
+
+	"ColumnPistolTotal"
+	{
+		"el"		"Συνολικά · Pistol"
+	}
+
+	"ColumnMolo"
+	{
+		"el"		"Molo"
+	}
+
+	"ColumnPipe"
+	{
+		"el"		"Pipe"
+	}
+
+	"ColumnBile"
+	{
+		"el"		"Bile"
+	}
+
+	"ColumnIgn"
+	{
+		"el"		"Ign"
+	}
+
+	"ColumnPlayers"
+	{
+		"el"		"Παίκτες · Bile"
+	}
+
+	"ColumnTank"
+	{
+		"el"		"Tank"
+	}
+
+	"ColumnTanksBiled"
+	{
+		"el"		"Tank · Bile"
+	}
+
+	"ColumnAdr"
+	{
+		"el"		"Adr"
+	}
+
+	"ColumnDefib"
+	{
+		"el"		"Defib"
+	}
+
+	"ColumnHeals"
+	{
+		"el"		"Θεραπείες"
+	}
+
+	"ColumnRev"
+	{
+		"el"		"Επαναφορές"
+	}
+
+	"ColumnResc"
+	{
+		"el"		"Διάσωση"
+	}
+
+	"ColumnDamage"
+	{
+		"el"		"DMG"
+	}
+
+	"ColumnDamageShort"
+	{
+		"el"		"Dmg"
+	}
+
+	"ColumnSI"
+	{
+		"el"		"SI"
+	}
+
+	"ColumnWitch"
+	{
+		"el"		"Witch"
+	}
+
+	"ColumnCI"
+	{
+		"el"		"CI"
+	}
+
+	"ColumnFF"
+	{
+		"el"		"FF"
+	}
+
+	"ColumnWipe"
+	{
+		"el"		"Wipe"
+	}
+
+	"ColumnPunches"
+	{
+		"el"		"Punch"
+	}
+
+	"ColumnRocks"
+	{
+		"el"		"Βράχοι"
+	}
+
+	"ColumnHittables"
+	{
+		"el"		"Hittables"
+	}
+
+	"ColumnSIRank"
+	{
+		"el"		"SI Rank"
+	}
+
+	"ColumnCIRank"
+	{
+		"el"		"CI Rank"
+	}
+
+	"ColumnFFRank"
+	{
+		"el"		"FF Rank"
+	}
+
+	"DuelOnly"
+	{
+		"el"		"1v1 — Οι αναφορές είναι απενεργοποιημένες σε αυτή τη λειτουργία."
+	}
+
+	"DuelHelp"
+	{
+		"el"		"!skeets - 1v1: Εξοντώσεις, Skeets, Deadstops, Ευστοχία."
+	}
+
+	"DuelTagKills"
+	{
+		"el"		"{green}Εξοντώσεις{default}:"
+	}
+
+	"DuelTagSkeet"
+	{
+		"el"		"{green}Skeet{default}:"
+	}
+
+	"DuelTagAcc"
+	{
+		"el"		"{green}Ευστοχία{default}:"
+	}
+
+	"DuelDamageKillsCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"el"		"{olive}{1}{default} Ζημιά | {olive}{2}{default} Εξοντώσεις | {olive}{3}{default} CI"
+	}
+
+	"DuelDamageKills"
+	{
+		"#format"	"{1:d},{2:d}"
+		"el"		"{olive}{1}{default} Ζημιά | {olive}{2}{default} Εξοντώσεις"
+	}
+
+	"DuelKillsCommon"
+	{
+		"#format"	"{1:d},{2:d}"
+		"el"		"{olive}{1}{default} Εξοντώσεις | {olive}{2}{default} CI"
+	}
+
+	"DuelKills"
+	{
+		"#format"	"{1:d}"
+		"el"		"{olive}{1}{default} Εξοντώσεις"
+	}
+
+	"DuelSkeets"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"el"		"{olive}{1}{default} Skeets | {olive}{2}{default} Chip | {olive}{3}{default} Deadstops"
+	}
+
+	"DuelShots"
+	{
+		"#format"	"{1:d}"
+		"el"		"Όλες οι σφαίρες ({blue}{1}%%{default})"
+	}
+
+	"DuelPellets"
+	{
+		"#format"	"{1:d}"
+		"el"		" | Shotgun ({blue}{1}%%{default})"
+	}
+
+	"DuelMelee"
+	{
+		"#format"	"{1:d}"
+		"el"		" | melee ({blue}{1}%%{default})"
+	}
+
+	"DuelNoShots"
+	{
+		"el"		"Κανένας πυροβολισμός"
+	}
+
+	"WeaponUnknown"
+	{
+		"el"		"Άγνωστο"
+	}
+
+	"WeaponPump"
+	{
+		"el"		"Pump"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"el"		"Auto Shotgun"
+	}
+
+	"WeaponChrome"
+	{
+		"el"		"Chrome"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"el"		"SPAS Shotgun"
+	}
+
+	"WeaponUzi"
+	{
+		"el"		"Uzi"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"el"		"Silenced SMG"
+	}
+
+	"WeaponMP5"
+	{
+		"el"		"MP5"
+	}
+
+	"WeaponM16"
+	{
+		"el"		"M-16"
+	}
+
+	"WeaponAK47"
+	{
+		"el"		"AK-47"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"el"		"Desert Rifle"
+	}
+
+	"WeaponSG552"
+	{
+		"el"		"SG552"
+	}
+
+	"WeaponM60"
+	{
+		"el"		"M60"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"el"		"Hunting Rifle"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"el"		"Military Sniper"
+	}
+
+	"WeaponAWP"
+	{
+		"el"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"el"		"Scout"
+	}
+
+	"WeaponPistol"
+	{
+		"el"		"Pistol"
+	}
+
+	"WeaponMagnum"
+	{
+		"el"		"Magnum"
+	}
+}

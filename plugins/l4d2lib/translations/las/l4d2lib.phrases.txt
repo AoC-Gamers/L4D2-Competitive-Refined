@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"las"		"[MI] MapInfo no está disponible."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"las"		"[MI] Se actualizó {1}."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"las"		"[MI] No se pudo escribir en {1}."
+	}
+
+	"PositionInGame"
+	{
+		"las"		"Este comando guarda tu posición actual. Solo se puede usar dentro del juego."
+	}
+
+	"PointLocation"
+	{
+		"las"		"Ve a los kits e indica el tipo de punto (start_point o end_point)."
+	}
+
+	"StartDistance"
+	{
+		"las"		"Aléjate unos pasos de los kits y repite este comando para fijar start_dist."
+	}
+
+	"EndDistance"
+	{
+		"las"		"Ve al punto más alejado del refugio y repite este comando para fijar end_dist."
+	}
+
+	"PointType"
+	{
+		"las"		"Indica el tipo de punto: start_point o end_point."
+	}
+
+	"ExtraDistance"
+	{
+		"las"		"Ve al punto más alejado del refugio y repite este comando para fijar start_extra_dist."
+	}
+}

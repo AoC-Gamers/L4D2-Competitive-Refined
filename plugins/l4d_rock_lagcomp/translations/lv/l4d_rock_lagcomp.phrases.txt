@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"RockRange"
+	{
+		"#format"	"{1:s},{2:.2f}"
+		"lv"		"Ierocis: {1} | Darbības rādiuss: {2}"
+	}
+
+	"RockHealth"
+	{
+		"#format"	"{1:d}"
+		"lv"		"Akmens HP: {1}%%"
+	}
+}

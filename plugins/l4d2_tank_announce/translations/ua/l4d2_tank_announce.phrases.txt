@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ua"		"{red}[{default}!{red}]"
+	}
+
+	"Spawned"
+	{
+		"ua"		"{olive}Tank {default}— У грі ({red}Керування: %s{default})!"
+	}
+
+	"Spawned2"
+	{
+		"ua"		"{olive}Tank {default}— У грі ({red}Керування: %N{default})!"
+	}
+}

@@ -1,0 +1,107 @@
+"Phrases"
+{
+	"TagTank"
+	{
+		"lv"		"<{olive}Tank{default}>"
+	}
+
+	"TagWitch"
+	{
+		"lv"		"<{olive}Witch{default}>"
+	}
+
+	"TagCurrent"
+	{
+		"lv"		"<{olive}Progress{default}>"
+	}
+
+	"Current"
+	{
+		"lv"		"{green}%d%%{default}"
+	}
+
+	"CurrentUnavailable"
+	{
+		"lv"		"Nav pieejams"
+	}
+
+	"NoWitch"
+	{
+		"lv"		"Nav"
+	}
+
+	"TrainTankStatic"
+	{
+		"lv"		"Fiksēts"
+	}
+
+	"BrideWitchStatic"
+	{
+		"lv"		"Fiksēts"
+	}
+
+	"WitchValues"
+	{
+		"lv"		"Witch: %s"
+	}
+
+	"TankValues"
+	{
+		"lv"		"Tank: %s"
+	}
+
+	"TankOn"
+	{
+		"lv"		"Tank: %d%%"
+	}
+
+	"WitchOn"
+	{
+		"lv"		"Witch: %d%%"
+	}
+
+	"Disabled"
+	{
+		"lv"		"Izslēgts"
+	}
+
+	"StaticSpawn"
+	{
+		"lv"		"Fiksēts"
+	}
+
+	"None"
+	{
+		"lv"		"Nav"
+	}
+
+	"TankDisabled"
+	{
+		"lv"		"Tank: Izslēgts"
+	}
+
+	"TankStatic"
+	{
+		"lv"		"Tank: Fiksēts"
+	}
+
+	"TankNone"
+	{
+		"lv"		"Tank: Nav"
+	}
+
+	"WitchDisabled"
+	{
+		"lv"		"Witch: Izslēgts"
+	}
+
+	"WitchStatic"
+	{
+		"lv"		"Witch: Fiksēts"
+	}
+
+	"WitchNone"
+	{
+		"lv"		"Witch: Nav"
+	}
+}

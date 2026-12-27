@@ -1,0 +1,112 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ua"		"[{olive}CVar Tracking{default}]"
+	}
+
+	"ForbiddenValue"
+	{
+		"ua"		"{olive}%N{default} — Вилучено з сервера: {green}%s{default} = %s (%t)."
+	}
+
+	"UnavailableConVar"
+	{
+		"ua"		"{olive}%N{default} — Видалено з сервера %s."
+	}
+
+	"KickForbiddenValue"
+	{
+		"ua"		"Недійсна налаштування %s = %s"
+	}
+
+	"ExpectedValue"
+	{
+		"ua"		"Очікувана вартість: %s"
+	}
+
+	"AllowedRange"
+	{
+		"ua"		"Дозволений діапазон: %s – %s"
+	}
+
+	"MinimumValue"
+	{
+		"ua"		"Мінімальний %s"
+	}
+
+	"MaximumValue"
+	{
+		"ua"		"Максимальна %s"
+	}
+
+	"KickMissing"
+	{
+		"ua"		"Відсутність змінної клієнта: %s"
+	}
+
+	"KickProtected"
+	{
+		"ua"		"Захищена змінна клієнта: %s"
+	}
+
+	"KickNotConVar"
+	{
+		"ua"		"Клієнт повідомив команду замість змінної: %s"
+	}
+
+	"RuleSummary"
+	{
+		"ua"		"Правила: %d, %t. Подивіться на консоль для деталей."
+	}
+
+	"Enabled"
+	{
+		"ua"		"Увімк"
+	}
+
+	"Disabled"
+	{
+		"ua"		"Вимк"
+	}
+
+	"RuleDetails"
+	{
+		"ua"		"%s%s Діяльність: %s"
+	}
+
+	"AddUsage"
+	{
+		"ua"		"Використання: sm_cvar_tracking_add <cvar> <min|-> <max|-> [kick|log]"
+	}
+
+	"RemoveUsage"
+	{
+		"ua"		"Використання: sm_cvar_tracking_remove <cvar>"
+	}
+
+	"RuleExists"
+	{
+		"ua"		"%s — Вже існує."
+	}
+
+	"InvalidRule"
+	{
+		"ua"		"Недійсні обмеження або дії: %s."
+	}
+
+	"RuleAdded"
+	{
+		"ua"		"Додано до перезавантаження плагіна: %s."
+	}
+
+	"RuleMissing"
+	{
+		"ua"		"Не знайдено правила: %s."
+	}
+
+	"RuleRemoved"
+	{
+		"ua"		"Вилучено до перезавантаження плагіна: %s."
+	}
+}

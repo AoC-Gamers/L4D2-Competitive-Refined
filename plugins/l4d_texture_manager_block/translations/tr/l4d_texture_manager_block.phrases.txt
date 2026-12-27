@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— Aldatmak için kaldırıldı (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"tr"		"Aldatmak için kaldırıldı."
+	}
+
+	"TextureMissing"
+	{
+		"tr"		"Kayıp müşteri değişkeni: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"tr"		"Geri döndürülen geçersiz değer mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"tr"		"Müşteriniz sorguları engelliyor mat_texture_list."
+	}
+}

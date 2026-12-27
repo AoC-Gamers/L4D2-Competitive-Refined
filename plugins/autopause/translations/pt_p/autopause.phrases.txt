@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"Unpausing"
+	{
+		"pt_p"		"{blue}[{default}AutoPause{blue}] {default}Todos os jogadores voltaram. {blue}A retomar a partida{default}."
+	}
+
+	"Waiting"
+	{
+		"#format"	"{1:i},{2:t}"
+		"pt_p"		"{blue}[{default}AutoPause{blue}] {default}À espera de {olive}{1} {default}{2} para retomar a partida."
+	}
+
+	"PlayerDisconnected"
+	{
+		"#format"	"{1:N}"
+		"pt_p"		"{blue}[{default}AutoPause{blue}] {olive}{1} {default}se desconectou."
+	}
+
+	"players"
+	{
+		"pt_p"		"jogadores"
+	}
+
+	"player"
+	{
+		"pt_p"		"jogador"
+	}
+
+	"PanelInfected"
+	{
+		"pt_p"		"Infectados"
+	}
+
+	"PanelSurvivors"
+	{
+		"pt_p"		"Sobreviventes"
+	}
+
+	"PanelTrigger"
+	{
+		"pt_p"		"▸ Pausa automática\nJogador: %s (%s)"
+	}
+
+	"PanelWaitingPlayer"
+	{
+		"pt_p"		"Reconectando: %s"
+	}
+
+	"PanelWaitingTeam"
+	{
+		"pt_p"		"À espera de equipa: %s"
+	}
+
+	"PanelPending"
+	{
+		"pt_p"		"Faltam: %d"
+	}
+}

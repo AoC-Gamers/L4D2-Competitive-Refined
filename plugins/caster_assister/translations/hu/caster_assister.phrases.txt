@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"SetSpeedUsage"
+	{
+		"hu"		"Használat: sm_set_specspeed_multi # (Alapértelmezett érték: 1.0)"
+	}
+
+	"IncrementUsage"
+	{
+		"hu"		"Használat: sm_set_specspeed_increment # (Alapértelmezett érték: 0.1)"
+	}
+
+	"VerticalUsage"
+	{
+		"hu"		"Használat: sm_set_vertical_increment # (Alapértelmezett érték: 450.0)"
+	}
+}

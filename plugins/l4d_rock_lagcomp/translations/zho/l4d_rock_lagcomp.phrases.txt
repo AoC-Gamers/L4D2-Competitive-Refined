@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"RockRange"
+	{
+		"#format"	"{1:s},{2:.2f}"
+		"zho"		"武器：{1} | 距離：{2}"
+	}
+
+	"RockHealth"
+	{
+		"#format"	"{1:d}"
+		"zho"		"石頭剩餘血量：{1}%%"
+	}
+}

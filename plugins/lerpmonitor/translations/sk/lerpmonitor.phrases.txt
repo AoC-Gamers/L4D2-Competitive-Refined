@@ -1,0 +1,54 @@
+"Phrases"
+{
+	"LerpList"
+	{
+		"sk"		"[!] Lerp — Hráči:"
+	}
+
+	"EmptyList"
+	{
+		"sk"		"Zoznam je prázdny!"
+	}
+
+	"LerpKick"
+	{
+		"#format"	"{1:.01f},{2:.01f}"
+		"sk"		"Lerp: Neplatná hodnota (min: {1}, max: {2})"
+	}
+
+	"MovedForLerp"
+	{
+		"#format"	"{1:N},{2:.01f}"
+		"sk"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}→ Diváci (lerp {teamcolor}{2}{default})"
+	}
+
+	"LerpRange"
+	{
+		"#format"	"{1:.01f},{2:.01f}"
+		"sk"		"{default}<{olive}Lerp{default}> Neplatná hodnota (min: {teamcolor}{1}{default}, max: {teamcolor}{2}{default})"
+	}
+
+	"KickedForLerp"
+	{
+		"#format"	"{1:N},{2:.01f}"
+		"sk"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}— Odstránené zo servera (lerp {teamcolor}{2}{default})"
+	}
+
+	"LerpChanges"
+	{
+		"#format"	"{1:N},{2:.01f},{3:.01f},{4:s},{5:d},{6:d}"
+		"sk"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}@ {teamcolor}{2} {default}<== {green}{3} {default}[{4}{5}{default}/{6} {olive}zmeny]"
+	}
+
+	"MovedForChange"
+	{
+		"#format"	"{1:N}"
+		"sk"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}→ Diváci (Neoprávnená zmena)!"
+	}
+
+	"RestoreLerp"
+	{
+		"#format"	"{1:.01f}"
+		"sk"		"{default}<{olive}Lerp{default}> Nemôžete to zmeniť počas hry. Obnovte predchádzajúcu hodnotu: {teamcolor}{1}"
+	}
+}

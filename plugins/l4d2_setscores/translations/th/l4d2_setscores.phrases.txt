@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"th"		"ผลการแข่งขันสามารถเปลี่ยนได้แค่ก่อนที่จะเริ่มรอบ (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"th"		"วิธีใช้: sm_setscores <ผู้รอดชีวิต> <ผู้ติดเชื้อ>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"th"		"ผู้ชมไม่สามารถลงคะแนนได้."
+	}
+
+	"TooFewPlayers"
+	{
+		"th"		"ไม่สามารถเริ่มการโหวตได้นักเตะไม่พอ."
+	}
+
+	"VoteUnavailable"
+	{
+		"th"		"คะแนน — การลงคะแนนไม่ได้ในขณะนี้."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"th"		"{default}คะแนน: {olive}{1} {default}({green}ผู้รอดชีวิต{default}) - {olive}{2} {default}({green}ผู้ติดเชื้อ{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"th"		"{default}โหวต · ผลลัพธ์: {olive}{1} {default}({green}ผู้รอดชีวิต{default}) - {olive}{2} {default}({green}ผู้ติดเชื้อ{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"th"		"เปลี่ยนคะแนน: {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"th"		"อัพเดทคะแนน…"
+	}
+}

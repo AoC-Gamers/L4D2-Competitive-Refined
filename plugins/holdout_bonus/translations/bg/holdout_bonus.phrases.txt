@@ -1,0 +1,43 @@
+"Phrases"
+{
+	"HoldoutStart"
+	{
+		"#format"	"{1:i},{2:i}"
+		"bg"		"{default}Holdout — Събитието започна (Бонус: {green}{1}{default} / {olive}{2}{default} s)"
+	}
+
+	"HoldoutTotal"
+	{
+		"#format"	"{1:i},{2:i}"
+		"bg"		"{default}Holdout — Бонус: {green}{1}{default}/{olive}{2}{default}."
+	}
+
+	"NoHoldout"
+	{
+		"bg"		"Holdout: Няма събитие в този кръг."
+	}
+
+	"HoldoutRunning"
+	{
+		"#format"	"{1:i},{2:i},{3:i},{4:i}"
+		"bg"		"{green}{1}{default}/{olive}{2}{default} [{green}{3}{default}/{olive}{4}{default} s]."
+	}
+
+	"HoldoutOver"
+	{
+		"#format"	"{1:i},{2:i}"
+		"bg"		"{green}{1}{default}/{olive}{2}{default} [Събитието приключи]."
+	}
+
+	"HoldoutPending"
+	{
+		"#format"	"{1:i},{2:i}"
+		"bg"		"{green}{1}{default}/{olive}{2}{default} [Още не е започнало]."
+	}
+
+	"HoldoutStatus"
+	{
+		"#format"	"{1:s}"
+		"bg"		"Holdout — Бонус: {1}"
+	}
+}

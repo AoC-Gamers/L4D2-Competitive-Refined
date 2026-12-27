@@ -1,0 +1,1063 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"zho"		"[{olive}Stats{default}]"
+	}
+
+	"PinDamageReport"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"zho"		"你對 {red}{1}{default}（{2}）造成了 {green}{3}{default} 點傷害。"
+	}
+
+	"StatsUnavailable"
+	{
+		"zho"		"暫無回合統計。"
+	}
+
+	"CompetitiveCommandOnly"
+	{
+		"zho"		"此命令僅適用於對抗或清道夫模式。"
+	}
+
+	"RoundSnapshotUnavailable"
+	{
+		"zho"		"暫無本回合的記錄。"
+	}
+
+	"ConsoleDeliveryNotice"
+	{
+		"zho"		"資訊已傳送至你的主控台。"
+	}
+
+	"HelpHeader"
+	{
+		"zho"		"==== L4D2 玩家統計幫助 ===="
+	}
+
+	"HelpCoreOnly"
+	{
+		"zho"		"PlayerStats 基本命令："
+	}
+
+	"HelpCommandMVPCurrent"
+	{
+		"zho"		"sm_stats_mvp - 顯示本回合的 MVP 摘要。"
+	}
+
+	"HelpCommandMVPRank"
+	{
+		"zho"		"sm_stats_rank - 顯示目前個人排名和總排行榜。"
+	}
+
+	"HelpCommandMVPAcc"
+	{
+		"zho"		"sm_stats_acc - 顯示本回合的命中率摘要。"
+	}
+
+	"HelpCommandMVPUtils"
+	{
+		"zho"		"sm_stats_utils - 顯示本回合投擲物使用統計。"
+	}
+
+	"HelpCommandMVPItems"
+	{
+		"zho"		"sm_stats_items - 顯示本回合消耗品使用情況。"
+	}
+
+	"HelpCommandMVPSupport"
+	{
+		"zho"		"sm_stats_support - 顯示本回合支援統計。"
+	}
+
+	"HelpCommandMVPScavenge"
+	{
+		"zho"		"sm_stats_scavenge - 顯示本回合清道夫模式專屬統計。"
+	}
+
+	"HelpCommandMVPInfect"
+	{
+		"zho"		"sm_stats_infect - 顯示本半場感染者控制和支援統計。"
+	}
+
+	"HelpCommandMVPTank"
+	{
+		"zho"		"sm_stats_tank - 顯示本半場各次 Tank 出場的統計。"
+	}
+
+	"HelpCommandMVPHelp"
+	{
+		"zho"		"sm_stats_help - 在主控台顯示此幫助。"
+	}
+
+	"HelpOptionalSeries"
+	{
+		"zho"		"安裝可選插件 l4d2_player_stats_series 後可用 sm_stats_series。"
+	}
+
+	"ModeNameUnknown"
+	{
+		"zho"		"未知"
+	}
+
+	"ModeNameCoop"
+	{
+		"zho"		"合作"
+	}
+
+	"ModeNameVersus"
+	{
+		"zho"		"對抗"
+	}
+
+	"ModeNameScavenge"
+	{
+		"zho"		"清道夫"
+	}
+
+	"ModeNameSurvival"
+	{
+		"zho"		"生存"
+	}
+
+	"RoundMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"zho"		"{blue}[{olive}SI MVP{blue}] {olive}{1}{blue} 特感傷害 {green}{2}{blue} [{green}{3}%%{blue}]"
+	}
+
+	"RoundMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"zho"		"{blue}[{olive}CI MVP{blue}] {olive}{1}{blue} 普感擊殺 {green}{2}{blue} [{green}{3}%%{blue}]"
+	}
+
+	"RoundLVPFF"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"zho"		"{blue}[{olive}FF LVP{blue}] {olive}{1}{blue} 友傷 {green}{2}{blue} [{green}{3}%%{blue}]"
+	}
+
+	"RoundNoFF"
+	{
+		"zho"		"{blue}[{olive}FF LVP{blue}] {green}無友傷。"
+	}
+
+	"RoundMVPInfected"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{blue}[{olive}MVP INF{blue}] {olive}{1}{blue} 控制傷害 {green}{2}{blue}。"
+	}
+
+	"RoundSupportInfected"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"zho"		"{blue}[{olive}SUP INF{blue}] {olive}{1}{blue} 嘔吐 {green}{2}{blue}，酸液傷害 {green}{3}{blue}。"
+	}
+
+	"YourRankDamage"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"zho"		"{blue}[{olive}SI Rank{blue}] #{green}{1}{blue} 總傷害 {green}{2}{blue} [{green}{3}%%{blue}]"
+	}
+
+	"YourRankCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"zho"		"{blue}[{olive}CI Rank{blue}] #{green}{1}{blue} 普感擊殺 {green}{2}{blue} [{green}{3}%%{blue}]"
+	}
+
+	"YourRankFF"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"zho"		"{blue}[{olive}FF Rank{blue}] #{green}{1}{blue} 友傷 {green}{2}{blue} [{green}{3}%%{blue}]"
+	}
+
+	"HistoryTitleCampaignMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"zho"		"{1} - 戰役各回合概覽 -- 第{2}次 -- {3}"
+	}
+
+	"HistoryTitleCampaignAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{1} - 戰役各回合概覽 -- 第{2}次 -- 所有地圖"
+	}
+
+	"HistoryTitleSeriesMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"zho"		"{1} - 系列賽各回合概覽 -- 系列賽{2} -- {3}"
+	}
+
+	"HistoryTitleSeriesAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{1} - 系列賽各回合概覽 -- 系列賽{2} -- 所有地圖"
+	}
+
+	"HistoryTitleScavengeMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"zho"		"{1} - 清道夫半場概覽 -- 比賽{2} -- {3}"
+	}
+
+	"HistoryTitleScavengeAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{1} - 清道夫半場概覽 -- 比賽{2} -- 所有地圖"
+	}
+
+	"HistoryTitleSurvivalMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"zho"		"{1} - 生存模式各次概覽 -- 第{2}組 -- {3}"
+	}
+
+	"HistoryTitleSurvivalAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{1} - 生存模式各次概覽 -- 第{2}組 -- 所有地圖"
+	}
+
+	"HistoryTitleSessionMap"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"zho"		"{1} - 各回合概覽 -- 會話{2} -- {3}"
+	}
+
+	"HistoryTitleSessionAll"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{1} - 各回合概覽 -- 會話{2} -- 所有地圖"
+	}
+
+	"HistorySummaryCampaign"
+	{
+		"#format"	"{1:d}"
+		"zho"		"戰役記錄：{1}"
+	}
+
+	"HistorySummarySeries"
+	{
+		"#format"	"{1:d}"
+		"zho"		"系列賽回合：{1}"
+	}
+
+	"HistorySummaryScavenge"
+	{
+		"#format"	"{1:d}"
+		"zho"		"清道夫半場：{1}"
+	}
+
+	"HistorySummarySurvival"
+	{
+		"#format"	"{1:d},{2:s}"
+		"zho"		"生存次數：{1} | 最佳時間：{2}"
+	}
+
+	"HistorySummaryGeneric"
+	{
+		"#format"	"{1:d}"
+		"zho"		"歷史記錄：{1}"
+	}
+
+	"HistoryCampaignScore"
+	{
+		"#format"	"{1:d},{2:d}"
+		"zho"		"戰役得分 A/B：{1} / {2}"
+	}
+
+	"PanelTitleAccuracyStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{1} - 命中率 -- 回合 {2}"
+	}
+
+	"PanelLegendAccuracyHitsShotsPercent"
+	{
+		"zho"		"格式：命中數/射擊數（命中率）"
+	}
+
+	"PanelTitleMolotovStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{1} - 燃燒瓶統計 -- 回合 {2}"
+	}
+
+	"PanelTitleBileStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{1} - 膽汁統計 -- 回合 {2}"
+	}
+
+	"PanelTitlePipeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{1} - 土製炸彈統計 -- 回合 {2}"
+	}
+
+	"PanelTitleInfectedGrab"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{1} - 感染者控制 -- 回合 {2}"
+	}
+
+	"PanelTotalsInfectedGrab"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"zho"		"總計: 傷害 {1} | 舌纏 {2} | 控制 {3}"
+	}
+
+	"PanelTitleInfectedSupport"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{1} - 感染者支援 -- 回合 {2}"
+	}
+
+	"PanelTitleSiKillAssistBreakdown"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{1} - 特感擊殺與助攻明細 -- 回合 {2}"
+	}
+
+	"PanelTitleBossDamageDetail"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{1} - 首領傷害明細 -- 回合 {2}"
+	}
+
+	"PanelTotalsInfectedSupport"
+	{
+		"#format"	"{1:d},{2:d}"
+		"zho"		"總計: 吐中人數 {1} | 酸液傷害 {2}"
+	}
+
+	"PanelTitleTankStats"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"zho"		"{1} - 第 {3} 只 Tank -- 第 {2} 回合"
+	}
+
+	"PanelTotalsTank"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"zho"		"總計: 傷害 {1} | 倒地 {2} | 死亡 {3}"
+	}
+
+	"PanelTitleConsumableStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{1} - 消耗品統計 -- 回合 {2}"
+	}
+
+	"PanelTitleSupportStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{1} - 支援統計 -- 回合 {2}"
+	}
+
+	"PanelTitleScavengeStats"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{1} - 清道夫統計 -- 回合 {2}"
+	}
+
+	"PanelTitleGlobalRank"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{1} - 總排名"
+	}
+
+	"PanelGlobalRankPlayer"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"玩家: {1} | 回合 {2}"
+	}
+
+	"PanelTitleRound"
+	{
+		"#format"	"{1:s},{2:d}"
+		"zho"		"{1} - 回合 {2}"
+	}
+
+	"PanelTitleRoundTank"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"zho"		"{1} - 回合 {2} | Tank x{3}"
+	}
+
+	"PanelTitleRoundWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"zho"		"{1} - 回合 {2} | Witch x{3}"
+	}
+
+	"PanelTitleRoundTankWitch"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:d}"
+		"zho"		"{1} - 回合 {2} | Tank x{3} | Witch x{4}"
+	}
+
+	"PanelTotalsCombat"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"zho"		"總計: 傷害 {1} | 特感擊殺 {2} | 普感擊殺 {3} | 友傷 {4}"
+	}
+
+	"PanelTotalsMolotov"
+	{
+		"#format"	"{1:d},{2:d}"
+		"zho"		"總計: 投擲 {1} | 點燃喪屍 {2}"
+	}
+
+	"PanelTotalsBile"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"zho"		"總計: 投擲 {1} | 膽汁命中玩家 {2} | 膽汁命中 Tank {3}"
+	}
+
+	"PanelTotalsPipe"
+	{
+		"#format"	"{1:d}"
+		"zho"		"總計: 投擲 {1}"
+	}
+
+	"PanelTotalsConsumables"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d}"
+		"zho"		"總計: 止痛藥 {1} | 腎上腺素 {2} | 急救包 {3} | 除顫 {4}"
+	}
+
+	"PanelTotalsSupport"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"zho"		"總計: 治療 {1} | 扶起 {2} | 營救 {3}"
+	}
+
+	"PanelTotalsScavenge"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"zho"		"總計: 加油 {1} | 掉落 {2} | 摧毀 {3}"
+	}
+
+	"PanelScavengeGoal"
+	{
+		"#format"	"{1:d}"
+		"zho"		"目標：{1}"
+	}
+
+	"PanelScavengeHalfFirst"
+	{
+		"zho"		"上半場"
+	}
+
+	"PanelScavengeHalfSecond"
+	{
+		"zho"		"下半場"
+	}
+
+	"PanelScavengeOvertimeYes"
+	{
+		"zho"		"加時：是"
+	}
+
+	"PanelScavengeOvertimeNo"
+	{
+		"zho"		"加時：否"
+	}
+
+	"PanelScavengeScoreTiedYes"
+	{
+		"zho"		"平分：是"
+	}
+
+	"PanelScavengeScoreTiedNo"
+	{
+		"zho"		"平分：否"
+	}
+
+	"PanelSupportHeals"
+	{
+		"zho"		"治療"
+	}
+
+	"PanelSupportRevives"
+	{
+		"zho"		"扶起"
+	}
+
+	"PanelSupportRescues"
+	{
+		"zho"		"營救"
+	}
+
+	"PanelRoundDuration"
+	{
+		"#format"	"{1:s}"
+		"zho"		"回合時長：{1}"
+	}
+
+	"PanelMVPCommon"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"zho"		"普感 MVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelFFLVPNone"
+	{
+		"zho"		"無友傷"
+	}
+
+	"PanelFFLVP"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"zho"		"友傷 LVP: {1} ({2}, {3}%%)"
+	}
+
+	"PanelMVPDamageBase"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"zho"		"特感 MVP：{1} 對特感傷害 {2} [{3}%%]"
+	}
+
+	"ColumnRound"
+	{
+		"zho"		"回合"
+	}
+
+	"ColumnRun"
+	{
+		"zho"		"嘗試"
+	}
+
+	"ColumnMap"
+	{
+		"zho"		"地圖"
+	}
+
+	"ColumnTime"
+	{
+		"zho"		"時間"
+	}
+
+	"ColumnSIKills"
+	{
+		"zho"		"特感擊殺"
+	}
+
+	"ColumnCommon"
+	{
+		"zho"		"普感擊殺"
+	}
+
+	"ColumnSpecialInfected"
+	{
+		"zho"		"特殊感染者"
+	}
+
+	"ColumnCommonInfected"
+	{
+		"zho"		"普通感染者"
+	}
+
+	"ColumnFriendlyFire"
+	{
+		"zho"		"友傷"
+	}
+
+	"PanelLegendDamageKill"
+	{
+		"zho"		"圖例：傷害/擊殺"
+	}
+
+	"PanelLegendSiDamageKillBossDamageShots"
+	{
+		"zho"		"圖例：特感=傷害/擊殺，Tank/Witch=傷害/射擊"
+	}
+
+	"PanelLegendBossDamageHit"
+	{
+		"zho"		"圖例：Tank/Witch=傷害/命中"
+	}
+
+	"PanelLegendDamageShots"
+	{
+		"zho"		"圖例：傷害/射擊"
+	}
+
+	"PanelLegendDamageKillAssistDamage"
+	{
+		"zho"		"圖例：傷害/擊殺/助攻傷害"
+	}
+
+	"ColumnDeaths"
+	{
+		"zho"		"死亡"
+	}
+
+	"ColumnIncaps"
+	{
+		"zho"		"倒地"
+	}
+
+	"ColumnKits"
+	{
+		"zho"		"急救包"
+	}
+
+	"ColumnPills"
+	{
+		"zho"		"止痛藥"
+	}
+
+	"ColumnRestarts"
+	{
+		"zho"		"重開"
+	}
+
+	"ColumnPlayer"
+	{
+		"zho"		"玩家"
+	}
+
+	"ColumnAI"
+	{
+		"zho"		"電腦"
+	}
+
+	"ColumnMetric"
+	{
+		"zho"		"指標"
+	}
+
+	"ColumnCount"
+	{
+		"zho"		"投擲"
+	}
+
+	"ColumnTotal"
+	{
+		"zho"		"總計"
+	}
+
+	"ColumnPoured"
+	{
+		"zho"		"加油"
+	}
+
+	"ColumnDropped"
+	{
+		"zho"		"掉落"
+	}
+
+	"ColumnDestroyed"
+	{
+		"zho"		"摧毀"
+	}
+
+	"ColumnIgnited"
+	{
+		"zho"		"點燃喪屍"
+	}
+
+	"ColumnSmoker"
+	{
+		"zho"		"Smoker"
+	}
+
+	"ColumnHunter"
+	{
+		"zho"		"Hunter"
+	}
+
+	"ColumnJockey"
+	{
+		"zho"		"Jockey"
+	}
+
+	"ColumnCharger"
+	{
+		"zho"		"Charger"
+	}
+
+	"ColumnTongues"
+	{
+		"zho"		"舌纏"
+	}
+
+	"ColumnPounces"
+	{
+		"zho"		"飛撲"
+	}
+
+	"ColumnRides"
+	{
+		"zho"		"騎乘"
+	}
+
+	"ColumnBoomerHits"
+	{
+		"zho"		"吐中人數"
+	}
+
+	"ColumnSpit"
+	{
+		"zho"		"酸液"
+	}
+
+	"ColumnShotgun"
+	{
+		"zho"		"霰彈槍"
+	}
+
+	"ColumnSmgRifle"
+	{
+		"zho"		"衝鋒槍/步槍"
+	}
+
+	"ColumnSmgGroup"
+	{
+		"zho"		"衝鋒槍"
+	}
+
+	"ColumnRifleGroup"
+	{
+		"zho"		"步槍"
+	}
+
+	"ColumnSniper"
+	{
+		"zho"		"狙擊槍"
+	}
+
+	"ColumnPistol"
+	{
+		"zho"		"手槍"
+	}
+
+	"ColumnShotgunTotal"
+	{
+		"zho"		"霰彈槍合計"
+	}
+
+	"ColumnSmgTotal"
+	{
+		"zho"		"衝鋒槍合計"
+	}
+
+	"ColumnRifleTotal"
+	{
+		"zho"		"步槍合計"
+	}
+
+	"ColumnSniperTotal"
+	{
+		"zho"		"狙擊槍合計"
+	}
+
+	"ColumnPistolTotal"
+	{
+		"zho"		"手槍合計"
+	}
+
+	"ColumnMolo"
+	{
+		"zho"		"燃燒瓶"
+	}
+
+	"ColumnPipe"
+	{
+		"zho"		"土製炸彈"
+	}
+
+	"ColumnBile"
+	{
+		"zho"		"膽汁"
+	}
+
+	"ColumnIgn"
+	{
+		"zho"		"點燃"
+	}
+
+	"ColumnPlayers"
+	{
+		"zho"		"膽汁命中玩家"
+	}
+
+	"ColumnTank"
+	{
+		"zho"		"Tank"
+	}
+
+	"ColumnTanksBiled"
+	{
+		"zho"		"膽汁命中 Tank"
+	}
+
+	"ColumnAdr"
+	{
+		"zho"		"腎上腺素"
+	}
+
+	"ColumnDefib"
+	{
+		"zho"		"除顫"
+	}
+
+	"ColumnHeals"
+	{
+		"zho"		"治療"
+	}
+
+	"ColumnRev"
+	{
+		"zho"		"扶起"
+	}
+
+	"ColumnResc"
+	{
+		"zho"		"營救"
+	}
+
+	"ColumnDamage"
+	{
+		"zho"		"傷害"
+	}
+
+	"ColumnDamageShort"
+	{
+		"zho"		"傷害"
+	}
+
+	"ColumnSI"
+	{
+		"zho"		"特感"
+	}
+
+	"ColumnWitch"
+	{
+		"zho"		"Witch"
+	}
+
+	"ColumnCI"
+	{
+		"zho"		"普感"
+	}
+
+	"ColumnFF"
+	{
+		"zho"		"友傷"
+	}
+
+	"ColumnWipe"
+	{
+		"zho"		"團滅"
+	}
+
+	"ColumnPunches"
+	{
+		"zho"		"拳擊"
+	}
+
+	"ColumnRocks"
+	{
+		"zho"		"投石"
+	}
+
+	"ColumnHittables"
+	{
+		"zho"		"可擊飛物"
+	}
+
+	"ColumnSIRank"
+	{
+		"zho"		"特感排名"
+	}
+
+	"ColumnCIRank"
+	{
+		"zho"		"普感排名"
+	}
+
+	"ColumnFFRank"
+	{
+		"zho"		"友傷排名"
+	}
+
+	"DuelOnly"
+	{
+		"zho"		"此模式未啟用 1v1 報告。"
+	}
+
+	"DuelHelp"
+	{
+		"zho"		"!skeets - 檢視 1v1 擊殺、空爆、推停和命中率。"
+	}
+
+	"DuelTagKills"
+	{
+		"zho"		"{green}擊殺數{default}:"
+	}
+
+	"DuelTagSkeet"
+	{
+		"zho"		"{green}空爆數{default}:"
+	}
+
+	"DuelTagAcc"
+	{
+		"zho"		"{green}命中率{default}:"
+	}
+
+	"DuelDamageKillsCommon"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"zho"		"{olive}{1}{default} 傷害 | {olive}{2}{default} 擊殺 | {olive}{3}{default} 普感擊殺"
+	}
+
+	"DuelDamageKills"
+	{
+		"#format"	"{1:d},{2:d}"
+		"zho"		"{olive}{1}{default} 傷害 | {olive}{2}{default} 擊殺"
+	}
+
+	"DuelKillsCommon"
+	{
+		"#format"	"{1:d},{2:d}"
+		"zho"		"{olive}{1}{default} 特感擊殺 | {olive}{2}{default} 普感擊殺"
+	}
+
+	"DuelKills"
+	{
+		"#format"	"{1:d}"
+		"zho"		"{olive}{1}{default} 特感擊殺"
+	}
+
+	"DuelSkeets"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"zho"		"滿血空爆 {olive}{1}{default} | 殘血空爆 {olive}{2}{default} | 推停 {olive}{3}{default}"
+	}
+
+	"DuelShots"
+	{
+		"#format"	"{1:d}"
+		"zho"		"總命中率 ({blue}{1}%%{default})"
+	}
+
+	"DuelPellets"
+	{
+		"#format"	"{1:d}"
+		"zho"		" | 鉛彈命中率 ({blue}{1}%%{default})"
+	}
+
+	"DuelMelee"
+	{
+		"#format"	"{1:d}"
+		"zho"		" | 近戰命中率 ({blue}{1}%%{default})"
+	}
+
+	"DuelNoShots"
+	{
+		"zho"		"沒開槍"
+	}
+
+	"WeaponUnknown"
+	{
+		"zho"		"未知"
+	}
+
+	"WeaponPump"
+	{
+		"zho"		"木噴"
+	}
+
+	"WeaponAutoShotgun"
+	{
+		"zho"		"連噴"
+	}
+
+	"WeaponChrome"
+	{
+		"zho"		"鐵噴"
+	}
+
+	"WeaponSPASShotgun"
+	{
+		"zho"		"SPAS"
+	}
+
+	"WeaponUzi"
+	{
+		"zho"		"Uzi"
+	}
+
+	"WeaponSilencedSMG"
+	{
+		"zho"		"消音 SMG"
+	}
+
+	"WeaponMP5"
+	{
+		"zho"		"MP5"
+	}
+
+	"WeaponM16"
+	{
+		"zho"		"M-16"
+	}
+
+	"WeaponAK47"
+	{
+		"zho"		"AK-47"
+	}
+
+	"WeaponDesertRifle"
+	{
+		"zho"		"SCAR"
+	}
+
+	"WeaponSG552"
+	{
+		"zho"		"SG552"
+	}
+
+	"WeaponM60"
+	{
+		"zho"		"M60"
+	}
+
+	"WeaponHuntingRifle"
+	{
+		"zho"		"獵槍"
+	}
+
+	"WeaponMilitarySniper"
+	{
+		"zho"		"軍用狙擊步槍"
+	}
+
+	"WeaponAWP"
+	{
+		"zho"		"AWP"
+	}
+
+	"WeaponScout"
+	{
+		"zho"		"Scout"
+	}
+
+	"WeaponPistol"
+	{
+		"zho"		"手槍"
+	}
+
+	"WeaponMagnum"
+	{
+		"zho"		"馬格南"
+	}
+}

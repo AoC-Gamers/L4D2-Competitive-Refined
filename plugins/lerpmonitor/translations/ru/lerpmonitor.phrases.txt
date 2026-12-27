@@ -1,0 +1,54 @@
+"Phrases"
+{
+	"LerpList"
+	{
+		"ru"		"[!] Lerp — Игроки:"
+	}
+
+	"EmptyList"
+	{
+		"ru"		"Список пуст!"
+	}
+
+	"LerpKick"
+	{
+		"#format"	"{1:.01f},{2:.01f}"
+		"ru"		"Lerp: Недействительное значение (min: {1}, max: {2})"
+	}
+
+	"MovedForLerp"
+	{
+		"#format"	"{1:N},{2:.01f}"
+		"ru"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}→ Зрители (lerp {teamcolor}{2}{default})"
+	}
+
+	"LerpRange"
+	{
+		"#format"	"{1:.01f},{2:.01f}"
+		"ru"		"{default}<{olive}Lerp{default}> Недействительное значение (min: {teamcolor}{1}{default}, max: {teamcolor}{2}{default})"
+	}
+
+	"KickedForLerp"
+	{
+		"#format"	"{1:N},{2:.01f}"
+		"ru"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}— Удалён с сервера (lerp {teamcolor}{2}{default})"
+	}
+
+	"LerpChanges"
+	{
+		"#format"	"{1:N},{2:.01f},{3:.01f},{4:s},{5:d},{6:d}"
+		"ru"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}@ {teamcolor}{2} {default}<== {green}{3} {default}[{4}{5}{default}/{6} {olive}Изменения]"
+	}
+
+	"MovedForChange"
+	{
+		"#format"	"{1:N}"
+		"ru"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}→ Зрители (Несанкционированное изменение)!"
+	}
+
+	"RestoreLerp"
+	{
+		"#format"	"{1:.01f}"
+		"ru"		"{default}<{olive}Lerp{default}> Вы не можете изменить это во время игры: {teamcolor}{1}"
+	}
+}

@@ -1,0 +1,373 @@
+"Phrases"
+{
+	"on"
+	{
+		"sk"		"{blue}Zapnuté{default}"
+	}
+
+	"off"
+	{
+		"sk"		"{red}Vypnuté{default}"
+	}
+
+	"Tag"
+	{
+		"sk"		"[{olive}HUD{default}]"
+	}
+
+	"Notify_SpechudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"sk"		"{1} HUD (Diváci): {2}"
+	}
+
+	"Notify_SpechudStateOn"
+	{
+		"sk"		"[{olive}HUD{default}] Diváci: {blue}Zapnuté{default}"
+	}
+
+	"Notify_SpechudStateOff"
+	{
+		"sk"		"[{olive}HUD{default}] Diváci: {red}Vypnuté{default}"
+	}
+
+	"Notify_TankhudState"
+	{
+		"#format"	"{1:t},{2:t}"
+		"sk"		"{1} Tank HUD: {2}"
+	}
+
+	"Notify_TankhudStateOn"
+	{
+		"sk"		"[{olive}HUD{default}] Tank: {blue}Zapnuté{default}"
+	}
+
+	"Notify_TankhudStateOff"
+	{
+		"sk"		"[{olive}HUD{default}] Tank: {red}Vypnuté{default}"
+	}
+
+	"Notify_SpechudUsage"
+	{
+		"sk"		"[{olive}HUD{default}] Diváci (Zapnuté / Vypnuté): {green}!spechud{default}"
+	}
+
+	"Notify_TankhudUsage"
+	{
+		"sk"		"[{olive}HUD{default}] Tank (Zapnuté / Vypnuté): {green}!tankhud{default}"
+	}
+
+	"Spechud_SurvivorsScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"sk"		"->1. Preživší [{1}/{2}]"
+	}
+
+	"Spechud_SurvivorsVersusLive"
+	{
+		"#format"	"{1:i}"
+		"sk"		"->1. Preživší [{1}]"
+	}
+
+	"Spechud_SurvivorsVersus"
+	{
+		"#format"	"{1:i}"
+		"sk"		"->1. Preživší [{1}]"
+	}
+
+	"Spechud_InfectedScavenge"
+	{
+		"#format"	"{1:i},{2:i}"
+		"sk"		"->2. Nakazení [{1}/{2}]"
+	}
+
+	"Spechud_InfectedVersus"
+	{
+		"#format"	"{1:i}"
+		"sk"		"->2. Nakazení [{1}]"
+	}
+
+	"Spechud_TankHeader"
+	{
+		"sk"		"->3. Tank"
+	}
+
+	"Spechud_GameRoundScavenge"
+	{
+		"#format"	"{1:s},{2:i}"
+		"sk"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_GameRoundVersus"
+	{
+		"#format"	"{1:s},{2:i}"
+		"sk"		"->3. {1} (R#{2})"
+	}
+
+	"Spechud_BestOf"
+	{
+		"#format"	"{1:i}"
+		"sk"		"BO{1}"
+	}
+
+	"Spechud_NoSI"
+	{
+		"sk"		"SI — Žiadny aktívny"
+	}
+
+	"Spechud_ServerHeader"
+	{
+		"#format"	"{1:s},{2:i},{3:i},{4:i}"
+		"sk"		"Server: {1} [Sloty {2}/{3} | {4}T]"
+	}
+
+	"Spechud_AccumulatedTime"
+	{
+		"sk"		"> Nahromadený čas"
+	}
+
+	"Spechud_OpponentDuration"
+	{
+		"sk"		"> Dĺžka trvania odporcu"
+	}
+
+	"Spechud_TankHudTitle"
+	{
+		"#format"	"{1:s}"
+		"sk"		"{1} :: Tank HUD"
+	}
+
+	"Spechud_ControlPlayer"
+	{
+		"#format"	"{1:s},{2:s}"
+		"sk"		"Ovládanie : {1} ({2})"
+	}
+
+	"Spechud_ControlAI"
+	{
+		"#format"	"{1:s}"
+		"sk"		"Ovládanie : AI ({1})"
+	}
+
+	"Spechud_HealthDead"
+	{
+		"sk"		"Zdravie  : Mŕtvy"
+	}
+
+	"Spechud_HealthValue"
+	{
+		"#format"	"{1:i},{2:i}"
+		"sk"		"Zdravie  : {1} / {2}%"
+	}
+
+	"Spechud_FrustrationValue"
+	{
+		"#format"	"{1:i}"
+		"sk"		"Ovládanie : {1}%"
+	}
+
+	"Spechud_FrustrationAI"
+	{
+		"sk"		"Ovládanie : AI"
+	}
+
+	"Spechud_NetworkValue"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"sk"		"Sieť: {1}ms / lerp {2:.0f}"
+	}
+
+	"Spechud_NetworkValueNoLerp"
+	{
+		"#format"	"{1:i}"
+		"sk"		"Sieť: {1}ms"
+	}
+
+	"Spechud_NetworkAI"
+	{
+		"sk"		"Sieť: AI"
+	}
+
+	"Spechud_OnFireValue"
+	{
+		"#format"	"{1:i}"
+		"sk"		"Horí : {1}s"
+	}
+
+	"Spechud_SurvivorHanging"
+	{
+		"#format"	"{1:s},{2:i}"
+		"sk"		"{1}: <{2}HP@Visí na okraji>"
+	}
+
+	"Spechud_SurvivorIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s},{5:i}"
+		"sk"		"{1}: <{2}HP@{3}> [{4} {5}]"
+	}
+
+	"Spechud_SurvivorBleeding"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"sk"		"{1}: {2}HP{3} [{4}]"
+	}
+
+	"Spechud_SurvivorBleedingIncap"
+	{
+		"#format"	"{1:s},{2:i},{3:s},{4:s}"
+		"sk"		"{1}: {2}HP ({3}) [{4}]"
+	}
+
+	"Spechud_InfectedDead"
+	{
+		"#format"	"{1:s}"
+		"sk"		"{1}: Mŕtvy"
+	}
+
+	"Spechud_InfectedDeadSpawn"
+	{
+		"#format"	"{1:s},{2:s}"
+		"sk"		"{1}: Mŕtvy ({2})"
+	}
+
+	"Spechud_InfectedGhostHealth"
+	{
+		"#format"	"{1:s},{2:s},{3:i}"
+		"sk"		"{1}: {2} (Ghost@{3}HP)"
+	}
+
+	"Spechud_InfectedGhost"
+	{
+		"#format"	"{1:s},{2:s}"
+		"sk"		"{1}: {2} (Ghost)"
+	}
+
+	"Spechud_CooldownSuffix"
+	{
+		"#format"	"{1:i}"
+		"sk"		"{1}s"
+	}
+
+	"Spechud_InfectedOnFire"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"sk"		"{1}: {2} ({3}HP) [Horí]{4}"
+	}
+
+	"Spechud_InfectedAlive"
+	{
+		"#format"	"{1:s},{2:s},{3:i},{4:s}"
+		"sk"		"{1}: {2} ({3}HP){4}"
+	}
+
+	"Spechud_HybridStats"
+	{
+		"#format"	"{1:d},{2:.0f},{3:d},{4:.0f},{5:d},{6:.0f}"
+		"sk"		"> HB: {1} <{2:.0f}%%> | DB: {3} <{4:.0f}%%> | Tabletky: {5} <{6:.0f}%%>"
+	}
+
+	"Spechud_HybridLegacyStats"
+	{
+		"#format"	"{1:d},{2:.0f}"
+		"sk"		"> HB: {1} <{2:.0f}%%>"
+	}
+
+	"Spechud_BonusValue"
+	{
+		"#format"	"{1:d},{2:.1f}"
+		"sk"		"> Bonus: {1} <{2:.1f}%%>"
+	}
+
+	"Spechud_DistanceValue"
+	{
+		"#format"	"{1:d}"
+		"sk"		"> Vzdialenosť: {1}"
+	}
+
+	"Spechud_BossFlowTank"
+	{
+		"#format"	"{1:s}"
+		"sk"		"Tank: {1}"
+	}
+
+	"Spechud_BossFlowWitch"
+	{
+		"#format"	"{1:s}"
+		"sk"		"Witch: {1}"
+	}
+
+	"Spechud_BossFlowCurrent"
+	{
+		"#format"	"{1:i}"
+		"sk"		"Postup: {1}%"
+	}
+
+	"Spechud_BossFlowStatic"
+	{
+		"sk"		"Pevné"
+	}
+
+	"Spechud_BossFlowEvent"
+	{
+		"sk"		"Podujatie"
+	}
+
+	"Spechud_TankSelection"
+	{
+		"#format"	"{1:s}"
+		"sk"		"Tank: {1}"
+	}
+
+	"Spechud_NextStats"
+	{
+		"#format"	"{1:i},{2:i},{3:i}"
+		"sk"		"> Trvalé: {1} | Dočasné: {2} | Tabletky: {3}"
+	}
+
+	"Spechud_SurvivorDead"
+	{
+		"#format"	"{1:s}"
+		"sk"		"{1}: Mŕtvy"
+	}
+
+	"Spechud_Spawning"
+	{
+		"sk"		"Objavuje sa…"
+	}
+
+	"Spechud_TankPassNative"
+	{
+		"sk"		"Bez odovzdania"
+	}
+
+	"Spechud_TankPass1"
+	{
+		"sk"		"Odovzdanie #1"
+	}
+
+	"Spechud_TankPass2"
+	{
+		"sk"		"Odovzdanie #2"
+	}
+
+	"Spechud_TankPass3"
+	{
+		"sk"		"Odovzdanie #3"
+	}
+
+	"Spechud_TankPassN"
+	{
+		"#format"	"{1:i}"
+		"sk"		"Odovzdanie #{1}"
+	}
+
+	"Spechud_Ordinal1"
+	{
+		"sk"		"Incap 1"
+	}
+
+	"Spechud_Ordinal2"
+	{
+		"sk"		"Incap 2"
+	}
+}

@@ -1,0 +1,90 @@
+"Phrases"
+{
+	"ModeLoading"
+	{
+		"pl"		"Confogl: Tryb gry — Wczytywanie. Połącz się ponownie za kilka sekund."
+	}
+
+	"MatchLoaded"
+	{
+		"pl"		"{blue}[{default}Confogl{blue}]{default} Wczytano tryb gry!"
+	}
+
+	"ChangingMap"
+	{
+		"#format"	"{1:s}"
+		"pl"		"{blue}[{default}Confogl{blue}]{default} Mapa: {green}{1}{default}!"
+	}
+
+	"RestartingMap"
+	{
+		"pl"		"{blue}[{default}Confogl{blue}]{default} Ponowne uruchamianie mapy!"
+	}
+
+	"ManagerRequired"
+	{
+		"pl"		"{blue}[{default}Confogl{blue}]{default} Wymagane do ładowania lub zmiany trybu gry: {olive}plugin_manager.smx{default}."
+	}
+
+	"MatchUnloaded"
+	{
+		"pl"		"{blue}[{default}Confogl{blue}]{default} Wyłączono tryb gry!"
+	}
+
+	"LoadingProfile"
+	{
+		"#format"	"{1:s}"
+		"pl"		"{blue}[{default}Confogl{blue}]{default} Wczytywanie '{olive}{1}{default}'."
+	}
+
+	"ProfileUsage"
+	{
+		"pl"		"[Confogl] Określ konfigurację i opcjonalnie mapę."
+	}
+
+	"ProfileNotFound"
+	{
+		"#format"	"{1:s}"
+		"pl"		"[Confogl] Konfiguracja nie znaleziona: {1}"
+	}
+
+	"MapNotFound"
+	{
+		"#format"	"{1:s}"
+		"pl"		"[Confogl] Mapy nie znaleziono: {1}"
+	}
+
+	"LobbyUnreserved"
+	{
+		"pl"		"[Confogl] Rezerwacja w holu odwołana."
+	}
+
+	"TrackingInactive"
+	{
+		"pl"		"[Confogl] Monitorowanie zmiennych serwera wyłączone."
+	}
+
+	"TrackedCount"
+	{
+		"#format"	"{1:d}"
+		"pl"		"[Confogl] Wymuszone ustawienia serwera (CVars: {1})"
+	}
+
+	"TrackedValues"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pl"		"[Confogl] CVar: {1} | Wartość wymagana: {2} | Wartość bieżąca: {3}"
+	}
+
+	"MoreCVars"
+	{
+		"#format"	"{1:s},{2:d}"
+		"pl"		"[Confogl] Wyświetlić więcej ustawień serwera: {1} {2}"
+	}
+
+	"TrackedChanged"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"pl"		"{blue}[{default}Confogl{blue}]{default} Zmiana ustawień serwera: {green}{1}{default} ({blue}{2}{default} → {blue}{3}{default})"
+	}
+}

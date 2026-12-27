@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"da"		"[{olive}!{default}]"
+	}
+
+	"WrongTeamDuringOrganization"
+	{
+		"da"		"{green}Der bliver dannet hold{default}. Bliv i tilskuertilstand."
+	}
+
+	"TeamsOrganizationFinished"
+	{
+		"da"		"{green}Tiden til at organisere hold er udløbet{default}."
+	}
+
+	"WaitingForSurvivorsList"
+	{
+		"da"		"Manglende spillere ({blue}Overlevende{default}): {blue}%s{default}."
+	}
+
+	"WaitingForInfectedList"
+	{
+		"da"		"Manglende spillere ({red}Smittede{default}): {red}%s{default}."
+	}
+
+	"MissingSurvivorsAfterOrganization"
+	{
+		"da"		"Der mangler stadig spillere ({blue}Overlevende{default}): {blue}%s{default}."
+	}
+
+	"MissingInfectedAfterOrganization"
+	{
+		"da"		"Der mangler stadig spillere ({red}Smittede{default}): {red}%s{default}."
+	}
+}

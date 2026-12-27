@@ -1,0 +1,27 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ar"		"[{green}!{default}]"
+	}
+
+	"Cvar_Invalid"
+	{
+		"ar"		"أمر (غير صالح / protected): {olive}c_thirdpersonshoulder{default}."
+	}
+
+	"Cvar_Value1"
+	{
+		"ar"		"للعب، أدخل هذا في وحدة التحكم: {olive}c_thirdpersonshoulder 0{default}."
+	}
+
+	"Cvar_Invalid_Nocolor"
+	{
+		"ar"		"أمر (غير صالح / protected): c_thirdpersonshoulder."
+	}
+
+	"Cvar_Value1_Nocolor"
+	{
+		"ar"		"للعب، أدخل هذا في وحدة التحكم: c_thirdpersonshoulder 0."
+	}
+}

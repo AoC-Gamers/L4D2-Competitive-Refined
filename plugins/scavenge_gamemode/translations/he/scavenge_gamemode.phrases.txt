@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"he"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"he"		"Scavenge — בחירת מצב מנותקת"
+	}
+
+	"GameMode"
+	{
+		"he"		"פקודה זו זמינה רק ב Scavenge."
+	}
+
+	"MenuTitle"
+	{
+		"he"		"מצב משחק:"
+	}
+
+	"ModeNoSupported"
+	{
+		"he"		"מצב משחק לא נתמך"
+	}
+
+	"Error_InvalidMode"
+	{
+		"he"		"טעות: מצב משחק לא תקף"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"he"		"מצב שונה ל: {blue}{1}{default}"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"he"		"לשנות מצב משחק → {1}?"
+	}
+
+	"VoteSpect"
+	{
+		"he"		"צופים לא יכולים להצביע על מספר הסיבובים."
+	}
+
+	"VoteInProgress"
+	{
+		"he"		"ההצבעה כבר מתקיימת."
+	}
+
+	"MatchInProgress"
+	{
+		"he"		"אתה לא יכול להתחיל הצבעה במהלך המשחק."
+	}
+
+	"Usage"
+	{
+		"he"		"שימוש:"
+	}
+
+	"NoAccess"
+	{
+		"he"		"אין לך גישה לפקודה זו."
+	}
+
+	"VotePassed"
+	{
+		"he"		"שינוי מצב המשחק…"
+	}
+}

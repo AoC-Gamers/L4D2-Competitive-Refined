@@ -1,0 +1,107 @@
+"Phrases"
+{
+	"TagTank"
+	{
+		"zho"		"<{olive}Tank{default}>"
+	}
+
+	"TagWitch"
+	{
+		"zho"		"<{olive}Witch{default}>"
+	}
+
+	"TagCurrent"
+	{
+		"zho"		"<{olive}目前{default}>"
+	}
+
+	"Current"
+	{
+		"zho"		"{green}%d%%{default}"
+	}
+
+	"CurrentUnavailable"
+	{
+		"zho"		"暫不可用"
+	}
+
+	"NoWitch"
+	{
+		"zho"		"無"
+	}
+
+	"TrainTankStatic"
+	{
+		"zho"		"固定重生點"
+	}
+
+	"BrideWitchStatic"
+	{
+		"zho"		"固定重生點"
+	}
+
+	"WitchValues"
+	{
+		"zho"		"Witch: %s"
+	}
+
+	"TankValues"
+	{
+		"zho"		"Tank: %s"
+	}
+
+	"TankOn"
+	{
+		"zho"		"Tank: %d%%"
+	}
+
+	"WitchOn"
+	{
+		"zho"		"Witch: %d%%"
+	}
+
+	"Disabled"
+	{
+		"zho"		"已停用"
+	}
+
+	"StaticSpawn"
+	{
+		"zho"		"固定重生點"
+	}
+
+	"None"
+	{
+		"zho"		"無"
+	}
+
+	"TankDisabled"
+	{
+		"zho"		"Tank: 已停用"
+	}
+
+	"TankStatic"
+	{
+		"zho"		"Tank: 固定重生點"
+	}
+
+	"TankNone"
+	{
+		"zho"		"Tank: 無"
+	}
+
+	"WitchDisabled"
+	{
+		"zho"		"Witch: 已停用"
+	}
+
+	"WitchStatic"
+	{
+		"zho"		"Witch: 固定重生點"
+	}
+
+	"WitchNone"
+	{
+		"zho"		"Witch: 無"
+	}
+}

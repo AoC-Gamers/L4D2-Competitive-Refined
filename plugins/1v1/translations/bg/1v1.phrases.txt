@@ -1,0 +1,24 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"bg"		"[{olive}1v1{default}]"
+	}
+
+	"HealthRemaining"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"bg"		"{red}{1}{default} ({green}{2}{default}) — Оставащо здраве: {olive}{3}{default} HP"
+	}
+
+	"HealthRemainingAI"
+	{
+		"#format"	"{1:s},{2:d}"
+		"bg"		"{blue}[{default}BOT{blue}]{default} {green}{1}{default} — Оставащо здраве: {olive}{2}{default} HP"
+	}
+
+	"UMad"
+	{
+		"bg"		"Не се разстройвай…"
+	}
+}

@@ -1,0 +1,27 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"[{green}!{default}]"
+	}
+
+	"Cvar_Invalid"
+	{
+		"fi"		"Komento (Työttömät / protected): {olive}c_thirdpersonshoulder{default}."
+	}
+
+	"Cvar_Value1"
+	{
+		"fi"		"Pelataksesi, kirjoita tämä konsoliin: {olive}c_thirdpersonshoulder 0{default}."
+	}
+
+	"Cvar_Invalid_Nocolor"
+	{
+		"fi"		"Komento (Työttömät / protected): c_thirdpersonshoulder."
+	}
+
+	"Cvar_Value1_Nocolor"
+	{
+		"fi"		"Pelataksesi, kirjoita tämä konsoliin: c_thirdpersonshoulder 0."
+	}
+}

@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"pt_p"		"Não podes usar este comando!"
+	}
+
+	"AttributesUsage"
+	{
+		"pt_p"		"Uso: sm_weapon_attributes [arma]"
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"{blue}[{default}Atributos da melee: {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"{blue}[{default}Atributos da arma {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"pt_p"		"Nome de arma inválido: {1}."
+	}
+
+	"Damage"
+	{
+		"pt_p"		"Dano"
+	}
+
+	"Bullets"
+	{
+		"pt_p"		"Projéteis por disparo"
+	}
+
+	"Clip Size"
+	{
+		"pt_p"		"Capacidade do carregador"
+	}
+
+	"Default Clip"
+	{
+		"pt_p"		"Munição inicial"
+	}
+
+	"Bucket"
+	{
+		"pt_p"		"Slot da arma"
+	}
+
+	"Tier"
+	{
+		"pt_p"		"Tier"
+	}
+
+	"Max player speed"
+	{
+		"pt_p"		"Velocidade máxima do jogador"
+	}
+
+	"Spread per shot"
+	{
+		"pt_p"		"Dispersão por tiro"
+	}
+
+	"Max spread"
+	{
+		"pt_p"		"Dispersão máxima"
+	}
+
+	"Spread decay"
+	{
+		"pt_p"		"Redução da dispersão"
+	}
+
+	"Min ducking spread"
+	{
+		"pt_p"		"Dispersão mínima agachado"
+	}
+
+	"Min standing spread"
+	{
+		"pt_p"		"Dispersão mínima em pé"
+	}
+
+	"Min in air spread"
+	{
+		"pt_p"		"Dispersão mínima no ar"
+	}
+
+	"Max movement spread"
+	{
+		"pt_p"		"Dispersão máxima em movimento"
+	}
+
+	"Penetration num layers"
+	{
+		"pt_p"		"Camadas de penetração"
+	}
+
+	"Penetration power"
+	{
+		"pt_p"		"Poder de penetração"
+	}
+
+	"Penetration max dist"
+	{
+		"pt_p"		"Distância máxima de penetração"
+	}
+
+	"Char penetration max dist"
+	{
+		"pt_p"		"Penetração máxima em personagens"
+	}
+
+	"Range"
+	{
+		"pt_p"		"Alcance"
+	}
+
+	"Range modifier"
+	{
+		"pt_p"		"Modificador de alcance"
+	}
+
+	"Cycle time"
+	{
+		"pt_p"		"Intervalo entre disparos"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"pt_p"		"Dispersão vertical dos chumbos"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"pt_p"		"Dispersão horizontal dos chumbos"
+	}
+
+	"Vertical punch"
+	{
+		"pt_p"		"Recuo vertical"
+	}
+
+	"Horizontal punch"
+	{
+		"pt_p"		"Recuo horizontal"
+	}
+
+	"Gain range"
+	{
+		"pt_p"		"Faixa de ganho"
+	}
+
+	"Reload duration"
+	{
+		"pt_p"		"Tempo de recarga"
+	}
+
+	"Tank damage multiplier"
+	{
+		"pt_p"		"Multiplicador de dano ao Tank"
+	}
+
+	"Reload duration multiplier"
+	{
+		"pt_p"		"Multiplicador do tempo de recarga"
+	}
+
+	"Damage flags"
+	{
+		"pt_p"		"Sinalizadores de dano"
+	}
+
+	"Rumble effect"
+	{
+		"pt_p"		"Vibração"
+	}
+
+	"Decapitates"
+	{
+		"pt_p"		"Decapita"
+	}
+
+	"Refire delay"
+	{
+		"pt_p"		"Intervalo entre ataques"
+	}
+
+	"Weapon idle time"
+	{
+		"pt_p"		"Tempo ocioso da arma"
+	}
+
+	"AttrTrue"
+	{
+		"pt_p"		"sim"
+	}
+
+	"AttrFalse"
+	{
+		"pt_p"		"não"
+	}
+}

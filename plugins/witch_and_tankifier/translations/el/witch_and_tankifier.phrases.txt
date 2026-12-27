@@ -1,0 +1,34 @@
+"Phrases"
+{
+	"CoopSlot"
+	{
+		"#format"	"{1:d},{2:d}"
+		"el"		"[Tankifier] Coop · Tank #{1} | Οριακό όριο: {2}"
+	}
+
+	"NoCoopDecision"
+	{
+		"el"		"[Tankifier] Coop · Tank — Δεν εκκρεμεί απόφαση"
+	}
+
+	"ProfilerUsage"
+	{
+		"el"		"[SM] Χρήση: sm_tank_witch_debug_profiler <Επαναλήψεις>"
+	}
+
+	"RulesReloaded"
+	{
+		"el"		"[Tankifier] Κανόνες επαναφόρτωσης για την επόμενη προσαρμογή (flow)."
+	}
+
+	"RulesMissing"
+	{
+		"el"		"[Tankifier] Versus — Δεν έχουν φορτωθεί προσαρμοσμένοι κανόνες. Ελέγξτε τη διαδρομή και το ημερολόγιο του διακομιστή."
+	}
+
+	"CoopRoster"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:d},{9:d}"
+		"el"		"[Tankifier] Παίκτες {1}, Δείκτης {2}. Το επόμενο: {3}{4}{5} (Μετά Tank {6}{7}{8}), Οριακό όριο: {9}"
+	}
+}

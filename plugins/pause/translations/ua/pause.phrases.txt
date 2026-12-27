@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ua"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"ua"		"{olive}%N {default}— Завантаження завершено"
+	}
+
+	"PauseCommand"
+	{
+		"ua"		"{olive}%N {blue}— ПАУЗА{default}."
+	}
+
+	"PauseAction"
+	{
+		"ua"		"{red}ПАУЗА"
+	}
+
+	"PauseDelay"
+	{
+		"ua"		"{blue}ПАУЗА{default}: {olive}%d"
+	}
+
+	"ServerPaused"
+	{
+		"ua"		"{default}Сервер зупинив гру."
+	}
+
+	"ForcePause"
+	{
+		"ua"		"{green}Примусова пауза {default}— {blue}Admin {default}({olive}%N{default})"
+	}
+
+	"UnpauseSurvivors"
+	{
+		"ua"		"{olive}%N%s{default} — {blue}%s{default}: Готовий."
+	}
+
+	"UnpauseInfected"
+	{
+		"ua"		"{olive}%N%s{default} — {red}%s{default}: Готовий."
+	}
+
+	"UnpauseInitiator"
+	{
+		"ua"		"{olive}%N {default}(Ініціатор паузи): {green}Готовий{default}."
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"ua"		"{olive}Обидві команди готові{default}. {green}Очікуємо підтвердження адміністратора{default}."
+	}
+
+	"UnreadySurvivors"
+	{
+		"ua"		"{olive}%N%s{default} — {blue}%s{default}: Не готовий."
+	}
+
+	"UnreadyInfected"
+	{
+		"ua"		"{olive}%N%s{default} — {red}%s{default}: Не готовий."
+	}
+
+	"UnreadyInitiator"
+	{
+		"ua"		"{olive}%N {default}(Ініціатор паузи): {green}Не готовий{default}."
+	}
+
+	"AsInitiator"
+	{
+		"ua"		" {default}({green}Ініціатор паузи{default})"
+	}
+
+	"ServerResume"
+	{
+		"ua"		"{default}Сервер — Відновлення гри."
+	}
+
+	"ForceUnpause"
+	{
+		"ua"		"{olive}%N {default}— Відновлення гри."
+	}
+
+	"PauseLimit"
+	{
+		"ua"		"Ви використали всі свої паузи."
+	}
+
+	"PauseDeferred"
+	{
+		"ua"		"{red}Пауза почнеться, коли піднімуть вцілілого."
+	}
+
+	"PausePreventSpawn"
+	{
+		"ua"		"{red}ПАУЗА{default} — Spawn: Вимк."
+	}
+
+	"PanelShow"
+	{
+		"ua"		"{blue}Включена панель.{default}"
+	}
+
+	"PanelHide"
+	{
+		"ua"		"{red}Панель відключений.{default}"
+	}
+
+	"PanelSlots"
+	{
+		"ua"		"▸ Сервер: %s\n▸ Слоти: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"ua"		"▸ %d.%m.%Y - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"ua"		"▸ Готовність команд"
+	}
+
+	"RequireAdmin"
+	{
+		"ua"		"->0. Тільки адміністратор може продовжити грати"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"ua"		"->1. Вцілілі: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"ua"		"->1. Вцілілі: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"ua"		"->2. Заражені: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"ua"		"->2. Заражені: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"ua"		"->0. Ініціатор паузи: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"ua"		"->0. Ініціатор паузи: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"ua"		"▸ Сервер · ПАУЗА"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"ua"		"▸ Примусова пауза → %s (Admin)"
+	}
+
+	"InitiatorPause"
+	{
+		"ua"		"▸ Ініціатор паузи → %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"ua"		"▸ Тривалість: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"ua"		"Скасувати: {olive}!unready{default}"
+	}
+
+	"GameisLive"
+	{
+		"ua"		"Гра триває!"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"ua"		"{blue}Продовження через{default}: {olive}%d{default}…"
+	}
+
+	"CountdownCancelled"
+	{
+		"ua"		"{olive}%N{default} — Відлік скасовано!"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"ua"		"Глядачі не можуть почати голосування."
+	}
+
+	"CallvoteNoExploit"
+	{
+		"ua"		"Ви тільки що змінили команду."
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"ua"		"Ви не можете видалити адміністраторів з сервера."
+	}
+
+	"PanelPlayers"
+	{
+		"ua"		"▸ Сервер: %s\n▸ Гравці: %d"
+	}
+
+	"PanelConfig"
+	{
+		"ua"		"▸ Config: %s"
+	}
+
+	"PanelResuming"
+	{
+		"ua"		"▸ Продовження через: %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"ua"		"Вцілілі"
+	}
+
+	"SideInfected"
+	{
+		"ua"		"Заражені"
+	}
+
+	"SideSpectator"
+	{
+		"ua"		"Глядач"
+	}
+
+	"SideUnassigned"
+	{
+		"ua"		"Не призначений"
+	}
+}

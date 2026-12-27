@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"lt"		"Degalų talpykla už žaidimo aikštelės ribų: {orange}Dega{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"lt"		"Degalų talpykla už žaidimo aikštelės ribų: {orange}Dega{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"lt"		"{orange}Pasiektos ribos{default}. Daugiau nebus deginamų degalų skardinių."
+	}
+}

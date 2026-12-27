@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"sk"		"Nemáte prístup k tomuto príkazu."
+	}
+
+	"AttributesUsage"
+	{
+		"sk"		"Použitie: sm_weapon_attributes [Zbraň]."
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"sk"		"{blue}[{default}Melee · {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"sk"		"{blue}[{default}Zbraň · {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"sk"		"Neplatný názov zbrane: {1}."
+	}
+
+	"Damage"
+	{
+		"sk"		"Poškodenie"
+	}
+
+	"Bullets"
+	{
+		"sk"		"Guľky"
+	}
+
+	"Clip Size"
+	{
+		"sk"		"Kapacita zásobníka"
+	}
+
+	"Default Clip"
+	{
+		"sk"		"Predvolená veľkosť zásobníka"
+	}
+
+	"Bucket"
+	{
+		"sk"		"Slot zbrane"
+	}
+
+	"Tier"
+	{
+		"sk"		"Zbraň (Tier)"
+	}
+
+	"Max player speed"
+	{
+		"sk"		"Maximálna rýchlosť hráča"
+	}
+
+	"Spread per shot"
+	{
+		"sk"		"Rozptyl / Výstrel"
+	}
+
+	"Max spread"
+	{
+		"sk"		"Rozptyl (max)"
+	}
+
+	"Spread decay"
+	{
+		"sk"		"Rozptyl ↓ / s"
+	}
+
+	"Min ducking spread"
+	{
+		"sk"		"Rozptyl (min, v podrepe)"
+	}
+
+	"Min standing spread"
+	{
+		"sk"		"Rozptyl (min, v stoji)"
+	}
+
+	"Min in air spread"
+	{
+		"sk"		"Rozptyl (min, vo vzduchu)"
+	}
+
+	"Max movement spread"
+	{
+		"sk"		"Rozptyl (max, v pohybe)"
+	}
+
+	"Penetration num layers"
+	{
+		"sk"		"Počet preniknutých vrstiev"
+	}
+
+	"Penetration power"
+	{
+		"sk"		"Prenikateľná sila"
+	}
+
+	"Penetration max dist"
+	{
+		"sk"		"Maximálna vzdialenosť prenikania"
+	}
+
+	"Char penetration max dist"
+	{
+		"sk"		"Maximálna vzdialenosť prenikania cez znaky"
+	}
+
+	"Range"
+	{
+		"sk"		"Dostrel"
+	}
+
+	"Range modifier"
+	{
+		"sk"		"Dostrel (×)"
+	}
+
+	"Cycle time"
+	{
+		"sk"		"Čas medzi zábermi"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"sk"		"Rozptyl ↕"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"sk"		"Rozptyl ↔"
+	}
+
+	"Vertical punch"
+	{
+		"sk"		"Spätný ráz ↕"
+	}
+
+	"Horizontal punch"
+	{
+		"sk"		"Spätný ráz ↔"
+	}
+
+	"Gain range"
+	{
+		"sk"		"Dostrel (+)"
+	}
+
+	"Reload duration"
+	{
+		"sk"		"Prebiť · Čas"
+	}
+
+	"Tank damage multiplier"
+	{
+		"sk"		"Tank · Multiplikátor škody"
+	}
+
+	"Reload duration multiplier"
+	{
+		"sk"		"Množník času opätovného načítania"
+	}
+
+	"Damage flags"
+	{
+		"sk"		"Poškodenie (flags)"
+	}
+
+	"Rumble effect"
+	{
+		"sk"		"Účinok vibrácií"
+	}
+
+	"Decapitates"
+	{
+		"sk"		"Môžu ti odrezať hlavu"
+	}
+
+	"Refire delay"
+	{
+		"sk"		"Zdržanie medzi zábermi"
+	}
+
+	"Weapon idle time"
+	{
+		"sk"		"Čas nečinnosti zbrane"
+	}
+
+	"AttrTrue"
+	{
+		"sk"		"Áno"
+	}
+
+	"AttrFalse"
+	{
+		"sk"		"Nie"
+	}
+}

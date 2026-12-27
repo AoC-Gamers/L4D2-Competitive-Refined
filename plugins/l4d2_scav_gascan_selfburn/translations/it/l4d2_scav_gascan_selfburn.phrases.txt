@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"it"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"it"		"Cisterna di carburante al di fuori dell'area di gioco: {orange}In fiamme{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"it"		"Cisterna di carburante al di fuori dell'area di gioco: {orange}In fiamme{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"it"		"{orange}Limite raggiunto{default}. Non saranno più incendiate le bombole di carburante."
+	}
+}

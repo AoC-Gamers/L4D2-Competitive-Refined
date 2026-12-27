@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"bg"		"[{green}!{default}]"
+	}
+
+	"VotingNotEnabled"
+	{
+		"bg"		"Гласуването започва след {olive}40 s{default}."
+	}
+
+	"NotConsoleVote"
+	{
+		"bg"		"[!] Присъединете се към играта и гласувайте."
+	}
+
+	"NotSpectatorVote"
+	{
+		"bg"		"{olive}Зрителите не могат да гласуват{default}."
+	}
+}

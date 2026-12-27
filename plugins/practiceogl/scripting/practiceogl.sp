@@ -81,7 +81,7 @@ public Plugin myinfo =
 	name		= "Practice Commands",
 	author		= "lechuga",
 	description = "commands for practice support",
-	version		= "2.0.4",
+	version		= "2.0.5",
 	url			= "https://github.com/lechuga16/practiceogl_rework"
 }
 

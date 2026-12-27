@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"no"		"[{green}!{default}]"
+	}
+
+	"LoseFrustration"
+	{
+		"no"		"{red}Tank{default} — Kontroll (tilfluktsrom): {green}↓{default}."
+	}
+
+	"KeepFrustration"
+	{
+		"no"		"{red}Tank{default} — Kontroll (tilfluktsrom): {green}⏸{default}."
+	}
+}

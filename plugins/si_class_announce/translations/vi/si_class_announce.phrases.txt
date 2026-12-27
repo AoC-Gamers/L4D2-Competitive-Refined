@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SI"
+	{
+		"vi"		"SI: "
+	}
+
+	"SpecialInfected"
+	{
+		"vi"		"Nhiễm đặc biệt: "
+	}
+}

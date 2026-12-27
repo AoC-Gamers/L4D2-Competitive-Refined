@@ -1,0 +1,179 @@
+"Phrases"
+{
+	"PanelHide"
+	{
+		"sk"		"[{olive}Readyup{default}] {red}Panel je vypnutý{default}"
+	}
+
+	"PanelShow"
+	{
+		"sk"		"[{olive}Readyup{default}] {blue}Panel povolený{default}"
+	}
+
+	"ForceStartAdmin"
+	{
+		"#format"	"{1:N}"
+		"sk"		"[{green}!{default}] {green}Nútený štart{default} — {blue}Admin{default} ({olive}{1}{default})"
+	}
+
+	"VoteInProgress"
+	{
+		"sk"		"[{olive}Readyup{default}] {green}Hlasovanie už prebieha{default}."
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"sk"		"[{olive}Readyup{default}] Čas do ďalšieho hlasovania: {blue}{1} s{default}."
+	}
+
+	"Player marked unready"
+	{
+		"#format"	"{1:N}"
+		"sk"		"{default}[{green}!{default}] {green}Odpočet zrušený! {default}({teamcolor}{1} {default}— Nepripravený)"
+	}
+
+	"Player switched team"
+	{
+		"#format"	"{1:N}"
+		"sk"		"{default}[{green}!{default}] {green}Odpočet zrušený! {default}({teamcolor}{1} {default}— Zmena tímu)"
+	}
+
+	"Player disconnected"
+	{
+		"#format"	"{1:N}"
+		"sk"		"{default}[{green}!{default}] {green}Odpočet zrušený! {default}({teamcolor}{1} {default}— Odpojený)"
+	}
+
+	"Admin aborted"
+	{
+		"#format"	"{1:N}"
+		"sk"		"{default}[{green}!{default}] {green}Násilný štart zrušený! {default}({olive}{1}{default})"
+	}
+
+	"HintReady"
+	{
+		"sk"		"Si pripravený.\nNepripravený: !unready / F2"
+	}
+
+	"HintUnready"
+	{
+		"sk"		"Nie si pripravený.\nPripravený: !ready / F1"
+	}
+
+	"LiveCountdownBegin"
+	{
+		"sk"		"Hra začína!\nZrušiť: !unready / F2"
+	}
+
+	"LiveCountdown"
+	{
+		"#format"	"{1:d}"
+		"sk"		"Hra začne o: {1}\nZrušiť: !unready / F2"
+	}
+
+	"LiveCountdownCancelled"
+	{
+		"sk"		"Odpočet zrušený!"
+	}
+
+	"RoundIsLive"
+	{
+		"sk"		"Kolo sa začalo!"
+	}
+
+	"InitiateAutoStart"
+	{
+		"sk"		"Hra začne automaticky!"
+	}
+
+	"AutoStartCountdown"
+	{
+		"#format"	"{1:d}"
+		"sk"		"Hra začne o: {1}"
+	}
+
+	"AutoStartWaiting"
+	{
+		"sk"		"Čakať, kým hráči dokončia načítanie…"
+	}
+
+	"AutoStartNotEnoughPlayers"
+	{
+		"sk"		"Potrebujeme viac hráčov…"
+	}
+
+	"ReadySlots"
+	{
+		"#format"	"{1:s},{2:d},{3:d},{4:s}"
+		"sk"		"▸ Server: {1} \n▸ Sloty: {2}/{3}\n▸ Config: {4}"
+	}
+
+	"ReadyPlayers"
+	{
+		"#format"	"{1:s},{2:d},{3:s}"
+		"sk"		"▸ Server: {1} \n▸ Hráči: {2}\n▸ Config: {3}"
+	}
+
+	"ReadyCommands"
+	{
+		"sk"		"▸ Príkazy:"
+	}
+
+	"ReadySurvivors"
+	{
+		"#format"	"{1:d},{2:s}"
+		"sk"		"->{1}. Preživší{2}"
+	}
+
+	"ReadyInfected"
+	{
+		"#format"	"{1:d},{2:s}"
+		"sk"		"->{1}. Nakazení{2}"
+	}
+
+	"ManySpectators"
+	{
+		"#format"	"{1:d}"
+		"sk"		"**Celkovo: {1}**"
+	}
+
+	"ReadyCaster"
+	{
+		"#format"	"{1:d}"
+		"sk"		"->{1}. Caster"
+	}
+
+	"ReadyCasters"
+	{
+		"#format"	"{1:d}"
+		"sk"		"->{1}. Casters"
+	}
+
+	"ReadySpectator"
+	{
+		"#format"	"{1:d}"
+		"sk"		"->{1}. Divák"
+	}
+
+	"ReadySpectators"
+	{
+		"#format"	"{1:d}"
+		"sk"		"->{1}. Diváci"
+	}
+
+	"BonesawReady"
+	{
+		"sk"		"BONESAW — Pripravený!"
+	}
+
+	"ReadyBossHint"
+	{
+		"sk"		"->3. !voteboss <Tank> <Witch>"
+	}
+
+	"ReadyScoresHint"
+	{
+		"sk"		"->6. !setscores <Preživší> <Nakazení>"
+	}
+}

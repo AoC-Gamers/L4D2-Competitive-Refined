@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"zho"		"[提示] 在客戶端使用 `r_removedecals` 清除舊貼花。"
+	}
+}

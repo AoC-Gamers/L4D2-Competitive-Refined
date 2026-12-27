@@ -1,0 +1,128 @@
+"Phrases"
+{
+	"FirstReadyOnly"
+	{
+		"lv"		"{blue}[{green}Zone{blue}]{default}: Balsojumu var sākt tikai raunda pirmajā ReadyUp posmā."
+	}
+
+	"VoteBusy"
+	{
+		"lv"		"Balsošana šobrīd nav pieejama."
+	}
+
+	"FullTeams"
+	{
+		"lv"		"{blue}[{green}Zone{blue}]{default}: Abām komandām jābūt pilnas."
+	}
+
+	"VoteExpired"
+	{
+		"lv"		"{blue}[{green}Zone{blue}]{default}: Līdz ReadyUp beigām nepietika balsu."
+	}
+
+	"WelcomeHunters"
+	{
+		"lv"		"{blue}[{green}Zone{blue}]{default}: Laipni {blue}Zone{green}Hunters{default}."
+	}
+
+	"ModeHint"
+	{
+		"lv"		"{blue}[{green}Zone{blue}]{default}: Balsojiet par ieročiem sarunā: {olive}!mode{default}"
+	}
+
+	"HuntersTitle"
+	{
+		"lv"		"Hunters vs ???"
+	}
+
+	"WeaponQuestion"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Dodiet šos ieročus izdzīvotajiem: {1}?"
+	}
+
+	"WeaponsSet"
+	{
+		"lv"		"Izvēlēts izdzīvojošo ierocis!"
+	}
+
+	"MenuPump"
+	{
+		"lv"		"Pump Shotgun"
+	}
+
+	"VotePump"
+	{
+		"lv"		"Pump Shotguns"
+	}
+
+	"MenuChrome"
+	{
+		"lv"		"Chrome Shotgun"
+	}
+
+	"VoteChrome"
+	{
+		"lv"		"Chrome Shotguns"
+	}
+
+	"MenuUzi"
+	{
+		"lv"		"Uzi"
+	}
+
+	"VoteUzi"
+	{
+		"lv"		"Uzis"
+	}
+
+	"MenuSilenced"
+	{
+		"lv"		"Silenced Uzi"
+	}
+
+	"VoteSilenced"
+	{
+		"lv"		"Silenced Uzis"
+	}
+
+	"MenuScout"
+	{
+		"lv"		"Scout"
+	}
+
+	"VoteScout"
+	{
+		"lv"		"Scouts"
+	}
+
+	"MenuAWP"
+	{
+		"lv"		"AWP"
+	}
+
+	"VoteAWP"
+	{
+		"lv"		"AWPs"
+	}
+
+	"MenuGrenade"
+	{
+		"lv"		"Granātu izmetējs"
+	}
+
+	"VoteGrenade"
+	{
+		"lv"		"Granātu izmetējs"
+	}
+
+	"MenuDeagle"
+	{
+		"lv"		"Deagle"
+	}
+
+	"VoteDeagle"
+	{
+		"lv"		"Deagles"
+	}
+}

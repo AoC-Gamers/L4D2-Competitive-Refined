@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"[{olive}!{default}]"
+	}
+
+	"Ignite"
+	{
+		"vi"		"Thùng xăng bên ngoài khu vực chơi: {orange}Đang cháy{default}!"
+	}
+
+	"IgniteInLimit"
+	{
+		"#format"	"{1:d},{2:d}"
+		"vi"		"Thùng xăng bên ngoài khu vực chơi: {orange}Đang cháy{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+	}
+
+	"ReachedLimit"
+	{
+		"vi"		"{orange}Giới hạn đạt được{default}. Sẽ không còn đốt hộp nhiên liệu nữa."
+	}
+}

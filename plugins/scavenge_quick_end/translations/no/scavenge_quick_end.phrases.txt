@@ -1,0 +1,46 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"no"		"[{olive}!{default}]"
+	}
+
+	"PrintRoundTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"no"		"Runde {orange}{1}{default} ({blue}Første omgang{default}): {orange}{2} Bensinkanner {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"no"		"Runde {orange}{1}{default} ({red}Andre omgang{default}): {orange}{2} Bensinkanner {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTime"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"no"		"Runde {orange}{1}{default} ({blue}Første omgang{default}): {orange}{2} Bensinkanner {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"PrintRoundEndTimeInHalf"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:.2f}"
+		"no"		"Runde {orange}{1}{default} ({red}Andre omgang{default}): {orange}{2} Bensinkanner {default}/ {orange}{3}{default}:{orange}{4}"
+	}
+
+	"RoundEndEarly_Type1"
+	{
+		"no"		"Runden er over: {blue}Overlevende liknet motstandernes poengsum på kortere tid{default}."
+	}
+
+	"RoundEndEarly_Type2"
+	{
+		"no"		"Runden er over: {blue}Overlevende klarte ikke å matche motstandernes poengsum i tide{default}."
+	}
+
+	"RoundEndEarly_Type3"
+	{
+		"no"		"Runden er over: {blue}De som overlevde varte lenger eller de som ble smittet fikk ikke poeng i forrige runde{default}."
+	}
+}

@@ -1,0 +1,34 @@
+"Phrases"
+{
+	"CoopSlot"
+	{
+		"#format"	"{1:d},{2:d}"
+		"no"		"[Tankifier] Coop · Tank #{1} | Trøskel: {2}"
+	}
+
+	"NoCoopDecision"
+	{
+		"no"		"[Tankifier] Coop · Tank — Ingen avgjørelse"
+	}
+
+	"ProfilerUsage"
+	{
+		"no"		"[SM] Bruk: sm_tank_witch_debug_profiler <Gjenta>"
+	}
+
+	"RulesReloaded"
+	{
+		"no"		"[Tankifier] Regler omlastet for neste justering (flow)."
+	}
+
+	"RulesMissing"
+	{
+		"no"		"[Tankifier] Versus — Ingen egendefinerte regler lastet."
+	}
+
+	"CoopRoster"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:d},{9:d}"
+		"no"		"[Tankifier] Spillere {1}, Indeks {2}. Neste: {3}{4}{5} (Etter Tank {6}{7}{8}), Trøskel: {9}"
+	}
+}

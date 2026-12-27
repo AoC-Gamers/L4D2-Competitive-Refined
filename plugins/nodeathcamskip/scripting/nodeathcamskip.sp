@@ -5,7 +5,7 @@
 #include <left4dhooks>
 #include <colors>
 
-#define PLUGIN_VERSION "2.2.3"
+#define PLUGIN_VERSION "2.2.4"
 
 public Plugin myinfo =
 {

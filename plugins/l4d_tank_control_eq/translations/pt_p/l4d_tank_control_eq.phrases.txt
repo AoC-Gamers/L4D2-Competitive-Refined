@@ -1,0 +1,52 @@
+"Phrases"
+{
+	"TagRage"
+	{
+		"pt_p"		"{red}<{default}Controlo do Tank{red}>"
+	}
+
+	"Refilled"
+	{
+		"pt_p"		"{olive}Barra de controlo{default} de {green}%N{default} {red}cheia{default}"
+	}
+
+	"RefilledBot"
+	{
+		"pt_p"		"{olive}Barra de controlo {red}cheia{default}"
+	}
+
+	"TagSelection"
+	{
+		"pt_p"		"{red}<{default}Seleção de Tank{red}>"
+	}
+
+	"YouBecomeTank"
+	{
+		"pt_p"		"{green}Vais {default}ser o {red}Tank{default}!"
+	}
+
+	"BecomeTank"
+	{
+		"pt_p"		"{olive}%N {default}será o {red}Tank!"
+	}
+
+	"TagControl"
+	{
+		"pt_p"		"{green}[{olive}Controlo do Tank{green}]"
+	}
+
+	"InvalidTarget"
+	{
+		"pt_p"		"{default}Alvo inválido. Não foi possível passar o Tank."
+	}
+
+	"NoInfected"
+	{
+		"pt_p"		"{olive}%N{default} não está na equipa dos infectados. Não é possível passar o Tank."
+	}
+
+	"HintText"
+	{
+		"pt_p"		"{olive}Barra de controlo {red}cheia{default}"
+	}
+}

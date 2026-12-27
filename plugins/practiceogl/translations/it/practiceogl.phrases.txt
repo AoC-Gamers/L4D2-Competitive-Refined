@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"it"		"[{olive}PracticeOgl{default}]"
+	}
+
+	"Use"
+	{
+		"it"		"Uso"
+	}
+
+	"ShowItems"
+	{
+		"it"		"Controlla la lista degli elementi nella console"
+	}
+
+	"ItemsInfo"
+	{
+		"it"		"Oggetto:\nPuoi omettere il prefisso 'weapon_'"
+	}
+
+	"ShowInfected"
+	{
+		"it"		"Controlla la console per l'elenco delle classi infette"
+	}
+
+	"InfectedInfo"
+	{
+		"it"		"Classi infette disponibili:"
+	}
+
+	"AddLife"
+	{
+		"#format"	"{1:d}"
+		"it"		"{blue}+{1}{default} HP"
+	}
+
+	"ClientNotInGame"
+	{
+		"it"		"Devi essere nel gioco."
+	}
+
+	"ClientNotInTeam"
+	{
+		"it"		"Squadra richiesta: Sopravvissuti."
+	}
+
+	"AddedItem"
+	{
+		"#format"	"{1:s}"
+		"it"		"Hai ricevuto: {olive}{1}{default}."
+	}
+
+	"TargetConsole"
+	{
+		"it"		"Non è possibile selezionare la console come obiettivo."
+	}
+
+	"ConsoleNotInGame"
+	{
+		"it"		"Il giocatore deve essere nel gioco."
+	}
+
+	"ConsoleNotInTeam"
+	{
+		"it"		"Squadra richiesta: Sopravvissuti."
+	}
+
+	"ConsoleAddedItem"
+	{
+		"#format"	"{1:s}"
+		"it"		"Ricevuta dalla console: {olive}{1}{default}."
+	}
+
+	"ClientNotInAnyTeam"
+	{
+		"it"		"Squadra richiesta: Sopravvissuti."
+	}
+
+	"Spawned"
+	{
+		"#format"	"{1:s}"
+		"it"		"In gioco: {olive}{1}{default}."
+	}
+
+	"GiveItem"
+	{
+		"it"		"<Oggetto>"
+	}
+
+	"SpawnClass"
+	{
+		"it"		"<Infetti>"
+	}
+}

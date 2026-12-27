@@ -1,0 +1,211 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"nl"		"[{olive}CallVote{default}]"
+	}
+
+	"ValidClientOnly"
+	{
+		"nl"		"Alleen spelers kunnen stemmen."
+	}
+
+	"TryAgain"
+	{
+		"#format"	"{1:i}"
+		"nl"		"Stemmen is niet beschikbaar {1} s."
+	}
+
+	"ChangeDifficulty"
+	{
+		"#format"	"{1:N},{2:s}"
+		"nl"		"{green}{1}{default} — Stemming: {olive}Moeilijkheid wijzigen{default}: {green}{2}{default}"
+	}
+
+	"ChangeMission"
+	{
+		"#format"	"{1:N},{2:s}"
+		"nl"		"{green}{1}{default} — Stemming: {olive}Campagne wijzigen{default}: {green}{2}{default}"
+	}
+
+	"ChangeChapter"
+	{
+		"#format"	"{1:N},{2:s}"
+		"nl"		"{green}{1}{default} — Stemming: {olive}Het hoofdstuk wijzigen{default}: {green}{2}{default}"
+	}
+
+	"ChangeAllTalk"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"nl"		"{green}{1}{default} De stemming is gestart voor {olive}{2}{default}: {green}{3}{default}"
+	}
+
+	"VoteDisabled"
+	{
+		"nl"		"{red}Dit soort stemmen is uitgeschakeld{default}."
+	}
+
+	"SourceTVKick"
+	{
+		"nl"		"{olive}SourceTV{default}: {red}Deze bot kan niet worden verwijderd van de server{default}."
+	}
+
+	"BotKick"
+	{
+		"nl"		"{red}U kunt geen bots verwijderen van de server{default}."
+	}
+
+	"KickSelf"
+	{
+		"nl"		"{red}Je kunt jezelf niet verwijderen{default}."
+	}
+
+	"KickDifferentTeam"
+	{
+		"nl"		"{red}Je kunt alleen stemmen om een speler uit je eigen team te verwijderen{default}."
+	}
+
+	"Immunity"
+	{
+		"nl"		"{red}U kunt deze speler niet verwijderen van de server{default}."
+	}
+
+	"ImmunityTarget"
+	{
+		"#format"	"{1:N}"
+		"nl"		"{1} — {red}Hij probeerde je van de server te verwijderen{default}."
+	}
+
+	"SpecVote"
+	{
+		"nl"		"{olive}Toeschouwers kunnen geen stemming beginnen{default}."
+	}
+
+	"SameDifficulty"
+	{
+		"nl"		"De moeilijkheidsgraad is al op dit niveau"
+	}
+
+	"VoteCastAnon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"nl"		"{olive}{1}{default}: {2}"
+	}
+
+	"VoteCast"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"nl"		"{green}{1}{default} ({olive}{2}{default}): {3}"
+	}
+
+	"InvalidTarget"
+	{
+		"nl"		"Ongeschikte speler geselecteerd voor verwijdering"
+	}
+
+	"VoteNotAllowedInGameMode"
+	{
+		"nl"		"Deze stemming is uitgeschakeld in deze spelmodus"
+	}
+
+	"KickVote"
+	{
+		"#format"	"{1:N},{2:N}"
+		"nl"		"{green}{1}{default} — Stemming: {olive}Verwijderen:{default} {green}{2}{default}"
+	}
+
+	"RestartVote"
+	{
+		"#format"	"{1:N},{2:s}"
+		"nl"		"{green}{1}{default} — Stemming: {olive}{2}{default}"
+	}
+
+	"LobbyVote"
+	{
+		"#format"	"{1:N}"
+		"nl"		"{green}{1}{default} — Stemming: {olive}Terug naar de lobby{default}"
+	}
+
+	"AllTalkLabel"
+	{
+		"nl"		"AllTalk (Aan / Uit)"
+	}
+
+	"StateEnabled"
+	{
+		"nl"		"Aan"
+	}
+
+	"StateDisabled"
+	{
+		"nl"		"Uit"
+	}
+
+	"RestartCampaignLabel"
+	{
+		"nl"		"Herstart van de campagne"
+	}
+
+	"RestartRoundLabel"
+	{
+		"nl"		"Begin de ronde opnieuw"
+	}
+
+	"RestartChapterLabel"
+	{
+		"nl"		"Herstart hoofdstuk"
+	}
+
+	"RestartGameLabel"
+	{
+		"nl"		"Begin het spel opnieuw"
+	}
+
+	"TeamSurvivor"
+	{
+		"nl"		"Overlevende"
+	}
+
+	"TeamInfected"
+	{
+		"nl"		"Geïnfecteerden"
+	}
+
+	"TeamSpectator"
+	{
+		"nl"		"Toeschouwer"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"nl"		"{1} | Inrichtingsmodus: {2} | API-versie: {3}"
+	}
+
+	"LocalizerStart"
+	{
+		"nl"		"Taalbestanden converteren…"
+	}
+
+	"LocalizerWait"
+	{
+		"nl"		"De server kan even bevriezen."
+	}
+
+	"LocalizerOnce"
+	{
+		"nl"		"Dit gebeurt maar één keer."
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"nl"		"Bewerkbare bestanden: {1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"nl"		"Ontcijferd [{1}/{2}]: {3}"
+	}
+}

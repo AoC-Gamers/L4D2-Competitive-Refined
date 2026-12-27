@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"MapTransition"
+	{
+		"#format"	"{1:s},{2:s}"
+		"zho"		"{olive}[MT]{default} 正在切換地圖：{blue}{1}{default} → {blue}{2}{default}"
+	}
+}

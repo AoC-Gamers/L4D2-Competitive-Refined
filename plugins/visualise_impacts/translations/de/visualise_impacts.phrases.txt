@@ -1,0 +1,7 @@
+"Phrases"
+{
+	"RemoveDecals"
+	{
+		"de"		"[Info] Offene alte Einschlagspuren in der Konsole: r_removedecals"
+	}
+}

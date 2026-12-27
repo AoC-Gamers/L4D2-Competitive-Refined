@@ -1,0 +1,90 @@
+"Phrases"
+{
+	"ModeLoading"
+	{
+		"he"		"Confogl: מצב משחק — בטעינה. יש להתחבר שוב בעוד כמה שניות."
+	}
+
+	"MatchLoaded"
+	{
+		"he"		"{blue}[{default}Confogl{blue}]{default} מצב המשחק נטען!"
+	}
+
+	"ChangingMap"
+	{
+		"#format"	"{1:s}"
+		"he"		"{blue}[{default}Confogl{blue}]{default} מפה: {green}{1}{default}!"
+	}
+
+	"RestartingMap"
+	{
+		"he"		"{blue}[{default}Confogl{blue}]{default} מפעיל את המפה מחדש!"
+	}
+
+	"ManagerRequired"
+	{
+		"he"		"{blue}[{default}Confogl{blue}]{default} נדרש כדי לטעון או לשנות את מצב המשחק: {olive}plugin_manager.smx{default}."
+	}
+
+	"MatchUnloaded"
+	{
+		"he"		"{blue}[{default}Confogl{blue}]{default} מצב המשחק הושבת!"
+	}
+
+	"LoadingProfile"
+	{
+		"#format"	"{1:s}"
+		"he"		"{blue}[{default}Confogl{blue}]{default} בטעינה '{olive}{1}{default}'."
+	}
+
+	"ProfileUsage"
+	{
+		"he"		"[Confogl] ציין קונפיגורציה ומפה אופציונלית."
+	}
+
+	"ProfileNotFound"
+	{
+		"#format"	"{1:s}"
+		"he"		"[Confogl] לא נמצאה תצורה: {1}"
+	}
+
+	"MapNotFound"
+	{
+		"#format"	"{1:s}"
+		"he"		"[Confogl] מפה לא נמצאה: {1}"
+	}
+
+	"LobbyUnreserved"
+	{
+		"he"		"[Confogl] הזמנה ללובי בוטלה."
+	}
+
+	"TrackingInactive"
+	{
+		"he"		"[Confogl] מעקב על משתנים של השרת מנותק."
+	}
+
+	"TrackedCount"
+	{
+		"#format"	"{1:d}"
+		"he"		"[Confogl] הגדרות שרת כפוף (CVars: {1})"
+	}
+
+	"TrackedValues"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"[Confogl] CVar: {1} | ערך נדרש: {2} | הערך הנוכחי: {3}"
+	}
+
+	"MoreCVars"
+	{
+		"#format"	"{1:s},{2:d}"
+		"he"		"[Confogl] להציג הגדרות שרת נוספות: {1} {2}"
+	}
+
+	"TrackedChanged"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"he"		"{blue}[{default}Confogl{blue}]{default} הגדרת השרת השתנתה: {green}{1}{default} ({blue}{2}{default} → {blue}{3}{default})"
+	}
+}

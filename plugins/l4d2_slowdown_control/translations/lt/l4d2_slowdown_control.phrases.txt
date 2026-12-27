@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"WaterReduced"
+	{
+		"lt"		"{olive}Tank{default} — Vanduo mažiau sulėtina kovą."
+	}
+
+	"WaterRestored"
+	{
+		"lt"		"{olive}Judėjimas vandenyje grįžta į normalią padėtį{default}."
+	}
+}

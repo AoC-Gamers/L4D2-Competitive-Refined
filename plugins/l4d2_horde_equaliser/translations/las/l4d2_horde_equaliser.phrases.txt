@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"las"		"<{olive}Horda{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"las"		"¡{red}No quedan{default} comunes!"
+	}
+
+	"CommonRemaining"
+	{
+		"las"		"Comunes restantes: {red}%i{default}."
+	}
+
+	"FiniteEventStarted"
+	{
+		"las"		"¡Empezó una {blue}horda limitada{default} de {olive}%i{default} comunes! Puedes avanzar o esperar a que termine."
+	}
+}

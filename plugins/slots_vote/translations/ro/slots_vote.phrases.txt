@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ro"		"{blue}[{default}Slots{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"ro"		"[Slots] Trebuie să fii în joc."
+	}
+
+	"LimitSlotsAbove"
+	{
+		"ro"		"Limită de jucători (max): {olive}%i{default}."
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"ro"		"{olive}{1}{default} — Limită de jucători: {blue}{2}{default}"
+	}
+
+	"RequiredPlayers"
+	{
+		"ro"		"Numărul de locuri nu poate fi mai mic decât numărul de jucători necesari."
+	}
+
+	"SlotsUsage"
+	{
+		"ro"		"Utilizare: {olive}!slots{default} <{olive}Numărul{default}> {blue}|{default} Exemplu: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"ro"		"Spectatorii nu pot vota."
+	}
+
+	"LimitSlots"
+	{
+		"ro"		"Limită de jucători → %s?"
+	}
+
+	"CannotBeStarted"
+	{
+		"ro"		"Votul nu este disponibil în acest moment."
+	}
+
+	"LimitingSlots"
+	{
+		"ro"		"Limită de jucători…"
+	}
+}

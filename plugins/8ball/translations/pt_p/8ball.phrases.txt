@@ -1,0 +1,47 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pt_p"		"{default}[{green}8Ball{default}]"
+	}
+
+	"Usage"
+	{
+		"pt_p"		"Uso: !8ball <pergunta>"
+	}
+
+	"Asked"
+	{
+		"pt_p"		"{teamcolor}%N{default} perguntou: {olive}%s{default}"
+	}
+
+	"WithYes"
+	{
+		"pt_p"		"Meu voto é {olive}sim{default}!"
+	}
+
+	"WithNo"
+	{
+		"pt_p"		"Meu voto é {red}não{default}!"
+	}
+
+	"Yikes"
+	{
+		"pt_p"		"Ih, {red}nem pensar{default}!"
+	}
+
+	"Sure"
+	{
+		"pt_p"		"Humm... {olive}Acho que sim{default}?"
+	}
+
+	"AbsolutelyNot"
+	{
+		"pt_p"		"KKKK, {red}nem a pau{default}!"
+	}
+
+	"Yeah"
+	{
+		"pt_p"		"Quer saber? {olive}Claro que sim{default}!"
+	}
+}

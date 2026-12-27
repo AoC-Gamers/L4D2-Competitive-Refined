@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"LastLife"
+	{
+		"#format"	"{1:s}"
+		"nl"		"{blue}[{default}!{blue}]{default} {olive}{1}{default} — Laatste leven (B&W)."
+	}
+
+	"LastLifeHint"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"nl"		"{1} ({2}{3}{4}) — Laatste leven (B&W)."
+	}
+}

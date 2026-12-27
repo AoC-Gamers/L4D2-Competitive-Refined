@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"el"		"Δεν έχετε πρόσβαση σε αυτή την εντολή."
+	}
+
+	"AttributesUsage"
+	{
+		"el"		"Χρήση: sm_weapon_attributes [Όπλο]."
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"el"		"{blue}[{default}Melee · {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"el"		"{blue}[{default}Όπλο · {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"el"		"Άκυρη ονομασία όπλου: {1}."
+	}
+
+	"Damage"
+	{
+		"el"		"Ζημιά"
+	}
+
+	"Bullets"
+	{
+		"el"		"Σφαίρες"
+	}
+
+	"Clip Size"
+	{
+		"el"		"Χωρητικότητα γεμιστήρα"
+	}
+
+	"Default Clip"
+	{
+		"el"		"Από προεπιλογή μέγεθος μαγαζιού"
+	}
+
+	"Bucket"
+	{
+		"el"		"Θέση όπλου"
+	}
+
+	"Tier"
+	{
+		"el"		"Όπλο (Tier)"
+	}
+
+	"Max player speed"
+	{
+		"el"		"Μέγιστη ταχύτητα του παίκτη"
+	}
+
+	"Spread per shot"
+	{
+		"el"		"Διασπορά / Βολή"
+	}
+
+	"Max spread"
+	{
+		"el"		"Διασπορά (max)"
+	}
+
+	"Spread decay"
+	{
+		"el"		"Διασπορά ↓ / s"
+	}
+
+	"Min ducking spread"
+	{
+		"el"		"Διασπορά (min, σκυφτός)"
+	}
+
+	"Min standing spread"
+	{
+		"el"		"Διασπορά (min, όρθιος)"
+	}
+
+	"Min in air spread"
+	{
+		"el"		"Διασπορά (min, στον αέρα)"
+	}
+
+	"Max movement spread"
+	{
+		"el"		"Διασπορά (max, σε κίνηση)"
+	}
+
+	"Penetration num layers"
+	{
+		"el"		"Αριθμός διαπερασμένων στρωμάτων"
+	}
+
+	"Penetration power"
+	{
+		"el"		"Δύναμη διείσδυσης"
+	}
+
+	"Penetration max dist"
+	{
+		"el"		"Μέγιστη απόσταση διείσδυσης"
+	}
+
+	"Char penetration max dist"
+	{
+		"el"		"Μέγιστη απόσταση διείσδυσης μέσω των χαρακτήρων"
+	}
+
+	"Range"
+	{
+		"el"		"Εμβέλεια"
+	}
+
+	"Range modifier"
+	{
+		"el"		"Εμβέλεια (×)"
+	}
+
+	"Cycle time"
+	{
+		"el"		"Ο χρόνος μεταξύ των πυροβολισμών"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"el"		"Διασπορά ↕"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"el"		"Διασπορά ↔"
+	}
+
+	"Vertical punch"
+	{
+		"el"		"Ανάκρουση ↕"
+	}
+
+	"Horizontal punch"
+	{
+		"el"		"Ανάκρουση ↔"
+	}
+
+	"Gain range"
+	{
+		"el"		"Εμβέλεια (+)"
+	}
+
+	"Reload duration"
+	{
+		"el"		"Γέμισμα · Χρόνος"
+	}
+
+	"Tank damage multiplier"
+	{
+		"el"		"Tank · Πολλαπλασιαστής ζημίας"
+	}
+
+	"Reload duration multiplier"
+	{
+		"el"		"Πολλαπλασιαστής χρόνου επαναφόρτωσης"
+	}
+
+	"Damage flags"
+	{
+		"el"		"Ζημιά (flags)"
+	}
+
+	"Rumble effect"
+	{
+		"el"		"Εφέ δονήσεων"
+	}
+
+	"Decapitates"
+	{
+		"el"		"Μπορεί να αποκεφαλίσει"
+	}
+
+	"Refire delay"
+	{
+		"el"		"Αναβολή μεταξύ των πυροβολισμών"
+	}
+
+	"Weapon idle time"
+	{
+		"el"		"Χρόνος αδρανούς λειτουργίας όπλου"
+	}
+
+	"AttrTrue"
+	{
+		"el"		"Ναι"
+	}
+
+	"AttrFalse"
+	{
+		"el"		"Όχι"
+	}
+}

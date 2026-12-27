@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"it"		"<{olive}Orda{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"it"		"{red}Non sono rimasti comuni infetti{default}!"
+	}
+
+	"CommonRemaining"
+	{
+		"it"		"Infetti comuni: {red}%i{default}"
+	}
+
+	"FiniteEventStarted"
+	{
+		"it"		"{blue}Orda limitata{default}: {olive}%i{default} CI. Spingi avanti o aspetta che finisca!"
+	}
+}

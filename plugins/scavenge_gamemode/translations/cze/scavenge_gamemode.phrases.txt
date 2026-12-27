@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"cze"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"cze"		"Scavenge — Výběr režimu zakázaný"
+	}
+
+	"GameMode"
+	{
+		"cze"		"Tento příkaz je k dispozici pouze v Scavenge."
+	}
+
+	"MenuTitle"
+	{
+		"cze"		"Herní režim:"
+	}
+
+	"ModeNoSupported"
+	{
+		"cze"		"Hrací režim nepodporován"
+	}
+
+	"Error_InvalidMode"
+	{
+		"cze"		"Chyby: Neplatný herní režim"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"cze"		"Režim změněn na: {blue}{1}{default}"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"cze"		"Změnit režim hry → {1}?"
+	}
+
+	"VoteSpect"
+	{
+		"cze"		"Diváci nemohou hlasovat o počtu kol."
+	}
+
+	"VoteInProgress"
+	{
+		"cze"		"Hlasování už probíhá."
+	}
+
+	"MatchInProgress"
+	{
+		"cze"		"Nemůžete začít hlasovat během zápasu."
+	}
+
+	"Usage"
+	{
+		"cze"		"Použití:"
+	}
+
+	"NoAccess"
+	{
+		"cze"		"Nemáte přístup k tomuto příkazu."
+	}
+
+	"VotePassed"
+	{
+		"cze"		"Změna herního režimu…"
+	}
+}

@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{1} Šią komandą negalima naudoti iš serverio konsolės."
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{1} {green}Ši komanda išjungta{default}."
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"lt"		"{1} Prašau palaukti: {green}{2}{default} s."
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{1} {green}Nėra išgyvenusių{default}."
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"lt"		"{1} Naudojimas: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"lt"		"{1} Naudojimas: {green}{2}{default} <Išgyvenęs> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"lt"		"{1} {green}Negalėta rasti išgyvenusiojo{default}."
+	}
+
+	"InvalidIndex"
+	{
+		"lt"		"{green}Neįgalių išgyvenusiųjų skaičius{default}."
+	}
+
+	"InvalidName"
+	{
+		"lt"		"{green}Invalido palikuonių vardas{default}."
+	}
+
+	"RandomWarp"
+	{
+		"lt"		"{green}Teleportuokitės į atsitiktinį išgyvenusiojį{default}!"
+	}
+}

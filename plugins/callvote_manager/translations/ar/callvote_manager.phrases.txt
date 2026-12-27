@@ -1,0 +1,211 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ar"		"[{olive}CallVote{default}]"
+	}
+
+	"ValidClientOnly"
+	{
+		"ar"		"يمكن للاعبين فقط بدء التصويت."
+	}
+
+	"TryAgain"
+	{
+		"#format"	"{1:i}"
+		"ar"		"التصويت غير متاح حاول مرة أخرى في {1} s."
+	}
+
+	"ChangeDifficulty"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ar"		"{green}{1}{default} — تصويت: {olive}تغيير الصعوبة{default}: {green}{2}{default}"
+	}
+
+	"ChangeMission"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ar"		"{green}{1}{default} — تصويت: {olive}تغيير الحملة{default}: {green}{2}{default}"
+	}
+
+	"ChangeChapter"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ar"		"{green}{1}{default} — تصويت: {olive}تغيير الفصل{default}: {green}{2}{default}"
+	}
+
+	"ChangeAllTalk"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"ar"		"{green}{1}{default} بدأ التصويت على {olive}{2}{default}: {green}{3}{default}"
+	}
+
+	"VoteDisabled"
+	{
+		"ar"		"{red}هذا النوع من التصويت معطل{default}."
+	}
+
+	"SourceTVKick"
+	{
+		"ar"		"{olive}SourceTV{default}: {red}لا يمكن إزالة هذا الروبوت من الخادم{default}."
+	}
+
+	"BotKick"
+	{
+		"ar"		"{red}لا يمكنك إزالة الروبوتات من الخادم{default}."
+	}
+
+	"KickSelf"
+	{
+		"ar"		"{red}لا يمكنك طرد نفسك{default}."
+	}
+
+	"KickDifferentTeam"
+	{
+		"ar"		"{red}يمكنك التصويت فقط لإزالة لاعب من فريقك{default}."
+	}
+
+	"Immunity"
+	{
+		"ar"		"{red}لا يمكنك إزالة هذا اللاعب من الخادم{default}."
+	}
+
+	"ImmunityTarget"
+	{
+		"#format"	"{1:N}"
+		"ar"		"{1} — {red}حاولت إزالتك من الخادم{default}."
+	}
+
+	"SpecVote"
+	{
+		"ar"		"{olive}لا يمكن للمشاهدين أن يبدأوا التصويت{default}."
+	}
+
+	"SameDifficulty"
+	{
+		"ar"		"الصعوبة وضعت بالفعل إلى هذا المستوى"
+	}
+
+	"VoteCastAnon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ar"		"{olive}{1}{default}: {2}"
+	}
+
+	"VoteCast"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"ar"		"{green}{1}{default} ({olive}{2}{default}): {3}"
+	}
+
+	"InvalidTarget"
+	{
+		"ar"		"لاعب غير صالح تم اختياره للإزالة"
+	}
+
+	"VoteNotAllowedInGameMode"
+	{
+		"ar"		"هذا التصويت معطل في وضع اللعبة"
+	}
+
+	"KickVote"
+	{
+		"#format"	"{1:N},{2:N}"
+		"ar"		"{green}{1}{default} — تصويت: {olive}طرد:{default} {green}{2}{default}"
+	}
+
+	"RestartVote"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ar"		"{green}{1}{default} — تصويت: {olive}{2}{default}"
+	}
+
+	"LobbyVote"
+	{
+		"#format"	"{1:N}"
+		"ar"		"{green}{1}{default} — تصويت: {olive}عودوا إلى الردهة{default}"
+	}
+
+	"AllTalkLabel"
+	{
+		"ar"		"AllTalk (مفعّل / معطّل)"
+	}
+
+	"StateEnabled"
+	{
+		"ar"		"مفعّل"
+	}
+
+	"StateDisabled"
+	{
+		"ar"		"معطّل"
+	}
+
+	"RestartCampaignLabel"
+	{
+		"ar"		"إعادة تشغيل الحملة"
+	}
+
+	"RestartRoundLabel"
+	{
+		"ar"		"إعادة بدء الجولة"
+	}
+
+	"RestartChapterLabel"
+	{
+		"ar"		"إعادة تشغيل الفصل"
+	}
+
+	"RestartGameLabel"
+	{
+		"ar"		"إعادة تشغيل اللعبة"
+	}
+
+	"TeamSurvivor"
+	{
+		"ar"		"ناجية"
+	}
+
+	"TeamInfected"
+	{
+		"ar"		"المصابون"
+	}
+
+	"TeamSpectator"
+	{
+		"ar"		"مشاهد"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ar"		"{1} | وضع التثبيت: {2} | إصدار API: {3}"
+	}
+
+	"LocalizerStart"
+	{
+		"ar"		"تحويل ملفات اللغة…"
+	}
+
+	"LocalizerWait"
+	{
+		"ar"		"الخادم قد يتجمد لفترة وجيزة."
+	}
+
+	"LocalizerOnce"
+	{
+		"ar"		"هذا يحدث مرة واحدة فقط."
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"ar"		"الملفات التي يجب معالجتها: {1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"ar"		"تم فك تشفيرها [{1}/{2}]: {3}"
+	}
+}

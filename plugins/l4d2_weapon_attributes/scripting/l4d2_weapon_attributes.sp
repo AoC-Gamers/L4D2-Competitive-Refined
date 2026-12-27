@@ -221,7 +221,7 @@ public Plugin myinfo =
 {
     name = "L4D2 Weapon Attributes",
     author = "Jahze, A1m`, Forgetest",
-    version = "3.1.6",
+    version = "3.1.7",
     description = "Allowing tweaking of the attributes of all weapons"
 };
 

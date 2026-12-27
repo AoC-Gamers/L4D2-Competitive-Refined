@@ -1,0 +1,57 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"[{olive}!{default}]"
+	}
+
+	"Usage"
+	{
+		"th"		"{blue}วิธีใช้{default}"
+	}
+
+	"NoSnoop"
+	{
+		"th"		"Tank — {red}อย่าสอดส่องทีมอื่น{default}!"
+	}
+
+	"BecomeSpectator"
+	{
+		"th"		"{teamcolor}%N{default} → ผู้ชม!"
+	}
+
+	"WhileCapped"
+	{
+		"th"		"{red}คุณไม่สามารถเปลี่ยนไปยังโหมดผู้ชมในขณะที่ติด{default}!"
+	}
+
+	"FixBot"
+	{
+		"th"		"{teamcolor}%N{default} — ปรับจํานวนบอท"
+	}
+
+	"FixBotConsole"
+	{
+		"th"		"คอนโซล: {red}ปรับจํานวนบอท{default}"
+	}
+
+	"ValidTeams"
+	{
+		"th"		"ทีม: %d = ผู้ชม, %d = ผู้รอดชีวิต, %d = ผู้ติดเชื้อ"
+	}
+
+	"CouldNotSwitched"
+	{
+		"th"		"{teamcolor}%N{default} — ไม่สามารถเปลี่ยนทีมได้ ทีมเต็มหรือไม่มีบอทที่จะเปลี่ยน."
+	}
+
+	"SwapTargets"
+	{
+		"th"		"<ผู้เล่น1> <ผู้เล่น2> ... <ผู้เล่นN>"
+	}
+
+	"SwapTeam"
+	{
+		"th"		"<เลขทีม>"
+	}
+}

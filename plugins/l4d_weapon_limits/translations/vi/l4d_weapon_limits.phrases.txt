@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"vi"		"{default}[{olive}Vũ khí · Tối đa{default}]"
+	}
+
+	"Full"
+	{
+		"vi"		"Đạt đến giới hạn nhóm vũ khí: {green}%d{default}!"
+	}
+}

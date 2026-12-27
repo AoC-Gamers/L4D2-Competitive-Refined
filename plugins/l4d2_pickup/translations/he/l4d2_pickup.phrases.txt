@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"SwitchOff"
+	{
+		"he"		"{blue}[{default}ItemSwitch{blue}] {default}לחולל על נשק קרב ממוקם: {blue}כבוי"
+	}
+
+	"SwitchOn"
+	{
+		"he"		"{blue}[{default}ItemSwitch{blue}] {default}לחולל על נשק קרב ממוקם: {blue}פעיל"
+	}
+}

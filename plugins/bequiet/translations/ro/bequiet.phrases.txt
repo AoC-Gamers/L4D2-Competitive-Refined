@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"SurvivorSay"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ro"		"{default}(Supravieţuitor) {blue}{1} {default}: {2}"
+	}
+
+	"InfectedSay"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ro"		"{default}(Infectați) {red}{1} {default}: {2}"
+	}
+}

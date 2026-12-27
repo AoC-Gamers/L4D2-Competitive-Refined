@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sv"		"{blue}[{default}Slots{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"sv"		"[Slots] Du måste vara med."
+	}
+
+	"LimitSlotsAbove"
+	{
+		"sv"		"Spelargräns (max): {olive}%i{default}."
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"sv"		"{olive}{1}{default} — Spelargräns: {blue}{2}{default}"
+	}
+
+	"RequiredPlayers"
+	{
+		"sv"		"Det måste finnas plats för det antal spelare som krävs."
+	}
+
+	"SlotsUsage"
+	{
+		"sv"		"Användning: {olive}!slots{default} <{olive}Antal{default}> {blue}|{default} Exempel: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"sv"		"Tittarna får inte rösta."
+	}
+
+	"LimitSlots"
+	{
+		"sv"		"Spelargräns → %s?"
+	}
+
+	"CannotBeStarted"
+	{
+		"sv"		"Omröstning är för närvarande inte tillgänglig."
+	}
+
+	"LimitingSlots"
+	{
+		"sv"		"Spelargräns…"
+	}
+}

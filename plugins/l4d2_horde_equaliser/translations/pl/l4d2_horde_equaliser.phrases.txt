@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"pl"		"<{olive}Horda{default}>"
+	}
+
+	"NoCommonRemaining"
+	{
+		"pl"		"{red}Nie zostało żadnych zakażonych{default}!"
+	}
+
+	"CommonRemaining"
+	{
+		"pl"		"Zwykli zarażeni: {red}%i{default}"
+	}
+
+	"FiniteEventStarted"
+	{
+		"pl"		"{blue}Ograniczona horda{default}: {olive}%i{default} CI. Przesunąć do przodu lub poczekać aż się skończy!"
+	}
+}

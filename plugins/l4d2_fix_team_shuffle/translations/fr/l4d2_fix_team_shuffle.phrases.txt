@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fr"		"[{olive}!{default}]"
+	}
+
+	"WrongTeamDuringOrganization"
+	{
+		"fr"		"{green}Des équipes sont formées{default}. Restez en mode spectateur."
+	}
+
+	"TeamsOrganizationFinished"
+	{
+		"fr"		"{green}Le temps d'organiser les équipes est écoulé{default}."
+	}
+
+	"WaitingForSurvivorsList"
+	{
+		"fr"		"Les joueurs manquants ({blue}Survivants{default}): {blue}%s{default}."
+	}
+
+	"WaitingForInfectedList"
+	{
+		"fr"		"Les joueurs manquants ({red}Infectés{default}): {red}%s{default}."
+	}
+
+	"MissingSurvivorsAfterOrganization"
+	{
+		"fr"		"Les joueurs manquent toujours ({blue}Survivants{default}): {blue}%s{default}."
+	}
+
+	"MissingInfectedAfterOrganization"
+	{
+		"fr"		"Les joueurs manquent toujours ({red}Infectés{default}): {red}%s{default}."
+	}
+}

@@ -1,0 +1,62 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"tr"		"Scavenge — Oylama (Tur): Kapalı"
+	}
+
+	"IsScavengeMode"
+	{
+		"tr"		"Bu komut sadece Scavenge."
+	}
+
+	"RoundsEquals"
+	{
+		"tr"		"Tur ×: %d"
+	}
+
+	"GameMode"
+	{
+		"tr"		"Bu komut sadece Scavenge."
+	}
+
+	"InvalidRounds"
+	{
+		"tr"		"Geçersiz atış sayısı (1, 3, 5)."
+	}
+
+	"VoteSpect"
+	{
+		"tr"		"Seyirciler tur sayısına oy veremezler."
+	}
+
+	"VoteInProgress"
+	{
+		"tr"		"Oylama zaten devam ediyor."
+	}
+
+	"MatchInProgress"
+	{
+		"tr"		"Maç sırasında oylamayı başlatamazsınız."
+	}
+
+	"Question"
+	{
+		"tr"		"Mermi sayısını değiştirin → %d?"
+	}
+
+	"VotePassed"
+	{
+		"tr"		"Top sayısını değiştirmek…"
+	}
+
+	"MatchRestarted"
+	{
+		"tr"		"Maç yeniden başlıyor: {blue}%d{default}"
+	}
+}

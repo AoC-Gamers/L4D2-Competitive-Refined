@@ -1,0 +1,29 @@
+"Phrases"
+{
+	"BhopAll"
+	{
+		"ar"		"BHop: مسموح للجميع!"
+	}
+
+	"SurvivorsAllowed"
+	{
+		"ar"		"BHop (الناجون): مفعّل"
+	}
+
+	"SurvivorsBlocked"
+	{
+		"ar"		"BHop (الناجون): معطّل"
+	}
+
+	"InfectedAllowed"
+	{
+		"#format"	"{1:s}"
+		"ar"		"[المصابون] BHop ({1}): مفعّل"
+	}
+
+	"InfectedBlocked"
+	{
+		"#format"	"{1:s}"
+		"ar"		"[المصابون] BHop ({1}): معطّل"
+	}
+}

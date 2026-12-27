@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"lv"		"Jums nav piekļuves šai pavēlei."
+	}
+
+	"AttributesUsage"
+	{
+		"lv"		"Lietošana: sm_weapon_attributes [Ierocis]."
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{blue}[{default}Melee · {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"lv"		"{blue}[{default}Ierocis · {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"lv"		"Nelikumīgs ieroča nosaukums: {1}."
+	}
+
+	"Damage"
+	{
+		"lv"		"Bojājumi"
+	}
+
+	"Bullets"
+	{
+		"lv"		"Metas"
+	}
+
+	"Clip Size"
+	{
+		"lv"		"Aptveres ietilpība"
+	}
+
+	"Default Clip"
+	{
+		"lv"		"Standarta žurnāla lielums"
+	}
+
+	"Bucket"
+	{
+		"lv"		"Ieroča vieta"
+	}
+
+	"Tier"
+	{
+		"lv"		"Ierocis (Tier)"
+	}
+
+	"Max player speed"
+	{
+		"lv"		"Maksimālais spēlētāja ātrums"
+	}
+
+	"Spread per shot"
+	{
+		"lv"		"Izkliede / Šāviens"
+	}
+
+	"Max spread"
+	{
+		"lv"		"Izkliede (max)"
+	}
+
+	"Spread decay"
+	{
+		"lv"		"Izkliede ↓ / s"
+	}
+
+	"Min ducking spread"
+	{
+		"lv"		"Izkliede (min, pietupienā)"
+	}
+
+	"Min standing spread"
+	{
+		"lv"		"Izkliede (min, stāvus)"
+	}
+
+	"Min in air spread"
+	{
+		"lv"		"Izkliede (min, gaisā)"
+	}
+
+	"Max movement spread"
+	{
+		"lv"		"Izkliede (max, kustībā)"
+	}
+
+	"Penetration num layers"
+	{
+		"lv"		"Izplūdušu slāņu skaits"
+	}
+
+	"Penetration power"
+	{
+		"lv"		"Penetrācijas jauda"
+	}
+
+	"Penetration max dist"
+	{
+		"lv"		"Maksimālais ieplūdes attālums"
+	}
+
+	"Char penetration max dist"
+	{
+		"lv"		"Maksimālais ieplūdes attālums caur rakstzīmēm"
+	}
+
+	"Range"
+	{
+		"lv"		"Darbības rādiuss"
+	}
+
+	"Range modifier"
+	{
+		"lv"		"Darbības rādiuss (×)"
+	}
+
+	"Cycle time"
+	{
+		"lv"		"Laiks starp skatiem"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"lv"		"Izkliede ↕"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"lv"		"Izkliede ↔"
+	}
+
+	"Vertical punch"
+	{
+		"lv"		"Atsitiens ↕"
+	}
+
+	"Horizontal punch"
+	{
+		"lv"		"Atsitiens ↔"
+	}
+
+	"Gain range"
+	{
+		"lv"		"Darbības rādiuss (+)"
+	}
+
+	"Reload duration"
+	{
+		"lv"		"Pārlādēt · Laiks"
+	}
+
+	"Tank damage multiplier"
+	{
+		"lv"		"Tank · Šķidruma daudzgadu"
+	}
+
+	"Reload duration multiplier"
+	{
+		"lv"		"Pārkraušanas laika reizinātājs"
+	}
+
+	"Damage flags"
+	{
+		"lv"		"Bojājumi (flags)"
+	}
+
+	"Rumble effect"
+	{
+		"lv"		"Vibrācijas efekts"
+	}
+
+	"Decapitates"
+	{
+		"lv"		"Var nogalināt"
+	}
+
+	"Refire delay"
+	{
+		"lv"		"Aizkavēšanās starp skatiem"
+	}
+
+	"Weapon idle time"
+	{
+		"lv"		"Ieroču brīvais laiks"
+	}
+
+	"AttrTrue"
+	{
+		"lv"		"Jā"
+	}
+
+	"AttrFalse"
+	{
+		"lv"		"Nē"
+	}
+}

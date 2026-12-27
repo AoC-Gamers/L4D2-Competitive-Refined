@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"he"		"[{olive}!{default}]"
+	}
+
+	"WrongTeamDuringOrganization"
+	{
+		"he"		"{green}צוותים יוצרים{default}. הישאר במצב הצופה."
+	}
+
+	"TeamsOrganizationFinished"
+	{
+		"he"		"{green}הזמן לארגון צוותים נגמר{default}."
+	}
+
+	"WaitingForSurvivorsList"
+	{
+		"he"		"שחקנים חסרים ({blue}שורדים{default}): {blue}%s{default}."
+	}
+
+	"WaitingForInfectedList"
+	{
+		"he"		"שחקנים חסרים ({red}נגועים{default}): {red}%s{default}."
+	}
+
+	"MissingSurvivorsAfterOrganization"
+	{
+		"he"		"שחקנים עדיין נעדרים ({blue}שורדים{default}): {blue}%s{default}."
+	}
+
+	"MissingInfectedAfterOrganization"
+	{
+		"he"		"שחקנים עדיין נעדרים ({red}נגועים{default}): {red}%s{default}."
+	}
+}

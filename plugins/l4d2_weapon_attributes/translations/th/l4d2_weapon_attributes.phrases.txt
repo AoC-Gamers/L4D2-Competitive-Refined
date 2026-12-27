@@ -1,0 +1,210 @@
+"Phrases"
+{
+	"AttributesUnavailable"
+	{
+		"th"		"คุณไม่สามารถใช้คําสั่งนี้ได้."
+	}
+
+	"AttributesUsage"
+	{
+		"th"		"วิธีใช้: sm_weapon_attributes [อาวุธ]."
+	}
+
+	"MeleeStats"
+	{
+		"#format"	"{1:s}"
+		"th"		"{blue}[{default}Melee · {green}{1}{blue}]"
+	}
+
+	"WeaponStats"
+	{
+		"#format"	"{1:s}"
+		"th"		"{blue}[{default}อาวุธ · {green}{1}{blue}]"
+	}
+
+	"UnknownWeapon"
+	{
+		"#format"	"{1:s}"
+		"th"		"ชื่ออาวุธที่ไม่ถูกต้อง: {1}."
+	}
+
+	"Damage"
+	{
+		"th"		"ความเสียหาย"
+	}
+
+	"Bullets"
+	{
+		"th"		"กระสุน"
+	}
+
+	"Clip Size"
+	{
+		"th"		"ความจุแม็กกาซีน"
+	}
+
+	"Default Clip"
+	{
+		"th"		"ขนาดกระจกแบบปกติ"
+	}
+
+	"Bucket"
+	{
+		"th"		"ช่องอาวุธ"
+	}
+
+	"Tier"
+	{
+		"th"		"อาวุธ (Tier)"
+	}
+
+	"Max player speed"
+	{
+		"th"		"ความเร็วสูงสุดของผู้เล่น"
+	}
+
+	"Spread per shot"
+	{
+		"th"		"การกระจายกระสุน / ยิง"
+	}
+
+	"Max spread"
+	{
+		"th"		"การกระจายกระสุน (max)"
+	}
+
+	"Spread decay"
+	{
+		"th"		"การกระจายกระสุน ↓ / s"
+	}
+
+	"Min ducking spread"
+	{
+		"th"		"การกระจายกระสุน (min, ย่อตัว)"
+	}
+
+	"Min standing spread"
+	{
+		"th"		"การกระจายกระสุน (min, ยืน)"
+	}
+
+	"Min in air spread"
+	{
+		"th"		"การกระจายกระสุน (min, กลางอากาศ)"
+	}
+
+	"Max movement spread"
+	{
+		"th"		"การกระจายกระสุน (max, เคลื่อนที่)"
+	}
+
+	"Penetration num layers"
+	{
+		"th"		"จํานวนชั้นที่ผ่าน"
+	}
+
+	"Penetration power"
+	{
+		"th"		"พลังการเจาะ"
+	}
+
+	"Penetration max dist"
+	{
+		"th"		"ระยะทางเจาะสูงสุด"
+	}
+
+	"Char penetration max dist"
+	{
+		"th"		"ระยะทางในการเจาะผ่านตัวอักษรสูงสุด"
+	}
+
+	"Range"
+	{
+		"th"		"ระยะยิง"
+	}
+
+	"Range modifier"
+	{
+		"th"		"ระยะยิง (×)"
+	}
+
+	"Cycle time"
+	{
+		"th"		"เวลาระหว่างการถ่าย"
+	}
+
+	"Pellet scatter pitch"
+	{
+		"th"		"การกระจายกระสุน ↕"
+	}
+
+	"Pellet scatter yaw"
+	{
+		"th"		"การกระจายกระสุน ↔"
+	}
+
+	"Vertical punch"
+	{
+		"th"		"แรงถีบ ↕"
+	}
+
+	"Horizontal punch"
+	{
+		"th"		"แรงถีบ ↔"
+	}
+
+	"Gain range"
+	{
+		"th"		"ระยะยิง (+)"
+	}
+
+	"Reload duration"
+	{
+		"th"		"รีโหลด · เวลา"
+	}
+
+	"Tank damage multiplier"
+	{
+		"th"		"Tank · ตัวคูณความเสียหาย"
+	}
+
+	"Reload duration multiplier"
+	{
+		"th"		"เครื่องคูณเวลาลดใหม่"
+	}
+
+	"Damage flags"
+	{
+		"th"		"ความเสียหาย (flags)"
+	}
+
+	"Rumble effect"
+	{
+		"th"		"ผลการสั่นสะเทือน"
+	}
+
+	"Decapitates"
+	{
+		"th"		"สามารถตัดหัว"
+	}
+
+	"Refire delay"
+	{
+		"th"		"ความช้าระหว่างการยิง"
+	}
+
+	"Weapon idle time"
+	{
+		"th"		"เวลาหยุดใช้อาวุธ"
+	}
+
+	"AttrTrue"
+	{
+		"th"		"ใช่"
+	}
+
+	"AttrFalse"
+	{
+		"th"		"ไม่"
+	}
+}

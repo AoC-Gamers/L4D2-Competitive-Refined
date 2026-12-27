@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"lt"		"{red}[{default}Tank Rage{red}]{default}"
+	}
+
+	"SurvivorsRunBack"
+	{
+		"lt"		"Tank — Išgyvenę atsitraukia: {olive}%i{green}%%{default} → Valdymas ⏸: {olive}%0.1f {green}s{default}."
+	}
+}

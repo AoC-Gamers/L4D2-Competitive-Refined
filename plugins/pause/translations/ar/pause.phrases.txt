@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ar"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"ar"		"{olive}%N {default}— التحميل اكتمل"
+	}
+
+	"PauseCommand"
+	{
+		"ar"		"{olive}%N {blue}— توقف مؤقت{default}."
+	}
+
+	"PauseAction"
+	{
+		"ar"		"{red}توقف مؤقت"
+	}
+
+	"PauseDelay"
+	{
+		"ar"		"{blue}توقف مؤقت{default}: {olive}%d"
+	}
+
+	"ServerPaused"
+	{
+		"ar"		"{default}لقد أوقف الخادم اللعبة."
+	}
+
+	"ForcePause"
+	{
+		"ar"		"{green}توقف قسري {default}— {blue}Admin {default}({olive}%N{default})"
+	}
+
+	"UnpauseSurvivors"
+	{
+		"ar"		"{olive}%N%s{default} — {blue}%s{default}: جاهز."
+	}
+
+	"UnpauseInfected"
+	{
+		"ar"		"{olive}%N%s{default} — {red}%s{default}: جاهز."
+	}
+
+	"UnpauseInitiator"
+	{
+		"ar"		"{olive}%N {default}(طالب الإيقاف): {green}جاهز{default}."
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"ar"		"{olive}كلا الفريقين جاهزين{default}. {green}ينتظر تأكيد الإدارة{default}."
+	}
+
+	"UnreadySurvivors"
+	{
+		"ar"		"{olive}%N%s{default} — {blue}%s{default}: غير جاهز."
+	}
+
+	"UnreadyInfected"
+	{
+		"ar"		"{olive}%N%s{default} — {red}%s{default}: غير جاهز."
+	}
+
+	"UnreadyInitiator"
+	{
+		"ar"		"{olive}%N {default}(طالب الإيقاف): {green}غير جاهز{default}."
+	}
+
+	"AsInitiator"
+	{
+		"ar"		" {default}({green}طالب الإيقاف{default})"
+	}
+
+	"ServerResume"
+	{
+		"ar"		"{default}الخادم — استئناف اللعب."
+	}
+
+	"ForceUnpause"
+	{
+		"ar"		"{olive}%N {default}— استئناف اللعب."
+	}
+
+	"PauseLimit"
+	{
+		"ar"		"لقد استخدمت كل استراحة."
+	}
+
+	"PauseDeferred"
+	{
+		"ar"		"{red}ستتوقف اللعبة مؤقتًا بعد مساعدة الناجي على النهوض."
+	}
+
+	"PausePreventSpawn"
+	{
+		"ar"		"{red}توقف مؤقت{default} — Spawn: معطّل."
+	}
+
+	"PanelShow"
+	{
+		"ar"		"{blue}تم تفعيل اللوحة.{default}"
+	}
+
+	"PanelHide"
+	{
+		"ar"		"{red}تم تعطيل اللوحة.{default}"
+	}
+
+	"PanelSlots"
+	{
+		"ar"		"▸ الخادم: %s\n▸ الخانات: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"ar"		"▸ %d/%m/%Y - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"ar"		"▸ جاهزية الفرق"
+	}
+
+	"RequireAdmin"
+	{
+		"ar"		"->0. يمكن للمسؤول فقط استئناف اللعب"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"ar"		"->1. الناجون: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"ar"		"->1. الناجون: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"ar"		"->2. المصابون: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"ar"		"->2. المصابون: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"ar"		"->0. طالب الإيقاف: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"ar"		"->0. طالب الإيقاف: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"ar"		"▸ الخادم · توقف مؤقت"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"ar"		"▸ توقف قسري → %s (Admin)"
+	}
+
+	"InitiatorPause"
+	{
+		"ar"		"▸ طالب الإيقاف → %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"ar"		"▸ المدة: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"ar"		"إلغاء: {olive}!unready{default}"
+	}
+
+	"GameisLive"
+	{
+		"ar"		"عاد اللعب!"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"ar"		"{blue}استئناف اللعب خلال{default}: {olive}%d{default}…"
+	}
+
+	"CountdownCancelled"
+	{
+		"ar"		"{olive}%N{default} — أُلغي العد التنازلي!"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"ar"		"لا يمكن للمشاهدين أن يبدأوا التصويت."
+	}
+
+	"CallvoteNoExploit"
+	{
+		"ar"		"لقد غيرت الفرق الان انتظر بضع ثواني قبل التصويت."
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"ar"		"لا يمكنك إزالة المسؤولين من الخادم."
+	}
+
+	"PanelPlayers"
+	{
+		"ar"		"▸ الخادم: %s\n▸ اللاعبون: %d"
+	}
+
+	"PanelConfig"
+	{
+		"ar"		"▸ Config: %s"
+	}
+
+	"PanelResuming"
+	{
+		"ar"		"▸ استئناف اللعب خلال: %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"ar"		"الناجون"
+	}
+
+	"SideInfected"
+	{
+		"ar"		"المصابون"
+	}
+
+	"SideSpectator"
+	{
+		"ar"		"مشاهد"
+	}
+
+	"SideUnassigned"
+	{
+		"ar"		"غير مخصص"
+	}
+}

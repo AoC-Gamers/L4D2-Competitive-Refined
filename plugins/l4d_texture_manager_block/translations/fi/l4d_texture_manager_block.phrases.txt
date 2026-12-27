@@ -1,0 +1,28 @@
+"Phrases"
+{
+	"MathackNotice"
+	{
+		"#format"	"{1:s}"
+		"fi"		"{green}[{default}Mathack Detector{green}] {lightgreen}{1} {default}— Poistettu huijauksesta (mathack)!"
+	}
+
+	"MathackKick"
+	{
+		"fi"		"Poistettu huijauksesta."
+	}
+
+	"TextureMissing"
+	{
+		"fi"		"Puuttuva asiakasmuuttuja: mat_texture_list."
+	}
+
+	"TextureInvalid"
+	{
+		"fi"		"Palautettu virheellinen arvo mat_texture_list."
+	}
+
+	"TextureProtected"
+	{
+		"fi"		"Asiakkaanne estää kyselyt mat_texture_list."
+	}
+}

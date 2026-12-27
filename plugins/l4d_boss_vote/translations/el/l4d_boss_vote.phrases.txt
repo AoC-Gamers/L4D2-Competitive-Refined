@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"el"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"el"		"Tank/Witch — Η ψηφοφορία δεν είναι διαθέσιμη σε αυτόν τον χάρτη."
+	}
+
+	"Available"
+	{
+		"el"		"Tank/Witch — Η ψηφοφορία είναι διαθέσιμη μόνο πριν από την έναρξη του γύρου (ReadyUp)."
+	}
+
+	"FirstRound"
+	{
+		"el"		"Tank/Witch — Η ψηφοφορία είναι διαθέσιμη μόνο στον πρώτο γύρο του χάρτη."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"el"		"Tank/Witch — Οι θεατές δεν μπορούν να ψηφίσουν."
+	}
+
+	"CannotBeCalled"
+	{
+		"el"		"Tank/Witch — Η ψηφοφορία δεν είναι διαθέσιμη αυτή τη στιγμή."
+	}
+
+	"Usage"
+	{
+		"el"		"Χρήση: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"el"		"{default}\"{blue}0{default}\" = {olive}Ανενεργό{default}, \"{blue}-1{default}\" = {olive}Χωρίς αλλαγή{default}."
+	}
+
+	"Invalid"
+	{
+		"el"		"{olive}Άκυρα ποσοστά{default}."
+	}
+
+	"TankStatic"
+	{
+		"el"		"Tank — Το σημείο εμφάνισης είναι σταθερό σε αυτόν τον χάρτη."
+	}
+
+	"WitchStatic"
+	{
+		"el"		"Witch — Το σημείο εμφάνισης είναι σταθερό σε αυτόν τον χάρτη."
+	}
+
+	"TankBanned"
+	{
+		"el"		"Tank — {blue}Αυτό το ποσοστό δεν επιτρέπεται{default}."
+	}
+
+	"WitchBanned"
+	{
+		"el"		"Witch — {blue}Αυτό το ποσοστό δεν επιτρέπεται{default}."
+	}
+
+	"SetBosses"
+	{
+		"el"		"Σημεία εμφάνισης — Tank: %s, Witch: %s?"
+	}
+
+	"SetTank"
+	{
+		"el"		"Σημεία εμφάνισης — Tank: %s, Witch: Ανενεργό?"
+	}
+
+	"SetOnlyTank"
+	{
+		"el"		"Σημείο εμφάνισης — Tank: %s?"
+	}
+
+	"SetWitch"
+	{
+		"el"		"Σημεία εμφάνισης — Tank: Ανενεργό, Witch: %s?"
+	}
+
+	"SetOnlyWitch"
+	{
+		"el"		"Σημείο εμφάνισης — Witch: %s?"
+	}
+
+	"SetBossesDisabled"
+	{
+		"el"		"Απενεργοποίηση (Tank/Witch)?"
+	}
+
+	"SetTankDisabled"
+	{
+		"el"		"Απενεργοποίηση (Tank)?"
+	}
+
+	"SetWitchDisabled"
+	{
+		"el"		"Απενεργοποίηση (Witch)?"
+	}
+
+	"OnlyReadyUp"
+	{
+		"el"		"Η ψηφοφορία είναι διαθέσιμη μόνο πριν από την έναρξη του γύρου (ReadyUp)."
+	}
+
+	"SettingBoss"
+	{
+		"el"		"Tank/Witch — Σημεία εμφάνισης…"
+	}
+
+	"SettingTank"
+	{
+		"el"		"Tank — Σημείο εμφάνισης…"
+	}
+
+	"SettingWitch"
+	{
+		"el"		"Witch — Σημείο εμφάνισης…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"el"		"Tank/Witch — Ανενεργό…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"el"		"Η εντολή δεν είναι διαθέσιμη σε αυτόν τον χάρτη."
+	}
+
+	"TankSpawnStatic"
+	{
+		"el"		"Tank — Το σημείο εμφάνισης είναι σταθερό σε αυτόν τον χάρτη."
+	}
+
+	"PercentageInvalid"
+	{
+		"el"		"{blue}Άκυρο ποσοστό{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"el"		"{blue}Αυτό το ποσοστό δεν επιτρέπεται{default}."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"el"		"Tank — Σημείο εμφάνισης: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"el"		"Witch — Το σημείο εμφάνισης είναι σταθερό σε αυτόν τον χάρτη."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"el"		"Witch — Σημείο εμφάνισης: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"VoteInGame"
+	{
+		"el"		"[Boss Vote] Χρησιμοποιήστε αυτή την εντολή στο παιχνίδι."
+	}
+}

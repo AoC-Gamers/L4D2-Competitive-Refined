@@ -1,0 +1,39 @@
+"Phrases"
+{
+	"WelcomeServer"
+	{
+		"#format"	"{1:s}"
+		"fi"		"/| --> Tervetuloa {1} <--"
+	}
+
+	"SoundsChecked"
+	{
+		"fi"		"| Äänitiedostot on tarkistettu."
+	}
+
+	"FairPlay"
+	{
+		"fi"		"| Pelaa reilusti."
+	}
+
+	"EnjoyStay"
+	{
+		"fi"		"| Nauti pelistä!"
+	}
+
+	"CheckEveryone"
+	{
+		"fi"		"Tarkistan kaikkien pelaajien tiedot!"
+	}
+
+	"CheckPlayer"
+	{
+		"#format"	"{1:N},{2:d}"
+		"fi"		"Pelaajan tiedostojen tarkistaminen: {1} ({2})"
+	}
+
+	"SoundMServer"
+	{
+		"fi"		"Palvelimella suojattu SoundM"
+	}
+}

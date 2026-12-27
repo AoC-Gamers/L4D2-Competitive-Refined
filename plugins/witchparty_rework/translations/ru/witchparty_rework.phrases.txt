@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ru"		"[{olive}WitchParty{default}]"
+	}
+
+	"HealthLimitReached"
+	{
+		"ru"		"Вы достигли предела здоровья."
+	}
+
+	"Health"
+	{
+		"ru"		"Бонус здоровья: [{blue}+%d{default}] Постоянное + [{blue}+%d{default}] Временное"
+	}
+
+	"Incapacitated"
+	{
+		"ru"		"{red}Incap{default} → Witch ×{red}%d{default}"
+	}
+
+	"AllWitchesKilled"
+	{
+		"ru"		"Witch — Все устранены."
+	}
+
+	"WitchSpawned"
+	{
+		"ru"		"Witch — В игре."
+	}
+
+	"TankSpawned"
+	{
+		"ru"		"Tank — В игре. Witch — {red}Все устранены{default}."
+	}
+}

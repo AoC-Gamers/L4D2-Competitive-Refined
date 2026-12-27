@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"ru"		"[MI] MapInfo: Недоступно."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"ru"		"[MI] Обновлено: {1}."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"ru"		"[MI] Невозможно сохранить: {1}."
+	}
+
+	"PositionInGame"
+	{
+		"ru"		"Эта команда сохраняет ваше местоположение."
+	}
+
+	"PointLocation"
+	{
+		"ru"		"[MI] Зайдите в аптеку и укажите местоположение: start_point / end_point"
+	}
+
+	"StartDistance"
+	{
+		"ru"		"[MI] Переместите несколько шагов от аптечки и повторить команду, чтобы установить расстояние (start_dist)."
+	}
+
+	"EndDistance"
+	{
+		"ru"		"[MI] Иди в самую дальнюю точку в безопасной комнате и повторить команду установить расстояние (end_dist)."
+	}
+
+	"PointType"
+	{
+		"ru"		"Укажите тип местоположения: start_point, end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"ru"		"[MI] Иди в самую дальнюю точку в безопасной комнате и повторить команду установить расстояние (start_extra_dist)."
+	}
+}

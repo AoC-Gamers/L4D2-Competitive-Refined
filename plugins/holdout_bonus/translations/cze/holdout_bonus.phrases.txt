@@ -1,0 +1,43 @@
+"Phrases"
+{
+	"HoldoutStart"
+	{
+		"#format"	"{1:i},{2:i}"
+		"cze"		"{default}Holdout — Akce zahájena (Bonus: {green}{1}{default} / {olive}{2}{default} s)"
+	}
+
+	"HoldoutTotal"
+	{
+		"#format"	"{1:i},{2:i}"
+		"cze"		"{default}Holdout — Bonus: {green}{1}{default}/{olive}{2}{default}."
+	}
+
+	"NoHoldout"
+	{
+		"cze"		"Holdout: Žádná událost v tomto kole."
+	}
+
+	"HoldoutRunning"
+	{
+		"#format"	"{1:i},{2:i},{3:i},{4:i}"
+		"cze"		"{green}{1}{default}/{olive}{2}{default} [{green}{3}{default}/{olive}{4}{default} s]."
+	}
+
+	"HoldoutOver"
+	{
+		"#format"	"{1:i},{2:i}"
+		"cze"		"{green}{1}{default}/{olive}{2}{default} [Událost ukončena]."
+	}
+
+	"HoldoutPending"
+	{
+		"#format"	"{1:i},{2:i}"
+		"cze"		"{green}{1}{default}/{olive}{2}{default} [Ještě jsem nezačal]."
+	}
+
+	"HoldoutStatus"
+	{
+		"#format"	"{1:s}"
+		"cze"		"Holdout — Bonus: {1}"
+	}
+}

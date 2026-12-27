@@ -1,0 +1,26 @@
+"Phrases"
+{
+	"LadderSpeed"
+	{
+		"#format"	"{1:N},{2:s}"
+		"nl"		"{1} ({2}) — Probeer een ladder-snelheidsfout te exploiteren."
+	}
+
+	"FallDamage"
+	{
+		"#format"	"{1:N},{2:s}"
+		"nl"		"{1} ({2}) — Vermoedelijk gebruik van een insect om valschade te voorkomen."
+	}
+
+	"HealthBoost"
+	{
+		"#format"	"{1:N},{2:s}"
+		"nl"		"{1} ({2}) — Poging om een bug te gebruiken om gezondheid te krijgen."
+	}
+
+	"LadderReload"
+	{
+		"#format"	"{1:N},{2:s}"
+		"nl"		"{1} ({2}) — Poging om een bug te gebruiken om een ladder te herladen."
+	}
+}

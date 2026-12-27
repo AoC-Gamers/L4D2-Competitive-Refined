@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"bg"		"[{olive}!{default}]"
+	}
+
+	"WrongTeamDuringOrganization"
+	{
+		"bg"		"{green}Създават се екипи{default}. Останете в режим на зрител."
+	}
+
+	"TeamsOrganizationFinished"
+	{
+		"bg"		"{green}Времето за организиране на екипи изтече{default}."
+	}
+
+	"WaitingForSurvivorsList"
+	{
+		"bg"		"Липсващи играчи ({blue}Оцелели{default}): {blue}%s{default}."
+	}
+
+	"WaitingForInfectedList"
+	{
+		"bg"		"Липсващи играчи ({red}Заразени{default}): {red}%s{default}."
+	}
+
+	"MissingSurvivorsAfterOrganization"
+	{
+		"bg"		"Играчите все още липсват ({blue}Оцелели{default}): {blue}%s{default}."
+	}
+
+	"MissingInfectedAfterOrganization"
+	{
+		"bg"		"Играчите все още липсват ({red}Заразени{default}): {red}%s{default}."
+	}
+}

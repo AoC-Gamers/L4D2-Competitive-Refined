@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{1} Bu komut sunucu konsolundan kullanılamaz."
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{1} {green}Bu komut devre dışı{default}."
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"tr"		"{1} Lütfen bekleyin: {green}{2}{default} s."
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{1} {green}Hayatta kalan bulunamadı{default}."
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"tr"		"{1} Kullanım: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"tr"		"{1} Kullanım: {green}{2}{default} <Hayatta kalmış> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"tr"		"{1} {green}Hayatta kalan bulunamadı{default}."
+	}
+
+	"InvalidIndex"
+	{
+		"tr"		"{green}Geçersiz hayatta kalan kişi numarası{default}."
+	}
+
+	"InvalidName"
+	{
+		"tr"		"{green}Geçersiz hayatta kalan kişinin adı{default}."
+	}
+
+	"RandomWarp"
+	{
+		"tr"		"{green}Rastgele kurtulan birine ışınlan{default}!"
+	}
+}

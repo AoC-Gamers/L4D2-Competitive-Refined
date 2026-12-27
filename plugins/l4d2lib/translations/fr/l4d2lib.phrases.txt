@@ -1,0 +1,49 @@
+"Phrases"
+{
+	"MapInfoUnavailable"
+	{
+		"fr"		"[MI] MapInfo: Pas disponible."
+	}
+
+	"MapInfoSaved"
+	{
+		"#format"	"{1:s}"
+		"fr"		"[MI] Mise à jour: {1}."
+	}
+
+	"MapInfoWriteError"
+	{
+		"#format"	"{1:s}"
+		"fr"		"[MI] Impossible de sauvegarder: {1}."
+	}
+
+	"PositionInGame"
+	{
+		"fr"		"Cette commande sauvegarde votre position."
+	}
+
+	"PointLocation"
+	{
+		"fr"		"[MI] Allez aux trousses de premiers secours et spécifiez le type d'emplacement: start_point / end_point"
+	}
+
+	"StartDistance"
+	{
+		"fr"		"[MI] Déplacez-vous à quelques pas des trousses de premiers secours et répétez la commande pour régler la distance (start_dist)."
+	}
+
+	"EndDistance"
+	{
+		"fr"		"[MI] Allez au point le plus éloigné de la salle sûre et répétez la commande pour régler la distance (end_dist)."
+	}
+
+	"PointType"
+	{
+		"fr"		"Spécifier le type de localisation: start_point, end_point"
+	}
+
+	"ExtraDistance"
+	{
+		"fr"		"[MI] Allez au point le plus éloigné de la salle sûre et répétez la commande pour régler la distance (start_extra_dist)."
+	}
+}

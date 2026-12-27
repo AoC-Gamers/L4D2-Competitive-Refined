@@ -1,0 +1,34 @@
+"Phrases"
+{
+	"CoopSlot"
+	{
+		"#format"	"{1:d},{2:d}"
+		"th"		"[Tankifier] Coop · Tank #{1} | ขั้นต่ํา: {2}"
+	}
+
+	"NoCoopDecision"
+	{
+		"th"		"[Tankifier] Coop · Tank — ไม่มีการตัดสินใจ"
+	}
+
+	"ProfilerUsage"
+	{
+		"th"		"[SM] วิธีใช้: sm_tank_witch_debug_profiler <การซ้ํา>"
+	}
+
+	"RulesReloaded"
+	{
+		"th"		"[Tankifier] กติกาการปรับใหม่ (flow)."
+	}
+
+	"RulesMissing"
+	{
+		"th"		"[Tankifier] Versus — ไม่มีกฎที่กําหนดเองติดตั้ง ตรวจสอบเส้นทางและบันทึกเซอร์เวอร์."
+	}
+
+	"CoopRoster"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:d},{9:d}"
+		"th"		"[Tankifier] ผู้เล่น {1}, อัตราการแสดง {2}. ต่อไป: {3}{4}{5} (หลังจาก Tank {6}{7}{8}), ขั้นต่ํา: {9}"
+	}
+}

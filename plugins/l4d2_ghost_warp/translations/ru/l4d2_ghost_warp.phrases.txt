@@ -1,0 +1,59 @@
+"Phrases"
+{
+	"ServerUnavailable"
+	{
+		"#format"	"{1:s}"
+		"ru"		"{1} Эта команда не может быть использована с серверной консоли."
+	}
+
+	"WarpDisabled"
+	{
+		"#format"	"{1:s}"
+		"ru"		"{1} {green}Эта команда отключена{default}."
+	}
+
+	"WarpDelay"
+	{
+		"#format"	"{1:s},{2:.01f}"
+		"ru"		"{1} Пожалуйста, подождите: {green}{2}{default} s."
+	}
+
+	"NoSurvivors"
+	{
+		"#format"	"{1:s}"
+		"ru"		"{1} {green}Никто не выжил{default}."
+	}
+
+	"IndexUsage"
+	{
+		"#format"	"{1:s},{2:s},{3:d}"
+		"ru"		"{1} Использование: {green}{2}{default} <1 - {3}>"
+	}
+
+	"NameUsage"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ru"		"{1} Использование: {green}{2}{default} <Выживший> "
+	}
+
+	"SurvivorNotFound"
+	{
+		"#format"	"{1:s}"
+		"ru"		"{1} {green}Выживший не найден{default}."
+	}
+
+	"InvalidIndex"
+	{
+		"ru"		"{green}Номер выжившего инвалида{default}."
+	}
+
+	"InvalidName"
+	{
+		"ru"		"{green}Имя недействительного выжившего{default}."
+	}
+
+	"RandomWarp"
+	{
+		"ru"		"{green}Телепортируйтесь к случайному выжившему{default}!"
+	}
+}

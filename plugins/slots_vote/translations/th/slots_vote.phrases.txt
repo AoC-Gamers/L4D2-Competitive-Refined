@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"{blue}[{default}Slots{blue}]{default}"
+	}
+
+	"NotConsoleVote"
+	{
+		"th"		"[Slots] คุณต้องอยู่ในเกม."
+	}
+
+	"LimitSlotsAbove"
+	{
+		"th"		"จำกัดผู้เล่น (max): {olive}%i{default}."
+	}
+
+	"LimitedSlotsTo"
+	{
+		"#format"	"{1:s},{2:i}"
+		"th"		"{olive}{1}{default} — จำกัดผู้เล่น: {blue}{2}{default}"
+	}
+
+	"RequiredPlayers"
+	{
+		"th"		"จำนวนสล็อตต้องไม่น้อยกว่าจำนวนผู้เล่นขั้นต่ำ."
+	}
+
+	"SlotsUsage"
+	{
+		"th"		"วิธีใช้: {olive}!slots{default} <{olive}จํานวน{default}> {blue}|{default} ตัวอย่าง: {olive}!slots 8{default}"
+	}
+
+	"Spectators"
+	{
+		"th"		"ผู้ชมไม่สามารถลงคะแนน."
+	}
+
+	"LimitSlots"
+	{
+		"th"		"จำกัดผู้เล่น → %s?"
+	}
+
+	"CannotBeStarted"
+	{
+		"th"		"การลงคะแนนไม่ได้ในขณะนี้."
+	}
+
+	"LimitingSlots"
+	{
+		"th"		"จำกัดผู้เล่น…"
+	}
+}

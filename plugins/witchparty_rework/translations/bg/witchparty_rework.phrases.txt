@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"bg"		"[{olive}WitchParty{default}]"
+	}
+
+	"HealthLimitReached"
+	{
+		"bg"		"Достигнали сте границата на здравето."
+	}
+
+	"Health"
+	{
+		"bg"		"Бонус здраве: [{blue}+%d{default}] Постоянно + [{blue}+%d{default}] Временно"
+	}
+
+	"Incapacitated"
+	{
+		"bg"		"{red}Incap{default} → Witch ×{red}%d{default}"
+	}
+
+	"AllWitchesKilled"
+	{
+		"bg"		"Witch — Всички елиминирани."
+	}
+
+	"WitchSpawned"
+	{
+		"bg"		"Witch — Появи се."
+	}
+
+	"TankSpawned"
+	{
+		"bg"		"Tank — Появи се. Witch — {red}Всички елиминирани{default}."
+	}
+}

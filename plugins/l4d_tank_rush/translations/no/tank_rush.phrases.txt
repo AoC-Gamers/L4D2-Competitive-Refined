@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"no"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"no"		"{red}Tank {default}— I spill. {olive}Avstandsvurdering pauser{default}!"
+	}
+
+	"unfreeze"
+	{
+		"no"		"{red}Tank {default}— Død. {olive}Avstandsvurdering gjenopptatt{default}!"
+	}
+
+	"saferoom"
+	{
+		"no"		"{red}Overlevende nådde det sikre rommet{default}. {olive}Avstandsvurdering gjenopptatt{default}!"
+	}
+}

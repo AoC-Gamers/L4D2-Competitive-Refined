@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"WitchBonus"
+	{
+		"#format"	"{1:d}"
+		"th"		"Witch — คะแนนที่ได้รับสําหรับการฆ่า: {olive}{1}{default}!"
+	}
+}

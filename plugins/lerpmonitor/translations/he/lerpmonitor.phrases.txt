@@ -1,0 +1,54 @@
+"Phrases"
+{
+	"LerpList"
+	{
+		"he"		"[!] Lerp — שחקנים:"
+	}
+
+	"EmptyList"
+	{
+		"he"		"הרשימה ריקה!"
+	}
+
+	"LerpKick"
+	{
+		"#format"	"{1:.01f},{2:.01f}"
+		"he"		"Lerp: ערך לא תקף (min: {1}, max: {2})"
+	}
+
+	"MovedForLerp"
+	{
+		"#format"	"{1:N},{2:.01f}"
+		"he"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}→ צופים (lerp {teamcolor}{2}{default})"
+	}
+
+	"LerpRange"
+	{
+		"#format"	"{1:.01f},{2:.01f}"
+		"he"		"{default}<{olive}Lerp{default}> ערך לא תקף (min: {teamcolor}{1}{default}, max: {teamcolor}{2}{default})"
+	}
+
+	"KickedForLerp"
+	{
+		"#format"	"{1:N},{2:.01f}"
+		"he"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}— הוסר מהשרת (lerp {teamcolor}{2}{default})"
+	}
+
+	"LerpChanges"
+	{
+		"#format"	"{1:N},{2:.01f},{3:.01f},{4:s},{5:d},{6:d}"
+		"he"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}@ {teamcolor}{2} {default}<== {green}{3} {default}[{4}{5}{default}/{6} {olive}שינויים]"
+	}
+
+	"MovedForChange"
+	{
+		"#format"	"{1:N}"
+		"he"		"{default}<{olive}Lerp{default}> {teamcolor}{1} {default}→ צופים (שינוי לא מורשה)!"
+	}
+
+	"RestoreLerp"
+	{
+		"#format"	"{1:.01f}"
+		"he"		"{default}<{olive}Lerp{default}> אתה לא יכול לשנות את זה במהלך המשחק. להחזיר את הערך הקודם: {teamcolor}{1}"
+	}
+}

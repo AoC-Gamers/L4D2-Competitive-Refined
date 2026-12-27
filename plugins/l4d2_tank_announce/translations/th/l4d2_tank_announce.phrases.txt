@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"th"		"{red}[{default}!{red}]"
+	}
+
+	"Spawned"
+	{
+		"th"		"{olive}Tank {default}— ปรากฏตัวแล้ว ({red}การควบคุม: %s{default})!"
+	}
+
+	"Spawned2"
+	{
+		"th"		"{olive}Tank {default}— ปรากฏตัวแล้ว ({red}การควบคุม: %N{default})!"
+	}
+}

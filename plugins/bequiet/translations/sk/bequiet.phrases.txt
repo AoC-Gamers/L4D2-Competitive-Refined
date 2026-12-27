@@ -1,0 +1,14 @@
+"Phrases"
+{
+	"SurvivorSay"
+	{
+		"#format"	"{1:N},{2:s}"
+		"sk"		"{default}(Preživší) {blue}{1} {default}: {2}"
+	}
+
+	"InfectedSay"
+	{
+		"#format"	"{1:N},{2:s}"
+		"sk"		"{default}(Nakazení) {red}{1} {default}: {2}"
+	}
+}

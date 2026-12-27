@@ -1,0 +1,12 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ru"		"{default}[{olive}Оружие · Максимальная{default}]"
+	}
+
+	"Full"
+	{
+		"ru"		"Ограничение группы оружия достигнуто: {green}%d{default}!"
+	}
+}

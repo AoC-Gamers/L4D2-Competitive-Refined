@@ -1,0 +1,128 @@
+"Phrases"
+{
+	"FirstReadyOnly"
+	{
+		"tr"		"{blue}[{green}Zone{blue}]{default}: Oylamayı yalnızca turun ilk ReadyUp aşamasında başlatabilirsin."
+	}
+
+	"VoteBusy"
+	{
+		"tr"		"Oylama şu anda mümkün değil. Birkaç saniye sonra tekrar deneyin."
+	}
+
+	"FullTeams"
+	{
+		"tr"		"{blue}[{green}Zone{blue}]{default}: Her iki takım da dolu olmalı."
+	}
+
+	"VoteExpired"
+	{
+		"tr"		"{blue}[{green}Zone{blue}]{default}: Oylama ReadyUp bitmeden kabul edilmedi."
+	}
+
+	"WelcomeHunters"
+	{
+		"tr"		"{blue}[{green}Zone{blue}]{default}: Hoş geldiniz {blue}Zone{green}Hunters{default}."
+	}
+
+	"ModeHint"
+	{
+		"tr"		"{blue}[{green}Zone{blue}]{default}: Sohbet sırasında silahlara oy ver: {olive}!mode{default}"
+	}
+
+	"HuntersTitle"
+	{
+		"tr"		"Hunters vs ???"
+	}
+
+	"WeaponQuestion"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Bu silahları hayatta kalanlara verin: {1}?"
+	}
+
+	"WeaponsSet"
+	{
+		"tr"		"Hayatta kalan silahlar seçildi!"
+	}
+
+	"MenuPump"
+	{
+		"tr"		"Pump Shotgun"
+	}
+
+	"VotePump"
+	{
+		"tr"		"Pump Shotguns"
+	}
+
+	"MenuChrome"
+	{
+		"tr"		"Chrome Shotgun"
+	}
+
+	"VoteChrome"
+	{
+		"tr"		"Chrome Shotguns"
+	}
+
+	"MenuUzi"
+	{
+		"tr"		"Uzi"
+	}
+
+	"VoteUzi"
+	{
+		"tr"		"Uzis"
+	}
+
+	"MenuSilenced"
+	{
+		"tr"		"Silenced Uzi"
+	}
+
+	"VoteSilenced"
+	{
+		"tr"		"Silenced Uzis"
+	}
+
+	"MenuScout"
+	{
+		"tr"		"Scout"
+	}
+
+	"VoteScout"
+	{
+		"tr"		"Scouts"
+	}
+
+	"MenuAWP"
+	{
+		"tr"		"AWP"
+	}
+
+	"VoteAWP"
+	{
+		"tr"		"AWPs"
+	}
+
+	"MenuGrenade"
+	{
+		"tr"		"El bombası fırlatıcı"
+	}
+
+	"VoteGrenade"
+	{
+		"tr"		"El bombası fırlatıcı"
+	}
+
+	"MenuDeagle"
+	{
+		"tr"		"Deagle"
+	}
+
+	"VoteDeagle"
+	{
+		"tr"		"Deagles"
+	}
+}

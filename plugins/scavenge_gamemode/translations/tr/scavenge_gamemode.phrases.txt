@@ -1,0 +1,74 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"tr"		"[{green}!{default}]"
+	}
+
+	"Disabled"
+	{
+		"tr"		"Scavenge — Mod seçimi etkisizleştirildi"
+	}
+
+	"GameMode"
+	{
+		"tr"		"Bu komut sadece Scavenge."
+	}
+
+	"MenuTitle"
+	{
+		"tr"		"Oyun modu:"
+	}
+
+	"ModeNoSupported"
+	{
+		"tr"		"Oyun modu desteklenmiyor"
+	}
+
+	"Error_InvalidMode"
+	{
+		"tr"		"Hata: Geçersiz oyun modu"
+	}
+
+	"ChangeMode"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Mod değiştirildi: {blue}{1}{default}"
+	}
+
+	"Question"
+	{
+		"#format"	"{1:s}"
+		"tr"		"Oyun kipini değiştir → {1}?"
+	}
+
+	"VoteSpect"
+	{
+		"tr"		"Seyirciler tur sayısına oy veremezler."
+	}
+
+	"VoteInProgress"
+	{
+		"tr"		"Oylama zaten devam ediyor."
+	}
+
+	"MatchInProgress"
+	{
+		"tr"		"Maç sırasında oylamayı başlatamazsınız."
+	}
+
+	"Usage"
+	{
+		"tr"		"Kullanım:"
+	}
+
+	"NoAccess"
+	{
+		"tr"		"Bu komutaya erişim izniniz yok."
+	}
+
+	"VotePassed"
+	{
+		"tr"		"Oyun modunu değiştir…"
+	}
+}

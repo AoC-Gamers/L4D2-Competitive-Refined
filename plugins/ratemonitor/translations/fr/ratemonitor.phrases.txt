@@ -1,0 +1,96 @@
+"Phrases"
+{
+	"RateChange"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:s}"
+		"fr"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Les paramètres du réseau ont été modifiés: {teamcolor}{2}/{3}/{4} {default}→ {teamcolor}{5}/{6}/{7} {olive}{8}"
+	}
+
+	"RateInitial"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d}"
+		"fr"		"{default}<{olive}Rates{default}> {teamcolor}{1}{default} — Paramètres réseau {teamcolor}{2}/{3}/{4}"
+	}
+
+	"RestoreRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"fr"		"{default}<{olive}Rates{default}> Réinitialisez vos paramètres réseau: {teamcolor}{1}/{2}/{3}"
+	}
+
+	"RestoreKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"fr"		"Restaurer les taux précédents. Utilisez uniquement des chiffres: {1}/{2}/{3}"
+	}
+
+	"RateList"
+	{
+		"fr"		"Paramètres réseau"
+	}
+
+	"InvalidRates"
+	{
+		"fr"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Paramètres réseau non valides: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"InvalidChange"
+	{
+		"fr"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Modification non autorisée des paramètres du réseau pendant le jeu: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateSpectator"
+	{
+		"fr"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Spectateurs (Paramètres réseau non valides): {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateKick"
+	{
+		"fr"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Supprimé pour les paramètres de réseau non valides: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"RateChangeKick"
+	{
+		"fr"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Supprimé pour modifier les paramètres réseau: {teamcolor}%s/%s/%s {olive}%t"
+	}
+
+	"BadDigits"
+	{
+		"fr"		"[Invalide cmd/upd]"
+	}
+
+	"LowRates"
+	{
+		"fr"		"[Il est trop bas cmd/update/rate]"
+	}
+
+	"ChangeCount"
+	{
+		"#format"	"{1:d},{2:d}"
+		"fr"		"[{1}/{2}]"
+	}
+
+	"AdjustRates"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"fr"		"{default}<{olive}Rates{default}> Fixer les tarifs réseau au-dessus {olive}{1}/{2}/{3}"
+	}
+
+	"AdjustRatesDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"fr"		"{default}<{olive}Rates{default}> Fixer les tarifs réseau au-dessus {olive}{1}/{2}/{3} (Utilisez uniquement des chiffres)"
+	}
+
+	"AdjustKick"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"fr"		"Fixer les tarifs réseau au-dessus {1}/{2}/{3}"
+	}
+
+	"AdjustKickDigits"
+	{
+		"#format"	"{1:d},{2:d},{3:d}"
+		"fr"		"Fixer les tarifs réseau au-dessus {1}/{2}/{3} (Utilisez uniquement des chiffres)"
+	}
+}

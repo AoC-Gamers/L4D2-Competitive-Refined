@@ -1,0 +1,32 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"las"		"<{olive}Horda{default}>"
+	}
+
+	"TankPlay"
+	{
+		"las"		"La horda está {blue}en pausa{default} porque hay un Tank en juego. Se reactivará si avanzan un {blue}%0.1f%%{default} más."
+	}
+
+	"UntilHordeStarts"
+	{
+		"las"		"Falta un {blue}%0.1f%%{default} para que vuelva la horda."
+	}
+
+	"HordeResumed"
+	{
+		"las"		"La horda {blue}volvió{default} al {green}%i%%{default} de intensidad. Cuanto más avancen, más comunes saldrán."
+	}
+
+	"HordeStrength"
+	{
+		"las"		"Intensidad de la horda: {green}%i%%{default}."
+	}
+
+	"HordeVeryStrength"
+	{
+		"las"		"¡{red}Los supervivientes avanzaron demasiado{default}! La horda está al {green}100%%{default}."
+	}
+}

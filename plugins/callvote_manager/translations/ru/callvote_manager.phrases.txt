@@ -1,0 +1,211 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"ru"		"[{olive}CallVote{default}]"
+	}
+
+	"ValidClientOnly"
+	{
+		"ru"		"Только игроки могут начать голосование."
+	}
+
+	"TryAgain"
+	{
+		"#format"	"{1:i}"
+		"ru"		"Голосование недоступно {1} s."
+	}
+
+	"ChangeDifficulty"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ru"		"{green}{1}{default} — Голосование: {olive}Сменить сложность{default}: {green}{2}{default}"
+	}
+
+	"ChangeMission"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ru"		"{green}{1}{default} — Голосование: {olive}Сменить кампанию{default}: {green}{2}{default}"
+	}
+
+	"ChangeChapter"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ru"		"{green}{1}{default} — Голосование: {olive}Изменить главу{default}: {green}{2}{default}"
+	}
+
+	"ChangeAllTalk"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"ru"		"{green}{1}{default} начал голосование за {olive}{2}{default}: {green}{3}{default}"
+	}
+
+	"VoteDisabled"
+	{
+		"ru"		"{red}Этот тип голосования отключен{default}."
+	}
+
+	"SourceTVKick"
+	{
+		"ru"		"{olive}SourceTV{default}: {red}Этот бот нельзя удалить с сервера{default}."
+	}
+
+	"BotKick"
+	{
+		"ru"		"{red}Вы не можете удалить ботов с сервера{default}."
+	}
+
+	"KickSelf"
+	{
+		"ru"		"{red}Нельзя исключить самого себя{default}."
+	}
+
+	"KickDifferentTeam"
+	{
+		"ru"		"{red}Вы можете голосовать только за исключение игрока из своей команды{default}."
+	}
+
+	"Immunity"
+	{
+		"ru"		"{red}Вы не можете удалить этого игрока с сервера{default}."
+	}
+
+	"ImmunityTarget"
+	{
+		"#format"	"{1:N}"
+		"ru"		"{1} — {red}Попытался удалить вас с сервера{default}."
+	}
+
+	"SpecVote"
+	{
+		"ru"		"{olive}Зрители не могут начать голосование{default}."
+	}
+
+	"SameDifficulty"
+	{
+		"ru"		"Трудность уже установлена на этом уровне"
+	}
+
+	"VoteCastAnon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"ru"		"{olive}{1}{default}: {2}"
+	}
+
+	"VoteCast"
+	{
+		"#format"	"{1:N},{2:s},{3:s}"
+		"ru"		"{green}{1}{default} ({olive}{2}{default}): {3}"
+	}
+
+	"InvalidTarget"
+	{
+		"ru"		"Недействительный игрок выбран для удаления"
+	}
+
+	"VoteNotAllowedInGameMode"
+	{
+		"ru"		"Это голосование отключено в этом режиме игры"
+	}
+
+	"KickVote"
+	{
+		"#format"	"{1:N},{2:N}"
+		"ru"		"{green}{1}{default} — Голосование: {olive}Исключить:{default} {green}{2}{default}"
+	}
+
+	"RestartVote"
+	{
+		"#format"	"{1:N},{2:s}"
+		"ru"		"{green}{1}{default} — Голосование: {olive}{2}{default}"
+	}
+
+	"LobbyVote"
+	{
+		"#format"	"{1:N}"
+		"ru"		"{green}{1}{default} — Голосование: {olive}Возвращайтесь в холл{default}"
+	}
+
+	"AllTalkLabel"
+	{
+		"ru"		"AllTalk (Вкл / Выкл)"
+	}
+
+	"StateEnabled"
+	{
+		"ru"		"Вкл"
+	}
+
+	"StateDisabled"
+	{
+		"ru"		"Выкл"
+	}
+
+	"RestartCampaignLabel"
+	{
+		"ru"		"Возобновить кампанию"
+	}
+
+	"RestartRoundLabel"
+	{
+		"ru"		"Перезапустите раунд"
+	}
+
+	"RestartChapterLabel"
+	{
+		"ru"		"Перезапустить главу"
+	}
+
+	"RestartGameLabel"
+	{
+		"ru"		"Перезагрузить игру"
+	}
+
+	"TeamSurvivor"
+	{
+		"ru"		"Выживший"
+	}
+
+	"TeamInfected"
+	{
+		"ru"		"Заражённые"
+	}
+
+	"TeamSpectator"
+	{
+		"ru"		"Зритель"
+	}
+
+	"LocalizerInfo"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"ru"		"{1} | Режим установки: {2} | Версия API: {3}"
+	}
+
+	"LocalizerStart"
+	{
+		"ru"		"Преобразование языковых файлов…"
+	}
+
+	"LocalizerWait"
+	{
+		"ru"		"Сервер может заморозиться."
+	}
+
+	"LocalizerOnce"
+	{
+		"ru"		"Это случается только один раз."
+	}
+
+	"LocalizerFiles"
+	{
+		"#format"	"{1:d}"
+		"ru"		"Файлы для обработки: {1}"
+	}
+
+	"LocalizerDecoded"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"ru"		"Декодировано [{1}/{2}]: {3}"
+	}
+}

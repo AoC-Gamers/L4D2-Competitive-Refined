@@ -1,0 +1,50 @@
+"Phrases"
+{
+	"ReadyOnly"
+	{
+		"sv"		"Resultatet kan endast ändras innan omgången börjar (ReadyUp)."
+	}
+
+	"SetScoresUsage"
+	{
+		"sv"		"Användning: sm_setscores <Överlevande> <Smittade>"
+	}
+
+	"SpectatorsDenied"
+	{
+		"sv"		"Spelare kan inte rösta på poängen."
+	}
+
+	"TooFewPlayers"
+	{
+		"sv"		"Kan inte starta en omröstning."
+	}
+
+	"VoteUnavailable"
+	{
+		"sv"		"Poäng — Omröstning är för närvarande inte tillgänglig."
+	}
+
+	"ScoresByAdmin"
+	{
+		"#format"	"{1:d},{2:d},{3:s}"
+		"sv"		"{default}Poäng: {olive}{1} {default}({green}Överlevande{default}) - {olive}{2} {default}({green}Smittade{default}) | Admin: {lightgreen}{3}{default}."
+	}
+
+	"ScoresByVote"
+	{
+		"#format"	"{1:d},{2:d}"
+		"sv"		"{default}Omröstning · Resultat: {olive}{1} {default}({green}Överlevande{default}) - {olive}{2} {default}({green}Smittade{default})."
+	}
+
+	"ScoreQuestion"
+	{
+		"#format"	"{1:d},{2:d}"
+		"sv"		"Ändra poängen: {1} - {2}?"
+	}
+
+	"ScorePass"
+	{
+		"sv"		"Uppdatering av poäng…"
+	}
+}

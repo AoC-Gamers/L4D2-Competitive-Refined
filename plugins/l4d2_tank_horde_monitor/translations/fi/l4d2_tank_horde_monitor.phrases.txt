@@ -1,0 +1,32 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"fi"		"<{olive}Lauma{default}>"
+	}
+
+	"TankPlay"
+	{
+		"fi"		"Tank — {blue}Ordi pysähtyi{default}. Etäisyys, kunnes lauma palaa: {blue}%0.1f%%{default}."
+	}
+
+	"UntilHordeStarts"
+	{
+		"fi"		"Etäisyys, kunnes lauma lähtee: {blue}%0.1f%%{default}…"
+	}
+
+	"HordeResumed"
+	{
+		"fi"		"{blue}Heimo on palannut{default} ({green}%i%%{default}). Edistyminen vahvistaa sitä."
+	}
+
+	"HordeStrength"
+	{
+		"fi"		"Ordin vahvuus: {green}%i%%{default}…"
+	}
+
+	"HordeVeryStrength"
+	{
+		"fi"		"{red}Selviytyjät ovat edistyneet liian pitkälle{default}. Ordin vahvuus: {green}100%%{default}!"
+	}
+}

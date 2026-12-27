@@ -1,0 +1,252 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"it"		"{default}[{green}!{default}]"
+	}
+
+	"ClientFullyLoaded"
+	{
+		"it"		"{olive}%N {default}— Caricamento completo"
+	}
+
+	"PauseCommand"
+	{
+		"it"		"{olive}%N {blue}— PAUSA{default}."
+	}
+
+	"PauseAction"
+	{
+		"it"		"{red}PAUSA"
+	}
+
+	"PauseDelay"
+	{
+		"it"		"{blue}PAUSA{default}: {olive}%d"
+	}
+
+	"ServerPaused"
+	{
+		"it"		"{default}Il server ha messo in pausa la partita."
+	}
+
+	"ForcePause"
+	{
+		"it"		"{green}Pausa forzata {default}— {blue}Admin {default}({olive}%N{default})"
+	}
+
+	"UnpauseSurvivors"
+	{
+		"it"		"{olive}%N%s{default} — {blue}%s{default}: Pronto."
+	}
+
+	"UnpauseInfected"
+	{
+		"it"		"{olive}%N%s{default} — {red}%s{default}: Pronto."
+	}
+
+	"UnpauseInitiator"
+	{
+		"it"		"{olive}%N {default}(Pausa richiesta da): {green}Pronto{default}."
+	}
+
+	"UnpauseAdminConfirm"
+	{
+		"it"		"{olive}Entrambe le squadre sono pronte{default}. {green}In attesa di conferma dell'amministratore{default}."
+	}
+
+	"UnreadySurvivors"
+	{
+		"it"		"{olive}%N%s{default} — {blue}%s{default}: Non pronto."
+	}
+
+	"UnreadyInfected"
+	{
+		"it"		"{olive}%N%s{default} — {red}%s{default}: Non pronto."
+	}
+
+	"UnreadyInitiator"
+	{
+		"it"		"{olive}%N {default}(Pausa richiesta da): {green}Non pronto{default}."
+	}
+
+	"AsInitiator"
+	{
+		"it"		" {default}({green}Pausa richiesta da{default})"
+	}
+
+	"ServerResume"
+	{
+		"it"		"{default}Server — Ripresa della partita."
+	}
+
+	"ForceUnpause"
+	{
+		"it"		"{olive}%N {default}— Ripresa della partita."
+	}
+
+	"PauseLimit"
+	{
+		"it"		"Hai usato tutte le tue pause."
+	}
+
+	"PauseDeferred"
+	{
+		"it"		"{red}La pausa inizierà appena il sopravvissuto sarà di nuovo in piedi."
+	}
+
+	"PausePreventSpawn"
+	{
+		"it"		"{red}PAUSA{default} — Spawn: Disattivato."
+	}
+
+	"PanelShow"
+	{
+		"it"		"{blue}Pannello abilitato.{default}"
+	}
+
+	"PanelHide"
+	{
+		"it"		"{red}Pannello disabilitato.{default}"
+	}
+
+	"PanelSlots"
+	{
+		"it"		"▸ Server: %s\n▸ Posti: %d/%d"
+	}
+
+	"PanelDate"
+	{
+		"it"		"▸ %d/%m/%Y - %H:%M"
+	}
+
+	"PanelTitle"
+	{
+		"it"		"▸ Stato delle squadre"
+	}
+
+	"RequireAdmin"
+	{
+		"it"		"->0. Solo un amministratore può riprendere il gioco"
+	}
+
+	"SurvivorUnPaused"
+	{
+		"it"		"->1. Sopravvissuti: [√]"
+	}
+
+	"SurvivorPaused"
+	{
+		"it"		"->1. Sopravvissuti: [X]"
+	}
+
+	"InfectedUnPaused"
+	{
+		"it"		"->2. Infetti: [√]"
+	}
+
+	"InfectedPaused"
+	{
+		"it"		"->2. Infetti: [X]"
+	}
+
+	"InitiatorUnPaused"
+	{
+		"it"		"->0. Pausa richiesta da: [√]"
+	}
+
+	"InitiatorPaused"
+	{
+		"it"		"->0. Pausa richiesta da: [X]"
+	}
+
+	"PanelServerPause"
+	{
+		"it"		"▸ Server · PAUSA"
+	}
+
+	"ForcePauseAdmin"
+	{
+		"it"		"▸ Pausa forzata → %s (Admin)"
+	}
+
+	"InitiatorPause"
+	{
+		"it"		"▸ Pausa richiesta da → %s (%s)"
+	}
+
+	"DurationPause"
+	{
+		"it"		"▸ Durata: %02d:%02d"
+	}
+
+	"CountdownCancelNotify"
+	{
+		"it"		"Annulla: {olive}!unready{default}"
+	}
+
+	"GameisLive"
+	{
+		"it"		"Si riparte!"
+	}
+
+	"CountdownReadyDelay"
+	{
+		"it"		"{blue}Ripresa tra{default}: {olive}%d{default}…"
+	}
+
+	"CountdownCancelled"
+	{
+		"it"		"{olive}%N{default} — Conto alla rovescia annullato!"
+	}
+
+	"CallvoteNoSpec"
+	{
+		"it"		"Gli spettatori non possono iniziare il voto."
+	}
+
+	"CallvoteNoExploit"
+	{
+		"it"		"Hai appena cambiato squadra."
+	}
+
+	"CallvoteCannotTargetAdmin"
+	{
+		"it"		"Non è possibile rimuovere gli amministratori dal server."
+	}
+
+	"PanelPlayers"
+	{
+		"it"		"▸ Server: %s\n▸ Giocatori: %d"
+	}
+
+	"PanelConfig"
+	{
+		"it"		"▸ Config: %s"
+	}
+
+	"PanelResuming"
+	{
+		"it"		"▸ Ripresa tra: %d s"
+	}
+
+	"SideSurvivors"
+	{
+		"it"		"Sopravvissuti"
+	}
+
+	"SideInfected"
+	{
+		"it"		"Infetti"
+	}
+
+	"SideSpectator"
+	{
+		"it"		"Spettatore"
+	}
+
+	"SideUnassigned"
+	{
+		"it"		"Non assegnato"
+	}
+}

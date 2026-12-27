@@ -1,0 +1,27 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"bg"		"[{green}!{default}]"
+	}
+
+	"Cvar_Invalid"
+	{
+		"bg"		"Команда (Недействителен / protected): {olive}c_thirdpersonshoulder{default}."
+	}
+
+	"Cvar_Value1"
+	{
+		"bg"		"За да играете, въведете това в конзолата: {olive}c_thirdpersonshoulder 0{default}."
+	}
+
+	"Cvar_Invalid_Nocolor"
+	{
+		"bg"		"Команда (Недействителен / protected): c_thirdpersonshoulder."
+	}
+
+	"Cvar_Value1_Nocolor"
+	{
+		"bg"		"За да играете, въведете това в конзолата: c_thirdpersonshoulder 0."
+	}
+}

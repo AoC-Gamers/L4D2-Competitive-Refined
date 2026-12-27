@@ -1,0 +1,22 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sv"		"{red}[{default}NoTankRush{red}]"
+	}
+
+	"freeze"
+	{
+		"sv"		"{red}Tank {default}— I spel. {olive}Distanspoäng stoppas{default}!"
+	}
+
+	"unfreeze"
+	{
+		"sv"		"{red}Tank {default}— Död. {olive}Distanspoängen återupptas{default}!"
+	}
+
+	"saferoom"
+	{
+		"sv"		"{red}Överlevande nådde säkerhetskammaren{default}. {olive}Distanspoängen återupptas{default}!"
+	}
+}

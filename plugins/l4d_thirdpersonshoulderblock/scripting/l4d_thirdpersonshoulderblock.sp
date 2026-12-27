@@ -3,7 +3,7 @@
 
 #include <colors>
 #include <sourcemod>
-#define PLUGIN_VERSION "1.5.3"
+#define PLUGIN_VERSION "1.5.4"
 
 #define L4D_TEAM_SPECTATOR 1
 

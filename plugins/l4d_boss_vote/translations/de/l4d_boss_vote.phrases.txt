@@ -1,0 +1,174 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"de"		"{blue}<{green}BossVote{blue}>{default}"
+	}
+
+	"NotAvailable"
+	{
+		"de"		"Tank/Witch — Stimmen ist auf dieser Karte nicht möglich."
+	}
+
+	"Available"
+	{
+		"de"		"Tank/Witch — Die Abstimmung ist nur vor Beginn der Runde möglich (ReadyUp)."
+	}
+
+	"FirstRound"
+	{
+		"de"		"Tank/Witch — Die Abstimmung findet nur in der ersten Runde statt."
+	}
+
+	"NotAvailableForSpec"
+	{
+		"de"		"Tank/Witch — Zuschauer dürfen nicht abstimmen."
+	}
+
+	"CannotBeCalled"
+	{
+		"de"		"Tank/Witch — Abstimmungen sind derzeit nicht verfügbar."
+	}
+
+	"Usage"
+	{
+		"de"		"Syntax: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+	}
+
+	"Usage2"
+	{
+		"de"		"{default}\"{blue}0{default}\" = {olive}Aus{default}, \"{blue}-1{default}\" = {olive}Unverändert{default}."
+	}
+
+	"Invalid"
+	{
+		"de"		"{olive}Ungültige Prozentsätze{default}."
+	}
+
+	"TankStatic"
+	{
+		"de"		"Tank — Auf dieser Karte ist der Spawnpunkt fest."
+	}
+
+	"WitchStatic"
+	{
+		"de"		"Witch — Auf dieser Karte ist der Spawnpunkt fest."
+	}
+
+	"TankBanned"
+	{
+		"de"		"Tank — {blue}Dieser Prozentsatz ist nicht zulässig{default}."
+	}
+
+	"WitchBanned"
+	{
+		"de"		"Witch — {blue}Dieser Prozentsatz ist nicht zulässig{default}."
+	}
+
+	"SetBosses"
+	{
+		"de"		"Spawnpunkte — Tank: %s, Witch: %s?"
+	}
+
+	"SetTank"
+	{
+		"de"		"Spawnpunkte — Tank: %s, Witch: Aus?"
+	}
+
+	"SetOnlyTank"
+	{
+		"de"		"Spawnpunkt — Tank: %s?"
+	}
+
+	"SetWitch"
+	{
+		"de"		"Spawnpunkte — Tank: Aus, Witch: %s?"
+	}
+
+	"SetOnlyWitch"
+	{
+		"de"		"Spawnpunkt — Witch: %s?"
+	}
+
+	"SetBossesDisabled"
+	{
+		"de"		"Deaktivieren (Tank/Witch)?"
+	}
+
+	"SetTankDisabled"
+	{
+		"de"		"Deaktivieren (Tank)?"
+	}
+
+	"SetWitchDisabled"
+	{
+		"de"		"Deaktivieren (Witch)?"
+	}
+
+	"OnlyReadyUp"
+	{
+		"de"		"Die Abstimmung ist nur vor Beginn der Runde möglich (ReadyUp)."
+	}
+
+	"SettingBoss"
+	{
+		"de"		"Tank/Witch — Spawnpunkte…"
+	}
+
+	"SettingTank"
+	{
+		"de"		"Tank — Spawnpunkt…"
+	}
+
+	"SettingWitch"
+	{
+		"de"		"Witch — Spawnpunkt…"
+	}
+
+	"SettingBossDisabled"
+	{
+		"de"		"Tank/Witch — Aus…"
+	}
+
+	"CommandNotAvailable"
+	{
+		"de"		"Befehl nicht verfügbar auf dieser Karte."
+	}
+
+	"TankSpawnStatic"
+	{
+		"de"		"Tank — Auf dieser Karte ist der Spawnpunkt fest."
+	}
+
+	"PercentageInvalid"
+	{
+		"de"		"{blue}Ungültiger Prozentsatz{default}."
+	}
+
+	"Percentagebanned"
+	{
+		"de"		"{blue}Dieser Prozentsatz ist nicht zulässig{default}."
+	}
+
+	"TankSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"de"		"Tank — Spawnpunkt: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"WitchSpawnStatic"
+	{
+		"de"		"Witch — Auf dieser Karte ist der Spawnpunkt fest."
+	}
+
+	"WitchSpawnAdmin"
+	{
+		"#format"	"{1:i},{2:s}"
+		"de"		"Witch — Spawnpunkt: {olive}{1}%{default} (Admin: {blue}{2}{default})."
+	}
+
+	"VoteInGame"
+	{
+		"de"		"[Boss Vote] Verwenden Sie diesen Befehl im Spiel."
+	}
+}

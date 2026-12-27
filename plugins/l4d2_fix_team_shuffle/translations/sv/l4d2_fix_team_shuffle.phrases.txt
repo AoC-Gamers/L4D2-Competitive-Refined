@@ -1,0 +1,37 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"sv"		"[{olive}!{default}]"
+	}
+
+	"WrongTeamDuringOrganization"
+	{
+		"sv"		"{green}Vi bildar team{default}. Stanna i åskådareläge."
+	}
+
+	"TeamsOrganizationFinished"
+	{
+		"sv"		"{green}Tiden att organisera team har gått ut{default}."
+	}
+
+	"WaitingForSurvivorsList"
+	{
+		"sv"		"Saknade spelare ({blue}Överlevande{default}): {blue}%s{default}."
+	}
+
+	"WaitingForInfectedList"
+	{
+		"sv"		"Saknade spelare ({red}Smittade{default}): {red}%s{default}."
+	}
+
+	"MissingSurvivorsAfterOrganization"
+	{
+		"sv"		"Spelarna saknas fortfarande ({blue}Överlevande{default}): {blue}%s{default}."
+	}
+
+	"MissingInfectedAfterOrganization"
+	{
+		"sv"		"Spelarna saknas fortfarande ({red}Smittade{default}): {red}%s{default}."
+	}
+}

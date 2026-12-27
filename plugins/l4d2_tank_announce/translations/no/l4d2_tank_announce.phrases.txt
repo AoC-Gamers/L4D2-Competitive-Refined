@@ -1,0 +1,17 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"no"		"{red}[{default}!{red}]"
+	}
+
+	"Spawned"
+	{
+		"no"		"{olive}Tank {default}— I spill ({red}Kontroll: %s{default})!"
+	}
+
+	"Spawned2"
+	{
+		"no"		"{olive}Tank {default}— I spill ({red}Kontroll: %N{default})!"
+	}
+}

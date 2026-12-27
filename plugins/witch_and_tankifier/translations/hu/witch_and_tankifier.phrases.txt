@@ -1,0 +1,34 @@
+"Phrases"
+{
+	"CoopSlot"
+	{
+		"#format"	"{1:d},{2:d}"
+		"hu"		"[Tankifier] Coop · Tank #{1} | Határérték: {2}"
+	}
+
+	"NoCoopDecision"
+	{
+		"hu"		"[Tankifier] Coop · Tank — Nem várható határozat"
+	}
+
+	"ProfilerUsage"
+	{
+		"hu"		"[SM] Használat: sm_tank_witch_debug_profiler <Ismétlés>"
+	}
+
+	"RulesReloaded"
+	{
+		"hu"		"[Tankifier] A következő kiigazításhoz újratöltött szabályok (flow)."
+	}
+
+	"RulesMissing"
+	{
+		"hu"		"[Tankifier] Versus — Nincs betöltött szabvány. Ellenőrizze az útvonalat és a szerver naplóját."
+	}
+
+	"CoopRoster"
+	{
+		"#format"	"{1:d},{2:d},{3:d},{4:d},{5:d},{6:d},{7:d},{8:d},{9:d}"
+		"hu"		"[Tankifier] Játékosok {1}, Index {2}. Következő: {3}{4}{5} (Utána Tank {6}{7}{8}), Határérték: {9}"
+	}
+}

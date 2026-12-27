@@ -1,0 +1,307 @@
+"Phrases"
+{
+	"Prefix"
+	{
+		"zho"		"{blue}[{default}Caster{blue}]{default}"
+	}
+
+	"Use"
+	{
+		"zho"		"用法"
+	}
+
+	"ForbidAddons"
+	{
+		"zho"		"{blue}[{default}!{blue}] {default}解說員現已{green}禁止{default}使用 MOD。"
+	}
+
+	"AllowAddons"
+	{
+		"zho"		"{blue}[{default}!{blue}] {default}解說員現在{green}可以{default}使用 MOD 了。"
+	}
+
+	"Reconnect"
+	{
+		"zho"		"你將在3秒後重新連線伺服器。"
+	}
+
+	"CasterReconnect"
+	{
+		"zho"		"請重新連線，讓解說員的 MOD 設定生效。"
+	}
+
+	"CasterPlay"
+	{
+		"zho"		"參賽前請先登出解說員身份。"
+	}
+
+	"UseNoCast"
+	{
+		"zho"		"使用 {green}!uncast{default} 登出解說員身份。"
+	}
+
+	"AuthIdError"
+	{
+		"#format"	"{1:s}"
+		"zho"		"無法獲取有效的 Steam AccountID（{1}）。請等待玩家連線完成。"
+	}
+
+	"CasterFound"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{1}已註冊為解說員。"
+	}
+
+	"CasterReg"
+	{
+		"#format"	"{1:s}"
+		"zho"		"已將{1}註冊為解說員。"
+	}
+
+	"CasterRegFrom"
+	{
+		"#format"	"{1:N}"
+		"zho"		"管理員{1}已將你註冊為解說員。"
+	}
+
+	"CasterRegError"
+	{
+		"#format"	"{1:d}"
+		"zho"		"無法將 AccountID {1} 註冊為解說員。"
+	}
+
+	"WhitelistFound"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{1}已在解說員白名單中。"
+	}
+
+	"WhitelistReg"
+	{
+		"#format"	"{1:s}"
+		"zho"		"已將{1}加入解說員白名單。"
+	}
+
+	"WhitelistRegFrom"
+	{
+		"#format"	"{1:N}"
+		"zho"		"管理員{1}已將你加入解說員白名單。"
+	}
+
+	"WhitelistRegError"
+	{
+		"#format"	"{1:d}"
+		"zho"		"無法將 AccountID {1} 加入解說員白名單。"
+	}
+
+	"MenuPlayersList"
+	{
+		"zho"		"選擇要註冊的玩家："
+	}
+
+	"ListPrinted"
+	{
+		"zho"		"列表已輸出到你的主控台。"
+	}
+
+	"CasterReset"
+	{
+		"zho"		"已清空目前解說員列表。"
+	}
+
+	"CasterNoFound"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{1}未註冊為解說員。"
+	}
+
+	"CasterRemove"
+	{
+		"#format"	"{1:s}"
+		"zho"		"已從解說員列表中移除{1}。"
+	}
+
+	"CasterRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"zho"		"管理員{1}已將你從解說員列表中移除。"
+	}
+
+	"CasterRemoveError"
+	{
+		"#format"	"{1:d}"
+		"zho"		"無法從解說員列表中移除 AccountID {1}。"
+	}
+
+	"WhitelistNoFound"
+	{
+		"#format"	"{1:s}"
+		"zho"		"{1}不在解說員白名單中。"
+	}
+
+	"WhitelistRemove"
+	{
+		"#format"	"{1:s}"
+		"zho"		"已從解說員白名單中移除{1}。"
+	}
+
+	"WhitelistRemoveFrom"
+	{
+		"#format"	"{1:N}"
+		"zho"		"管理員{1}已將你從解說員白名單中移除。"
+	}
+
+	"WhitelistRemoveError"
+	{
+		"#format"	"{1:d}"
+		"zho"		"無法從解說員白名單中移除 AccountID {1}。"
+	}
+
+	"MenuCastersList"
+	{
+		"zho"		"選擇要移除的解說員："
+	}
+
+	"MenuWhitelistList"
+	{
+		"zho"		"選擇要從白名單移除的玩家："
+	}
+
+	"NoTargetsToRemove"
+	{
+		"zho"		"沒有可移除的玩家。"
+	}
+
+	"WhitelistReset"
+	{
+		"zho"		"解說員白名單已清空。"
+	}
+
+	"SelfRegNoAdmin"
+	{
+		"zho"		"只有管理員能將其他玩家註冊為解說員。"
+	}
+
+	"SelfRegDisabled"
+	{
+		"zho"		"無法自行註冊為解說員。"
+	}
+
+	"WhitelistEmpty"
+	{
+		"zho"		"解說員白名單為空，請聯絡管理員註冊。"
+	}
+
+	"SelfRegWhitelistNotFound"
+	{
+		"zho"		"只有白名單內的玩家才能註冊為解說員，請聯絡管理員。"
+	}
+
+	"SelfRegCasterFound"
+	{
+		"zho"		"你已註冊過解說員。"
+	}
+
+	"SelfRegSuccess"
+	{
+		"zho"		"你已成功註冊為解說員。"
+	}
+
+	"CasterEmpty"
+	{
+		"zho"		"目前沒有解說員。"
+	}
+
+	"UnRegCasterNonAdmin"
+	{
+		"zho"		"只有管理員能移除其他解說員。輸入 !uncast（不帶引數）可自行登出。"
+	}
+
+	"KickSpecsAdmin"
+	{
+		"#format"	"{1:N}"
+		"zho"		"[{green}!{default}] {blue}管理員{default} {olive}{1}{default} 踢出了{blue}旁觀者{default}。"
+	}
+
+	"KickSpecsConsole"
+	{
+		"zho"		"伺服器已踢出旁觀者。"
+	}
+
+	"KickSpecsVoteSpec"
+	{
+		"zho"		"[{olive}Cast{default}] {blue}旁觀者{default}不能發起{green}踢出旁觀者{default}的投票。"
+	}
+
+	"VoteInProgress"
+	{
+		"zho"		"[{olive}Cast{default}] 已有{olive}投票{default}正在{green}進行中{default}。"
+	}
+
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"zho"		"[{olive}Cast{default}] 請再等 {blue}{1} 秒{default}才能發起投票。"
+	}
+
+	"KickSpecsVoteTitle"
+	{
+		"zho"		"踢出所有旁觀者（管理員和解說員除外）？"
+	}
+
+	"KickSpecsVoteSuccess"
+	{
+		"zho"		"旁觀的各位，再見啦！"
+	}
+
+	"KickSpecsReason"
+	{
+		"zho"		"本場比賽禁止旁觀。"
+	}
+
+	"MenuActive"
+	{
+		"zho"		"目前解說員"
+	}
+
+	"MenuAllowed"
+	{
+		"zho"		"解說員白名單"
+	}
+
+	"MenuRegister"
+	{
+		"zho"		"註冊"
+	}
+
+	"MenuAllow"
+	{
+		"zho"		"加入白名單"
+	}
+
+	"MenuList"
+	{
+		"zho"		"檢視列表"
+	}
+
+	"MenuRemove"
+	{
+		"zho"		"移除"
+	}
+
+	"MenuClear"
+	{
+		"zho"		"清空列表"
+	}
+
+	"CasterTarget"
+	{
+		"zho"		"<#userid|暱稱|SteamID>"
+	}
+
+	"ListCount"
+	{
+		"#format"	"{1:d}"
+		"zho"		"共 {1} 人"
+	}
+}
