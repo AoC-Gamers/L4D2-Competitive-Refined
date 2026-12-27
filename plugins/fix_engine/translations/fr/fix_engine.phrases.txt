@@ -3,24 +3,24 @@
 	"LadderSpeed"
 	{
 		"#format"	"{1:N},{2:s}"
-		"fr"		"{1} ({2}) — Tentative d'exploitation d'un bug de vitesse d'échelle."
+		"fr"		"{1} ({2}) — Tentative d’exploitation d’un bug : accélération sur une échelle."
 	}
 
 	"FallDamage"
 	{
 		"#format"	"{1:N},{2:s}"
-		"fr"		"{1} ({2}) — Utilisation présumée d'un insecte pour éviter les dommages causés par une chute."
+		"fr"		"{1} ({2}) — Soupçon d’exploitation d’un bug pour éviter les dégâts de chute."
 	}
 
 	"HealthBoost"
 	{
 		"#format"	"{1:N},{2:s}"
-		"fr"		"{1} ({2}) — Essayer d'exploiter un bug pour obtenir la santé."
+		"fr"		"{1} ({2}) — Tentative d’exploitation d’un bug : gain de PV."
 	}
 
 	"LadderReload"
 	{
 		"#format"	"{1:N},{2:s}"
-		"fr"		"{1} ({2}) — Tentative d'exploitation d'un bug pour recharger une échelle."
+		"fr"		"{1} ({2}) — Tentative d’exploitation d’un bug : rechargement sur une échelle."
 	}
 }

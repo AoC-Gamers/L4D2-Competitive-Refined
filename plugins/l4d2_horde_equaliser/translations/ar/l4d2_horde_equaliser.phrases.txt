@@ -7,7 +7,7 @@
 
 	"NoCommonRemaining"
 	{
-		"ar"		"{red}لم يتبق أي مصابين شائعين{default}!"
+		"ar"		"{red}لم يبقَ أي مصاب عادي{default}!"
 	}
 
 	"CommonRemaining"
@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"ar"		"{blue}مجموعة محدودة{default}: {olive}%i{default} CI. ادفع للأمام أو انتظر حتى تنتهي!"
+		"ar"		"{blue}الحشد{default}: {olive}%i{default} CI. تقدّموا أو انتظروا انتهاء الهجمة!"
 	}
 }

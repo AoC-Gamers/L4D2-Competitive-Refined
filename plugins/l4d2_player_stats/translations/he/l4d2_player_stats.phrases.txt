@@ -58,17 +58,17 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"he"		"sm_stats_utils - Molotov / Bile / Pipe."
+		"he"		"sm_stats_utils - סיבוב · זריקות (Molotov, Bile, Pipe Bomb)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"he"		"sm_stats_items - סיבוב · פריט."
+		"he"		"sm_stats_items - סיבוב · פריטים מתכלים (Pills, Adrenaline, Kits, Defib)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"he"		"sm_stats_support - תמיכה בקבוצה בסיבוב הזה."
+		"he"		"sm_stats_support - סיבוב · סיוע."
 	}
 
 	"HelpCommandMVPScavenge"
@@ -78,12 +78,12 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"he"		"sm_stats_infect - SI · Pins / Support."
+		"he"		"sm_stats_infect - מחצית · SI (Pins, סיוע)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"he"		"sm_stats_tank - Tank · נזק, זמן."
+		"he"		"sm_stats_tank - מחצית · Tank (נזק, זמן)."
 	}
 
 	"HelpCommandMVPHelp"
@@ -177,91 +177,91 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"he"		"{1} - Campaign -- ניסיונות {2} -- {3}"
+		"he"		"{1} - קמפיין · סיכום לפי סיבוב -- ניסיון {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"he"		"{1} - Campaign -- ניסיונות {2} -- כל המפות"
+		"he"		"{1} - קמפיין · סיכום לפי סיבוב -- ניסיון {2} -- כל המפות"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"he"		"{1} - סיבוב · מיומנויות -- סדרה {2} -- {3}"
+		"he"		"{1} - סיכום לפי סיבוב -- סדרה {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"he"		"{1} - סיבוב · מיומנויות -- סדרה {2} -- כל המפות"
+		"he"		"{1} - סיכום לפי סיבוב -- סדרה {2} -- כל המפות"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"he"		"{1} - Scavenge · זמן -- Match {2} -- {3}"
+		"he"		"{1} - Scavenge · מחצית -- משחק {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"he"		"{1} - Scavenge · זמן -- Match {2} -- כל המפות"
+		"he"		"{1} - Scavenge · מחצית -- משחק {2} -- כל המפות"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"he"		"{1} - Survival · ניסיונות · מיומנויות -- Set {2} -- {3}"
+		"he"		"{1} - Survival · ניסיון -- סדרה {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"he"		"{1} - Survival · ניסיונות · מיומנויות -- Set {2} -- כל המפות"
+		"he"		"{1} - Survival · ניסיון -- סדרה {2} -- כל המפות"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"he"		"{1} - סיבוב · מיומנויות -- הפעלה {2} -- {3}"
+		"he"		"{1} - סיכום לפי סיבוב -- הפעלה {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"he"		"{1} - סיבוב · מיומנויות -- הפעלה {2} -- כל המפות"
+		"he"		"{1} - סיכום לפי סיבוב -- הפעלה {2} -- כל המפות"
 	}
 
 	"HistorySummaryCampaign"
 	{
 		"#format"	"{1:d}"
-		"he"		"רשומות קמפיין: {1}"
+		"he"		"קמפיין · רשומות: {1}"
 	}
 
 	"HistorySummarySeries"
 	{
 		"#format"	"{1:d}"
-		"he"		"סדרה · סיבוב: {1}"
+		"he"		"סדרה · סיבובים: {1}"
 	}
 
 	"HistorySummaryScavenge"
 	{
 		"#format"	"{1:d}"
-		"he"		"Scavenge · חצי משחקים: {1}"
+		"he"		"Scavenge · מחצית: {1}"
 	}
 
 	"HistorySummarySurvival"
 	{
 		"#format"	"{1:d},{2:s}"
-		"he"		"Survival · ניסיונות: {1} | הזמן הטוב ביותר: {2}"
+		"he"		"Survival · ניסיון: {1} | הזמן הטוב ביותר: {2}"
 	}
 
 	"HistorySummaryGeneric"
 	{
 		"#format"	"{1:d}"
-		"he"		"רישומי היסטוריה: {1}"
+		"he"		"רשומות: {1}"
 	}
 
 	"HistoryCampaignScore"
@@ -350,13 +350,13 @@
 	"PanelTitleConsumableStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"he"		"{1} - מוצרי צריכה -- סיבוב {2}"
+		"he"		"{1} - פריטים מתכלים -- סיבוב {2}"
 	}
 
 	"PanelTitleSupportStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"he"		"{1} - תמיכה -- סיבוב {2}"
+		"he"		"{1} - סיוע -- סיבוב {2}"
 	}
 
 	"PanelTitleScavengeStats"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"he"		"סכומים: זריקות {1} | זומבים שהוצתו {2}"
+		"he"		"סכומים · זריקות: {1} | זומבים שהוצתו {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"he"		"סכומים: זריקות {1} | שחקנים · Bile {2} | Tank · Bile {3}"
+		"he"		"סכומים · זריקות: {1} | שחקנים · Bile {2} | Tank · Bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"he"		"סכומים: זריקות {1}"
+		"he"		"סכומים · זריקות: {1}"
 	}
 
 	"PanelTotalsConsumables"

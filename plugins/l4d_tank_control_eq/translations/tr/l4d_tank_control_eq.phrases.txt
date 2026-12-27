@@ -7,12 +7,12 @@
 
 	"Refilled"
 	{
-		"tr"		"{default}({green}%N{default}) {olive}Kontrol {red}100％"
+		"tr"		"{default}({green}%N{default}) {olive}Kontrol çubuğu yeniden doldu{default}."
 	}
 
 	"RefilledBot"
 	{
-		"tr"		"{olive}Kontrol {red}100％"
+		"tr"		"{olive}Kontrol çubuğu yeniden doldu{default}."
 	}
 
 	"TagSelection"
@@ -22,12 +22,12 @@
 
 	"YouBecomeTank"
 	{
-		"tr"		"{green}Sıradaki {default}({red}Tank{default}): Sen!"
+		"tr"		"{red}Tank {green}sen {default}olacaksın!"
 	}
 
 	"BecomeTank"
 	{
-		"tr"		"{red}Tank {default}— Sıradaki: {olive}%N{default}!"
+		"tr"		"{olive}%N {red}Tank {default}olacak!"
 	}
 
 	"TagControl"
@@ -37,16 +37,16 @@
 
 	"InvalidTarget"
 	{
-		"tr"		"{default}Tank — Transfer başarısız oldu"
+		"tr"		"{default}Tank bu oyuncuya devredilemez."
 	}
 
 	"NoInfected"
 	{
-		"tr"		"{olive}%N {default}— Devir ✗ (Gerekli ekip: Enfekteler) (Tank)."
+		"tr"		"{olive}%N {default}enfekte takımında değil. Tank devredilemez."
 	}
 
 	"HintText"
 	{
-		"tr"		"Kontrol: 100％"
+		"tr"		"Kontrol çubuğu yeniden doldu"
 	}
 }

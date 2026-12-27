@@ -11,7 +11,7 @@
 #include <l4d2_boss_percents>
 #include <witch_and_tankifier>
 
-#define PLUGIN_VERSION "3.2.15"
+#define PLUGIN_VERSION "3.2.16"
 
 public Plugin myinfo =
 {

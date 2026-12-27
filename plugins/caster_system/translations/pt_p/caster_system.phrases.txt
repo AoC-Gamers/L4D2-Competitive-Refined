@@ -12,12 +12,12 @@
 
 	"ForbidAddons"
 	{
-		"pt_p"		"{blue}[{default}!{blue}] {default}O uso de addons por casters foi {green}proibido{default}."
+		"pt_p"		"{default}Os casters {green}já não podem{default} usar add-ons."
 	}
 
 	"AllowAddons"
 	{
-		"pt_p"		"{blue}[{default}!{blue}] {default}O uso de addons por casters foi {green}liberado{default}."
+		"pt_p"		"{default}Os casters {green}já podem{default} usar add-ons."
 	}
 
 	"Reconnect"
@@ -27,7 +27,7 @@
 
 	"CasterReconnect"
 	{
-		"pt_p"		"Reconecte-se para aplicar as configurações de addons dos casters."
+		"pt_p"		"Volta a ligar-te para aplicar as definições dos add-ons dos casters."
 	}
 
 	"CasterPlay"
@@ -43,7 +43,7 @@
 	"AuthIdError"
 	{
 		"#format"	"{1:s}"
-		"pt_p"		"Steam AccountID inválido ({1}). Espera o jogador acabar de se ligar."
+		"pt_p"		"Steam AccountID inválido ({1}). Espera que o jogador termine de se ligar."
 	}
 
 	"CasterFound"
@@ -220,7 +220,7 @@
 	"KickSpecsAdmin"
 	{
 		"#format"	"{1:N}"
-		"pt_p"		"[{green}!{default}] O {blue}admin{default} {olive}{1}{default} expulsou os {blue}espectadores{default}."
+		"pt_p"		"O {blue}admin{default} {olive}{1}{default} expulsou os {blue}espectadores{default}."
 	}
 
 	"KickSpecsConsole"
@@ -230,18 +230,18 @@
 
 	"KickSpecsVoteSpec"
 	{
-		"pt_p"		"{default}[{olive}Cast{default}] {blue}Espectadores {default}não podem iniciar uma votação para {green}expulsar espectadores{default}."
+		"pt_p"		"{blue}Espectadores {default}não podem iniciar uma votação para {green}expulsar espectadores{default}."
 	}
 
 	"VoteInProgress"
 	{
-		"pt_p"		"{default}[{olive}Cast{default}] Já há {olive}uma votação {green}em andamento{default}."
+		"pt_p"		"Já há {olive}uma votação {green}em curso{default}."
 	}
 
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"pt_p"		"[{olive}Cast{default}] Espera {blue}{1} s{default} para iniciar outra votação."
+		"pt_p"		"Espera {blue}{1} s{default} para iniciar outra votação."
 	}
 
 	"KickSpecsVoteTitle"

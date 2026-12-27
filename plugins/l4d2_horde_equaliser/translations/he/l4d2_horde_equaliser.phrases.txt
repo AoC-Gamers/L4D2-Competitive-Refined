@@ -7,7 +7,7 @@
 
 	"NoCommonRemaining"
 	{
-		"he"		"{red}לא נותרו נגועים נפוצים{default}!"
+		"he"		"{red}לא נותרו נדבקים רגילים{default}!"
 	}
 
 	"CommonRemaining"
@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"he"		"{blue}חבורה מוגבלת{default}: {olive}%i{default} CI. דחוף קדימה או לחכות שזה ייגמר!"
+		"he"		"{blue}נחיל{default}: {olive}%i{default} CI. התקדמו או חכו שהגל יסתיים!"
 	}
 }

@@ -22,7 +22,7 @@
 
 	"PauseDelay"
 	{
-		"de"		"{blue}PAUSE{default}: {olive}%d"
+		"de"		"{blue}Pause in{default} {olive}%d{default} Sek."
 	}
 
 	"ServerPaused"
@@ -192,7 +192,7 @@
 
 	"CountdownReadyDelay"
 	{
-		"de"		"{blue}Weiter in{default}: {olive}%d{default}…"
+		"de"		"{blue}Weiter in{default} {olive}%d{default} Sek…"
 	}
 
 	"CountdownCancelled"
@@ -207,7 +207,7 @@
 
 	"CallvoteNoExploit"
 	{
-		"de"		"Warten Sie ein paar Sekunden, bevor Sie abstimmen."
+		"de"		"Du hast gerade das Team gewechselt. Warte ein paar Sekunden, bevor du abstimmst."
 	}
 
 	"CallvoteCannotTargetAdmin"

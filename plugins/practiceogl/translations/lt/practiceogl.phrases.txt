@@ -64,7 +64,7 @@
 
 	"ConsoleNotInTeam"
 	{
-		"lt"		"Reikalinga komanda: Išgyvenusieji."
+		"lt"		"Žaidėjas turi būti išgyvenusiųjų komandoje."
 	}
 
 	"ConsoleAddedItem"

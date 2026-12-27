@@ -7,7 +7,7 @@
 
 	"NoCommonRemaining"
 	{
-		"bg"		"{red}Няма общо заразени{default}!"
+		"bg"		"{red}Не останаха обикновени заразени{default}!"
 	}
 
 	"CommonRemaining"
@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"bg"		"{blue}Ограничена орда{default}: {olive}%i{default} CI. Движи напред или чакай да свърши!"
+		"bg"		"{blue}Орда{default}: {olive}%i{default} CI. Напредвайте или изчакайте ордата да отмине!"
 	}
 }

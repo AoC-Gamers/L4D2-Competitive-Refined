@@ -114,7 +114,7 @@
 
 	"TeamWiped"
 	{
-		"sk"		"{olive}Tím vylúčený{default}"
+		"sk"		"{olive}Wipe{default}"
 	}
 
 	"BonusDepleted"

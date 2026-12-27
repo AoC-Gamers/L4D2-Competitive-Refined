@@ -7,16 +7,16 @@
 
 	"freeze"
 	{
-		"bg"		"{red}Tank {default}— Появи се. {olive}Поставяне на разстоянието в пауза{default}!"
+		"bg"		"{red}Tank {default}— Появи се. {olive}Точките за разстояние са замразени{default}!"
 	}
 
 	"unfreeze"
 	{
-		"bg"		"{red}Tank {default}— Мъртъв. {olive}Отбелязването на разстоянието е възобновено{default}!"
+		"bg"		"{red}Tank {default}— Мъртъв. {olive}Отново се начисляват точки за разстояние{default}!"
 	}
 
 	"saferoom"
 	{
-		"bg"		"{red}Оцелелите са в безопасната стая{default}. {olive}Отбелязването на разстоянието е възобновено{default}!"
+		"bg"		"{red}Оцелелите стигнаха до убежището{default}. {olive}Отново се начисляват точки за разстояние{default}!"
 	}
 }

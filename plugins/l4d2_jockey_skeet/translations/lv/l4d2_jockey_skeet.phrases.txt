@@ -3,18 +3,18 @@
 	"JockeyVictim"
 	{
 		"#format"	"{1:N}"
-		"lv"		"{green}★★{default} {olive}{1}{default} → {blue}Skeet{default} → Tu"
+		"lv"		"{green}★★{default} {olive}{1}{default} notrieca tevi lēcienā ({blue}Skeet{default})."
 	}
 
 	"JockeyAttacker"
 	{
 		"#format"	"{1:N}"
-		"lv"		"{green}★★{default} Tu → {blue}Skeet{default} → Jockey ({olive}{1}{default})"
+		"lv"		"{green}★★{default} Tu notrieci {olive}{1}{default} spēlēto Jockey lēcienā ({blue}Skeet{default})."
 	}
 
 	"JockeyWitness"
 	{
 		"#format"	"{1:N},{2:N}"
-		"lv"		"{green}★★{default} Jockey ({olive}{1}{default}) ← {blue}Skeet{default} ← {olive}{2}{default}"
+		"lv"		"{green}★★{default} {olive}{2}{default} notrieca {olive}{1}{default} spēlēto Jockey lēcienā ({blue}Skeet{default})."
 	}
 }

@@ -2,51 +2,51 @@
 {
 	"NotifyKey"
 	{
-		"ro"		"Ghost — Schimbă clasa infectată: %t."
+		"ro"		"În modul fantomă, apasă %t pentru a schimba clasa."
 	}
 
 	"LimitsUp"
 	{
 		"#format"	"{1:d},{2:d}"
-		"ro"		"Selectați clasa curentă sau așteptați. ({1}/{2})"
+		"ro"		"S-a atins limita. Păstrează clasa actuală sau așteaptă. ({1}/{2})"
 	}
 
 	"CooldownWait"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"ro"		"Aştept un loc liber: {1} ({2}/{3})"
+		"ro"		"Se așteaptă eliberarea clasei {1} ({2}/{3})"
 	}
 
 	"ClassesUpAllow"
 	{
-		"ro"		"Nu există cursuri disponibile."
+		"ro"		"Nu sunt alte clase disponibile. Poți alege din nou clasa anterioară."
 	}
 
 	"ClassesUpDeny"
 	{
-		"ro"		"Nu există clase disponibile. Alege clasa curentă sau aşteaptă."
+		"ro"		"Nu sunt alte clase disponibile. Păstrează clasa actuală sau așteaptă."
 	}
 
 	"NotifyLock"
 	{
 		"#format"	"{1:.0f}"
-		"ro"		"Timp rămas pentru a selecta o clasă: {1} s."
+		"ro"		"Alegerea clasei se blochează în {1} s."
 	}
 
 	"SwitchLock"
 	{
 		"#format"	"{1:.0f}"
-		"ro"		"Selecția clasei blocată ({1} s)."
+		"ro"		"Timpul pentru alegerea clasei a expirat ({1} s)."
 	}
 
 	"MELEE"
 	{
-		"ro"		"MELEE"
+		"ro"		"ÎMPINGE"
 	}
 
 	"RELOAD"
 	{
-		"ro"		"Reîncarcă"
+		"ro"		"REÎNCĂRCARE"
 	}
 
 	"ZOOM"
@@ -61,6 +61,6 @@
 
 	"InfectedLimits"
 	{
-		"ro"		"Limitele de clasă infectate"
+		"ro"		"Limite pentru infectați"
 	}
 }

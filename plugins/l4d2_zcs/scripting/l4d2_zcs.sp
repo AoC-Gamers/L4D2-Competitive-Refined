@@ -41,7 +41,7 @@
 #define PLUGIN_NAME		"Zombie Character Select"
 #define PLUGIN_AUTHOR		"XBetaAlpha"
 #define PLUGIN_DESC		"Allows infected team players to change their class in ghost mode. (Versus Only)"
-#define PLUGIN_VERSION		"0.9.12"
+#define PLUGIN_VERSION		"0.9.13"
 #define PLUGIN_URL		"https://forums.alliedmods.net/showthread.php?t=121461"
 #define PLUGIN_FILENAME		"l4d2_zcs"
 

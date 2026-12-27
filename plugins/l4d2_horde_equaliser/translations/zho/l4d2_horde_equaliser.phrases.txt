@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"zho"		"{blue}屍潮{default}來了！這波共 {olive}%i{default} 只小殭屍，衝過去還是等清完？"
+		"zho"		"{blue}這波屍潮{default}共有 {olive}%i{default} 隻普通感染者！可以繼續推進，也可以等屍潮結束。"
 	}
 }

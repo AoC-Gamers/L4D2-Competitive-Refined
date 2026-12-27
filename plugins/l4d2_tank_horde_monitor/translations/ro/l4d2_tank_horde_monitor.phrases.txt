@@ -7,17 +7,17 @@
 
 	"TankPlay"
 	{
-		"ro"		"Tank — {blue}Hordea se opreşte{default}. Distanţa până când hoarda se întoarce: {blue}%0.1f%%{default}."
+		"ro"		"Tank — {blue}Hoarda este în pauză{default}. Hoarda revine dacă mai avansați cu {blue}%0.1f%%{default}."
 	}
 
 	"UntilHordeStarts"
 	{
-		"ro"		"Distanţa până când hoarda începe: {blue}%0.1f%%{default}…"
+		"ro"		"Hoarda revine dacă mai avansați cu {blue}%0.1f%%{default}."
 	}
 
 	"HordeResumed"
 	{
-		"ro"		"{blue}Hoarda s-a întors{default} ({green}%i%%{default}). Avansul o face mai puternică."
+		"ro"		"Hoarda a revenit la {green}%i%%{default} din putere. Cu cât avansați, cu atât devine mai puternică."
 	}
 
 	"HordeStrength"

@@ -12,32 +12,32 @@
 
 	"ForbidAddons"
 	{
-		"fr"		"Ajouts pour les commentateurs: {green}Désactivé{default}."
+		"fr"		"Add-ons des casters : {green}interdits{default}."
 	}
 
 	"AllowAddons"
 	{
-		"fr"		"Ajouts pour les commentateurs: {green}Activé{default}."
+		"fr"		"Add-ons des casters : {green}autorisés{default}."
 	}
 
 	"Reconnect"
 	{
-		"fr"		"Reconnexion au serveur en 3 s."
+		"fr"		"Reconnexion au serveur dans 3 secondes."
 	}
 
 	"CasterReconnect"
 	{
-		"fr"		"Reconnectez pour appliquer les nouveaux paramètres pour les commentateurs."
+		"fr"		"Reconnectez-vous pour appliquer les réglages des add-ons des casters."
 	}
 
 	"CasterPlay"
 	{
-		"fr"		"Quittez le mode commentaire avant de jouer."
+		"fr"		"Quittez le rôle de caster avant de jouer."
 	}
 
 	"UseNoCast"
 	{
-		"fr"		"Laisser le mode commentaire: {green}!uncast{default}"
+		"fr"		"Quitter le rôle de caster : {green}!uncast{default}"
 	}
 
 	"AuthIdError"
@@ -49,25 +49,25 @@
 	"CasterFound"
 	{
 		"#format"	"{1:s}"
-		"fr"		"Déjà inscrit comme commentateur: {1}"
+		"fr"		"Déjà inscrit comme caster: {1}"
 	}
 
 	"CasterReg"
 	{
 		"#format"	"{1:s}"
-		"fr"		"Inscrit comme commentateur: {1}"
+		"fr"		"Inscrit comme caster: {1}"
 	}
 
 	"CasterRegFrom"
 	{
 		"#format"	"{1:N}"
-		"fr"		"Un administrateur vous a enregistré comme commentateur ({1})."
+		"fr"		"Un administrateur vous a enregistré comme caster ({1})."
 	}
 
 	"CasterRegError"
 	{
 		"#format"	"{1:d}"
-		"fr"		"Impossible d'enregistrer ce commentateur (AccountID: {1})."
+		"fr"		"Impossible d'enregistrer ce caster (AccountID: {1})."
 	}
 
 	"WhitelistFound"
@@ -79,19 +79,19 @@
 	"WhitelistReg"
 	{
 		"#format"	"{1:s}"
-		"fr"		"Ajoutée à la liste des commentateurs autorisés: {1}"
+		"fr"		"Ajoutée à la liste des casters autorisés: {1}"
 	}
 
 	"WhitelistRegFrom"
 	{
 		"#format"	"{1:N}"
-		"fr"		"Un administrateur vous a ajouté à la liste des commentateurs autorisés ({1})."
+		"fr"		"Un administrateur vous a ajouté à la liste des casters autorisés ({1})."
 	}
 
 	"WhitelistRegError"
 	{
 		"#format"	"{1:d}"
-		"fr"		"Nous ne pouvons pas autoriser ce commentateur (AccountID: {1})."
+		"fr"		"Nous ne pouvons pas autoriser ce caster (AccountID: {1})."
 	}
 
 	"MenuPlayersList"
@@ -112,19 +112,19 @@
 	"CasterNoFound"
 	{
 		"#format"	"{1:s}"
-		"fr"		"Non inscrit comme commentateur: {1}"
+		"fr"		"Non inscrit comme caster: {1}"
 	}
 
 	"CasterRemove"
 	{
 		"#format"	"{1:s}"
-		"fr"		"Supprimé de la liste des commentateurs: {1}"
+		"fr"		"Supprimé de la liste des casters: {1}"
 	}
 
 	"CasterRemoveFrom"
 	{
 		"#format"	"{1:N}"
-		"fr"		"Un administrateur vous a retiré de la liste des commentateurs ({1})."
+		"fr"		"Un administrateur vous a retiré de la liste des casters ({1})."
 	}
 
 	"CasterRemoveError"
@@ -136,19 +136,19 @@
 	"WhitelistNoFound"
 	{
 		"#format"	"{1:s}"
-		"fr"		"Pas sur la liste des commentateurs autorisés: {1}"
+		"fr"		"Pas sur la liste des casters autorisés: {1}"
 	}
 
 	"WhitelistRemove"
 	{
 		"#format"	"{1:s}"
-		"fr"		"Supprimé de la liste des commentateurs autorisés: {1}"
+		"fr"		"Supprimé de la liste des casters autorisés: {1}"
 	}
 
 	"WhitelistRemoveFrom"
 	{
 		"#format"	"{1:N}"
-		"fr"		"Un administrateur vous a retiré de la liste des commentateurs autorisés ({1})."
+		"fr"		"Un administrateur vous a retiré de la liste des casters autorisés ({1})."
 	}
 
 	"WhitelistRemoveError"
@@ -159,7 +159,7 @@
 
 	"MenuCastersList"
 	{
-		"fr"		"Sélectionnez un commentateur à supprimer:"
+		"fr"		"Sélectionnez un caster à supprimer:"
 	}
 
 	"MenuWhitelistList"
@@ -174,47 +174,47 @@
 
 	"WhitelistReset"
 	{
-		"fr"		"La liste des commentateurs autorisés a été effacée."
+		"fr"		"La liste des casters autorisés a été effacée."
 	}
 
 	"SelfRegNoAdmin"
 	{
-		"fr"		"Seuls les administrateurs peuvent enregistrer d'autres joueurs comme commentateurs."
+		"fr"		"Seuls les administrateurs peuvent enregistrer d'autres joueurs comme casters."
 	}
 
 	"SelfRegDisabled"
 	{
-		"fr"		"Les commentateurs ne peuvent pas s'inscrire."
+		"fr"		"L’inscription en tant que caster nécessite l’intervention d’un admin."
 	}
 
 	"WhitelistEmpty"
 	{
-		"fr"		"La liste des commentateurs autorisés est vide. Contactez un administrateur pour vous enregistrer."
+		"fr"		"La liste des casters autorisés est vide. Contactez un admin."
 	}
 
 	"SelfRegWhitelistNotFound"
 	{
-		"fr"		"Seuls les commentateurs autorisés peuvent s'inscrire."
+		"fr"		"Vous devez figurer sur la liste des casters autorisés. Contactez un admin."
 	}
 
 	"SelfRegCasterFound"
 	{
-		"fr"		"Vous êtes déjà inscrit comme commentateur."
+		"fr"		"Vous êtes déjà inscrit comme caster."
 	}
 
 	"SelfRegSuccess"
 	{
-		"fr"		"Vous êtes maintenant inscrit comme commentateur."
+		"fr"		"Vous êtes maintenant inscrit comme caster."
 	}
 
 	"CasterEmpty"
 	{
-		"fr"		"La liste des commentateurs est vide."
+		"fr"		"La liste des casters est vide."
 	}
 
 	"UnRegCasterNonAdmin"
 	{
-		"fr"		"Seuls les administrateurs peuvent supprimer les autres commentateurs. Laisser le mode commentaire: !uncast"
+		"fr"		"Seuls les admins peuvent retirer un autre caster de la liste. Quitter le rôle de caster : {green}!uncast{default} (sans argument)"
 	}
 
 	"KickSpecsAdmin"
@@ -230,7 +230,7 @@
 
 	"KickSpecsVoteSpec"
 	{
-		"fr"		"Les spectateurs ne peuvent pas lancer de vote pour exclure des spectateurs."
+		"fr"		"Les spectateurs ne peuvent pas lancer de vote pour exclure d’autres spectateurs."
 	}
 
 	"VoteInProgress"
@@ -241,12 +241,12 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"fr"		"Temps jusqu'au prochain vote: {1} s."
+		"fr"		"Prochain vote dans {blue}{1}{default} s."
 	}
 
 	"KickSpecsVoteTitle"
 	{
-		"fr"		"Retirer tous les spectateurs sans immunité d'administrateur, de commentateur ou de spectateur?"
+		"fr"		"Retirer tous les spectateurs sans immunité d'administrateur, de caster ou de spectateur?"
 	}
 
 	"KickSpecsVoteSuccess"
@@ -261,12 +261,12 @@
 
 	"MenuActive"
 	{
-		"fr"		"Commentateurs actifs"
+		"fr"		"Casters actifs"
 	}
 
 	"MenuAllowed"
 	{
-		"fr"		"Commentateurs autorisés"
+		"fr"		"Casters autorisés"
 	}
 
 	"MenuRegister"

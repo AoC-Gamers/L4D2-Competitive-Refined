@@ -64,7 +64,7 @@
 
 	"ConsoleNotInTeam"
 	{
-		"pl"		"Potrzebny zespół: Ocalali."
+		"pl"		"Gracz musi być w drużynie ocalałych."
 	}
 
 	"ConsoleAddedItem"

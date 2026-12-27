@@ -2,51 +2,51 @@
 {
 	"NotifyKey"
 	{
-		"de"		"Ghost — Infizierte Klasse ändern: %t."
+		"de"		"Drücke im Ghost-Modus %t, um die Klasse zu wechseln."
 	}
 
 	"LimitsUp"
 	{
 		"#format"	"{1:d},{2:d}"
-		"de"		"Grenze erreicht. Wählen Sie Ihre aktuelle Klasse oder warten. ({1}/{2})"
+		"de"		"Limit erreicht. Behalte deine Klasse oder warte. ({1}/{2})"
 	}
 
 	"CooldownWait"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"de"		"Warten auf eine freie Stelle: {1} ({2}/{3})"
+		"de"		"Warte, bis die Klasse {1} frei wird ({2}/{3})"
 	}
 
 	"ClassesUpAllow"
 	{
-		"de"		"Es gibt keine verfügbaren Kurse."
+		"de"		"Keine andere Klasse frei. Du kannst deine letzte Klasse erneut wählen."
 	}
 
 	"ClassesUpDeny"
 	{
-		"de"		"Keine verfügbaren Klassen. Wählen Sie Ihre aktuelle Klasse oder warten."
+		"de"		"Keine andere Klasse frei. Behalte deine Klasse oder warte."
 	}
 
 	"NotifyLock"
 	{
 		"#format"	"{1:.0f}"
-		"de"		"Zeit zur Auswahl einer Klasse: {1} s."
+		"de"		"Die Klassenwahl endet in {1} Sek."
 	}
 
 	"SwitchLock"
 	{
 		"#format"	"{1:.0f}"
-		"de"		"Auswahl der Klasse gesperrt ({1} s)."
+		"de"		"Zeit für die Klassenwahl abgelaufen ({1} Sek.)."
 	}
 
 	"MELEE"
 	{
-		"de"		"MELEE"
+		"de"		"SCHUBSEN"
 	}
 
 	"RELOAD"
 	{
-		"de"		"Nachladen"
+		"de"		"NACHLADEN"
 	}
 
 	"ZOOM"
@@ -61,6 +61,6 @@
 
 	"InfectedLimits"
 	{
-		"de"		"Infizierte Klassengrenzwerte"
+		"de"		"Klassenlimits der Infizierten"
 	}
 }

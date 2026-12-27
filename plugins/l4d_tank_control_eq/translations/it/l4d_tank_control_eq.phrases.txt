@@ -7,12 +7,12 @@
 
 	"Refilled"
 	{
-		"it"		"{default}({green}%N{default}) {olive}Controllo {red}100％"
+		"it"		"{default}({green}%N{default}) {olive}Barra di controllo di nuovo piena{default}."
 	}
 
 	"RefilledBot"
 	{
-		"it"		"{olive}Controllo {red}100％"
+		"it"		"{olive}Barra di controllo di nuovo piena{default}."
 	}
 
 	"TagSelection"
@@ -22,12 +22,12 @@
 
 	"YouBecomeTank"
 	{
-		"it"		"{green}Il prossimo {default}({red}Tank{default}): Tu!"
+		"it"		"{green}Giocherai come {red}Tank{default}!"
 	}
 
 	"BecomeTank"
 	{
-		"it"		"{red}Tank {default}— Il prossimo: {olive}%N{default}!"
+		"it"		"{olive}%N {default}giocherà come {red}Tank{default}!"
 	}
 
 	"TagControl"
@@ -37,16 +37,16 @@
 
 	"InvalidTarget"
 	{
-		"it"		"{default}Tank — Trasferimento fallito"
+		"it"		"{default}Non puoi passare il Tank a questo giocatore."
 	}
 
 	"NoInfected"
 	{
-		"it"		"{olive}%N {default}— Passaggio ✗ (Squadra richiesta: Infetti) (Tank)."
+		"it"		"{olive}%N {default}non è tra gli infetti e non può ricevere il Tank."
 	}
 
 	"HintText"
 	{
-		"it"		"Controllo: 100％"
+		"it"		"Barra di controllo di nuovo piena"
 	}
 }

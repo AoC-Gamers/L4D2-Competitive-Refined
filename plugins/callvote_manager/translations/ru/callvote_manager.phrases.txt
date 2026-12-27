@@ -13,7 +13,7 @@
 	"TryAgain"
 	{
 		"#format"	"{1:i}"
-		"ru"		"Голосование недоступно {1} s."
+		"ru"		"Следующее голосование через {1} с."
 	}
 
 	"ChangeDifficulty"
@@ -37,7 +37,7 @@
 	"ChangeAllTalk"
 	{
 		"#format"	"{1:N},{2:s},{3:s}"
-		"ru"		"{green}{1}{default} начал голосование за {olive}{2}{default}: {green}{3}{default}"
+		"ru"		"{green}{1}{default} — Голосование: {olive}{2}{default} — {green}{3}{default}"
 	}
 
 	"VoteDisabled"

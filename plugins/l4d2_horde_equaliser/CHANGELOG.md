@@ -1,5 +1,9 @@
 # L4D2 Horde Equaliser changelog
 
+## 3.0.16 — 2026-12-26
+
+- Clarify the limited horde size and the choice to push or wait. Install the updated phrase files with the plugin.
+
 ## 3.0.15 — 2026-12-26
 
 - Add 27 languages for all 4 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

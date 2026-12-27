@@ -203,7 +203,7 @@
 	"Spechud_SurvivorIncap"
 	{
 		"#format"	"{1:s},{2:i},{3:s},{4:s},{5:i}"
-		"he"		"{1}: <{2}HP@{3}> [{4} {5}]"
+		"he"		"{1}: <{2} HP · {3}> [{4} {5}]"
 	}
 
 	"Spechud_SurvivorBleeding"
@@ -215,7 +215,7 @@
 	"Spechud_SurvivorBleedingIncap"
 	{
 		"#format"	"{1:s},{2:i},{3:s},{4:s}"
-		"he"		"{1}: {2}HP ({3}) [{4}]"
+		"he"		"{1}: {2} HP ({3}) [{4}]"
 	}
 
 	"Spechud_InfectedDead"

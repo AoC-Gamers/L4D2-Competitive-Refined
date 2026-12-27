@@ -7,12 +7,12 @@
 
 	"Refilled"
 	{
-		"pt_p"		"{olive}Barra de controlo{default} de {green}%N{default} {red}cheia{default}"
+		"pt_p"		"A {olive}barra de controlo{default} de {green}%N{default} voltou a {red}encher{default}."
 	}
 
 	"RefilledBot"
 	{
-		"pt_p"		"{olive}Barra de controlo {red}cheia{default}"
+		"pt_p"		"A {olive}barra de controlo{default} voltou a {red}encher{default}."
 	}
 
 	"TagSelection"
@@ -42,11 +42,11 @@
 
 	"NoInfected"
 	{
-		"pt_p"		"{olive}%N{default} não está na equipa dos infectados. Não é possível passar o Tank."
+		"pt_p"		"{olive}%N{default} não está na equipa dos infetados. Não é possível passar o Tank."
 	}
 
 	"HintText"
 	{
-		"pt_p"		"{olive}Barra de controlo {red}cheia{default}"
+		"pt_p"		"A barra de controlo voltou a encher."
 	}
 }

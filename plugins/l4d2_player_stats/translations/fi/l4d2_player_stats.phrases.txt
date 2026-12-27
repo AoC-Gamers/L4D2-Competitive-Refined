@@ -58,17 +58,17 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"fi"		"sm_stats_utils - Molotov / Bile / Pipe."
+		"fi"		"sm_stats_utils - Kierros · Heitot (Molotov, Bile, Pipe Bomb)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"fi"		"sm_stats_items - Kierros · Esine."
+		"fi"		"sm_stats_items - Kierros · Kulutustavarat (Pills, Adrenaline, Kits, Defib)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"fi"		"sm_stats_support - Joukkue tukee tätä kierrosta."
+		"fi"		"sm_stats_support - Kierros · Tuki."
 	}
 
 	"HelpCommandMVPScavenge"
@@ -78,12 +78,12 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"fi"		"sm_stats_infect - SI · Pins / Support."
+		"fi"		"sm_stats_infect - Puolisko · SI (Pins, Tuki)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"fi"		"sm_stats_tank - Tank · Vahinko, Aika."
+		"fi"		"sm_stats_tank - Puolisko · Tank (Vahinko, Aika)."
 	}
 
 	"HelpCommandMVPHelp"
@@ -177,91 +177,91 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"fi"		"{1} - Campaign -- Yritykset {2} -- {3}"
+		"fi"		"{1} - Kampanja · Kierroskohtainen yhteenveto -- Yritys {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fi"		"{1} - Campaign -- Yritykset {2} -- Kaikki kartat"
+		"fi"		"{1} - Kampanja · Kierroskohtainen yhteenveto -- Yritys {2} -- Kaikki kartat"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"fi"		"{1} - Kierros · Taitoja -- Sarja {2} -- {3}"
+		"fi"		"{1} - Kierroskohtainen yhteenveto -- Sarja {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fi"		"{1} - Kierros · Taitoja -- Sarja {2} -- Kaikki kartat"
+		"fi"		"{1} - Kierroskohtainen yhteenveto -- Sarja {2} -- Kaikki kartat"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"fi"		"{1} - Scavenge · Aika -- Match {2} -- {3}"
+		"fi"		"{1} - Scavenge · Puolisko -- Ottelu {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fi"		"{1} - Scavenge · Aika -- Match {2} -- Kaikki kartat"
+		"fi"		"{1} - Scavenge · Puolisko -- Ottelu {2} -- Kaikki kartat"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"fi"		"{1} - Survival · Yritykset · Taitoja -- Set {2} -- {3}"
+		"fi"		"{1} - Survival · Yritys -- Sarja {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fi"		"{1} - Survival · Yritykset · Taitoja -- Set {2} -- Kaikki kartat"
+		"fi"		"{1} - Survival · Yritys -- Sarja {2} -- Kaikki kartat"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"fi"		"{1} - Kierros · Taitoja -- Istunto {2} -- {3}"
+		"fi"		"{1} - Kierroskohtainen yhteenveto -- Istunto {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fi"		"{1} - Kierros · Taitoja -- Istunto {2} -- Kaikki kartat"
+		"fi"		"{1} - Kierroskohtainen yhteenveto -- Istunto {2} -- Kaikki kartat"
 	}
 
 	"HistorySummaryCampaign"
 	{
 		"#format"	"{1:d}"
-		"fi"		"Kampanjaa koskevat tiedot: {1}"
+		"fi"		"Kampanja · Merkinnät: {1}"
 	}
 
 	"HistorySummarySeries"
 	{
 		"#format"	"{1:d}"
-		"fi"		"Sarja · Kierros: {1}"
+		"fi"		"Sarja · Kierrokset: {1}"
 	}
 
 	"HistorySummaryScavenge"
 	{
 		"#format"	"{1:d}"
-		"fi"		"Scavenge · Puolet pelattu: {1}"
+		"fi"		"Scavenge · Puolisko: {1}"
 	}
 
 	"HistorySummarySurvival"
 	{
 		"#format"	"{1:d},{2:s}"
-		"fi"		"Survival · Yritykset: {1} | Paras hetki: {2}"
+		"fi"		"Survival · Yritys: {1} | Paras aika: {2}"
 	}
 
 	"HistorySummaryGeneric"
 	{
 		"#format"	"{1:d}"
-		"fi"		"Historiaa koskevat tiedot: {1}"
+		"fi"		"Merkinnät: {1}"
 	}
 
 	"HistoryCampaignScore"
@@ -350,7 +350,7 @@
 	"PanelTitleConsumableStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fi"		"{1} - Kulutusmateriaalit -- Kierros {2}"
+		"fi"		"{1} - Kulutustavarat -- Kierros {2}"
 	}
 
 	"PanelTitleSupportStats"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"fi"		"Yhteensä: Heitetään {1} | Sytytetyt zombit {2}"
+		"fi"		"Yhteensä · Heitot: {1} | Sytytetyt zombit {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"fi"		"Yhteensä: Heitetään {1} | Pelaajat · Bile {2} | Tank · Bile {3}"
+		"fi"		"Yhteensä · Heitot: {1} | Pelaajat · Bile {2} | Tank · Bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"fi"		"Yhteensä: Heitetään {1}"
+		"fi"		"Yhteensä · Heitot: {1}"
 	}
 
 	"PanelTotalsConsumables"
@@ -635,7 +635,7 @@
 
 	"ColumnCount"
 	{
-		"fi"		"Heitetään"
+		"fi"		"Heitot"
 	}
 
 	"ColumnTotal"

@@ -114,7 +114,7 @@
 
 	"TeamWiped"
 	{
-		"tr"		"{olive}Takım atıldı{default}"
+		"tr"		"{olive}Wipe{default}"
 	}
 
 	"BonusDepleted"

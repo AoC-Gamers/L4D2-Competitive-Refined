@@ -13,7 +13,7 @@
 	"TryAgain"
 	{
 		"#format"	"{1:i}"
-		"las"		"Ahora no puedes iniciar una votación. Vuelve a intentarlo en {1} s."
+		"las"		"Espera {1} s antes de iniciar otra votación."
 	}
 
 	"ChangeDifficulty"
@@ -57,12 +57,12 @@
 
 	"KickSelf"
 	{
-		"las"		"No puedes {red}votar para expulsarte{default}."
+		"las"		"No puedes votar para {red}expulsarte a ti mismo{default}."
 	}
 
 	"KickDifferentTeam"
 	{
-		"las"		"Solo puedes {red}expulsar{default} a jugadores de {olive}tu equipo{default}."
+		"las"		"Solo puedes votar para {red}expulsar{default} a alguien de {olive}tu equipo{default}."
 	}
 
 	"Immunity"

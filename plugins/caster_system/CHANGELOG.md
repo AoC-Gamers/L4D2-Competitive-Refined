@@ -1,5 +1,9 @@
 # L4D2 Caster System changelog
 
+## 2.0.8 — 2026-12-26
+
+- Clarify caster add-on permissions, registration and how to leave the role. Install the updated phrase files with the plugin.
+
 ## 2.0.7 — 2026-12-26
 
 - Add 27 languages for all 57 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

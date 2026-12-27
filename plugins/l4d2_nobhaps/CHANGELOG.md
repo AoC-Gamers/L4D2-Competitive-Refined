@@ -1,5 +1,9 @@
 # Simple Anti-Bunnyhop changelog
 
+## 0.5.7 — 2026-12-26
+
+- Clarify which players can use bhop in Latin American Spanish and European Portuguese. Install the updated phrase files with the plugin.
+
 ## 0.5.6 — 2026-12-26
 
 - Add 27 languages for all 5 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

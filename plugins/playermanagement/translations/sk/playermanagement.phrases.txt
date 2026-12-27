@@ -12,7 +12,7 @@
 
 	"NoSnoop"
 	{
-		"sk"		"Tank — {red}Nešpieguj druhý tím{default}!"
+		"sk"		"{red}Kým je Tank v hre, nemôžeš prejsť k divákom{default}!"
 	}
 
 	"BecomeSpectator"
@@ -22,7 +22,7 @@
 
 	"WhileCapped"
 	{
-		"sk"		"{red}Nemôžete prejsť na režim divákov, keď ste pripnuté{default}!"
+		"sk"		"{red}Nemôžeš prejsť k divákom, keď ťa drží špeciálny nakazený{default}!"
 	}
 
 	"FixBot"

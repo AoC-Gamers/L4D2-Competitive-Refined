@@ -58,17 +58,17 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"nl"		"sm_stats_utils - Molotov / Bile / Pipe."
+		"nl"		"sm_stats_utils - Ronde · Worpen (Molotov, Bile, Pipe Bomb)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"nl"		"sm_stats_items - Ronde · Voorwerp."
+		"nl"		"sm_stats_items - Ronde · Verbruiksitems (Pills, Adrenaline, Kits, Defib)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"nl"		"sm_stats_support - Teamondersteuning deze ronde."
+		"nl"		"sm_stats_support - Ronde · Ondersteuning."
 	}
 
 	"HelpCommandMVPScavenge"
@@ -78,12 +78,12 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"nl"		"sm_stats_infect - SI · Pins / Support."
+		"nl"		"sm_stats_infect - Helft · SI (Pins, Ondersteuning)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"nl"		"sm_stats_tank - Tank · Schade, Tijd."
+		"nl"		"sm_stats_tank - Helft · Tank (Schade, Tijd)."
 	}
 
 	"HelpCommandMVPHelp"
@@ -177,91 +177,91 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"nl"		"{1} - Campaign -- Pogingen {2} -- {3}"
+		"nl"		"{1} - Campagne · Overzicht per ronde -- Poging {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"nl"		"{1} - Campaign -- Pogingen {2} -- Alle maps"
+		"nl"		"{1} - Campagne · Overzicht per ronde -- Poging {2} -- Alle maps"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"nl"		"{1} - Ronde · Vaardigheden -- Reeks {2} -- {3}"
+		"nl"		"{1} - Overzicht per ronde -- Serie {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"nl"		"{1} - Ronde · Vaardigheden -- Reeks {2} -- Alle maps"
+		"nl"		"{1} - Overzicht per ronde -- Serie {2} -- Alle maps"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"nl"		"{1} - Scavenge · Tijd -- Match {2} -- {3}"
+		"nl"		"{1} - Scavenge · Helft -- Wedstrijd {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"nl"		"{1} - Scavenge · Tijd -- Match {2} -- Alle maps"
+		"nl"		"{1} - Scavenge · Helft -- Wedstrijd {2} -- Alle maps"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"nl"		"{1} - Survival · Pogingen · Vaardigheden -- Set {2} -- {3}"
+		"nl"		"{1} - Survival · Poging -- Serie {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"nl"		"{1} - Survival · Pogingen · Vaardigheden -- Set {2} -- Alle maps"
+		"nl"		"{1} - Survival · Poging -- Serie {2} -- Alle maps"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"nl"		"{1} - Ronde · Vaardigheden -- Sessie {2} -- {3}"
+		"nl"		"{1} - Overzicht per ronde -- Sessie {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"nl"		"{1} - Ronde · Vaardigheden -- Sessie {2} -- Alle maps"
+		"nl"		"{1} - Overzicht per ronde -- Sessie {2} -- Alle maps"
 	}
 
 	"HistorySummaryCampaign"
 	{
 		"#format"	"{1:d}"
-		"nl"		"Inschrijvingen van de campagne: {1}"
+		"nl"		"Campagne · Vermeldingen: {1}"
 	}
 
 	"HistorySummarySeries"
 	{
 		"#format"	"{1:d}"
-		"nl"		"Reeks · Ronde: {1}"
+		"nl"		"Serie · Rondes: {1}"
 	}
 
 	"HistorySummaryScavenge"
 	{
 		"#format"	"{1:d}"
-		"nl"		"Scavenge · De helft gespeeld: {1}"
+		"nl"		"Scavenge · Helft: {1}"
 	}
 
 	"HistorySummarySurvival"
 	{
 		"#format"	"{1:d},{2:s}"
-		"nl"		"Survival · Pogingen: {1} | Het beste moment: {2}"
+		"nl"		"Survival · Poging: {1} | Beste tijd: {2}"
 	}
 
 	"HistorySummaryGeneric"
 	{
 		"#format"	"{1:d}"
-		"nl"		"Geschiedenis: {1}"
+		"nl"		"Vermeldingen: {1}"
 	}
 
 	"HistoryCampaignScore"
@@ -350,7 +350,7 @@
 	"PanelTitleConsumableStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"nl"		"{1} - Consumptiemateriaal -- Ronde {2}"
+		"nl"		"{1} - Verbruiksitems -- Ronde {2}"
 	}
 
 	"PanelTitleSupportStats"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"nl"		"Totaal: Werpen {1} | In brand gestoken zombies {2}"
+		"nl"		"Totaal · Worpen: {1} | In brand gestoken zombies {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"nl"		"Totaal: Werpen {1} | Spelers · Bile {2} | Tank · Bile {3}"
+		"nl"		"Totaal · Worpen: {1} | Spelers · Bile {2} | Tank · Bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"nl"		"Totaal: Werpen {1}"
+		"nl"		"Totaal · Worpen: {1}"
 	}
 
 	"PanelTotalsConsumables"
@@ -635,7 +635,7 @@
 
 	"ColumnCount"
 	{
-		"nl"		"Werpen"
+		"nl"		"Worpen"
 	}
 
 	"ColumnTotal"

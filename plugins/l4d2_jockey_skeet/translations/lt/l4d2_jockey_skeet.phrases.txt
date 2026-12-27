@@ -3,18 +3,18 @@
 	"JockeyVictim"
 	{
 		"#format"	"{1:N}"
-		"lt"		"{green}★★{default} {olive}{1}{default} → {blue}Skeet{default} → Tu"
+		"lt"		"{green}★★{default} {olive}{1}{default} numušė tave ore ({blue}Skeet{default})."
 	}
 
 	"JockeyAttacker"
 	{
 		"#format"	"{1:N}"
-		"lt"		"{green}★★{default} Tu → {blue}Skeet{default} → Jockey ({olive}{1}{default})"
+		"lt"		"{green}★★{default} Numušei žaidėjo {olive}{1}{default} Jockey ore ({blue}Skeet{default})."
 	}
 
 	"JockeyWitness"
 	{
 		"#format"	"{1:N},{2:N}"
-		"lt"		"{green}★★{default} Jockey ({olive}{1}{default}) ← {blue}Skeet{default} ← {olive}{2}{default}"
+		"lt"		"{green}★★{default} {olive}{2}{default} numušė žaidėjo {olive}{1}{default} Jockey ore ({blue}Skeet{default})."
 	}
 }

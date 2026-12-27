@@ -58,17 +58,17 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"cze"		"sm_stats_utils - Molotov / Bile / Pipe."
+		"cze"		"sm_stats_utils - Kolo · Hody (Molotov, Bile, Pipe Bomb)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"cze"		"sm_stats_items - Kolo · Předmět."
+		"cze"		"sm_stats_items - Kolo · Spotřební předměty (Pills, Adrenaline, Kits, Defib)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"cze"		"sm_stats_support - Podpora týmu v tomto kole."
+		"cze"		"sm_stats_support - Kolo · Podpora."
 	}
 
 	"HelpCommandMVPScavenge"
@@ -78,12 +78,12 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"cze"		"sm_stats_infect - SI · Pins / Support."
+		"cze"		"sm_stats_infect - Polovina · SI (Pins, Podpora)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"cze"		"sm_stats_tank - Tank · Poškození, Čas."
+		"cze"		"sm_stats_tank - Polovina · Tank (Poškození, Čas)."
 	}
 
 	"HelpCommandMVPHelp"
@@ -177,91 +177,91 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"cze"		"{1} - Campaign -- Pokusy {2} -- {3}"
+		"cze"		"{1} - Kampaň · Přehled po kolech -- Pokus {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"cze"		"{1} - Campaign -- Pokusy {2} -- Všechny mapy"
+		"cze"		"{1} - Kampaň · Přehled po kolech -- Pokus {2} -- Všechny mapy"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"cze"		"{1} - Kolo · Zručnosti -- Série {2} -- {3}"
+		"cze"		"{1} - Přehled po kolech -- Série {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"cze"		"{1} - Kolo · Zručnosti -- Série {2} -- Všechny mapy"
+		"cze"		"{1} - Přehled po kolech -- Série {2} -- Všechny mapy"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"cze"		"{1} - Scavenge · Čas -- Match {2} -- {3}"
+		"cze"		"{1} - Scavenge · Polovina -- Zápas {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"cze"		"{1} - Scavenge · Čas -- Match {2} -- Všechny mapy"
+		"cze"		"{1} - Scavenge · Polovina -- Zápas {2} -- Všechny mapy"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"cze"		"{1} - Survival · Pokusy · Zručnosti -- Set {2} -- {3}"
+		"cze"		"{1} - Survival · Pokus -- Série {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"cze"		"{1} - Survival · Pokusy · Zručnosti -- Set {2} -- Všechny mapy"
+		"cze"		"{1} - Survival · Pokus -- Série {2} -- Všechny mapy"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"cze"		"{1} - Kolo · Zručnosti -- Relace {2} -- {3}"
+		"cze"		"{1} - Přehled po kolech -- Relace {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"cze"		"{1} - Kolo · Zručnosti -- Relace {2} -- Všechny mapy"
+		"cze"		"{1} - Přehled po kolech -- Relace {2} -- Všechny mapy"
 	}
 
 	"HistorySummaryCampaign"
 	{
 		"#format"	"{1:d}"
-		"cze"		"Záznamy z kampaně: {1}"
+		"cze"		"Kampaň · Záznamy: {1}"
 	}
 
 	"HistorySummarySeries"
 	{
 		"#format"	"{1:d}"
-		"cze"		"Série · Kolo: {1}"
+		"cze"		"Série · Kola: {1}"
 	}
 
 	"HistorySummaryScavenge"
 	{
 		"#format"	"{1:d}"
-		"cze"		"Scavenge · Hráli jsme půlku: {1}"
+		"cze"		"Scavenge · Polovina: {1}"
 	}
 
 	"HistorySummarySurvival"
 	{
 		"#format"	"{1:d},{2:s}"
-		"cze"		"Survival · Pokusy: {1} | Nejlepší čas: {2}"
+		"cze"		"Survival · Pokus: {1} | Nejlepší čas: {2}"
 	}
 
 	"HistorySummaryGeneric"
 	{
 		"#format"	"{1:d}"
-		"cze"		"Záznamy z historie: {1}"
+		"cze"		"Záznamy: {1}"
 	}
 
 	"HistoryCampaignScore"
@@ -350,7 +350,7 @@
 	"PanelTitleConsumableStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"cze"		"{1} - Spotřební materiály -- Kolo {2}"
+		"cze"		"{1} - Spotřební předměty -- Kolo {2}"
 	}
 
 	"PanelTitleSupportStats"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"cze"		"Celkové: Hádky {1} | Zapálení zombie {2}"
+		"cze"		"Celkové · Hody: {1} | Zapálení zombie {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"cze"		"Celkové: Hádky {1} | Hráči · Bile {2} | Tank · Bile {3}"
+		"cze"		"Celkové · Hody: {1} | Hráči · Bile {2} | Tank · Bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"cze"		"Celkové: Hádky {1}"
+		"cze"		"Celkové · Hody: {1}"
 	}
 
 	"PanelTotalsConsumables"
@@ -635,7 +635,7 @@
 
 	"ColumnCount"
 	{
-		"cze"		"Hádky"
+		"cze"		"Hody"
 	}
 
 	"ColumnTotal"

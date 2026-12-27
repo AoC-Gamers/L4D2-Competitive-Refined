@@ -15,13 +15,13 @@
 	"RestoreRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"no"		"{default}<{olive}Rates{default}> Gjenopprette nettverksinnstillingene: {teamcolor}{1}/{2}/{3}"
+		"no"		"{default}<{olive}Rates{default}> Gjenopprett de gamle nettverksverdiene: {teamcolor}{1}/{2}/{3}"
 	}
 
 	"RestoreKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"no"		"Gjenopprette tidligere priser: {1}/{2}/{3}"
+		"no"		"Gjenopprett de gamle nettverksverdiene: {1}/{2}/{3}. Bruk bare sifre."
 	}
 
 	"RateList"
@@ -31,37 +31,37 @@
 
 	"InvalidRates"
 	{
-		"no"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Ugyldige nettverksinnstillinger: {teamcolor}%s/%s/%s {olive}%t"
+		"no"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Ugyldige nettverksverdier: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"InvalidChange"
 	{
-		"no"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Uautorisert endring av nettverksinnstillinger under spill: {teamcolor}%s/%s/%s {olive}%t"
+		"no"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Nettverksverdier endret under kampen: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateSpectator"
 	{
-		"no"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Tilskuere (Ugyldige nettverksinnstillinger): {teamcolor}%s/%s/%s {olive}%t"
+		"no"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Tilskuer · Ugyldige nettverksverdier: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateKick"
 	{
-		"no"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Fjernet for ugyldige nettverksinnstillinger: {teamcolor}%s/%s/%s {olive}%t"
+		"no"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Kastet ut · Ugyldige nettverksverdier: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateChangeKick"
 	{
-		"no"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Fjernet for å endre nettverksinnstillinger: {teamcolor}%s/%s/%s {olive}%t"
+		"no"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Kastet ut · Nettverksverdier endret under kampen: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"BadDigits"
 	{
-		"no"		"[Ugyldig cmd/upd]"
+		"no"		"[cmd/upd: Ugyldige verdier]"
 	}
 
 	"LowRates"
 	{
-		"no"		"[For lavt cmd/update/rate]"
+		"no"		"[cmd/update/rate: For lave verdier]"
 	}
 
 	"ChangeCount"
@@ -73,24 +73,24 @@
 	"AdjustRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"no"		"{default}<{olive}Rates{default}> Sett nettverkspriser over {olive}{1}/{2}/{3}"
+		"no"		"{default}<{olive}Rates{default}> Sett nettverksverdiene høyere enn {olive}{1}/{2}/{3}{default}."
 	}
 
 	"AdjustRatesDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"no"		"{default}<{olive}Rates{default}> Sett nettverkspriser over {olive}{1}/{2}/{3} (Bruk bare tall)"
+		"no"		"{default}<{olive}Rates{default}> Sett nettverksverdiene høyere enn {olive}{1}/{2}/{3}{default}. Bruk bare sifre."
 	}
 
 	"AdjustKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"no"		"Sett nettverkspriser over {1}/{2}/{3}"
+		"no"		"Sett nettverksverdiene høyere enn {1}/{2}/{3}."
 	}
 
 	"AdjustKickDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"no"		"Sett nettverkspriser over {1}/{2}/{3} (Bruk bare tall)"
+		"no"		"Sett nettverksverdiene høyere enn {1}/{2}/{3}. Bruk bare sifre."
 	}
 }

@@ -12,7 +12,7 @@
 
 	"NoSnoop"
 	{
-		"hu"		"Tank — {red}Ne kémkedj a másik csapat után{default}!"
+		"hu"		"{red}Amíg a Tank játékban van, nem válthatsz nézőre{default}!"
 	}
 
 	"BecomeSpectator"
@@ -22,7 +22,7 @@
 
 	"WhileCapped"
 	{
-		"hu"		"{red}Nem kapcsolható a néző módba, amíg rögzítve van{default}!"
+		"hu"		"{red}Nem válthatsz nézőre, amíg egy különleges fertőzött fogva tart{default}!"
 	}
 
 	"FixBot"

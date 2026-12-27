@@ -24,7 +24,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"ua"		"[{olive}Readyup{default}] Час до наступного голосування: {blue}{1} s{default}."
+		"ua"		"{blue}[{default}ReadyUp{blue}] {default}Наступне голосування через {blue}{1}{default} с."
 	}
 
 	"Player marked unready"
@@ -53,12 +53,12 @@
 
 	"HintReady"
 	{
-		"ua"		"Ви готові.\nНе готовий: !unready / F2"
+		"ua"		"Ви готові.\nСкасувати: !unready / F2"
 	}
 
 	"HintUnready"
 	{
-		"ua"		"Ви не готові.\nГотовий: !ready / F1"
+		"ua"		"Ви ще не готові.\nГотовий: !ready / F1"
 	}
 
 	"LiveCountdownBegin"
@@ -69,7 +69,7 @@
 	"LiveCountdown"
 	{
 		"#format"	"{1:d}"
-		"ua"		"Початок через: {1}\nСкасувати: !unready / F2"
+		"ua"		"Початок через {1} с\nСкасувати: !unready / F2"
 	}
 
 	"LiveCountdownCancelled"
@@ -90,7 +90,7 @@
 	"AutoStartCountdown"
 	{
 		"#format"	"{1:d}"
-		"ua"		"Початок через: {1}"
+		"ua"		"Початок через {1} с"
 	}
 
 	"AutoStartWaiting"

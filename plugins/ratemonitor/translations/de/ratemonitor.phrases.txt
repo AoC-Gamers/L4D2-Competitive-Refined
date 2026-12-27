@@ -15,13 +15,13 @@
 	"RestoreRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"de"		"{default}<{olive}Rates{default}> Wiederherstellen der Netzwerk-Einstellungen: {teamcolor}{1}/{2}/{3}"
+		"de"		"{default}<{olive}Rates{default}> Stelle deine vorherigen Rates wieder her: {teamcolor}{1}/{2}/{3}"
 	}
 
 	"RestoreKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"de"		"Wiederherstellen der vorherigen Raten. Nur Ziffern verwenden: {1}/{2}/{3}"
+		"de"		"Stelle deine vorherigen Rates wieder her: {1}/{2}/{3}. Verwende nur Ziffern."
 	}
 
 	"RateList"
@@ -31,37 +31,37 @@
 
 	"InvalidRates"
 	{
-		"de"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Nicht gültige Netzwerkinstallationen: {teamcolor}%s/%s/%s {olive}%t"
+		"de"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Unzulässige Rates: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"InvalidChange"
 	{
-		"de"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Nicht autorisierte Änderung der Netzwerk-Einstellungen während des Spiels: {teamcolor}%s/%s/%s {olive}%t"
+		"de"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Rates während des Spiels geändert: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateSpectator"
 	{
-		"de"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Zuschauer (Nicht gültige Netzwerkinstallationen): {teamcolor}%s/%s/%s {olive}%t"
+		"de"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Zuschauer · Unzulässige Rates: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateKick"
 	{
-		"de"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Entfernt für ungültige Netzwerkinstallationen: {teamcolor}%s/%s/%s {olive}%t"
+		"de"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Vom Server geworfen · Unzulässige Rates: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateChangeKick"
 	{
-		"de"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Zur Änderung der Netzwerk-Einstellungen entfernt: {teamcolor}%s/%s/%s {olive}%t"
+		"de"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Vom Server geworfen · Rates während des Spiels geändert: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"BadDigits"
 	{
-		"de"		"[Nicht gültig cmd/upd]"
+		"de"		"[cmd/upd: Ungültige Werte]"
 	}
 
 	"LowRates"
 	{
-		"de"		"[Zu tief cmd/update/rate]"
+		"de"		"[cmd/update/rate: Zu niedrig]"
 	}
 
 	"ChangeCount"
@@ -73,24 +73,24 @@
 	"AdjustRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"de"		"{default}<{olive}Rates{default}> Festlegen Sie die Netzzinsen über {olive}{1}/{2}/{3}"
+		"de"		"{default}<{olive}Rates{default}> Stelle deine Rates höher ein als {olive}{1}/{2}/{3}{default}."
 	}
 
 	"AdjustRatesDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"de"		"{default}<{olive}Rates{default}> Festlegen Sie die Netzzinsen über {olive}{1}/{2}/{3} (Nur Ziffern verwenden)"
+		"de"		"{default}<{olive}Rates{default}> Stelle deine Rates höher ein als {olive}{1}/{2}/{3}{default}. Verwende nur Ziffern."
 	}
 
 	"AdjustKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"de"		"Festlegen Sie die Netzzinsen über {1}/{2}/{3}"
+		"de"		"Stelle deine Rates höher ein als {1}/{2}/{3}."
 	}
 
 	"AdjustKickDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"de"		"Festlegen Sie die Netzzinsen über {1}/{2}/{3} (Nur Ziffern verwenden)"
+		"de"		"Stelle deine Rates höher ein als {1}/{2}/{3}. Verwende nur Ziffern."
 	}
 }

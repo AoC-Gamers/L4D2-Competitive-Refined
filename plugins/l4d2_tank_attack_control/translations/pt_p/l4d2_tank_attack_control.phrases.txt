@@ -2,7 +2,7 @@
 {
 	"Title"
 	{
-		"pt_p"		"{blue}[{default}Arremessos do Tank{blue}]"
+		"pt_p"		"{blue}[{default}Lançamentos do Tank{blue}]"
 	}
 
 	"Reload"

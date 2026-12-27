@@ -27,7 +27,7 @@
 
 #define L4D_TEAM_SPECTATE 1
 
-#define PLUGIN_VERSION "1.5.8"
+#define PLUGIN_VERSION "1.5.9"
 
 public Plugin myinfo =
 {

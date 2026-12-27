@@ -7,17 +7,17 @@
 
 	"TankPlay"
 	{
-		"pt_p"		"O Tank spawnou e a horda foi {blue}pausada{default}! Se avançarem mais {blue}%0.1f%%{default}, ela volta."
+		"pt_p"		"O Tank entrou em jogo e a horda {blue}parou{default}! Se avançarem mais {blue}%0.1f%%{default}, a horda volta."
 	}
 
 	"UntilHordeStarts"
 	{
-		"pt_p"		"Mais {blue}%0.1f%%{default} de avanço e a horda volta..."
+		"pt_p"		"Se avançarem mais {blue}%0.1f%%{default}, a horda volta…"
 	}
 
 	"HordeResumed"
 	{
-		"pt_p"		"A horda {blue}voltou{default} com {green}%i%%{default} da força. Quanto mais avançarem, mais forte ela fica."
+		"pt_p"		"A horda {blue}voltou{default} com {green}%i%%{default} da força. Quanto mais avançarem, mais forte fica."
 	}
 
 	"HordeStrength"

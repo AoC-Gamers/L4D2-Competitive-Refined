@@ -7,16 +7,16 @@
 
 	"freeze"
 	{
-		"cze"		"{red}Tank {default}— Ve hře. {olive}Odstupové skóre pozastaveno{default}!"
+		"cze"		"{red}Tank {default}— Ve hře. {olive}Body za vzdálenost se nepočítají{default}!"
 	}
 
 	"unfreeze"
 	{
-		"cze"		"{red}Tank {default}— Mrtvý. {olive}Odstupové skóre pokračuje{default}!"
+		"cze"		"{red}Tank {default}— Mrtvý. {olive}Body za vzdálenost se opět počítají{default}!"
 	}
 
 	"saferoom"
 	{
-		"cze"		"{red}Přeživší se dostali do bezpečné místnosti{default}. {olive}Odstupové skóre pokračuje{default}!"
+		"cze"		"{red}Přeživší dorazili do úkrytu{default}. {olive}Body za vzdálenost se opět počítají{default}!"
 	}
 }

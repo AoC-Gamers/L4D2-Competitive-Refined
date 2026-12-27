@@ -3,6 +3,6 @@
 	"WarnExploiting"
 	{
 		"#format"	"{1:N}"
-		"bg"		"{red}[{default}Exploit{red}] {olive}{1} {default}— Опитайте се да пропуснете времето за чакане след смъртта."
+		"bg"		"{red}[{default}Exploit{red}] {olive}{1} {default}— Опит за прескачане на изчакването след смърт."
 	}
 }

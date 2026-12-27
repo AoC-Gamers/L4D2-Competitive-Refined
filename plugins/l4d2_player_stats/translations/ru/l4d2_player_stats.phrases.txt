@@ -58,17 +58,17 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"ru"		"sm_stats_utils - Molotov / Bile / Pipe."
+		"ru"		"sm_stats_utils - Раунд · Броски (Molotov, Bile, Pipe Bomb)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"ru"		"sm_stats_items - Раунд · Предмет."
+		"ru"		"sm_stats_items - Раунд · Расходники (Pills, Adrenaline, Kits, Defib)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"ru"		"sm_stats_support - Поддержка команды в этом раунде."
+		"ru"		"sm_stats_support - Раунд · Поддержка."
 	}
 
 	"HelpCommandMVPScavenge"
@@ -78,12 +78,12 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"ru"		"sm_stats_infect - SI · Pins / Support."
+		"ru"		"sm_stats_infect - Половина · SI (Pins, Поддержка)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"ru"		"sm_stats_tank - Tank · Урон, Время."
+		"ru"		"sm_stats_tank - Половина · Tank (Урон, Время)."
 	}
 
 	"HelpCommandMVPHelp"
@@ -177,91 +177,91 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ru"		"{1} - Campaign -- Попытки {2} -- {3}"
+		"ru"		"{1} - Кампания · Сводка по раундам -- Попытка {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ru"		"{1} - Campaign -- Попытки {2} -- Все карты"
+		"ru"		"{1} - Кампания · Сводка по раундам -- Попытка {2} -- Все карты"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ru"		"{1} - Раунд · Умения -- Серия {2} -- {3}"
+		"ru"		"{1} - Сводка по раундам -- Серия {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ru"		"{1} - Раунд · Умения -- Серия {2} -- Все карты"
+		"ru"		"{1} - Сводка по раундам -- Серия {2} -- Все карты"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ru"		"{1} - Scavenge · Время -- Match {2} -- {3}"
+		"ru"		"{1} - Scavenge · Половина -- Матч {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ru"		"{1} - Scavenge · Время -- Match {2} -- Все карты"
+		"ru"		"{1} - Scavenge · Половина -- Матч {2} -- Все карты"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ru"		"{1} - Survival · Попытки · Умения -- Set {2} -- {3}"
+		"ru"		"{1} - Survival · Попытка -- Серия {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ru"		"{1} - Survival · Попытки · Умения -- Set {2} -- Все карты"
+		"ru"		"{1} - Survival · Попытка -- Серия {2} -- Все карты"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ru"		"{1} - Раунд · Умения -- Сессия {2} -- {3}"
+		"ru"		"{1} - Сводка по раундам -- Сессия {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ru"		"{1} - Раунд · Умения -- Сессия {2} -- Все карты"
+		"ru"		"{1} - Сводка по раундам -- Сессия {2} -- Все карты"
 	}
 
 	"HistorySummaryCampaign"
 	{
 		"#format"	"{1:d}"
-		"ru"		"Записи кампании: {1}"
+		"ru"		"Кампания · Записи: {1}"
 	}
 
 	"HistorySummarySeries"
 	{
 		"#format"	"{1:d}"
-		"ru"		"Серия · Раунд: {1}"
+		"ru"		"Серия · Раунды: {1}"
 	}
 
 	"HistorySummaryScavenge"
 	{
 		"#format"	"{1:d}"
-		"ru"		"Scavenge · Половины сыграны: {1}"
+		"ru"		"Scavenge · Половина: {1}"
 	}
 
 	"HistorySummarySurvival"
 	{
 		"#format"	"{1:d},{2:s}"
-		"ru"		"Survival · Попытки: {1} | Лучшее время: {2}"
+		"ru"		"Survival · Попытка: {1} | Лучшее время: {2}"
 	}
 
 	"HistorySummaryGeneric"
 	{
 		"#format"	"{1:d}"
-		"ru"		"Записи в истории: {1}"
+		"ru"		"Записи: {1}"
 	}
 
 	"HistoryCampaignScore"
@@ -350,7 +350,7 @@
 	"PanelTitleConsumableStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ru"		"{1} - Расходные материалы -- Раунд {2}"
+		"ru"		"{1} - Расходники -- Раунд {2}"
 	}
 
 	"PanelTitleSupportStats"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"ru"		"Общее количество: Бросает {1} | Подожжённые зомби {2}"
+		"ru"		"Общее количество · Броски: {1} | Подожжённые зомби {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ru"		"Общее количество: Бросает {1} | Игроки · Bile {2} | Tank · Bile {3}"
+		"ru"		"Общее количество · Броски: {1} | Игроки · Bile {2} | Tank · Bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"ru"		"Общее количество: Бросает {1}"
+		"ru"		"Общее количество · Броски: {1}"
 	}
 
 	"PanelTotalsConsumables"
@@ -635,7 +635,7 @@
 
 	"ColumnCount"
 	{
-		"ru"		"Бросает"
+		"ru"		"Броски"
 	}
 
 	"ColumnTotal"

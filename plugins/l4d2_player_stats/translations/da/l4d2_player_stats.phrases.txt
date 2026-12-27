@@ -58,17 +58,17 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"da"		"sm_stats_utils - Molotov / Bile / Pipe."
+		"da"		"sm_stats_utils - Runde · Kast (Molotov, Bile, Pipe Bomb)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"da"		"sm_stats_items - Runde · Genstand."
+		"da"		"sm_stats_items - Runde · Forbrugsgenstande (Pills, Adrenaline, Kits, Defib)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"da"		"sm_stats_support - Holdet støtter denne runde."
+		"da"		"sm_stats_support - Runde · Støtte."
 	}
 
 	"HelpCommandMVPScavenge"
@@ -78,12 +78,12 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"da"		"sm_stats_infect - SI · Pins / Support."
+		"da"		"sm_stats_infect - Halvleg · SI (Pins, Støtte)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"da"		"sm_stats_tank - Tank · Skade, Tid."
+		"da"		"sm_stats_tank - Halvleg · Tank (Skade, Tid)."
 	}
 
 	"HelpCommandMVPHelp"
@@ -177,91 +177,91 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"da"		"{1} - Campaign -- Forsøg {2} -- {3}"
+		"da"		"{1} - Kampagne · Oversigt pr. runde -- Forsøg {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"da"		"{1} - Campaign -- Forsøg {2} -- Alle baner"
+		"da"		"{1} - Kampagne · Oversigt pr. runde -- Forsøg {2} -- Alle baner"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"da"		"{1} - Runde · Faglighed -- Serier {2} -- {3}"
+		"da"		"{1} - Oversigt pr. runde -- Serie {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"da"		"{1} - Runde · Faglighed -- Serier {2} -- Alle baner"
+		"da"		"{1} - Oversigt pr. runde -- Serie {2} -- Alle baner"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"da"		"{1} - Scavenge · Tid -- Match {2} -- {3}"
+		"da"		"{1} - Scavenge · Halvleg -- Kamp {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"da"		"{1} - Scavenge · Tid -- Match {2} -- Alle baner"
+		"da"		"{1} - Scavenge · Halvleg -- Kamp {2} -- Alle baner"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"da"		"{1} - Survival · Forsøg · Faglighed -- Set {2} -- {3}"
+		"da"		"{1} - Survival · Forsøg -- Serie {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"da"		"{1} - Survival · Forsøg · Faglighed -- Set {2} -- Alle baner"
+		"da"		"{1} - Survival · Forsøg -- Serie {2} -- Alle baner"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"da"		"{1} - Runde · Faglighed -- Session {2} -- {3}"
+		"da"		"{1} - Oversigt pr. runde -- Session {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"da"		"{1} - Runde · Faglighed -- Session {2} -- Alle baner"
+		"da"		"{1} - Oversigt pr. runde -- Session {2} -- Alle baner"
 	}
 
 	"HistorySummaryCampaign"
 	{
 		"#format"	"{1:d}"
-		"da"		"Indlæg fra valgkampen: {1}"
+		"da"		"Kampagne · Poster: {1}"
 	}
 
 	"HistorySummarySeries"
 	{
 		"#format"	"{1:d}"
-		"da"		"Serier · Runde: {1}"
+		"da"		"Serie · Runder: {1}"
 	}
 
 	"HistorySummaryScavenge"
 	{
 		"#format"	"{1:d}"
-		"da"		"Scavenge · Halvdele spillet: {1}"
+		"da"		"Scavenge · Halvleg: {1}"
 	}
 
 	"HistorySummarySurvival"
 	{
 		"#format"	"{1:d},{2:s}"
-		"da"		"Survival · Forsøg: {1} | Det bedste tidspunkt: {2}"
+		"da"		"Survival · Forsøg: {1} | Bedste tid: {2}"
 	}
 
 	"HistorySummaryGeneric"
 	{
 		"#format"	"{1:d}"
-		"da"		"Historieindlæg: {1}"
+		"da"		"Poster: {1}"
 	}
 
 	"HistoryCampaignScore"
@@ -350,7 +350,7 @@
 	"PanelTitleConsumableStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"da"		"{1} - Forbrugsmaterialer -- Runde {2}"
+		"da"		"{1} - Forbrugsgenstande -- Runde {2}"
 	}
 
 	"PanelTitleSupportStats"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"da"		"Samlede beløb: Kastning {1} | Zombier sat i brand {2}"
+		"da"		"Samlede beløb · Kast: {1} | Zombier sat i brand {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"da"		"Samlede beløb: Kastning {1} | Spillere · Bile {2} | Tank · Bile {3}"
+		"da"		"Samlede beløb · Kast: {1} | Spillere · Bile {2} | Tank · Bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"da"		"Samlede beløb: Kastning {1}"
+		"da"		"Samlede beløb · Kast: {1}"
 	}
 
 	"PanelTotalsConsumables"
@@ -635,7 +635,7 @@
 
 	"ColumnCount"
 	{
-		"da"		"Kastning"
+		"da"		"Kast"
 	}
 
 	"ColumnTotal"

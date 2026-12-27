@@ -7,16 +7,16 @@
 
 	"freeze"
 	{
-		"sv"		"{red}Tank {default}— I spel. {olive}Distanspoäng stoppas{default}!"
+		"sv"		"{red}Tank {default}— I spel. {olive}Distanspoängen har frysts{default}!"
 	}
 
 	"unfreeze"
 	{
-		"sv"		"{red}Tank {default}— Död. {olive}Distanspoängen återupptas{default}!"
+		"sv"		"{red}Tank {default}— Död. {olive}Distanspoäng räknas igen{default}!"
 	}
 
 	"saferoom"
 	{
-		"sv"		"{red}Överlevande nådde säkerhetskammaren{default}. {olive}Distanspoängen återupptas{default}!"
+		"sv"		"{red}Överlevarna har nått skyddsrummet{default}. {olive}Distanspoäng räknas igen{default}!"
 	}
 }

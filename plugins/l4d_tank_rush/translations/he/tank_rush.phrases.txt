@@ -7,16 +7,16 @@
 
 	"freeze"
 	{
-		"he"		"{red}Tank {default}— הופיע. {olive}סקר המרחק נעצר{default}!"
+		"he"		"{red}Tank {default}— הופיע. {olive}ניקוד המרחק הוקפא{default}!"
 	}
 
 	"unfreeze"
 	{
-		"he"		"{red}Tank {default}— מת. {olive}ניקוד המרחק נמשך{default}!"
+		"he"		"{red}Tank {default}— מת. {olive}ניקוד המרחק חודש{default}!"
 	}
 
 	"saferoom"
 	{
-		"he"		"{red}הניצולים הגיעו לחדר הבטחה{default}. {olive}ניקוד המרחק נמשך{default}!"
+		"he"		"{red}השורדים הגיעו לחדר הבטוח{default}. {olive}ניקוד המרחק חודש{default}!"
 	}
 }

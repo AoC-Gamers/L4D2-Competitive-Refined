@@ -114,7 +114,7 @@
 
 	"TeamWiped"
 	{
-		"hu"		"{olive}A csapat ki van zárva{default}"
+		"hu"		"{olive}Wipe{default}"
 	}
 
 	"BonusDepleted"

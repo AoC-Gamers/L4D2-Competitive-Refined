@@ -7,7 +7,7 @@
 
 	"NoCommonRemaining"
 	{
-		"de"		"{red}Keine weit verbreiteten Infizierten sind übrig{default}!"
+		"de"		"{red}Keine normalen Infizierten mehr übrig{default}!"
 	}
 
 	"CommonRemaining"
@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"de"		"{blue}Begrenzte Horde{default}: {olive}%i{default} CI. Vorwärts schieben oder warten, bis es vorbei ist!"
+		"de"		"{blue}Horde{default}: {olive}%i{default} CI. Rückt vor oder wartet, bis die Horde vorbei ist!"
 	}
 }

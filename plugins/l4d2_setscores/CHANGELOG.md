@@ -1,5 +1,9 @@
 # SetScores changelog
 
+## 1.5.9 — 2026-12-26
+
+- Use European Portuguese spelling and terminology in player messages. Install the updated phrase files with the plugin.
+
 ## 1.5.8 — 2026-12-26
 
 - Add 27 languages for all 9 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

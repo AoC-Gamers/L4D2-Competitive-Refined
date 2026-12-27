@@ -1,5 +1,9 @@
 # Slots?! Voter changelog
 
+## 1.0.5 — 2026-12-26
+
+- Clarify the minimum slot count in Latin American Spanish. Install the updated phrase files with the plugin.
+
 ## 1.0.4 — 2026-12-26
 
 - Add 27 languages for all 10 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

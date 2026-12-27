@@ -13,7 +13,7 @@
 	"TryAgain"
 	{
 		"#format"	"{1:i}"
-		"vi"		"Không thể bỏ phiếu được {1} s."
+		"vi"		"Có thể bỏ phiếu lại sau {1} giây."
 	}
 
 	"ChangeDifficulty"
@@ -37,7 +37,7 @@
 	"ChangeAllTalk"
 	{
 		"#format"	"{1:N},{2:s},{3:s}"
-		"vi"		"{green}{1}{default} bắt đầu bỏ phiếu cho {olive}{2}{default}: {green}{3}{default}"
+		"vi"		"{green}{1}{default} — Biểu quyết: {olive}{2}{default} — {green}{3}{default}"
 	}
 
 	"VoteDisabled"

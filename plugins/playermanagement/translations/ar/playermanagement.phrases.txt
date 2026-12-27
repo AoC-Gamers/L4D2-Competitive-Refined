@@ -12,7 +12,7 @@
 
 	"NoSnoop"
 	{
-		"ar"		"Tank — {red}لا تتجسس على الفريق الآخر{default}!"
+		"ar"		"{red}لا يمكنك الانتقال إلى المشاهدة أثناء وجود Tank{default}!"
 	}
 
 	"BecomeSpectator"
@@ -22,7 +22,7 @@
 
 	"WhileCapped"
 	{
-		"ar"		"{red}لا يمكنك التبديل إلى وضع المشاهد أثناء تعليق{default}!"
+		"ar"		"{red}لا يمكنك المشاهدة وأنت عالق في قبضة مصاب خاص{default}!"
 	}
 
 	"FixBot"

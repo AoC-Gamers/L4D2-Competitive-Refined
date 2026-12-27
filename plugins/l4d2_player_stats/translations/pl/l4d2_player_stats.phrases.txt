@@ -58,17 +58,17 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"pl"		"sm_stats_utils - Molotov / Bile / Pipe."
+		"pl"		"sm_stats_utils - Runda · Rzuty (Molotov, Bile, Pipe Bomb)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"pl"		"sm_stats_items - Runda · Przedmiot."
+		"pl"		"sm_stats_items - Runda · Przedmioty zużywalne (Pills, Adrenaline, Kits, Defib)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"pl"		"sm_stats_support - Wsparcie drużyny w tej rundzie."
+		"pl"		"sm_stats_support - Runda · Wsparcie."
 	}
 
 	"HelpCommandMVPScavenge"
@@ -78,12 +78,12 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"pl"		"sm_stats_infect - SI · Pins / Support."
+		"pl"		"sm_stats_infect - Połowa · SI (Pins, Wsparcie)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"pl"		"sm_stats_tank - Tank · Obrażenia, Czas."
+		"pl"		"sm_stats_tank - Połowa · Tank (Obrażenia, Czas)."
 	}
 
 	"HelpCommandMVPHelp"
@@ -177,91 +177,91 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"pl"		"{1} - Campaign -- Próby {2} -- {3}"
+		"pl"		"{1} - Kampania · Podsumowanie rund -- Próba {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"pl"		"{1} - Campaign -- Próby {2} -- Wszystkie mapy"
+		"pl"		"{1} - Kampania · Podsumowanie rund -- Próba {2} -- Wszystkie mapy"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"pl"		"{1} - Runda · Umiejętności -- Zestaw {2} -- {3}"
+		"pl"		"{1} - Podsumowanie rund -- Seria {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"pl"		"{1} - Runda · Umiejętności -- Zestaw {2} -- Wszystkie mapy"
+		"pl"		"{1} - Podsumowanie rund -- Seria {2} -- Wszystkie mapy"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"pl"		"{1} - Scavenge · Czas -- Match {2} -- {3}"
+		"pl"		"{1} - Scavenge · Połowa -- Mecz {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"pl"		"{1} - Scavenge · Czas -- Match {2} -- Wszystkie mapy"
+		"pl"		"{1} - Scavenge · Połowa -- Mecz {2} -- Wszystkie mapy"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"pl"		"{1} - Survival · Próby · Umiejętności -- Set {2} -- {3}"
+		"pl"		"{1} - Survival · Próba -- Seria {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"pl"		"{1} - Survival · Próby · Umiejętności -- Set {2} -- Wszystkie mapy"
+		"pl"		"{1} - Survival · Próba -- Seria {2} -- Wszystkie mapy"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"pl"		"{1} - Runda · Umiejętności -- Sesja {2} -- {3}"
+		"pl"		"{1} - Podsumowanie rund -- Sesja {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"pl"		"{1} - Runda · Umiejętności -- Sesja {2} -- Wszystkie mapy"
+		"pl"		"{1} - Podsumowanie rund -- Sesja {2} -- Wszystkie mapy"
 	}
 
 	"HistorySummaryCampaign"
 	{
 		"#format"	"{1:d}"
-		"pl"		"Wpisy z kampanii: {1}"
+		"pl"		"Kampania · Wpisy: {1}"
 	}
 
 	"HistorySummarySeries"
 	{
 		"#format"	"{1:d}"
-		"pl"		"Zestaw · Runda: {1}"
+		"pl"		"Seria · Rundy: {1}"
 	}
 
 	"HistorySummaryScavenge"
 	{
 		"#format"	"{1:d}"
-		"pl"		"Scavenge · Połówki rozegrane: {1}"
+		"pl"		"Scavenge · Połowa: {1}"
 	}
 
 	"HistorySummarySurvival"
 	{
 		"#format"	"{1:d},{2:s}"
-		"pl"		"Survival · Próby: {1} | Najlepszy czas: {2}"
+		"pl"		"Survival · Próba: {1} | Najlepszy czas: {2}"
 	}
 
 	"HistorySummaryGeneric"
 	{
 		"#format"	"{1:d}"
-		"pl"		"Wpisy w historii: {1}"
+		"pl"		"Wpisy: {1}"
 	}
 
 	"HistoryCampaignScore"
@@ -350,7 +350,7 @@
 	"PanelTitleConsumableStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"pl"		"{1} - Materiały do zużycia -- Runda {2}"
+		"pl"		"{1} - Przedmioty zużywalne -- Runda {2}"
 	}
 
 	"PanelTitleSupportStats"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"pl"		"Łącznie: Rzuty {1} | Podpalone zombie {2}"
+		"pl"		"Łącznie · Rzuty: {1} | Podpalone zombie {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"pl"		"Łącznie: Rzuty {1} | Gracze · Bile {2} | Tank · Bile {3}"
+		"pl"		"Łącznie · Rzuty: {1} | Gracze · Bile {2} | Tank · Bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"pl"		"Łącznie: Rzuty {1}"
+		"pl"		"Łącznie · Rzuty: {1}"
 	}
 
 	"PanelTotalsConsumables"

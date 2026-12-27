@@ -114,7 +114,7 @@
 
 	"TeamWiped"
 	{
-		"ar"		"{olive}تم القضاء على الفريق{default}"
+		"ar"		"{olive}Wipe{default}"
 	}
 
 	"BonusDepleted"

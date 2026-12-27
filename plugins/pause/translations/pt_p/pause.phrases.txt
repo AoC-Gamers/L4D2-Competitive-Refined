@@ -142,12 +142,12 @@
 
 	"InfectedUnPaused"
 	{
-		"pt_p"		"->2. Infectados: [√]"
+		"pt_p"		"->2. Infetados: [√]"
 	}
 
 	"InfectedPaused"
 	{
-		"pt_p"		"->2. Infectados: [X]"
+		"pt_p"		"->2. Infetados: [X]"
 	}
 
 	"InitiatorUnPaused"
@@ -237,7 +237,7 @@
 
 	"SideInfected"
 	{
-		"pt_p"		"Infectados"
+		"pt_p"		"Infetados"
 	}
 
 	"SideSpectator"

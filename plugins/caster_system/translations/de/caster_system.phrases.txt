@@ -12,159 +12,159 @@
 
 	"ForbidAddons"
 	{
-		"de"		"Zusatzprogramme für Kommentatoren: {green}Aus{default}."
+		"de"		"Add-ons für Caster: {green}verboten{default}."
 	}
 
 	"AllowAddons"
 	{
-		"de"		"Zusatzprogramme für Kommentatoren: {green}An{default}."
+		"de"		"Add-ons für Caster: {green}erlaubt{default}."
 	}
 
 	"Reconnect"
 	{
-		"de"		"Wiederanschluss zum Server 3 s."
+		"de"		"Du wirst in 3 Sekunden erneut verbunden."
 	}
 
 	"CasterReconnect"
 	{
-		"de"		"Wiederverbindung, um die neuen Einstellungen für Kommentatoren anzuwenden."
+		"de"		"Verbinde dich erneut, um die Add-on-Einstellungen für Caster zu übernehmen."
 	}
 
 	"CasterPlay"
 	{
-		"de"		"Kommentator-Modus vor dem Spielen verlassen."
+		"de"		"Melde dich vor dem Spielen als Caster ab."
 	}
 
 	"UseNoCast"
 	{
-		"de"		"Kommentatormodus verlassen: {green}!uncast{default}"
+		"de"		"Als Caster abmelden: {green}!uncast{default}"
 	}
 
 	"AuthIdError"
 	{
 		"#format"	"{1:s}"
-		"de"		"Ungültige Steam-Konto-ID ({1}). Warten Sie, bis der Spieler die Verbindung beendet hat."
+		"de"		"Ungültige Steam-AccountID ({1}). Warte, bis der Spieler verbunden ist."
 	}
 
 	"CasterFound"
 	{
 		"#format"	"{1:s}"
-		"de"		"Bereits als Kommentator registriert: {1}"
+		"de"		"Bereits als Caster registriert: {1}"
 	}
 
 	"CasterReg"
 	{
 		"#format"	"{1:s}"
-		"de"		"Als Kommentator eingetragen: {1}"
+		"de"		"Als Caster eingetragen: {1}"
 	}
 
 	"CasterRegFrom"
 	{
 		"#format"	"{1:N}"
-		"de"		"Ein Administrator hat Sie als Kommentator registriert ({1})."
+		"de"		"Admin {1} hat dich als Caster registriert."
 	}
 
 	"CasterRegError"
 	{
 		"#format"	"{1:d}"
-		"de"		"Dieser Kommentator konnte nicht registriert werden (AccountID: {1})."
+		"de"		"Dieser Caster konnte nicht registriert werden (AccountID: {1})."
 	}
 
 	"WhitelistFound"
 	{
 		"#format"	"{1:s}"
-		"de"		"Bereits zur Stellungnahme berechtigt: {1}"
+		"de"		"{1} steht bereits auf der Liste zugelassener Caster."
 	}
 
 	"WhitelistReg"
 	{
 		"#format"	"{1:s}"
-		"de"		"Auf die Liste der autorisierten Kommentatoren aufgenommen: {1}"
+		"de"		"Auf die Liste der autorisierten Caster aufgenommen: {1}"
 	}
 
 	"WhitelistRegFrom"
 	{
 		"#format"	"{1:N}"
-		"de"		"Ein Administrator hat Sie in die Liste der autorisierten Kommentatoren aufgenommen ({1})."
+		"de"		"Admin {1} hat dich auf die Liste zugelassener Caster gesetzt."
 	}
 
 	"WhitelistRegError"
 	{
 		"#format"	"{1:d}"
-		"de"		"Dieser Kommentator konnte nicht autorisiert werden (AccountID: {1})."
+		"de"		"Dieser Caster konnte nicht autorisiert werden (AccountID: {1})."
 	}
 
 	"MenuPlayersList"
 	{
-		"de"		"Wählen Sie einen Spieler zur Registrierung aus:"
+		"de"		"Spieler zur Registrierung auswählen:"
 	}
 
 	"ListPrinted"
 	{
-		"de"		"Die Liste wurde an Ihre Konsole gesendet."
+		"de"		"Die Liste steht in deiner Konsole."
 	}
 
 	"CasterReset"
 	{
-		"de"		"Die Liste der Kommentatoren wurde gelöscht."
+		"de"		"Die Liste der Caster wurde gelöscht."
 	}
 
 	"CasterNoFound"
 	{
 		"#format"	"{1:s}"
-		"de"		"Nicht als Kommentator registriert: {1}"
+		"de"		"Nicht als Caster registriert: {1}"
 	}
 
 	"CasterRemove"
 	{
 		"#format"	"{1:s}"
-		"de"		"Von der Liste der Kommentatoren gestrichen: {1}"
+		"de"		"Von der Liste der Caster gestrichen: {1}"
 	}
 
 	"CasterRemoveFrom"
 	{
 		"#format"	"{1:N}"
-		"de"		"Ein Administrator hat Sie von der Liste der Kommentatoren entfernt ({1})."
+		"de"		"Admin {1} hat dich von der Caster-Liste entfernt."
 	}
 
 	"CasterRemoveError"
 	{
 		"#format"	"{1:d}"
-		"de"		"Dieser Kommentator konnte nicht entfernt werden (AccountID: {1})."
+		"de"		"Dieser Caster konnte nicht entfernt werden (AccountID: {1})."
 	}
 
 	"WhitelistNoFound"
 	{
 		"#format"	"{1:s}"
-		"de"		"Nicht auf der Liste der autorisierten Kommentatoren: {1}"
+		"de"		"Nicht auf der Liste der autorisierten Caster: {1}"
 	}
 
 	"WhitelistRemove"
 	{
 		"#format"	"{1:s}"
-		"de"		"Von der Liste der autorisierten Kommentatoren gestrichen: {1}"
+		"de"		"Von der Liste der autorisierten Caster gestrichen: {1}"
 	}
 
 	"WhitelistRemoveFrom"
 	{
 		"#format"	"{1:N}"
-		"de"		"Ein Administrator hat Sie von der Liste der autorisierten Kommentatoren entfernt ({1})."
+		"de"		"Admin {1} hat dich von der Liste zugelassener Caster entfernt."
 	}
 
 	"WhitelistRemoveError"
 	{
 		"#format"	"{1:d}"
-		"de"		"Kommentarerlaubnis nicht widerrufen (AccountID: {1})."
+		"de"		"AccountID {1} konnte nicht von der Liste zugelassener Caster entfernt werden."
 	}
 
 	"MenuCastersList"
 	{
-		"de"		"Wählen Sie einen Kommentator aus, um ihn zu entfernen:"
+		"de"		"Caster zum Abmelden auswählen:"
 	}
 
 	"MenuWhitelistList"
 	{
-		"de"		"Wählen Sie einen aus der Liste zu entfernenden Spieler aus:"
+		"de"		"Spieler zum Entfernen von der Liste auswählen:"
 	}
 
 	"NoTargetsToRemove"
@@ -174,47 +174,47 @@
 
 	"WhitelistReset"
 	{
-		"de"		"Die Liste der autorisierten Kommentatoren wurde gelöscht."
+		"de"		"Die Liste der autorisierten Caster wurde gelöscht."
 	}
 
 	"SelfRegNoAdmin"
 	{
-		"de"		"Nur Administratoren können andere Spieler als Kommentatoren registrieren."
+		"de"		"Nur Administratoren können andere Spieler als Caster registrieren."
 	}
 
 	"SelfRegDisabled"
 	{
-		"de"		"Kommentatoren können sich nicht registrieren."
+		"de"		"Die Selbstanmeldung als Caster ist deaktiviert."
 	}
 
 	"WhitelistEmpty"
 	{
-		"de"		"Die Liste der autorisierten Kommentatoren ist leer."
+		"de"		"Die Liste zugelassener Caster ist leer. Wende dich an einen Admin."
 	}
 
 	"SelfRegWhitelistNotFound"
 	{
-		"de"		"Nur autorisierte Kommentatoren können sich registrieren."
+		"de"		"Du musst auf der Liste zugelassener Caster stehen. Wende dich an einen Admin."
 	}
 
 	"SelfRegCasterFound"
 	{
-		"de"		"Sie sind bereits als Kommentator registriert."
+		"de"		"Du bist bereits als Caster registriert."
 	}
 
 	"SelfRegSuccess"
 	{
-		"de"		"Sie sind jetzt als Kommentator registriert."
+		"de"		"Du bist jetzt als Caster registriert."
 	}
 
 	"CasterEmpty"
 	{
-		"de"		"Die Liste der Kommentatoren ist leer."
+		"de"		"Die Liste der Caster ist leer."
 	}
 
 	"UnRegCasterNonAdmin"
 	{
-		"de"		"Nur Administratoren können andere Kommentatoren entfernen. Kommentatormodus verlassen: !uncast"
+		"de"		"Nur Admins können andere Caster abmelden. Als Caster abmelden: {green}!uncast{default} (ohne Argumente)"
 	}
 
 	"KickSpecsAdmin"
@@ -230,7 +230,7 @@
 
 	"KickSpecsVoteSpec"
 	{
-		"de"		"Zuschauer können nicht für die Entfernung anderer Zuschauter stimmen."
+		"de"		"Zuschauer können keine Abstimmung zum Ausschluss anderer Zuschauer starten."
 	}
 
 	"VoteInProgress"
@@ -241,12 +241,12 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"de"		"Zeit bis zur nächsten Abstimmung: {1} s."
+		"de"		"Nächste Abstimmung in {blue}{1}{default} Sek."
 	}
 
 	"KickSpecsVoteTitle"
 	{
-		"de"		"Entfernen Sie alle Zuschauer ohne Admin-, Kommentator- oder Zuschauterimmunität?"
+		"de"		"Alle Zuschauer ohne Schutz als Admin, Caster oder Zuschauer vom Server werfen?"
 	}
 
 	"KickSpecsVoteSuccess"
@@ -261,12 +261,12 @@
 
 	"MenuActive"
 	{
-		"de"		"Aktive Kommentatoren"
+		"de"		"Aktive Caster"
 	}
 
 	"MenuAllowed"
 	{
-		"de"		"Autorisierte Kommentatoren"
+		"de"		"Zugelassene Caster"
 	}
 
 	"MenuRegister"

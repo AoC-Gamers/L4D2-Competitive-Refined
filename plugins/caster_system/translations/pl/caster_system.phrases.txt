@@ -12,32 +12,32 @@
 
 	"ForbidAddons"
 	{
-		"pl"		"Dodatek dla komentatorów: {green}Wyłączone{default}."
+		"pl"		"Dodatki dla komentatorów: {green}zabronione{default}."
 	}
 
 	"AllowAddons"
 	{
-		"pl"		"Dodatek dla komentatorów: {green}Włączone{default}."
+		"pl"		"Dodatki dla komentatorów: {green}dozwolone{default}."
 	}
 
 	"Reconnect"
 	{
-		"pl"		"Połączenie z serwerem w 3 s."
+		"pl"		"Ponowne połączenie za 3 sekundy."
 	}
 
 	"CasterReconnect"
 	{
-		"pl"		"Podłącz ponownie, aby zastosować nowe ustawienia dla komentatorów."
+		"pl"		"Połącz się ponownie, aby zastosować ustawienia dodatków dla komentatorów."
 	}
 
 	"CasterPlay"
 	{
-		"pl"		"Wyjdź z trybu komentarza przed grą."
+		"pl"		"Przed grą wypisz się z listy komentatorów."
 	}
 
 	"UseNoCast"
 	{
-		"pl"		"Wyjdź z trybu komentarza: {green}!uncast{default}"
+		"pl"		"Wypisz się z listy komentatorów: {green}!uncast{default}"
 	}
 
 	"AuthIdError"
@@ -184,17 +184,17 @@
 
 	"SelfRegDisabled"
 	{
-		"pl"		"Komentatorzy nie mogą się zarejestrować."
+		"pl"		"Samodzielna rejestracja komentatorów jest wyłączona."
 	}
 
 	"WhitelistEmpty"
 	{
-		"pl"		"Lista autoryzowanych komentatorów jest pusta."
+		"pl"		"Lista uprawnionych komentatorów jest pusta. Skontaktuj się z administratorem."
 	}
 
 	"SelfRegWhitelistNotFound"
 	{
-		"pl"		"Tylko autoryzowani komentatorzy mogą się zarejestrować."
+		"pl"		"Musisz być na liście uprawnionych komentatorów. Skontaktuj się z administratorem."
 	}
 
 	"SelfRegCasterFound"
@@ -214,7 +214,7 @@
 
 	"UnRegCasterNonAdmin"
 	{
-		"pl"		"Tylko administratorzy mogą usunąć innych komentatorów. Wyjdź z trybu komentarza: !uncast"
+		"pl"		"Tylko administratorzy mogą usunąć innych komentatorów. Wypisz się z listy komentatorów: {green}!uncast{default} (bez argumentów)"
 	}
 
 	"KickSpecsAdmin"
@@ -230,7 +230,7 @@
 
 	"KickSpecsVoteSpec"
 	{
-		"pl"		"Uczestnicy nie mogą głosować o usunięciu innych."
+		"pl"		"Widzowie nie mogą rozpocząć głosowania za wyrzuceniem innych widzów."
 	}
 
 	"VoteInProgress"
@@ -241,7 +241,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"pl"		"Czas do następnego głosowania: {1} s."
+		"pl"		"Następne głosowanie za {blue}{1}{default} s."
 	}
 
 	"KickSpecsVoteTitle"
@@ -266,7 +266,7 @@
 
 	"MenuAllowed"
 	{
-		"pl"		"Autoryzowani komentatorzy"
+		"pl"		"Uprawnieni komentatorzy"
 	}
 
 	"MenuRegister"

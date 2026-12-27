@@ -3,24 +3,24 @@
 	"LadderSpeed"
 	{
 		"#format"	"{1:N},{2:s}"
-		"no"		"{1} ({2}) — Forsøk på å utnytte en stige hastighet bug."
+		"no"		"{1} ({2}) — Forsøk på å utnytte en feil: raskere klatring i stige."
 	}
 
 	"FallDamage"
 	{
 		"#format"	"{1:N},{2:s}"
-		"no"		"{1} ({2}) — Mistanke om bruk av en bug for å unngå fallskader."
+		"no"		"{1} ({2}) — Mistanke om bruk av en feil for å unngå fallskade."
 	}
 
 	"HealthBoost"
 	{
 		"#format"	"{1:N},{2:s}"
-		"no"		"{1} ({2}) — Forsøk på å utnytte en bug for å få helse."
+		"no"		"{1} ({2}) — Forsøk på å utnytte en feil: ekstra helse."
 	}
 
 	"LadderReload"
 	{
 		"#format"	"{1:N},{2:s}"
-		"no"		"{1} ({2}) — Forsøk på å utnytte en bug for å laste på en stige."
+		"no"		"{1} ({2}) — Forsøk på å utnytte en feil: omlading på stige."
 	}
 }

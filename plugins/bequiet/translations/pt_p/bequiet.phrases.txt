@@ -9,6 +9,6 @@
 	"InfectedSay"
 	{
 		"#format"	"{1:N},{2:s}"
-		"pt_p"		"{default}(Infectado) {red}{1} {default}: {2}"
+		"pt_p"		"{default}(Infetado) {red}{1} {default}: {2}"
 	}
 }

@@ -2,51 +2,51 @@
 {
 	"NotifyKey"
 	{
-		"sk"		"Ghost — Zmena infikovanej triedy: %t."
+		"sk"		"V režime ducha zmeníš triedu klávesom %t."
 	}
 
 	"LimitsUp"
 	{
 		"#format"	"{1:d},{2:d}"
-		"sk"		"Vybrať aktuálnu triedu alebo počkať. ({1}/{2})"
+		"sk"		"Dosiahnutý limit. Nechaj si aktuálnu triedu alebo počkaj. ({1}/{2})"
 	}
 
 	"CooldownWait"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"sk"		"Čakanie na voľný priestor: {1} ({2}/{3})"
+		"sk"		"Čaká sa na uvoľnenie triedy {1} ({2}/{3})"
 	}
 
 	"ClassesUpAllow"
 	{
-		"sk"		"Žiadne kurzy nie sú k dispozícii."
+		"sk"		"Iná trieda nie je voľná. Môžeš si znova zvoliť predchádzajúcu."
 	}
 
 	"ClassesUpDeny"
 	{
-		"sk"		"Nie sú k dispozícii žiadne triedy. Vyberte si aktuálnu triedu alebo počkajte."
+		"sk"		"Iná trieda nie je voľná. Nechaj si aktuálnu triedu alebo počkaj."
 	}
 
 	"NotifyLock"
 	{
 		"#format"	"{1:.0f}"
-		"sk"		"Zostávajúci čas na výber triedy: {1} s."
+		"sk"		"Výber triedy sa uzamkne o {1} s."
 	}
 
 	"SwitchLock"
 	{
 		"#format"	"{1:.0f}"
-		"sk"		"Výber triedy uzamknutý ({1} s)."
+		"sk"		"Čas na výber triedy vypršal ({1} s)."
 	}
 
 	"MELEE"
 	{
-		"sk"		"MELEE"
+		"sk"		"ODSOTIŤ"
 	}
 
 	"RELOAD"
 	{
-		"sk"		"Prebiť"
+		"sk"		"PREBIŤ"
 	}
 
 	"ZOOM"
@@ -61,6 +61,6 @@
 
 	"InfectedLimits"
 	{
-		"sk"		"Infikované limity tried"
+		"sk"		"Limity nakazených"
 	}
 }

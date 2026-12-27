@@ -63,7 +63,7 @@
 
 	"HelpCommandMVPItems"
 	{
-		"las"		"sm_stats_items - Muestra los consumibles usados en esta ronda."
+		"las"		"sm_stats_items - Muestra qué consumibles se usaron en esta ronda."
 	}
 
 	"HelpCommandMVPSupport"
@@ -78,7 +78,7 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"las"		"sm_stats_infect - Muestra las estadísticas de agarre y apoyo de los infectados en esta mitad."
+		"las"		"sm_stats_infect - Muestra los pins y el apoyo de los infectados en esta mitad."
 	}
 
 	"HelpCommandMVPTank"

@@ -3,24 +3,24 @@
 	"LadderSpeed"
 	{
 		"#format"	"{1:N},{2:s}"
-		"ro"		"{1} ({2}) — Încercare de exploatare a unui bug de viteză pe scară."
+		"ro"		"{1} ({2}) — Tentativă de exploatare a unui bug: urcare accelerată pe scară."
 	}
 
 	"FallDamage"
 	{
 		"#format"	"{1:N},{2:s}"
-		"ro"		"{1} ({2}) — Utilizarea suspectată a unui bug pentru a evita deteriorarea cazurilor de cădere."
+		"ro"		"{1} ({2}) — Suspiciune de folosire a unui bug pentru a evita daunele la cădere."
 	}
 
 	"HealthBoost"
 	{
 		"#format"	"{1:N},{2:s}"
-		"ro"		"{1} ({2}) — Încercarea de a exploata un bug pentru a obține sănătate."
+		"ro"		"{1} ({2}) — Tentativă de exploatare a unui bug: viață suplimentară."
 	}
 
 	"LadderReload"
 	{
 		"#format"	"{1:N},{2:s}"
-		"ro"		"{1} ({2}) — Încercarea de a exploata un bug pentru a reîncărca pe o scară."
+		"ro"		"{1} ({2}) — Tentativă de exploatare a unui bug: reîncărcarea armei pe scară."
 	}
 }

@@ -1,5 +1,9 @@
 # Scavenge Gascan Self Burn changelog
 
+## 3.0.7 — 2026-12-26
+
+- Use European Portuguese spelling and terminology in player messages. Install the updated phrase files with the plugin.
+
 ## 3.0.6 — 2026-12-26
 
 - Add 27 languages for all 4 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

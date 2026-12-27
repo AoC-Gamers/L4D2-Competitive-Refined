@@ -13,7 +13,7 @@
 	"TryAgain"
 	{
 		"#format"	"{1:i}"
-		"ua"		"Голосування недоступне {1} s."
+		"ua"		"Наступне голосування через {1} с."
 	}
 
 	"ChangeDifficulty"
@@ -37,7 +37,7 @@
 	"ChangeAllTalk"
 	{
 		"#format"	"{1:N},{2:s},{3:s}"
-		"ua"		"{green}{1}{default} розпочалося голосування за {olive}{2}{default}: {green}{3}{default}"
+		"ua"		"{green}{1}{default} — Голосування: {olive}{2}{default} — {green}{3}{default}"
 	}
 
 	"VoteDisabled"

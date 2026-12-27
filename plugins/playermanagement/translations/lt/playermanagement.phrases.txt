@@ -12,7 +12,7 @@
 
 	"NoSnoop"
 	{
-		"lt"		"Tank — {red}Nešnipinėkite kitos komandos{default}!"
+		"lt"		"{red}Kol žaidime yra Tank, negali pereiti į žiūrovus{default}!"
 	}
 
 	"BecomeSpectator"
@@ -22,7 +22,7 @@
 
 	"WhileCapped"
 	{
-		"lt"		"{red}Negalima pereiti į žiūrovo režimą, kai yra pritvirtintas{default}!"
+		"lt"		"{red}Negali pereiti į žiūrovus, kol tave laiko specialus užkrėstasis{default}!"
 	}
 
 	"FixBot"

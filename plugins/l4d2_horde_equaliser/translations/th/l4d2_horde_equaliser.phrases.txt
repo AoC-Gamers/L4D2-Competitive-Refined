@@ -7,7 +7,7 @@
 
 	"NoCommonRemaining"
 	{
-		"th"		"{red}ไม่มีผู้ติดเชื้อทั่วไปเหลือ{default}!"
+		"th"		"{red}ไม่เหลือผู้ติดเชื้อทั่วไปแล้ว{default}!"
 	}
 
 	"CommonRemaining"
@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"th"		"{blue}กลุ่มจํากัด{default}: {olive}%i{default} CI. ดันไปข้างหน้า หรือรอให้มันจบ!"
+		"th"		"{blue}ฝูงซอมบี้{default}: {olive}%i{default} CI ลุยต่อหรือรอให้ฝูงซอมบี้หมดก่อนก็ได้!"
 	}
 }

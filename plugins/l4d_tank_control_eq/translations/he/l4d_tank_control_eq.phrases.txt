@@ -7,12 +7,12 @@
 
 	"Refilled"
 	{
-		"he"		"{default}({green}%N{default}) {olive}שליטה {red}100％"
+		"he"		"{default}({green}%N{default}) {olive}מד השליטה התמלא מחדש{default}."
 	}
 
 	"RefilledBot"
 	{
-		"he"		"{olive}שליטה {red}100％"
+		"he"		"{olive}מד השליטה התמלא מחדש{default}."
 	}
 
 	"TagSelection"
@@ -22,12 +22,12 @@
 
 	"YouBecomeTank"
 	{
-		"he"		"{green}הבא בתור {default}({red}Tank{default}): אתה!"
+		"he"		"{green}התור שלך לשחק בתור {red}Tank{default}!"
 	}
 
 	"BecomeTank"
 	{
-		"he"		"{red}Tank {default}— הבא בתור: {olive}%N{default}!"
+		"he"		"{olive}%N {default}ישחק בתור {red}Tank{default}!"
 	}
 
 	"TagControl"
@@ -37,16 +37,16 @@
 
 	"InvalidTarget"
 	{
-		"he"		"{default}Tank — העברה נכשלה"
+		"he"		"{default}אי אפשר להעביר את ה־Tank לשחקן הזה."
 	}
 
 	"NoInfected"
 	{
-		"he"		"{olive}%N {default}— העברה ✗ (צוות נדרש: נגועים) (Tank)."
+		"he"		"{olive}%N {default}לא בקבוצת הנדבקים ולכן לא יכול לקבל את ה־Tank."
 	}
 
 	"HintText"
 	{
-		"he"		"שליטה: 100％"
+		"he"		"מד השליטה התמלא מחדש"
 	}
 }

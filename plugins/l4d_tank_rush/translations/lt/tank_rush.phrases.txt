@@ -7,16 +7,16 @@
 
 	"freeze"
 	{
-		"lt"		"{red}Tank {default}— Pasirodė. {olive}Nuotolinio skaičiavimo pauzė{default}!"
+		"lt"		"{red}Tank {default}— Pasirodė. {olive}Taškai už atstumą nebeskaičiuojami{default}!"
 	}
 
 	"unfreeze"
 	{
-		"lt"		"{red}Tank {default}— Žuvęs. {olive}Nuotolinių atstumų įvertinimas atnaujintas{default}!"
+		"lt"		"{red}Tank {default}— Žuvęs. {olive}Taškai už atstumą vėl skaičiuojami{default}!"
 	}
 
 	"saferoom"
 	{
-		"lt"		"{red}Išgyvenę pasiekė saugią kambarį{default}. {olive}Nuotolinių atstumų įvertinimas atnaujintas{default}!"
+		"lt"		"{red}Išgyvenusieji pasiekė slėptuvę{default}. {olive}Taškai už atstumą vėl skaičiuojami{default}!"
 	}
 }

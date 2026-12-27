@@ -15,13 +15,13 @@
 	"RestoreRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"lt"		"{default}<{olive}Rates{default}> Atkurti tinklo nustatymus: {teamcolor}{1}/{2}/{3}"
+		"lt"		"{default}<{olive}Rates{default}> Atkurk ankstesnes tinklo reikšmes: {teamcolor}{1}/{2}/{3}"
 	}
 
 	"RestoreKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"lt"		"Atkurkite ankstesnius tarifus. Naudokite tik skaitmenis: {1}/{2}/{3}"
+		"lt"		"Atkurk ankstesnes tinklo reikšmes: {1}/{2}/{3}. Naudok tik skaitmenis."
 	}
 
 	"RateList"
@@ -31,37 +31,37 @@
 
 	"InvalidRates"
 	{
-		"lt"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Neįgalios tinklo nustatymai: {teamcolor}%s/%s/%s {olive}%t"
+		"lt"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Neleistinos tinklo reikšmės: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"InvalidChange"
 	{
-		"lt"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Neįgaliotas tinklo nustatymų pakeitimas žaidimo metu: {teamcolor}%s/%s/%s {olive}%t"
+		"lt"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Tinklo nustatymai pakeisti žaidžiant: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateSpectator"
 	{
-		"lt"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Žiūrovai (Neįgalios tinklo nustatymai): {teamcolor}%s/%s/%s {olive}%t"
+		"lt"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Žiūrovas · Neleistinos tinklo reikšmės: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateKick"
 	{
-		"lt"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Ištrintas dėl neteisingų tinklo nustatymų: {teamcolor}%s/%s/%s {olive}%t"
+		"lt"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Pašalintas iš serverio · Neleistinos tinklo reikšmės: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateChangeKick"
 	{
-		"lt"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Ištrintas dėl tinklo nustatymų keitimo: {teamcolor}%s/%s/%s {olive}%t"
+		"lt"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Pašalintas iš serverio · Tinklo nustatymai pakeisti žaidžiant: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"BadDigits"
 	{
-		"lt"		"[Negaliojantis cmd/upd]"
+		"lt"		"[cmd/upd: Netinkamos reikšmės]"
 	}
 
 	"LowRates"
 	{
-		"lt"		"[Per mažai cmd/update/rate]"
+		"lt"		"[cmd/update/rate: Per mažos reikšmės]"
 	}
 
 	"ChangeCount"
@@ -73,24 +73,24 @@
 	"AdjustRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"lt"		"{default}<{olive}Rates{default}> Nustatykite tinklo tarifus aukščiau {olive}{1}/{2}/{3}"
+		"lt"		"{default}<{olive}Rates{default}> Nustatyk didesnes tinklo reikšmes nei {olive}{1}/{2}/{3}{default}."
 	}
 
 	"AdjustRatesDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"lt"		"{default}<{olive}Rates{default}> Nustatykite tinklo tarifus aukščiau {olive}{1}/{2}/{3} (Naudokite tik skaitmenis)"
+		"lt"		"{default}<{olive}Rates{default}> Nustatyk didesnes tinklo reikšmes nei {olive}{1}/{2}/{3}{default}. Naudok tik skaitmenis."
 	}
 
 	"AdjustKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"lt"		"Nustatykite tinklo tarifus aukščiau {1}/{2}/{3}"
+		"lt"		"Nustatyk didesnes tinklo reikšmes nei {1}/{2}/{3}."
 	}
 
 	"AdjustKickDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"lt"		"Nustatykite tinklo tarifus aukščiau {1}/{2}/{3} (Naudokite tik skaitmenis)"
+		"lt"		"Nustatyk didesnes tinklo reikšmes nei {1}/{2}/{3}. Naudok tik skaitmenis."
 	}
 }

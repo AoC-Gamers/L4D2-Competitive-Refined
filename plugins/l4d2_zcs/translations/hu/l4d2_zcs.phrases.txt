@@ -2,51 +2,51 @@
 {
 	"NotifyKey"
 	{
-		"hu"		"Ghost — Változtassa meg a fertőzött osztályt: %t."
+		"hu"		"Szellem módban a %t gombbal válthatsz kasztot."
 	}
 
 	"LimitsUp"
 	{
 		"#format"	"{1:d},{2:d}"
-		"hu"		"Megérkezett a határ. Válassza ki az aktuális osztályát vagy várjon. ({1}/{2})"
+		"hu"		"Elérted a korlátot. Tartsd meg a jelenlegi kasztot vagy várj. ({1}/{2})"
 	}
 
 	"CooldownWait"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"hu"		"Várunk egy szabad helyet: {1} ({2}/{3})"
+		"hu"		"Várakozás a következő kasztra: {1} ({2}/{3})"
 	}
 
 	"ClassesUpAllow"
 	{
-		"hu"		"Nincs szabad tanfolyam. Használhatja az előző osztályát."
+		"hu"		"Nincs más szabad kaszt. Újra választhatod az előzőt."
 	}
 
 	"ClassesUpDeny"
 	{
-		"hu"		"Nincs elérhető osztály. Válassza ki a jelenlegi osztályát vagy várjon."
+		"hu"		"Nincs más szabad kaszt. Tartsd meg a jelenlegi kasztot vagy várj."
 	}
 
 	"NotifyLock"
 	{
 		"#format"	"{1:.0f}"
-		"hu"		"Az osztály kiválasztásához maradt idő: {1} s."
+		"hu"		"A kasztválasztás {1} mp múlva lezárul."
 	}
 
 	"SwitchLock"
 	{
 		"#format"	"{1:.0f}"
-		"hu"		"Az osztály kiválasztása lezárva ({1} s)."
+		"hu"		"Lejárt a kasztválasztás ideje ({1} mp)."
 	}
 
 	"MELEE"
 	{
-		"hu"		"MELEE"
+		"hu"		"LÖKÉS"
 	}
 
 	"RELOAD"
 	{
-		"hu"		"Újratöltés"
+		"hu"		"ÚJRATÖLTÉS"
 	}
 
 	"ZOOM"
@@ -61,6 +61,6 @@
 
 	"InfectedLimits"
 	{
-		"hu"		"Fertőzött osztályhatárértékek"
+		"hu"		"Fertőzöttlimitek"
 	}
 }

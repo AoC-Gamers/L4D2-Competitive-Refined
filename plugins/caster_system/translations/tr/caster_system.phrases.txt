@@ -12,32 +12,32 @@
 
 	"ForbidAddons"
 	{
-		"tr"		"Yorumcular için eklentiler: {green}Kapalı{default}."
+		"tr"		"Yorumcu eklentileri: {green}yasak{default}."
 	}
 
 	"AllowAddons"
 	{
-		"tr"		"Yorumcular için eklentiler: {green}Açık{default}."
+		"tr"		"Yorumcu eklentileri: {green}serbest{default}."
 	}
 
 	"Reconnect"
 	{
-		"tr"		"Sunucuya yeniden bağlanmak 3 s."
+		"tr"		"3 saniye sonra sunucuya yeniden bağlanacaksın."
 	}
 
 	"CasterReconnect"
 	{
-		"tr"		"Yorumcular için yeni ayarları uygulamak için yeniden bağlan."
+		"tr"		"Yorumcu eklenti ayarlarının uygulanması için yeniden bağlan."
 	}
 
 	"CasterPlay"
 	{
-		"tr"		"Oynatmadan önce yorumcu modundan çık."
+		"tr"		"Oynamadan önce yorumcu kaydını sil."
 	}
 
 	"UseNoCast"
 	{
-		"tr"		"Yorumcu modundan çık: {green}!uncast{default}"
+		"tr"		"Yorumcu kaydını sil: {green}!uncast{default}"
 	}
 
 	"AuthIdError"
@@ -184,17 +184,17 @@
 
 	"SelfRegDisabled"
 	{
-		"tr"		"Yorum yapanlar kendilerini kaydetemezler."
+		"tr"		"Kendi kendine yorumcu kaydı devre dışı."
 	}
 
 	"WhitelistEmpty"
 	{
-		"tr"		"Yetkili yorumcuların listesi boş. Kaydolmak için bir yöneticisiyle iletişime geçin."
+		"tr"		"Onaylı yorumcu listesi boş. Bir yöneticiyle iletişime geç."
 	}
 
 	"SelfRegWhitelistNotFound"
 	{
-		"tr"		"Sadece yetkili yorumcular kayıt olabilir. Yöneticisiyle iletişime geçin."
+		"tr"		"Onaylı yorumcu listesinde olmalısın. Bir yöneticiyle iletişime geç."
 	}
 
 	"SelfRegCasterFound"
@@ -214,7 +214,7 @@
 
 	"UnRegCasterNonAdmin"
 	{
-		"tr"		"Sadece yöneticiler diğer yorumcuları kaldırabilir. Yorumcu modundan çık: !uncast"
+		"tr"		"Diğer yorumcuların kaydını yalnızca yöneticiler silebilir. Yorumcu kaydını sil: {green}!uncast{default} (parametre olmadan)"
 	}
 
 	"KickSpecsAdmin"
@@ -230,7 +230,7 @@
 
 	"KickSpecsVoteSpec"
 	{
-		"tr"		"İzleyiciler diğer izleyicileri kaldırmak için oy kullanamazlar."
+		"tr"		"İzleyiciler diğer izleyicilerin atılması için oylama başlatamaz."
 	}
 
 	"VoteInProgress"
@@ -241,7 +241,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"tr"		"Bir sonraki oylamaya kadar süre: {1} s."
+		"tr"		"Sonraki oylamaya {blue}{1}{default} sn kaldı."
 	}
 
 	"KickSpecsVoteTitle"
@@ -266,7 +266,7 @@
 
 	"MenuAllowed"
 	{
-		"tr"		"Yetkili yorumcular"
+		"tr"		"Onaylı yorumcular"
 	}
 
 	"MenuRegister"

@@ -22,7 +22,7 @@
 
 	"PauseDelay"
 	{
-		"ua"		"{blue}ПАУЗА{default}: {olive}%d"
+		"ua"		"{blue}Пауза через{default} {olive}%d{default} с"
 	}
 
 	"ServerPaused"
@@ -192,7 +192,7 @@
 
 	"CountdownReadyDelay"
 	{
-		"ua"		"{blue}Продовження через{default}: {olive}%d{default}…"
+		"ua"		"{blue}Продовження через{default} {olive}%d{default} с…"
 	}
 
 	"CountdownCancelled"
@@ -207,7 +207,7 @@
 
 	"CallvoteNoExploit"
 	{
-		"ua"		"Ви тільки що змінили команду."
+		"ua"		"Ви щойно змінили команду. Зачекайте кілька секунд перед голосуванням."
 	}
 
 	"CallvoteCannotTargetAdmin"

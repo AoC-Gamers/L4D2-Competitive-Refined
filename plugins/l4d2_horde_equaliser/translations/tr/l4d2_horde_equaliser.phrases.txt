@@ -7,7 +7,7 @@
 
 	"NoCommonRemaining"
 	{
-		"tr"		"{red}Ortak enfekte olanlar kalmadı{default}!"
+		"tr"		"{red}Normal enfekte kalmadı{default}!"
 	}
 
 	"CommonRemaining"
@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"tr"		"{blue}Sınırlı sürü{default}: {olive}%i{default} CI. İlerle ya da bitene kadar bekle!"
+		"tr"		"{blue}Sürü{default}: {olive}%i{default} CI. İlerleyin veya sürünün geçmesini bekleyin!"
 	}
 }

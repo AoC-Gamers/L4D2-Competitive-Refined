@@ -2,7 +2,7 @@
 {
 	"Unpausing"
 	{
-		"las"		"{blue}[{default}AutoPause{blue}] {default}Ya volvieron todos. {blue}Reanudando la partida{default}."
+		"las"		"{blue}[{default}AutoPause{blue}] {default}Ya volvieron todos. {blue}Se reanuda la partida{default}."
 	}
 
 	"Waiting"

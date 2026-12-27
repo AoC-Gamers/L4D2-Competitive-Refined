@@ -32,12 +32,12 @@
 
 	"TrainTankStatic"
 	{
-		"zho"		"固定重生點"
+		"zho"		"固定出場點"
 	}
 
 	"BrideWitchStatic"
 	{
-		"zho"		"固定重生點"
+		"zho"		"固定出場點"
 	}
 
 	"WitchValues"
@@ -67,7 +67,7 @@
 
 	"StaticSpawn"
 	{
-		"zho"		"固定重生點"
+		"zho"		"固定出場點"
 	}
 
 	"None"
@@ -82,7 +82,7 @@
 
 	"TankStatic"
 	{
-		"zho"		"Tank: 固定重生點"
+		"zho"		"Tank: 固定出場點"
 	}
 
 	"TankNone"
@@ -97,7 +97,7 @@
 
 	"WitchStatic"
 	{
-		"zho"		"Witch: 固定重生點"
+		"zho"		"Witch: 固定出場點"
 	}
 
 	"WitchNone"

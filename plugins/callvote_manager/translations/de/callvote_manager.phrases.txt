@@ -13,7 +13,7 @@
 	"TryAgain"
 	{
 		"#format"	"{1:i}"
-		"de"		"Die Abstimmung ist nicht verfügbar {1} s."
+		"de"		"Nächste Abstimmung in {1} Sek."
 	}
 
 	"ChangeDifficulty"
@@ -37,7 +37,7 @@
 	"ChangeAllTalk"
 	{
 		"#format"	"{1:N},{2:s},{3:s}"
-		"de"		"{green}{1}{default} Die Abstimmungen für {olive}{2}{default}: {green}{3}{default}"
+		"de"		"{green}{1}{default} — Abstimmung: {olive}{2}{default} — {green}{3}{default}"
 	}
 
 	"VoteDisabled"

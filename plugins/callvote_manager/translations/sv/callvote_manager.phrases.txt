@@ -13,7 +13,7 @@
 	"TryAgain"
 	{
 		"#format"	"{1:i}"
-		"sv"		"Röstning är inte tillgänglig {1} s."
+		"sv"		"Nästa omröstning om {1} sek."
 	}
 
 	"ChangeDifficulty"
@@ -37,7 +37,7 @@
 	"ChangeAllTalk"
 	{
 		"#format"	"{1:N},{2:s},{3:s}"
-		"sv"		"{green}{1}{default} Jag har börjat rösta för {olive}{2}{default}: {green}{3}{default}"
+		"sv"		"{green}{1}{default} — Omröstning: {olive}{2}{default} — {green}{3}{default}"
 	}
 
 	"VoteDisabled"

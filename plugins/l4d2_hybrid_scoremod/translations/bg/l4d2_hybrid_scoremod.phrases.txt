@@ -114,7 +114,7 @@
 
 	"TeamWiped"
 	{
-		"bg"		"{olive}Отборът е елиминиран{default}"
+		"bg"		"{olive}Wipe{default}"
 	}
 
 	"BonusDepleted"

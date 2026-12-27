@@ -13,7 +13,7 @@
 	"TryAgain"
 	{
 		"#format"	"{1:i}"
-		"ro"		"Votul nu este disponibil {1} s."
+		"ro"		"Următorul vot în {1} s."
 	}
 
 	"ChangeDifficulty"
@@ -37,7 +37,7 @@
 	"ChangeAllTalk"
 	{
 		"#format"	"{1:N},{2:s},{3:s}"
-		"ro"		"{green}{1}{default} a început un vot pentru {olive}{2}{default}: {green}{3}{default}"
+		"ro"		"{green}{1}{default} — Vot: {olive}{2}{default} — {green}{3}{default}"
 	}
 
 	"VoteDisabled"

@@ -12,7 +12,7 @@
 
 	"NoSnoop"
 	{
-		"zho"		"禁止{red}偷看{default} Tank 的位置！"
+		"zho"		"Tank 在場時{red}無法切換為旁觀者{default}！"
 	}
 
 	"BecomeSpectator"
@@ -22,7 +22,7 @@
 
 	"WhileCapped"
 	{
-		"zho"		"被控時{red}不能切換到旁觀{default}！"
+		"zho"		"被特感控制時{red}無法切換為旁觀者{default}！"
 	}
 
 	"FixBot"

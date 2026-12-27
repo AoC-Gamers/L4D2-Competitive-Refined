@@ -1,5 +1,9 @@
 # Scavenge Quick End changelog
 
+## 3.1.7 — 2026-12-26
+
+- Use European Portuguese spelling and terminology in player messages. Install the updated phrase files with the plugin.
+
 ## 3.1.6 — 2026-12-26
 
 - Add 27 languages for all 8 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

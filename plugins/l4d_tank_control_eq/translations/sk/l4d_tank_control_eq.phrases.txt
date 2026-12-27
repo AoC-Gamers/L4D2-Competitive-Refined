@@ -7,12 +7,12 @@
 
 	"Refilled"
 	{
-		"sk"		"{default}({green}%N{default}) {olive}Ovládanie {red}100％"
+		"sk"		"{default}({green}%N{default}) {olive}Ukazovateľ kontroly je opäť plný{default}."
 	}
 
 	"RefilledBot"
 	{
-		"sk"		"{olive}Ovládanie {red}100％"
+		"sk"		"{olive}Ukazovateľ kontroly je opäť plný{default}."
 	}
 
 	"TagSelection"
@@ -22,12 +22,12 @@
 
 	"YouBecomeTank"
 	{
-		"sk"		"{green}Nasledujúci {default}({red}Tank{default}): Ty!"
+		"sk"		"{green}Budeš hrať za {red}Tanka{default}!"
 	}
 
 	"BecomeTank"
 	{
-		"sk"		"{red}Tank {default}— Nasledujúci: {olive}%N{default}!"
+		"sk"		"{olive}%N {default}bude hrať za {red}Tanka{default}!"
 	}
 
 	"TagControl"
@@ -37,16 +37,16 @@
 
 	"InvalidTarget"
 	{
-		"sk"		"{default}Tank — Transfer zlyhal"
+		"sk"		"{default}Tomuto hráčovi nemožno odovzdať Tanka."
 	}
 
 	"NoInfected"
 	{
-		"sk"		"{olive}%N {default}— Odovzdanie ✗ (Požadovaný tím: Nakazení) (Tank)."
+		"sk"		"{olive}%N {default}nie je medzi nakazenými a nemôže prevziať Tanka."
 	}
 
 	"HintText"
 	{
-		"sk"		"Ovládanie: 100％"
+		"sk"		"Ukazovateľ kontroly je opäť plný"
 	}
 }

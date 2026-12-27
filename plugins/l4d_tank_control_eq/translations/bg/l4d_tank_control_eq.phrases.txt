@@ -7,12 +7,12 @@
 
 	"Refilled"
 	{
-		"bg"		"{default}({green}%N{default}) {olive}Контрол {red}100％"
+		"bg"		"{default}({green}%N{default}) {olive}Лентата за контрол е пълна{default}."
 	}
 
 	"RefilledBot"
 	{
-		"bg"		"{olive}Контрол {red}100％"
+		"bg"		"{olive}Лентата за контрол е пълна{default}."
 	}
 
 	"TagSelection"
@@ -22,12 +22,12 @@
 
 	"YouBecomeTank"
 	{
-		"bg"		"{green}Следващият {default}({red}Tank{default}): Ти!"
+		"bg"		"{green}Ти ще си {red}Tank{default}!"
 	}
 
 	"BecomeTank"
 	{
-		"bg"		"{red}Tank {default}— Следващият: {olive}%N{default}!"
+		"bg"		"{olive}%N {default}ще играе като {red}Tank{default}!"
 	}
 
 	"TagControl"
@@ -37,16 +37,16 @@
 
 	"InvalidTarget"
 	{
-		"bg"		"{default}Tank — Прехвърлянето се провали"
+		"bg"		"{default}Не можеш да предадеш Tank на този играч."
 	}
 
 	"NoInfected"
 	{
-		"bg"		"{olive}%N {default}— Предаване ✗ (Необходим екип: Заразени) (Tank)."
+		"bg"		"{olive}%N {default}не е при заразените и не може да поеме Tank."
 	}
 
 	"HintText"
 	{
-		"bg"		"Контрол: 100％"
+		"bg"		"Лентата за контрол е пълна"
 	}
 }

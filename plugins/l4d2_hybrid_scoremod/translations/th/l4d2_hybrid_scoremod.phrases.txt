@@ -114,7 +114,7 @@
 
 	"TeamWiped"
 	{
-		"th"		"{olive}ทีมถูกไล่ออก{default}"
+		"th"		"{olive}Wipe{default}"
 	}
 
 	"BonusDepleted"

@@ -7,13 +7,13 @@
 
 	"Ignite"
 	{
-		"pt_p"		"O bidão saiu da área e {orange}pegou fogo{default}!"
+		"pt_p"		"O bidão saiu da área e {orange}incendiou-se{default}!"
 	}
 
 	"IgniteInLimit"
 	{
 		"#format"	"{1:d},{2:d}"
-		"pt_p"		"O bidão saiu da área e {orange}pegou fogo{default}! [{olive}{1}{default} / {orange}{2}{default}]"
+		"pt_p"		"O bidão saiu da área e {orange}incendiou-se{default}! [{olive}{1}{default} / {orange}{2}{default}]"
 	}
 
 	"ReachedLimit"

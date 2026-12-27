@@ -7,17 +7,17 @@
 
 	"TankPlay"
 	{
-		"it"		"Tank — {blue}Orda in pausa{default}. Distanza fino al ritorno dell'orda: {blue}%0.1f%%{default}."
+		"it"		"Tank — {blue}Orda in pausa{default}. L’orda tornerà se avanzate ancora del {blue}%0.1f%%{default}."
 	}
 
 	"UntilHordeStarts"
 	{
-		"it"		"Distanza fino alla partenza dell'orda: {blue}%0.1f%%{default}…"
+		"it"		"L’orda tornerà se avanzate ancora del {blue}%0.1f%%{default}."
 	}
 
 	"HordeResumed"
 	{
-		"it"		"{blue}L'orda è tornata{default} ({green}%i%%{default}). Avanzare lo rende più forte."
+		"it"		"L’orda è tornata al {green}%i%%{default} della forza. Più avanzate, più si rafforza."
 	}
 
 	"HordeStrength"

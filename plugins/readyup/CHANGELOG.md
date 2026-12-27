@@ -1,5 +1,9 @@
 # L4D2 Ready-Up with convenience fixes changelog
 
+## 10.4.10 — 2026-12-26
+
+- Clarify the ready toggle and show time units in the countdown. Install the updated phrase files with the plugin.
+
 ## 10.4.9 — 2026-12-26
 
 - Add 27 languages for all 32 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

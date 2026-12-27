@@ -7,7 +7,7 @@
 
 	"NoCommonRemaining"
 	{
-		"ua"		"{red}Не залишилося інфікованих{default}!"
+		"ua"		"{red}Звичайних заражених не залишилося{default}!"
 	}
 
 	"CommonRemaining"
@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"ua"		"{blue}Обмежена орда{default}: {olive}%i{default} CI. Натисніть вперед або почекайте, поки він закінчиться!"
+		"ua"		"{blue}Орда{default}: {olive}%i{default} CI. Рухайтеся далі або перечекайте орду!"
 	}
 }

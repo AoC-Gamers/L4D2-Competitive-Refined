@@ -7,7 +7,7 @@
 
 	"NoCommonRemaining"
 	{
-		"hu"		"{red}Nem maradt közös fertőzött{default}!"
+		"hu"		"{red}Nem maradt több közönséges fertőzött{default}!"
 	}
 
 	"CommonRemaining"
@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"hu"		"{blue}Korlátozott horda{default}: {olive}%i{default} CI. Nyomja előre, vagy várja meg, amíg véget ér!"
+		"hu"		"{blue}Horda{default}: {olive}%i{default} CI. Haladjatok tovább, vagy várjátok ki a hordát!"
 	}
 }

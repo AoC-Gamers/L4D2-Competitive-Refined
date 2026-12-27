@@ -15,13 +15,13 @@
 	"RestoreRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"hu"		"{default}<{olive}Rates{default}> Visszaállítani a hálózati beállításokat: {teamcolor}{1}/{2}/{3}"
+		"hu"		"{default}<{olive}Rates{default}> Állítsd vissza a korábbi hálózati értékeket: {teamcolor}{1}/{2}/{3}"
 	}
 
 	"RestoreKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"hu"		"Használjon csak számjegyeket: {1}/{2}/{3}"
+		"hu"		"Állítsd vissza a korábbi hálózati értékeket: {1}/{2}/{3}. Csak számjegyeket használj."
 	}
 
 	"RateList"
@@ -31,37 +31,37 @@
 
 	"InvalidRates"
 	{
-		"hu"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Nem érvényes hálózati beállítások: {teamcolor}%s/%s/%s {olive}%t"
+		"hu"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Tiltott hálózati értékek: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"InvalidChange"
 	{
-		"hu"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Játék közben nem engedélyezett hálózati beállítások módosítása: {teamcolor}%s/%s/%s {olive}%t"
+		"hu"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Hálózati értékek módosítása játék közben: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateSpectator"
 	{
-		"hu"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Nézők (Nem érvényes hálózati beállítások): {teamcolor}%s/%s/%s {olive}%t"
+		"hu"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Néző · Tiltott hálózati értékek: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateKick"
 	{
-		"hu"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Nem érvényes hálózati beállítások miatt eltávolítva: {teamcolor}%s/%s/%s {olive}%t"
+		"hu"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Kirúgva · Tiltott hálózati értékek: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateChangeKick"
 	{
-		"hu"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— A hálózati beállítások megváltoztatása miatt eltávolítva: {teamcolor}%s/%s/%s {olive}%t"
+		"hu"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Kirúgva · Hálózati értékek módosítása játék közben: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"BadDigits"
 	{
-		"hu"		"[Nem érvényes cmd/upd]"
+		"hu"		"[cmd/upd: Érvénytelen értékek]"
 	}
 
 	"LowRates"
 	{
-		"hu"		"[Túl alacsony cmd/update/rate]"
+		"hu"		"[cmd/update/rate: Túl alacsony]"
 	}
 
 	"ChangeCount"
@@ -73,24 +73,24 @@
 	"AdjustRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"hu"		"{default}<{olive}Rates{default}> A hálózati díjak magasabbak {olive}{1}/{2}/{3}"
+		"hu"		"{default}<{olive}Rates{default}> A hálózati értékek legyenek nagyobbak ezeknél: {olive}{1}/{2}/{3}{default}."
 	}
 
 	"AdjustRatesDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"hu"		"{default}<{olive}Rates{default}> A hálózati díjak magasabbak {olive}{1}/{2}/{3} (Csak számokat használjon)"
+		"hu"		"{default}<{olive}Rates{default}> A hálózati értékek legyenek nagyobbak ezeknél: {olive}{1}/{2}/{3}{default}. Csak számjegyeket használj."
 	}
 
 	"AdjustKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"hu"		"A hálózati díjak magasabbak {1}/{2}/{3}"
+		"hu"		"A hálózati értékek legyenek nagyobbak ezeknél: {1}/{2}/{3}."
 	}
 
 	"AdjustKickDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"hu"		"A hálózati díjak magasabbak {1}/{2}/{3} (Csak számokat használjon)"
+		"hu"		"A hálózati értékek legyenek nagyobbak ezeknél: {1}/{2}/{3}. Csak számjegyeket használj."
 	}
 }

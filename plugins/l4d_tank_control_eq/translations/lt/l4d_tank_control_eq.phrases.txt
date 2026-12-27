@@ -7,12 +7,12 @@
 
 	"Refilled"
 	{
-		"lt"		"{default}({green}%N{default}) {olive}Valdymas {red}100％"
+		"lt"		"{default}({green}%N{default}) {olive}Valdymo juosta vėl pilna{default}."
 	}
 
 	"RefilledBot"
 	{
-		"lt"		"{olive}Valdymas {red}100％"
+		"lt"		"{olive}Valdymo juosta vėl pilna{default}."
 	}
 
 	"TagSelection"
@@ -22,12 +22,12 @@
 
 	"YouBecomeTank"
 	{
-		"lt"		"{green}Kitas {default}({red}Tank{default}): Tu!"
+		"lt"		"{green}Tu žaisi už {red}Tank{default}!"
 	}
 
 	"BecomeTank"
 	{
-		"lt"		"{red}Tank {default}— Kitas: {olive}%N{default}!"
+		"lt"		"{olive}%N {default}žais už {red}Tank{default}!"
 	}
 
 	"TagControl"
@@ -37,16 +37,16 @@
 
 	"InvalidTarget"
 	{
-		"lt"		"{default}Tank — Pervedimas nepavyko"
+		"lt"		"{default}Šiam žaidėjui negalima perduoti Tank."
 	}
 
 	"NoInfected"
 	{
-		"lt"		"{olive}%N {default}— Perdavimas ✗ (Reikalinga komanda: Užkrėstieji) (Tank)."
+		"lt"		"{olive}%N {default}nėra užkrėstųjų komandoje ir negali perimti Tank."
 	}
 
 	"HintText"
 	{
-		"lt"		"Valdymas: 100％"
+		"lt"		"Valdymo juosta vėl pilna"
 	}
 }

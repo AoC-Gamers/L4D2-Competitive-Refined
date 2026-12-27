@@ -3,18 +3,18 @@
 	"JockeyVictim"
 	{
 		"#format"	"{1:N}"
-		"ru"		"{green}★★{default} {olive}{1}{default} → {blue}Skeet{default} → Ты"
+		"ru"		"{green}★★{default} {olive}{1}{default} снял вас в прыжке ({blue}Skeet{default})."
 	}
 
 	"JockeyAttacker"
 	{
 		"#format"	"{1:N}"
-		"ru"		"{green}★★{default} Ты → {blue}Skeet{default} → Jockey ({olive}{1}{default})"
+		"ru"		"{green}★★{default} Вы сделали {blue}Skeet{default} по Jockey игрока {olive}{1}{default}."
 	}
 
 	"JockeyWitness"
 	{
 		"#format"	"{1:N},{2:N}"
-		"ru"		"{green}★★{default} Jockey ({olive}{1}{default}) ← {blue}Skeet{default} ← {olive}{2}{default}"
+		"ru"		"{green}★★{default} {olive}{2}{default} сделал {blue}Skeet{default} по Jockey игрока {olive}{1}{default}."
 	}
 }

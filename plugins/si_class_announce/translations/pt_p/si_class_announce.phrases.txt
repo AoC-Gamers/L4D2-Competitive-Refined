@@ -7,6 +7,6 @@
 
 	"SpecialInfected"
 	{
-		"pt_p"		"Infectados Especiais: "
+		"pt_p"		"Infetados Especiais: "
 	}
 }

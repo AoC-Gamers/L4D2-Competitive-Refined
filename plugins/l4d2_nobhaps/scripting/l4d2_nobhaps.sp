@@ -39,7 +39,7 @@ public Plugin myinfo =
 	name = "Simple Anti-Bunnyhop",
 	author = "CanadaRox, ProdigySim, blodia, CircleSquared, robex, A1m`",
 	description = "Stops bunnyhops by restricting speed when a player lands on the ground to their MaxSpeed",
-	version = "0.5.6",
+	version = "0.5.7",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 

@@ -7,7 +7,7 @@
 
 	"NoCommonRemaining"
 	{
-		"it"		"{red}Non sono rimasti comuni infetti{default}!"
+		"it"		"{red}Non ci sono più infetti comuni{default}!"
 	}
 
 	"CommonRemaining"
@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"it"		"{blue}Orda limitata{default}: {olive}%i{default} CI. Spingi avanti o aspetta che finisca!"
+		"it"		"{blue}Orda{default}: {olive}%i{default} CI. Avanzate o aspettate la fine dell’orda!"
 	}
 }

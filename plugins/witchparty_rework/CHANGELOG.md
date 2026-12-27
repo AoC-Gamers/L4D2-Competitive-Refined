@@ -1,5 +1,9 @@
 # WitchParty Rework changelog
 
+## 2.4.7 — 2026-12-26
+
+- Clarify how many Witches return after each incap. Install the updated phrase files with the plugin.
+
 ## 2.4.6 — 2026-12-26
 
 - Add 27 languages for all 7 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

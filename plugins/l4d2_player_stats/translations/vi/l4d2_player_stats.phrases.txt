@@ -58,17 +58,17 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"vi"		"sm_stats_utils - Molotov / Bile / Pipe."
+		"vi"		"sm_stats_utils - Vòng · Số lần ném (Molotov, Bile, Pipe Bomb)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"vi"		"sm_stats_items - Vòng · Vật phẩm."
+		"vi"		"sm_stats_items - Vòng · Vật phẩm tiêu hao (Pills, Adrenaline, Kits, Defib)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"vi"		"sm_stats_support - Đội hỗ trợ vòng này."
+		"vi"		"sm_stats_support - Vòng · Hỗ trợ."
 	}
 
 	"HelpCommandMVPScavenge"
@@ -78,12 +78,12 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"vi"		"sm_stats_infect - SI · Pins / Support."
+		"vi"		"sm_stats_infect - Hiệp · SI (Pins, Hỗ trợ)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"vi"		"sm_stats_tank - Tank · Sát thương, Thời gian."
+		"vi"		"sm_stats_tank - Hiệp · Tank (Sát thương, Thời gian)."
 	}
 
 	"HelpCommandMVPHelp"
@@ -177,91 +177,91 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"vi"		"{1} - Campaign -- Các nỗ lực {2} -- {3}"
+		"vi"		"{1} - Chiến dịch · Tổng kết từng vòng -- Lượt {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"vi"		"{1} - Campaign -- Các nỗ lực {2} -- Mọi bản đồ"
+		"vi"		"{1} - Chiến dịch · Tổng kết từng vòng -- Lượt {2} -- Mọi bản đồ"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"vi"		"{1} - Vòng · Kỹ năng -- Dòng {2} -- {3}"
+		"vi"		"{1} - Tổng kết từng vòng -- Loạt trận {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"vi"		"{1} - Vòng · Kỹ năng -- Dòng {2} -- Mọi bản đồ"
+		"vi"		"{1} - Tổng kết từng vòng -- Loạt trận {2} -- Mọi bản đồ"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"vi"		"{1} - Scavenge · Thời gian -- Match {2} -- {3}"
+		"vi"		"{1} - Scavenge · Hiệp -- Trận {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"vi"		"{1} - Scavenge · Thời gian -- Match {2} -- Mọi bản đồ"
+		"vi"		"{1} - Scavenge · Hiệp -- Trận {2} -- Mọi bản đồ"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"vi"		"{1} - Survival · Các nỗ lực · Kỹ năng -- Set {2} -- {3}"
+		"vi"		"{1} - Survival · Lượt -- Loạt trận {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"vi"		"{1} - Survival · Các nỗ lực · Kỹ năng -- Set {2} -- Mọi bản đồ"
+		"vi"		"{1} - Survival · Lượt -- Loạt trận {2} -- Mọi bản đồ"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"vi"		"{1} - Vòng · Kỹ năng -- Phiên {2} -- {3}"
+		"vi"		"{1} - Tổng kết từng vòng -- Phiên {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"vi"		"{1} - Vòng · Kỹ năng -- Phiên {2} -- Mọi bản đồ"
+		"vi"		"{1} - Tổng kết từng vòng -- Phiên {2} -- Mọi bản đồ"
 	}
 
 	"HistorySummaryCampaign"
 	{
 		"#format"	"{1:d}"
-		"vi"		"Các mục tham gia chiến dịch: {1}"
+		"vi"		"Chiến dịch · Bản ghi: {1}"
 	}
 
 	"HistorySummarySeries"
 	{
 		"#format"	"{1:d}"
-		"vi"		"Dòng · Vòng: {1}"
+		"vi"		"Loạt trận · Vòng: {1}"
 	}
 
 	"HistorySummaryScavenge"
 	{
 		"#format"	"{1:d}"
-		"vi"		"Scavenge · Một nửa được chơi: {1}"
+		"vi"		"Scavenge · Hiệp: {1}"
 	}
 
 	"HistorySummarySurvival"
 	{
 		"#format"	"{1:d},{2:s}"
-		"vi"		"Survival · Các nỗ lực: {1} | Thời điểm tốt nhất: {2}"
+		"vi"		"Survival · Lượt: {1} | Thời gian tốt nhất: {2}"
 	}
 
 	"HistorySummaryGeneric"
 	{
 		"#format"	"{1:d}"
-		"vi"		"Các mục trong lịch sử: {1}"
+		"vi"		"Bản ghi: {1}"
 	}
 
 	"HistoryCampaignScore"
@@ -350,7 +350,7 @@
 	"PanelTitleConsumableStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"vi"		"{1} - Các sản phẩm tiêu thụ -- Vòng {2}"
+		"vi"		"{1} - Vật phẩm tiêu hao -- Vòng {2}"
 	}
 
 	"PanelTitleSupportStats"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"vi"		"Tổng số: Nhảy {1} | Số zombie bị đốt {2}"
+		"vi"		"Tổng số · Số lần ném: {1} | Số zombie bị đốt {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"vi"		"Tổng số: Nhảy {1} | Người chơi · Bile {2} | Tank · Bile {3}"
+		"vi"		"Tổng số · Số lần ném: {1} | Người chơi · Bile {2} | Tank · Bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"vi"		"Tổng số: Nhảy {1}"
+		"vi"		"Tổng số · Số lần ném: {1}"
 	}
 
 	"PanelTotalsConsumables"
@@ -635,7 +635,7 @@
 
 	"ColumnCount"
 	{
-		"vi"		"Nhảy"
+		"vi"		"Số lần ném"
 	}
 
 	"ColumnTotal"

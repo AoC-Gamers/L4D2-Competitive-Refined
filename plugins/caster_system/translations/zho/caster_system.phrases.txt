@@ -12,12 +12,12 @@
 
 	"ForbidAddons"
 	{
-		"zho"		"{blue}[{default}!{blue}] {default}解說員現已{green}禁止{default}使用 MOD。"
+		"zho"		"{default}解說員現已{green}禁止{default}使用 MOD。"
 	}
 
 	"AllowAddons"
 	{
-		"zho"		"{blue}[{default}!{blue}] {default}解說員現在{green}可以{default}使用 MOD 了。"
+		"zho"		"{default}解說員現在{green}可以{default}使用 MOD 了。"
 	}
 
 	"Reconnect"
@@ -32,12 +32,12 @@
 
 	"CasterPlay"
 	{
-		"zho"		"參賽前請先登出解說員身份。"
+		"zho"		"開始遊戲前，請先取消解說員登記。"
 	}
 
 	"UseNoCast"
 	{
-		"zho"		"使用 {green}!uncast{default} 登出解說員身份。"
+		"zho"		"輸入 {green}!uncast{default} 取消解說員登記。"
 	}
 
 	"AuthIdError"
@@ -214,13 +214,13 @@
 
 	"UnRegCasterNonAdmin"
 	{
-		"zho"		"只有管理員能移除其他解說員。輸入 !uncast（不帶引數）可自行登出。"
+		"zho"		"只有管理員能移除其他解說員。直接輸入 {green}!uncast{default} 即可取消自己的登記。"
 	}
 
 	"KickSpecsAdmin"
 	{
 		"#format"	"{1:N}"
-		"zho"		"[{green}!{default}] {blue}管理員{default} {olive}{1}{default} 踢出了{blue}旁觀者{default}。"
+		"zho"		"{blue}管理員{default} {olive}{1}{default} 踢出了{blue}旁觀者{default}。"
 	}
 
 	"KickSpecsConsole"
@@ -230,18 +230,18 @@
 
 	"KickSpecsVoteSpec"
 	{
-		"zho"		"[{olive}Cast{default}] {blue}旁觀者{default}不能發起{green}踢出旁觀者{default}的投票。"
+		"zho"		"{blue}旁觀者{default}不能發起{green}踢出旁觀者{default}的投票。"
 	}
 
 	"VoteInProgress"
 	{
-		"zho"		"[{olive}Cast{default}] 已有{olive}投票{default}正在{green}進行中{default}。"
+		"zho"		"已有{olive}投票{default}正在{green}進行中{default}。"
 	}
 
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"zho"		"[{olive}Cast{default}] 請再等 {blue}{1} 秒{default}才能發起投票。"
+		"zho"		"請再等 {blue}{1} 秒{default}才能發起投票。"
 	}
 
 	"KickSpecsVoteTitle"

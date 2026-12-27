@@ -13,7 +13,7 @@
 	"TryAgain"
 	{
 		"#format"	"{1:i}"
-		"da"		"Afstemning er ikke tilgængelig {1} s."
+		"da"		"Næste afstemning om {1} sek."
 	}
 
 	"ChangeDifficulty"
@@ -37,7 +37,7 @@
 	"ChangeAllTalk"
 	{
 		"#format"	"{1:N},{2:s},{3:s}"
-		"da"		"{green}{1}{default} har indledt en afstemning om {olive}{2}{default}: {green}{3}{default}"
+		"da"		"{green}{1}{default} — Afstemning: {olive}{2}{default} — {green}{3}{default}"
 	}
 
 	"VoteDisabled"

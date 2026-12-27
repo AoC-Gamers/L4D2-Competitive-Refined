@@ -12,7 +12,7 @@
 
 	"NoSnoop"
 	{
-		"sv"		"Tank — {red}Spionera inte på det andra laget{default}!"
+		"sv"		"{red}Du kan inte bli åskådare medan Tank är i spel{default}!"
 	}
 
 	"BecomeSpectator"
@@ -22,7 +22,7 @@
 
 	"WhileCapped"
 	{
-		"sv"		"{red}Du kan inte byta till åskådare när du är fast{default}!"
+		"sv"		"{red}Du kan inte bli åskådare medan en specialsmittad håller fast dig{default}!"
 	}
 
 	"FixBot"

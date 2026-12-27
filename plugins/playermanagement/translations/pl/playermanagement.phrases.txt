@@ -12,7 +12,7 @@
 
 	"NoSnoop"
 	{
-		"pl"		"Tank — {red}Nie szpieguj drugiej drużyny{default}!"
+		"pl"		"{red}Nie możesz przejść do widzów, dopóki Tank jest w grze{default}!"
 	}
 
 	"BecomeSpectator"
@@ -22,7 +22,7 @@
 
 	"WhileCapped"
 	{
-		"pl"		"{red}Nie można przełączać się na tryb widzowski podczas przypięcia{default}!"
+		"pl"		"{red}Nie możesz przejść do widzów, gdy trzyma cię specjalny zarażony{default}!"
 	}
 
 	"FixBot"

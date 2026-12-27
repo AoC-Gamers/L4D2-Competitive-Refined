@@ -64,7 +64,7 @@
 
 	"ConsoleNotInTeam"
 	{
-		"ro"		"Echipa necesară: Supraviețuitori."
+		"ro"		"Jucătorul trebuie să fie în echipa supraviețuitorilor."
 	}
 
 	"ConsoleAddedItem"

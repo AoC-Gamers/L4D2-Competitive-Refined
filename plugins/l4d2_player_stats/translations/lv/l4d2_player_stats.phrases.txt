@@ -58,17 +58,17 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"lv"		"sm_stats_utils - Molotov / Bile / Pipe."
+		"lv"		"sm_stats_utils - Raunds · Metieni (Molotov, Bile, Pipe Bomb)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"lv"		"sm_stats_items - Raunds · Priekšmets."
+		"lv"		"sm_stats_items - Raunds · Patēriņa priekšmeti (Pills, Adrenaline, Kits, Defib)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"lv"		"sm_stats_support - Šoreiz komanda atbalstīs."
+		"lv"		"sm_stats_support - Raunds · Atbalsts."
 	}
 
 	"HelpCommandMVPScavenge"
@@ -78,12 +78,12 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"lv"		"sm_stats_infect - SI · Pins / Support."
+		"lv"		"sm_stats_infect - Puslaiks · SI (Pins, Atbalsts)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"lv"		"sm_stats_tank - Tank · Bojājumi, Laiks."
+		"lv"		"sm_stats_tank - Puslaiks · Tank (Bojājumi, Laiks)."
 	}
 
 	"HelpCommandMVPHelp"
@@ -177,91 +177,91 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"lv"		"{1} - Campaign -- Cīņas {2} -- {3}"
+		"lv"		"{1} - Kampaņa · Raundu kopsavilkums -- Mēģinājums {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"lv"		"{1} - Campaign -- Cīņas {2} -- Visas kartes"
+		"lv"		"{1} - Kampaņa · Raundu kopsavilkums -- Mēģinājums {2} -- Visas kartes"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"lv"		"{1} - Raunds · Spēks -- Sērija {2} -- {3}"
+		"lv"		"{1} - Raundu kopsavilkums -- Sērija {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"lv"		"{1} - Raunds · Spēks -- Sērija {2} -- Visas kartes"
+		"lv"		"{1} - Raundu kopsavilkums -- Sērija {2} -- Visas kartes"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"lv"		"{1} - Scavenge · Laiks -- Match {2} -- {3}"
+		"lv"		"{1} - Scavenge · Puslaiks -- Spēle {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"lv"		"{1} - Scavenge · Laiks -- Match {2} -- Visas kartes"
+		"lv"		"{1} - Scavenge · Puslaiks -- Spēle {2} -- Visas kartes"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"lv"		"{1} - Survival · Cīņas · Spēks -- Set {2} -- {3}"
+		"lv"		"{1} - Survival · Mēģinājums -- Sērija {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"lv"		"{1} - Survival · Cīņas · Spēks -- Set {2} -- Visas kartes"
+		"lv"		"{1} - Survival · Mēģinājums -- Sērija {2} -- Visas kartes"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"lv"		"{1} - Raunds · Spēks -- Sesija {2} -- {3}"
+		"lv"		"{1} - Raundu kopsavilkums -- Sesija {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"lv"		"{1} - Raunds · Spēks -- Sesija {2} -- Visas kartes"
+		"lv"		"{1} - Raundu kopsavilkums -- Sesija {2} -- Visas kartes"
 	}
 
 	"HistorySummaryCampaign"
 	{
 		"#format"	"{1:d}"
-		"lv"		"Kampaņas ieraksti: {1}"
+		"lv"		"Kampaņa · Ieraksti: {1}"
 	}
 
 	"HistorySummarySeries"
 	{
 		"#format"	"{1:d}"
-		"lv"		"Sērija · Raunds: {1}"
+		"lv"		"Sērija · Raundi: {1}"
 	}
 
 	"HistorySummaryScavenge"
 	{
 		"#format"	"{1:d}"
-		"lv"		"Scavenge · Izspēlēta puse: {1}"
+		"lv"		"Scavenge · Puslaiks: {1}"
 	}
 
 	"HistorySummarySurvival"
 	{
 		"#format"	"{1:d},{2:s}"
-		"lv"		"Survival · Cīņas: {1} | Labākais laiks: {2}"
+		"lv"		"Survival · Mēģinājums: {1} | Labākais laiks: {2}"
 	}
 
 	"HistorySummaryGeneric"
 	{
 		"#format"	"{1:d}"
-		"lv"		"Istorijas ieraksti: {1}"
+		"lv"		"Ieraksti: {1}"
 	}
 
 	"HistoryCampaignScore"
@@ -350,7 +350,7 @@
 	"PanelTitleConsumableStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"lv"		"{1} - Izmantojamie materiāli -- Raunds {2}"
+		"lv"		"{1} - Patēriņa priekšmeti -- Raunds {2}"
 	}
 
 	"PanelTitleSupportStats"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"lv"		"Kopsumma: Šķiet {1} | Aizdedzinātie zombiji {2}"
+		"lv"		"Kopsumma · Metieni: {1} | Aizdedzinātie zombiji {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"lv"		"Kopsumma: Šķiet {1} | Spēlētāji · Bile {2} | Tank · Bile {3}"
+		"lv"		"Kopsumma · Metieni: {1} | Spēlētāji · Bile {2} | Tank · Bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"lv"		"Kopsumma: Šķiet {1}"
+		"lv"		"Kopsumma · Metieni: {1}"
 	}
 
 	"PanelTotalsConsumables"
@@ -635,7 +635,7 @@
 
 	"ColumnCount"
 	{
-		"lv"		"Šķiet"
+		"lv"		"Metieni"
 	}
 
 	"ColumnTotal"

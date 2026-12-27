@@ -15,13 +15,13 @@
 	"RestoreRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"da"		"{default}<{olive}Rates{default}> Genindstil netværksindstillingerne: {teamcolor}{1}/{2}/{3}"
+		"da"		"{default}<{olive}Rates{default}> Gendan dine tidligere rates: {teamcolor}{1}/{2}/{3}"
 	}
 
 	"RestoreKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"da"		"Brug kun cifre: {1}/{2}/{3}"
+		"da"		"Gendan dine tidligere rates: {1}/{2}/{3}. Brug kun cifre."
 	}
 
 	"RateList"
@@ -31,37 +31,37 @@
 
 	"InvalidRates"
 	{
-		"da"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Ugyldige netværksindstillinger: {teamcolor}%s/%s/%s {olive}%t"
+		"da"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Ugyldige rates: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"InvalidChange"
 	{
-		"da"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Uautoriseret ændring af netværksindstillinger under spil: {teamcolor}%s/%s/%s {olive}%t"
+		"da"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Ændring af rates under spillet: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateSpectator"
 	{
-		"da"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Tilskuere (Ugyldige netværksindstillinger): {teamcolor}%s/%s/%s {olive}%t"
+		"da"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Tilskuer · Ugyldige rates: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateKick"
 	{
-		"da"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Fjernet for ugyldige netværksindstillinger: {teamcolor}%s/%s/%s {olive}%t"
+		"da"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Smidt ud · Ugyldige rates: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateChangeKick"
 	{
-		"da"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Fjernet ved ændring af netværksindstillinger: {teamcolor}%s/%s/%s {olive}%t"
+		"da"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Smidt ud · Ændring af rates under spillet: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"BadDigits"
 	{
-		"da"		"[Ugyldig cmd/upd]"
+		"da"		"[cmd/upd: Ugyldige værdier]"
 	}
 
 	"LowRates"
 	{
-		"da"		"[For lavt cmd/update/rate]"
+		"da"		"[cmd/update/rate: Under minimum]"
 	}
 
 	"ChangeCount"
@@ -73,24 +73,24 @@
 	"AdjustRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"da"		"{default}<{olive}Rates{default}> Sæt netværkspriser over {olive}{1}/{2}/{3}"
+		"da"		"{default}<{olive}Rates{default}> Sæt dine rates højere end {olive}{1}/{2}/{3}{default}."
 	}
 
 	"AdjustRatesDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"da"		"{default}<{olive}Rates{default}> Sæt netværkspriser over {olive}{1}/{2}/{3} (Brug kun cifre)"
+		"da"		"{default}<{olive}Rates{default}> Sæt dine rates højere end {olive}{1}/{2}/{3}{default}. Brug kun cifre."
 	}
 
 	"AdjustKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"da"		"Sæt netværkspriser over {1}/{2}/{3}"
+		"da"		"Sæt dine rates højere end {1}/{2}/{3}."
 	}
 
 	"AdjustKickDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"da"		"Sæt netværkspriser over {1}/{2}/{3} (Brug kun cifre)"
+		"da"		"Sæt dine rates højere end {1}/{2}/{3}. Brug kun cifre."
 	}
 }

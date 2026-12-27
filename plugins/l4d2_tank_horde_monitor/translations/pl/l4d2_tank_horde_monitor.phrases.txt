@@ -7,17 +7,17 @@
 
 	"TankPlay"
 	{
-		"pl"		"Tank — {blue}Horda zatrzymała się{default}. Odległość do powrotu hordy: {blue}%0.1f%%{default}."
+		"pl"		"Tank — {blue}Horda wstrzymana{default}. Horda wróci, gdy przejdziecie kolejne {blue}%0.1f%%{default} trasy."
 	}
 
 	"UntilHordeStarts"
 	{
-		"pl"		"Odległość do rozpoczęcia hordy: {blue}%0.1f%%{default}…"
+		"pl"		"Horda wróci, gdy przejdziecie kolejne {blue}%0.1f%%{default} trasy."
 	}
 
 	"HordeResumed"
 	{
-		"pl"		"{blue}Horda wróciła{default} ({green}%i%%{default}). Postęp czyni ją silniejszą."
+		"pl"		"Horda wróciła z siłą {green}%i%%{default}. Im dalej zajdziecie, tym będzie silniejsza."
 	}
 
 	"HordeStrength"

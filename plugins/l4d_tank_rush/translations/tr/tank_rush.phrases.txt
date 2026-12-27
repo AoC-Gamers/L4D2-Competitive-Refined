@@ -7,16 +7,16 @@
 
 	"freeze"
 	{
-		"tr"		"{red}Tank {default}— Oyunda. {olive}Uzaklık puanlaması durduruldu{default}!"
+		"tr"		"{red}Tank {default}— Oyunda. {olive}Mesafe puanları donduruldu{default}!"
 	}
 
 	"unfreeze"
 	{
-		"tr"		"{red}Tank {default}— Ölü. {olive}Uzaklık puanlaması yeniden başladı{default}!"
+		"tr"		"{red}Tank {default}— Ölü. {olive}Mesafe puanları yeniden hesaplanıyor{default}!"
 	}
 
 	"saferoom"
 	{
-		"tr"		"{red}Hayatta kalanlar güvenli odaya ulaştı{default}. {olive}Uzaklık puanlaması yeniden başladı{default}!"
+		"tr"		"{red}Hayatta kalanlar güvenli odaya ulaştı{default}. {olive}Mesafe puanları yeniden hesaplanıyor{default}!"
 	}
 }

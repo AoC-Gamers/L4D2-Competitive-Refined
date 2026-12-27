@@ -24,7 +24,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"tr"		"[{olive}Readyup{default}] Bir sonraki oylamaya kadar süre: {blue}{1} s{default}."
+		"tr"		"{blue}[{default}ReadyUp{blue}] {default}Sonraki oylamaya {blue}{1}{default} sn kaldı."
 	}
 
 	"Player marked unready"
@@ -53,12 +53,12 @@
 
 	"HintReady"
 	{
-		"tr"		"Hazırsın.\nHazır değil: !unready / F2"
+		"tr"		"Hazırsın.\nİptal: !unready / F2"
 	}
 
 	"HintUnready"
 	{
-		"tr"		"Hazır değilsin.\nHazır: !ready / F1"
+		"tr"		"Henüz hazır değilsin.\nHazır: !ready / F1"
 	}
 
 	"LiveCountdownBegin"
@@ -69,7 +69,7 @@
 	"LiveCountdown"
 	{
 		"#format"	"{1:d}"
-		"tr"		"Başlamasına kalan: {1}\nİptal: !unready / F2"
+		"tr"		"Başlamasına kalan {1} sn\nİptal: !unready / F2"
 	}
 
 	"LiveCountdownCancelled"
@@ -90,7 +90,7 @@
 	"AutoStartCountdown"
 	{
 		"#format"	"{1:d}"
-		"tr"		"Başlamasına kalan: {1}"
+		"tr"		"Başlamasına kalan {1} sn"
 	}
 
 	"AutoStartWaiting"

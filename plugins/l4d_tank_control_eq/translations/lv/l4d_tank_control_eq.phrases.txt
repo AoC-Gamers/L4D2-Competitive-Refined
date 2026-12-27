@@ -7,12 +7,12 @@
 
 	"Refilled"
 	{
-		"lv"		"{default}({green}%N{default}) {olive}Vadība {red}100％"
+		"lv"		"{default}({green}%N{default}) {olive}Vadības josla atkal ir pilna{default}."
 	}
 
 	"RefilledBot"
 	{
-		"lv"		"{olive}Vadība {red}100％"
+		"lv"		"{olive}Vadības josla atkal ir pilna{default}."
 	}
 
 	"TagSelection"
@@ -22,12 +22,12 @@
 
 	"YouBecomeTank"
 	{
-		"lv"		"{green}Nākamais {default}({red}Tank{default}): Tu!"
+		"lv"		"{green}Tu spēlēsi kā {red}Tank{default}!"
 	}
 
 	"BecomeTank"
 	{
-		"lv"		"{red}Tank {default}— Nākamais: {olive}%N{default}!"
+		"lv"		"{olive}%N {default}spēlēs kā {red}Tank{default}!"
 	}
 
 	"TagControl"
@@ -37,16 +37,16 @@
 
 	"InvalidTarget"
 	{
-		"lv"		"{default}Tank — Pārvedums neveiksmīgs"
+		"lv"		"{default}Šim spēlētājam nevar nodot Tank."
 	}
 
 	"NoInfected"
 	{
-		"lv"		"{olive}%N {default}— Nodošana ✗ (Vajadzīga komanda: Inficētie) (Tank)."
+		"lv"		"{olive}%N {default}nav inficēto komandā un nevar pārņemt Tank."
 	}
 
 	"HintText"
 	{
-		"lv"		"Vadība: 100％"
+		"lv"		"Vadības josla atkal ir pilna"
 	}
 }

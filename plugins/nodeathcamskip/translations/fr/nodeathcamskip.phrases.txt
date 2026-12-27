@@ -3,6 +3,6 @@
 	"WarnExploiting"
 	{
 		"#format"	"{1:N}"
-		"fr"		"{red}[{default}Exploit{red}] {olive}{1} {default}— Essayez de sauter le temps d'attente après la mort."
+		"fr"		"{red}[{default}Exploit{red}] {olive}{1} {default}— Tentative de contournement du délai après la mort."
 	}
 }

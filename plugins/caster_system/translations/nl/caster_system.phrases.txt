@@ -12,32 +12,32 @@
 
 	"ForbidAddons"
 	{
-		"nl"		"Add-ons voor commentatoren: {green}Uit{default}."
+		"nl"		"Add-ons voor casters: {green}verboden{default}."
 	}
 
 	"AllowAddons"
 	{
-		"nl"		"Add-ons voor commentatoren: {green}Aan{default}."
+		"nl"		"Add-ons voor casters: {green}toegestaan{default}."
 	}
 
 	"Reconnect"
 	{
-		"nl"		"Herverbinding met de server in 3 s."
+		"nl"		"Je wordt over 3 seconden opnieuw verbonden."
 	}
 
 	"CasterReconnect"
 	{
-		"nl"		"Herverbinden om de nieuwe instellingen voor commentatoren toe te passen."
+		"nl"		"Maak opnieuw verbinding om de instellingen voor caster-add-ons toe te passen."
 	}
 
 	"CasterPlay"
 	{
-		"nl"		"Verlaat de commentator-modus voordat je speelt."
+		"nl"		"Meld je af als caster voordat je speelt."
 	}
 
 	"UseNoCast"
 	{
-		"nl"		"Verlaat commentaarmodus: {green}!uncast{default}"
+		"nl"		"Afmelden als caster: {green}!uncast{default}"
 	}
 
 	"AuthIdError"
@@ -184,17 +184,17 @@
 
 	"SelfRegDisabled"
 	{
-		"nl"		"Commentatoren kunnen zich niet registreren."
+		"nl"		"Zelf aanmelden als caster is uitgeschakeld."
 	}
 
 	"WhitelistEmpty"
 	{
-		"nl"		"De lijst met geautoriseerde commentatoren is leeg."
+		"nl"		"De lijst met toegelaten casters is leeg. Neem contact op met een admin."
 	}
 
 	"SelfRegWhitelistNotFound"
 	{
-		"nl"		"Alleen geautoriseerde commentatoren kunnen zich registreren."
+		"nl"		"Je moet op de lijst met toegelaten casters staan. Neem contact op met een admin."
 	}
 
 	"SelfRegCasterFound"
@@ -214,7 +214,7 @@
 
 	"UnRegCasterNonAdmin"
 	{
-		"nl"		"Alleen beheerders kunnen andere commentatoren verwijderen. Verlaat commentaarmodus: !uncast"
+		"nl"		"Alleen admins kunnen andere casters afmelden. Afmelden als caster: {green}!uncast{default} (zonder argumenten)"
 	}
 
 	"KickSpecsAdmin"
@@ -230,7 +230,7 @@
 
 	"KickSpecsVoteSpec"
 	{
-		"nl"		"Toeschouwers kunnen niet stemmen om andere toeschouvers te verwijderen."
+		"nl"		"Toeschouwers kunnen geen stemming starten om andere toeschouwers te verwijderen."
 	}
 
 	"VoteInProgress"
@@ -241,7 +241,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"nl"		"Tot de volgende stemming: {1} s."
+		"nl"		"Volgende stemming over {blue}{1}{default} s."
 	}
 
 	"KickSpecsVoteTitle"
@@ -261,12 +261,12 @@
 
 	"MenuActive"
 	{
-		"nl"		"Actieve commentatoren"
+		"nl"		"Actieve casters"
 	}
 
 	"MenuAllowed"
 	{
-		"nl"		"Geautoriseerde commentatoren"
+		"nl"		"Toegelaten casters"
 	}
 
 	"MenuRegister"

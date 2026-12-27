@@ -3,18 +3,18 @@
 	"JockeyVictim"
 	{
 		"#format"	"{1:N}"
-		"fr"		"{green}★★{default} {olive}{1}{default} → {blue}Skeet{default} → Toi"
+		"fr"		"{green}★★{default} {olive}{1}{default} vous a éliminé en plein saut ({blue}Skeet{default})."
 	}
 
 	"JockeyAttacker"
 	{
 		"#format"	"{1:N}"
-		"fr"		"{green}★★{default} Toi → {blue}Skeet{default} → Jockey ({olive}{1}{default})"
+		"fr"		"{green}★★{default} Vous avez réussi un {blue}Skeet{default} sur le Jockey de {olive}{1}{default}."
 	}
 
 	"JockeyWitness"
 	{
 		"#format"	"{1:N},{2:N}"
-		"fr"		"{green}★★{default} Jockey ({olive}{1}{default}) ← {blue}Skeet{default} ← {olive}{2}{default}"
+		"fr"		"{green}★★{default} {olive}{2}{default} a réussi un {blue}Skeet{default} sur le Jockey de {olive}{1}{default}."
 	}
 }

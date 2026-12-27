@@ -3,24 +3,24 @@
 	"LadderSpeed"
 	{
 		"#format"	"{1:N},{2:s}"
-		"nl"		"{1} ({2}) — Probeer een ladder-snelheidsfout te exploiteren."
+		"nl"		"{1} ({2}) — Poging om een bug te misbruiken: sneller klimmen op een ladder."
 	}
 
 	"FallDamage"
 	{
 		"#format"	"{1:N},{2:s}"
-		"nl"		"{1} ({2}) — Vermoedelijk gebruik van een insect om valschade te voorkomen."
+		"nl"		"{1} ({2}) — Vermoedelijk een bug gebruikt om valschade te voorkomen."
 	}
 
 	"HealthBoost"
 	{
 		"#format"	"{1:N},{2:s}"
-		"nl"		"{1} ({2}) — Poging om een bug te gebruiken om gezondheid te krijgen."
+		"nl"		"{1} ({2}) — Poging om een bug te misbruiken: extra HP."
 	}
 
 	"LadderReload"
 	{
 		"#format"	"{1:N},{2:s}"
-		"nl"		"{1} ({2}) — Poging om een bug te gebruiken om een ladder te herladen."
+		"nl"		"{1} ({2}) — Poging om een bug te misbruiken: herladen op een ladder."
 	}
 }

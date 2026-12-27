@@ -3,18 +3,18 @@
 	"JockeyVictim"
 	{
 		"#format"	"{1:N}"
-		"sv"		"{green}★★{default} {olive}{1}{default} → {blue}Skeet{default} → Du"
+		"sv"		"{green}★★{default} {olive}{1}{default} tog dig med en {blue}Skeet{default}."
 	}
 
 	"JockeyAttacker"
 	{
 		"#format"	"{1:N}"
-		"sv"		"{green}★★{default} Du → {blue}Skeet{default} → Jockey ({olive}{1}{default})"
+		"sv"		"{green}★★{default} Du fick en {blue}Skeet{default} på {olive}{1}{default}:s Jockey."
 	}
 
 	"JockeyWitness"
 	{
 		"#format"	"{1:N},{2:N}"
-		"sv"		"{green}★★{default} Jockey ({olive}{1}{default}) ← {blue}Skeet{default} ← {olive}{2}{default}"
+		"sv"		"{green}★★{default} {olive}{2}{default} fick en {blue}Skeet{default} på {olive}{1}{default}:s Jockey."
 	}
 }

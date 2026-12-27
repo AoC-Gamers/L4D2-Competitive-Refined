@@ -7,7 +7,7 @@
 
 	"NoCommonRemaining"
 	{
-		"fr"		"{red}Il n'y a plus aucun infecté commun{default}!"
+		"fr"		"{red}Il ne reste plus d’infectés communs{default} !"
 	}
 
 	"CommonRemaining"
@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"fr"		"{blue}Horde limitée{default}: {olive}%i{default} CI. Poussez vers l'avant ou attendez qu'il se termine!"
+		"fr"		"{blue}Horde{default} : {olive}%i{default} CI. Avancez ou attendez la fin de la horde !"
 	}
 }

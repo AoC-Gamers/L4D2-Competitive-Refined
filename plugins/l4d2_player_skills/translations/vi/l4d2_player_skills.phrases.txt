@@ -199,31 +199,31 @@
 	"HunterSkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Vũ khí: {green}{3} {blue}({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Hoàn hảo{blue})."
+		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Vũ khí: {green}{3} {blue}({green}Hoàn hảo{blue})."
 	}
 
 	"HunterSkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"vi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+		"vi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Vũ khí: {green}{3} {blue}({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
+		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Vũ khí: {green}{3} {blue}({green}{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
 	}
 
 	"HunterSkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"vi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
+		"vi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Vũ khí: {green}{3} {blue}({green}{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
 	}
 
 	"PerfectSkeetSingleShot"
@@ -325,31 +325,31 @@
 	"JockeySkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Vũ khí: {green}{3} {blue}({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Hoàn hảo{blue})."
+		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Vũ khí: {green}{3} {blue}({green}Hoàn hảo{blue})."
 	}
 
 	"JockeySkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
+		"vi"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Vũ khí: {green}{3} {blue}({green}{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
 	}
 
 	"JockeySkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"vi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+		"vi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Vũ khí: {green}{3} {blue}({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"vi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
+		"vi"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Vũ khí: {green}{3} {blue}({green}{4}{blue}), hỗ trợ bởi {olive}{5}{blue}."
 	}
 
 	"SpecialPinClear"
@@ -379,13 +379,13 @@
 	"SmokerSpecialPinClearShot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{1} {blue}→ {green}Clear {blue}(Bắn) → {olive}{2} {blue}| Giải cứu: {olive}{3}{blue}."
+		"vi"		"{olive}{1} {green}TongueCut {blue}(bắn) → {olive}{2} {blue}| Giải cứu: {olive}{3}{blue}."
 	}
 
 	"SmokerSpecialPinClearCut"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{1} {blue}→ {green}Clear {blue}(Cắt) → {olive}{2} {blue}| Giải cứu: {olive}{3}{blue}."
+		"vi"		"{olive}{1} {green}TongueCut {blue}(cận chiến) → {olive}{2} {blue}| Giải cứu: {olive}{3}{blue}."
 	}
 
 	"SmokerTongueCut"
@@ -403,7 +403,7 @@
 	"SmokerTongueCutWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"vi"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+		"vi"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue} · Vũ khí: {olive}{3}{blue}."
 	}
 
 	"SmokerSelfClearKill"
@@ -757,13 +757,13 @@
 	"SpecialInfectedKillLead"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{1} {blue}← {olive}{2} {blue}({green}{3}{blue})"
+		"vi"		"{olive}{2} {blue}đã hạ {olive}{1} {blue}({green}{3}{blue})"
 	}
 
 	"SpecialInfectedKillLeadHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"vi"		"{olive}{1} {blue}← {olive}{2} {green}Headshot {blue}({green}{3}{blue})"
+		"vi"		"{olive}{2} {blue}đã hạ {olive}{1} {blue}({green}Headshot{blue}, {green}{3}{blue})"
 	}
 
 	"SpecialInfectedKillAssistHead"
@@ -1365,7 +1365,7 @@
 
 	"WeaponAmmo"
 	{
-		"vi"		"Vũ khí"
+		"vi"		"Đạn"
 	}
 
 	"WeaponUpgradeItem"

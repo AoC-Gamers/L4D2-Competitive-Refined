@@ -114,7 +114,7 @@
 
 	"TeamWiped"
 	{
-		"fi"		"{olive}Joukkue eliminoitu{default}"
+		"fi"		"{olive}Wipe{default}"
 	}
 
 	"BonusDepleted"

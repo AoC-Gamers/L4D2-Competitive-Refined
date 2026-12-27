@@ -7,17 +7,17 @@
 
 	"TankPlay"
 	{
-		"th"		"Tank — {blue}โฮร์ดหยุด{default}. ระยะทางจนกว่าฝูงจะกลับมา: {blue}%0.1f%%{default}."
+		"th"		"Tank — {blue}หยุดฝูงซอมบี้ชั่วคราว{default} เดินหน้าอีก {blue}%0.1f%%{default} ฝูงซอมบี้จะกลับมา"
 	}
 
 	"UntilHordeStarts"
 	{
-		"th"		"ระยะห่างจนกว่าฝูงจะเริ่ม: {blue}%0.1f%%{default}…"
+		"th"		"เดินหน้าอีก {blue}%0.1f%%{default} ฝูงซอมบี้จะกลับมา"
 	}
 
 	"HordeResumed"
 	{
-		"th"		"{blue}ฝูงม้ากลับมาแล้ว{default} ({green}%i%%{default}). การก้าวหน้าทําให้มันแข็งแกร่งขึ้น."
+		"th"		"ฝูงซอมบี้กลับมาที่ความแรง {green}%i%%{default} ยิ่งไปไกลก็ยิ่งแรงขึ้น"
 	}
 
 	"HordeStrength"

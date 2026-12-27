@@ -64,7 +64,7 @@
 
 	"ConsoleNotInTeam"
 	{
-		"tr"		"Gerekli ekip: Hayatta Kalanlar."
+		"tr"		"Oyuncu hayatta kalanların takımında olmalı."
 	}
 
 	"ConsoleAddedItem"

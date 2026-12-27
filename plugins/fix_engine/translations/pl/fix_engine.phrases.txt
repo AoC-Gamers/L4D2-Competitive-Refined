@@ -3,24 +3,24 @@
 	"LadderSpeed"
 	{
 		"#format"	"{1:N},{2:s}"
-		"pl"		"{1} ({2}) — Próba wykorzystania błędu w prędkości drabiny."
+		"pl"		"{1} ({2}) — Próba wykorzystania błędu: szybsze wspinanie się po drabinie."
 	}
 
 	"FallDamage"
 	{
 		"#format"	"{1:N},{2:s}"
-		"pl"		"{1} ({2}) — Podejrzewane użycie robaka w celu uniknięcia uszkodzeń spowodowanych upadkiem."
+		"pl"		"{1} ({2}) — Podejrzenie wykorzystania błędu w celu uniknięcia obrażeń od upadku."
 	}
 
 	"HealthBoost"
 	{
 		"#format"	"{1:N},{2:s}"
-		"pl"		"{1} ({2}) — Próba wykorzystania błędu w celu uzyskania zdrowia."
+		"pl"		"{1} ({2}) — Próba wykorzystania błędu: dodatkowe punkty zdrowia."
 	}
 
 	"LadderReload"
 	{
 		"#format"	"{1:N},{2:s}"
-		"pl"		"{1} ({2}) — Próba wykorzystania błędu do ładowania drabiny."
+		"pl"		"{1} ({2}) — Próba wykorzystania błędu: przeładowanie broni na drabinie."
 	}
 }

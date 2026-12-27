@@ -7,12 +7,12 @@
 
 	"Refilled"
 	{
-		"th"		"{default}({green}%N{default}) {olive}การควบคุม {red}100％"
+		"th"		"{default}({green}%N{default}) {olive}แถบควบคุมกลับมาเต็มแล้ว{default}"
 	}
 
 	"RefilledBot"
 	{
-		"th"		"{olive}การควบคุม {red}100％"
+		"th"		"{olive}แถบควบคุมกลับมาเต็มแล้ว{default}"
 	}
 
 	"TagSelection"
@@ -22,12 +22,12 @@
 
 	"YouBecomeTank"
 	{
-		"th"		"{green}ต่อไป {default}({red}Tank{default}): คุณ!"
+		"th"		"{green}คุณจะได้เล่นเป็น {red}Tank{default}!"
 	}
 
 	"BecomeTank"
 	{
-		"th"		"{red}Tank {default}— ต่อไป: {olive}%N{default}!"
+		"th"		"{olive}%N {default}จะได้เล่นเป็น {red}Tank{default}!"
 	}
 
 	"TagControl"
@@ -37,16 +37,16 @@
 
 	"InvalidTarget"
 	{
-		"th"		"{default}Tank — การโอนพนันล้มเหลว นักเตะอ่อนแอ"
+		"th"		"{default}ส่ง Tank ให้ผู้เล่นคนนี้ไม่ได้"
 	}
 
 	"NoInfected"
 	{
-		"th"		"{olive}%N {default}— ส่งต่อ ✗ (ต้องการทีมงาน: ผู้ติดเชื้อ) (Tank)."
+		"th"		"{olive}%N {default}ไม่ได้อยู่ทีมผู้ติดเชื้อ จึงรับ Tank ไม่ได้"
 	}
 
 	"HintText"
 	{
-		"th"		"การควบคุม: 100％"
+		"th"		"แถบควบคุมกลับมาเต็มแล้ว"
 	}
 }

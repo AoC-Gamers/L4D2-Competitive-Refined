@@ -97,7 +97,7 @@
 
 	"PausePreventSpawn"
 	{
-		"las"		"{default}No puedes {red}aparecer{default} mientras la partida esté en pausa."
+		"las"		"{default}No puedes {red}spawnear{default} durante la pausa."
 	}
 
 	"PanelShow"

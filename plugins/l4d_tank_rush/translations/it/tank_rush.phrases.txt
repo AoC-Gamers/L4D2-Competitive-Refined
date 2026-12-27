@@ -7,16 +7,16 @@
 
 	"freeze"
 	{
-		"it"		"{red}Tank {default}— In gioco. {olive}Punteggio di distanza in pausa{default}!"
+		"it"		"{red}Tank {default}— In gioco. {olive}Punti distanza sospesi{default}!"
 	}
 
 	"unfreeze"
 	{
-		"it"		"{red}Tank {default}— Morto. {olive}Ricominciato il punteggio della distanza{default}!"
+		"it"		"{red}Tank {default}— Morto. {olive}I punti distanza si accumulano di nuovo{default}!"
 	}
 
 	"saferoom"
 	{
-		"it"		"{red}I sopravvissuti hanno raggiunto la stanza sicura{default}. {olive}Ricominciato il punteggio della distanza{default}!"
+		"it"		"{red}I sopravvissuti hanno raggiunto il rifugio{default}. {olive}I punti distanza si accumulano di nuovo{default}!"
 	}
 }

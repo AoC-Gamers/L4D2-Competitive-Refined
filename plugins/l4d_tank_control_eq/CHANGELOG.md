@@ -1,5 +1,9 @@
 # L4D2 Tank Control changelog
 
+## 0.1.9 — 2026-12-26
+
+- Clarify Tank selection, failed passes and control meter refills. Install the updated phrase files with the plugin.
+
 ## 0.1.8 — 2026-12-26
 
 - Add 27 languages for all 10 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

@@ -7,12 +7,12 @@
 
 	"Refilled"
 	{
-		"ua"		"{default}({green}%N{default}) {olive}Керування {red}100％"
+		"ua"		"{default}({green}%N{default}) {olive}Шкала контролю знову повна{default}."
 	}
 
 	"RefilledBot"
 	{
-		"ua"		"{olive}Керування {red}100％"
+		"ua"		"{olive}Шкала контролю знову повна{default}."
 	}
 
 	"TagSelection"
@@ -22,12 +22,12 @@
 
 	"YouBecomeTank"
 	{
-		"ua"		"{green}Наступний {default}({red}Tank{default}): Ти!"
+		"ua"		"{green}Ви гратимете за {red}Танка{default}!"
 	}
 
 	"BecomeTank"
 	{
-		"ua"		"{red}Tank {default}— Наступний: {olive}%N{default}!"
+		"ua"		"{olive}%N {default}гратиме за {red}Танка{default}!"
 	}
 
 	"TagControl"
@@ -37,16 +37,16 @@
 
 	"InvalidTarget"
 	{
-		"ua"		"{default}Tank — Переведення не вдалося"
+		"ua"		"{default}Цьому гравцеві не можна передати Танка."
 	}
 
 	"NoInfected"
 	{
-		"ua"		"{olive}%N {default}— Передача ✗ (Необхідна команда: Заражені) (Tank)."
+		"ua"		"{olive}%N {default}не в команді заражених. Передати Танка неможливо."
 	}
 
 	"HintText"
 	{
-		"ua"		"Керування: 100％"
+		"ua"		"Шкала контролю знову повна"
 	}
 }

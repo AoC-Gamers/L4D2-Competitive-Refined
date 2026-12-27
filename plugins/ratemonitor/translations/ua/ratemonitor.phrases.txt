@@ -15,13 +15,13 @@
 	"RestoreRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ua"		"{default}<{olive}Rates{default}> Відновлення налаштувань мережі: {teamcolor}{1}/{2}/{3}"
+		"ua"		"{default}<{olive}Rates{default}> Відновіть попередні рейти: {teamcolor}{1}/{2}/{3}"
 	}
 
 	"RestoreKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ua"		"Відновлення попередніх ставок. Використовуйте лише цифри: {1}/{2}/{3}"
+		"ua"		"Відновіть попередні рейти: {1}/{2}/{3}. Використовуйте лише цифри."
 	}
 
 	"RateList"
@@ -31,37 +31,37 @@
 
 	"InvalidRates"
 	{
-		"ua"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Недійсні налаштування мережі: {teamcolor}%s/%s/%s {olive}%t"
+		"ua"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Неприпустимі рейти: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"InvalidChange"
 	{
-		"ua"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Несанкціонована зміна налаштувань мережі під час гри: {teamcolor}%s/%s/%s {olive}%t"
+		"ua"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Зміна рейтів під час гри: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateSpectator"
 	{
-		"ua"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Глядачі (Недійсні налаштування мережі): {teamcolor}%s/%s/%s {olive}%t"
+		"ua"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Глядач · Неприпустимі рейти: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateKick"
 	{
-		"ua"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Вилучено для недійсних налаштувань мережі: {teamcolor}%s/%s/%s {olive}%t"
+		"ua"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Виключено із сервера · Неприпустимі рейти: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateChangeKick"
 	{
-		"ua"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Вилучено для зміни налаштувань мережі: {teamcolor}%s/%s/%s {olive}%t"
+		"ua"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Виключено із сервера · Зміна рейтів під час гри: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"BadDigits"
 	{
-		"ua"		"[Недійсний cmd/upd]"
+		"ua"		"[cmd/upd: Неприпустимі значення]"
 	}
 
 	"LowRates"
 	{
-		"ua"		"[Занадто низька cmd/update/rate]"
+		"ua"		"[cmd/update/rate: Нижче мінімуму]"
 	}
 
 	"ChangeCount"
@@ -73,24 +73,24 @@
 	"AdjustRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ua"		"{default}<{olive}Rates{default}> Встановлення тарифів мережі вище {olive}{1}/{2}/{3}"
+		"ua"		"{default}<{olive}Rates{default}> Установіть рейти вище за {olive}{1}/{2}/{3}{default}."
 	}
 
 	"AdjustRatesDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ua"		"{default}<{olive}Rates{default}> Встановлення тарифів мережі вище {olive}{1}/{2}/{3} (Використовуйте лише цифри)"
+		"ua"		"{default}<{olive}Rates{default}> Установіть рейти вище за {olive}{1}/{2}/{3}{default}. Використовуйте лише цифри."
 	}
 
 	"AdjustKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ua"		"Встановлення тарифів мережі вище {1}/{2}/{3}"
+		"ua"		"Установіть рейти вище за {1}/{2}/{3}."
 	}
 
 	"AdjustKickDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ua"		"Встановлення тарифів мережі вище {1}/{2}/{3} (Використовуйте лише цифри)"
+		"ua"		"Установіть рейти вище за {1}/{2}/{3}. Використовуйте лише цифри."
 	}
 }

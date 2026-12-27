@@ -3,24 +3,24 @@
 	"LadderSpeed"
 	{
 		"#format"	"{1:N},{2:s}"
-		"fi"		"{1} ({2}) — Yritys hyödyntää tikkaiden nopeusvirhettä."
+		"fi"		"{1} ({2}) — Yritys hyödyntää bugia: nopeampi kiipeäminen tikkailla."
 	}
 
 	"FallDamage"
 	{
 		"#format"	"{1:N},{2:s}"
-		"fi"		"{1} ({2}) — Epäillään ötökän käyttöä putoamisvaurioiden välttämiseksi."
+		"fi"		"{1} ({2}) — Epäilty putoamisvahingon välttäminen bugilla."
 	}
 
 	"HealthBoost"
 	{
 		"#format"	"{1:N},{2:s}"
-		"fi"		"{1} ({2}) — Yritys hyödyntää virhettä terveyden saamiseksi."
+		"fi"		"{1} ({2}) — Yritys hyödyntää bugia: lisäterveys."
 	}
 
 	"LadderReload"
 	{
 		"#format"	"{1:N},{2:s}"
-		"fi"		"{1} ({2}) — Yritys käyttää vikoja ladatakseen tikkaat uudelleen."
+		"fi"		"{1} ({2}) — Yritys hyödyntää bugia: aseen lataus tikkailla."
 	}
 }

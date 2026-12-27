@@ -12,32 +12,32 @@
 
 	"ForbidAddons"
 	{
-		"sk"		"Prídavky pre komentátorov: {green}Vypnuté{default}."
+		"sk"		"Doplnky pre komentátorov: {green}zakázané{default}."
 	}
 
 	"AllowAddons"
 	{
-		"sk"		"Prídavky pre komentátorov: {green}Zapnuté{default}."
+		"sk"		"Doplnky pre komentátorov: {green}povolené{default}."
 	}
 
 	"Reconnect"
 	{
-		"sk"		"Opätovné pripojenie k serveru 3 s."
+		"sk"		"O 3 sekundy sa znova pripojíš."
 	}
 
 	"CasterReconnect"
 	{
-		"sk"		"Opätovné pripojenie na aplikáciu nových nastavení pre komentátorov."
+		"sk"		"Znova sa pripoj, aby sa použili nastavenia doplnkov pre komentátorov."
 	}
 
 	"CasterPlay"
 	{
-		"sk"		"Pred prehrávaním opustite režim komentátora."
+		"sk"		"Pred hrou sa odhlás ako komentátor."
 	}
 
 	"UseNoCast"
 	{
-		"sk"		"Opustiť režim komentátora: {green}!uncast{default}"
+		"sk"		"Odhlásiť sa ako komentátor: {green}!uncast{default}"
 	}
 
 	"AuthIdError"
@@ -184,17 +184,17 @@
 
 	"SelfRegDisabled"
 	{
-		"sk"		"Komentátori sa nemôžu zaregistrovať."
+		"sk"		"Samostatná registrácia komentátorov je vypnutá."
 	}
 
 	"WhitelistEmpty"
 	{
-		"sk"		"Zoznam oprávnených komentátorov je prázdny."
+		"sk"		"Zoznam povolených komentátorov je prázdny. Obráť sa na správcu."
 	}
 
 	"SelfRegWhitelistNotFound"
 	{
-		"sk"		"Registrovať sa môžu iba oprávnení komentátori."
+		"sk"		"Musíš byť na zozname povolených komentátorov. Obráť sa na správcu."
 	}
 
 	"SelfRegCasterFound"
@@ -214,7 +214,7 @@
 
 	"UnRegCasterNonAdmin"
 	{
-		"sk"		"Iba správcovia môžu odstrániť ostatných komentátorov. Opustiť režim komentátora: !uncast"
+		"sk"		"Iných komentátorov môže odhlásiť len správca. Odhlásiť sa ako komentátor: {green}!uncast{default} (bez parametrov)"
 	}
 
 	"KickSpecsAdmin"
@@ -230,7 +230,7 @@
 
 	"KickSpecsVoteSpec"
 	{
-		"sk"		"Diváci nemôžu hlasovať o odstránení iných divákov."
+		"sk"		"Diváci nemôžu spustiť hlasovanie o vyhodení iných divákov."
 	}
 
 	"VoteInProgress"
@@ -241,7 +241,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"sk"		"Čas do ďalšieho hlasovania: {1} s."
+		"sk"		"Ďalšie hlasovanie o {blue}{1}{default} s."
 	}
 
 	"KickSpecsVoteTitle"
@@ -266,7 +266,7 @@
 
 	"MenuAllowed"
 	{
-		"sk"		"Autorizovaní komentátori"
+		"sk"		"Povolení komentátori"
 	}
 
 	"MenuRegister"

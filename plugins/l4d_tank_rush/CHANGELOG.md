@@ -1,5 +1,9 @@
 # L4D2 No Tank Rush changelog
 
+## 1.1.9 — 2026-12-26
+
+- Clarify when distance scoring stops and resumes during Tank fights. Install the updated phrase files with the plugin.
+
 ## 1.1.8 — 2026-12-26
 
 - Add 27 languages for all 4 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

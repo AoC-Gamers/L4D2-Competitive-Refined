@@ -15,13 +15,13 @@
 	"RestoreRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"tr"		"{default}<{olive}Rates{default}> Ağ ayarlarınızı geri yükleyin: {teamcolor}{1}/{2}/{3}"
+		"tr"		"{default}<{olive}Rates{default}> Önceki ağ değerlerini geri yükle: {teamcolor}{1}/{2}/{3}"
 	}
 
 	"RestoreKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"tr"		"Sadece rakamları kullanın: {1}/{2}/{3}"
+		"tr"		"Önceki ağ değerlerini geri yükle: {1}/{2}/{3}. Yalnızca rakam kullan."
 	}
 
 	"RateList"
@@ -31,37 +31,37 @@
 
 	"InvalidRates"
 	{
-		"tr"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Geçersiz ağ ayarları: {teamcolor}%s/%s/%s {olive}%t"
+		"tr"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Geçersiz ağ değerleri: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"InvalidChange"
 	{
-		"tr"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Oyun sırasında ağ ayarlarına yetkisiz değişiklik: {teamcolor}%s/%s/%s {olive}%t"
+		"tr"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Oyun sırasında ağ değerleri değiştirildi: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateSpectator"
 	{
-		"tr"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ İzleyiciler (Geçersiz ağ ayarları): {teamcolor}%s/%s/%s {olive}%t"
+		"tr"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ İzleyici · Geçersiz ağ değerleri: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateKick"
 	{
-		"tr"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Geçersiz ağ ayarları için kaldırıldı: {teamcolor}%s/%s/%s {olive}%t"
+		"tr"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Sunucudan atıldı · Geçersiz ağ değerleri: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateChangeKick"
 	{
-		"tr"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Ağ ayarlarını değiştirmek için kaldırıldı: {teamcolor}%s/%s/%s {olive}%t"
+		"tr"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Sunucudan atıldı · Oyun sırasında ağ değerleri değiştirildi: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"BadDigits"
 	{
-		"tr"		"[Geçersiz cmd/upd]"
+		"tr"		"[cmd/upd: Geçersiz değerler]"
 	}
 
 	"LowRates"
 	{
-		"tr"		"[Çok düşük cmd/update/rate]"
+		"tr"		"[cmd/update/rate: Alt sınırın altında]"
 	}
 
 	"ChangeCount"
@@ -73,24 +73,24 @@
 	"AdjustRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"tr"		"{default}<{olive}Rates{default}> Ağ ücretlerini yukarıda ayarlayın {olive}{1}/{2}/{3}"
+		"tr"		"{default}<{olive}Rates{default}> Ağ değerlerini {olive}{1}/{2}/{3}{default} değerlerinin üzerine çıkar."
 	}
 
 	"AdjustRatesDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"tr"		"{default}<{olive}Rates{default}> Ağ ücretlerini yukarıda ayarlayın {olive}{1}/{2}/{3} (Sadece rakamları kullan)"
+		"tr"		"{default}<{olive}Rates{default}> Ağ değerlerini {olive}{1}/{2}/{3}{default} değerlerinin üzerine çıkar. Yalnızca rakam kullan."
 	}
 
 	"AdjustKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"tr"		"Ağ ücretlerini yukarıda ayarlayın {1}/{2}/{3}"
+		"tr"		"Ağ değerlerini {1}/{2}/{3} değerlerinin üzerine çıkar."
 	}
 
 	"AdjustKickDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"tr"		"Ağ ücretlerini yukarıda ayarlayın {1}/{2}/{3} (Sadece rakamları kullan)"
+		"tr"		"Ağ değerlerini {1}/{2}/{3} değerlerinin üzerine çıkar. Yalnızca rakam kullan."
 	}
 }

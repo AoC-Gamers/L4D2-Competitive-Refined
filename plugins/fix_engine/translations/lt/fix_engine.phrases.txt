@@ -3,24 +3,24 @@
 	"LadderSpeed"
 	{
 		"#format"	"{1:N},{2:s}"
-		"lt"		"{1} ({2}) — Bandymas išnaudoti kopėčių greičio klaidą."
+		"lt"		"{1} ({2}) — Bandymas pasinaudoti klaida: greitesnis lipimas kopėčiomis."
 	}
 
 	"FallDamage"
 	{
 		"#format"	"{1:N},{2:s}"
-		"lt"		"{1} ({2}) — Įtarimas, kad naudojamos klaidos, kad būtų išvengta nukritimo."
+		"lt"		"{1} ({2}) — Įtariama, kad pasinaudota klaida siekiant išvengti žalos nukritus."
 	}
 
 	"HealthBoost"
 	{
 		"#format"	"{1:N},{2:s}"
-		"lt"		"{1} ({2}) — Bandymas išnaudoti klaidą, kad gautų sveikatą."
+		"lt"		"{1} ({2}) — Bandymas pasinaudoti klaida: papildoma sveikata."
 	}
 
 	"LadderReload"
 	{
 		"#format"	"{1:N},{2:s}"
-		"lt"		"{1} ({2}) — Bandymas išnaudoti klaidą, kad perkrautų kopėčias."
+		"lt"		"{1} ({2}) — Bandymas pasinaudoti klaida: ginklo pertaisymas ant kopėčių."
 	}
 }

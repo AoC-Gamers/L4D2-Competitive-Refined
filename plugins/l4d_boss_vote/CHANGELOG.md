@@ -1,5 +1,9 @@
 # [L4D2] Vote Boss changelog
 
+## 3.2.16 — 2026-12-26
+
+- Clarify boss spawn positions and map progress in Traditional Chinese and European Portuguese. Install the updated phrase files with the plugin.
+
 ## 3.2.15 — 2026-12-26
 
 - Add 27 languages for all 34 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

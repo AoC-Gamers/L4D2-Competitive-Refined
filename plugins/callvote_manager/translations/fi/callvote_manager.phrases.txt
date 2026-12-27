@@ -13,7 +13,7 @@
 	"TryAgain"
 	{
 		"#format"	"{1:i}"
-		"fi"		"Äänestys ei ole käytettävissä {1} s."
+		"fi"		"Seuraava äänestys {1} s kuluttua."
 	}
 
 	"ChangeDifficulty"
@@ -37,7 +37,7 @@
 	"ChangeAllTalk"
 	{
 		"#format"	"{1:N},{2:s},{3:s}"
-		"fi"		"{green}{1}{default} Äänestys aloitettiin {olive}{2}{default}: {green}{3}{default}"
+		"fi"		"{green}{1}{default} — Äänestys: {olive}{2}{default} — {green}{3}{default}"
 	}
 
 	"VoteDisabled"

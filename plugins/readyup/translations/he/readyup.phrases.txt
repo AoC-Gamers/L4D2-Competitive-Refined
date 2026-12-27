@@ -24,7 +24,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"he"		"[{olive}Readyup{default}] זמן עד ההצבעה הבאה: {blue}{1} s{default}."
+		"he"		"{blue}[{default}ReadyUp{blue}] {default}ניתן להצביע שוב בעוד {blue}{1}{default} שנ׳."
 	}
 
 	"Player marked unready"
@@ -53,12 +53,12 @@
 
 	"HintReady"
 	{
-		"he"		"אתה מוכן.\nלא מוכן: !unready / F2"
+		"he"		"סימנת שאתה מוכן.\nביטול: !unready / F2"
 	}
 
 	"HintUnready"
 	{
-		"he"		"אתה לא מוכן.\nמוכן: !ready / F1"
+		"he"		"עדיין לא סימנת שאתה מוכן.\nמוכן: !ready / F1"
 	}
 
 	"LiveCountdownBegin"
@@ -69,7 +69,7 @@
 	"LiveCountdown"
 	{
 		"#format"	"{1:d}"
-		"he"		"המשחק יתחיל בעוד: {1}\nביטול: !unready / F2"
+		"he"		"המשחק יתחיל בעוד {1} שנ׳\nביטול: !unready / F2"
 	}
 
 	"LiveCountdownCancelled"
@@ -90,7 +90,7 @@
 	"AutoStartCountdown"
 	{
 		"#format"	"{1:d}"
-		"he"		"המשחק יתחיל בעוד: {1}"
+		"he"		"המשחק יתחיל בעוד {1} שנ׳"
 	}
 
 	"AutoStartWaiting"

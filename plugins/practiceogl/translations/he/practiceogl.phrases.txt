@@ -64,7 +64,7 @@
 
 	"ConsoleNotInTeam"
 	{
-		"he"		"צוות נדרש: שורדים."
+		"he"		"השחקן חייב להיות בקבוצת השורדים."
 	}
 
 	"ConsoleAddedItem"

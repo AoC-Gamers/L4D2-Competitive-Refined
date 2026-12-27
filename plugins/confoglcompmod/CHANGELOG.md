@@ -1,5 +1,9 @@
 # Confogl changelog
 
+## 3.1.10 — 2026-12-26
+
+- Polish configuration prompts in European Portuguese and Traditional Chinese. Install the updated phrase files with the plugin.
+
 ## 3.1.9 — 2026-12-26
 
 - Add 27 languages for all 16 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

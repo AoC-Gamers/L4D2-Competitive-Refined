@@ -7,12 +7,12 @@
 
 	"Refilled"
 	{
-		"hu"		"{default}({green}%N{default}) {olive}Irányítás {red}100％"
+		"hu"		"{default}({green}%N{default}) {olive}Az irányításjelző újra tele van{default}."
 	}
 
 	"RefilledBot"
 	{
-		"hu"		"{olive}Irányítás {red}100％"
+		"hu"		"{olive}Az irányításjelző újra tele van{default}."
 	}
 
 	"TagSelection"
@@ -22,12 +22,12 @@
 
 	"YouBecomeTank"
 	{
-		"hu"		"{green}Következő {default}({red}Tank{default}): Te!"
+		"hu"		"{green}Te leszel a {red}Tank{default}!"
 	}
 
 	"BecomeTank"
 	{
-		"hu"		"{red}Tank {default}— Következő: {olive}%N{default}!"
+		"hu"		"{olive}%N {default}lesz a {red}Tank{default}!"
 	}
 
 	"TagControl"
@@ -37,16 +37,16 @@
 
 	"InvalidTarget"
 	{
-		"hu"		"{default}Tank — Nem sikerült a transzfer"
+		"hu"		"{default}Ennek a játékosnak nem adhatod át a Tankot."
 	}
 
 	"NoInfected"
 	{
-		"hu"		"{olive}%N {default}— Átadás ✗ (Szükséges csapat: Fertőzöttek) (Tank)."
+		"hu"		"{olive}%N {default}nem a fertőzöttek csapatában van, így nem kaphatja meg a Tankot."
 	}
 
 	"HintText"
 	{
-		"hu"		"Irányítás: 100％"
+		"hu"		"Az irányításjelző újra tele van"
 	}
 }

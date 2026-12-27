@@ -64,7 +64,7 @@
 
 	"ConsoleNotInTeam"
 	{
-		"sv"		"Det krävs ett team: Överlevande."
+		"sv"		"Spelaren måste vara med i överlevarnas lag."
 	}
 
 	"ConsoleAddedItem"

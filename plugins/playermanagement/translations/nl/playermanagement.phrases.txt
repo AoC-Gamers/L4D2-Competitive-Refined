@@ -12,7 +12,7 @@
 
 	"NoSnoop"
 	{
-		"nl"		"Tank — {red}Spioneer niet op het andere team{default}!"
+		"nl"		"{red}Je kunt geen toeschouwer worden zolang de Tank in het spel is{default}!"
 	}
 
 	"BecomeSpectator"
@@ -22,7 +22,7 @@
 
 	"WhileCapped"
 	{
-		"nl"		"{red}Je kunt niet overschakelen naar toeschouwermodus terwijl je vastzit{default}!"
+		"nl"		"{red}Je kunt geen toeschouwer worden zolang een speciale geïnfecteerde je vasthoudt{default}!"
 	}
 
 	"FixBot"

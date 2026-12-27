@@ -7,17 +7,17 @@
 
 	"TankPlay"
 	{
-		"tr"		"Tank — {blue}Orda durdu{default}. Sürünün geri dönmesine kadar mesafe: {blue}%0.1f%%{default}."
+		"tr"		"Tank — {blue}Sürü duraklatıldı{default}. {blue}%0.1f%%{default} daha ilerlerseniz sürü geri dönecek."
 	}
 
 	"UntilHordeStarts"
 	{
-		"tr"		"Orda başlayıncaya kadar mesafe: {blue}%0.1f%%{default}…"
+		"tr"		"{blue}%0.1f%%{default} daha ilerlerseniz sürü geri dönecek."
 	}
 
 	"HordeResumed"
 	{
-		"tr"		"{blue}Sürü geri döndü{default} ({green}%i%%{default}). İlerlemek onu güçlendirir."
+		"tr"		"Sürü {green}%i%%{default} güçle geri döndü. İlerledikçe daha da güçlenecek."
 	}
 
 	"HordeStrength"

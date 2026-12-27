@@ -37,12 +37,12 @@
 
 	"InvalidTarget"
 	{
-		"zho"		"{default}目標無效，無法傳遞 Tank。"
+		"zho"		"目標無效，無法把 Tank 交給這名玩家。"
 	}
 
 	"NoInfected"
 	{
-		"zho"		"{olive}%N{default} 不在感染者隊，無法傳遞 Tank。"
+		"zho"		"{olive}%N{default} 不在感染者隊，無法接手 Tank。"
 	}
 
 	"HintText"

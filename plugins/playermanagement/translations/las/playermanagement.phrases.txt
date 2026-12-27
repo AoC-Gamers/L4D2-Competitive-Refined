@@ -22,7 +22,7 @@
 
 	"WhileCapped"
 	{
-		"las"		"{red}No puedes pasar a espectador{default} mientras te tenga atrapado un infectado."
+		"las"		"{red}No puedes pasar a espectador{default} mientras te tenga atrapado un infectado especial."
 	}
 
 	"FixBot"

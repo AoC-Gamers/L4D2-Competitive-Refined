@@ -7,17 +7,17 @@
 
 	"TankPlay"
 	{
-		"sv"		"Tank — {blue}Horden stannade{default}. Avståndet tills horden återvänder: {blue}%0.1f%%{default}."
+		"sv"		"Tank — {blue}Horden är pausad{default}. Horden kommer tillbaka när ni har gått ytterligare {blue}%0.1f%%{default} av sträckan."
 	}
 
 	"UntilHordeStarts"
 	{
-		"sv"		"Avståndet tills horden startar: {blue}%0.1f%%{default}…"
+		"sv"		"Horden kommer tillbaka när ni har gått ytterligare {blue}%0.1f%%{default} av sträckan."
 	}
 
 	"HordeResumed"
 	{
-		"sv"		"{blue}Horden är tillbaka{default} ({green}%i%%{default}). Framsteg gör den starkare."
+		"sv"		"Horden är tillbaka med {green}%i%%{default} styrka. Ju längre ni går, desto starkare blir den."
 	}
 
 	"HordeStrength"

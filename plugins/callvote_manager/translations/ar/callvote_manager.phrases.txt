@@ -13,7 +13,7 @@
 	"TryAgain"
 	{
 		"#format"	"{1:i}"
-		"ar"		"التصويت غير متاح حاول مرة أخرى في {1} s."
+		"ar"		"يمكنك بدء تصويت جديد بعد {1} ث."
 	}
 
 	"ChangeDifficulty"
@@ -37,7 +37,7 @@
 	"ChangeAllTalk"
 	{
 		"#format"	"{1:N},{2:s},{3:s}"
-		"ar"		"{green}{1}{default} بدأ التصويت على {olive}{2}{default}: {green}{3}{default}"
+		"ar"		"{green}{1}{default} — تصويت: {olive}{2}{default} — {green}{3}{default}"
 	}
 
 	"VoteDisabled"

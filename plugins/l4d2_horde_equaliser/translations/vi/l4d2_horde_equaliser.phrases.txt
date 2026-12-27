@@ -7,7 +7,7 @@
 
 	"NoCommonRemaining"
 	{
-		"vi"		"{red}Không còn người bị nhiễm bệnh chung{default}!"
+		"vi"		"{red}Đã hết zombie thường{default}!"
 	}
 
 	"CommonRemaining"
@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"vi"		"{blue}Horde hạn chế{default}: {olive}%i{default} CI. Đẩy về phía trước hoặc chờ cho nó kết thúc!"
+		"vi"		"{blue}Bầy xác sống{default}: {olive}%i{default} CI. Cứ tiến lên hoặc chờ hết đợt zombie!"
 	}
 }

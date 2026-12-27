@@ -12,32 +12,32 @@
 
 	"ForbidAddons"
 	{
-		"cze"		"Doplňky pro komentátory: {green}Vypnuto{default}."
+		"cze"		"Doplňky pro komentátory: {green}zakázány{default}."
 	}
 
 	"AllowAddons"
 	{
-		"cze"		"Doplňky pro komentátory: {green}Zapnuto{default}."
+		"cze"		"Doplňky pro komentátory: {green}povoleny{default}."
 	}
 
 	"Reconnect"
 	{
-		"cze"		"Znovu připojení k serveru v 3 s."
+		"cze"		"Za 3 sekundy se znovu připojíš."
 	}
 
 	"CasterReconnect"
 	{
-		"cze"		"Připojte se znovu k aplikaci nových nastavení pro komentátory."
+		"cze"		"Pro použití nastavení doplňků pro komentátory se znovu připoj."
 	}
 
 	"CasterPlay"
 	{
-		"cze"		"Před hraním opusťte komentátorský režim."
+		"cze"		"Před hrou se odhlas jako komentátor."
 	}
 
 	"UseNoCast"
 	{
-		"cze"		"Vypustit komentátorský režim: {green}!uncast{default}"
+		"cze"		"Odhlášení komentátora: {green}!uncast{default}"
 	}
 
 	"AuthIdError"
@@ -184,17 +184,17 @@
 
 	"SelfRegDisabled"
 	{
-		"cze"		"Komentátoři se nemohou registrovat."
+		"cze"		"Samostatná registrace komentátorů je vypnutá."
 	}
 
 	"WhitelistEmpty"
 	{
-		"cze"		"Seznam oprávněných komentátorů je prázdný."
+		"cze"		"Seznam povolených komentátorů je prázdný. Obrať se na správce."
 	}
 
 	"SelfRegWhitelistNotFound"
 	{
-		"cze"		"Pouze oprávnění komentátoři se mohou zaregistrovat."
+		"cze"		"Musíš být na seznamu povolených komentátorů. Obrať se na správce."
 	}
 
 	"SelfRegCasterFound"
@@ -214,7 +214,7 @@
 
 	"UnRegCasterNonAdmin"
 	{
-		"cze"		"Pouze správci mohou odstranit ostatní komentátoře. Vypustit komentátorský režim: !uncast"
+		"cze"		"Jiné komentátory může odhlásit jen správce. Odhlášení komentátora: {green}!uncast{default} (bez parametrů)"
 	}
 
 	"KickSpecsAdmin"
@@ -230,7 +230,7 @@
 
 	"KickSpecsVoteSpec"
 	{
-		"cze"		"Diváci nemohou hlasovat o odstranění jiných diváků."
+		"cze"		"Diváci nemohou vyvolat hlasování o vyhození diváků."
 	}
 
 	"VoteInProgress"
@@ -241,7 +241,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"cze"		"Do dalšího hlasování: {1} s."
+		"cze"		"Další hlasování za {blue}{1}{default} s."
 	}
 
 	"KickSpecsVoteTitle"
@@ -266,7 +266,7 @@
 
 	"MenuAllowed"
 	{
-		"cze"		"Autorizovaní komentátoři"
+		"cze"		"Povolení komentátoři"
 	}
 
 	"MenuRegister"

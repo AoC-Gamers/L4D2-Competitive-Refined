@@ -7,12 +7,12 @@
 
 	"Refilled"
 	{
-		"sv"		"{default}({green}%N{default}) {olive}Kontroll {red}100％"
+		"sv"		"{default}({green}%N{default}) {olive}Kontrollmätaren är full igen{default}."
 	}
 
 	"RefilledBot"
 	{
-		"sv"		"{olive}Kontroll {red}100％"
+		"sv"		"{olive}Kontrollmätaren är full igen{default}."
 	}
 
 	"TagSelection"
@@ -22,12 +22,12 @@
 
 	"YouBecomeTank"
 	{
-		"sv"		"{green}Nästa {default}({red}Tank{default}): Du!"
+		"sv"		"{green}Du blir {red}Tank{default}!"
 	}
 
 	"BecomeTank"
 	{
-		"sv"		"{red}Tank {default}— Nästa: {olive}%N{default}!"
+		"sv"		"{olive}%N {default}blir {red}Tank{default}!"
 	}
 
 	"TagControl"
@@ -37,16 +37,16 @@
 
 	"InvalidTarget"
 	{
-		"sv"		"{default}Tank — Överföringen misslyckades"
+		"sv"		"{default}Du kan inte ge Tank till den spelaren."
 	}
 
 	"NoInfected"
 	{
-		"sv"		"{olive}%N {default}— Överlämning ✗ (Det krävs ett team: Smittade) (Tank)."
+		"sv"		"{olive}%N {default}är inte med i de smittades lag och kan inte ta över Tank."
 	}
 
 	"HintText"
 	{
-		"sv"		"Kontroll: 100％"
+		"sv"		"Kontrollmätaren är full igen"
 	}
 }

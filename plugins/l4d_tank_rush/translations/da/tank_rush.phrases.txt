@@ -7,16 +7,16 @@
 
 	"freeze"
 	{
-		"da"		"{red}Tank {default}— Er dukket op. {olive}Distance scoring pauseret{default}!"
+		"da"		"{red}Tank {default}— Er dukket op. {olive}Point for distance er sat på pause{default}!"
 	}
 
 	"unfreeze"
 	{
-		"da"		"{red}Tank {default}— Død. {olive}Afstandsvurdering genoptaget{default}!"
+		"da"		"{red}Tank {default}— Død. {olive}Der gives igen point for distance{default}!"
 	}
 
 	"saferoom"
 	{
-		"da"		"{red}Overlevende nåede det sikre rum{default}. {olive}Afstandsvurdering genoptaget{default}!"
+		"da"		"{red}De overlevende nåede i sikkerhed{default}. {olive}Der gives igen point for distance{default}!"
 	}
 }

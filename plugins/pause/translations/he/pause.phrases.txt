@@ -22,7 +22,7 @@
 
 	"PauseDelay"
 	{
-		"he"		"{blue}השהיה{default}: {olive}%d"
+		"he"		"{blue}השהיה בעוד{default} {olive}%d{default} שנ׳"
 	}
 
 	"ServerPaused"
@@ -192,7 +192,7 @@
 
 	"CountdownReadyDelay"
 	{
-		"he"		"{blue}המשחק יתחדש בעוד{default}: {olive}%d{default}…"
+		"he"		"{blue}המשחק יתחדש בעוד{default} {olive}%d{default} שנ׳…"
 	}
 
 	"CountdownCancelled"
@@ -207,7 +207,7 @@
 
 	"CallvoteNoExploit"
 	{
-		"he"		"רק שינית את הקבוצות. חכה כמה שניות לפני ההצבעה."
+		"he"		"עברת קבוצה עכשיו. יש להמתין כמה שניות לפני ההצבעה."
 	}
 
 	"CallvoteCannotTargetAdmin"

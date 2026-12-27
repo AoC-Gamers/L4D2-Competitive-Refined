@@ -24,7 +24,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"cze"		"[{olive}Readyup{default}] Do dalšího hlasování: {blue}{1} s{default}."
+		"cze"		"{blue}[{default}ReadyUp{blue}] {default}Další hlasování za {blue}{1}{default} s."
 	}
 
 	"Player marked unready"
@@ -53,12 +53,12 @@
 
 	"HintReady"
 	{
-		"cze"		"Jsi připraven.\nNepřipraven: !unready / F2"
+		"cze"		"Jsi připraven.\nZrušit: !unready / F2"
 	}
 
 	"HintUnready"
 	{
-		"cze"		"Nejsi připraven.\nPřipraven: !ready / F1"
+		"cze"		"Ještě nejsi připraven.\nPřipraven: !ready / F1"
 	}
 
 	"LiveCountdownBegin"
@@ -69,7 +69,7 @@
 	"LiveCountdown"
 	{
 		"#format"	"{1:d}"
-		"cze"		"Hra začne za: {1}\nZrušit: !unready / F2"
+		"cze"		"Hra začne za {1} s\nZrušit: !unready / F2"
 	}
 
 	"LiveCountdownCancelled"
@@ -90,7 +90,7 @@
 	"AutoStartCountdown"
 	{
 		"#format"	"{1:d}"
-		"cze"		"Hra začne za: {1}"
+		"cze"		"Hra začne za {1} s"
 	}
 
 	"AutoStartWaiting"

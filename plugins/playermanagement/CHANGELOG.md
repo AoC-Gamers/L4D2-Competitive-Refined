@@ -1,5 +1,9 @@
 # Player Management Plugin changelog
 
+## 7.1.10 — 2026-12-26
+
+- Explain why survivors cannot spectate during a Tank fight or while pinned. Install the updated phrase files with the plugin.
+
 ## 7.1.9 — 2026-12-26
 
 - Add 27 languages for all 11 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

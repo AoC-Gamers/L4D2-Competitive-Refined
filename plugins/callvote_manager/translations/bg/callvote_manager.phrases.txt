@@ -13,7 +13,7 @@
 	"TryAgain"
 	{
 		"#format"	"{1:i}"
-		"bg"		"Гласуването не е достъпно {1} s."
+		"bg"		"Ново гласуване след {1} сек."
 	}
 
 	"ChangeDifficulty"
@@ -37,7 +37,7 @@
 	"ChangeAllTalk"
 	{
 		"#format"	"{1:N},{2:s},{3:s}"
-		"bg"		"{green}{1}{default} Започнах гласуване за {olive}{2}{default}: {green}{3}{default}"
+		"bg"		"{green}{1}{default} — Гласуване: {olive}{2}{default} — {green}{3}{default}"
 	}
 
 	"VoteDisabled"

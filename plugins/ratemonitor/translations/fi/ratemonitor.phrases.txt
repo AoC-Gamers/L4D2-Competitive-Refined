@@ -15,13 +15,13 @@
 	"RestoreRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"fi"		"{default}<{olive}Rates{default}> Palauta verkkoasetukset: {teamcolor}{1}/{2}/{3}"
+		"fi"		"{default}<{olive}Rates{default}> Palauta aiemmat verkkoarvot: {teamcolor}{1}/{2}/{3}"
 	}
 
 	"RestoreKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"fi"		"Palauta aiemmat hinnat: {1}/{2}/{3}"
+		"fi"		"Palauta aiemmat verkkoarvot: {1}/{2}/{3}. Käytä vain numeroita."
 	}
 
 	"RateList"
@@ -31,37 +31,37 @@
 
 	"InvalidRates"
 	{
-		"fi"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Väärät verkon asetukset: {teamcolor}%s/%s/%s {olive}%t"
+		"fi"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Kielletyt verkkoarvot: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"InvalidChange"
 	{
-		"fi"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Luvaton muutos verkkoasetuksiin pelin aikana: {teamcolor}%s/%s/%s {olive}%t"
+		"fi"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Verkkoarvoja muutettu kesken pelin: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateSpectator"
 	{
-		"fi"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Katsojat (Väärät verkon asetukset): {teamcolor}%s/%s/%s {olive}%t"
+		"fi"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Katsoja · Kielletyt verkkoarvot: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateKick"
 	{
-		"fi"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Poistettu virheellisten verkon asetusten vuoksi: {teamcolor}%s/%s/%s {olive}%t"
+		"fi"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Poistettu palvelimelta · Kielletyt verkkoarvot: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateChangeKick"
 	{
-		"fi"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Poistettu muutettaessa verkkoasetuksia: {teamcolor}%s/%s/%s {olive}%t"
+		"fi"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Poistettu palvelimelta · Verkkoarvoja muutettu kesken pelin: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"BadDigits"
 	{
-		"fi"		"[Työttömät cmd/upd]"
+		"fi"		"[cmd/upd: Virheelliset arvot]"
 	}
 
 	"LowRates"
 	{
-		"fi"		"[Liian matalaa cmd/update/rate]"
+		"fi"		"[cmd/update/rate: Liian pieni]"
 	}
 
 	"ChangeCount"
@@ -73,24 +73,24 @@
 	"AdjustRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"fi"		"{default}<{olive}Rates{default}> Aseta verkon hinnat ylemmäksi {olive}{1}/{2}/{3}"
+		"fi"		"{default}<{olive}Rates{default}> Aseta verkkoarvot suuremmiksi kuin {olive}{1}/{2}/{3}{default}."
 	}
 
 	"AdjustRatesDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"fi"		"{default}<{olive}Rates{default}> Aseta verkon hinnat ylemmäksi {olive}{1}/{2}/{3} (Käytä vain numeroita)"
+		"fi"		"{default}<{olive}Rates{default}> Aseta verkkoarvot suuremmiksi kuin {olive}{1}/{2}/{3}{default}. Käytä vain numeroita."
 	}
 
 	"AdjustKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"fi"		"Aseta verkon hinnat ylemmäksi {1}/{2}/{3}"
+		"fi"		"Aseta verkkoarvot suuremmiksi kuin {1}/{2}/{3}."
 	}
 
 	"AdjustKickDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"fi"		"Aseta verkon hinnat ylemmäksi {1}/{2}/{3} (Käytä vain numeroita)"
+		"fi"		"Aseta verkkoarvot suuremmiksi kuin {1}/{2}/{3}. Käytä vain numeroita."
 	}
 }

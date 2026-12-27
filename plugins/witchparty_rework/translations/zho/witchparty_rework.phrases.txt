@@ -17,7 +17,7 @@
 
 	"Incapacitated"
 	{
-		"zho"		"每有一名倖存者{red}倒地{default}，就會重新刷出 {red}%d{default} 只 Witch。"
+		"zho"		"每有一名倖存者{red}倒地{default}，就會重新出現 {red}%d{default} 隻 Witch。"
 	}
 
 	"AllWitchesKilled"

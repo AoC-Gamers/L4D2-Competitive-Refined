@@ -58,17 +58,17 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"fr"		"sm_stats_utils - Molotov / Bile / Pipe."
+		"fr"		"sm_stats_utils - Manche · Lancers (Molotov, Bile, Pipe Bomb)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"fr"		"sm_stats_items - Manche · Objet."
+		"fr"		"sm_stats_items - Manche · Consommables (Pills, Adrenaline, Kits, Defib)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"fr"		"sm_stats_support - Le soutien de l'équipe ce round."
+		"fr"		"sm_stats_support - Manche · Soutien."
 	}
 
 	"HelpCommandMVPScavenge"
@@ -78,12 +78,12 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"fr"		"sm_stats_infect - SI · Pins / Support."
+		"fr"		"sm_stats_infect - Mi-temps · SI (Pins, Soutien)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"fr"		"sm_stats_tank - Tank · Dégâts, Temps."
+		"fr"		"sm_stats_tank - Mi-temps · Tank (Dégâts, Temps)."
 	}
 
 	"HelpCommandMVPHelp"
@@ -177,91 +177,91 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"fr"		"{1} - Campaign -- Les tentatives {2} -- {3}"
+		"fr"		"{1} - Campagne · Résumé par manche -- Tentative {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fr"		"{1} - Campaign -- Les tentatives {2} -- Toutes les cartes"
+		"fr"		"{1} - Campagne · Résumé par manche -- Tentative {2} -- Toutes les cartes"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"fr"		"{1} - Manche · Techniques -- Série {2} -- {3}"
+		"fr"		"{1} - Résumé par manche -- Série {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fr"		"{1} - Manche · Techniques -- Série {2} -- Toutes les cartes"
+		"fr"		"{1} - Résumé par manche -- Série {2} -- Toutes les cartes"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"fr"		"{1} - Scavenge · Temps -- Match {2} -- {3}"
+		"fr"		"{1} - Scavenge · Mi-temps -- Match {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fr"		"{1} - Scavenge · Temps -- Match {2} -- Toutes les cartes"
+		"fr"		"{1} - Scavenge · Mi-temps -- Match {2} -- Toutes les cartes"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"fr"		"{1} - Survival · Les tentatives · Techniques -- Set {2} -- {3}"
+		"fr"		"{1} - Survival · Tentative -- Série {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fr"		"{1} - Survival · Les tentatives · Techniques -- Set {2} -- Toutes les cartes"
+		"fr"		"{1} - Survival · Tentative -- Série {2} -- Toutes les cartes"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"fr"		"{1} - Manche · Techniques -- Session {2} -- {3}"
+		"fr"		"{1} - Résumé par manche -- Session {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fr"		"{1} - Manche · Techniques -- Session {2} -- Toutes les cartes"
+		"fr"		"{1} - Résumé par manche -- Session {2} -- Toutes les cartes"
 	}
 
 	"HistorySummaryCampaign"
 	{
 		"#format"	"{1:d}"
-		"fr"		"Enregistrements de campagne: {1}"
+		"fr"		"Campagne · Entrées : {1}"
 	}
 
 	"HistorySummarySeries"
 	{
 		"#format"	"{1:d}"
-		"fr"		"Série · Manche: {1}"
+		"fr"		"Série · Manches : {1}"
 	}
 
 	"HistorySummaryScavenge"
 	{
 		"#format"	"{1:d}"
-		"fr"		"Scavenge · Les mi-temps joués: {1}"
+		"fr"		"Scavenge · Mi-temps : {1}"
 	}
 
 	"HistorySummarySurvival"
 	{
 		"#format"	"{1:d},{2:s}"
-		"fr"		"Survival · Les tentatives: {1} | Le meilleur moment: {2}"
+		"fr"		"Survival · Tentative : {1} | Meilleur temps : {2}"
 	}
 
 	"HistorySummaryGeneric"
 	{
 		"#format"	"{1:d}"
-		"fr"		"Les entrées de l'histoire: {1}"
+		"fr"		"Entrées : {1}"
 	}
 
 	"HistoryCampaignScore"
@@ -350,13 +350,13 @@
 	"PanelTitleConsumableStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fr"		"{1} - Produits de consommation -- Manche {2}"
+		"fr"		"{1} - Consommables -- Manche {2}"
 	}
 
 	"PanelTitleSupportStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"fr"		"{1} - Le soutien -- Manche {2}"
+		"fr"		"{1} - Soutien -- Manche {2}"
 	}
 
 	"PanelTitleScavengeStats"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"fr"		"Total: Les lancers {1} | Zombies enflammés {2}"
+		"fr"		"Total · Lancers : {1} | Zombies enflammés {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"fr"		"Total: Les lancers {1} | Joueurs · Bile {2} | Tank · Bile {3}"
+		"fr"		"Total · Lancers : {1} | Joueurs · Bile {2} | Tank · Bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"fr"		"Total: Les lancers {1}"
+		"fr"		"Total · Lancers : {1}"
 	}
 
 	"PanelTotalsConsumables"
@@ -635,7 +635,7 @@
 
 	"ColumnCount"
 	{
-		"fr"		"Les lancers"
+		"fr"		"Lancers"
 	}
 
 	"ColumnTotal"

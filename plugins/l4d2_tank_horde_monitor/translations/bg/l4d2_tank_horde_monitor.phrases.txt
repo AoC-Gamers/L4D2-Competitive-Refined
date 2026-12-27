@@ -7,17 +7,17 @@
 
 	"TankPlay"
 	{
-		"bg"		"Tank — {blue}Ордата спира{default}. Разстояние до завръщането на ордата: {blue}%0.1f%%{default}."
+		"bg"		"Tank — {blue}Ордата е спряна временно{default}. Ордата ще се върне след още {blue}%0.1f%%{default} напредък."
 	}
 
 	"UntilHordeStarts"
 	{
-		"bg"		"Разстояние до началото на ордата: {blue}%0.1f%%{default}…"
+		"bg"		"Ордата ще се върне след още {blue}%0.1f%%{default} напредък."
 	}
 
 	"HordeResumed"
 	{
-		"bg"		"{blue}Ордата се върна{default} ({green}%i%%{default}). Напредването го прави по-силен."
+		"bg"		"Ордата се върна с {green}%i%%{default} сила. Колкото повече напредвате, толкова по-силна става."
 	}
 
 	"HordeStrength"

@@ -12,7 +12,7 @@
 
 	"NoSnoop"
 	{
-		"fr"		"Tank — {red}N'espionnez pas l'autre équipe{default}!"
+		"fr"		"{red}Vous ne pouvez pas passer en spectateur tant que le Tank est en jeu{default} !"
 	}
 
 	"BecomeSpectator"
@@ -22,7 +22,7 @@
 
 	"WhileCapped"
 	{
-		"fr"		"{red}Vous ne pouvez pas passer en mode spectateur pendant que vous êtes piégé{default}!"
+		"fr"		"{red}Vous ne pouvez pas passer en spectateur tant qu’un infecté spécial vous immobilise{default} !"
 	}
 
 	"FixBot"

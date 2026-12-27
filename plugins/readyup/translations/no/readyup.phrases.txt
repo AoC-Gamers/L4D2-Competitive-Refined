@@ -24,7 +24,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"no"		"[{olive}Readyup{default}] Tid til neste avstemning: {blue}{1} s{default}."
+		"no"		"{blue}[{default}ReadyUp{blue}] {default}Neste avstemning om {blue}{1}{default} sek."
 	}
 
 	"Player marked unready"
@@ -53,12 +53,12 @@
 
 	"HintReady"
 	{
-		"no"		"Du er klar.\nIkke klar: !unready / F2"
+		"no"		"Du er klar.\nAvbryt: !unready / F2"
 	}
 
 	"HintUnready"
 	{
-		"no"		"Du er ikke klar.\nKlar: !ready / F1"
+		"no"		"Du er ikke klar ennå.\nKlar: !ready / F1"
 	}
 
 	"LiveCountdownBegin"
@@ -69,7 +69,7 @@
 	"LiveCountdown"
 	{
 		"#format"	"{1:d}"
-		"no"		"Spillet starter om: {1}\nAvbryt: !unready / F2"
+		"no"		"Spillet starter om {1} sek.\nAvbryt: !unready / F2"
 	}
 
 	"LiveCountdownCancelled"
@@ -90,7 +90,7 @@
 	"AutoStartCountdown"
 	{
 		"#format"	"{1:d}"
-		"no"		"Spillet starter om: {1}"
+		"no"		"Spillet starter om {1} sek."
 	}
 
 	"AutoStartWaiting"

@@ -13,7 +13,7 @@
 	"TryAgain"
 	{
 		"#format"	"{1:i}"
-		"th"		"การลงคะแนนไม่ได้ ลองอีกครั้งใน {1} s."
+		"th"		"เริ่มโหวตได้อีกครั้งใน {1} วินาที."
 	}
 
 	"ChangeDifficulty"
@@ -37,7 +37,7 @@
 	"ChangeAllTalk"
 	{
 		"#format"	"{1:N},{2:s},{3:s}"
-		"th"		"{green}{1}{default} เริ่มการลงคะแนน {olive}{2}{default}: {green}{3}{default}"
+		"th"		"{green}{1}{default} — โหวต: {olive}{2}{default} — {green}{3}{default}"
 	}
 
 	"VoteDisabled"

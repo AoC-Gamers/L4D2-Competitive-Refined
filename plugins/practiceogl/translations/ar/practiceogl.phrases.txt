@@ -64,7 +64,7 @@
 
 	"ConsoleNotInTeam"
 	{
-		"ar"		"فريق مطلوب: الناجون."
+		"ar"		"يجب أن يكون اللاعب ضمن فريق الناجين."
 	}
 
 	"ConsoleAddedItem"

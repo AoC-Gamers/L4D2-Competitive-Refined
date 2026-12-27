@@ -7,12 +7,12 @@
 
 	"Refilled"
 	{
-		"cze"		"{default}({green}%N{default}) {olive}Ovládání {red}100％"
+		"cze"		"{default}({green}%N{default}) {olive}Ukazatel kontroly je opět plný{default}."
 	}
 
 	"RefilledBot"
 	{
-		"cze"		"{olive}Ovládání {red}100％"
+		"cze"		"{olive}Ukazatel kontroly je opět plný{default}."
 	}
 
 	"TagSelection"
@@ -22,12 +22,12 @@
 
 	"YouBecomeTank"
 	{
-		"cze"		"{green}Další {default}({red}Tank{default}): Ty!"
+		"cze"		"{green}Budeš hrát za {red}Tanka{default}!"
 	}
 
 	"BecomeTank"
 	{
-		"cze"		"{red}Tank {default}— Další: {olive}%N{default}!"
+		"cze"		"{olive}%N {default}bude hrát za {red}Tanka{default}!"
 	}
 
 	"TagControl"
@@ -37,16 +37,16 @@
 
 	"InvalidTarget"
 	{
-		"cze"		"{default}Tank — Transfer neúspěšný"
+		"cze"		"{default}Tomuto hráči nelze předat Tanka."
 	}
 
 	"NoInfected"
 	{
-		"cze"		"{olive}%N {default}— Předání ✗ (Požadovaný tým: Nakažení) (Tank)."
+		"cze"		"{olive}%N {default}není mezi nakaženými a nemůže převzít Tanka."
 	}
 
 	"HintText"
 	{
-		"cze"		"Ovládání: 100％"
+		"cze"		"Ukazatel kontroly je opět plný"
 	}
 }

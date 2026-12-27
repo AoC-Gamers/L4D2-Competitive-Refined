@@ -39,7 +39,7 @@
 
 	"ProfileUsage"
 	{
-		"zho"		"[Confogl] 請輸入比賽設定名，地圖名可選。"
+		"zho"		"[Confogl] 請輸入比賽設定檔名稱，也可以指定地圖。"
 	}
 
 	"ProfileNotFound"

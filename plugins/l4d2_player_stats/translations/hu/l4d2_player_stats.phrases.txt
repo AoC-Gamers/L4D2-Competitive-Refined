@@ -58,17 +58,17 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"hu"		"sm_stats_utils - Molotov / Bile / Pipe."
+		"hu"		"sm_stats_utils - Kör · Dobások (Molotov, Bile, Pipe Bomb)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"hu"		"sm_stats_items - Kör · Tárgy."
+		"hu"		"sm_stats_items - Kör · Fogyóeszközök (Pills, Adrenaline, Kits, Defib)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"hu"		"sm_stats_support - A csapat támogatja ezt a fordulatot."
+		"hu"		"sm_stats_support - Kör · Támogatás."
 	}
 
 	"HelpCommandMVPScavenge"
@@ -78,12 +78,12 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"hu"		"sm_stats_infect - SI · Pins / Support."
+		"hu"		"sm_stats_infect - Félidő · SI (Pins, Támogatás)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"hu"		"sm_stats_tank - Tank · Sebzés, Idő."
+		"hu"		"sm_stats_tank - Félidő · Tank (Sebzés, Idő)."
 	}
 
 	"HelpCommandMVPHelp"
@@ -177,91 +177,91 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"hu"		"{1} - Campaign -- Megpróbálások {2} -- {3}"
+		"hu"		"{1} - Kampány · Körönkénti összesítés -- Próba {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"hu"		"{1} - Campaign -- Megpróbálások {2} -- Minden pálya"
+		"hu"		"{1} - Kampány · Körönkénti összesítés -- Próba {2} -- Minden pálya"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"hu"		"{1} - Kör · Képességek -- Sorozat {2} -- {3}"
+		"hu"		"{1} - Körönkénti összesítés -- Sorozat {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"hu"		"{1} - Kör · Képességek -- Sorozat {2} -- Minden pálya"
+		"hu"		"{1} - Körönkénti összesítés -- Sorozat {2} -- Minden pálya"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"hu"		"{1} - Scavenge · Idő -- Match {2} -- {3}"
+		"hu"		"{1} - Scavenge · Félidő -- Meccs {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"hu"		"{1} - Scavenge · Idő -- Match {2} -- Minden pálya"
+		"hu"		"{1} - Scavenge · Félidő -- Meccs {2} -- Minden pálya"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"hu"		"{1} - Survival · Megpróbálások · Képességek -- Set {2} -- {3}"
+		"hu"		"{1} - Survival · Próba -- Sorozat {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"hu"		"{1} - Survival · Megpróbálások · Képességek -- Set {2} -- Minden pálya"
+		"hu"		"{1} - Survival · Próba -- Sorozat {2} -- Minden pálya"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"hu"		"{1} - Kör · Képességek -- Játékmenet {2} -- {3}"
+		"hu"		"{1} - Körönkénti összesítés -- Játékmenet {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"hu"		"{1} - Kör · Képességek -- Játékmenet {2} -- Minden pálya"
+		"hu"		"{1} - Körönkénti összesítés -- Játékmenet {2} -- Minden pálya"
 	}
 
 	"HistorySummaryCampaign"
 	{
 		"#format"	"{1:d}"
-		"hu"		"A kampány bejegyzései: {1}"
+		"hu"		"Kampány · Bejegyzések: {1}"
 	}
 
 	"HistorySummarySeries"
 	{
 		"#format"	"{1:d}"
-		"hu"		"Sorozat · Kör: {1}"
+		"hu"		"Sorozat · Körök: {1}"
 	}
 
 	"HistorySummaryScavenge"
 	{
 		"#format"	"{1:d}"
-		"hu"		"Scavenge · Játszott félidők: {1}"
+		"hu"		"Scavenge · Félidő: {1}"
 	}
 
 	"HistorySummarySurvival"
 	{
 		"#format"	"{1:d},{2:s}"
-		"hu"		"Survival · Megpróbálások: {1} | A legjobb pillanat: {2}"
+		"hu"		"Survival · Próba: {1} | Legjobb idő: {2}"
 	}
 
 	"HistorySummaryGeneric"
 	{
 		"#format"	"{1:d}"
-		"hu"		"Történeti bejegyzések: {1}"
+		"hu"		"Bejegyzések: {1}"
 	}
 
 	"HistoryCampaignScore"
@@ -350,7 +350,7 @@
 	"PanelTitleConsumableStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"hu"		"{1} - Fogyasztási cikkek -- Kör {2}"
+		"hu"		"{1} - Fogyóeszközök -- Kör {2}"
 	}
 
 	"PanelTitleSupportStats"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"hu"		"Összesség: A dobás {1} | Felgyújtott zombik {2}"
+		"hu"		"Összesség · Dobások: {1} | Felgyújtott zombik {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"hu"		"Összesség: A dobás {1} | Játékosok · Bile {2} | Tank · Bile {3}"
+		"hu"		"Összesség · Dobások: {1} | Játékosok · Bile {2} | Tank · Bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"hu"		"Összesség: A dobás {1}"
+		"hu"		"Összesség · Dobások: {1}"
 	}
 
 	"PanelTotalsConsumables"
@@ -635,7 +635,7 @@
 
 	"ColumnCount"
 	{
-		"hu"		"A dobás"
+		"hu"		"Dobások"
 	}
 
 	"ColumnTotal"

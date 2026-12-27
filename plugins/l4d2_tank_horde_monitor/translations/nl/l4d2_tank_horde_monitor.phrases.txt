@@ -7,17 +7,17 @@
 
 	"TankPlay"
 	{
-		"nl"		"Tank — {blue}Horde onderbroken{default}. Afstand tot de horde terugkeert: {blue}%0.1f%%{default}."
+		"nl"		"Tank — {blue}De horde is gepauzeerd{default}. De horde keert terug als jullie nog {blue}%0.1f%%{default} verder gaan."
 	}
 
 	"UntilHordeStarts"
 	{
-		"nl"		"Afstand tot de horde begint: {blue}%0.1f%%{default}…"
+		"nl"		"De horde keert terug als jullie nog {blue}%0.1f%%{default} verder gaan."
 	}
 
 	"HordeResumed"
 	{
-		"nl"		"{blue}De horde is terug{default} ({green}%i%%{default}). Vooruitgang maakt het sterker."
+		"nl"		"De horde is terug op {green}%i%%{default} sterkte. Hoe verder jullie komen, hoe sterker de horde wordt."
 	}
 
 	"HordeStrength"

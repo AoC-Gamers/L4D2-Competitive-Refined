@@ -2,51 +2,51 @@
 {
 	"NotifyKey"
 	{
-		"nl"		"Ghost — Verander besmette klasse: %t."
+		"nl"		"Druk in Ghost-modus op %t om van klasse te wisselen."
 	}
 
 	"LimitsUp"
 	{
 		"#format"	"{1:d},{2:d}"
-		"nl"		"Kies uw huidige klasse of wacht. ({1}/{2})"
+		"nl"		"Limiet bereikt. Houd je huidige klasse of wacht. ({1}/{2})"
 	}
 
 	"CooldownWait"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"nl"		"Wachtend op een vrij slot: {1} ({2}/{3})"
+		"nl"		"Wachten tot de klasse {1} vrijkomt ({2}/{3})"
 	}
 
 	"ClassesUpAllow"
 	{
-		"nl"		"Er zijn geen lessen beschikbaar."
+		"nl"		"Geen andere klasse beschikbaar. Je mag je vorige klasse opnieuw kiezen."
 	}
 
 	"ClassesUpDeny"
 	{
-		"nl"		"Er zijn geen klassen beschikbaar."
+		"nl"		"Geen andere klasse beschikbaar. Houd je huidige klasse of wacht."
 	}
 
 	"NotifyLock"
 	{
 		"#format"	"{1:.0f}"
-		"nl"		"Tijd om een klasse te selecteren: {1} s."
+		"nl"		"Je klasse staat over {1} s vast."
 	}
 
 	"SwitchLock"
 	{
 		"#format"	"{1:.0f}"
-		"nl"		"Klasse selectie vergrendeld ({1} s)."
+		"nl"		"De tijd om een klasse te kiezen is om ({1} s)."
 	}
 
 	"MELEE"
 	{
-		"nl"		"MELEE"
+		"nl"		"DUWEN"
 	}
 
 	"RELOAD"
 	{
-		"nl"		"Herladen"
+		"nl"		"HERLADEN"
 	}
 
 	"ZOOM"
@@ -61,6 +61,6 @@
 
 	"InfectedLimits"
 	{
-		"nl"		"Besmette klassgrenzen"
+		"nl"		"Limieten per klasse"
 	}
 }

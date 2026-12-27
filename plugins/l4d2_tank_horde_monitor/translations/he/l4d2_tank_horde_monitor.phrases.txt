@@ -7,17 +7,17 @@
 
 	"TankPlay"
 	{
-		"he"		"Tank — {blue}ההורדה עצרה{default}. מרחק עד שהרכב יחזור: {blue}%0.1f%%{default}."
+		"he"		"Tank — {blue}הגל הושהה{default}. הגל יחזור אחרי התקדמות של עוד {blue}%0.1f%%{default}."
 	}
 
 	"UntilHordeStarts"
 	{
-		"he"		"מרחק עד שהרכב יתחיל: {blue}%0.1f%%{default}…"
+		"he"		"הגל יחזור אחרי התקדמות של עוד {blue}%0.1f%%{default}."
 	}
 
 	"HordeResumed"
 	{
-		"he"		"{blue}הלהקה חזרה{default} ({green}%i%%{default}). ההתקדמות מחזקת אותה."
+		"he"		"הגל חזר בעוצמה של {green}%i%%{default}. ככל שתתקדמו הוא יתחזק."
 	}
 
 	"HordeStrength"

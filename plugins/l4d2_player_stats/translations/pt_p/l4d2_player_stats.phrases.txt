@@ -58,7 +58,7 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"pt_p"		"sm_stats_utils - Mostra o uso de arremessáveis na ronda."
+		"pt_p"		"sm_stats_utils - Mostra o uso de objetos de arremesso na ronda."
 	}
 
 	"HelpCommandMVPItems"
@@ -78,7 +78,7 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"pt_p"		"sm_stats_infect - Mostra os pins e o suporte dos infectados nesta metade."
+		"pt_p"		"sm_stats_infect - Mostra os pins e o suporte dos infetados nesta metade."
 	}
 
 	"HelpCommandMVPTank"
@@ -302,7 +302,7 @@
 	"PanelTitleInfectedGrab"
 	{
 		"#format"	"{1:s},{2:d}"
-		"pt_p"		"{1} - Pins dos infectados -- Ronda {2}"
+		"pt_p"		"{1} - Pins dos infetados -- Ronda {2}"
 	}
 
 	"PanelTotalsInfectedGrab"
@@ -314,7 +314,7 @@
 	"PanelTitleInfectedSupport"
 	{
 		"#format"	"{1:s},{2:d}"
-		"pt_p"		"{1} - Apoio dos infectados -- Ronda {2}"
+		"pt_p"		"{1} - Apoio dos infetados -- Ronda {2}"
 	}
 
 	"PanelTitleSiKillAssistBreakdown"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"pt_p"		"Total: Arremessos {1} | Zumbis incendiados {2}"
+		"pt_p"		"Total: Lançamentos {1} | Zumbis incendiados {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"pt_p"		"Total: Arremessos {1} | Jogadores com bile {2} | Tanks com bile {3}"
+		"pt_p"		"Total: Lançamentos {1} | Jogadores com bile {2} | Tanks com bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"pt_p"		"Total: Arremessos {1}"
+		"pt_p"		"Total: Lançamentos {1}"
 	}
 
 	"PanelTotalsConsumables"
@@ -555,12 +555,12 @@
 
 	"ColumnSpecialInfected"
 	{
-		"pt_p"		"Infectados especiais"
+		"pt_p"		"Infetados especiais"
 	}
 
 	"ColumnCommonInfected"
 	{
-		"pt_p"		"Infectados comuns"
+		"pt_p"		"Infetados comuns"
 	}
 
 	"ColumnFriendlyFire"
@@ -635,7 +635,7 @@
 
 	"ColumnCount"
 	{
-		"pt_p"		"Arremessos"
+		"pt_p"		"Lançamentos"
 	}
 
 	"ColumnTotal"

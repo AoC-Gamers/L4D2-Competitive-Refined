@@ -100,7 +100,7 @@ public Plugin myinfo =
 	name = "Uncommon Infected Blocker",
 	author = "Tabun, A1m`",
 	description = "Blocks uncommon infected from ruining your day.",
-	version = "2.3.5",
+	version = "2.3.6",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 

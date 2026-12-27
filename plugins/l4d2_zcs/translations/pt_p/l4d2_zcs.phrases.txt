@@ -30,13 +30,13 @@
 	"NotifyLock"
 	{
 		"#format"	"{1:.0f}"
-		"pt_p"		"A escolha será travada em {1} s."
+		"pt_p"		"Tens {1} s para escolher a classe."
 	}
 
 	"SwitchLock"
 	{
 		"#format"	"{1:.0f}"
-		"pt_p"		"Tempo esgotado ({1} s). Classe definida."
+		"pt_p"		"Terminou o tempo para escolher a classe ({1} s)."
 	}
 
 	"MELEE"

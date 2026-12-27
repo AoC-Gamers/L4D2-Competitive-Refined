@@ -12,32 +12,32 @@
 
 	"ForbidAddons"
 	{
-		"hu"		"Kommentátor kiegészítők: {green}Kikapcsolva{default}."
+		"hu"		"Kommentátorok kiegészítői: {green}tiltva{default}."
 	}
 
 	"AllowAddons"
 	{
-		"hu"		"Kommentátor kiegészítők: {green}Bekapcsolva{default}."
+		"hu"		"Kommentátorok kiegészítői: {green}engedélyezve{default}."
 	}
 
 	"Reconnect"
 	{
-		"hu"		"Újra csatlakozik a kiszolgálóhoz 3 s."
+		"hu"		"3 másodperc múlva újracsatlakozol."
 	}
 
 	"CasterReconnect"
 	{
-		"hu"		"Újra csatlakoztatni a kommentátorok új beállításainak alkalmazásához."
+		"hu"		"Csatlakozz újra a kommentátori kiegészítők beállításainak alkalmazásához."
 	}
 
 	"CasterPlay"
 	{
-		"hu"		"Nyomás előtt hagyja el a kommentátor módot."
+		"hu"		"Játék előtt töröld a kommentátori regisztrációdat."
 	}
 
 	"UseNoCast"
 	{
-		"hu"		"Hagyja el a kommentátor módot: {green}!uncast{default}"
+		"hu"		"Kommentátori regisztráció törlése: {green}!uncast{default}"
 	}
 
 	"AuthIdError"
@@ -184,17 +184,17 @@
 
 	"SelfRegDisabled"
 	{
-		"hu"		"A kommentátorok nem regisztrálhatnak."
+		"hu"		"Az önálló kommentátori regisztráció le van tiltva."
 	}
 
 	"WhitelistEmpty"
 	{
-		"hu"		"Az engedélyezett kommentátorok listája üres."
+		"hu"		"Az engedélyezett kommentátorok listája üres. Fordulj egy adminhoz."
 	}
 
 	"SelfRegWhitelistNotFound"
 	{
-		"hu"		"Csak engedélyezett kommentátorok regisztrálhatnak."
+		"hu"		"Szerepelned kell az engedélyezett kommentátorok listáján. Fordulj egy adminhoz."
 	}
 
 	"SelfRegCasterFound"
@@ -214,7 +214,7 @@
 
 	"UnRegCasterNonAdmin"
 	{
-		"hu"		"Csak az adminisztrátorok törölhetik a többi hozzászólót. Hagyja el a kommentátor módot: !uncast"
+		"hu"		"Csak adminok törölhetik más kommentátorok regisztrációját. Kommentátori regisztráció törlése: {green}!uncast{default} (paraméterek nélkül)"
 	}
 
 	"KickSpecsAdmin"
@@ -230,7 +230,7 @@
 
 	"KickSpecsVoteSpec"
 	{
-		"hu"		"A nézők nem szavazhatnak más nézők eltávolítására."
+		"hu"		"Nézők nem indíthatnak szavazást más nézők kirúgásáról."
 	}
 
 	"VoteInProgress"
@@ -241,7 +241,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"hu"		"Idő a következő szavazásig: {1} s."
+		"hu"		"Új szavazás {blue}{1}{default} mp múlva."
 	}
 
 	"KickSpecsVoteTitle"
@@ -266,7 +266,7 @@
 
 	"MenuAllowed"
 	{
-		"hu"		"Felhatalmazott kommentátorok"
+		"hu"		"Engedélyezett kommentátorok"
 	}
 
 	"MenuRegister"

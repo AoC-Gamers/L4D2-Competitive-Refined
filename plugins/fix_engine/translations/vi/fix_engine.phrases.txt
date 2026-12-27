@@ -3,24 +3,24 @@
 	"LadderSpeed"
 	{
 		"#format"	"{1:N},{2:s}"
-		"vi"		"{1} ({2}) — Cố gắng khai thác một lỗi tốc độ thang."
+		"vi"		"{1} ({2}) — Cố lợi dụng lỗi: leo thang nhanh hơn."
 	}
 
 	"FallDamage"
 	{
 		"#format"	"{1:N},{2:s}"
-		"vi"		"{1} ({2}) — Nghi ngờ sử dụng một con bọ để tránh thiệt hại do té."
+		"vi"		"{1} ({2}) — Nghi lợi dụng lỗi để tránh sát thương khi rơi."
 	}
 
 	"HealthBoost"
 	{
 		"#format"	"{1:N},{2:s}"
-		"vi"		"{1} ({2}) — Cố gắng khai thác một lỗi để có được sức khỏe."
+		"vi"		"{1} ({2}) — Cố lợi dụng lỗi: tăng máu."
 	}
 
 	"LadderReload"
 	{
 		"#format"	"{1:N},{2:s}"
-		"vi"		"{1} ({2}) — Cố gắng khai thác một lỗi để tải lại trên thang."
+		"vi"		"{1} ({2}) — Cố lợi dụng lỗi: nạp đạn trên thang."
 	}
 }

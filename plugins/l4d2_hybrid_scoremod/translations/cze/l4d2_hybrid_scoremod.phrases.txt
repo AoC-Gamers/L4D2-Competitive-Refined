@@ -114,7 +114,7 @@
 
 	"TeamWiped"
 	{
-		"cze"		"{olive}Tým vyřazen{default}"
+		"cze"		"{olive}Wipe{default}"
 	}
 
 	"BonusDepleted"

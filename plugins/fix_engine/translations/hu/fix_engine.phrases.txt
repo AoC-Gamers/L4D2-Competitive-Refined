@@ -3,24 +3,24 @@
 	"LadderSpeed"
 	{
 		"#format"	"{1:N},{2:s}"
-		"hu"		"{1} ({2}) — Megpróbáltak kihasználni egy létrás sebességhibát."
+		"hu"		"{1} ({2}) — Hibakihasználási kísérlet: gyorsabb létramászás."
 	}
 
 	"FallDamage"
 	{
 		"#format"	"{1:N},{2:s}"
-		"hu"		"{1} ({2}) — A robbanásveszély elkerülése érdekében a robbanócsapás gyanúja."
+		"hu"		"{1} ({2}) — Feltehetően hibát használt ki az esési sebzés elkerüléséhez."
 	}
 
 	"HealthBoost"
 	{
 		"#format"	"{1:N},{2:s}"
-		"hu"		"{1} ({2}) — Megpróbál egy hibát kihasználni, hogy egészséget szerezzen."
+		"hu"		"{1} ({2}) — Hibakihasználási kísérlet: extra életerő."
 	}
 
 	"LadderReload"
 	{
 		"#format"	"{1:N},{2:s}"
-		"hu"		"{1} ({2}) — Megpróbál egy hibát kihasználni, hogy újratöltse a létrát."
+		"hu"		"{1} ({2}) — Hibakihasználási kísérlet: újratöltés a létrán."
 	}
 }

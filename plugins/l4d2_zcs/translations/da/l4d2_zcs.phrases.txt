@@ -2,51 +2,51 @@
 {
 	"NotifyKey"
 	{
-		"da"		"Ghost — Ændre inficeret klasse: %t."
+		"da"		"Tryk på %t som Ghost for at skifte klasse."
 	}
 
 	"LimitsUp"
 	{
 		"#format"	"{1:d},{2:d}"
-		"da"		"Vælg din nuværende klasse eller vent. ({1}/{2})"
+		"da"		"Grænsen er nået. Behold din klasse eller vent. ({1}/{2})"
 	}
 
 	"CooldownWait"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"da"		"Venter på en ledig plads: {1} ({2}/{3})"
+		"da"		"Venter på en ledig plads som {1} ({2}/{3})"
 	}
 
 	"ClassesUpAllow"
 	{
-		"da"		"Der er ingen klasser til rådighed."
+		"da"		"Ingen andre klasser er ledige. Du kan vælge din sidste klasse igen."
 	}
 
 	"ClassesUpDeny"
 	{
-		"da"		"Der er ingen klasser til rådighed."
+		"da"		"Ingen andre klasser er ledige. Behold din klasse eller vent."
 	}
 
 	"NotifyLock"
 	{
 		"#format"	"{1:.0f}"
-		"da"		"Tid tilbage til at vælge en klasse: {1} s."
+		"da"		"Klassevalget låses om {1} sek."
 	}
 
 	"SwitchLock"
 	{
 		"#format"	"{1:.0f}"
-		"da"		"Klassevalg låst ({1} s)."
+		"da"		"Tiden til at vælge klasse er gået ({1} sek.)."
 	}
 
 	"MELEE"
 	{
-		"da"		"MELEE"
+		"da"		"SKUB"
 	}
 
 	"RELOAD"
 	{
-		"da"		"Genlad"
+		"da"		"GENLAD"
 	}
 
 	"ZOOM"
@@ -61,6 +61,6 @@
 
 	"InfectedLimits"
 	{
-		"da"		"Inficerede klassegrænser"
+		"da"		"Grænser for inficerede"
 	}
 }

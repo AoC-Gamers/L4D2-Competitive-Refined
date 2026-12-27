@@ -13,7 +13,7 @@
 	"TryAgain"
 	{
 		"#format"	"{1:i}"
-		"cze"		"Hlasování není k dispozici {1} s."
+		"cze"		"Další hlasování za {1} s."
 	}
 
 	"ChangeDifficulty"
@@ -37,7 +37,7 @@
 	"ChangeAllTalk"
 	{
 		"#format"	"{1:N},{2:s},{3:s}"
-		"cze"		"{green}{1}{default} Začalo hlasování pro {olive}{2}{default}: {green}{3}{default}"
+		"cze"		"{green}{1}{default} — Hlasování: {olive}{2}{default} — {green}{3}{default}"
 	}
 
 	"VoteDisabled"

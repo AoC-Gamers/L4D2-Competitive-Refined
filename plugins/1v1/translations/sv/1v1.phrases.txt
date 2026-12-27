@@ -8,13 +8,13 @@
 	"HealthRemaining"
 	{
 		"#format"	"{1:N},{2:s},{3:d}"
-		"sv"		"{red}{1}{default} ({green}{2}{default}) — Hälsa kvar: {olive}{3}{default} HP"
+		"sv"		"{red}{1}{default} ({green}{2}{default}) — {olive}{3}{default} HP"
 	}
 
 	"HealthRemainingAI"
 	{
 		"#format"	"{1:s},{2:d}"
-		"sv"		"{blue}[{default}BOT{blue}]{default} {green}{1}{default} — Hälsa kvar: {olive}{2}{default} HP"
+		"sv"		"{blue}[{default}BOT{blue}]{default} {green}{1}{default} — {olive}{2}{default} HP"
 	}
 
 	"UMad"

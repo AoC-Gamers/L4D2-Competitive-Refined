@@ -2,51 +2,51 @@
 {
 	"NotifyKey"
 	{
-		"vi"		"Ghost — Thay đổi lớp bị nhiễm: %t."
+		"vi"		"Ở chế độ bóng ma, nhấn %t để đổi lớp."
 	}
 
 	"LimitsUp"
 	{
 		"#format"	"{1:d},{2:d}"
-		"vi"		"Đã đạt đến giới hạn. Chọn lớp hiện tại hoặc chờ. ({1}/{2})"
+		"vi"		"Đã đạt giới hạn. Giữ lớp hiện tại hoặc chờ. ({1}/{2})"
 	}
 
 	"CooldownWait"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"vi"		"Chờ một khe trống: {1} ({2}/{3})"
+		"vi"		"Đang chờ lớp {1} trống ({2}/{3})"
 	}
 
 	"ClassesUpAllow"
 	{
-		"vi"		"Bạn có thể sử dụng lớp học trước đây của bạn."
+		"vi"		"Không còn lớp nào khác. Bạn có thể chọn lại lớp trước."
 	}
 
 	"ClassesUpDeny"
 	{
-		"vi"		"Không có lớp học. Chọn lớp học hiện tại hoặc chờ."
+		"vi"		"Không còn lớp nào khác. Giữ lớp hiện tại hoặc chờ."
 	}
 
 	"NotifyLock"
 	{
 		"#format"	"{1:.0f}"
-		"vi"		"Thời gian còn lại để chọn một lớp: {1} s."
+		"vi"		"Lựa chọn lớp sẽ bị khóa sau {1} giây."
 	}
 
 	"SwitchLock"
 	{
 		"#format"	"{1:.0f}"
-		"vi"		"Chọn lớp khóa ({1} s)."
+		"vi"		"Đã hết thời gian chọn lớp ({1} giây)."
 	}
 
 	"MELEE"
 	{
-		"vi"		"MELEE"
+		"vi"		"ĐẨY"
 	}
 
 	"RELOAD"
 	{
-		"vi"		"Nạp đạn"
+		"vi"		"NẠP ĐẠN"
 	}
 
 	"ZOOM"
@@ -61,6 +61,6 @@
 
 	"InfectedLimits"
 	{
-		"vi"		"Giới hạn lớp bị nhiễm bệnh"
+		"vi"		"Giới hạn từng lớp đặc nhiễm"
 	}
 }

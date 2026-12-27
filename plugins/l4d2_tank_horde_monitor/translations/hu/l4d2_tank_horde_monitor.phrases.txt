@@ -7,17 +7,17 @@
 
 	"TankPlay"
 	{
-		"hu"		"Tank — {blue}A hordát leállították{default}. Távolság, amíg a horda vissza nem tér: {blue}%0.1f%%{default}."
+		"hu"		"Tank — {blue}A horda szünetel{default}. A horda visszatér, ha még {blue}%0.1f%%{default}-ot haladtok."
 	}
 
 	"UntilHordeStarts"
 	{
-		"hu"		"A távolság, amíg a horda el nem indul: {blue}%0.1f%%{default}…"
+		"hu"		"A horda visszatér, ha még {blue}%0.1f%%{default}-ot haladtok."
 	}
 
 	"HordeResumed"
 	{
-		"hu"		"{blue}A horda visszatért{default} ({green}%i%%{default}). Az előrehaladás erősíti."
+		"hu"		"A horda visszatért {green}%i%%{default}-os erővel. Minél tovább haladtok, annál erősebb lesz."
 	}
 
 	"HordeStrength"

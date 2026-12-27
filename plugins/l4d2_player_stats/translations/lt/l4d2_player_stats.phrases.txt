@@ -58,17 +58,17 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"lt"		"sm_stats_utils - Molotov / Bile / Pipe."
+		"lt"		"sm_stats_utils - Raundas · Metimai (Molotov, Bile, Pipe Bomb)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"lt"		"sm_stats_items - Raundas · Daiktas."
+		"lt"		"sm_stats_items - Raundas · Sunaudojami daiktai (Pills, Adrenaline, Kits, Defib)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"lt"		"sm_stats_support - Komandos palaikymas šiame raunde."
+		"lt"		"sm_stats_support - Raundas · Pagalba."
 	}
 
 	"HelpCommandMVPScavenge"
@@ -78,12 +78,12 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"lt"		"sm_stats_infect - SI · Pins / Support."
+		"lt"		"sm_stats_infect - Pusė · SI (Pins, Pagalba)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"lt"		"sm_stats_tank - Tank · Žala, Laikas."
+		"lt"		"sm_stats_tank - Pusė · Tank (Žala, Laikas)."
 	}
 
 	"HelpCommandMVPHelp"
@@ -177,91 +177,91 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"lt"		"{1} - Campaign -- Bandymai {2} -- {3}"
+		"lt"		"{1} - Kampanija · Raundų suvestinė -- Bandymas {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"lt"		"{1} - Campaign -- Bandymai {2} -- Visi žemėlapiai"
+		"lt"		"{1} - Kampanija · Raundų suvestinė -- Bandymas {2} -- Visi žemėlapiai"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"lt"		"{1} - Raundas · Įgūdžiai -- Serialė {2} -- {3}"
+		"lt"		"{1} - Raundų suvestinė -- Serija {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"lt"		"{1} - Raundas · Įgūdžiai -- Serialė {2} -- Visi žemėlapiai"
+		"lt"		"{1} - Raundų suvestinė -- Serija {2} -- Visi žemėlapiai"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"lt"		"{1} - Scavenge · Laikas -- Match {2} -- {3}"
+		"lt"		"{1} - Scavenge · Pusė -- Mačas {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"lt"		"{1} - Scavenge · Laikas -- Match {2} -- Visi žemėlapiai"
+		"lt"		"{1} - Scavenge · Pusė -- Mačas {2} -- Visi žemėlapiai"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"lt"		"{1} - Survival · Bandymai · Įgūdžiai -- Set {2} -- {3}"
+		"lt"		"{1} - Survival · Bandymas -- Serija {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"lt"		"{1} - Survival · Bandymai · Įgūdžiai -- Set {2} -- Visi žemėlapiai"
+		"lt"		"{1} - Survival · Bandymas -- Serija {2} -- Visi žemėlapiai"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"lt"		"{1} - Raundas · Įgūdžiai -- Sesija {2} -- {3}"
+		"lt"		"{1} - Raundų suvestinė -- Sesija {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"lt"		"{1} - Raundas · Įgūdžiai -- Sesija {2} -- Visi žemėlapiai"
+		"lt"		"{1} - Raundų suvestinė -- Sesija {2} -- Visi žemėlapiai"
 	}
 
 	"HistorySummaryCampaign"
 	{
 		"#format"	"{1:d}"
-		"lt"		"Kampanijos įrašai: {1}"
+		"lt"		"Kampanija · Įrašai: {1}"
 	}
 
 	"HistorySummarySeries"
 	{
 		"#format"	"{1:d}"
-		"lt"		"Serialė · Raundas: {1}"
+		"lt"		"Serija · Raundai: {1}"
 	}
 
 	"HistorySummaryScavenge"
 	{
 		"#format"	"{1:d}"
-		"lt"		"Scavenge · Žaidžiamos pusės: {1}"
+		"lt"		"Scavenge · Pusė: {1}"
 	}
 
 	"HistorySummarySurvival"
 	{
 		"#format"	"{1:d},{2:s}"
-		"lt"		"Survival · Bandymai: {1} | Geriausias laikas: {2}"
+		"lt"		"Survival · Bandymas: {1} | Geriausias laikas: {2}"
 	}
 
 	"HistorySummaryGeneric"
 	{
 		"#format"	"{1:d}"
-		"lt"		"Istorijos įrašai: {1}"
+		"lt"		"Įrašai: {1}"
 	}
 
 	"HistoryCampaignScore"
@@ -350,13 +350,13 @@
 	"PanelTitleConsumableStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"lt"		"{1} - Maisto produktai -- Raundas {2}"
+		"lt"		"{1} - Sunaudojami daiktai -- Raundas {2}"
 	}
 
 	"PanelTitleSupportStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"lt"		"{1} - Parama -- Raundas {2}"
+		"lt"		"{1} - Pagalba -- Raundas {2}"
 	}
 
 	"PanelTitleScavengeStats"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"lt"		"Iš viso: Šaudymas {1} | Padegti zombiai {2}"
+		"lt"		"Iš viso · Metimai: {1} | Padegti zombiai {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"lt"		"Iš viso: Šaudymas {1} | Žaidėjai · Bile {2} | Tank · Bile {3}"
+		"lt"		"Iš viso · Metimai: {1} | Žaidėjai · Bile {2} | Tank · Bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"lt"		"Iš viso: Šaudymas {1}"
+		"lt"		"Iš viso · Metimai: {1}"
 	}
 
 	"PanelTotalsConsumables"
@@ -635,7 +635,7 @@
 
 	"ColumnCount"
 	{
-		"lt"		"Šaudymas"
+		"lt"		"Metimai"
 	}
 
 	"ColumnTotal"

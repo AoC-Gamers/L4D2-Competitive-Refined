@@ -7,16 +7,16 @@
 
 	"freeze"
 	{
-		"de"		"{red}Tank {default}— Im Spiel. {olive}Entfernungsmessung unterbrochen{default}!"
+		"de"		"{red}Tank {default}— Im Spiel. {olive}Distanzpunkte eingefroren{default}!"
 	}
 
 	"unfreeze"
 	{
-		"de"		"{red}Tank {default}— Tot. {olive}Abstandsvermittlung wieder aufgenommen{default}!"
+		"de"		"{red}Tank {default}— Tot. {olive}Es gibt wieder Distanzpunkte{default}!"
 	}
 
 	"saferoom"
 	{
-		"de"		"{red}Die Überlebenden erreichten den sicheren Raum{default}. {olive}Abstandsvermittlung wieder aufgenommen{default}!"
+		"de"		"{red}Die Überlebenden haben den Schutzraum erreicht{default}. {olive}Es gibt wieder Distanzpunkte{default}!"
 	}
 }

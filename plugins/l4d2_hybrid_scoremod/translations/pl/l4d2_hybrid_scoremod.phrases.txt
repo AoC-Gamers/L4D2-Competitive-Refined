@@ -114,7 +114,7 @@
 
 	"TeamWiped"
 	{
-		"pl"		"{olive}Zespół wyeliminowany{default}"
+		"pl"		"{olive}Wipe{default}"
 	}
 
 	"BonusDepleted"

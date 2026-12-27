@@ -7,16 +7,16 @@
 
 	"freeze"
 	{
-		"no"		"{red}Tank {default}— I spill. {olive}Avstandsvurdering pauser{default}!"
+		"no"		"{red}Tank {default}— I spill. {olive}Avstandspoeng er satt på pause{default}!"
 	}
 
 	"unfreeze"
 	{
-		"no"		"{red}Tank {default}— Død. {olive}Avstandsvurdering gjenopptatt{default}!"
+		"no"		"{red}Tank {default}— Død. {olive}Det gis avstandspoeng igjen{default}!"
 	}
 
 	"saferoom"
 	{
-		"no"		"{red}Overlevende nådde det sikre rommet{default}. {olive}Avstandsvurdering gjenopptatt{default}!"
+		"no"		"{red}De overlevende har nådd tilfluktsrommet{default}. {olive}Det gis avstandspoeng igjen{default}!"
 	}
 }

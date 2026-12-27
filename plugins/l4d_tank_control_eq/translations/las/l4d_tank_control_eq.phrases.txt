@@ -7,7 +7,7 @@
 
 	"Refilled"
 	{
-		"las"		"{green}%N{default} recuperó {olive}toda la barra de control{default}."
+		"las"		"{green}%N{default} recuperó toda la {olive}barra de control del Tank{default}."
 	}
 
 	"RefilledBot"

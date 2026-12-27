@@ -114,7 +114,7 @@
 
 	"TeamWiped"
 	{
-		"lv"		"{olive}Ekipa elimināta{default}"
+		"lv"		"{olive}Wipe{default}"
 	}
 
 	"BonusDepleted"

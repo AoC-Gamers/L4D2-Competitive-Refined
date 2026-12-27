@@ -3,18 +3,18 @@
 	"JockeyVictim"
 	{
 		"#format"	"{1:N}"
-		"he"		"{green}★★{default} {olive}{1}{default} → {blue}Skeet{default} → אתה"
+		"he"		"{green}★★{default} {olive}{1}{default} עשה לך {blue}Skeet{default}."
 	}
 
 	"JockeyAttacker"
 	{
 		"#format"	"{1:N}"
-		"he"		"{green}★★{default} אתה → {blue}Skeet{default} → Jockey ({olive}{1}{default})"
+		"he"		"{green}★★{default} עשית {blue}Skeet{default} ל־Jockey של {olive}{1}{default}."
 	}
 
 	"JockeyWitness"
 	{
 		"#format"	"{1:N},{2:N}"
-		"he"		"{green}★★{default} Jockey ({olive}{1}{default}) ← {blue}Skeet{default} ← {olive}{2}{default}"
+		"he"		"{green}★★{default} {olive}{2}{default} עשה {blue}Skeet{default} ל־Jockey של {olive}{1}{default}."
 	}
 }

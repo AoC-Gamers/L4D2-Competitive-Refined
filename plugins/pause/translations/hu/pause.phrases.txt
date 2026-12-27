@@ -22,7 +22,7 @@
 
 	"PauseDelay"
 	{
-		"hu"		"{blue}SZÜNET{default}: {olive}%d"
+		"hu"		"{blue}Szünetig{default} {olive}%d{default} mp múlva"
 	}
 
 	"ServerPaused"
@@ -192,7 +192,7 @@
 
 	"CountdownReadyDelay"
 	{
-		"hu"		"{blue}Folytatás{default}: {olive}%d{default}…"
+		"hu"		"{blue}Folytatás{default} {olive}%d{default} mp múlva…"
 	}
 
 	"CountdownCancelled"
@@ -207,7 +207,7 @@
 
 	"CallvoteNoExploit"
 	{
-		"hu"		"Most váltottál csapatot, várj pár másodpercet a szavazás előtt."
+		"hu"		"Most váltottál csapatot. Várj pár másodpercet a szavazással."
 	}
 
 	"CallvoteCannotTargetAdmin"

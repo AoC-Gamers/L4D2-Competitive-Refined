@@ -3,18 +3,18 @@
 	"JockeyVictim"
 	{
 		"#format"	"{1:N}"
-		"sk"		"{green}★★{default} {olive}{1}{default} → {blue}Skeet{default} → Ty"
+		"sk"		"{green}★★{default} {olive}{1}{default} ťa zostrelil vo vzduchu ({blue}Skeet{default})."
 	}
 
 	"JockeyAttacker"
 	{
 		"#format"	"{1:N}"
-		"sk"		"{green}★★{default} Ty → {blue}Skeet{default} → Jockey ({olive}{1}{default})"
+		"sk"		"{green}★★{default} Máš {blue}Skeet{default} na Jockeyho hráča {olive}{1}{default}."
 	}
 
 	"JockeyWitness"
 	{
 		"#format"	"{1:N},{2:N}"
-		"sk"		"{green}★★{default} Jockey ({olive}{1}{default}) ← {blue}Skeet{default} ← {olive}{2}{default}"
+		"sk"		"{green}★★{default} {olive}{2}{default} má {blue}Skeet{default} na Jockeyho hráča {olive}{1}{default}."
 	}
 }

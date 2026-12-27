@@ -3,18 +3,18 @@
 	"JockeyVictim"
 	{
 		"#format"	"{1:N}"
-		"fi"		"{green}★★{default} {olive}{1}{default} → {blue}Skeet{default} → Sinä"
+		"fi"		"{green}★★{default} {olive}{1}{default} teki sinuun {blue}Skeetin{default}."
 	}
 
 	"JockeyAttacker"
 	{
 		"#format"	"{1:N}"
-		"fi"		"{green}★★{default} Sinä → {blue}Skeet{default} → Jockey ({olive}{1}{default})"
+		"fi"		"{green}★★{default} Teit {blue}Skeetin{default} pelaajan {olive}{1}{default} Jockeyhin."
 	}
 
 	"JockeyWitness"
 	{
 		"#format"	"{1:N},{2:N}"
-		"fi"		"{green}★★{default} Jockey ({olive}{1}{default}) ← {blue}Skeet{default} ← {olive}{2}{default}"
+		"fi"		"{green}★★{default} {olive}{2}{default} teki {blue}Skeetin{default} pelaajan {olive}{1}{default} Jockeyhin."
 	}
 }

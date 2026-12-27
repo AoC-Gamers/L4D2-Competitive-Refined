@@ -7,7 +7,7 @@
 
 	"freeze"
 	{
-		"pt_p"		"O {red}Tank{default} spawnou! Pontos de distância {olive}congelados{default}."
+		"pt_p"		"O {red}Tank{default} entrou em jogo! Os pontos de distância estão {olive}congelados{default}."
 	}
 
 	"unfreeze"

@@ -7,12 +7,12 @@
 
 	"Refilled"
 	{
-		"ar"		"{default}({green}%N{default}) {olive}التحكم {red}100％"
+		"ar"		"{default}({green}%N{default}) {olive}امتلأ شريط التحكم{default}."
 	}
 
 	"RefilledBot"
 	{
-		"ar"		"{olive}التحكم {red}100％"
+		"ar"		"{olive}امتلأ شريط التحكم{default}."
 	}
 
 	"TagSelection"
@@ -22,12 +22,12 @@
 
 	"YouBecomeTank"
 	{
-		"ar"		"{green}التالي {default}({red}Tank{default}): أنت!"
+		"ar"		"{green}ستتحكم في {red}Tank{default}!"
 	}
 
 	"BecomeTank"
 	{
-		"ar"		"{red}Tank {default}— التالي: {olive}%N{default}!"
+		"ar"		"{olive}%N {default}سيتحكم في {red}Tank{default}!"
 	}
 
 	"TagControl"
@@ -37,16 +37,16 @@
 
 	"InvalidTarget"
 	{
-		"ar"		"{default}Tank — النقل فشل لاعب غير صالح"
+		"ar"		"{default}لا يمكن تمرير Tank إلى هذا اللاعب."
 	}
 
 	"NoInfected"
 	{
-		"ar"		"{olive}%N {default}— تمرير ✗ (فريق مطلوب: المصابون) (Tank)."
+		"ar"		"{olive}%N {default}ليس ضمن فريق المصابين. لا يمكن تمرير Tank إليه."
 	}
 
 	"HintText"
 	{
-		"ar"		"التحكم: 100％"
+		"ar"		"امتلأ شريط التحكم"
 	}
 }

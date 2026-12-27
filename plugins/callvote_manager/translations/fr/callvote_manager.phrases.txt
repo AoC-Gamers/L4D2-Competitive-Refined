@@ -13,7 +13,7 @@
 	"TryAgain"
 	{
 		"#format"	"{1:i}"
-		"fr"		"Le vote n'est pas disponible {1} s."
+		"fr"		"Prochain vote dans {1} s."
 	}
 
 	"ChangeDifficulty"
@@ -37,7 +37,7 @@
 	"ChangeAllTalk"
 	{
 		"#format"	"{1:N},{2:s},{3:s}"
-		"fr"		"{green}{1}{default} Il a commencé à voter pour {olive}{2}{default}: {green}{3}{default}"
+		"fr"		"{green}{1}{default} — Vote : {olive}{2}{default} — {green}{3}{default}"
 	}
 
 	"VoteDisabled"

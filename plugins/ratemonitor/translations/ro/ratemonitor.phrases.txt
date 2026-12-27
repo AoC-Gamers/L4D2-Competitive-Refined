@@ -15,13 +15,13 @@
 	"RestoreRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ro"		"{default}<{olive}Rates{default}> Refaceți setările de rețea: {teamcolor}{1}/{2}/{3}"
+		"ro"		"{default}<{olive}Rates{default}> Restabilește valorile anterioare pentru rates: {teamcolor}{1}/{2}/{3}"
 	}
 
 	"RestoreKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ro"		"Refaceţi preţurile anterioare: {1}/{2}/{3}"
+		"ro"		"Restabilește valorile anterioare pentru rates: {1}/{2}/{3}. Folosește doar cifre."
 	}
 
 	"RateList"
@@ -31,37 +31,37 @@
 
 	"InvalidRates"
 	{
-		"ro"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Setări de rețea invalide: {teamcolor}%s/%s/%s {olive}%t"
+		"ro"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Valori rates nepermise: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"InvalidChange"
 	{
-		"ro"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Schimbare neautorizată a setărilor de rețea în timpul jocului: {teamcolor}%s/%s/%s {olive}%t"
+		"ro"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Modificarea valorilor rates în timpul jocului: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateSpectator"
 	{
-		"ro"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Spectatori (Setări de rețea invalide): {teamcolor}%s/%s/%s {olive}%t"
+		"ro"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Spectator · Valori rates nepermise: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateKick"
 	{
-		"ro"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Îndepărtat pentru setări de rețea nevalide: {teamcolor}%s/%s/%s {olive}%t"
+		"ro"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Exclus de pe server · Valori rates nepermise: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateChangeKick"
 	{
-		"ro"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Eliminate pentru schimbarea setărilor de reţea: {teamcolor}%s/%s/%s {olive}%t"
+		"ro"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Exclus de pe server · Modificarea valorilor rates în timpul jocului: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"BadDigits"
 	{
-		"ro"		"[Invalidă cmd/upd]"
+		"ro"		"[cmd/upd: Valori invalide]"
 	}
 
 	"LowRates"
 	{
-		"ro"		"[Prea jos cmd/update/rate]"
+		"ro"		"[cmd/update/rate: Valori prea mici]"
 	}
 
 	"ChangeCount"
@@ -73,24 +73,24 @@
 	"AdjustRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ro"		"{default}<{olive}Rates{default}> Setati tarifele de retea mai sus {olive}{1}/{2}/{3}"
+		"ro"		"{default}<{olive}Rates{default}> Setează valori pentru rates mai mari decât {olive}{1}/{2}/{3}{default}."
 	}
 
 	"AdjustRatesDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ro"		"{default}<{olive}Rates{default}> Setati tarifele de retea mai sus {olive}{1}/{2}/{3} (Utilizaţi doar cifre)"
+		"ro"		"{default}<{olive}Rates{default}> Setează valori pentru rates mai mari decât {olive}{1}/{2}/{3}{default}. Folosește doar cifre."
 	}
 
 	"AdjustKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ro"		"Setati tarifele de retea mai sus {1}/{2}/{3}"
+		"ro"		"Setează valori pentru rates mai mari decât {1}/{2}/{3}."
 	}
 
 	"AdjustKickDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ro"		"Setati tarifele de retea mai sus {1}/{2}/{3} (Utilizaţi doar cifre)"
+		"ro"		"Setează valori pentru rates mai mari decât {1}/{2}/{3}. Folosește doar cifre."
 	}
 }

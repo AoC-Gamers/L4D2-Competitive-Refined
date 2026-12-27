@@ -58,17 +58,17 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"no"		"sm_stats_utils - Molotov / Bile / Pipe."
+		"no"		"sm_stats_utils - Runde · Kast (Molotov, Bile, Pipe Bomb)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"no"		"sm_stats_items - Runde · Gjenstand."
+		"no"		"sm_stats_items - Runde · Forbruksvarer (Pills, Adrenaline, Kits, Defib)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"no"		"sm_stats_support - Lagstøtte denne runden."
+		"no"		"sm_stats_support - Runde · Støtte."
 	}
 
 	"HelpCommandMVPScavenge"
@@ -78,12 +78,12 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"no"		"sm_stats_infect - SI · Pins / Support."
+		"no"		"sm_stats_infect - Omgang · SI (Pins, Støtte)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"no"		"sm_stats_tank - Tank · Skade, Tid."
+		"no"		"sm_stats_tank - Omgang · Tank (Skade, Tid)."
 	}
 
 	"HelpCommandMVPHelp"
@@ -177,79 +177,79 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"no"		"{1} - Campaign -- Forsøk {2} -- {3}"
+		"no"		"{1} - Kampanje · Sammendrag per runde -- Forsøk {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"no"		"{1} - Campaign -- Forsøk {2} -- Alle kart"
+		"no"		"{1} - Kampanje · Sammendrag per runde -- Forsøk {2} -- Alle kart"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"no"		"{1} - Runde · Ferdigheter -- Serier {2} -- {3}"
+		"no"		"{1} - Sammendrag per runde -- Serie {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"no"		"{1} - Runde · Ferdigheter -- Serier {2} -- Alle kart"
+		"no"		"{1} - Sammendrag per runde -- Serie {2} -- Alle kart"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"no"		"{1} - Scavenge · Tid -- Match {2} -- {3}"
+		"no"		"{1} - Scavenge · Omgang -- Kamp {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"no"		"{1} - Scavenge · Tid -- Match {2} -- Alle kart"
+		"no"		"{1} - Scavenge · Omgang -- Kamp {2} -- Alle kart"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"no"		"{1} - Survival · Forsøk · Ferdigheter -- Set {2} -- {3}"
+		"no"		"{1} - Survival · Forsøk -- Serie {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"no"		"{1} - Survival · Forsøk · Ferdigheter -- Set {2} -- Alle kart"
+		"no"		"{1} - Survival · Forsøk -- Serie {2} -- Alle kart"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"no"		"{1} - Runde · Ferdigheter -- Økt {2} -- {3}"
+		"no"		"{1} - Sammendrag per runde -- Økt {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"no"		"{1} - Runde · Ferdigheter -- Økt {2} -- Alle kart"
+		"no"		"{1} - Sammendrag per runde -- Økt {2} -- Alle kart"
 	}
 
 	"HistorySummaryCampaign"
 	{
 		"#format"	"{1:d}"
-		"no"		"Kampanjeinnlegg: {1}"
+		"no"		"Kampanje · Oppføringer: {1}"
 	}
 
 	"HistorySummarySeries"
 	{
 		"#format"	"{1:d}"
-		"no"		"Serier · Runde: {1}"
+		"no"		"Serie · Runder: {1}"
 	}
 
 	"HistorySummaryScavenge"
 	{
 		"#format"	"{1:d}"
-		"no"		"Scavenge · Halver spilt: {1}"
+		"no"		"Scavenge · Omgang: {1}"
 	}
 
 	"HistorySummarySurvival"
@@ -261,7 +261,7 @@
 	"HistorySummaryGeneric"
 	{
 		"#format"	"{1:d}"
-		"no"		"Historieinnlegg: {1}"
+		"no"		"Oppføringer: {1}"
 	}
 
 	"HistoryCampaignScore"
@@ -350,7 +350,7 @@
 	"PanelTitleConsumableStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"no"		"{1} - Forbruksmaterialer -- Runde {2}"
+		"no"		"{1} - Forbruksvarer -- Runde {2}"
 	}
 
 	"PanelTitleSupportStats"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"no"		"Totalt: Kasting {1} | Zombier satt i brann {2}"
+		"no"		"Totalt · Kast: {1} | Zombier satt i brann {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"no"		"Totalt: Kasting {1} | Spillere · Bile {2} | Tank · Bile {3}"
+		"no"		"Totalt · Kast: {1} | Spillere · Bile {2} | Tank · Bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"no"		"Totalt: Kasting {1}"
+		"no"		"Totalt · Kast: {1}"
 	}
 
 	"PanelTotalsConsumables"
@@ -635,7 +635,7 @@
 
 	"ColumnCount"
 	{
-		"no"		"Kasting"
+		"no"		"Kast"
 	}
 
 	"ColumnTotal"

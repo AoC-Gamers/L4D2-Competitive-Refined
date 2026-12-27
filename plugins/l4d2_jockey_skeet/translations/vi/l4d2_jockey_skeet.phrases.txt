@@ -3,18 +3,18 @@
 	"JockeyVictim"
 	{
 		"#format"	"{1:N}"
-		"vi"		"{green}★★{default} {olive}{1}{default} → {blue}Skeet{default} → Bạn"
+		"vi"		"{green}★★{default} {olive}{1}{default} đã hạ bạn giữa không trung ({blue}Skeet{default})."
 	}
 
 	"JockeyAttacker"
 	{
 		"#format"	"{1:N}"
-		"vi"		"{green}★★{default} Bạn → {blue}Skeet{default} → Jockey ({olive}{1}{default})"
+		"vi"		"{green}★★{default} Bạn đã {blue}Skeet{default} Jockey của {olive}{1}{default}."
 	}
 
 	"JockeyWitness"
 	{
 		"#format"	"{1:N},{2:N}"
-		"vi"		"{green}★★{default} Jockey ({olive}{1}{default}) ← {blue}Skeet{default} ← {olive}{2}{default}"
+		"vi"		"{green}★★{default} {olive}{2}{default} đã {blue}Skeet{default} Jockey của {olive}{1}{default}."
 	}
 }

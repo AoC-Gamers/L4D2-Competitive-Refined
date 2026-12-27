@@ -1,5 +1,9 @@
 # Practice Commands changelog
 
+## 2.0.6 — 2026-12-26
+
+- Clarify when the target player must be on the survivor team. Install the updated phrase files with the plugin.
+
 ## 2.0.5 — 2026-12-26
 
 - Add 27 languages for all 18 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

@@ -64,7 +64,7 @@
 
 	"ConsoleNotInTeam"
 	{
-		"bg"		"Необходим екип: Оцелели."
+		"bg"		"Играчът трябва да е при оцелелите."
 	}
 
 	"ConsoleAddedItem"

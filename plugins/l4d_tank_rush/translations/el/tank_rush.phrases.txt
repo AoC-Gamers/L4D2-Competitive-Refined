@@ -7,16 +7,16 @@
 
 	"freeze"
 	{
-		"el"		"{red}Tank {default}— Εμφανίστηκε. {olive}Παύση βαθμολόγησης απόστασης{default}!"
+		"el"		"{red}Tank {default}— Εμφανίστηκε. {olive}Πάγωσαν οι πόντοι απόστασης{default}!"
 	}
 
 	"unfreeze"
 	{
-		"el"		"{red}Tank {default}— Νεκρός. {olive}Επαναλαμβάνεται η βαθμολόγηση απόστασης{default}!"
+		"el"		"{red}Tank {default}— Νεκρός. {olive}Οι πόντοι απόστασης μετράνε ξανά{default}!"
 	}
 
 	"saferoom"
 	{
-		"el"		"{red}Οι επιζώντες έφτασαν στο ασφαλές δωμάτιο{default}. {olive}Επαναλαμβάνεται η βαθμολόγηση απόστασης{default}!"
+		"el"		"{red}Οι επιζώντες έφτασαν στο καταφύγιο{default}. {olive}Οι πόντοι απόστασης μετράνε ξανά{default}!"
 	}
 }

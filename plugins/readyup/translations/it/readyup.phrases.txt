@@ -24,7 +24,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"it"		"[{olive}Readyup{default}] Tempo fino al prossimo voto: {blue}{1} s{default}."
+		"it"		"{blue}[{default}ReadyUp{blue}] {default}Prossima votazione tra {blue}{1}{default} s."
 	}
 
 	"Player marked unready"
@@ -53,12 +53,12 @@
 
 	"HintReady"
 	{
-		"it"		"Sei pronto.\nNon pronto: !unready / F2"
+		"it"		"Sei pronto.\nAnnulla: !unready / F2"
 	}
 
 	"HintUnready"
 	{
-		"it"		"Non sei pronto.\nPronto: !ready / F1"
+		"it"		"Non sei ancora pronto.\nPronto: !ready / F1"
 	}
 
 	"LiveCountdownBegin"
@@ -69,7 +69,7 @@
 	"LiveCountdown"
 	{
 		"#format"	"{1:d}"
-		"it"		"Inizio tra: {1}\nAnnulla: !unready / F2"
+		"it"		"Inizio tra {1} s\nAnnulla: !unready / F2"
 	}
 
 	"LiveCountdownCancelled"
@@ -90,7 +90,7 @@
 	"AutoStartCountdown"
 	{
 		"#format"	"{1:d}"
-		"it"		"Inizio tra: {1}"
+		"it"		"Inizio tra {1} s"
 	}
 
 	"AutoStartWaiting"

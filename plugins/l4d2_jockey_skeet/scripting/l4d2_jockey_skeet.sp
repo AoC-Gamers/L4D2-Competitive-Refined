@@ -34,7 +34,7 @@ public Plugin myinfo =
 	name = "L4D2 Jockey Skeet",
 	author = "Visor, A1m`",
 	description = "A dream come true",
-	version = "1.4.5",
+	version = "1.4.6",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 

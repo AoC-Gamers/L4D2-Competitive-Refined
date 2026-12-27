@@ -24,7 +24,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"bg"		"[{olive}Readyup{default}] Времето до следващото гласуване: {blue}{1} s{default}."
+		"bg"		"{blue}[{default}ReadyUp{blue}] {default}Ново гласуване след {blue}{1}{default} сек."
 	}
 
 	"Player marked unready"
@@ -53,12 +53,12 @@
 
 	"HintReady"
 	{
-		"bg"		"Готов си.\nНе е готов: !unready / F2"
+		"bg"		"Готов си.\nОтказ: !unready / F2"
 	}
 
 	"HintUnready"
 	{
-		"bg"		"Не си готов.\nГотов: !ready / F1"
+		"bg"		"Още не си готов.\nГотов: !ready / F1"
 	}
 
 	"LiveCountdownBegin"
@@ -69,7 +69,7 @@
 	"LiveCountdown"
 	{
 		"#format"	"{1:d}"
-		"bg"		"Начало след: {1}\nОтказ: !unready / F2"
+		"bg"		"Начало след {1} сек.\nОтказ: !unready / F2"
 	}
 
 	"LiveCountdownCancelled"
@@ -90,7 +90,7 @@
 	"AutoStartCountdown"
 	{
 		"#format"	"{1:d}"
-		"bg"		"Начало след: {1}"
+		"bg"		"Начало след {1} сек."
 	}
 
 	"AutoStartWaiting"

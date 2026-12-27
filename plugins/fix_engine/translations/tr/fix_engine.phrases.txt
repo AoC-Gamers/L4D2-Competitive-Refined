@@ -3,24 +3,24 @@
 	"LadderSpeed"
 	{
 		"#format"	"{1:N},{2:s}"
-		"tr"		"{1} ({2}) — Merdiven hızı hatasını kullanmaya çalışılıyor."
+		"tr"		"{1} ({2}) — Hata kullanma girişimi: merdivende hızlanma."
 	}
 
 	"FallDamage"
 	{
 		"#format"	"{1:N},{2:s}"
-		"tr"		"{1} ({2}) — Düşme hasarını önlemek için böcek kullanıldığı şüphesi."
+		"tr"		"{1} ({2}) — Düşme hasarını önlemek için hata kullanma şüphesi."
 	}
 
 	"HealthBoost"
 	{
 		"#format"	"{1:N},{2:s}"
-		"tr"		"{1} ({2}) — Sağlık kazanmak için bir hatayı kullanmaya çalış."
+		"tr"		"{1} ({2}) — Hata kullanma girişimi: ekstra can."
 	}
 
 	"LadderReload"
 	{
 		"#format"	"{1:N},{2:s}"
-		"tr"		"{1} ({2}) — Bir merdivenin yeniden yüklenmesi için bir hata kullanmaya çalışılıyor."
+		"tr"		"{1} ({2}) — Hata kullanma girişimi: merdivende şarjör değiştirme."
 	}
 }

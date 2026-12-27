@@ -7,16 +7,16 @@
 
 	"freeze"
 	{
-		"th"		"{red}Tank {default}— ปรากฏตัวแล้ว. {olive}การทําคะแนนระยะทางหยุด{default}!"
+		"th"		"{red}Tank {default}— ปรากฏตัวแล้ว {olive}หยุดคิดคะแนนระยะทางชั่วคราว{default}!"
 	}
 
 	"unfreeze"
 	{
-		"th"		"{red}Tank {default}— ตาย. {olive}การเก็บคะแนนระยะทางต่อ{default}!"
+		"th"		"{red}Tank {default}— ตาย {olive}กลับมาคิดคะแนนระยะทางแล้ว{default}!"
 	}
 
 	"saferoom"
 	{
-		"th"		"{red}ผู้รอดชีวิตถึงห้องปลอดภัย{default}. {olive}การเก็บคะแนนระยะทางต่อ{default}!"
+		"th"		"{red}ผู้รอดชีวิตถึงห้องปลอดภัยแล้ว{default} {olive}กลับมาคิดคะแนนระยะทางแล้ว{default}!"
 	}
 }

@@ -1,5 +1,9 @@
 # Hyper-V HUD Manager changelog
 
+## 3.10.8 — 2026-12-26
+
+- Distinguish survivor incaps from Tank passes in the spectator HUD. Install the updated phrase files with the plugin.
+
 ## 3.10.7 — 2026-12-26
 
 - Add 27 languages for all 66 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

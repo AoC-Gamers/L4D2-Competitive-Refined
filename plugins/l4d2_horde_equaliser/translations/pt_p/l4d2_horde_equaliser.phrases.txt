@@ -7,7 +7,7 @@
 
 	"NoCommonRemaining"
 	{
-		"pt_p"		"{red}Acabaram{default} os infectados comuns!"
+		"pt_p"		"{red}Acabaram{default} os infetados comuns!"
 	}
 
 	"CommonRemaining"
@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"pt_p"		"Começou a {blue}horda{default}! São {olive}%i{default} comuns. Vão rushar ou esperar passar?"
+		"pt_p"		"Começou uma {blue}horda limitada{default} de {olive}%i{default} comuns! Podem avançar ou esperar que termine."
 	}
 }

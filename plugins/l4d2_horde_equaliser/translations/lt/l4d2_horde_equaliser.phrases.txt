@@ -7,7 +7,7 @@
 
 	"NoCommonRemaining"
 	{
-		"lt"		"{red}Nėra užkrėstų žmonių{default}!"
+		"lt"		"{red}Paprastų užkrėstųjų nebeliko{default}!"
 	}
 
 	"CommonRemaining"
@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"lt"		"{blue}Apribota horda{default}: {olive}%i{default} CI. Spauskite į priekį arba palaukite, kol jis baigsis!"
+		"lt"		"{blue}Orda{default}: {olive}%i{default} CI. Judėkite pirmyn arba palaukite, kol baigsis banga!"
 	}
 }

@@ -7,17 +7,17 @@
 
 	"TankPlay"
 	{
-		"las"		"La horda está {blue}en pausa{default} porque hay un Tank en juego. Se reactivará si avanzan un {blue}%0.1f%%{default} más."
+		"las"		"{blue}Horda en pausa{default} por el Tank. Si avanzan {blue}%0.1f%%{default} más, vuelve la horda."
 	}
 
 	"UntilHordeStarts"
 	{
-		"las"		"Falta un {blue}%0.1f%%{default} para que vuelva la horda."
+		"las"		"Si avanzan {blue}%0.1f%%{default} más, vuelve la horda."
 	}
 
 	"HordeResumed"
 	{
-		"las"		"La horda {blue}volvió{default} al {green}%i%%{default} de intensidad. Cuanto más avancen, más comunes saldrán."
+		"las"		"La horda {blue}volvió{default} al {green}%i%%{default}. Cuanto más avancen, más comunes saldrán."
 	}
 
 	"HordeStrength"

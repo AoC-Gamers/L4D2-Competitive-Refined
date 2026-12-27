@@ -7,17 +7,17 @@
 
 	"TankPlay"
 	{
-		"fr"		"Tank — {blue}La horde est en pause{default}. Distance jusqu'au retour de la horde: {blue}%0.1f%%{default}."
+		"fr"		"Tank — {blue}Horde en pause{default}. La horde reviendra si vous avancez encore de {blue}%0.1f%%{default}."
 	}
 
 	"UntilHordeStarts"
 	{
-		"fr"		"Distance jusqu'à ce que la horde commence: {blue}%0.1f%%{default}…"
+		"fr"		"La horde reviendra si vous avancez encore de {blue}%0.1f%%{default}."
 	}
 
 	"HordeResumed"
 	{
-		"fr"		"{blue}La horde est de retour{default} ({green}%i%%{default}). L'avancement le rend plus fort."
+		"fr"		"La horde revient à {green}%i%%{default} de sa force. Plus vous avancez, plus elle se renforce."
 	}
 
 	"HordeStrength"

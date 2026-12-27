@@ -3,6 +3,6 @@
 	"WarnExploiting"
 	{
 		"#format"	"{1:N}"
-		"ro"		"{red}[{default}Exploit{red}] {olive}{1} {default}— Încercarea de a sări peste timpul de aşteptare după moarte."
+		"ro"		"{red}[{default}Exploit{red}] {olive}{1} {default}— Tentativă de a sări peste timpul de așteptare după moarte."
 	}
 }

@@ -12,7 +12,7 @@
 
 	"NoSnoop"
 	{
-		"vi"		"Tank — {red}Đừng theo dõi đội khác{default}!"
+		"vi"		"{red}Không thể chuyển sang xem khi Tank đang chơi{default}!"
 	}
 
 	"BecomeSpectator"
@@ -22,7 +22,7 @@
 
 	"WhileCapped"
 	{
-		"vi"		"{red}Bạn không thể chuyển sang chế độ khán giả trong khi pin{default}!"
+		"vi"		"{red}Không thể chuyển sang xem khi đang bị đặc nhiễm khống chế{default}!"
 	}
 
 	"FixBot"

@@ -7,27 +7,27 @@
 
 	"NotAvailable"
 	{
-		"zho"		"本圖不支援投票修改 Boss 重生點。"
+		"zho"		"本圖不支援投票修改 Boss 出場點。"
 	}
 
 	"Available"
 	{
-		"zho"		"只能在準備階段（ReadyUp）投票修改 Boss 重生點。"
+		"zho"		"只能在準備階段（ReadyUp）投票修改 Boss 出場點。"
 	}
 
 	"FirstRound"
 	{
-		"zho"		"只能在本圖第一回合投票修改 Boss 重生點。"
+		"zho"		"只能在本圖第一回合投票修改 Boss 出場點。"
 	}
 
 	"NotAvailableForSpec"
 	{
-		"zho"		"旁觀者不能參與 Boss 重生點投票。"
+		"zho"		"旁觀者不能參與 Boss 出場點投票。"
 	}
 
 	"CannotBeCalled"
 	{
-		"zho"		"暫時無法發起 Boss 重生點投票。"
+		"zho"		"暫時無法發起 Boss 出場點投票。"
 	}
 
 	"Usage"
@@ -37,37 +37,37 @@
 
 	"Usage2"
 	{
-		"zho"		"輸入 {blue}0{default} {olive}停用生成{default}，輸入 {blue}-1{default} {olive}保持不變{default}。"
+		"zho"		"輸入 {blue}0{default} 可{olive}停用該 Boss{default}，輸入 {blue}-1{default} 則{olive}維持原設定{default}。"
 	}
 
 	"Invalid"
 	{
-		"zho"		"生成進度{olive}無效{default}。"
+		"zho"		"出場百分比無效。"
 	}
 
 	"TankStatic"
 	{
-		"zho"		"本圖的 Tank 重生點固定，無法更改。"
+		"zho"		"本圖的 Tank 出場點固定，無法更改。"
 	}
 
 	"WitchStatic"
 	{
-		"zho"		"本圖的 Witch 重生點固定，無法更改。"
+		"zho"		"本圖的 Witch 出場點固定，無法更改。"
 	}
 
 	"TankBanned"
 	{
-		"zho"		"此進度{blue}禁止{default}生成 Tank。"
+		"zho"		"{blue}無法{default}將 Tank 設在這個進度出場。"
 	}
 
 	"WitchBanned"
 	{
-		"zho"		"此進度{blue}禁止{default}生成 Witch。"
+		"zho"		"{blue}無法{default}將 Witch 設在這個進度出場。"
 	}
 
 	"SetBosses"
 	{
-		"zho"		"重生點：Tank %s，Witch %s？"
+		"zho"		"出場點：Tank %s，Witch %s？"
 	}
 
 	"SetTank"
@@ -77,7 +77,7 @@
 
 	"SetOnlyTank"
 	{
-		"zho"		"Tank 重生點設為 %s？"
+		"zho"		"Tank 出場點設為 %s？"
 	}
 
 	"SetWitch"
@@ -87,7 +87,7 @@
 
 	"SetOnlyWitch"
 	{
-		"zho"		"Witch 重生點設為 %s？"
+		"zho"		"Witch 出場點設為 %s？"
 	}
 
 	"SetBossesDisabled"
@@ -107,22 +107,22 @@
 
 	"OnlyReadyUp"
 	{
-		"zho"		"只能在準備階段（ReadyUp）設定重生點。"
+		"zho"		"只能在準備階段（ReadyUp）設定出場點。"
 	}
 
 	"SettingBoss"
 	{
-		"zho"		"正在設定 Boss 重生點……"
+		"zho"		"正在設定 Boss 出場點……"
 	}
 
 	"SettingTank"
 	{
-		"zho"		"正在設定 Tank 重生點……"
+		"zho"		"正在設定 Tank 出場點……"
 	}
 
 	"SettingWitch"
 	{
-		"zho"		"正在設定 Witch 重生點……"
+		"zho"		"正在設定 Witch 出場點……"
 	}
 
 	"SettingBossDisabled"
@@ -137,34 +137,34 @@
 
 	"TankSpawnStatic"
 	{
-		"zho"		"本圖的 Tank 重生點固定，無法更改。"
+		"zho"		"本圖的 Tank 出場點固定，無法更改。"
 	}
 
 	"PercentageInvalid"
 	{
-		"zho"		"生成進度{blue}無效{default}。"
+		"zho"		"出場百分比無效。"
 	}
 
 	"Percentagebanned"
 	{
-		"zho"		"此進度{blue}禁止{default}生成。"
+		"zho"		"{blue}無法{default}設定在這個進度出場。"
 	}
 
 	"TankSpawnAdmin"
 	{
 		"#format"	"{1:i},{2:s}"
-		"zho"		"管理員 {blue}{2}{default} 已將 Tank 重生點設為 {olive}{1}%{default}。"
+		"zho"		"管理員 {blue}{2}{default} 已將 Tank 出場點設為 {olive}{1}%{default}。"
 	}
 
 	"WitchSpawnStatic"
 	{
-		"zho"		"本圖的 Witch 重生點固定，無法更改。"
+		"zho"		"本圖的 Witch 出場點固定，無法更改。"
 	}
 
 	"WitchSpawnAdmin"
 	{
 		"#format"	"{1:i},{2:s}"
-		"zho"		"管理員 {blue}{2}{default} 已將 Witch 重生點設為 {olive}{1}%{default}。"
+		"zho"		"管理員 {blue}{2}{default} 已將 Witch 出場點設為 {olive}{1}%{default}。"
 	}
 
 	"VoteInGame"

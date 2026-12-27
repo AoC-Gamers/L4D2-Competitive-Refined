@@ -7,16 +7,16 @@
 
 	"freeze"
 	{
-		"ro"		"{red}Tank {default}— În joc. {olive}Scorul distanţei întrerupt{default}!"
+		"ro"		"{red}Tank {default}— În joc. {olive}Punctele pentru distanță sunt înghețate{default}!"
 	}
 
 	"unfreeze"
 	{
-		"ro"		"{red}Tank {default}— Mort. {olive}Scorul de distanţă a fost reluat{default}!"
+		"ro"		"{red}Tank {default}— Mort. {olive}Se acordă din nou puncte pentru distanță{default}!"
 	}
 
 	"saferoom"
 	{
-		"ro"		"{red}Supravieţuitorii au ajuns în camera sigură{default}. {olive}Scorul de distanţă a fost reluat{default}!"
+		"ro"		"{red}Supraviețuitorii au ajuns la adăpost{default}. {olive}Se acordă din nou puncte pentru distanță{default}!"
 	}
 }

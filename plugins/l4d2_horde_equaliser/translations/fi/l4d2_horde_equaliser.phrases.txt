@@ -7,7 +7,7 @@
 
 	"NoCommonRemaining"
 	{
-		"fi"		"{red}Ei ole enää yhteisiä tartunnan saaneita{default}!"
+		"fi"		"{red}Tavallisia tartunnan saaneita ei ole jäljellä{default}!"
 	}
 
 	"CommonRemaining"
@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"fi"		"{blue}Rajoitettu joukko{default}: {olive}%i{default} CI. Työnnä eteenpäin tai odota, että se loppuu!"
+		"fi"		"{blue}Lauma{default}: {olive}%i{default} CI. Edetkää tai odottakaa lauman loppumista!"
 	}
 }

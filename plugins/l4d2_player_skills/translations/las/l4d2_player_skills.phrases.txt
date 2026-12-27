@@ -379,13 +379,13 @@
 	"SmokerSpecialPinClearShot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"las"		"{olive}{1} {blue}le {green}disparó a la lengua {blue}de {olive}{2}{blue} y liberó a {olive}{3}{blue}."
+		"las"		"{olive}{1} {blue}le {green}rompió la lengua de un disparo {blue}a {olive}{2}{blue} y liberó a {olive}{3}{blue}."
 	}
 
 	"SmokerSpecialPinClearCut"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"las"		"{olive}{1} {blue}{green}cortó la lengua{blue} de {olive}{2}{blue} y liberó a {olive}{3}{blue}."
+		"las"		"{olive}{1} {blue}le {green}cortó la lengua {blue}a {olive}{2}{blue} y liberó a {olive}{3}{blue}."
 	}
 
 	"SmokerTongueCut"

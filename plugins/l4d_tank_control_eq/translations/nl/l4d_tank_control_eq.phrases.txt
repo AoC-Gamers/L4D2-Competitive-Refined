@@ -7,12 +7,12 @@
 
 	"Refilled"
 	{
-		"nl"		"{default}({green}%N{default}) {olive}Besturing {red}100％"
+		"nl"		"{default}({green}%N{default}) {olive}De controlebalk is weer vol{default}."
 	}
 
 	"RefilledBot"
 	{
-		"nl"		"{olive}Besturing {red}100％"
+		"nl"		"{olive}De controlebalk is weer vol{default}."
 	}
 
 	"TagSelection"
@@ -22,12 +22,12 @@
 
 	"YouBecomeTank"
 	{
-		"nl"		"{green}Volgende {default}({red}Tank{default}): Jij!"
+		"nl"		"{green}Jij wordt de {red}Tank{default}!"
 	}
 
 	"BecomeTank"
 	{
-		"nl"		"{red}Tank {default}— Volgende: {olive}%N{default}!"
+		"nl"		"{olive}%N {default}wordt de {red}Tank{default}!"
 	}
 
 	"TagControl"
@@ -37,16 +37,16 @@
 
 	"InvalidTarget"
 	{
-		"nl"		"{default}Tank — Overdracht mislukt"
+		"nl"		"{default}Je kunt de Tank niet aan deze speler geven."
 	}
 
 	"NoInfected"
 	{
-		"nl"		"{olive}%N {default}— Overdracht ✗ (Vereist team: Geïnfecteerden) (Tank)."
+		"nl"		"{olive}%N {default}zit niet bij de geïnfecteerden en kan de Tank niet overnemen."
 	}
 
 	"HintText"
 	{
-		"nl"		"Besturing: 100％"
+		"nl"		"De controlebalk is weer vol"
 	}
 }

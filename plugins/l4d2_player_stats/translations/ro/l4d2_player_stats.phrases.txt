@@ -58,17 +58,17 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"ro"		"sm_stats_utils - Molotov / Bile / Pipe."
+		"ro"		"sm_stats_utils - Rundă · Aruncări (Molotov, Bile, Pipe Bomb)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"ro"		"sm_stats_items - Rundă · Obiect."
+		"ro"		"sm_stats_items - Rundă · Consumabile (Pills, Adrenaline, Kits, Defib)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"ro"		"sm_stats_support - Echipa de sprijin în această rundă."
+		"ro"		"sm_stats_support - Rundă · Sprijin."
 	}
 
 	"HelpCommandMVPScavenge"
@@ -78,12 +78,12 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"ro"		"sm_stats_infect - SI · Pins / Support."
+		"ro"		"sm_stats_infect - Repriză · SI (Pins, Sprijin)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"ro"		"sm_stats_tank - Tank · Daune, Timp."
+		"ro"		"sm_stats_tank - Repriză · Tank (Daune, Timp)."
 	}
 
 	"HelpCommandMVPHelp"
@@ -177,91 +177,91 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ro"		"{1} - Campaign -- Încercări {2} -- {3}"
+		"ro"		"{1} - Campanie · Rezumat pe runde -- Încercare {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ro"		"{1} - Campaign -- Încercări {2} -- Toate hărțile"
+		"ro"		"{1} - Campanie · Rezumat pe runde -- Încercare {2} -- Toate hărțile"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ro"		"{1} - Rundă · Abilități -- Serial {2} -- {3}"
+		"ro"		"{1} - Rezumat pe runde -- Serie {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ro"		"{1} - Rundă · Abilități -- Serial {2} -- Toate hărțile"
+		"ro"		"{1} - Rezumat pe runde -- Serie {2} -- Toate hărțile"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ro"		"{1} - Scavenge · Timp -- Match {2} -- {3}"
+		"ro"		"{1} - Scavenge · Repriză -- Meci {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ro"		"{1} - Scavenge · Timp -- Match {2} -- Toate hărțile"
+		"ro"		"{1} - Scavenge · Repriză -- Meci {2} -- Toate hărțile"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ro"		"{1} - Survival · Încercări · Abilități -- Set {2} -- {3}"
+		"ro"		"{1} - Survival · Încercare -- Serie {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ro"		"{1} - Survival · Încercări · Abilități -- Set {2} -- Toate hărțile"
+		"ro"		"{1} - Survival · Încercare -- Serie {2} -- Toate hărțile"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ro"		"{1} - Rundă · Abilități -- Sesiune {2} -- {3}"
+		"ro"		"{1} - Rezumat pe runde -- Sesiune {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ro"		"{1} - Rundă · Abilități -- Sesiune {2} -- Toate hărțile"
+		"ro"		"{1} - Rezumat pe runde -- Sesiune {2} -- Toate hărțile"
 	}
 
 	"HistorySummaryCampaign"
 	{
 		"#format"	"{1:d}"
-		"ro"		"Înregistrări din campanie: {1}"
+		"ro"		"Campanie · Înregistrări: {1}"
 	}
 
 	"HistorySummarySeries"
 	{
 		"#format"	"{1:d}"
-		"ro"		"Serial · Rundă: {1}"
+		"ro"		"Serie · Runde: {1}"
 	}
 
 	"HistorySummaryScavenge"
 	{
 		"#format"	"{1:d}"
-		"ro"		"Scavenge · Jumătăţile jucate: {1}"
+		"ro"		"Scavenge · Repriză: {1}"
 	}
 
 	"HistorySummarySurvival"
 	{
 		"#format"	"{1:d},{2:s}"
-		"ro"		"Survival · Încercări: {1} | Cel mai bun moment: {2}"
+		"ro"		"Survival · Încercare: {1} | Cel mai bun timp: {2}"
 	}
 
 	"HistorySummaryGeneric"
 	{
 		"#format"	"{1:d}"
-		"ro"		"Intrări în istorie: {1}"
+		"ro"		"Înregistrări: {1}"
 	}
 
 	"HistoryCampaignScore"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"ro"		"Totalul: Aruncări {1} | Zombi incendiați {2}"
+		"ro"		"Totalul · Aruncări: {1} | Zombi incendiați {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ro"		"Totalul: Aruncări {1} | Jucători · Bile {2} | Tank · Bile {3}"
+		"ro"		"Totalul · Aruncări: {1} | Jucători · Bile {2} | Tank · Bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"ro"		"Totalul: Aruncări {1}"
+		"ro"		"Totalul · Aruncări: {1}"
 	}
 
 	"PanelTotalsConsumables"

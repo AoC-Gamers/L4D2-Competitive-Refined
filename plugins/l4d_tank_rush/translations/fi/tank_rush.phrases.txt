@@ -7,16 +7,16 @@
 
 	"freeze"
 	{
-		"fi"		"{red}Tank {default}— Pelissä. {olive}Etäisyyspisteen laskenta keskeytetty{default}!"
+		"fi"		"{red}Tank {default}— Pelissä. {olive}Matkapisteiden lasku pysähtyi{default}!"
 	}
 
 	"unfreeze"
 	{
-		"fi"		"{red}Tank {default}— Kuollut. {olive}Etäisyydet lasketaan uudelleen{default}!"
+		"fi"		"{red}Tank {default}— Kuollut. {olive}Matkapisteitä kertyy taas{default}!"
 	}
 
 	"saferoom"
 	{
-		"fi"		"{red}Selviytyjät pääsivät turvahuoneeseen{default}. {olive}Etäisyydet lasketaan uudelleen{default}!"
+		"fi"		"{red}Selviytyjät pääsivät turvahuoneeseen{default}. {olive}Matkapisteitä kertyy taas{default}!"
 	}
 }

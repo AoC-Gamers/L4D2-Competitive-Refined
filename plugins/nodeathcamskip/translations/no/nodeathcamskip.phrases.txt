@@ -3,6 +3,6 @@
 	"WarnExploiting"
 	{
 		"#format"	"{1:N}"
-		"no"		"{red}[{default}Exploit{red}] {olive}{1} {default}— Forsøk å hoppe over ventetiden etter døden."
+		"no"		"{red}[{default}Exploit{red}] {olive}{1} {default}— Forsøk på å hoppe over ventetiden etter døden."
 	}
 }

@@ -7,16 +7,16 @@
 
 	"freeze"
 	{
-		"vi"		"{red}Tank {default}— Đã xuất hiện. {olive}Điểm số khoảng cách tạm dừng{default}!"
+		"vi"		"{red}Tank {default}— Đã xuất hiện. {olive}Tạm ngừng tính điểm quãng đường{default}!"
 	}
 
 	"unfreeze"
 	{
-		"vi"		"{red}Tank {default}— Đã chết. {olive}Đánh giá khoảng cách tiếp tục{default}!"
+		"vi"		"{red}Tank {default}— Đã chết. {olive}Đã tiếp tục tính điểm quãng đường{default}!"
 	}
 
 	"saferoom"
 	{
-		"vi"		"{red}Những người sống sót đã đến phòng an toàn{default}. {olive}Đánh giá khoảng cách tiếp tục{default}!"
+		"vi"		"{red}Phe sống sót đã vào phòng an toàn{default}. {olive}Đã tiếp tục tính điểm quãng đường{default}!"
 	}
 }

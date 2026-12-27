@@ -15,13 +15,13 @@
 	"RestoreRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"cze"		"{default}<{olive}Rates{default}> Obnovte nastavení sítě: {teamcolor}{1}/{2}/{3}"
+		"cze"		"{default}<{olive}Rates{default}> Obnov původní rates: {teamcolor}{1}/{2}/{3}"
 	}
 
 	"RestoreKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"cze"		"Vrátit předchozí sazby. Používejte pouze číslice: {1}/{2}/{3}"
+		"cze"		"Obnov původní rates: {1}/{2}/{3}. Použij jen číslice."
 	}
 
 	"RateList"
@@ -31,37 +31,37 @@
 
 	"InvalidRates"
 	{
-		"cze"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Neplatná nastavení sítě: {teamcolor}%s/%s/%s {olive}%t"
+		"cze"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Nepovolené rates: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"InvalidChange"
 	{
-		"cze"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Neoprávněná změna nastavení sítě během hry: {teamcolor}%s/%s/%s {olive}%t"
+		"cze"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Změna rates během hry: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateSpectator"
 	{
-		"cze"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Diváci (Neplatná nastavení sítě): {teamcolor}%s/%s/%s {olive}%t"
+		"cze"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Divák · Nepovolené rates: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateKick"
 	{
-		"cze"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Odstraněno pro neplatná nastavení sítě: {teamcolor}%s/%s/%s {olive}%t"
+		"cze"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Vyhozen ze serveru · Nepovolené rates: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateChangeKick"
 	{
-		"cze"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Odstraněno pro změnu nastavení sítě: {teamcolor}%s/%s/%s {olive}%t"
+		"cze"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Vyhozen ze serveru · Změna rates během hry: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"BadDigits"
 	{
-		"cze"		"[Invalidní cmd/upd]"
+		"cze"		"[cmd/upd: Neplatné hodnoty]"
 	}
 
 	"LowRates"
 	{
-		"cze"		"[Příliš nízko cmd/update/rate]"
+		"cze"		"[cmd/update/rate: Pod minimem]"
 	}
 
 	"ChangeCount"
@@ -73,24 +73,24 @@
 	"AdjustRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"cze"		"{default}<{olive}Rates{default}> Nastavte síťové sazby nad {olive}{1}/{2}/{3}"
+		"cze"		"{default}<{olive}Rates{default}> Nastav rates na vyšší hodnoty než {olive}{1}/{2}/{3}{default}."
 	}
 
 	"AdjustRatesDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"cze"		"{default}<{olive}Rates{default}> Nastavte síťové sazby nad {olive}{1}/{2}/{3} (Používejte pouze číslice)"
+		"cze"		"{default}<{olive}Rates{default}> Nastav rates na vyšší hodnoty než {olive}{1}/{2}/{3}{default}. Použij jen číslice."
 	}
 
 	"AdjustKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"cze"		"Nastavte síťové sazby nad {1}/{2}/{3}"
+		"cze"		"Nastav rates na vyšší hodnoty než {1}/{2}/{3}."
 	}
 
 	"AdjustKickDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"cze"		"Nastavte síťové sazby nad {1}/{2}/{3} (Používejte pouze číslice)"
+		"cze"		"Nastav rates na vyšší hodnoty než {1}/{2}/{3}. Použij jen číslice."
 	}
 }

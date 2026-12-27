@@ -7,16 +7,16 @@
 
 	"freeze"
 	{
-		"fr"		"{red}Tank {default}— En jeu. {olive}Scoring de la distance en pause{default}!"
+		"fr"		"{red}Tank {default}— En jeu. {olive}Les points de distance sont gelés{default} !"
 	}
 
 	"unfreeze"
 	{
-		"fr"		"{red}Tank {default}— Mort. {olive}La notation des distances reprend{default}!"
+		"fr"		"{red}Tank {default}— Mort. {olive}Les points de distance comptent à nouveau{default} !"
 	}
 
 	"saferoom"
 	{
-		"fr"		"{red}Les survivants ont atteint la chambre sûre{default}. {olive}La notation des distances reprend{default}!"
+		"fr"		"{red}Les survivants ont atteint l’abri{default}. {olive}Les points de distance comptent à nouveau{default} !"
 	}
 }

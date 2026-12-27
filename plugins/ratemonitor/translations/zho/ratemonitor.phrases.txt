@@ -15,7 +15,7 @@
 	"RestoreRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"zho"		"{default}<{olive}Rates{default}> 請恢復原 rates ：{teamcolor}{1}/{2}/{3}{default}"
+		"zho"		"{default}<{olive}Rates{default}> 請恢復原 rates：{teamcolor}{1}/{2}/{3}{default}"
 	}
 
 	"RestoreKick"
@@ -31,27 +31,27 @@
 
 	"InvalidRates"
 	{
-		"zho"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}的 rates 違規: {teamcolor}%s/%s/%s {olive}%t"
+		"zho"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} 的 rates 違規：{teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"InvalidChange"
 	{
-		"zho"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}在比賽中違規修改 rates： {teamcolor}%s/%s/%s {olive}%t"
+		"zho"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}在比賽中違規修改 rates：{teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateSpectator"
 	{
-		"zho"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}因 rates 違規被移至旁觀席: {teamcolor}%s/%s/%s {olive}%t"
+		"zho"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}因 rates 違規被移至旁觀席：{teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateKick"
 	{
-		"zho"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}因 rates 違規被踢出: {teamcolor}%s/%s/%s {olive}%t"
+		"zho"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}因 rates 違規被踢出：{teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateChangeKick"
 	{
-		"zho"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}因違規修改 rates 被踢出: {teamcolor}%s/%s/%s {olive}%t"
+		"zho"		"{default}<{olive}Rates{default}> {teamcolor}%N{default}因違規修改 rates 被踢出：{teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"BadDigits"

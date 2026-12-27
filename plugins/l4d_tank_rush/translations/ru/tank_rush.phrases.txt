@@ -7,16 +7,16 @@
 
 	"freeze"
 	{
-		"ru"		"{red}Tank {default}— В игре. {olive}Отметка за расстояние приостановлена{default}!"
+		"ru"		"{red}Tank {default}— В игре. {olive}Очки за дистанцию заморожены{default}!"
 	}
 
 	"unfreeze"
 	{
-		"ru"		"{red}Tank {default}— Мёртв. {olive}Отметка за расстояние возобновилась{default}!"
+		"ru"		"{red}Tank {default}— Мёртв. {olive}Очки за дистанцию снова начисляются{default}!"
 	}
 
 	"saferoom"
 	{
-		"ru"		"{red}Выжившие добрались до безопасной комнаты{default}. {olive}Отметка за расстояние возобновилась{default}!"
+		"ru"		"{red}Выжившие добрались до убежища{default}. {olive}Очки за дистанцию снова начисляются{default}!"
 	}
 }

@@ -12,62 +12,62 @@
 
 	"ForbidAddons"
 	{
-		"it"		"Aggiunti per i commentatori: {green}Disattivato{default}."
+		"it"		"Add-on per i caster: {green}vietati{default}."
 	}
 
 	"AllowAddons"
 	{
-		"it"		"Aggiunti per i commentatori: {green}Attivo{default}."
+		"it"		"Add-on per i caster: {green}consentiti{default}."
 	}
 
 	"Reconnect"
 	{
-		"it"		"Riconnessione al server in 3 s."
+		"it"		"Ti riconnetterai al server tra 3 secondi."
 	}
 
 	"CasterReconnect"
 	{
-		"it"		"Riconnettersi per applicare le nuove impostazioni per i commentatori."
+		"it"		"Riconnettiti per applicare le impostazioni degli add-on dei caster."
 	}
 
 	"CasterPlay"
 	{
-		"it"		"Lascia il modo commentatore prima di giocare."
+		"it"		"Lascia il ruolo di caster prima di giocare."
 	}
 
 	"UseNoCast"
 	{
-		"it"		"Lasciare il modo commentatore: {green}!uncast{default}"
+		"it"		"Lascia il ruolo di caster: {green}!uncast{default}"
 	}
 
 	"AuthIdError"
 	{
 		"#format"	"{1:s}"
-		"it"		"ID dell'account Steam non valido ({1}). Aspetta che il giocatore finisca la connessione."
+		"it"		"AccountID di Steam non valido ({1}). Aspetta che il giocatore si connetta."
 	}
 
 	"CasterFound"
 	{
 		"#format"	"{1:s}"
-		"it"		"Già registrato come commentatore: {1}"
+		"it"		"Già registrato come caster: {1}"
 	}
 
 	"CasterReg"
 	{
 		"#format"	"{1:s}"
-		"it"		"Registrato come commentatore: {1}"
+		"it"		"Registrato come caster: {1}"
 	}
 
 	"CasterRegFrom"
 	{
 		"#format"	"{1:N}"
-		"it"		"Un amministratore ti ha registrato come commentatore ({1})."
+		"it"		"Un amministratore ti ha registrato come caster ({1})."
 	}
 
 	"CasterRegError"
 	{
 		"#format"	"{1:d}"
-		"it"		"Non è stato possibile registrare questo commentatore (AccountID: {1})."
+		"it"		"Non è stato possibile registrare questo caster (AccountID: {1})."
 	}
 
 	"WhitelistFound"
@@ -79,19 +79,19 @@
 	"WhitelistReg"
 	{
 		"#format"	"{1:s}"
-		"it"		"Aggiunto alla lista dei commentatori autorizzati: {1}"
+		"it"		"Aggiunto alla lista dei caster autorizzati: {1}"
 	}
 
 	"WhitelistRegFrom"
 	{
 		"#format"	"{1:N}"
-		"it"		"Un amministratore ti ha aggiunto alla lista dei commentatori autorizzati ({1})."
+		"it"		"Un amministratore ti ha aggiunto alla lista dei caster autorizzati ({1})."
 	}
 
 	"WhitelistRegError"
 	{
 		"#format"	"{1:d}"
-		"it"		"Non è possibile autorizzare questo commentatore (AccountID: {1})."
+		"it"		"Non è possibile autorizzare questo caster (AccountID: {1})."
 	}
 
 	"MenuPlayersList"
@@ -106,49 +106,49 @@
 
 	"CasterReset"
 	{
-		"it"		"L'elenco dei commentatori è stato cancellato."
+		"it"		"L'elenco dei caster è stato cancellato."
 	}
 
 	"CasterNoFound"
 	{
 		"#format"	"{1:s}"
-		"it"		"Non registrato come commentatore: {1}"
+		"it"		"Non registrato come caster: {1}"
 	}
 
 	"CasterRemove"
 	{
 		"#format"	"{1:s}"
-		"it"		"Eliminato dall'elenco dei commentatori: {1}"
+		"it"		"Eliminato dall'elenco dei caster: {1}"
 	}
 
 	"CasterRemoveFrom"
 	{
 		"#format"	"{1:N}"
-		"it"		"Un amministratore ti ha rimosso dalla lista dei commentatori ({1})."
+		"it"		"Un amministratore ti ha rimosso dalla lista dei caster ({1})."
 	}
 
 	"CasterRemoveError"
 	{
 		"#format"	"{1:d}"
-		"it"		"Non è stato possibile rimuovere questo commentatore (AccountID: {1})."
+		"it"		"Non è stato possibile rimuovere questo caster (AccountID: {1})."
 	}
 
 	"WhitelistNoFound"
 	{
 		"#format"	"{1:s}"
-		"it"		"Non è nella lista dei commentatori autorizzati: {1}"
+		"it"		"Non è nella lista dei caster autorizzati: {1}"
 	}
 
 	"WhitelistRemove"
 	{
 		"#format"	"{1:s}"
-		"it"		"Eliminato dall'elenco dei commentatori autorizzati: {1}"
+		"it"		"Eliminato dall'elenco dei caster autorizzati: {1}"
 	}
 
 	"WhitelistRemoveFrom"
 	{
 		"#format"	"{1:N}"
-		"it"		"Un amministratore ti ha rimosso dalla lista dei commentatori autorizzati ({1})."
+		"it"		"Un amministratore ti ha rimosso dalla lista dei caster autorizzati ({1})."
 	}
 
 	"WhitelistRemoveError"
@@ -159,7 +159,7 @@
 
 	"MenuCastersList"
 	{
-		"it"		"Selezionare un commentatore da rimuovere:"
+		"it"		"Selezionare un caster da rimuovere:"
 	}
 
 	"MenuWhitelistList"
@@ -174,47 +174,47 @@
 
 	"WhitelistReset"
 	{
-		"it"		"La lista dei commentatori autorizzati è stata cancellata."
+		"it"		"La lista dei caster autorizzati è stata cancellata."
 	}
 
 	"SelfRegNoAdmin"
 	{
-		"it"		"Solo gli amministratori possono registrare altri giocatori come commentatori."
+		"it"		"Solo gli amministratori possono registrare altri giocatori come caster."
 	}
 
 	"SelfRegDisabled"
 	{
-		"it"		"I commentatori non possono registrarsi."
+		"it"		"La registrazione autonoma come caster è disattivata."
 	}
 
 	"WhitelistEmpty"
 	{
-		"it"		"L'elenco dei commentatori autorizzati è vuoto. Contatta un amministratore per registrarti."
+		"it"		"La lista dei caster autorizzati è vuota. Contatta un admin."
 	}
 
 	"SelfRegWhitelistNotFound"
 	{
-		"it"		"Solo i commentatori autorizzati possono registrarsi. Contatta un amministratore."
+		"it"		"Devi essere nella lista dei caster autorizzati. Contatta un admin."
 	}
 
 	"SelfRegCasterFound"
 	{
-		"it"		"Sei già registrato come commentatore."
+		"it"		"Sei già registrato come caster."
 	}
 
 	"SelfRegSuccess"
 	{
-		"it"		"Sei stato registrato come commentatore."
+		"it"		"Sei stato registrato come caster."
 	}
 
 	"CasterEmpty"
 	{
-		"it"		"La lista dei commentatori è vuota."
+		"it"		"La lista dei caster è vuota."
 	}
 
 	"UnRegCasterNonAdmin"
 	{
-		"it"		"Solo gli amministratori possono rimuovere altri commentatori. Lasciare il modo commentatore: !uncast"
+		"it"		"Solo gli admin possono rimuovere altri caster. Lascia il ruolo di caster: {green}!uncast{default} (senza argomenti)"
 	}
 
 	"KickSpecsAdmin"
@@ -230,7 +230,7 @@
 
 	"KickSpecsVoteSpec"
 	{
-		"it"		"Gli spettatori non possono votare per rimuovere altri spettatrici."
+		"it"		"Gli spettatori non possono avviare un voto per espellere altri spettatori."
 	}
 
 	"VoteInProgress"
@@ -241,12 +241,12 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"it"		"Tempo fino al prossimo voto: {1} s."
+		"it"		"Prossima votazione tra {blue}{1}{default} s."
 	}
 
 	"KickSpecsVoteTitle"
 	{
-		"it"		"Rimuovi tutti gli spettatori senza immunità di amministratore, commentatore o spettatore?"
+		"it"		"Rimuovi tutti gli spettatori senza immunità di amministratore, caster o spettatore?"
 	}
 
 	"KickSpecsVoteSuccess"
@@ -261,12 +261,12 @@
 
 	"MenuActive"
 	{
-		"it"		"Commentatori attivi"
+		"it"		"Caster attivi"
 	}
 
 	"MenuAllowed"
 	{
-		"it"		"Commenti autorizzati"
+		"it"		"Caster autorizzati"
 	}
 
 	"MenuRegister"

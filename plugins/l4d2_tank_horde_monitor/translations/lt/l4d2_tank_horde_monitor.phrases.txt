@@ -7,17 +7,17 @@
 
 	"TankPlay"
 	{
-		"lt"		"Tank — {blue}Orda sustojo{default}. Atstumas iki būrio sugrįžimo: {blue}%0.1f%%{default}."
+		"lt"		"Tank — {blue}Banga pristabdyta{default}. Banga grįš pasistūmėjus dar {blue}%0.1f%%{default}."
 	}
 
 	"UntilHordeStarts"
 	{
-		"lt"		"Atstumas iki ordos pradžios: {blue}%0.1f%%{default}…"
+		"lt"		"Banga grįš pasistūmėjus dar {blue}%0.1f%%{default}."
 	}
 
 	"HordeResumed"
 	{
-		"lt"		"{blue}Hordos sugrįžo{default} ({green}%i%%{default}). Prasidedant jis stipresnis."
+		"lt"		"Banga grįžo {green}%i%%{default} stiprumu. Kuo toliau eisite, tuo ji stiprės."
 	}
 
 	"HordeStrength"

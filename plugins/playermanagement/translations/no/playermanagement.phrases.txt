@@ -12,7 +12,7 @@
 
 	"NoSnoop"
 	{
-		"no"		"Tank — {red}Ikke spionere på det andre laget{default}!"
+		"no"		"{red}Du kan ikke bli tilskuer mens Tank er i spill{default}!"
 	}
 
 	"BecomeSpectator"
@@ -22,7 +22,7 @@
 
 	"WhileCapped"
 	{
-		"no"		"{red}Du kan ikke bytte til tilskuermodus mens du er festet{default}!"
+		"no"		"{red}Du kan ikke bli tilskuer mens en spesialinfisert holder deg fast{default}!"
 	}
 
 	"FixBot"

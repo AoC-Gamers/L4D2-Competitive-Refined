@@ -114,7 +114,7 @@
 
 	"TeamWiped"
 	{
-		"no"		"{olive}Laget eliminert{default}"
+		"no"		"{olive}Wipe{default}"
 	}
 
 	"BonusDepleted"

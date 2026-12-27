@@ -22,7 +22,7 @@
 
 	"PauseDelay"
 	{
-		"vi"		"{blue}TẠM DỪNG{default}: {olive}%d"
+		"vi"		"{blue}Tạm dừng sau{default} {olive}%d{default} giây"
 	}
 
 	"ServerPaused"
@@ -192,7 +192,7 @@
 
 	"CountdownReadyDelay"
 	{
-		"vi"		"{blue}Tiếp tục sau{default}: {olive}%d{default}…"
+		"vi"		"{blue}Tiếp tục sau{default} {olive}%d{default} giây…"
 	}
 
 	"CountdownCancelled"
@@ -207,7 +207,7 @@
 
 	"CallvoteNoExploit"
 	{
-		"vi"		"Chờ vài giây trước khi bỏ phiếu."
+		"vi"		"Bạn vừa đổi đội. Hãy chờ vài giây trước khi bỏ phiếu."
 	}
 
 	"CallvoteCannotTargetAdmin"

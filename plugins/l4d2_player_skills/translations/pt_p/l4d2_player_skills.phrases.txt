@@ -379,13 +379,13 @@
 	"SmokerSpecialPinClearShot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"pt_p"		"{olive}{1}{blue} {green}atirou{blue} na língua de {olive}{2}{blue} e salvou {olive}{3}{blue}."
+		"pt_p"		"{olive}{1}{blue} {green}cortou a tiro{blue} a língua de {olive}{2}{blue} e libertou {olive}{3}{blue}."
 	}
 
 	"SmokerSpecialPinClearCut"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"pt_p"		"{olive}{1}{blue} {green}cortou{blue} a língua de {olive}{2}{blue} e salvou {olive}{3}{blue}."
+		"pt_p"		"{olive}{1}{blue} {green}cortou{blue} a língua de {olive}{2}{blue} e libertou {olive}{3}{blue}."
 	}
 
 	"SmokerTongueCut"
@@ -878,7 +878,7 @@
 
 	"InfectedSkills"
 	{
-		"pt_p"		"Jogadas -- Infectados"
+		"pt_p"		"Jogadas -- Infetados"
 	}
 
 	"SkillsModeContext"

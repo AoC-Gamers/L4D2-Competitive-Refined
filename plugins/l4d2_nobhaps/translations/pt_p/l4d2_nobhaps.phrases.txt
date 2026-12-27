@@ -2,28 +2,28 @@
 {
 	"BhopAll"
 	{
-		"pt_p"		"Bhop liberado para todos!"
+		"pt_p"		"Todos podem fazer bhop!"
 	}
 
 	"SurvivorsAllowed"
 	{
-		"pt_p"		"Bhop liberado para sobreviventes!"
+		"pt_p"		"Os sobreviventes podem fazer bhop!"
 	}
 
 	"SurvivorsBlocked"
 	{
-		"pt_p"		"Bhop bloqueado para sobreviventes!"
+		"pt_p"		"Os sobreviventes não podem fazer bhop!"
 	}
 
 	"InfectedAllowed"
 	{
 		"#format"	"{1:s}"
-		"pt_p"		"[Infectados] Bhop liberado para {1}!"
+		"pt_p"		"[Infetados] Bhop permitido para {1}!"
 	}
 
 	"InfectedBlocked"
 	{
 		"#format"	"{1:s}"
-		"pt_p"		"[Infectados] Bhop bloqueado para {1}!"
+		"pt_p"		"[Infetados] Bhop bloqueado para {1}!"
 	}
 }

@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"las"		"¡Empezó una {blue}horda limitada{default} de {olive}%i{default} comunes! Puedes avanzar o esperar a que termine."
+		"las"		"¡Empezó una {blue}horda limitada{default} de {olive}%i{default} comunes! Pueden avanzar o esperar a que termine."
 	}
 }

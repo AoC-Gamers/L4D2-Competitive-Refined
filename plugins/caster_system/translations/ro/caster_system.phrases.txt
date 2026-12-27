@@ -12,32 +12,32 @@
 
 	"ForbidAddons"
 	{
-		"ro"		"Adaosuri pentru comentatori: {green}Dezactivat{default}."
+		"ro"		"Extensii pentru comentatori: {green}interzise{default}."
 	}
 
 	"AllowAddons"
 	{
-		"ro"		"Adaosuri pentru comentatori: {green}Activat{default}."
+		"ro"		"Extensii pentru comentatori: {green}permise{default}."
 	}
 
 	"Reconnect"
 	{
-		"ro"		"Conectarea la server în 3 s."
+		"ro"		"Te vei reconecta la server în 3 secunde."
 	}
 
 	"CasterReconnect"
 	{
-		"ro"		"Reconectează pentru a aplica noile setări pentru comentatori."
+		"ro"		"Reconectează-te pentru a aplica setările extensiilor pentru comentatori."
 	}
 
 	"CasterPlay"
 	{
-		"ro"		"Lăsaţi modul de comentator înainte de a juca."
+		"ro"		"Renunță la rolul de comentator înainte de a juca."
 	}
 
 	"UseNoCast"
 	{
-		"ro"		"Lăsaţi modul comentator: {green}!uncast{default}"
+		"ro"		"Renunță la rolul de comentator: {green}!uncast{default}"
 	}
 
 	"AuthIdError"
@@ -184,17 +184,17 @@
 
 	"SelfRegDisabled"
 	{
-		"ro"		"Comentatorii nu se pot înregistra singuri."
+		"ro"		"Înregistrarea pe cont propriu ca comentator este dezactivată."
 	}
 
 	"WhitelistEmpty"
 	{
-		"ro"		"Lista de comentatori autorizați este goală. Contactați un administrator pentru a vă înregistra."
+		"ro"		"Lista comentatorilor autorizați este goală. Contactează un administrator."
 	}
 
 	"SelfRegWhitelistNotFound"
 	{
-		"ro"		"Numai comentatorii autorizaţi se pot înregistra."
+		"ro"		"Trebuie să fii pe lista comentatorilor autorizați. Contactează un administrator."
 	}
 
 	"SelfRegCasterFound"
@@ -214,7 +214,7 @@
 
 	"UnRegCasterNonAdmin"
 	{
-		"ro"		"Numai administratorii pot elimina comentatorii. Lăsaţi modul comentator: !uncast"
+		"ro"		"Doar administratorii pot elimina alți comentatori. Renunță la rolul de comentator: {green}!uncast{default} (fără argumente)"
 	}
 
 	"KickSpecsAdmin"
@@ -230,7 +230,7 @@
 
 	"KickSpecsVoteSpec"
 	{
-		"ro"		"Spectatorii nu pot vota pentru eliminarea altor spectatori."
+		"ro"		"Spectatorii nu pot iniția un vot pentru eliminarea altor spectatori."
 	}
 
 	"VoteInProgress"
@@ -241,7 +241,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"ro"		"Timp până la următorul vot: {1} s."
+		"ro"		"Următorul vot în {blue}{1}{default} s."
 	}
 
 	"KickSpecsVoteTitle"

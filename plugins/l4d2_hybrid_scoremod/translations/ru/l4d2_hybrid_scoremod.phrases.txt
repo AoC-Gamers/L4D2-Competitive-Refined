@@ -114,7 +114,7 @@
 
 	"TeamWiped"
 	{
-		"ru"		"{olive}Команда исключена{default}"
+		"ru"		"{olive}Wipe{default}"
 	}
 
 	"BonusDepleted"

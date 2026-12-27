@@ -7,12 +7,12 @@
 
 	"Refilled"
 	{
-		"fi"		"{default}({green}%N{default}) {olive}Hallinta {red}100％"
+		"fi"		"{default}({green}%N{default}) {olive}Hallintamittari on taas täynnä{default}."
 	}
 
 	"RefilledBot"
 	{
-		"fi"		"{olive}Hallinta {red}100％"
+		"fi"		"{olive}Hallintamittari on taas täynnä{default}."
 	}
 
 	"TagSelection"
@@ -22,12 +22,12 @@
 
 	"YouBecomeTank"
 	{
-		"fi"		"{green}Seuraava {default}({red}Tank{default}): Sinä!"
+		"fi"		"{green}Sinusta tulee {red}Tank{default}!"
 	}
 
 	"BecomeTank"
 	{
-		"fi"		"{red}Tank {default}— Seuraava: {olive}%N{default}!"
+		"fi"		"{olive}%N {default}pelaa seuraavana {red}Tankina{default}!"
 	}
 
 	"TagControl"
@@ -37,16 +37,16 @@
 
 	"InvalidTarget"
 	{
-		"fi"		"{default}Tank — Siirto epäonnistui"
+		"fi"		"{default}Et voi antaa Tankia tälle pelaajalle."
 	}
 
 	"NoInfected"
 	{
-		"fi"		"{olive}%N {default}— Siirto ✗ (Tarvitaan tiimiä: Tartunnan saaneet) (Tank)."
+		"fi"		"{olive}%N {default}ei pelaa tartunnan saaneiden puolella eikä voi saada Tankia."
 	}
 
 	"HintText"
 	{
-		"fi"		"Hallinta: 100％"
+		"fi"		"Hallintamittari on taas täynnä"
 	}
 }

@@ -24,7 +24,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"nl"		"[{olive}Readyup{default}] Tot de volgende stemming: {blue}{1} s{default}."
+		"nl"		"{blue}[{default}ReadyUp{blue}] {default}Volgende stemming over {blue}{1}{default} s."
 	}
 
 	"Player marked unready"
@@ -53,7 +53,7 @@
 
 	"HintReady"
 	{
-		"nl"		"Je bent klaar.\nNiet klaar: !unready / F2"
+		"nl"		"Je bent klaar.\nAnnuleren: !unready / F2"
 	}
 
 	"HintUnready"
@@ -69,7 +69,7 @@
 	"LiveCountdown"
 	{
 		"#format"	"{1:d}"
-		"nl"		"Start over: {1}\nAnnuleren: !unready / F2"
+		"nl"		"Start over {1} s\nAnnuleren: !unready / F2"
 	}
 
 	"LiveCountdownCancelled"
@@ -90,7 +90,7 @@
 	"AutoStartCountdown"
 	{
 		"#format"	"{1:d}"
-		"nl"		"Start over: {1}"
+		"nl"		"Start over {1} s"
 	}
 
 	"AutoStartWaiting"

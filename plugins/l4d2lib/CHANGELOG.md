@@ -1,5 +1,9 @@
 # L4D2Lib changelog
 
+## 3.4.11 — 2026-12-26
+
+- Use natural Traditional Chinese labels for map point types. Install the updated phrase files with the plugin.
+
 ## 3.4.10 — 2026-12-26
 
 - Add 27 languages for all 9 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

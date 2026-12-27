@@ -12,32 +12,32 @@
 
 	"ForbidAddons"
 	{
-		"no"		"Tillegg for kommentatorer: {green}Av{default}."
+		"no"		"Tillegg for castere: {green}forbudt{default}."
 	}
 
 	"AllowAddons"
 	{
-		"no"		"Tillegg for kommentatorer: {green}På{default}."
+		"no"		"Tillegg for castere: {green}tillatt{default}."
 	}
 
 	"Reconnect"
 	{
-		"no"		"Å koble til serveren i 3 s."
+		"no"		"Du kobles til igjen om 3 sekunder."
 	}
 
 	"CasterReconnect"
 	{
-		"no"		"Koble igjen for å bruke de nye innstillingene for kommentatorer."
+		"no"		"Koble til på nytt for å bruke innstillingene for caster-tillegg."
 	}
 
 	"CasterPlay"
 	{
-		"no"		"Forlat kommentatormodus før du spiller."
+		"no"		"Meld deg av som caster før du spiller."
 	}
 
 	"UseNoCast"
 	{
-		"no"		"Forlat kommentatormodus: {green}!uncast{default}"
+		"no"		"Meld deg av som caster: {green}!uncast{default}"
 	}
 
 	"AuthIdError"
@@ -184,17 +184,17 @@
 
 	"SelfRegDisabled"
 	{
-		"no"		"Kommentatorer kan ikke registrere seg."
+		"no"		"Det er ikke mulig å melde seg på som caster selv."
 	}
 
 	"WhitelistEmpty"
 	{
-		"no"		"Listen over autoriserte kommentatorer er tom. Kontakt en administrator for å registrere deg."
+		"no"		"Listen over godkjente castere er tom. Kontakt en administrator."
 	}
 
 	"SelfRegWhitelistNotFound"
 	{
-		"no"		"Bare autoriserte kommentatorer kan registrere seg."
+		"no"		"Du må stå på listen over godkjente castere. Kontakt en administrator."
 	}
 
 	"SelfRegCasterFound"
@@ -214,7 +214,7 @@
 
 	"UnRegCasterNonAdmin"
 	{
-		"no"		"Bare administratorer kan fjerne andre kommentatorer. Forlat kommentatormodus: !uncast"
+		"no"		"Bare administratorer kan melde av andre castere. Meld deg av som caster: {green}!uncast{default} (uten argumenter)"
 	}
 
 	"KickSpecsAdmin"
@@ -230,7 +230,7 @@
 
 	"KickSpecsVoteSpec"
 	{
-		"no"		"Tilskuere kan ikke stemme for å fjerne andre tilskuere."
+		"no"		"Tilskuere kan ikke starte en avstemning om å kaste ut andre tilskuere."
 	}
 
 	"VoteInProgress"
@@ -241,7 +241,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"no"		"Tid til neste avstemning: {1} s."
+		"no"		"Neste avstemning om {blue}{1}{default} sek."
 	}
 
 	"KickSpecsVoteTitle"
@@ -261,12 +261,12 @@
 
 	"MenuActive"
 	{
-		"no"		"Aktive kommentatorer"
+		"no"		"Aktive castere"
 	}
 
 	"MenuAllowed"
 	{
-		"no"		"Autoriserte kommentatorer"
+		"no"		"Godkjente castere"
 	}
 
 	"MenuRegister"

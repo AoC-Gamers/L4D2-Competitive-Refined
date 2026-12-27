@@ -64,7 +64,7 @@
 
 	"ConsoleNotInTeam"
 	{
-		"da"		"Nødvendigt team: Overlevende."
+		"da"		"Spilleren skal være på de overlevendes hold."
 	}
 
 	"ConsoleAddedItem"

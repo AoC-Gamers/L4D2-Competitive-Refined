@@ -7,16 +7,16 @@
 
 	"freeze"
 	{
-		"lv"		"{red}Tank {default}— Parādījās. {olive}Distance scoring pausta{default}!"
+		"lv"		"{red}Tank {default}— Parādījās. {olive}Punktus par distanci vairs nepiešķir{default}!"
 	}
 
 	"unfreeze"
 	{
-		"lv"		"{red}Tank {default}— Miris. {olive}Atkārtotas distances vērtēšanas{default}!"
+		"lv"		"{red}Tank {default}— Miris. {olive}Atkal piešķir punktus par distanci{default}!"
 	}
 
 	"saferoom"
 	{
-		"lv"		"{red}Izdzīvojuši sasniedza drošu telpu{default}. {olive}Atkārtotas distances vērtēšanas{default}!"
+		"lv"		"{red}Izdzīvojušie sasniedza patvertni{default}. {olive}Atkal piešķir punktus par distanci{default}!"
 	}
 }

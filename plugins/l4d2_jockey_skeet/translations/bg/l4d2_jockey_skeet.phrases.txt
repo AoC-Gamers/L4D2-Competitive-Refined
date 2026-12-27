@@ -3,18 +3,18 @@
 	"JockeyVictim"
 	{
 		"#format"	"{1:N}"
-		"bg"		"{green}★★{default} {olive}{1}{default} → {blue}Skeet{default} → Ти"
+		"bg"		"{green}★★{default} {olive}{1}{default} ти направи {blue}Skeet{default}."
 	}
 
 	"JockeyAttacker"
 	{
 		"#format"	"{1:N}"
-		"bg"		"{green}★★{default} Ти → {blue}Skeet{default} → Jockey ({olive}{1}{default})"
+		"bg"		"{green}★★{default} Направи {blue}Skeet{default} на Jockey на {olive}{1}{default}."
 	}
 
 	"JockeyWitness"
 	{
 		"#format"	"{1:N},{2:N}"
-		"bg"		"{green}★★{default} Jockey ({olive}{1}{default}) ← {blue}Skeet{default} ← {olive}{2}{default}"
+		"bg"		"{green}★★{default} {olive}{2}{default} направи {blue}Skeet{default} на Jockey на {olive}{1}{default}."
 	}
 }

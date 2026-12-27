@@ -12,7 +12,7 @@
 
 	"NoSnoop"
 	{
-		"da"		"Tank — {red}Du skal ikke spionere på det andet hold{default}!"
+		"da"		"{red}Du kan ikke gå i tilskuertilstand, mens en Tank er i spil{default}!"
 	}
 
 	"BecomeSpectator"
@@ -22,7 +22,7 @@
 
 	"WhileCapped"
 	{
-		"da"		"{red}Du kan ikke skifte til tilskuertilstand, mens du er fastlåst{default}!"
+		"da"		"{red}Du kan ikke blive tilskuer, mens en specialinficeret holder dig fast{default}!"
 	}
 
 	"FixBot"

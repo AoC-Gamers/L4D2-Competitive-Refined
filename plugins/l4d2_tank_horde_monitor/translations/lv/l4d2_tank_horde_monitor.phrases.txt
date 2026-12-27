@@ -7,17 +7,17 @@
 
 	"TankPlay"
 	{
-		"lv"		"Tank — {blue}Horde pārtraukta{default}. Distance līdz horda atgriežas: {blue}%0.1f%%{default}."
+		"lv"		"Tank — {blue}Bars uz laiku apturēts{default}. Bars atgriezīsies, kad pavirzīsieties vēl par {blue}%0.1f%%{default}."
 	}
 
 	"UntilHordeStarts"
 	{
-		"lv"		"Distance līdz horde sāk: {blue}%0.1f%%{default}…"
+		"lv"		"Bars atgriezīsies, kad pavirzīsieties vēl par {blue}%0.1f%%{default}."
 	}
 
 	"HordeResumed"
 	{
-		"lv"		"{blue}Horda ir atgriezies{default} ({green}%i%%{default}). Turpinājums padara to spēcīgāku."
+		"lv"		"Bars ir atgriezies ar {green}%i%%{default} spēku. Jo tālāk virzīsieties, jo spēcīgāks tas kļūs."
 	}
 
 	"HordeStrength"

@@ -58,17 +58,17 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"it"		"sm_stats_utils - Molotov / Bile / Pipe."
+		"it"		"sm_stats_utils - Round · Lanci (Molotov, Bile, Pipe Bomb)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"it"		"sm_stats_items - Round · Oggetto."
+		"it"		"sm_stats_items - Round · Consumabili (Pills, Adrenaline, Kits, Defib)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"it"		"sm_stats_support - Supporto di squadra in questo round."
+		"it"		"sm_stats_support - Round · Supporto."
 	}
 
 	"HelpCommandMVPScavenge"
@@ -78,12 +78,12 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"it"		"sm_stats_infect - SI · Pins / Support."
+		"it"		"sm_stats_infect - Metà · SI (Pins, Supporto)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"it"		"sm_stats_tank - Tank · Danni, Tempo."
+		"it"		"sm_stats_tank - Metà · Tank (Danni, Tempo)."
 	}
 
 	"HelpCommandMVPHelp"
@@ -177,67 +177,67 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"it"		"{1} - Campaign -- Tentativi {2} -- {3}"
+		"it"		"{1} - Campagna · Riepilogo per round -- Tentativo {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"it"		"{1} - Campaign -- Tentativi {2} -- Tutte le mappe"
+		"it"		"{1} - Campagna · Riepilogo per round -- Tentativo {2} -- Tutte le mappe"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"it"		"{1} - Round · Abilità -- Serie {2} -- {3}"
+		"it"		"{1} - Riepilogo per round -- Serie {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"it"		"{1} - Round · Abilità -- Serie {2} -- Tutte le mappe"
+		"it"		"{1} - Riepilogo per round -- Serie {2} -- Tutte le mappe"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"it"		"{1} - Scavenge · Tempo -- Match {2} -- {3}"
+		"it"		"{1} - Scavenge · Metà -- Partita {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"it"		"{1} - Scavenge · Tempo -- Match {2} -- Tutte le mappe"
+		"it"		"{1} - Scavenge · Metà -- Partita {2} -- Tutte le mappe"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"it"		"{1} - Survival · Tentativi · Abilità -- Set {2} -- {3}"
+		"it"		"{1} - Survival · Tentativo -- Serie {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"it"		"{1} - Survival · Tentativi · Abilità -- Set {2} -- Tutte le mappe"
+		"it"		"{1} - Survival · Tentativo -- Serie {2} -- Tutte le mappe"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"it"		"{1} - Round · Abilità -- Sessione {2} -- {3}"
+		"it"		"{1} - Riepilogo per round -- Sessione {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"it"		"{1} - Round · Abilità -- Sessione {2} -- Tutte le mappe"
+		"it"		"{1} - Riepilogo per round -- Sessione {2} -- Tutte le mappe"
 	}
 
 	"HistorySummaryCampaign"
 	{
 		"#format"	"{1:d}"
-		"it"		"Partecipazioni alle campagne: {1}"
+		"it"		"Campagna · Voci: {1}"
 	}
 
 	"HistorySummarySeries"
@@ -249,19 +249,19 @@
 	"HistorySummaryScavenge"
 	{
 		"#format"	"{1:d}"
-		"it"		"Scavenge · Metà giocata: {1}"
+		"it"		"Scavenge · Metà: {1}"
 	}
 
 	"HistorySummarySurvival"
 	{
 		"#format"	"{1:d},{2:s}"
-		"it"		"Survival · Tentativi: {1} | Il momento migliore: {2}"
+		"it"		"Survival · Tentativo: {1} | Tempo migliore: {2}"
 	}
 
 	"HistorySummaryGeneric"
 	{
 		"#format"	"{1:d}"
-		"it"		"Introduzioni della storia: {1}"
+		"it"		"Voci: {1}"
 	}
 
 	"HistoryCampaignScore"
@@ -356,7 +356,7 @@
 	"PanelTitleSupportStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"it"		"{1} - Sostegno -- Round {2}"
+		"it"		"{1} - Supporto -- Round {2}"
 	}
 
 	"PanelTitleScavengeStats"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"it"		"Totali: Lanci {1} | Zombi incendiati {2}"
+		"it"		"Totali · Lanci: {1} | Zombi incendiati {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"it"		"Totali: Lanci {1} | Giocatori · Bile {2} | Tank · Bile {3}"
+		"it"		"Totali · Lanci: {1} | Giocatori · Bile {2} | Tank · Bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"it"		"Totali: Lanci {1}"
+		"it"		"Totali · Lanci: {1}"
 	}
 
 	"PanelTotalsConsumables"

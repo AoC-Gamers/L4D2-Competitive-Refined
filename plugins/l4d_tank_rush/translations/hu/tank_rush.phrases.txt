@@ -7,16 +7,16 @@
 
 	"freeze"
 	{
-		"hu"		"{red}Tank {default}— Megjelent. {olive}A távolság mérése leállt{default}!"
+		"hu"		"{red}Tank {default}— Megjelent. {olive}A távolságért most nem jár pont{default}!"
 	}
 
 	"unfreeze"
 	{
-		"hu"		"{red}Tank {default}— Halott. {olive}Visszatértek a távolsági pontszámokra{default}!"
+		"hu"		"{red}Tank {default}— Halott. {olive}A távolságért újra jár pont{default}!"
 	}
 
 	"saferoom"
 	{
-		"hu"		"{red}A túlélők a biztonsági szobába érkeztek{default}. {olive}Visszatértek a távolsági pontszámokra{default}!"
+		"hu"		"{red}A túlélők elérték a menedéket{default}. {olive}A távolságért újra jár pont{default}!"
 	}
 }

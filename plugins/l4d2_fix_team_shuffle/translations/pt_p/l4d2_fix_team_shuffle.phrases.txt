@@ -22,7 +22,7 @@
 
 	"WaitingForInfectedList"
 	{
-		"pt_p"		"Faltam {red}infectados{default}: {red}%s{default}."
+		"pt_p"		"Faltam {red}infetados{default}: {red}%s{default}."
 	}
 
 	"MissingSurvivorsAfterOrganization"
@@ -32,6 +32,6 @@
 
 	"MissingInfectedAfterOrganization"
 	{
-		"pt_p"		"Após a divisão faltam {red}infectados{default}: {red}%s{default}."
+		"pt_p"		"Após a divisão faltam {red}infetados{default}: {red}%s{default}."
 	}
 }

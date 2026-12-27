@@ -22,12 +22,12 @@
 
 	"ShowInfected"
 	{
-		"pt_p"		"Consulta a lista de infectados na consola"
+		"pt_p"		"Consulta a lista de infetados na consola"
 	}
 
 	"InfectedInfo"
 	{
-		"pt_p"		"Infectados disponíveis:"
+		"pt_p"		"Infetados disponíveis:"
 	}
 
 	"AddLife"
@@ -91,6 +91,6 @@
 
 	"SpawnClass"
 	{
-		"pt_p"		"<infectado>"
+		"pt_p"		"<infetado>"
 	}
 }

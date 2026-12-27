@@ -12,32 +12,32 @@
 
 	"ForbidAddons"
 	{
-		"lv"		"Komentētāju papildinājumi: {green}Izslēgts{default}."
+		"lv"		"Komentētāju papildinājumi: {green}aizliegti{default}."
 	}
 
 	"AllowAddons"
 	{
-		"lv"		"Komentētāju papildinājumi: {green}Ieslēgts{default}."
+		"lv"		"Komentētāju papildinājumi: {green}atļauti{default}."
 	}
 
 	"Reconnect"
 	{
-		"lv"		"Savienošanās ar serveri 3 s."
+		"lv"		"Pēc 3 sekundēm atkal pievienosies serverim."
 	}
 
 	"CasterReconnect"
 	{
-		"lv"		"Atjaunot pieslēgumu, lai piemērotu jaunus komentētāju iestatījumus."
+		"lv"		"Pievienojies vēlreiz, lai piemērotu komentētāju papildinājumu iestatījumus."
 	}
 
 	"CasterPlay"
 	{
-		"lv"		"Pirms atskaites izlasiet komentētāja režīmu."
+		"lv"		"Pirms spēles atsakies no komentētāja lomas."
 	}
 
 	"UseNoCast"
 	{
-		"lv"		"Atstājiet komentētāja režīmu: {green}!uncast{default}"
+		"lv"		"Atteikties no komentētāja lomas: {green}!uncast{default}"
 	}
 
 	"AuthIdError"
@@ -184,17 +184,17 @@
 
 	"SelfRegDisabled"
 	{
-		"lv"		"Komentētāji nevar reģistrēties."
+		"lv"		"Patstāvīga reģistrēšanās par komentētāju ir atspējota."
 	}
 
 	"WhitelistEmpty"
 	{
-		"lv"		"Atļaujošu komentētāju saraksts ir tukšs."
+		"lv"		"Atļauto komentētāju saraksts ir tukšs. Sazinies ar administratoru."
 	}
 
 	"SelfRegWhitelistNotFound"
 	{
-		"lv"		"Tikai pilnvaroti komentētāji var reģistrēties."
+		"lv"		"Tev jābūt atļauto komentētāju sarakstā. Sazinies ar administratoru."
 	}
 
 	"SelfRegCasterFound"
@@ -214,7 +214,7 @@
 
 	"UnRegCasterNonAdmin"
 	{
-		"lv"		"Tikai administratori var izņemt citus komentārus. Atstājiet komentētāja režīmu: !uncast"
+		"lv"		"Tikai administratori var noņemt citus komentētājus. Atteikties no komentētāja lomas: {green}!uncast{default} (bez parametriem)"
 	}
 
 	"KickSpecsAdmin"
@@ -230,7 +230,7 @@
 
 	"KickSpecsVoteSpec"
 	{
-		"lv"		"Skatītāji nevar balsot par citu skatītāju izņemšanu."
+		"lv"		"Skatītāji nevar sākt balsojumu par citu skatītāju izmešanu."
 	}
 
 	"VoteInProgress"
@@ -241,7 +241,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"lv"		"Laiks līdz nākamajam balsojumam: {1} s."
+		"lv"		"Nākamais balsojums pēc {blue}{1}{default} s."
 	}
 
 	"KickSpecsVoteTitle"
@@ -261,12 +261,12 @@
 
 	"MenuActive"
 	{
-		"lv"		"Aktīvi komentētāji"
+		"lv"		"Aktīvie komentētāji"
 	}
 
 	"MenuAllowed"
 	{
-		"lv"		"Autorisēti komentētāji"
+		"lv"		"Atļautie komentētāji"
 	}
 
 	"MenuRegister"

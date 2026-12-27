@@ -16,7 +16,7 @@ public Plugin myinfo =
 	name		= "Player Management Plugin",
 	author		= "CanadaRox",
 	description = "Player management!  Swap players/teams and spectate!",
-	version		= "7.1.9",
+	version		= "7.1.10",
 	url			= ""
 };
 

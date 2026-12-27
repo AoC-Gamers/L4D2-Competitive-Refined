@@ -7,12 +7,12 @@
 
 	"Refilled"
 	{
-		"vi"		"{default}({green}%N{default}) {olive}Điều khiển {red}100％"
+		"vi"		"{default}({green}%N{default}) {olive}Thanh kiểm soát đã đầy trở lại{default}."
 	}
 
 	"RefilledBot"
 	{
-		"vi"		"{olive}Điều khiển {red}100％"
+		"vi"		"{olive}Thanh kiểm soát đã đầy trở lại{default}."
 	}
 
 	"TagSelection"
@@ -22,12 +22,12 @@
 
 	"YouBecomeTank"
 	{
-		"vi"		"{green}Tiếp theo {default}({red}Tank{default}): Bạn!"
+		"vi"		"{green}Bạn sẽ chơi {red}Tank{default}!"
 	}
 
 	"BecomeTank"
 	{
-		"vi"		"{red}Tank {default}— Tiếp theo: {olive}%N{default}!"
+		"vi"		"{olive}%N {default}sẽ chơi {red}Tank{default}!"
 	}
 
 	"TagControl"
@@ -37,16 +37,16 @@
 
 	"InvalidTarget"
 	{
-		"vi"		"{default}Tank — Chuyển nhượng thất bại"
+		"vi"		"{default}Không thể chuyền Tank cho người chơi này."
 	}
 
 	"NoInfected"
 	{
-		"vi"		"{olive}%N {default}— Chuyển Tank ✗ (Nhóm cần thiết: Phe nhiễm) (Tank)."
+		"vi"		"{olive}%N {default}không ở phe nhiễm nên không thể nhận Tank."
 	}
 
 	"HintText"
 	{
-		"vi"		"Điều khiển: 100％"
+		"vi"		"Thanh kiểm soát đã đầy trở lại"
 	}
 }

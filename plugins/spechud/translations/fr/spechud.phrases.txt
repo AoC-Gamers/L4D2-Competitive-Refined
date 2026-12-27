@@ -203,7 +203,7 @@
 	"Spechud_SurvivorIncap"
 	{
 		"#format"	"{1:s},{2:i},{3:s},{4:s},{5:i}"
-		"fr"		"{1}: <{2}HP@{3}> [{4} {5}]"
+		"fr"		"{1} : <{2} HP · {3}> [{4} {5}]"
 	}
 
 	"Spechud_SurvivorBleeding"
@@ -215,7 +215,7 @@
 	"Spechud_SurvivorBleedingIncap"
 	{
 		"#format"	"{1:s},{2:i},{3:s},{4:s}"
-		"fr"		"{1}: {2}HP ({3}) [{4}]"
+		"fr"		"{1} : {2} HP ({3}) [{4}]"
 	}
 
 	"Spechud_InfectedDead"
@@ -337,28 +337,28 @@
 
 	"Spechud_TankPassNative"
 	{
-		"fr"		"Sans passage"
+		"fr"		"Sans passe"
 	}
 
 	"Spechud_TankPass1"
 	{
-		"fr"		"Passage #1"
+		"fr"		"Passe #1"
 	}
 
 	"Spechud_TankPass2"
 	{
-		"fr"		"Passage #2"
+		"fr"		"Passe #2"
 	}
 
 	"Spechud_TankPass3"
 	{
-		"fr"		"Passage #3"
+		"fr"		"Passe #3"
 	}
 
 	"Spechud_TankPassN"
 	{
 		"#format"	"{1:i}"
-		"fr"		"Passage #{1}"
+		"fr"		"Passe #{1}"
 	}
 
 	"Spechud_Ordinal1"

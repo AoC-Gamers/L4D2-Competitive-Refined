@@ -24,7 +24,7 @@
 
 	"PointLocation"
 	{
-		"zho"		"移動到急救包處並輸入點位型別（start_point 或 end_point）"
+		"zho"		"移動到急救包處並輸入位置類型（start_point 或 end_point）"
 	}
 
 	"StartDistance"
@@ -39,7 +39,7 @@
 
 	"PointType"
 	{
-		"zho"		"請輸入點位型別：start_point、end_point"
+		"zho"		"請輸入位置類型：start_point、end_point"
 	}
 
 	"ExtraDistance"

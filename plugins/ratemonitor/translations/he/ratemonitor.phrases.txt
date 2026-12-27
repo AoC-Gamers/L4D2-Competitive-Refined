@@ -15,13 +15,13 @@
 	"RestoreRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"he"		"{default}<{olive}Rates{default}> תחזיר את הגדרות הרשת שלך: {teamcolor}{1}/{2}/{3}"
+		"he"		"{default}<{olive}Rates{default}> יש לשחזר את ערכי ה־rates הקודמים: {teamcolor}{1}/{2}/{3}"
 	}
 
 	"RestoreKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"he"		"תחזיר את שיעורי הקודמים. השתמש רק במספרים: {1}/{2}/{3}"
+		"he"		"יש לשחזר את ערכי ה־rates הקודמים: {1}/{2}/{3}. יש להשתמש בספרות בלבד."
 	}
 
 	"RateList"
@@ -31,37 +31,37 @@
 
 	"InvalidRates"
 	{
-		"he"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — הגדרות רשת לא תקפות: {teamcolor}%s/%s/%s {olive}%t"
+		"he"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— ערכי rates אסורים: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"InvalidChange"
 	{
-		"he"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — שינוי לא מורשה בהגדרות הרשת במהלך המשחק: {teamcolor}%s/%s/%s {olive}%t"
+		"he"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— שינוי rates במהלך המשחק: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateSpectator"
 	{
-		"he"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ צופים (הגדרות רשת לא תקפות): {teamcolor}%s/%s/%s {olive}%t"
+		"he"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ צופה · ערכי rates אסורים: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateKick"
 	{
-		"he"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— הוסר עבור הגדרות רשת לא נכונות: {teamcolor}%s/%s/%s {olive}%t"
+		"he"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— הורחק מהשרת · ערכי rates אסורים: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateChangeKick"
 	{
-		"he"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— הוסר לשינוי הגדרות הרשת: {teamcolor}%s/%s/%s {olive}%t"
+		"he"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— הורחק מהשרת · שינוי rates במהלך המשחק: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"BadDigits"
 	{
-		"he"		"[לא תקף cmd/upd]"
+		"he"		"[cmd/upd: ערכים לא תקינים]"
 	}
 
 	"LowRates"
 	{
-		"he"		"[נמוך מדי cmd/update/rate]"
+		"he"		"[cmd/update/rate: מתחת למינימום]"
 	}
 
 	"ChangeCount"
@@ -73,24 +73,24 @@
 	"AdjustRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"he"		"{default}<{olive}Rates{default}> קבעו שיעורי רשת מעל {olive}{1}/{2}/{3}"
+		"he"		"{default}<{olive}Rates{default}> יש להגדיר ערכי rates גבוהים מ־{olive}{1}/{2}/{3}{default}."
 	}
 
 	"AdjustRatesDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"he"		"{default}<{olive}Rates{default}> קבעו שיעורי רשת מעל {olive}{1}/{2}/{3} (השתמש רק במספרים)"
+		"he"		"{default}<{olive}Rates{default}> יש להגדיר ערכי rates גבוהים מ־{olive}{1}/{2}/{3}{default}. יש להשתמש בספרות בלבד."
 	}
 
 	"AdjustKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"he"		"קבעו שיעורי רשת מעל {1}/{2}/{3}"
+		"he"		"יש להגדיר ערכי rates גבוהים מ־{1}/{2}/{3}."
 	}
 
 	"AdjustKickDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"he"		"קבעו שיעורי רשת מעל {1}/{2}/{3} (השתמש רק במספרים)"
+		"he"		"יש להגדיר ערכי rates גבוהים מ־{1}/{2}/{3}. יש להשתמש בספרות בלבד."
 	}
 }

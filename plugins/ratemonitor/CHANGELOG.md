@@ -1,5 +1,9 @@
 # RateMonitor changelog
 
+## 2.6.9 — 2026-12-26
+
+- Clarify rate limits, numeric input and the reasons for moving or kicking a player. Install the updated phrase files with the plugin.
+
 ## 2.6.8 — 2026-12-26
 
 - Add 27 languages for all 17 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

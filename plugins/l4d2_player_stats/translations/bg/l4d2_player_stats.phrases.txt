@@ -58,17 +58,17 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"bg"		"sm_stats_utils - Molotov / Bile / Pipe."
+		"bg"		"sm_stats_utils - Рунд · Хвърляния (Molotov, Bile, Pipe Bomb)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"bg"		"sm_stats_items - Рунд · Предмет."
+		"bg"		"sm_stats_items - Рунд · Консумативи (Pills, Adrenaline, Kits, Defib)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"bg"		"sm_stats_support - Подкрепа на отбора в този рунд."
+		"bg"		"sm_stats_support - Рунд · Подкрепа."
 	}
 
 	"HelpCommandMVPScavenge"
@@ -78,12 +78,12 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"bg"		"sm_stats_infect - SI · Pins / Support."
+		"bg"		"sm_stats_infect - Полувреме · SI (Pins, Подкрепа)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"bg"		"sm_stats_tank - Tank · Щети, Време."
+		"bg"		"sm_stats_tank - Полувреме · Tank (Щети, Време)."
 	}
 
 	"HelpCommandMVPHelp"
@@ -177,91 +177,91 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"bg"		"{1} - Campaign -- Опити {2} -- {3}"
+		"bg"		"{1} - Кампания · Обзор по рундове -- Опит {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"bg"		"{1} - Campaign -- Опити {2} -- Всички карти"
+		"bg"		"{1} - Кампания · Обзор по рундове -- Опит {2} -- Всички карти"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"bg"		"{1} - Рунд · Умения -- Серия {2} -- {3}"
+		"bg"		"{1} - Обзор по рундове -- Серия {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"bg"		"{1} - Рунд · Умения -- Серия {2} -- Всички карти"
+		"bg"		"{1} - Обзор по рундове -- Серия {2} -- Всички карти"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"bg"		"{1} - Scavenge · Време -- Match {2} -- {3}"
+		"bg"		"{1} - Scavenge · Полувреме -- Мач {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"bg"		"{1} - Scavenge · Време -- Match {2} -- Всички карти"
+		"bg"		"{1} - Scavenge · Полувреме -- Мач {2} -- Всички карти"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"bg"		"{1} - Survival · Опити · Умения -- Set {2} -- {3}"
+		"bg"		"{1} - Survival · Опит -- Серия {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"bg"		"{1} - Survival · Опити · Умения -- Set {2} -- Всички карти"
+		"bg"		"{1} - Survival · Опит -- Серия {2} -- Всички карти"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"bg"		"{1} - Рунд · Умения -- Сесия {2} -- {3}"
+		"bg"		"{1} - Обзор по рундове -- Сесия {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"bg"		"{1} - Рунд · Умения -- Сесия {2} -- Всички карти"
+		"bg"		"{1} - Обзор по рундове -- Сесия {2} -- Всички карти"
 	}
 
 	"HistorySummaryCampaign"
 	{
 		"#format"	"{1:d}"
-		"bg"		"Вписвания от кампанията: {1}"
+		"bg"		"Кампания · Записи: {1}"
 	}
 
 	"HistorySummarySeries"
 	{
 		"#format"	"{1:d}"
-		"bg"		"Серия · Рунд: {1}"
+		"bg"		"Серия · Рундове: {1}"
 	}
 
 	"HistorySummaryScavenge"
 	{
 		"#format"	"{1:d}"
-		"bg"		"Scavenge · Играни полувремена: {1}"
+		"bg"		"Scavenge · Полувреме: {1}"
 	}
 
 	"HistorySummarySurvival"
 	{
 		"#format"	"{1:d},{2:s}"
-		"bg"		"Survival · Опити: {1} | Най-доброто време: {2}"
+		"bg"		"Survival · Опит: {1} | Най-добро време: {2}"
 	}
 
 	"HistorySummaryGeneric"
 	{
 		"#format"	"{1:d}"
-		"bg"		"Вписвания в историята: {1}"
+		"bg"		"Записи: {1}"
 	}
 
 	"HistoryCampaignScore"
@@ -350,7 +350,7 @@
 	"PanelTitleConsumableStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"bg"		"{1} - Използваеми материали -- Рунд {2}"
+		"bg"		"{1} - Консумативи -- Рунд {2}"
 	}
 
 	"PanelTitleSupportStats"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"bg"		"Общо: Хвърляне {1} | Подпалени зомбита {2}"
+		"bg"		"Общо · Хвърляния: {1} | Подпалени зомбита {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"bg"		"Общо: Хвърляне {1} | Играчи · Bile {2} | Tank · Bile {3}"
+		"bg"		"Общо · Хвърляния: {1} | Играчи · Bile {2} | Tank · Bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"bg"		"Общо: Хвърляне {1}"
+		"bg"		"Общо · Хвърляния: {1}"
 	}
 
 	"PanelTotalsConsumables"
@@ -635,7 +635,7 @@
 
 	"ColumnCount"
 	{
-		"bg"		"Хвърляне"
+		"bg"		"Хвърляния"
 	}
 
 	"ColumnTotal"

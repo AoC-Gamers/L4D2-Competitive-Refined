@@ -24,7 +24,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"lt"		"[{olive}Readyup{default}] Laikas iki kito balsavimo: {blue}{1} s{default}."
+		"lt"		"{blue}[{default}ReadyUp{blue}] {default}Kitas balsavimas po {blue}{1}{default} s."
 	}
 
 	"Player marked unready"
@@ -53,12 +53,12 @@
 
 	"HintReady"
 	{
-		"lt"		"Esi pasiruošęs.\nNepasiruošta: !unready / F2"
+		"lt"		"Esi pasiruošęs.\nAtšaukti: !unready / F2"
 	}
 
 	"HintUnready"
 	{
-		"lt"		"Esi nepasiruošęs.\nPasiruošta: !ready / F1"
+		"lt"		"Dar nepasiruošei.\nPasiruošta: !ready / F1"
 	}
 
 	"LiveCountdownBegin"
@@ -69,7 +69,7 @@
 	"LiveCountdown"
 	{
 		"#format"	"{1:d}"
-		"lt"		"Žaidimas prasidės po: {1}\nAtšaukti: !unready / F2"
+		"lt"		"Žaidimas prasidės po {1} s\nAtšaukti: !unready / F2"
 	}
 
 	"LiveCountdownCancelled"
@@ -90,7 +90,7 @@
 	"AutoStartCountdown"
 	{
 		"#format"	"{1:d}"
-		"lt"		"Žaidimas prasidės po: {1}"
+		"lt"		"Žaidimas prasidės po {1} s"
 	}
 
 	"AutoStartWaiting"

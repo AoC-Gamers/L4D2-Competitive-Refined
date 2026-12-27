@@ -7,12 +7,12 @@
 
 	"Refilled"
 	{
-		"fr"		"{default}({green}%N{default}) {olive}Contrôle {red}100％"
+		"fr"		"{default}({green}%N{default}) {olive}Jauge de contrôle remplie{default}."
 	}
 
 	"RefilledBot"
 	{
-		"fr"		"{olive}Contrôle {red}100％"
+		"fr"		"{olive}Jauge de contrôle remplie{default}."
 	}
 
 	"TagSelection"
@@ -22,12 +22,12 @@
 
 	"YouBecomeTank"
 	{
-		"fr"		"{green}Le prochain {default}({red}Tank{default}): Toi!"
+		"fr"		"{green}Vous allez jouer le {red}Tank{default} !"
 	}
 
 	"BecomeTank"
 	{
-		"fr"		"{red}Tank {default}— Le prochain: {olive}%N{default}!"
+		"fr"		"{olive}%N {default}va jouer le {red}Tank{default} !"
 	}
 
 	"TagControl"
@@ -37,16 +37,16 @@
 
 	"InvalidTarget"
 	{
-		"fr"		"{default}Tank — Le transfert a échoué"
+		"fr"		"{default}Impossible de passer le Tank à ce joueur."
 	}
 
 	"NoInfected"
 	{
-		"fr"		"{olive}%N {default}— Passage ✗ (Équipe requise: Infectés) (Tank)."
+		"fr"		"{olive}%N {default}ne fait pas partie des infectés et ne peut pas recevoir le Tank."
 	}
 
 	"HintText"
 	{
-		"fr"		"Contrôle: 100％"
+		"fr"		"Jauge de contrôle remplie"
 	}
 }

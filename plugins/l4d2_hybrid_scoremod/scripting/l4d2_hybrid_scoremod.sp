@@ -316,7 +316,7 @@ public Plugin myinfo =
 	name		= "L4D2 Scoremod+",
 	author		= "Visor, Sir",
 	description = "The next generation scoring mod",
-	version		= "3.0.7",
+	version		= "3.0.8",
 	url			= "https://github.com/AoC-Gamers/L4D2-Competitive-Refined"
 };
 

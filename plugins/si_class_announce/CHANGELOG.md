@@ -1,5 +1,9 @@
 # Special Infected Class Announce changelog
 
+## 1.0.12 — 2026-12-26
+
+- Use European Portuguese spelling and terminology in player messages. Install the updated phrase files with the plugin.
+
 ## 1.0.11 — 2026-12-26
 
 - Add 27 languages for all 2 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

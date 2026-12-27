@@ -7,17 +7,17 @@
 
 	"TankPlay"
 	{
-		"cze"		"Tank — {blue}Horda přestala{default}. Vzdálenost až se horda vrátí: {blue}%0.1f%%{default}."
+		"cze"		"Tank — {blue}Horda je pozastavena{default}. Po dalších {blue}%0.1f%%{default} postupu se horda vrátí."
 	}
 
 	"UntilHordeStarts"
 	{
-		"cze"		"Vzdálenost, než začne horda: {blue}%0.1f%%{default}…"
+		"cze"		"Po dalších {blue}%0.1f%%{default} postupu se horda vrátí."
 	}
 
 	"HordeResumed"
 	{
-		"cze"		"{blue}Horda se vrátila{default} ({green}%i%%{default}). Pokrok ho posiluje."
+		"cze"		"Horda je zpět na {green}%i%%{default} síly. Čím dál postoupíte, tím bude silnější."
 	}
 
 	"HordeStrength"

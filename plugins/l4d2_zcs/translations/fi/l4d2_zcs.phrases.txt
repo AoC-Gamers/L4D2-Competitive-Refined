@@ -2,51 +2,51 @@
 {
 	"NotifyKey"
 	{
-		"fi"		"Ghost — Muutetaan tartunnan saaneita luokkia: %t."
+		"fi"		"Vaihda luokkaa Ghost-tilassa painamalla %t."
 	}
 
 	"LimitsUp"
 	{
 		"#format"	"{1:d},{2:d}"
-		"fi"		"Valitse nykyinen luokanne tai odota. ({1}/{2})"
+		"fi"		"Raja saavutettu. Pidä nykyinen luokka tai odota. ({1}/{2})"
 	}
 
 	"CooldownWait"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"fi"		"Odotan vapaata paikkaa: {1} ({2}/{3})"
+		"fi"		"Odotetaan luokan {1} vapautumista ({2}/{3})"
 	}
 
 	"ClassesUpAllow"
 	{
-		"fi"		"Et voi käyttää aiempaa kurssia."
+		"fi"		"Muita luokkia ei ole vapaana. Voit valita edellisen luokkasi uudelleen."
 	}
 
 	"ClassesUpDeny"
 	{
-		"fi"		"Valitse nykyinen kurssisi tai odota."
+		"fi"		"Muita luokkia ei ole vapaana. Pidä nykyinen luokka tai odota."
 	}
 
 	"NotifyLock"
 	{
 		"#format"	"{1:.0f}"
-		"fi"		"Luokan valitsemiseen jäljellä oleva aika: {1} s."
+		"fi"		"Luokan valinta lukittuu {1} s kuluttua."
 	}
 
 	"SwitchLock"
 	{
 		"#format"	"{1:.0f}"
-		"fi"		"Luokan valinta lukittu ({1} s)."
+		"fi"		"Luokan valinta-aika päättyi ({1} s)."
 	}
 
 	"MELEE"
 	{
-		"fi"		"MELEE"
+		"fi"		"TYÖNNÄ"
 	}
 
 	"RELOAD"
 	{
-		"fi"		"Lataa"
+		"fi"		"LATAA"
 	}
 
 	"ZOOM"
@@ -61,6 +61,6 @@
 
 	"InfectedLimits"
 	{
-		"fi"		"Tartunnan saaneiden luokkien rajoitukset"
+		"fi"		"Tartunnan saaneiden luokkarajat"
 	}
 }

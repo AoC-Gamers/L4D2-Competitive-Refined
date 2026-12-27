@@ -7,17 +7,17 @@
 
 	"TankPlay"
 	{
-		"no"		"Tank — {blue}Horde stoppet{default}. Avstand til horden kommer tilbake: {blue}%0.1f%%{default}."
+		"no"		"Tank — {blue}Horden er satt på pause{default}. Horden kommer tilbake når dere har rykket {blue}%0.1f%%{default} lenger fram."
 	}
 
 	"UntilHordeStarts"
 	{
-		"no"		"Avstand til horden starter: {blue}%0.1f%%{default}…"
+		"no"		"Horden kommer tilbake når dere har rykket {blue}%0.1f%%{default} lenger fram."
 	}
 
 	"HordeResumed"
 	{
-		"no"		"{blue}Horden er tilbake{default} ({green}%i%%{default}). Fremskritt gjør det sterkere."
+		"no"		"Horden er tilbake med {green}%i%%{default} styrke. Jo lenger dere rykker fram, desto sterkere blir den."
 	}
 
 	"HordeStrength"

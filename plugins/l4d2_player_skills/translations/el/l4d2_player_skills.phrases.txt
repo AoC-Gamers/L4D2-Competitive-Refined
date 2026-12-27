@@ -199,31 +199,31 @@
 	"HunterSkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Όπλο: {green}{3} {blue}({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Τέλειο{blue})."
+		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Όπλο: {green}{3} {blue}({green}Τέλειο{blue})."
 	}
 
 	"HunterSkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"el"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+		"el"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Όπλο: {green}{3} {blue}({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), με βοήθεια από {olive}{5}{blue}."
+		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Όπλο: {green}{3} {blue}({green}{4}{blue}), με βοήθεια από {olive}{5}{blue}."
 	}
 
 	"HunterSkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"el"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), με βοήθεια από {olive}{5}{blue}."
+		"el"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Όπλο: {green}{3} {blue}({green}{4}{blue}), με βοήθεια από {olive}{5}{blue}."
 	}
 
 	"PerfectSkeetSingleShot"
@@ -325,31 +325,31 @@
 	"JockeySkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Όπλο: {green}{3} {blue}({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Τέλειο{blue})."
+		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Όπλο: {green}{3} {blue}({green}Τέλειο{blue})."
 	}
 
 	"JockeySkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), με βοήθεια από {olive}{5}{blue}."
+		"el"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Όπλο: {green}{3} {blue}({green}{4}{blue}), με βοήθεια από {olive}{5}{blue}."
 	}
 
 	"JockeySkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"el"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+		"el"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Όπλο: {green}{3} {blue}({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"el"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), με βοήθεια από {olive}{5}{blue}."
+		"el"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Όπλο: {green}{3} {blue}({green}{4}{blue}), με βοήθεια από {olive}{5}{blue}."
 	}
 
 	"SpecialPinClear"
@@ -379,13 +379,13 @@
 	"SmokerSpecialPinClearShot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"el"		"{olive}{1} {blue}→ {green}Clear {blue}(Βολή) → {olive}{2} {blue}| Διάσωση: {olive}{3}{blue}."
+		"el"		"{olive}{1} {green}TongueCut {blue}(βολή) → {olive}{2} {blue}| Διάσωση: {olive}{3}{blue}."
 	}
 
 	"SmokerSpecialPinClearCut"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"el"		"{olive}{1} {blue}→ {green}Clear {blue}(Κόψιμο) → {olive}{2} {blue}| Διάσωση: {olive}{3}{blue}."
+		"el"		"{olive}{1} {green}TongueCut {blue}(σώμα με σώμα) → {olive}{2} {blue}| Διάσωση: {olive}{3}{blue}."
 	}
 
 	"SmokerTongueCut"
@@ -403,7 +403,7 @@
 	"SmokerTongueCutWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"el"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+		"el"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue} · Όπλο: {olive}{3}{blue}."
 	}
 
 	"SmokerSelfClearKill"
@@ -757,13 +757,13 @@
 	"SpecialInfectedKillLead"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"el"		"{olive}{1} {blue}← {olive}{2} {blue}({green}{3}{blue})"
+		"el"		"{olive}{2} {blue}σκότωσε {olive}{1} {blue}({green}{3}{blue})"
 	}
 
 	"SpecialInfectedKillLeadHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"el"		"{olive}{1} {blue}← {olive}{2} {green}Headshot {blue}({green}{3}{blue})"
+		"el"		"{olive}{2} {blue}σκότωσε {olive}{1} {blue}({green}Headshot{blue}, {green}{3}{blue})"
 	}
 
 	"SpecialInfectedKillAssistHead"

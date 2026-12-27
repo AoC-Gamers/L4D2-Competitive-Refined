@@ -3,24 +3,24 @@
 	"LadderSpeed"
 	{
 		"#format"	"{1:N},{2:s}"
-		"cze"		"{1} ({2}) — Pokouší se využít chybu rychlosti žebříku."
+		"cze"		"{1} ({2}) — Pokus o zneužití chyby: rychlejší pohyb na žebříku."
 	}
 
 	"FallDamage"
 	{
 		"#format"	"{1:N},{2:s}"
-		"cze"		"{1} ({2}) — Podezření na použití štěnice k zabránění poškození pádem."
+		"cze"		"{1} ({2}) — Podezření na zneužití chyby k zabránění zranění pádem."
 	}
 
 	"HealthBoost"
 	{
 		"#format"	"{1:N},{2:s}"
-		"cze"		"{1} ({2}) — Pokoušet se využít chyby k získání zdraví."
+		"cze"		"{1} ({2}) — Pokus o zneužití chyby: navýšení zdraví."
 	}
 
 	"LadderReload"
 	{
 		"#format"	"{1:N},{2:s}"
-		"cze"		"{1} ({2}) — Pokouší se využít chybu pro přeložení na žebřík."
+		"cze"		"{1} ({2}) — Pokus o zneužití chyby: přebíjení na žebříku."
 	}
 }

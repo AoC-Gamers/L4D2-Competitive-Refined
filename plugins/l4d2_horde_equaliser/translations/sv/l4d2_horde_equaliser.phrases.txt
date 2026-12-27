@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"sv"		"{blue}Begränsad häst{default}: {olive}%i{default} CI. Tryck framåt eller vänta tills det är över!"
+		"sv"		"{blue}Hord{default}: {olive}%i{default} CI. Gå vidare eller vänta ut horden!"
 	}
 }

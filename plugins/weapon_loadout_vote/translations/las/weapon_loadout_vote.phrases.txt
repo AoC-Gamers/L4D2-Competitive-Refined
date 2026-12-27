@@ -17,7 +17,7 @@
 
 	"VoteExpired"
 	{
-		"las"		"{blue}[{green}Zone{blue}]{default}: Terminó el ReadyUp sin que se aprobara la votación."
+		"las"		"{blue}[{green}Zone{blue}]{default}: Terminó el ReadyUp y la votación no pasó."
 	}
 
 	"WelcomeHunters"

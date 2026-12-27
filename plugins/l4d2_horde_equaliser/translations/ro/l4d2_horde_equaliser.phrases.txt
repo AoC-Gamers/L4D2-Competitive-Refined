@@ -7,7 +7,7 @@
 
 	"NoCommonRemaining"
 	{
-		"ro"		"{red}Nu au mai rămas infectaţi{default}!"
+		"ro"		"{red}Nu au mai rămas infectați obișnuiți{default}!"
 	}
 
 	"CommonRemaining"
@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"ro"		"{blue}Horda limitată{default}: {olive}%i{default} CI. Împinge înainte sau aşteaptă să se termine!"
+		"ro"		"{blue}Hoardă{default}: {olive}%i{default} CI. Avansați sau așteptați să treacă hoarda!"
 	}
 }

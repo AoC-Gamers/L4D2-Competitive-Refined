@@ -1,5 +1,9 @@
 # [L4D2] Boss Percents/Vote Boss Hybrid changelog
 
+## 3.4.5 — 2026-12-26
+
+- Clarify fixed boss spawns in Traditional Chinese. Install the updated phrase files with the plugin.
+
 ## 3.4.4 — 2026-12-26
 
 - Add 27 languages for all 21 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

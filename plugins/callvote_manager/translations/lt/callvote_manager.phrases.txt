@@ -13,7 +13,7 @@
 	"TryAgain"
 	{
 		"#format"	"{1:i}"
-		"lt"		"Balsavimas negali būti atliktas {1} s."
+		"lt"		"Kitas balsavimas po {1} s."
 	}
 
 	"ChangeDifficulty"
@@ -37,7 +37,7 @@
 	"ChangeAllTalk"
 	{
 		"#format"	"{1:N},{2:s},{3:s}"
-		"lt"		"{green}{1}{default} Pradėjo balsuoti už {olive}{2}{default}: {green}{3}{default}"
+		"lt"		"{green}{1}{default} — Balsavimas: {olive}{2}{default} — {green}{3}{default}"
 	}
 
 	"VoteDisabled"

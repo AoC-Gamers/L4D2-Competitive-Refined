@@ -199,31 +199,31 @@
 	"HunterSkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"it"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+		"it"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Arma: {green}{3} {blue}({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"it"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Perfetto{blue})."
+		"it"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Arma: {green}{3} {blue}({green}Perfetto{blue})."
 	}
 
 	"HunterSkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"it"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+		"it"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Arma: {green}{3} {blue}({green}{4}{blue})."
 	}
 
 	"HunterSkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"it"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), con l’aiuto di {olive}{5}{blue}."
+		"it"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Arma: {green}{3} {blue}({green}{4}{blue}), con l’aiuto di {olive}{5}{blue}."
 	}
 
 	"HunterSkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"it"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), con l’aiuto di {olive}{5}{blue}."
+		"it"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Arma: {green}{3} {blue}({green}{4}{blue}), con l’aiuto di {olive}{5}{blue}."
 	}
 
 	"PerfectSkeetSingleShot"
@@ -325,67 +325,67 @@
 	"JockeySkeetWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"it"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+		"it"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Arma: {green}{3} {blue}({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponPerfect"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"it"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}Perfetto{blue})."
+		"it"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Arma: {green}{3} {blue}({green}Perfetto{blue})."
 	}
 
 	"JockeySkeetWeaponAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"it"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), con l’aiuto di {olive}{5}{blue}."
+		"it"		"{olive}{1} {green}Skeet {blue}→ {olive}{2} {blue} · Arma: {green}{3} {blue}({green}{4}{blue}), con l’aiuto di {olive}{5}{blue}."
 	}
 
 	"JockeySkeetWeaponHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s}"
-		"it"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue})."
+		"it"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Arma: {green}{3} {blue}({green}{4}{blue})."
 	}
 
 	"JockeySkeetWeaponHeadshotAssist"
 	{
 		"#format"	"{1:s},{2:s},{3:t},{4:s},{5:s}"
-		"it"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue}+ {green}{3} {blue}({green}{4}{blue}), con l’aiuto di {olive}{5}{blue}."
+		"it"		"{olive}{1} {green}Skeet Headshot {blue}→ {olive}{2} {blue} · Arma: {green}{3} {blue}({green}{4}{blue}), con l’aiuto di {olive}{5}{blue}."
 	}
 
 	"SpecialPinClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"it"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, Salvataggio: {olive}{3}{blue}."
+		"it"		"{olive}{1} {green}SpecialClear {blue}→ {olive}{2}{blue}, Liberato: {olive}{3}{blue}."
 	}
 
 	"SpecialPinClearShove"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"it"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, Salvataggio: {olive}{3}{blue}."
+		"it"		"{olive}{1} {green}SpecialClear-Shove {blue}→ {olive}{2}{blue}, Liberato: {olive}{3}{blue}."
 	}
 
 	"SpecialPinClearKill"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"it"		"{olive}{1} {blue}Uccisione → {olive}{2} {blue}({green}{3}{blue}), Salvataggio: {olive}{4}{blue}."
+		"it"		"{olive}{1} {blue}Uccisione → {olive}{2} {blue}({green}{3}{blue}), Liberato: {olive}{4}{blue}."
 	}
 
 	"SpecialPinClearKillHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"it"		"{olive}{1} {blue}Uccisione → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), Salvataggio: {olive}{4}{blue}."
+		"it"		"{olive}{1} {blue}Uccisione → {olive}{2} {green}Headshot {blue}({green}{3}{blue}), Liberato: {olive}{4}{blue}."
 	}
 
 	"SmokerSpecialPinClearShot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"it"		"{olive}{1} {blue}→ {green}Clear {blue}(Sparo) → {olive}{2} {blue}| Salvataggio: {olive}{3}{blue}."
+		"it"		"{olive}{1} {green}TongueCut {blue}(sparo) → {olive}{2} {blue}| Liberato: {olive}{3}{blue}."
 	}
 
 	"SmokerSpecialPinClearCut"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"it"		"{olive}{1} {blue}→ {green}Clear {blue}(Taglio) → {olive}{2} {blue}| Salvataggio: {olive}{3}{blue}."
+		"it"		"{olive}{1} {green}TongueCut {blue}(corpo a corpo) → {olive}{2} {blue}| Liberato: {olive}{3}{blue}."
 	}
 
 	"SmokerTongueCut"
@@ -403,7 +403,7 @@
 	"SmokerTongueCutWeapon"
 	{
 		"#format"	"{1:s},{2:s},{3:t}"
-		"it"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue}+ {olive}{3}{blue}."
+		"it"		"{olive}{1} {green}TongueCut {blue}→ {olive}{2} {blue} · Arma: {olive}{3}{blue}."
 	}
 
 	"SmokerSelfClearKill"
@@ -511,7 +511,7 @@
 	"ChargerLevelClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"it"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Salvataggio: {olive}{3}{blue}."
+		"it"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Liberato: {olive}{3}{blue}."
 	}
 
 	"ChargerLevelAssist"
@@ -523,7 +523,7 @@
 	"ChargerLevelAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"it"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Salvataggio: {olive}{3}{blue}, con l’aiuto di {olive}{4}{blue}."
+		"it"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Liberato: {olive}{3}{blue}, con l’aiuto di {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStat"
@@ -535,7 +535,7 @@
 	"ChargerLevelStatClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"it"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Salvataggio: {olive}{4}{blue}."
+		"it"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Liberato: {olive}{4}{blue}."
 	}
 
 	"ChargerLevelStatAssist"
@@ -547,7 +547,7 @@
 	"ChargerLevelStatAssistClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s},{5:s}"
-		"it"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Salvataggio: {olive}{4}{blue}, con l’aiuto di {olive}{5}{blue}."
+		"it"		"{olive}{1} {green}Level {blue}→ {olive}{2} {blue}({green}{3}{blue}), Liberato: {olive}{4}{blue}, con l’aiuto di {olive}{5}{blue}."
 	}
 
 	"ChargerLevelPerfect"
@@ -559,7 +559,7 @@
 	"ChargerLevelPerfectClear"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"it"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Salvataggio: {olive}{3}{blue} ({green}Perfetto{blue})."
+		"it"		"{olive}{1} {green}Level {blue}→ {olive}{2}{blue}, Liberato: {olive}{3}{blue} ({green}Perfetto{blue})."
 	}
 
 	"ChargerBowl"
@@ -757,13 +757,13 @@
 	"SpecialInfectedKillLead"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"it"		"{olive}{1} {blue}← {olive}{2} {blue}({green}{3}{blue})"
+		"it"		"{olive}{2} {blue}ha eliminato {olive}{1} {blue}({green}{3}{blue})"
 	}
 
 	"SpecialInfectedKillLeadHeadshot"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
-		"it"		"{olive}{1} {blue}← {olive}{2} {green}Headshot {blue}({green}{3}{blue})"
+		"it"		"{olive}{2} {blue}ha eliminato {olive}{1} {blue}({green}Headshot{blue}, {green}{3}{blue})"
 	}
 
 	"SpecialInfectedKillAssistHead"

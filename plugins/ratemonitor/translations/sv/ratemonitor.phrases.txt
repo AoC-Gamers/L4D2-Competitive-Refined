@@ -15,13 +15,13 @@
 	"RestoreRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"sv"		"{default}<{olive}Rates{default}> Återställ nätverksinställningarna: {teamcolor}{1}/{2}/{3}"
+		"sv"		"{default}<{olive}Rates{default}> Återställ dina tidigare nätverksvärden: {teamcolor}{1}/{2}/{3}"
 	}
 
 	"RestoreKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"sv"		"Använd bara siffror: {1}/{2}/{3}"
+		"sv"		"Återställ dina tidigare nätverksvärden: {1}/{2}/{3}. Använd bara siffror."
 	}
 
 	"RateList"
@@ -31,37 +31,37 @@
 
 	"InvalidRates"
 	{
-		"sv"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Invalid nätverksinställning: {teamcolor}%s/%s/%s {olive}%t"
+		"sv"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Otillåtna nätverksvärden: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"InvalidChange"
 	{
-		"sv"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Otillåten ändring av nätverksinställningar under spelning: {teamcolor}%s/%s/%s {olive}%t"
+		"sv"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Ändrade nätverksvärden under matchen: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateSpectator"
 	{
-		"sv"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Åskådare (Invalid nätverksinställning): {teamcolor}%s/%s/%s {olive}%t"
+		"sv"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Åskådare · Otillåtna nätverksvärden: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateKick"
 	{
-		"sv"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Avlägsnas för ogiltiga nätverksinställningar: {teamcolor}%s/%s/%s {olive}%t"
+		"sv"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Utkastad · Otillåtna nätverksvärden: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateChangeKick"
 	{
-		"sv"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Avlägsnas för att ändra nätverksinställningar: {teamcolor}%s/%s/%s {olive}%t"
+		"sv"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Utkastad · Ändrade nätverksvärden under matchen: {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"BadDigits"
 	{
-		"sv"		"[Invalid cmd/upd]"
+		"sv"		"[cmd/upd: Ogiltiga värden]"
 	}
 
 	"LowRates"
 	{
-		"sv"		"[För lågt cmd/update/rate]"
+		"sv"		"[cmd/update/rate: För låga värden]"
 	}
 
 	"ChangeCount"
@@ -73,24 +73,24 @@
 	"AdjustRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"sv"		"{default}<{olive}Rates{default}> Ställ in nätverkspriser ovanför {olive}{1}/{2}/{3}"
+		"sv"		"{default}<{olive}Rates{default}> Ange nätverksvärden högre än {olive}{1}/{2}/{3}{default}."
 	}
 
 	"AdjustRatesDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"sv"		"{default}<{olive}Rates{default}> Ställ in nätverkspriser ovanför {olive}{1}/{2}/{3} (Använd bara siffror)"
+		"sv"		"{default}<{olive}Rates{default}> Ange nätverksvärden högre än {olive}{1}/{2}/{3}{default}. Använd bara siffror."
 	}
 
 	"AdjustKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"sv"		"Ställ in nätverkspriser ovanför {1}/{2}/{3}"
+		"sv"		"Ange nätverksvärden högre än {1}/{2}/{3}."
 	}
 
 	"AdjustKickDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"sv"		"Ställ in nätverkspriser ovanför {1}/{2}/{3} (Använd bara siffror)"
+		"sv"		"Ange nätverksvärden högre än {1}/{2}/{3}. Använd bara siffror."
 	}
 }

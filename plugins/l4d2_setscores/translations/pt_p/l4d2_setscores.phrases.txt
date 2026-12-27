@@ -7,7 +7,7 @@
 
 	"SetScoresUsage"
 	{
-		"pt_p"		"Uso: sm_setscores <pontos dos sobreviventes> <pontos dos infectados>"
+		"pt_p"		"Uso: sm_setscores <pontos dos sobreviventes> <pontos dos infetados>"
 	}
 
 	"SpectatorsDenied"

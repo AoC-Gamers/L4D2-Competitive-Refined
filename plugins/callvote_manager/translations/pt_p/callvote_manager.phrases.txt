@@ -168,7 +168,7 @@
 
 	"TeamInfected"
 	{
-		"pt_p"		"Infectado"
+		"pt_p"		"Infetado"
 	}
 
 	"TeamSpectator"
@@ -206,6 +206,6 @@
 	"LocalizerDecoded"
 	{
 		"#format"	"{1:d},{2:d},{3:s}"
-		"pt_p"		"Decodificado [{1}/{2}]: {3}"
+		"pt_p"		"Descodificado [{1}/{2}]: {3}"
 	}
 }

@@ -12,32 +12,32 @@
 
 	"ForbidAddons"
 	{
-		"lt"		"Komentatorių priedai: {green}Išjungta{default}."
+		"lt"		"Komentatorių priedai: {green}draudžiami{default}."
 	}
 
 	"AllowAddons"
 	{
-		"lt"		"Komentatorių priedai: {green}Įjungta{default}."
+		"lt"		"Komentatorių priedai: {green}leidžiami{default}."
 	}
 
 	"Reconnect"
 	{
-		"lt"		"Susijungimas su serveriu 3 s."
+		"lt"		"Po 3 sekundžių vėl prisijungsi prie serverio."
 	}
 
 	"CasterReconnect"
 	{
-		"lt"		"Atnaujinti ryšį, kad būtų galima taikyti naujus komentatorių nustatymus."
+		"lt"		"Prisijunk iš naujo, kad įsigaliotų komentatorių priedų nustatymai."
 	}
 
 	"CasterPlay"
 	{
-		"lt"		"Pasitraukite iš komentatorių režimo prieš pradėdami žaisti."
+		"lt"		"Prieš žaisdamas atsisakyk komentatoriaus vaidmens."
 	}
 
 	"UseNoCast"
 	{
-		"lt"		"Palikite komentatorių režimą: {green}!uncast{default}"
+		"lt"		"Atsisakyti komentatoriaus vaidmens: {green}!uncast{default}"
 	}
 
 	"AuthIdError"
@@ -184,17 +184,17 @@
 
 	"SelfRegDisabled"
 	{
-		"lt"		"Komentatoriai negali registruotis."
+		"lt"		"Savarankiška komentatorių registracija išjungta."
 	}
 
 	"WhitelistEmpty"
 	{
-		"lt"		"Autorizuotų komentatorių sąrašas tuščias. Registruotis kreipkitės į administratorių."
+		"lt"		"Leidžiamų komentatorių sąrašas tuščias. Kreipkis į administratorių."
 	}
 
 	"SelfRegWhitelistNotFound"
 	{
-		"lt"		"Galite užsiregistruoti tik įgalioti komentatoriai."
+		"lt"		"Turi būti leidžiamų komentatorių sąraše. Kreipkis į administratorių."
 	}
 
 	"SelfRegCasterFound"
@@ -214,7 +214,7 @@
 
 	"UnRegCasterNonAdmin"
 	{
-		"lt"		"Tik administratoriai gali pašalinti kitus komentatorius. Palikite komentatorių režimą: !uncast"
+		"lt"		"Tik administratoriai gali pašalinti kitus komentatorius. Atsisakyti komentatoriaus vaidmens: {green}!uncast{default} (be parametrų)"
 	}
 
 	"KickSpecsAdmin"
@@ -230,7 +230,7 @@
 
 	"KickSpecsVoteSpec"
 	{
-		"lt"		"Žiūrovai negali balsuoti dėl kitų žiūrovų pašalinimo."
+		"lt"		"Žiūrovai negali pradėti balsavimo dėl kitų žiūrovų pašalinimo."
 	}
 
 	"VoteInProgress"
@@ -241,7 +241,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"lt"		"Laikas iki kito balsavimo: {1} s."
+		"lt"		"Kitas balsavimas po {blue}{1}{default} s."
 	}
 
 	"KickSpecsVoteTitle"
@@ -266,7 +266,7 @@
 
 	"MenuAllowed"
 	{
-		"lt"		"Autorizuoti komentatoriai"
+		"lt"		"Leidžiami komentatoriai"
 	}
 
 	"MenuRegister"

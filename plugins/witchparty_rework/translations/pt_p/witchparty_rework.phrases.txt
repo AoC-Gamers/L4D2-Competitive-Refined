@@ -17,7 +17,7 @@
 
 	"Incapacitated"
 	{
-		"pt_p"		"Witches que voltam a cada {red}incap{default}: {red}%d{default}."
+		"pt_p"		"Por cada {red}incap{default}, voltam a aparecer {red}%d{default} Witches."
 	}
 
 	"AllWitchesKilled"

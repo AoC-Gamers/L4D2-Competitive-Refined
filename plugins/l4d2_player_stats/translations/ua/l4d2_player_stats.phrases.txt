@@ -58,17 +58,17 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"ua"		"sm_stats_utils - Molotov / Bile / Pipe."
+		"ua"		"sm_stats_utils - Раунд · Кидки (Molotov, Bile, Pipe Bomb)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"ua"		"sm_stats_items - Раунд · Предмет."
+		"ua"		"sm_stats_items - Раунд · Витратні предмети (Pills, Adrenaline, Kits, Defib)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"ua"		"sm_stats_support - Підтримка команди в цьому раунді."
+		"ua"		"sm_stats_support - Раунд · Підтримка."
 	}
 
 	"HelpCommandMVPScavenge"
@@ -78,12 +78,12 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"ua"		"sm_stats_infect - SI · Pins / Support."
+		"ua"		"sm_stats_infect - Половина · SI (Pins, Підтримка)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"ua"		"sm_stats_tank - Tank · Шкода, Час."
+		"ua"		"sm_stats_tank - Половина · Tank (Шкода, Час)."
 	}
 
 	"HelpCommandMVPHelp"
@@ -177,91 +177,91 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ua"		"{1} - Campaign -- Спроби {2} -- {3}"
+		"ua"		"{1} - Кампанія · Зведення за раундами -- Спроба {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ua"		"{1} - Campaign -- Спроби {2} -- Усі мапи"
+		"ua"		"{1} - Кампанія · Зведення за раундами -- Спроба {2} -- Усі мапи"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ua"		"{1} - Раунд · Здатки -- Серії {2} -- {3}"
+		"ua"		"{1} - Зведення за раундами -- Серія {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ua"		"{1} - Раунд · Здатки -- Серії {2} -- Усі мапи"
+		"ua"		"{1} - Зведення за раундами -- Серія {2} -- Усі мапи"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ua"		"{1} - Scavenge · Час -- Match {2} -- {3}"
+		"ua"		"{1} - Scavenge · Половина -- Матч {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ua"		"{1} - Scavenge · Час -- Match {2} -- Усі мапи"
+		"ua"		"{1} - Scavenge · Половина -- Матч {2} -- Усі мапи"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ua"		"{1} - Survival · Спроби · Здатки -- Set {2} -- {3}"
+		"ua"		"{1} - Survival · Спроба -- Серія {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ua"		"{1} - Survival · Спроби · Здатки -- Set {2} -- Усі мапи"
+		"ua"		"{1} - Survival · Спроба -- Серія {2} -- Усі мапи"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ua"		"{1} - Раунд · Здатки -- Сесія {2} -- {3}"
+		"ua"		"{1} - Зведення за раундами -- Сесія {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ua"		"{1} - Раунд · Здатки -- Сесія {2} -- Усі мапи"
+		"ua"		"{1} - Зведення за раундами -- Сесія {2} -- Усі мапи"
 	}
 
 	"HistorySummaryCampaign"
 	{
 		"#format"	"{1:d}"
-		"ua"		"Записи з кампанії: {1}"
+		"ua"		"Кампанія · Записи: {1}"
 	}
 
 	"HistorySummarySeries"
 	{
 		"#format"	"{1:d}"
-		"ua"		"Серії · Раунд: {1}"
+		"ua"		"Серія · Раунди: {1}"
 	}
 
 	"HistorySummaryScavenge"
 	{
 		"#format"	"{1:d}"
-		"ua"		"Scavenge · Половини: {1}"
+		"ua"		"Scavenge · Половина: {1}"
 	}
 
 	"HistorySummarySurvival"
 	{
 		"#format"	"{1:d},{2:s}"
-		"ua"		"Survival · Спроби: {1} | Найкращий час: {2}"
+		"ua"		"Survival · Спроба: {1} | Найкращий час: {2}"
 	}
 
 	"HistorySummaryGeneric"
 	{
 		"#format"	"{1:d}"
-		"ua"		"Записи в історії: {1}"
+		"ua"		"Записи: {1}"
 	}
 
 	"HistoryCampaignScore"
@@ -350,7 +350,7 @@
 	"PanelTitleConsumableStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ua"		"{1} - Використання -- Раунд {2}"
+		"ua"		"{1} - Витратні предмети -- Раунд {2}"
 	}
 
 	"PanelTitleSupportStats"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"ua"		"Сукупність: Викидання {1} | Підпалені зомбі {2}"
+		"ua"		"Сукупність · Кидки: {1} | Підпалені зомбі {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ua"		"Сукупність: Викидання {1} | Гравці · Bile {2} | Tank · Bile {3}"
+		"ua"		"Сукупність · Кидки: {1} | Гравці · Bile {2} | Tank · Bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"ua"		"Сукупність: Викидання {1}"
+		"ua"		"Сукупність · Кидки: {1}"
 	}
 
 	"PanelTotalsConsumables"
@@ -635,7 +635,7 @@
 
 	"ColumnCount"
 	{
-		"ua"		"Викидання"
+		"ua"		"Кидки"
 	}
 
 	"ColumnTotal"

@@ -3,6 +3,6 @@
 	"WarnExploiting"
 	{
 		"#format"	"{1:N}"
-		"de"		"{red}[{default}Exploit{red}] {olive}{1} {default}— Versuche, die Wartezeit nach dem Tod zu überspringen."
+		"de"		"{red}[{default}Exploit{red}] {olive}{1} {default}— Versuch, die Wartezeit nach dem Tod zu umgehen."
 	}
 }

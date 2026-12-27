@@ -42,7 +42,7 @@
 
 	"Invalid"
 	{
-		"pt_p"		"Porcentagens de spawn {olive}inválidas{default}."
+		"pt_p"		"Percentagens de spawn {olive}inválidas{default}."
 	}
 
 	"TankStatic"
@@ -142,7 +142,7 @@
 
 	"PercentageInvalid"
 	{
-		"pt_p"		"Porcentagem de spawn {blue}inválida{default}."
+		"pt_p"		"Percentagem de spawn {blue}inválida{default}."
 	}
 
 	"Percentagebanned"

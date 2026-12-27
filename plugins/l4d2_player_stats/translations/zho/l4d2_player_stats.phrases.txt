@@ -225,13 +225,13 @@
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"zho"		"{1} - 各回合概覽 -- 會話{2} -- {3}"
+		"zho"		"{1} - 各回合概覽 -- 連線階段{2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"zho"		"{1} - 各回合概覽 -- 會話{2} -- 所有地圖"
+		"zho"		"{1} - 各回合概覽 -- 連線階段{2} -- 所有地圖"
 	}
 
 	"HistorySummaryCampaign"

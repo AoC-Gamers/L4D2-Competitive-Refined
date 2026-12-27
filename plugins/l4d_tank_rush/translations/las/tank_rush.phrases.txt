@@ -12,11 +12,11 @@
 
 	"unfreeze"
 	{
-		"las"		"{red}Murió el Tank.{default} Se {olive}reactiva{default} el puntaje por distancia."
+		"las"		"{red}Murió el Tank.{default} Vuelven a {olive}sumarse puntos por distancia{default}."
 	}
 
 	"saferoom"
 	{
-		"las"		"{red}Los supervivientes{default} llegaron al refugio. Se {olive}reactiva{default} el puntaje por distancia."
+		"las"		"{red}Los supervivientes llegaron al refugio.{default} Vuelven a {olive}sumarse puntos por distancia{default}."
 	}
 }

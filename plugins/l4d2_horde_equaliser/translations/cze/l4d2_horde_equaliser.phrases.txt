@@ -7,7 +7,7 @@
 
 	"NoCommonRemaining"
 	{
-		"cze"		"{red}Žádný obyčejný infikovaný nezůstal{default}!"
+		"cze"		"{red}Nezbývají žádní běžní nakažení{default}!"
 	}
 
 	"CommonRemaining"
@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"cze"		"{blue}Omezená horda{default}: {olive}%i{default} CI. Stiskněte dopředu nebo počkejte, až to skončí!"
+		"cze"		"{blue}Horda{default}: {olive}%i{default} CI. Postupujte dál nebo počkejte, až horda přejde!"
 	}
 }

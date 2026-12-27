@@ -12,17 +12,17 @@
 
 	"NoSnoop"
 	{
-		"pt_p"		"Não vale {red}espiar{default} a posição do Tank!"
+		"pt_p"		"{red}Não podes passar para espectador{default} enquanto o Tank estiver em jogo."
 	}
 
 	"BecomeSpectator"
 	{
-		"pt_p"		"{teamcolor}%N{default} virou espectador!"
+		"pt_p"		"{teamcolor}%N{default} passou para espectador!"
 	}
 
 	"WhileCapped"
 	{
-		"pt_p"		"{red}Não podes ir para spec{default} enquanto estiveres preso por um infectado!"
+		"pt_p"		"{red}Não podes passar para espectador{default} enquanto estiveres preso por um infetado especial!"
 	}
 
 	"FixBot"
@@ -37,7 +37,7 @@
 
 	"ValidTeams"
 	{
-		"pt_p"		"Equipas válidas: %d = Espectadores, %d = Sobreviventes, %d = Infectados"
+		"pt_p"		"Equipas válidas: %d = Espectadores, %d = Sobreviventes, %d = Infetados"
 	}
 
 	"CouldNotSwitched"

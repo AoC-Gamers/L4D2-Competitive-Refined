@@ -12,32 +12,32 @@
 
 	"ForbidAddons"
 	{
-		"fi"		"Kommentaattoreiden lisäosat: {green}Pois käytöstä{default}."
+		"fi"		"Selostajien lisäosat: {green}kielletty{default}."
 	}
 
 	"AllowAddons"
 	{
-		"fi"		"Kommentaattoreiden lisäosat: {green}Käytössä{default}."
+		"fi"		"Selostajien lisäosat: {green}sallittu{default}."
 	}
 
 	"Reconnect"
 	{
-		"fi"		"Yhteys palvelimelle 3 s."
+		"fi"		"Yhteys muodostetaan uudelleen 3 sekunnin kuluttua."
 	}
 
 	"CasterReconnect"
 	{
-		"fi"		"Yhdistä uudestaan, jotta voit soveltaa uusia kommentoijien asetuksia."
+		"fi"		"Yhdistä uudelleen, jotta selostajien lisäosa-asetukset tulevat voimaan."
 	}
 
 	"CasterPlay"
 	{
-		"fi"		"Poistu kommentoija- tilasta ennen pelaamista."
+		"fi"		"Poistu selostajan roolista ennen pelaamista."
 	}
 
 	"UseNoCast"
 	{
-		"fi"		"Jätä kommentoijatila: {green}!uncast{default}"
+		"fi"		"Poistu selostajan roolista: {green}!uncast{default}"
 	}
 
 	"AuthIdError"
@@ -184,17 +184,17 @@
 
 	"SelfRegDisabled"
 	{
-		"fi"		"Kommentoijat eivät voi rekisteröityä itse."
+		"fi"		"Et voi ilmoittautua selostajaksi itse."
 	}
 
 	"WhitelistEmpty"
 	{
-		"fi"		"Valtuutettujen kommentoijien luettelo on tyhjä."
+		"fi"		"Hyväksyttyjen selostajien lista on tyhjä. Ota yhteyttä ylläpitäjään."
 	}
 
 	"SelfRegWhitelistNotFound"
 	{
-		"fi"		"Vain valtuutetut kommentoijat voivat rekisteröityä."
+		"fi"		"Nimesi täytyy olla hyväksyttyjen selostajien listalla. Ota yhteyttä ylläpitäjään."
 	}
 
 	"SelfRegCasterFound"
@@ -214,7 +214,7 @@
 
 	"UnRegCasterNonAdmin"
 	{
-		"fi"		"Vain ylläpitäjät voivat poistaa muut kommentoijat. Jätä kommentoijatila: !uncast"
+		"fi"		"Vain ylläpitäjä voi poistaa muita selostajia. Poistu selostajan roolista: {green}!uncast{default} (ilman parametreja)"
 	}
 
 	"KickSpecsAdmin"
@@ -230,7 +230,7 @@
 
 	"KickSpecsVoteSpec"
 	{
-		"fi"		"Katsojat eivät voi äänestää muiden katsojien poistamisesta."
+		"fi"		"Katsojat eivät voi aloittaa äänestystä muiden katsojien poistamisesta."
 	}
 
 	"VoteInProgress"
@@ -241,7 +241,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"fi"		"Aika seuraavaan äänestykseen: {1} s."
+		"fi"		"Seuraava äänestys {blue}{1}{default} s kuluttua."
 	}
 
 	"KickSpecsVoteTitle"
@@ -261,12 +261,12 @@
 
 	"MenuActive"
 	{
-		"fi"		"Aktiiviset kommentoijat"
+		"fi"		"Aktiiviset selostajat"
 	}
 
 	"MenuAllowed"
 	{
-		"fi"		"Valtuutetut kommentoijat"
+		"fi"		"Hyväksytyt selostajat"
 	}
 
 	"MenuRegister"

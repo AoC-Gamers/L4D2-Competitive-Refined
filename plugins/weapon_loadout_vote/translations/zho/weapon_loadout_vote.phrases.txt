@@ -17,7 +17,7 @@
 
 	"VoteExpired"
 	{
-		"zho"		"{blue}[{green}Zone{blue}]{default} 準備階段已結束，投票未透過。"
+		"zho"		"{blue}[{green}Zone{blue}]{default} ReadyUp 已結束，投票未通過。"
 	}
 
 	"WelcomeHunters"

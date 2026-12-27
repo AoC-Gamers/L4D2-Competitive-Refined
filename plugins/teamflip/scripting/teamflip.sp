@@ -22,7 +22,7 @@ public Plugin:myinfo =
 	name = "Teamflip",
 	author = "purpletreefactory, epilimic",
 	description = "coinflip, but for teams!",
-	version = "1.0.1.0.1.5",
+	version = "1.0.1.0.1.6",
 	url = "http://www.sourcemod.net/"
 }
  

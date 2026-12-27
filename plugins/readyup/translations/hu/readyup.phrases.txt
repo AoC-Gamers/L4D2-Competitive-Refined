@@ -24,7 +24,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"hu"		"[{olive}Readyup{default}] Idő a következő szavazásig: {blue}{1} s{default}."
+		"hu"		"{blue}[{default}ReadyUp{blue}] {default}Új szavazás {blue}{1}{default} mp múlva."
 	}
 
 	"Player marked unready"
@@ -53,12 +53,12 @@
 
 	"HintReady"
 	{
-		"hu"		"Készen állsz.\nNem áll készen: !unready / F2"
+		"hu"		"Készen állsz.\nMégse: !unready / F2"
 	}
 
 	"HintUnready"
 	{
-		"hu"		"Nem állsz készen.\nKész: !ready / F1"
+		"hu"		"Még nem állsz készen.\nKész: !ready / F1"
 	}
 
 	"LiveCountdownBegin"
@@ -69,7 +69,7 @@
 	"LiveCountdown"
 	{
 		"#format"	"{1:d}"
-		"hu"		"Kezdés: {1}\nMégse: !unready / F2"
+		"hu"		"Kezdés {1} mp múlva\nMégse: !unready / F2"
 	}
 
 	"LiveCountdownCancelled"
@@ -90,7 +90,7 @@
 	"AutoStartCountdown"
 	{
 		"#format"	"{1:d}"
-		"hu"		"Kezdés: {1}"
+		"hu"		"Kezdés {1} mp múlva"
 	}
 
 	"AutoStartWaiting"

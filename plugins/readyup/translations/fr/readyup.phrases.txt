@@ -24,7 +24,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"fr"		"[{olive}Readyup{default}] Temps jusqu'au prochain vote: {blue}{1} s{default}."
+		"fr"		"{blue}[{default}ReadyUp{blue}] {default}Prochain vote dans {blue}{1}{default} s."
 	}
 
 	"Player marked unready"
@@ -53,44 +53,44 @@
 
 	"HintReady"
 	{
-		"fr"		"Vous êtes prêt.\nPas prêt: !unready / F2"
+		"fr"		"Vous êtes prêt.\nAnnuler : !unready / F2"
 	}
 
 	"HintUnready"
 	{
-		"fr"		"Vous n’êtes pas prêt.\nPrêt: !ready / F1"
+		"fr"		"Vous n’êtes pas encore prêt.\nPrêt : !ready / F1"
 	}
 
 	"LiveCountdownBegin"
 	{
-		"fr"		"Le match commence!\nAnnuler: !unready / F2"
+		"fr"		"Le match commence !\nAnnuler: !unready / F2"
 	}
 
 	"LiveCountdown"
 	{
 		"#format"	"{1:d}"
-		"fr"		"Début dans: {1}\nAnnuler: !unready / F2"
+		"fr"		"Début dans {1} s\nAnnuler : !unready / F2"
 	}
 
 	"LiveCountdownCancelled"
 	{
-		"fr"		"Compte à rebours annulé!"
+		"fr"		"Compte à rebours annulé !"
 	}
 
 	"RoundIsLive"
 	{
-		"fr"		"La manche a commencé!"
+		"fr"		"La manche a commencé !"
 	}
 
 	"InitiateAutoStart"
 	{
-		"fr"		"Le jeu démarre automatiquement!"
+		"fr"		"Le jeu démarre automatiquement !"
 	}
 
 	"AutoStartCountdown"
 	{
 		"#format"	"{1:d}"
-		"fr"		"Début dans: {1}"
+		"fr"		"Début dans {1} s"
 	}
 
 	"AutoStartWaiting"

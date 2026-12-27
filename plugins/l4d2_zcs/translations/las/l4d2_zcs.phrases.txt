@@ -19,12 +19,12 @@
 
 	"ClassesUpAllow"
 	{
-		"las"		"No hay otras clases disponibles. Puedes repetir la última."
+		"las"		"No hay otras clases libres. Puedes repetir la anterior."
 	}
 
 	"ClassesUpDeny"
 	{
-		"las"		"No hay otras clases disponibles. Conserva tu clase o espera."
+		"las"		"No hay otras clases libres. Mantén la actual o espera."
 	}
 
 	"NotifyLock"

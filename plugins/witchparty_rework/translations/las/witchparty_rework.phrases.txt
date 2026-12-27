@@ -17,7 +17,7 @@
 
 	"Incapacitated"
 	{
-		"las"		"{red}¡Cayó un superviviente!{default} Witches que aparecieron: {red}%d{default}."
+		"las"		"Por cada {red}incap{default} vuelven a aparecer {red}%d{default} Witches."
 	}
 
 	"AllWitchesKilled"

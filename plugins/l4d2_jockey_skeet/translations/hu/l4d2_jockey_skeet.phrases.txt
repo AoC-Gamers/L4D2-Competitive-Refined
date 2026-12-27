@@ -3,18 +3,18 @@
 	"JockeyVictim"
 	{
 		"#format"	"{1:N}"
-		"hu"		"{green}★★{default} {olive}{1}{default} → {blue}Skeet{default} → Te"
+		"hu"		"{green}★★{default} {olive}{1}{default} {blue}Skeettel{default} szedett le."
 	}
 
 	"JockeyAttacker"
 	{
 		"#format"	"{1:N}"
-		"hu"		"{green}★★{default} Te → {blue}Skeet{default} → Jockey ({olive}{1}{default})"
+		"hu"		"{green}★★{default} {blue}Skeettel{default} szedted le {olive}{1}{default} Jockeyját."
 	}
 
 	"JockeyWitness"
 	{
 		"#format"	"{1:N},{2:N}"
-		"hu"		"{green}★★{default} Jockey ({olive}{1}{default}) ← {blue}Skeet{default} ← {olive}{2}{default}"
+		"hu"		"{green}★★{default} {olive}{2}{default} {blue}Skeettel{default} szedte le {olive}{1}{default} Jockeyját."
 	}
 }

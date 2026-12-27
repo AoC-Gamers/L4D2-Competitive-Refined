@@ -39,7 +39,7 @@
 
 	"ProfileUsage"
 	{
-		"pt_p"		"[Confogl] Indica a config e, se quiser, o mapa."
+		"pt_p"		"[Confogl] Indica a config e, se quiseres, o mapa."
 	}
 
 	"ProfileNotFound"
@@ -61,7 +61,7 @@
 
 	"TrackingInactive"
 	{
-		"pt_p"		"[Confogl] Monitorização de CVars do servidor inativo."
+		"pt_p"		"[Confogl] A monitorização das CVars do servidor está desativada."
 	}
 
 	"TrackedCount"

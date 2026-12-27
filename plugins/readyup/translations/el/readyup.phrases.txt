@@ -24,7 +24,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"el"		"[{olive}Readyup{default}] Χρόνος μέχρι την επόμενη ψηφοφορία: {blue}{1} s{default}."
+		"el"		"{blue}[{default}ReadyUp{blue}] {default}Νέα ψηφοφορία σε {blue}{1}{default} δευτ."
 	}
 
 	"Player marked unready"
@@ -53,12 +53,12 @@
 
 	"HintReady"
 	{
-		"el"		"Είσαι έτοιμος.\nΌχι έτοιμος: !unready / F2"
+		"el"		"Είσαι έτοιμος.\nΑκύρωση: !unready / F2"
 	}
 
 	"HintUnready"
 	{
-		"el"		"Δεν είσαι έτοιμος.\nΈτοιμος: !ready / F1"
+		"el"		"Δεν είσαι ακόμα έτοιμος.\nΈτοιμος: !ready / F1"
 	}
 
 	"LiveCountdownBegin"
@@ -69,7 +69,7 @@
 	"LiveCountdown"
 	{
 		"#format"	"{1:d}"
-		"el"		"Έναρξη σε: {1}\nΑκύρωση: !unready / F2"
+		"el"		"Έναρξη σε {1} δευτ.\nΑκύρωση: !unready / F2"
 	}
 
 	"LiveCountdownCancelled"
@@ -90,7 +90,7 @@
 	"AutoStartCountdown"
 	{
 		"#format"	"{1:d}"
-		"el"		"Έναρξη σε: {1}"
+		"el"		"Έναρξη σε {1} δευτ."
 	}
 
 	"AutoStartWaiting"

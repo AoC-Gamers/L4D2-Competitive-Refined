@@ -3,24 +3,24 @@
 	"LadderSpeed"
 	{
 		"#format"	"{1:N},{2:s}"
-		"lv"		"{1} ({2}) — Cīņa izmantot lidojuma ātruma kļūdu."
+		"lv"		"{1} ({2}) — Mēģinājums izmantot kļūdu: ātrāka kāpšana pa kāpnēm."
 	}
 
 	"FallDamage"
 	{
 		"#format"	"{1:N},{2:s}"
-		"lv"		"{1} ({2}) — Izmantojums, lai izvairītos no krituma bojājumiem."
+		"lv"		"{1} ({2}) — Aizdomas par kļūdas izmantošanu, lai izvairītos no kritiena bojājumiem."
 	}
 
 	"HealthBoost"
 	{
 		"#format"	"{1:N},{2:s}"
-		"lv"		"{1} ({2}) — Cīņa izmantot kļūdu, lai iegūtu veselību."
+		"lv"		"{1} ({2}) — Mēģinājums izmantot kļūdu: papildu veselība."
 	}
 
 	"LadderReload"
 	{
 		"#format"	"{1:N},{2:s}"
-		"lv"		"{1} ({2}) — Cīņa izmantot kļūdu, lai pārkrautu lejuves."
+		"lv"		"{1} ({2}) — Mēģinājums izmantot kļūdu: ieroča pārlādēšana uz kāpnēm."
 	}
 }

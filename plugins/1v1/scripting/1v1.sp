@@ -35,7 +35,7 @@ public Plugin myinfo =
 	name = "1v1 EQ",
 	author = "Blade + Confogl Team, Tabun, Visor",
 	description = "A plugin designed to support 1v1.",
-	version = "0.2.8",
+	version = "0.2.9",
 	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
 };
 

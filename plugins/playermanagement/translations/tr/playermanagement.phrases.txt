@@ -12,7 +12,7 @@
 
 	"NoSnoop"
 	{
-		"tr"		"Tank — {red}Diğer takımı gözetleme{default}!"
+		"tr"		"{red}Tank oyundayken izleyiciye geçemezsin{default}!"
 	}
 
 	"BecomeSpectator"
@@ -22,7 +22,7 @@
 
 	"WhileCapped"
 	{
-		"tr"		"{red}Sıkıştırılmışken izleyici moduna geçemezsiniz{default}!"
+		"tr"		"{red}Özel bir enfekte seni yakalamışken izleyiciye geçemezsin{default}!"
 	}
 
 	"FixBot"

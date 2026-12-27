@@ -13,7 +13,7 @@
 	"TryAgain"
 	{
 		"#format"	"{1:i}"
-		"el"		"Η ψηφοφορία δεν είναι διαθέσιμη {1} s."
+		"el"		"Νέα ψηφοφορία σε {1} δευτ."
 	}
 
 	"ChangeDifficulty"
@@ -37,7 +37,7 @@
 	"ChangeAllTalk"
 	{
 		"#format"	"{1:N},{2:s},{3:s}"
-		"el"		"{green}{1}{default} Άρχισε η ψηφοφορία για {olive}{2}{default}: {green}{3}{default}"
+		"el"		"{green}{1}{default} — Ψηφοφορία: {olive}{2}{default} — {green}{3}{default}"
 	}
 
 	"VoteDisabled"

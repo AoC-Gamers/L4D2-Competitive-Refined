@@ -8,13 +8,13 @@
 	"HealthRemaining"
 	{
 		"#format"	"{1:N},{2:s},{3:d}"
-		"hu"		"{red}{1}{default} ({green}{2}{default}) — Maradék életerő: {olive}{3}{default} HP"
+		"hu"		"{red}{1}{default} ({green}{2}{default}) — {olive}{3}{default} HP"
 	}
 
 	"HealthRemainingAI"
 	{
 		"#format"	"{1:s},{2:d}"
-		"hu"		"{blue}[{default}BOT{blue}]{default} {green}{1}{default} — Maradék életerő: {olive}{2}{default} HP"
+		"hu"		"{blue}[{default}BOT{blue}]{default} {green}{1}{default} — {olive}{2}{default} HP"
 	}
 
 	"UMad"

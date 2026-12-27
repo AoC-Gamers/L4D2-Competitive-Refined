@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.10 — 2026-12-26
+
+- Clarify round summaries, Scavenge halves, Survival attempts and command help. Install the updated phrase files with the plugin.
+
 ## 1.2.9 — 2026-12-26
 
 - Add 27 languages for all 199 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

@@ -3,18 +3,18 @@
 	"JockeyVictim"
 	{
 		"#format"	"{1:N}"
-		"ar"		"{green}★★{default} {olive}{1}{default} → {blue}Skeet{default} → أنت"
+		"ar"		"{green}★★{default} نفّذ {olive}{1}{default} حركة {blue}Skeet{default} ضدك."
 	}
 
 	"JockeyAttacker"
 	{
 		"#format"	"{1:N}"
-		"ar"		"{green}★★{default} أنت → {blue}Skeet{default} → Jockey ({olive}{1}{default})"
+		"ar"		"{green}★★{default} نفّذت {blue}Skeet{default} ضد Jockey الذي يتحكم به {olive}{1}{default}."
 	}
 
 	"JockeyWitness"
 	{
 		"#format"	"{1:N},{2:N}"
-		"ar"		"{green}★★{default} Jockey ({olive}{1}{default}) ← {blue}Skeet{default} ← {olive}{2}{default}"
+		"ar"		"{green}★★{default} نفّذ {olive}{2}{default} حركة {blue}Skeet{default} ضد Jockey الذي يتحكم به {olive}{1}{default}."
 	}
 }

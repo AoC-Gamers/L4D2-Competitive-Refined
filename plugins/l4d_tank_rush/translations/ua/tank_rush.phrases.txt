@@ -7,16 +7,16 @@
 
 	"freeze"
 	{
-		"ua"		"{red}Tank {default}— У грі. {olive}Оцінка відстані призупинена{default}!"
+		"ua"		"{red}Tank {default}— У грі. {olive}Нарахування очок за відстань призупинено{default}!"
 	}
 
 	"unfreeze"
 	{
-		"ua"		"{red}Tank {default}— Мертвий. {olive}Відстань відзначається знову{default}!"
+		"ua"		"{red}Tank {default}— Мертвий. {olive}Очки за відстань знову нараховуються{default}!"
 	}
 
 	"saferoom"
 	{
-		"ua"		"{red}Пережилі потрапили в безпечну кімнату{default}. {olive}Відстань відзначається знову{default}!"
+		"ua"		"{red}Вцілілі дісталися сховища{default}. {olive}Очки за відстань знову нараховуються{default}!"
 	}
 }

@@ -7,12 +7,12 @@
 
 	"Refilled"
 	{
-		"ro"		"{default}({green}%N{default}) {olive}Control {red}100％"
+		"ro"		"{default}({green}%N{default}) {olive}Bara de control este din nou plină{default}."
 	}
 
 	"RefilledBot"
 	{
-		"ro"		"{olive}Control {red}100％"
+		"ro"		"{olive}Bara de control este din nou plină{default}."
 	}
 
 	"TagSelection"
@@ -22,12 +22,12 @@
 
 	"YouBecomeTank"
 	{
-		"ro"		"{green}Următorul {default}({red}Tank{default}): Tu!"
+		"ro"		"{green}Vei juca rolul de {red}Tank{default}!"
 	}
 
 	"BecomeTank"
 	{
-		"ro"		"{red}Tank {default}— Următorul: {olive}%N{default}!"
+		"ro"		"{olive}%N {default}va juca rolul de {red}Tank{default}!"
 	}
 
 	"TagControl"
@@ -37,16 +37,16 @@
 
 	"InvalidTarget"
 	{
-		"ro"		"{default}Tank — Transferul a eşuat"
+		"ro"		"{default}Nu poți pasa Tank-ul acestui jucător."
 	}
 
 	"NoInfected"
 	{
-		"ro"		"{olive}%N {default}— Transfer ✗ (Echipa necesară: Infectați) (Tank)."
+		"ro"		"{olive}%N {default}nu este în echipa infectaților și nu poate prelua Tank-ul."
 	}
 
 	"HintText"
 	{
-		"ro"		"Control: 100％"
+		"ro"		"Bara de control este din nou plină"
 	}
 }

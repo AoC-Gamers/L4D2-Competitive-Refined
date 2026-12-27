@@ -8,13 +8,13 @@
 	"HealthRemaining"
 	{
 		"#format"	"{1:N},{2:s},{3:d}"
-		"nl"		"{red}{1}{default} ({green}{2}{default}) — Resterende HP: {olive}{3}{default} HP"
+		"nl"		"{red}{1}{default} ({green}{2}{default}) — {olive}{3}{default} HP"
 	}
 
 	"HealthRemainingAI"
 	{
 		"#format"	"{1:s},{2:d}"
-		"nl"		"{blue}[{default}BOT{blue}]{default} {green}{1}{default} — Resterende HP: {olive}{2}{default} HP"
+		"nl"		"{blue}[{default}BOT{blue}]{default} {green}{1}{default} — {olive}{2}{default} HP"
 	}
 
 	"UMad"

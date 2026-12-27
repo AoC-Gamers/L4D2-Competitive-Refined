@@ -64,7 +64,7 @@
 
 	"ConsoleNotInTeam"
 	{
-		"nl"		"Vereist team: Overlevenden."
+		"nl"		"De speler moet bij de overlevenden zitten."
 	}
 
 	"ConsoleAddedItem"

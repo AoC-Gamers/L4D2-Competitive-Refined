@@ -114,7 +114,7 @@
 
 	"TeamWiped"
 	{
-		"he"		"{olive}הקבוצה הושמדה{default}"
+		"he"		"{olive}Wipe{default}"
 	}
 
 	"BonusDepleted"

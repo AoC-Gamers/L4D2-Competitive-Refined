@@ -64,7 +64,7 @@
 
 	"ConsoleNotInTeam"
 	{
-		"hu"		"Szükséges csapat: Túlélők."
+		"hu"		"A játékosnak a túlélők csapatában kell lennie."
 	}
 
 	"ConsoleAddedItem"

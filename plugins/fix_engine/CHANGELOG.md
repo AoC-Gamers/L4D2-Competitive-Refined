@@ -1,5 +1,9 @@
 # [L4D & L4D2] Engine Fix changelog
 
+## 1.3.6 — 2026-12-26
+
+- Clarify which exploit was attempted and distinguish suspected fall damage avoidance. Install the updated phrase files with the plugin.
+
 ## 1.3.5 — 2026-12-26
 
 - Add 27 languages for all 4 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

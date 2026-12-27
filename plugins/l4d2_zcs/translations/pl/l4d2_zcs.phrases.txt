@@ -2,51 +2,51 @@
 {
 	"NotifyKey"
 	{
-		"pl"		"Ghost — Zmiana klasy zainfekowanej: %t."
+		"pl"		"W trybie ducha naciśnij %t, aby zmienić klasę."
 	}
 
 	"LimitsUp"
 	{
 		"#format"	"{1:d},{2:d}"
-		"pl"		"Wybierz aktualną klasę lub poczekaj. ({1}/{2})"
+		"pl"		"Osiągnięto limit. Zostań przy obecnej klasie lub poczekaj. ({1}/{2})"
 	}
 
 	"CooldownWait"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"pl"		"Czekam na wolne miejsce: {1} ({2}/{3})"
+		"pl"		"Czekamy na zwolnienie klasy {1} ({2}/{3})"
 	}
 
 	"ClassesUpAllow"
 	{
-		"pl"		"Nie ma dostępnych zajęć."
+		"pl"		"Brak innych wolnych klas. Możesz ponownie wybrać poprzednią."
 	}
 
 	"ClassesUpDeny"
 	{
-		"pl"		"Nie ma dostępnych klas. Wybierz aktualną klasę lub poczekaj."
+		"pl"		"Brak innych wolnych klas. Zostań przy obecnej klasie lub poczekaj."
 	}
 
 	"NotifyLock"
 	{
 		"#format"	"{1:.0f}"
-		"pl"		"Czas pozostały do wyboru klasy: {1} s."
+		"pl"		"Wybór klasy zostanie zablokowany za {1} s."
 	}
 
 	"SwitchLock"
 	{
 		"#format"	"{1:.0f}"
-		"pl"		"Wybór klasy zablokowany ({1} s)."
+		"pl"		"Czas na wybór klasy minął ({1} s)."
 	}
 
 	"MELEE"
 	{
-		"pl"		"MELEE"
+		"pl"		"ODEPCHNIJ"
 	}
 
 	"RELOAD"
 	{
-		"pl"		"Przeładuj"
+		"pl"		"PRZEŁADUJ"
 	}
 
 	"ZOOM"
@@ -61,6 +61,6 @@
 
 	"InfectedLimits"
 	{
-		"pl"		"Zainfekowane granice klasy"
+		"pl"		"Limity zarażonych"
 	}
 }

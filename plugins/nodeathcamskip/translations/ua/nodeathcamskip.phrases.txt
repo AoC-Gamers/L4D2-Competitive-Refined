@@ -3,6 +3,6 @@
 	"WarnExploiting"
 	{
 		"#format"	"{1:N}"
-		"ua"		"{red}[{default}Exploit{red}] {olive}{1} {default}— Спробуйте пропустити час очікування після смерті."
+		"ua"		"{red}[{default}Exploit{red}] {olive}{1} {default}— Спроба пропустити очікування після смерті."
 	}
 }

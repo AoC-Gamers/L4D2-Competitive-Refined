@@ -7,17 +7,17 @@
 
 	"TankPlay"
 	{
-		"vi"		"Tank — {blue}Horde dừng lại{default}. Khoảng cách cho đến khi đám đông quay trở lại: {blue}%0.1f%%{default}."
+		"vi"		"Tank — {blue}Tạm ngừng đợt zombie{default}. Tiến thêm {blue}%0.1f%%{default} thì đợt zombie sẽ trở lại."
 	}
 
 	"UntilHordeStarts"
 	{
-		"vi"		"Khoảng cách cho đến khi đám đông bắt đầu: {blue}%0.1f%%{default}…"
+		"vi"		"Tiến thêm {blue}%0.1f%%{default} thì đợt zombie sẽ trở lại."
 	}
 
 	"HordeResumed"
 	{
-		"vi"		"{blue}Đám quân đã trở lại{default} ({green}%i%%{default}). Tiến lên làm cho nó mạnh mẽ hơn."
+		"vi"		"Đợt zombie đã trở lại với cường độ {green}%i%%{default}. Càng tiến xa, zombie càng đông."
 	}
 
 	"HordeStrength"

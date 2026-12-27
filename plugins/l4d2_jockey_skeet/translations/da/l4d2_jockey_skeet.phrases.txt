@@ -3,18 +3,18 @@
 	"JockeyVictim"
 	{
 		"#format"	"{1:N}"
-		"da"		"{green}★★{default} {olive}{1}{default} → {blue}Skeet{default} → Du"
+		"da"		"{green}★★{default} {olive}{1}{default} lavede et {blue}Skeet{default} på dig."
 	}
 
 	"JockeyAttacker"
 	{
 		"#format"	"{1:N}"
-		"da"		"{green}★★{default} Du → {blue}Skeet{default} → Jockey ({olive}{1}{default})"
+		"da"		"{green}★★{default} Du lavede et {blue}Skeet{default} på {olive}{1}{default}s Jockey."
 	}
 
 	"JockeyWitness"
 	{
 		"#format"	"{1:N},{2:N}"
-		"da"		"{green}★★{default} Jockey ({olive}{1}{default}) ← {blue}Skeet{default} ← {olive}{2}{default}"
+		"da"		"{green}★★{default} {olive}{2}{default} lavede et {blue}Skeet{default} på {olive}{1}{default}s Jockey."
 	}
 }

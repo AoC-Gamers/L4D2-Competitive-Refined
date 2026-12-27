@@ -3,24 +3,24 @@
 	"LadderSpeed"
 	{
 		"#format"	"{1:N},{2:s}"
-		"sk"		"{1} ({2}) — Pokúsil sa využiť chybu rýchlosti rebríčka."
+		"sk"		"{1} ({2}) — Pokus o zneužitie chyby: rýchlejšie lezenie po rebríku."
 	}
 
 	"FallDamage"
 	{
 		"#format"	"{1:N},{2:s}"
-		"sk"		"{1} ({2}) — Podozrenie na použitie chrobáka na zabránenie poškodeniu pri páde."
+		"sk"		"{1} ({2}) — Podozrenie na zneužitie chyby na zabránenie zraneniu pri páde."
 	}
 
 	"HealthBoost"
 	{
 		"#format"	"{1:N},{2:s}"
-		"sk"		"{1} ({2}) — Pokúsil sa využiť chybu na získanie zdravia."
+		"sk"		"{1} ({2}) — Pokus o zneužitie chyby: zvýšenie zdravia."
 	}
 
 	"LadderReload"
 	{
 		"#format"	"{1:N},{2:s}"
-		"sk"		"{1} ({2}) — Pokúsil som sa využiť chybu na načítanie rebríka."
+		"sk"		"{1} ({2}) — Pokus o zneužitie chyby: prebíjanie na rebríku."
 	}
 }

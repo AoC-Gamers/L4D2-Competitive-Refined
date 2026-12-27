@@ -7,16 +7,16 @@
 
 	"freeze"
 	{
-		"sk"		"{red}Tank {default}— V hre. {olive}Odstupové skóre pozastavené{default}!"
+		"sk"		"{red}Tank {default}— V hre. {olive}Body za vzdialenosť sa nepočítajú{default}!"
 	}
 
 	"unfreeze"
 	{
-		"sk"		"{red}Tank {default}— Mŕtvy. {olive}Odstupové skóre sa obnovilo{default}!"
+		"sk"		"{red}Tank {default}— Mŕtvy. {olive}Body za vzdialenosť sa opäť počítajú{default}!"
 	}
 
 	"saferoom"
 	{
-		"sk"		"{red}Preživší sa dostali do bezpečnej miestnosti{default}. {olive}Odstupové skóre sa obnovilo{default}!"
+		"sk"		"{red}Preživší dorazili do úkrytu{default}. {olive}Body za vzdialenosť sa opäť počítajú{default}!"
 	}
 }

@@ -7,7 +7,7 @@
 
 	"NoCommonRemaining"
 	{
-		"no"		"{red}Ingen vanlige smittet igjen{default}!"
+		"no"		"{red}Ingen vanlige infiserte igjen{default}!"
 	}
 
 	"CommonRemaining"
@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"no"		"{blue}Begrenset horde{default}: {olive}%i{default} CI. Trykk fremover eller vent til det slutter!"
+		"no"		"{blue}Horde{default}: {olive}%i{default} CI. Rykk fram eller vent til horden er borte!"
 	}
 }

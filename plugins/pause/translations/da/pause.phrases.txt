@@ -22,7 +22,7 @@
 
 	"PauseDelay"
 	{
-		"da"		"{blue}PAUSE{default}: {olive}%d"
+		"da"		"{blue}Pause om{default} {olive}%d{default} sek."
 	}
 
 	"ServerPaused"
@@ -192,7 +192,7 @@
 
 	"CountdownReadyDelay"
 	{
-		"da"		"{blue}Spillet fortsætter om{default}: {olive}%d{default}…"
+		"da"		"{blue}Spillet fortsætter om{default} {olive}%d{default} sek…"
 	}
 
 	"CountdownCancelled"
@@ -207,7 +207,7 @@
 
 	"CallvoteNoExploit"
 	{
-		"da"		"Du har lige skiftet hold."
+		"da"		"Du har lige skiftet hold. Vent et par sekunder, før du stemmer."
 	}
 
 	"CallvoteCannotTargetAdmin"

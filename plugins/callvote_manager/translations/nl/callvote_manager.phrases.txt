@@ -13,7 +13,7 @@
 	"TryAgain"
 	{
 		"#format"	"{1:i}"
-		"nl"		"Stemmen is niet beschikbaar {1} s."
+		"nl"		"Volgende stemming over {1} s."
 	}
 
 	"ChangeDifficulty"
@@ -37,7 +37,7 @@
 	"ChangeAllTalk"
 	{
 		"#format"	"{1:N},{2:s},{3:s}"
-		"nl"		"{green}{1}{default} De stemming is gestart voor {olive}{2}{default}: {green}{3}{default}"
+		"nl"		"{green}{1}{default} — Stemming: {olive}{2}{default} — {green}{3}{default}"
 	}
 
 	"VoteDisabled"

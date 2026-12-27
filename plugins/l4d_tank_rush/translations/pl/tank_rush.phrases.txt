@@ -7,16 +7,16 @@
 
 	"freeze"
 	{
-		"pl"		"{red}Tank {default}— W grze. {olive}Odległość pomiarowa wstrzymana{default}!"
+		"pl"		"{red}Tank {default}— W grze. {olive}Punkty za dystans zostały zamrożone{default}!"
 	}
 
 	"unfreeze"
 	{
-		"pl"		"{red}Tank {default}— Martwy. {olive}Wznowiono ocenę odległości{default}!"
+		"pl"		"{red}Tank {default}— Martwy. {olive}Punkty za dystans znów są naliczane{default}!"
 	}
 
 	"saferoom"
 	{
-		"pl"		"{red}Ocalali dotarli do pokoju bezpieczeństwa{default}. {olive}Wznowiono ocenę odległości{default}!"
+		"pl"		"{red}Ocalali dotarli do schronienia{default}. {olive}Punkty za dystans znów są naliczane{default}!"
 	}
 }

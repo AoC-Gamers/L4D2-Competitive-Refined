@@ -18,12 +18,12 @@
 	"InfectedAllowed"
 	{
 		"#format"	"{1:s}"
-		"las"		"[Infectados] Bhop permitido para {1}."
+		"las"		"[Infectados] {1} puede hacer bhop."
 	}
 
 	"InfectedBlocked"
 	{
 		"#format"	"{1:s}"
-		"las"		"[Infectados] Bhop desactivado para {1}."
+		"las"		"[Infectados] {1} no puede hacer bhop."
 	}
 }

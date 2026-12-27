@@ -13,7 +13,7 @@
 	"TryAgain"
 	{
 		"#format"	"{1:i}"
-		"tr"		"Oy kullanılamıyor {1} s."
+		"tr"		"Sonraki oylamaya {1} sn kaldı."
 	}
 
 	"ChangeDifficulty"
@@ -37,7 +37,7 @@
 	"ChangeAllTalk"
 	{
 		"#format"	"{1:N},{2:s},{3:s}"
-		"tr"		"{green}{1}{default} Oylama başladı {olive}{2}{default}: {green}{3}{default}"
+		"tr"		"{green}{1}{default} — Oylama: {olive}{2}{default} — {green}{3}{default}"
 	}
 
 	"VoteDisabled"

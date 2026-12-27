@@ -7,7 +7,7 @@
 
 	"TankPlay"
 	{
-		"zho"		"Tank 出場，屍潮{blue}暫停{default}！再推進 {blue}%0.1f%%{default}，屍潮就會恢復。"
+		"zho"		"Tank 出場，屍潮{blue}暫停{default}！再推進 {blue}%0.1f%%{default} 就會恢復。"
 	}
 
 	"UntilHordeStarts"
@@ -17,7 +17,7 @@
 
 	"HordeResumed"
 	{
-		"zho"		"屍潮已{blue}恢復{default}，目前強度 {green}%i%%{default}。繼續推進會增強屍潮。"
+		"zho"		"屍潮已{blue}恢復{default}，目前強度為 {green}%i%%{default}。推進得越遠，屍潮就越強。"
 	}
 
 	"HordeStrength"

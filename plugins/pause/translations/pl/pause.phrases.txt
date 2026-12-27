@@ -22,7 +22,7 @@
 
 	"PauseDelay"
 	{
-		"pl"		"{blue}PAUZA{default}: {olive}%d"
+		"pl"		"{blue}Pauza za{default} {olive}%d{default} s"
 	}
 
 	"ServerPaused"
@@ -192,7 +192,7 @@
 
 	"CountdownReadyDelay"
 	{
-		"pl"		"{blue}Wznowienie za{default}: {olive}%d{default}…"
+		"pl"		"{blue}Wznowienie za{default} {olive}%d{default} s…"
 	}
 
 	"CountdownCancelled"
@@ -207,7 +207,7 @@
 
 	"CallvoteNoExploit"
 	{
-		"pl"		"Właśnie zmieniłeś drużynę."
+		"pl"		"Po zmianie drużyny musisz odczekać kilka sekund przed głosowaniem."
 	}
 
 	"CallvoteCannotTargetAdmin"

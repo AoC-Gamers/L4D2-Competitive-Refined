@@ -7,7 +7,7 @@
 
 	"NoCommonRemaining"
 	{
-		"nl"		"{red}Geen gewone geïnfecteerden meer{default}!"
+		"nl"		"{red}Geen gewone geïnfecteerden meer over{default}!"
 	}
 
 	"CommonRemaining"
@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"nl"		"{blue}Beperkte horde{default}: {olive}%i{default} CI. Vooruit duwen of wachten tot het voorbij is!"
+		"nl"		"{blue}Horde{default}: {olive}%i{default} CI. Ga door of wacht tot de horde voorbij is!"
 	}
 }

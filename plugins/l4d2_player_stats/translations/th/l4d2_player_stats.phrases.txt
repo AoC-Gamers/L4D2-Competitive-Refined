@@ -58,17 +58,17 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"th"		"sm_stats_utils - Molotov / Bile / Pipe."
+		"th"		"sm_stats_utils - รอบ · จำนวนครั้งที่ขว้าง (Molotov, Bile, Pipe Bomb)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"th"		"sm_stats_items - รอบ · ไอเทม."
+		"th"		"sm_stats_items - รอบ · ไอเทมสิ้นเปลือง (Pills, Adrenaline, Kits, Defib)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"th"		"sm_stats_support - ทีมสนับสนุนรอบนี้."
+		"th"		"sm_stats_support - รอบ · การช่วยเหลือ."
 	}
 
 	"HelpCommandMVPScavenge"
@@ -78,12 +78,12 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"th"		"sm_stats_infect - SI · Pins / Support."
+		"th"		"sm_stats_infect - ครึ่ง · SI (Pins, การช่วยเหลือ)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"th"		"sm_stats_tank - Tank · ความเสียหาย, เวลา."
+		"th"		"sm_stats_tank - ครึ่ง · Tank (ความเสียหาย, เวลา)."
 	}
 
 	"HelpCommandMVPHelp"
@@ -177,91 +177,91 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"th"		"{1} - Campaign -- ความพยายาม {2} -- {3}"
+		"th"		"{1} - แคมเปญ · สรุปแต่ละรอบ -- ครั้งที่ {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"th"		"{1} - Campaign -- ความพยายาม {2} -- ทุกแผนที่"
+		"th"		"{1} - แคมเปญ · สรุปแต่ละรอบ -- ครั้งที่ {2} -- ทุกแผนที่"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"th"		"{1} - รอบ · ทักษะ -- ซีรี่ย์ {2} -- {3}"
+		"th"		"{1} - สรุปแต่ละรอบ -- ซีรีส์ {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"th"		"{1} - รอบ · ทักษะ -- ซีรี่ย์ {2} -- ทุกแผนที่"
+		"th"		"{1} - สรุปแต่ละรอบ -- ซีรีส์ {2} -- ทุกแผนที่"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"th"		"{1} - Scavenge · เวลา -- Match {2} -- {3}"
+		"th"		"{1} - Scavenge · ครึ่ง -- แมตช์ {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"th"		"{1} - Scavenge · เวลา -- Match {2} -- ทุกแผนที่"
+		"th"		"{1} - Scavenge · ครึ่ง -- แมตช์ {2} -- ทุกแผนที่"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"th"		"{1} - Survival · ความพยายาม · ทักษะ -- Set {2} -- {3}"
+		"th"		"{1} - Survival · ครั้งที่ -- ซีรีส์ {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"th"		"{1} - Survival · ความพยายาม · ทักษะ -- Set {2} -- ทุกแผนที่"
+		"th"		"{1} - Survival · ครั้งที่ -- ซีรีส์ {2} -- ทุกแผนที่"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"th"		"{1} - รอบ · ทักษะ -- เซสชัน {2} -- {3}"
+		"th"		"{1} - สรุปแต่ละรอบ -- เซสชัน {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"th"		"{1} - รอบ · ทักษะ -- เซสชัน {2} -- ทุกแผนที่"
+		"th"		"{1} - สรุปแต่ละรอบ -- เซสชัน {2} -- ทุกแผนที่"
 	}
 
 	"HistorySummaryCampaign"
 	{
 		"#format"	"{1:d}"
-		"th"		"รายการโครงการ: {1}"
+		"th"		"แคมเปญ · รายการ: {1}"
 	}
 
 	"HistorySummarySeries"
 	{
 		"#format"	"{1:d}"
-		"th"		"ซีรี่ย์ · รอบ: {1}"
+		"th"		"ซีรีส์ · รอบ: {1}"
 	}
 
 	"HistorySummaryScavenge"
 	{
 		"#format"	"{1:d}"
-		"th"		"Scavenge · การเล่นครึ่ง: {1}"
+		"th"		"Scavenge · ครึ่ง: {1}"
 	}
 
 	"HistorySummarySurvival"
 	{
 		"#format"	"{1:d},{2:s}"
-		"th"		"Survival · ความพยายาม: {1} | เวลาที่ดีที่สุด: {2}"
+		"th"		"Survival · ครั้งที่: {1} | เวลาที่ดีที่สุด: {2}"
 	}
 
 	"HistorySummaryGeneric"
 	{
 		"#format"	"{1:d}"
-		"th"		"บันทึกประวัติศาสตร์: {1}"
+		"th"		"รายการ: {1}"
 	}
 
 	"HistoryCampaignScore"
@@ -350,13 +350,13 @@
 	"PanelTitleConsumableStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"th"		"{1} - อุปกรณ์ใช้ -- รอบ {2}"
+		"th"		"{1} - ไอเทมสิ้นเปลือง -- รอบ {2}"
 	}
 
 	"PanelTitleSupportStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"th"		"{1} - การสนับสนุน -- รอบ {2}"
+		"th"		"{1} - การช่วยเหลือ -- รอบ {2}"
 	}
 
 	"PanelTitleScavengeStats"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"th"		"รวม: การโยน {1} | ซอมบี้ที่ถูกจุดไฟ {2}"
+		"th"		"รวม · จำนวนครั้งที่ขว้าง: {1} | ซอมบี้ที่ถูกจุดไฟ {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"th"		"รวม: การโยน {1} | ผู้เล่น · Bile {2} | Tank · Bile {3}"
+		"th"		"รวม · จำนวนครั้งที่ขว้าง: {1} | ผู้เล่น · Bile {2} | Tank · Bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"th"		"รวม: การโยน {1}"
+		"th"		"รวม · จำนวนครั้งที่ขว้าง: {1}"
 	}
 
 	"PanelTotalsConsumables"
@@ -635,7 +635,7 @@
 
 	"ColumnCount"
 	{
-		"th"		"การโยน"
+		"th"		"จำนวนครั้งที่ขว้าง"
 	}
 
 	"ColumnTotal"

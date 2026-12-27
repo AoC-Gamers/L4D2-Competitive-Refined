@@ -16,7 +16,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 
 | Server path | Version | Public API |
 | --- | --- | --- |
-| [`confoglcompmod.smx`](../plugins/confoglcompmod/README.md) | `3.1.9` | `confogl.inc` |
+| [`confoglcompmod.smx`](../plugins/confoglcompmod/README.md) | `3.1.10` | `confogl.inc` |
 | [`l4d_pause_message.smx`](../plugins/l4d_pause_message/README.md) | `1.0` | — |
 | [`left4dhooks.smx`](../plugins/left4dhooks/README.md) | `1.174.3` | `left4dhooks.inc`, `left4dhooks_anim.inc`, `left4dhooks_lux_library.inc`, `left4dhooks_silver.inc`, `left4dhooks_stocks.inc` |
 | [`match_vote.smx`](../plugins/match_vote/README.md) | `1.6.7` | `match_vote.inc` |
@@ -26,10 +26,10 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 
 | Server path | Version | Public API |
 | --- | --- | --- |
-| [`fixes/annoyance_exploit_fixes.smx`](../plugins/annoyance_exploit_fixes/README.md) | `0.2.9` | — |
-| [`fixes/bequiet.smx`](../plugins/bequiet/README.md) | `1.33.11` | — |
+| [`fixes/annoyance_exploit_fixes.smx`](../plugins/annoyance_exploit_fixes/README.md) | `0.2.10` | — |
+| [`fixes/bequiet.smx`](../plugins/bequiet/README.md) | `1.33.12` | — |
 | [`fixes/callvote_core.smx`](../plugins/callvote_core/README.md) | `2.0.8` | `callvote_core.inc`, `callvote_stock.inc` |
-| [`fixes/callvote_manager.smx`](../plugins/callvote_manager/README.md) | `2.2.28` | — |
+| [`fixes/callvote_manager.smx`](../plugins/callvote_manager/README.md) | `2.2.29` | — |
 | [`fixes/command_buffer.smx`](../plugins/command_buffer/README.md) | `2.9.1` | — |
 | [`fixes/firebulletsfix.smx`](../plugins/firebulletsfix/README.md) | `1.0.3` | — |
 | [`fixes/fix_fastmelee.smx`](../plugins/fix_fastmelee/README.md) | `2.3` | — |
@@ -47,7 +47,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`fixes/l4d2_fix_ladder_collision.smx`](../plugins/l4d2_fix_ladder_collision/README.md) | `1.1` | — |
 | [`fixes/l4d2_fix_rocket_pull.smx`](../plugins/l4d2_fix_rocket_pull/README.md) | `0.2` | — |
 | [`fixes/l4d2_fix_tank_rock_handoff.smx`](../plugins/l4d2_fix_tank_rock_handoff/README.md) | `1.0` | — |
-| [`fixes/l4d2_fix_team_shuffle.smx`](../plugins/l4d2_fix_team_shuffle/README.md) | `1.1.9` | `l4d2_fix_team_shuffle.inc` |
+| [`fixes/l4d2_fix_team_shuffle.smx`](../plugins/l4d2_fix_team_shuffle/README.md) | `1.1.10` | `l4d2_fix_team_shuffle.inc` |
 | [`fixes/l4d2_fullupdate_fix.smx`](../plugins/l4d2_fullupdate_fix/README.md) | `1.0` | — |
 | [`fixes/l4d2_hltv_crash_fix.smx`](../plugins/l4d2_hltv_crash_fix/README.md) | `2.2` | — |
 | [`fixes/l4d2_incap_fire_fix.smx`](../plugins/l4d2_incap_fire_fix/README.md) | `1.0.1` | — |
@@ -107,17 +107,17 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 
 | Server path | Version | Public API |
 | --- | --- | --- |
-| [`optional/1v1.smx`](../plugins/1v1/README.md) | `0.2.8` | — |
+| [`optional/1v1.smx`](../plugins/1v1/README.md) | `0.2.9` | — |
 | [`optional/8ball.smx`](../plugins/8ball/README.md) | `1.3.5` | — |
 | [`optional/aitankgank.smx`](../plugins/aitankgank/README.md) | `0.3` | — |
-| [`optional/autopause.smx`](../plugins/autopause/README.md) | `2.6.6` | `autopause.inc` |
+| [`optional/autopause.smx`](../plugins/autopause/README.md) | `2.6.7` | `autopause.inc` |
 | [`optional/blockheatseekingchargers.smx`](../plugins/blockheatseekingchargers/README.md) | `1.3.2` | — |
 | [`optional/blocktrolls.smx`](../plugins/blocktrolls/README.md) | `2.0.1.10` | — |
 | [`optional/boomer_horde_equalizer.smx`](../plugins/boomer_horde_equalizer/README.md) | `1.5` | — |
 | [`optional/boomer_horde_equalizer_refactored.smx`](../plugins/boomer_horde_equalizer_refactored/README.md) | `1.6` | — |
 | [`optional/bossspawningfix.smx`](../plugins/bossspawningfix/README.md) | `1.3` | — |
 | [`optional/caster_assister.smx`](../plugins/caster_assister/README.md) | `2.3.6` | — |
-| [`optional/caster_system.smx`](../plugins/caster_system/README.md) | `2.0.7` | `caster_system.inc` |
+| [`optional/caster_system.smx`](../plugins/caster_system/README.md) | `2.0.8` | `caster_system.inc` |
 | [`optional/cfg_motd.smx`](../plugins/cfg_motd/README.md) | `0.2.1` | — |
 | [`optional/changelog.smx`](../plugins/changelog/README.md) | `3.0.9` | — |
 | [`optional/charger_incap_damage.smx`](../plugins/charger_incap_damage/README.md) | `2.1.0` | — |
@@ -128,7 +128,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/eq_finale_tanks.smx`](../plugins/eq_finale_tanks/README.md) | `2.5.2` | — |
 | [`optional/finale_tank_blocker.smx`](../plugins/finale_tank_blocker/README.md) | `2.1` | — |
 | [`optional/finalefix.smx`](../plugins/finalefix/README.md) | `1.0.2` | — |
-| [`optional/fix_engine.smx`](../plugins/fix_engine/README.md) | `1.3.5` | — |
+| [`optional/fix_engine.smx`](../plugins/fix_engine/README.md) | `1.3.6` | — |
 | [`optional/fix_pill_pass.smx`](../plugins/fix_pill_pass/README.md) | `1.1` | — |
 | [`optional/ghost_hurt.smx`](../plugins/ghost_hurt/README.md) | `1.1.2` | — |
 | [`optional/holdout_bonus.smx`](../plugins/holdout_bonus/README.md) | `0.1.9` | `holdout_bonus.inc` |
@@ -152,10 +152,10 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/l4d2_godframes_control_merge.smx`](../plugins/l4d2_godframes_control_merge/README.md) | `0.6.11` | `godframecontrol.inc` |
 | [`optional/l4d2_hittable_control.smx`](../plugins/l4d2_hittable_control/README.md) | `0.9.4` | `l4d2_hittable_control.inc` |
 | [`optional/l4d2_horde.smx`](../plugins/l4d2_horde/README.md) | `1.3.1` | — |
-| [`optional/l4d2_horde_equaliser.smx`](../plugins/l4d2_horde_equaliser/README.md) | `3.0.15` | — |
+| [`optional/l4d2_horde_equaliser.smx`](../plugins/l4d2_horde_equaliser/README.md) | `3.0.16` | — |
 | [`optional/l4d2_hunter_no_deadstops.smx`](../plugins/l4d2_hunter_no_deadstops/README.md) | `1.0.3` | — |
-| [`optional/l4d2_hybrid_scoremod.smx`](../plugins/l4d2_hybrid_scoremod/README.md) | `3.0.7` | `l4d2_hybrid_scoremod.inc` |
-| [`optional/l4d2_jockey_skeet.smx`](../plugins/l4d2_jockey_skeet/README.md) | `1.4.5` | — |
+| [`optional/l4d2_hybrid_scoremod.smx`](../plugins/l4d2_hybrid_scoremod/README.md) | `3.0.8` | `l4d2_hybrid_scoremod.inc` |
+| [`optional/l4d2_jockey_skeet.smx`](../plugins/l4d2_jockey_skeet/README.md) | `1.4.6` | — |
 | [`optional/l4d2_ladder_rambos.smx`](../plugins/l4d2_ladder_rambos/README.md) | `4.2.1` | — |
 | [`optional/l4d2_ledgeblock.smx`](../plugins/l4d2_ledgeblock/README.md) | `1.0` | — |
 | [`optional/l4d2_m2_control_eq.smx`](../plugins/l4d2_m2_control_eq/README.md) | `1.17` | — |
@@ -166,21 +166,21 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/l4d2_no_hunter_deadstops.smx`](../plugins/l4d2_no_hunter_deadstops/README.md) | `3.4` | — |
 | [`optional/l4d2_no_m2_pulled_and_hunters.smx`](../plugins/l4d2_no_m2_pulled_and_hunters/README.md) | `3.4` | — |
 | [`optional/l4d2_nobackjumps.smx`](../plugins/l4d2_nobackjumps/README.md) | `1.4` | — |
-| [`optional/l4d2_nobhaps.smx`](../plugins/l4d2_nobhaps/README.md) | `0.5.6` | — |
+| [`optional/l4d2_nobhaps.smx`](../plugins/l4d2_nobhaps/README.md) | `0.5.7` | — |
 | [`optional/l4d2_nosecondchances.smx`](../plugins/l4d2_nosecondchances/README.md) | `1.5` | — |
 | [`optional/l4d2_nospitterduringtank.smx`](../plugins/l4d2_nospitterduringtank/README.md) | `2.0` | — |
 | [`optional/l4d2_notankautoaim.smx`](../plugins/l4d2_notankautoaim/README.md) | `0.5` | — |
 | [`optional/l4d2_penalty_bonus.smx`](../plugins/l4d2_penalty_bonus/README.md) | `2.1.7` | `l4d2_penalty_bonus.inc` |
 | [`optional/l4d2_pickup.smx`](../plugins/l4d2_pickup/README.md) | `1.2.8` | — |
-| [`optional/l4d2_player_skills.smx`](../plugins/l4d2_player_skills/README.md) | `1.2.10` | `l4d2_player_skills.inc` |
-| [`optional/l4d2_player_stats.smx`](../plugins/l4d2_player_stats/README.md) | `1.2.9` | `l4d2_player_stats.inc` |
+| [`optional/l4d2_player_skills.smx`](../plugins/l4d2_player_skills/README.md) | `1.2.11` | `l4d2_player_skills.inc` |
+| [`optional/l4d2_player_stats.smx`](../plugins/l4d2_player_stats/README.md) | `1.2.10` | `l4d2_player_stats.inc` |
 | [`optional/l4d2_profitless_ai_tank.smx`](../plugins/l4d2_profitless_ai_tank/README.md) | `0.4` | — |
 | [`optional/l4d2_reload_fix.smx`](../plugins/l4d2_reload_fix/README.md) | `1.8.1` | `l4d2_reload_fix.inc` |
 | [`optional/l4d2_riotcops.smx`](../plugins/l4d2_riotcops/README.md) | `1.6.1` | — |
 | [`optional/l4d2_saferoom_detect.smx`](../plugins/l4d2_saferoom_detect/README.md) | `0.1.2` | `l4d2_saferoom_detect.inc` |
 | [`optional/l4d2_saferoom_item_remove.smx`](../plugins/l4d2_saferoom_item_remove/README.md) | `1.1.1` | — |
-| [`optional/l4d2_scav_gascan_selfburn.smx`](../plugins/l4d2_scav_gascan_selfburn/README.md) | `3.0.6` | — |
-| [`optional/l4d2_setscores.smx`](../plugins/l4d2_setscores/README.md) | `1.5.8` | — |
+| [`optional/l4d2_scav_gascan_selfburn.smx`](../plugins/l4d2_scav_gascan_selfburn/README.md) | `3.0.7` | — |
+| [`optional/l4d2_setscores.smx`](../plugins/l4d2_setscores/README.md) | `1.5.9` | — |
 | [`optional/l4d2_si_ffblock.smx`](../plugins/l4d2_si_ffblock/README.md) | `2.1` | — |
 | [`optional/l4d2_si_staggers.smx`](../plugins/l4d2_si_staggers/README.md) | `1.3` | — |
 | [`optional/l4d2_slowdown_control.smx`](../plugins/l4d2_slowdown_control/README.md) | `2.7.6` | — |
@@ -192,29 +192,29 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/l4d2_spitblock.smx`](../plugins/l4d2_spitblock/README.md) | `2.3` | — |
 | [`optional/l4d2_static_shotgun_spread.smx`](../plugins/l4d2_static_shotgun_spread/README.md) | `1.6.6` | — |
 | [`optional/l4d2_tank_announce.smx`](../plugins/l4d2_tank_announce/README.md) | `1.4.6` | — |
-| [`optional/l4d2_tank_attack_control.smx`](../plugins/l4d2_tank_attack_control/README.md) | `0.8.4` | — |
+| [`optional/l4d2_tank_attack_control.smx`](../plugins/l4d2_tank_attack_control/README.md) | `0.8.5` | — |
 | [`optional/l4d2_tank_charger_m2_fix.smx`](../plugins/l4d2_tank_charger_m2_fix/README.md) | `1.0` | — |
 | [`optional/l4d2_tank_damage_cvars.smx`](../plugins/l4d2_tank_damage_cvars/README.md) | `2.1` | — |
-| [`optional/l4d2_tank_horde_monitor.smx`](../plugins/l4d2_tank_horde_monitor/README.md) | `1.3.5` | — |
+| [`optional/l4d2_tank_horde_monitor.smx`](../plugins/l4d2_tank_horde_monitor/README.md) | `1.3.6` | — |
 | [`optional/l4d2_tank_melee_fury.smx`](../plugins/l4d2_tank_melee_fury/README.md) | `1.0` | — |
 | [`optional/l4d2_tank_props_glow.smx`](../plugins/l4d2_tank_props_glow/README.md) | `3.0` | — |
 | [`optional/l4d2_tankrage.smx`](../plugins/l4d2_tankrage/README.md) | `1.0.8` | — |
 | [`optional/l4d2_thirdperson.smx`](../plugins/l4d2_thirdperson/README.md) | `1.8.2` | — |
 | [`optional/l4d2_tongue_timer.smx`](../plugins/l4d2_tongue_timer/README.md) | `1.2` | — |
 | [`optional/l4d2_ultra_witch.smx`](../plugins/l4d2_ultra_witch/README.md) | `1.2.2` | — |
-| [`optional/l4d2_uncommon_blocker.smx`](../plugins/l4d2_uncommon_blocker/README.md) | `2.3.5` | — |
+| [`optional/l4d2_uncommon_blocker.smx`](../plugins/l4d2_uncommon_blocker/README.md) | `2.3.6` | — |
 | [`optional/l4d2_uniform_spit.smx`](../plugins/l4d2_uniform_spit/README.md) | `1.5.1` | — |
 | [`optional/l4d2_unsilent_jockey.smx`](../plugins/l4d2_unsilent_jockey/README.md) | `0.8` | — |
 | [`optional/l4d2_water_slowdown.smx`](../plugins/l4d2_water_slowdown/README.md) | `1.0.0` | — |
 | [`optional/l4d2_weapon_attributes.smx`](../plugins/l4d2_weapon_attributes/README.md) | `3.1.7` | — |
 | [`optional/l4d2_weapon_spawn_variety.smx`](../plugins/l4d2_weapon_spawn_variety/README.md) | `1.2` | — |
 | [`optional/l4d2_weaponrules.smx`](../plugins/l4d2_weaponrules/README.md) | `1.0.2` | — |
-| [`optional/l4d2_zcs.smx`](../plugins/l4d2_zcs/README.md) | `0.9.12` | — |
-| [`optional/l4d2lib.smx`](../plugins/l4d2lib/README.md) | `3.4.10` | `l4d2lib.inc` |
+| [`optional/l4d2_zcs.smx`](../plugins/l4d2_zcs/README.md) | `0.9.13` | — |
+| [`optional/l4d2lib.smx`](../plugins/l4d2lib/README.md) | `3.4.11` | `l4d2lib.inc` |
 | [`optional/l4d_bash_kills.smx`](../plugins/l4d_bash_kills/README.md) | `1.4` | — |
 | [`optional/l4d_blackandwhite.smx`](../plugins/l4d_blackandwhite/README.md) | `1.31.4` | — |
-| [`optional/l4d_boss_percent.smx`](../plugins/l4d_boss_percent/README.md) | `3.4.4` | `l4d2_boss_percents.inc` |
-| [`optional/l4d_boss_vote.smx`](../plugins/l4d_boss_vote/README.md) | `3.2.15` | `l4d_boss_vote.inc` |
+| [`optional/l4d_boss_percent.smx`](../plugins/l4d_boss_percent/README.md) | `3.4.5` | `l4d2_boss_percents.inc` |
+| [`optional/l4d_boss_vote.smx`](../plugins/l4d_boss_vote/README.md) | `3.2.16` | `l4d_boss_vote.inc` |
 | [`optional/l4d_ci_ffblock.smx`](../plugins/l4d_ci_ffblock/README.md) | `1.1` | — |
 | [`optional/l4d_common_ragdolls_be_gone.smx`](../plugins/l4d_common_ragdolls_be_gone/README.md) | `1.1` | — |
 | [`optional/l4d_equalise_alarm_cars.smx`](../plugins/l4d_equalise_alarm_cars/README.md) | `3.8.1` | — |
@@ -226,9 +226,9 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/l4d_reload_fix.smx`](../plugins/l4d_reload_fix/README.md) | `1.4` | — |
 | [`optional/l4d_return_thrown_items.smx`](../plugins/l4d_return_thrown_items/README.md) | `1.0` | — |
 | [`optional/l4d_rock_lagcomp.smx`](../plugins/l4d_rock_lagcomp/README.md) | `1.13.2` | — |
-| [`optional/l4d_tank_control_eq.smx`](../plugins/l4d_tank_control_eq/README.md) | `0.1.8` | `l4d_tank_control_eq.inc` |
+| [`optional/l4d_tank_control_eq.smx`](../plugins/l4d_tank_control_eq/README.md) | `0.1.9` | `l4d_tank_control_eq.inc` |
 | [`optional/l4d_tank_painfade.smx`](../plugins/l4d_tank_painfade/README.md) | `1.1` | — |
-| [`optional/l4d_tank_rush.smx`](../plugins/l4d_tank_rush/README.md) | `1.1.8` | — |
+| [`optional/l4d_tank_rush.smx`](../plugins/l4d_tank_rush/README.md) | `1.1.9` | — |
 | [`optional/l4d_tankpunchstuckfix.smx`](../plugins/l4d_tankpunchstuckfix/README.md) | `2.0` | — |
 | [`optional/l4d_texture_manager_block.smx`](../plugins/l4d_texture_manager_block/README.md) | `1.1.6` | — |
 | [`optional/l4d_thirdpersonshoulderblock.smx`](../plugins/l4d_thirdpersonshoulderblock/README.md) | `1.5.4` | — |
@@ -237,41 +237,41 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/lerpmonitor.smx`](../plugins/lerpmonitor/README.md) | `2.4.8` | `lerpmonitor.inc` |
 | [`optional/MeleeInTheSafeRoom.smx`](../plugins/MeleeInTheSafeRoom/README.md) | `3.1.6` | — |
 | [`optional/nm3_ladder_damage.smx`](../plugins/nm3_ladder_damage/README.md) | `1.3` | — |
-| [`optional/nodeathcamskip.smx`](../plugins/nodeathcamskip/README.md) | `2.2.4` | — |
+| [`optional/nodeathcamskip.smx`](../plugins/nodeathcamskip/README.md) | `2.2.5` | — |
 | [`optional/nosaferoomkits.smx`](../plugins/nosaferoomkits/README.md) | `0.1.1` | — |
 | [`optional/noteam_nudging.smx`](../plugins/noteam_nudging/README.md) | `1.0` | — |
 | [`optional/panel_text.smx`](../plugins/panel_text/README.md) | `1.2` | — |
-| [`optional/pause.smx`](../plugins/pause/README.md) | `6.12.12` | `pause.inc` |
+| [`optional/pause.smx`](../plugins/pause/README.md) | `6.12.13` | `pause.inc` |
 | [`optional/pill_passer.smx`](../plugins/pill_passer/README.md) | `1.6.4` | — |
-| [`optional/playermanagement.smx`](../plugins/playermanagement/README.md) | `7.1.9` | — |
-| [`optional/practiceogl.smx`](../plugins/practiceogl/README.md) | `2.0.5` | — |
-| [`optional/ratemonitor.smx`](../plugins/ratemonitor/README.md) | `2.6.8` | — |
-| [`optional/readyup.smx`](../plugins/readyup/README.md) | `10.4.9` | `readyup.inc`, `readyup_server_name.inc` |
+| [`optional/playermanagement.smx`](../plugins/playermanagement/README.md) | `7.1.10` | — |
+| [`optional/practiceogl.smx`](../plugins/practiceogl/README.md) | `2.0.6` | — |
+| [`optional/ratemonitor.smx`](../plugins/ratemonitor/README.md) | `2.6.9` | — |
+| [`optional/readyup.smx`](../plugins/readyup/README.md) | `10.4.10` | `readyup.inc`, `readyup_server_name.inc` |
 | [`optional/rock_stumble_block.smx`](../plugins/rock_stumble_block/README.md) | `2.0` | — |
 | [`optional/scavenge_gamemode.smx`](../plugins/scavenge_gamemode/README.md) | `1.2.10` | — |
 | [`optional/scavenge_no_starting_items.smx`](../plugins/scavenge_no_starting_items/README.md) | `1.0.1` | — |
-| [`optional/scavenge_quick_end.smx`](../plugins/scavenge_quick_end/README.md) | `3.1.6` | — |
+| [`optional/scavenge_quick_end.smx`](../plugins/scavenge_quick_end/README.md) | `3.1.7` | — |
 | [`optional/scavenge_readyup_meds.smx`](../plugins/scavenge_readyup_meds/README.md) | `1.0.1` | — |
 | [`optional/scavenge_rounds.smx`](../plugins/scavenge_rounds/README.md) | `1.0.8` | — |
-| [`optional/si_class_announce.smx`](../plugins/si_class_announce/README.md) | `1.0.11` | — |
+| [`optional/si_class_announce.smx`](../plugins/si_class_announce/README.md) | `1.0.12` | — |
 | [`optional/si_fire_immunity.smx`](../plugins/si_fire_immunity/README.md) | `3.3` | — |
 | [`optional/simple_witch_bonus.smx`](../plugins/simple_witch_bonus/README.md) | `0.9.7` | — |
-| [`optional/slots_vote.smx`](../plugins/slots_vote/README.md) | `1.0.4` | — |
+| [`optional/slots_vote.smx`](../plugins/slots_vote/README.md) | `1.0.5` | — |
 | [`optional/smart_ai_rock.smx`](../plugins/smart_ai_rock/README.md) | `1.1` | — |
-| [`optional/spechud.smx`](../plugins/spechud/README.md) | `3.10.7` | — |
+| [`optional/spechud.smx`](../plugins/spechud/README.md) | `3.10.8` | — |
 | [`optional/specrates.smx`](../plugins/specrates/README.md) | `1.3.2` | `specrates.inc` |
 | [`optional/staggersolver.smx`](../plugins/staggersolver/README.md) | `2.4` | — |
 | [`optional/starting_items.smx`](../plugins/starting_items/README.md) | `2.2.2` | — |
-| [`optional/teamflip.smx`](../plugins/teamflip/README.md) | `1.0.1.0.1.5` | — |
+| [`optional/teamflip.smx`](../plugins/teamflip/README.md) | `1.0.1.0.1.6` | — |
 | [`optional/temphealthfix.smx`](../plugins/temphealthfix/README.md) | `2.1` | — |
 | [`optional/visualise_impacts.smx`](../plugins/visualise_impacts/README.md) | `1.7.3` | — |
-| [`optional/weapon_loadout_vote.smx`](../plugins/weapon_loadout_vote/README.md) | `2.3.7` | — |
+| [`optional/weapon_loadout_vote.smx`](../plugins/weapon_loadout_vote/README.md) | `2.3.8` | — |
 | [`optional/witch_allow_in_safezone.smx`](../plugins/witch_allow_in_safezone/README.md) | `1.1` | — |
 | [`optional/witch_and_tankifier.smx`](../plugins/witch_and_tankifier/README.md) | `2.5.5` | `witch_and_tankifier.inc` |
 | [`optional/Witch_Double_Startle_Fix.smx`](../plugins/Witch_Double_Startle_Fix/README.md) | `1.0` | — |
 | [`optional/witch_glow.smx`](../plugins/witch_glow/README.md) | `1.1` | — |
 | [`optional/witch_prevent_target_loss.smx`](../plugins/witch_prevent_target_loss/README.md) | `1.1.1` | — |
-| [`optional/witchparty_rework.smx`](../plugins/witchparty_rework/README.md) | `2.4.6` | — |
+| [`optional/witchparty_rework.smx`](../plugins/witchparty_rework/README.md) | `2.4.7` | — |
 
 ## Historical plugins (11)
 

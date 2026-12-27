@@ -58,17 +58,17 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"el"		"sm_stats_utils - Molotov / Bile / Pipe."
+		"el"		"sm_stats_utils - Γύρος · Ρίψεις (Molotov, Bile, Pipe Bomb)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"el"		"sm_stats_items - Γύρος · Αντικείμενο."
+		"el"		"sm_stats_items - Γύρος · Αναλώσιμα (Pills, Adrenaline, Kits, Defib)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"el"		"sm_stats_support - Υποστήριξη της ομάδας σε αυτόν τον γύρο."
+		"el"		"sm_stats_support - Γύρος · Υποστήριξη."
 	}
 
 	"HelpCommandMVPScavenge"
@@ -78,12 +78,12 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"el"		"sm_stats_infect - SI · Pins / Support."
+		"el"		"sm_stats_infect - Ημίχρονο · SI (Pins, Υποστήριξη)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"el"		"sm_stats_tank - Tank · Ζημιά, Χρόνος."
+		"el"		"sm_stats_tank - Ημίχρονο · Tank (Ζημιά, Χρόνος)."
 	}
 
 	"HelpCommandMVPHelp"
@@ -177,91 +177,91 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"el"		"{1} - Campaign -- Προσπάθειες {2} -- {3}"
+		"el"		"{1} - Εκστρατεία · Σύνοψη ανά γύρο -- Προσπάθεια {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"el"		"{1} - Campaign -- Προσπάθειες {2} -- Όλοι οι χάρτες"
+		"el"		"{1} - Εκστρατεία · Σύνοψη ανά γύρο -- Προσπάθεια {2} -- Όλοι οι χάρτες"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"el"		"{1} - Γύρος · Ικανότητες -- Σειρά {2} -- {3}"
+		"el"		"{1} - Σύνοψη ανά γύρο -- Σειρά {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"el"		"{1} - Γύρος · Ικανότητες -- Σειρά {2} -- Όλοι οι χάρτες"
+		"el"		"{1} - Σύνοψη ανά γύρο -- Σειρά {2} -- Όλοι οι χάρτες"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"el"		"{1} - Scavenge · Χρόνος -- Match {2} -- {3}"
+		"el"		"{1} - Scavenge · Ημίχρονο -- Αγώνας {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"el"		"{1} - Scavenge · Χρόνος -- Match {2} -- Όλοι οι χάρτες"
+		"el"		"{1} - Scavenge · Ημίχρονο -- Αγώνας {2} -- Όλοι οι χάρτες"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"el"		"{1} - Survival · Προσπάθειες · Ικανότητες -- Set {2} -- {3}"
+		"el"		"{1} - Survival · Προσπάθεια -- Σειρά {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"el"		"{1} - Survival · Προσπάθειες · Ικανότητες -- Set {2} -- Όλοι οι χάρτες"
+		"el"		"{1} - Survival · Προσπάθεια -- Σειρά {2} -- Όλοι οι χάρτες"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"el"		"{1} - Γύρος · Ικανότητες -- Συνεδρία {2} -- {3}"
+		"el"		"{1} - Σύνοψη ανά γύρο -- Συνεδρία {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"el"		"{1} - Γύρος · Ικανότητες -- Συνεδρία {2} -- Όλοι οι χάρτες"
+		"el"		"{1} - Σύνοψη ανά γύρο -- Συνεδρία {2} -- Όλοι οι χάρτες"
 	}
 
 	"HistorySummaryCampaign"
 	{
 		"#format"	"{1:d}"
-		"el"		"Καταχωρήσεις εκστρατείας: {1}"
+		"el"		"Εκστρατεία · Εγγραφές: {1}"
 	}
 
 	"HistorySummarySeries"
 	{
 		"#format"	"{1:d}"
-		"el"		"Σειρά · Γύρος: {1}"
+		"el"		"Σειρά · Γύροι: {1}"
 	}
 
 	"HistorySummaryScavenge"
 	{
 		"#format"	"{1:d}"
-		"el"		"Scavenge · Πρωταθλήματα: {1}"
+		"el"		"Scavenge · Ημίχρονο: {1}"
 	}
 
 	"HistorySummarySurvival"
 	{
 		"#format"	"{1:d},{2:s}"
-		"el"		"Survival · Προσπάθειες: {1} | Καλύτερη στιγμή: {2}"
+		"el"		"Survival · Προσπάθεια: {1} | Καλύτερος χρόνος: {2}"
 	}
 
 	"HistorySummaryGeneric"
 	{
 		"#format"	"{1:d}"
-		"el"		"Καταχωρήσεις ιστορίας: {1}"
+		"el"		"Εγγραφές: {1}"
 	}
 
 	"HistoryCampaignScore"
@@ -350,7 +350,7 @@
 	"PanelTitleConsumableStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"el"		"{1} - Καταναλωτικά -- Γύρος {2}"
+		"el"		"{1} - Αναλώσιμα -- Γύρος {2}"
 	}
 
 	"PanelTitleSupportStats"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"el"		"Συνολικά: Ρίχνει {1} | Ζόμπι που πήραν φωτιά {2}"
+		"el"		"Συνολικά · Ρίψεις: {1} | Ζόμπι που πήραν φωτιά {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"el"		"Συνολικά: Ρίχνει {1} | Παίκτες · Bile {2} | Tank · Bile {3}"
+		"el"		"Συνολικά · Ρίψεις: {1} | Παίκτες · Bile {2} | Tank · Bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"el"		"Συνολικά: Ρίχνει {1}"
+		"el"		"Συνολικά · Ρίψεις: {1}"
 	}
 
 	"PanelTotalsConsumables"
@@ -635,7 +635,7 @@
 
 	"ColumnCount"
 	{
-		"el"		"Ρίχνει"
+		"el"		"Ρίψεις"
 	}
 
 	"ColumnTotal"

@@ -58,17 +58,17 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"sv"		"sm_stats_utils - Molotov / Bile / Pipe."
+		"sv"		"sm_stats_utils - Runda · Kast (Molotov, Bile, Pipe Bomb)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"sv"		"sm_stats_items - Runda · Föremål."
+		"sv"		"sm_stats_items - Runda · Förbrukningsföremål (Pills, Adrenaline, Kits, Defib)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"sv"		"sm_stats_support - Lagstöd i den här omgången."
+		"sv"		"sm_stats_support - Runda · Stöd."
 	}
 
 	"HelpCommandMVPScavenge"
@@ -78,12 +78,12 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"sv"		"sm_stats_infect - SI · Pins / Support."
+		"sv"		"sm_stats_infect - Halvlek · SI (Pins, Stöd)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"sv"		"sm_stats_tank - Tank · Skada, Tid."
+		"sv"		"sm_stats_tank - Halvlek · Tank (Skada, Tid)."
 	}
 
 	"HelpCommandMVPHelp"
@@ -177,91 +177,91 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"sv"		"{1} - Campaign -- Försök {2} -- {3}"
+		"sv"		"{1} - Kampanj · Sammanfattning per runda -- Försök {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"sv"		"{1} - Campaign -- Försök {2} -- Alla kartor"
+		"sv"		"{1} - Kampanj · Sammanfattning per runda -- Försök {2} -- Alla kartor"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"sv"		"{1} - Runda · Förmåga -- Serier {2} -- {3}"
+		"sv"		"{1} - Sammanfattning per runda -- Serie {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"sv"		"{1} - Runda · Förmåga -- Serier {2} -- Alla kartor"
+		"sv"		"{1} - Sammanfattning per runda -- Serie {2} -- Alla kartor"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"sv"		"{1} - Scavenge · Tid -- Match {2} -- {3}"
+		"sv"		"{1} - Scavenge · Halvlek -- Match {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"sv"		"{1} - Scavenge · Tid -- Match {2} -- Alla kartor"
+		"sv"		"{1} - Scavenge · Halvlek -- Match {2} -- Alla kartor"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"sv"		"{1} - Survival · Försök · Förmåga -- Set {2} -- {3}"
+		"sv"		"{1} - Survival · Försök -- Serie {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"sv"		"{1} - Survival · Försök · Förmåga -- Set {2} -- Alla kartor"
+		"sv"		"{1} - Survival · Försök -- Serie {2} -- Alla kartor"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"sv"		"{1} - Runda · Förmåga -- Session {2} -- {3}"
+		"sv"		"{1} - Sammanfattning per runda -- Session {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"sv"		"{1} - Runda · Förmåga -- Session {2} -- Alla kartor"
+		"sv"		"{1} - Sammanfattning per runda -- Session {2} -- Alla kartor"
 	}
 
 	"HistorySummaryCampaign"
 	{
 		"#format"	"{1:d}"
-		"sv"		"Kampanjposter: {1}"
+		"sv"		"Kampanj · Poster: {1}"
 	}
 
 	"HistorySummarySeries"
 	{
 		"#format"	"{1:d}"
-		"sv"		"Serier · Runda: {1}"
+		"sv"		"Serie · Rundor: {1}"
 	}
 
 	"HistorySummaryScavenge"
 	{
 		"#format"	"{1:d}"
-		"sv"		"Scavenge · Halvor spelade: {1}"
+		"sv"		"Scavenge · Halvlek: {1}"
 	}
 
 	"HistorySummarySurvival"
 	{
 		"#format"	"{1:d},{2:s}"
-		"sv"		"Survival · Försök: {1} | Bästa tiden: {2}"
+		"sv"		"Survival · Försök: {1} | Bästa tid: {2}"
 	}
 
 	"HistorySummaryGeneric"
 	{
 		"#format"	"{1:d}"
-		"sv"		"Historiska inlägg: {1}"
+		"sv"		"Poster: {1}"
 	}
 
 	"HistoryCampaignScore"
@@ -350,7 +350,7 @@
 	"PanelTitleConsumableStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"sv"		"{1} - Förbrukningsvaror -- Runda {2}"
+		"sv"		"{1} - Förbrukningsföremål -- Runda {2}"
 	}
 
 	"PanelTitleSupportStats"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"sv"		"Totalt: Kastning {1} | Antända zombier {2}"
+		"sv"		"Totalt · Kast: {1} | Antända zombier {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"sv"		"Totalt: Kastning {1} | Spelare · Bile {2} | Tank · Bile {3}"
+		"sv"		"Totalt · Kast: {1} | Spelare · Bile {2} | Tank · Bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"sv"		"Totalt: Kastning {1}"
+		"sv"		"Totalt · Kast: {1}"
 	}
 
 	"PanelTotalsConsumables"
@@ -635,7 +635,7 @@
 
 	"ColumnCount"
 	{
-		"sv"		"Kastning"
+		"sv"		"Kast"
 	}
 
 	"ColumnTotal"

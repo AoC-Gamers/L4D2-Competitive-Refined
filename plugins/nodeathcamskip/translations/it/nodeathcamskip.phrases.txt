@@ -3,6 +3,6 @@
 	"WarnExploiting"
 	{
 		"#format"	"{1:N}"
-		"it"		"{red}[{default}Exploit{red}] {olive}{1} {default}— Cercare di saltare il tempo di attesa dopo la morte."
+		"it"		"{red}[{default}Exploit{red}] {olive}{1} {default}— Tentativo di saltare l’attesa dopo la morte."
 	}
 }

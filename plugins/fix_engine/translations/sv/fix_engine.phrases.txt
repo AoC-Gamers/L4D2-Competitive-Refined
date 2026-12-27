@@ -3,24 +3,24 @@
 	"LadderSpeed"
 	{
 		"#format"	"{1:N},{2:s}"
-		"sv"		"{1} ({2}) — Försök att utnyttja en stege hastighet bugg."
+		"sv"		"{1} ({2}) — Försök att utnyttja en bugg: snabbare klättring på stege."
 	}
 
 	"FallDamage"
 	{
 		"#format"	"{1:N},{2:s}"
-		"sv"		"{1} ({2}) — Misstänkt användning av en insekt för att undvika fallskador."
+		"sv"		"{1} ({2}) — Misstänkt utnyttjande av en bugg för att undvika fallskada."
 	}
 
 	"HealthBoost"
 	{
 		"#format"	"{1:N},{2:s}"
-		"sv"		"{1} ({2}) — Försök att utnyttja en bugg för att få hälsa."
+		"sv"		"{1} ({2}) — Försök att utnyttja en bugg: extra hälsa."
 	}
 
 	"LadderReload"
 	{
 		"#format"	"{1:N},{2:s}"
-		"sv"		"{1} ({2}) — Försök att utnyttja en bugg för att ladda på en stege."
+		"sv"		"{1} ({2}) — Försök att utnyttja en bugg: omladdning på stege."
 	}
 }

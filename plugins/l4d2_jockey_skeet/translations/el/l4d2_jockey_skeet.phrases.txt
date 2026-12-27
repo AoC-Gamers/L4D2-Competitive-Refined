@@ -3,18 +3,18 @@
 	"JockeyVictim"
 	{
 		"#format"	"{1:N}"
-		"el"		"{green}★★{default} {olive}{1}{default} → {blue}Skeet{default} → Εσύ"
+		"el"		"{green}★★{default} Ο παίκτης {olive}{1}{default} σου έκανε {blue}Skeet{default}."
 	}
 
 	"JockeyAttacker"
 	{
 		"#format"	"{1:N}"
-		"el"		"{green}★★{default} Εσύ → {blue}Skeet{default} → Jockey ({olive}{1}{default})"
+		"el"		"{green}★★{default} Έκανες {blue}Skeet{default} στο Jockey του {olive}{1}{default}."
 	}
 
 	"JockeyWitness"
 	{
 		"#format"	"{1:N},{2:N}"
-		"el"		"{green}★★{default} Jockey ({olive}{1}{default}) ← {blue}Skeet{default} ← {olive}{2}{default}"
+		"el"		"{green}★★{default} Ο παίκτης {olive}{2}{default} έκανε {blue}Skeet{default} στο Jockey του {olive}{1}{default}."
 	}
 }

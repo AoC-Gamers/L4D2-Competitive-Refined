@@ -1,5 +1,9 @@
 # Zombie Character Select changelog
 
+## 0.9.13 — 2026-12-26
+
+- Explain when players can repeat their last class or must keep their current one. Clarify the class selection timer and shove key. Install the updated phrase files with the plugin.
+
 ## 0.9.12 — 2026-12-26
 
 - Add 27 languages for all 12 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

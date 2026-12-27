@@ -2,51 +2,51 @@
 {
 	"NotifyKey"
 	{
-		"sv"		"Ghost — Ändra infekterad klass: %t."
+		"sv"		"Tryck på %t i spökläge för att byta klass."
 	}
 
 	"LimitsUp"
 	{
 		"#format"	"{1:d},{2:d}"
-		"sv"		"Välj din nuvarande klass eller vänta. ({1}/{2})"
+		"sv"		"Gränsen är nådd. Behåll din nuvarande klass eller vänta. ({1}/{2})"
 	}
 
 	"CooldownWait"
 	{
 		"#format"	"{1:s},{2:d},{3:d}"
-		"sv"		"Väntar på en ledig plats: {1} ({2}/{3})"
+		"sv"		"Väntar på en ledig plats som {1} ({2}/{3})"
 	}
 
 	"ClassesUpAllow"
 	{
-		"sv"		"Inga klasser tillgängliga."
+		"sv"		"Inga andra klasser är lediga. Du kan välja din förra klass igen."
 	}
 
 	"ClassesUpDeny"
 	{
-		"sv"		"Välj din nuvarande klass eller vänta."
+		"sv"		"Inga andra klasser är lediga. Behåll din nuvarande klass eller vänta."
 	}
 
 	"NotifyLock"
 	{
 		"#format"	"{1:.0f}"
-		"sv"		"Tid kvar för att välja klass: {1} s."
+		"sv"		"Klassvalet låses om {1} sek."
 	}
 
 	"SwitchLock"
 	{
 		"#format"	"{1:.0f}"
-		"sv"		"Klassval låst ({1} s)."
+		"sv"		"Tiden för att välja klass är ute ({1} sek.)."
 	}
 
 	"MELEE"
 	{
-		"sv"		"MELEE"
+		"sv"		"KNUFFA"
 	}
 
 	"RELOAD"
 	{
-		"sv"		"Ladda om"
+		"sv"		"LADDA OM"
 	}
 
 	"ZOOM"
@@ -61,6 +61,6 @@
 
 	"InfectedLimits"
 	{
-		"sv"		"Inficerade klassgränser"
+		"sv"		"Gränser för smittade"
 	}
 }

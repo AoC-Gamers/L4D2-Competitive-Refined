@@ -13,7 +13,7 @@
 	"TryAgain"
 	{
 		"#format"	"{1:i}"
-		"hu"		"A szavazás nem elérhető {1} s."
+		"hu"		"Új szavazás {1} mp múlva."
 	}
 
 	"ChangeDifficulty"
@@ -37,7 +37,7 @@
 	"ChangeAllTalk"
 	{
 		"#format"	"{1:N},{2:s},{3:s}"
-		"hu"		"{green}{1}{default} indult a szavazás {olive}{2}{default}: {green}{3}{default}"
+		"hu"		"{green}{1}{default} — Szavazás: {olive}{2}{default} — {green}{3}{default}"
 	}
 
 	"VoteDisabled"

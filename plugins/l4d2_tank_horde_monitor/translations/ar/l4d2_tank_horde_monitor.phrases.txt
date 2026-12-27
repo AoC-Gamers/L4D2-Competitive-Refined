@@ -7,17 +7,17 @@
 
 	"TankPlay"
 	{
-		"ar"		"Tank — {blue}تم إيقاف المجموعة{default}. المسافة حتى يعود الحشد: {blue}%0.1f%%{default}."
+		"ar"		"Tank — {blue}توقفت الهجمة مؤقتًا{default}. ستعود الهجمة بعد التقدم {blue}%0.1f%%{default} إضافية."
 	}
 
 	"UntilHordeStarts"
 	{
-		"ar"		"المسافة حتى يبدأ الحشد: {blue}%0.1f%%{default}…"
+		"ar"		"ستعود الهجمة بعد التقدم {blue}%0.1f%%{default} إضافية."
 	}
 
 	"HordeResumed"
 	{
-		"ar"		"{blue}العصابة عادت{default} ({green}%i%%{default}). التقدم يجعله أقوى."
+		"ar"		"عادت الهجمة بقوة {green}%i%%{default}. تزداد قوتها كلما تقدمتم."
 	}
 
 	"HordeStrength"

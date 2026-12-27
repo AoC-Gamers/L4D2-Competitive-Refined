@@ -9,7 +9,7 @@
 	"InfectedTeam"
 	{
 		"#format"	"{1:s}"
-		"pt_p"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default} caiu na equipa dos {lightgreen}infectados{default}!"
+		"pt_p"		"{default}[{olive}Teamflip{default}] {lightgreen}{1}{default} caiu na equipa dos {lightgreen}infetados{default}!"
 	}
 
 	"TeamDelay"

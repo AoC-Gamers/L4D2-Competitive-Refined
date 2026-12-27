@@ -15,13 +15,13 @@
 	"RestoreRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"fr"		"{default}<{olive}Rates{default}> Réinitialisez vos paramètres réseau: {teamcolor}{1}/{2}/{3}"
+		"fr"		"{default}<{olive}Rates{default}> Rétablissez vos anciens rates : {teamcolor}{1}/{2}/{3}"
 	}
 
 	"RestoreKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"fr"		"Restaurer les taux précédents. Utilisez uniquement des chiffres: {1}/{2}/{3}"
+		"fr"		"Rétablissez vos anciens rates : {1}/{2}/{3}. Utilisez uniquement des chiffres."
 	}
 
 	"RateList"
@@ -31,37 +31,37 @@
 
 	"InvalidRates"
 	{
-		"fr"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Paramètres réseau non valides: {teamcolor}%s/%s/%s {olive}%t"
+		"fr"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Rates non autorisés : {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"InvalidChange"
 	{
-		"fr"		"{default}<{olive}Rates{default}> {teamcolor}%N{default} — Modification non autorisée des paramètres du réseau pendant le jeu: {teamcolor}%s/%s/%s {olive}%t"
+		"fr"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Modification des rates en cours de partie : {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateSpectator"
 	{
-		"fr"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Spectateurs (Paramètres réseau non valides): {teamcolor}%s/%s/%s {olive}%t"
+		"fr"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}→ Spectateur · Rates non autorisés : {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateKick"
 	{
-		"fr"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Supprimé pour les paramètres de réseau non valides: {teamcolor}%s/%s/%s {olive}%t"
+		"fr"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Exclusion du serveur · Rates non autorisés : {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"RateChangeKick"
 	{
-		"fr"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Supprimé pour modifier les paramètres réseau: {teamcolor}%s/%s/%s {olive}%t"
+		"fr"		"{default}<{olive}Rates{default}> {teamcolor}%N {default}— Exclusion du serveur · Modification des rates en cours de partie : {teamcolor}%s/%s/%s {olive}%t"
 	}
 
 	"BadDigits"
 	{
-		"fr"		"[Invalide cmd/upd]"
+		"fr"		"[cmd/upd : Valeurs incorrectes]"
 	}
 
 	"LowRates"
 	{
-		"fr"		"[Il est trop bas cmd/update/rate]"
+		"fr"		"[cmd/update/rate : Valeurs trop basses]"
 	}
 
 	"ChangeCount"
@@ -73,24 +73,24 @@
 	"AdjustRates"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"fr"		"{default}<{olive}Rates{default}> Fixer les tarifs réseau au-dessus {olive}{1}/{2}/{3}"
+		"fr"		"{default}<{olive}Rates{default}> Réglez vos rates au-dessus de {olive}{1}/{2}/{3}{default}."
 	}
 
 	"AdjustRatesDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"fr"		"{default}<{olive}Rates{default}> Fixer les tarifs réseau au-dessus {olive}{1}/{2}/{3} (Utilisez uniquement des chiffres)"
+		"fr"		"{default}<{olive}Rates{default}> Réglez vos rates au-dessus de {olive}{1}/{2}/{3}{default}. Utilisez uniquement des chiffres."
 	}
 
 	"AdjustKick"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"fr"		"Fixer les tarifs réseau au-dessus {1}/{2}/{3}"
+		"fr"		"Réglez vos rates au-dessus de {1}/{2}/{3}."
 	}
 
 	"AdjustKickDigits"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"fr"		"Fixer les tarifs réseau au-dessus {1}/{2}/{3} (Utilisez uniquement des chiffres)"
+		"fr"		"Réglez vos rates au-dessus de {1}/{2}/{3}. Utilisez uniquement des chiffres."
 	}
 }

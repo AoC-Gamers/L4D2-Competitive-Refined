@@ -7,17 +7,17 @@
 
 	"TankPlay"
 	{
-		"ru"		"Tank — {blue}Орда остановилась{default}. Расстояние до возвращения орды: {blue}%0.1f%%{default}."
+		"ru"		"Tank — {blue}Орда приостановлена{default}. Орда вернётся, если пройти ещё {blue}%0.1f%%{default} пути."
 	}
 
 	"UntilHordeStarts"
 	{
-		"ru"		"Расстояние до старта орды: {blue}%0.1f%%{default}…"
+		"ru"		"Орда вернётся, если пройти ещё {blue}%0.1f%%{default} пути."
 	}
 
 	"HordeResumed"
 	{
-		"ru"		"{blue}Орда вернулась{default} ({green}%i%%{default}). Продвижение делает его сильнее."
+		"ru"		"Орда вернулась с силой {green}%i%%{default}. Чем дальше вы продвигаетесь, тем сильнее орда."
 	}
 
 	"HordeStrength"

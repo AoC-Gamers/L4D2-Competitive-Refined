@@ -1,5 +1,9 @@
 # L4D2 Auto-pause changelog
 
+## 2.6.7 — 2026-12-26
+
+- Polish the automatic pause and resume notices in regional translations. Install the updated phrase files with the plugin.
+
 ## 2.6.6 — 2026-12-26
 
 - Add 27 languages for all 11 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

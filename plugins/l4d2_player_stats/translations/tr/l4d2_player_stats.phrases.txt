@@ -58,17 +58,17 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"tr"		"sm_stats_utils - Molotov / Bile / Pipe."
+		"tr"		"sm_stats_utils - Tur · Atışlar (Molotov, Bile, Pipe Bomb)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"tr"		"sm_stats_items - Tur · Eşya."
+		"tr"		"sm_stats_items - Tur · Tüketilen eşyalar (Pills, Adrenaline, Kits, Defib)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"tr"		"sm_stats_support - Bu turda takım desteği."
+		"tr"		"sm_stats_support - Tur · Destek."
 	}
 
 	"HelpCommandMVPScavenge"
@@ -78,12 +78,12 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"tr"		"sm_stats_infect - SI · Pins / Support."
+		"tr"		"sm_stats_infect - Devre · SI (Pins, Destek)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"tr"		"sm_stats_tank - Tank · Hasar, Süre."
+		"tr"		"sm_stats_tank - Devre · Tank (Hasar, Süre)."
 	}
 
 	"HelpCommandMVPHelp"
@@ -177,91 +177,91 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"tr"		"{1} - Campaign -- Denemeler {2} -- {3}"
+		"tr"		"{1} - Sefer · Tur özeti -- Deneme {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"tr"		"{1} - Campaign -- Denemeler {2} -- Tüm haritalar"
+		"tr"		"{1} - Sefer · Tur özeti -- Deneme {2} -- Tüm haritalar"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"tr"		"{1} - Tur · Yetenekler -- Seriler {2} -- {3}"
+		"tr"		"{1} - Tur özeti -- Seri {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"tr"		"{1} - Tur · Yetenekler -- Seriler {2} -- Tüm haritalar"
+		"tr"		"{1} - Tur özeti -- Seri {2} -- Tüm haritalar"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"tr"		"{1} - Scavenge · Süre -- Match {2} -- {3}"
+		"tr"		"{1} - Scavenge · Devre -- Maç {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"tr"		"{1} - Scavenge · Süre -- Match {2} -- Tüm haritalar"
+		"tr"		"{1} - Scavenge · Devre -- Maç {2} -- Tüm haritalar"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"tr"		"{1} - Survival · Denemeler · Yetenekler -- Set {2} -- {3}"
+		"tr"		"{1} - Survival · Deneme -- Seri {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"tr"		"{1} - Survival · Denemeler · Yetenekler -- Set {2} -- Tüm haritalar"
+		"tr"		"{1} - Survival · Deneme -- Seri {2} -- Tüm haritalar"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"tr"		"{1} - Tur · Yetenekler -- Oturum {2} -- {3}"
+		"tr"		"{1} - Tur özeti -- Oturum {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"tr"		"{1} - Tur · Yetenekler -- Oturum {2} -- Tüm haritalar"
+		"tr"		"{1} - Tur özeti -- Oturum {2} -- Tüm haritalar"
 	}
 
 	"HistorySummaryCampaign"
 	{
 		"#format"	"{1:d}"
-		"tr"		"Kampanyaya girilenler: {1}"
+		"tr"		"Sefer · Kayıtlar: {1}"
 	}
 
 	"HistorySummarySeries"
 	{
 		"#format"	"{1:d}"
-		"tr"		"Seriler · Tur: {1}"
+		"tr"		"Seri · Turlar: {1}"
 	}
 
 	"HistorySummaryScavenge"
 	{
 		"#format"	"{1:d}"
-		"tr"		"Scavenge · Yarılar oynandı: {1}"
+		"tr"		"Scavenge · Devre: {1}"
 	}
 
 	"HistorySummarySurvival"
 	{
 		"#format"	"{1:d},{2:s}"
-		"tr"		"Survival · Denemeler: {1} | En iyi zaman: {2}"
+		"tr"		"Survival · Deneme: {1} | En iyi süre: {2}"
 	}
 
 	"HistorySummaryGeneric"
 	{
 		"#format"	"{1:d}"
-		"tr"		"Tarih girişleri: {1}"
+		"tr"		"Kayıtlar: {1}"
 	}
 
 	"HistoryCampaignScore"
@@ -350,7 +350,7 @@
 	"PanelTitleConsumableStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"tr"		"{1} - Tüketim malzemeleri -- Tur {2}"
+		"tr"		"{1} - Tüketilen eşyalar -- Tur {2}"
 	}
 
 	"PanelTitleSupportStats"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"tr"		"Toplam: Atışlar {1} | Yakılan zombiler {2}"
+		"tr"		"Toplam · Atışlar: {1} | Yakılan zombiler {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"tr"		"Toplam: Atışlar {1} | Oyuncular · Bile {2} | Tank · Bile {3}"
+		"tr"		"Toplam · Atışlar: {1} | Oyuncular · Bile {2} | Tank · Bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"tr"		"Toplam: Atışlar {1}"
+		"tr"		"Toplam · Atışlar: {1}"
 	}
 
 	"PanelTotalsConsumables"

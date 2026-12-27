@@ -3,24 +3,24 @@
 	"LadderSpeed"
 	{
 		"#format"	"{1:N},{2:s}"
-		"de"		"{1} ({2}) — Versuch, einen Geschwindigkeitsfehler der Leiter auszunutzen."
+		"de"		"{1} ({2}) — Versuchter Exploit: schnelleres Klettern auf Leitern."
 	}
 
 	"FallDamage"
 	{
 		"#format"	"{1:N},{2:s}"
-		"de"		"{1} ({2}) — Verdacht auf Verwendung eines Käfers zur Vermeidung von Sturzschäden."
+		"de"		"{1} ({2}) — Verdacht auf einen Exploit zur Vermeidung von Fallschaden."
 	}
 
 	"HealthBoost"
 	{
 		"#format"	"{1:N},{2:s}"
-		"de"		"{1} ({2}) — Versuch, einen Fehler auszunutzen, um Gesundheit zu gewinnen."
+		"de"		"{1} ({2}) — Versuchter Exploit: zusätzliche HP."
 	}
 
 	"LadderReload"
 	{
 		"#format"	"{1:N},{2:s}"
-		"de"		"{1} ({2}) — Versuch, einen Fehler auszunutzen, um eine Leiter neu zu laden."
+		"de"		"{1} ({2}) — Versuchter Exploit: Nachladen auf der Leiter."
 	}
 }

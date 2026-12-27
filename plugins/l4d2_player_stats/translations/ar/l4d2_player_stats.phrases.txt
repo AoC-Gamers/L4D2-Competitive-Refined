@@ -58,17 +58,17 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"ar"		"sm_stats_utils - Molotov / Bile / Pipe."
+		"ar"		"sm_stats_utils - الجولة · الرميات (Molotov, Bile, Pipe Bomb)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"ar"		"sm_stats_items - الجولة · عنصر."
+		"ar"		"sm_stats_items - الجولة · المستهلكات (Pills, Adrenaline, Kits, Defib)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"ar"		"sm_stats_support - دعم الفريق هذه الجولة."
+		"ar"		"sm_stats_support - الجولة · الدعم."
 	}
 
 	"HelpCommandMVPScavenge"
@@ -78,12 +78,12 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"ar"		"sm_stats_infect - SI · Pins / Support."
+		"ar"		"sm_stats_infect - الشوط · SI (Pins, الدعم)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"ar"		"sm_stats_tank - Tank · الضرر, الوقت."
+		"ar"		"sm_stats_tank - الشوط · Tank (الضرر, الوقت)."
 	}
 
 	"HelpCommandMVPHelp"
@@ -177,91 +177,91 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ar"		"{1} - Campaign -- المحاولات {2} -- {3}"
+		"ar"		"{1} - الحملة · ملخص الجولة -- المحاولة {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ar"		"{1} - Campaign -- المحاولات {2} -- كل الخرائط"
+		"ar"		"{1} - الحملة · ملخص الجولة -- المحاولة {2} -- كل الخرائط"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ar"		"{1} - الجولة · المهارات -- السلسلة {2} -- {3}"
+		"ar"		"{1} - ملخص الجولة -- السلسلة {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ar"		"{1} - الجولة · المهارات -- السلسلة {2} -- كل الخرائط"
+		"ar"		"{1} - ملخص الجولة -- السلسلة {2} -- كل الخرائط"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ar"		"{1} - Scavenge · الوقت -- Match {2} -- {3}"
+		"ar"		"{1} - Scavenge · الشوط -- المباراة {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ar"		"{1} - Scavenge · الوقت -- Match {2} -- كل الخرائط"
+		"ar"		"{1} - Scavenge · الشوط -- المباراة {2} -- كل الخرائط"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ar"		"{1} - Survival · المحاولات · المهارات -- Set {2} -- {3}"
+		"ar"		"{1} - Survival · المحاولة -- السلسلة {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ar"		"{1} - Survival · المحاولات · المهارات -- Set {2} -- كل الخرائط"
+		"ar"		"{1} - Survival · المحاولة -- السلسلة {2} -- كل الخرائط"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"ar"		"{1} - الجولة · المهارات -- الجلسة {2} -- {3}"
+		"ar"		"{1} - ملخص الجولة -- الجلسة {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ar"		"{1} - الجولة · المهارات -- الجلسة {2} -- كل الخرائط"
+		"ar"		"{1} - ملخص الجولة -- الجلسة {2} -- كل الخرائط"
 	}
 
 	"HistorySummaryCampaign"
 	{
 		"#format"	"{1:d}"
-		"ar"		"المشاركات في الحملة: {1}"
+		"ar"		"الحملة · السجلات: {1}"
 	}
 
 	"HistorySummarySeries"
 	{
 		"#format"	"{1:d}"
-		"ar"		"السلسلة · الجولة: {1}"
+		"ar"		"السلسلة · الجولات: {1}"
 	}
 
 	"HistorySummaryScavenge"
 	{
 		"#format"	"{1:d}"
-		"ar"		"Scavenge · نصف لعب: {1}"
+		"ar"		"Scavenge · الشوط: {1}"
 	}
 
 	"HistorySummarySurvival"
 	{
 		"#format"	"{1:d},{2:s}"
-		"ar"		"Survival · المحاولات: {1} | أفضل وقت: {2}"
+		"ar"		"Survival · المحاولة: {1} | أفضل وقت: {2}"
 	}
 
 	"HistorySummaryGeneric"
 	{
 		"#format"	"{1:d}"
-		"ar"		"إدخالات التاريخ: {1}"
+		"ar"		"السجلات: {1}"
 	}
 
 	"HistoryCampaignScore"
@@ -356,7 +356,7 @@
 	"PanelTitleSupportStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"ar"		"{1} - دعم -- الجولة {2}"
+		"ar"		"{1} - الدعم -- الجولة {2}"
 	}
 
 	"PanelTitleScavengeStats"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"ar"		"الإجمالي: يرمي {1} | زومبي أُحرقت {2}"
+		"ar"		"الإجمالي · الرميات: {1} | زومبي أُحرقت {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"ar"		"الإجمالي: يرمي {1} | اللاعبون · Bile {2} | Tank · Bile {3}"
+		"ar"		"الإجمالي · الرميات: {1} | اللاعبون · Bile {2} | Tank · Bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"ar"		"الإجمالي: يرمي {1}"
+		"ar"		"الإجمالي · الرميات: {1}"
 	}
 
 	"PanelTotalsConsumables"
@@ -635,7 +635,7 @@
 
 	"ColumnCount"
 	{
-		"ar"		"يرمي"
+		"ar"		"الرميات"
 	}
 
 	"ColumnTotal"

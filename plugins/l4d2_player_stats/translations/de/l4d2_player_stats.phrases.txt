@@ -58,17 +58,17 @@
 
 	"HelpCommandMVPUtils"
 	{
-		"de"		"sm_stats_utils - Molotov / Bile / Pipe."
+		"de"		"sm_stats_utils - Runde · Würfe (Molotov, Bile, Pipe Bomb)."
 	}
 
 	"HelpCommandMVPItems"
 	{
-		"de"		"sm_stats_items - Runde · Gegenstand."
+		"de"		"sm_stats_items - Runde · Verbrauchsgegenstände (Pills, Adrenaline, Kits, Defib)."
 	}
 
 	"HelpCommandMVPSupport"
 	{
-		"de"		"sm_stats_support - Teamunterstützung in dieser Runde."
+		"de"		"sm_stats_support - Runde · Unterstützung."
 	}
 
 	"HelpCommandMVPScavenge"
@@ -78,12 +78,12 @@
 
 	"HelpCommandMVPInfect"
 	{
-		"de"		"sm_stats_infect - SI · Pins / Support."
+		"de"		"sm_stats_infect - Halbzeit · SI (Pins, Unterstützung)."
 	}
 
 	"HelpCommandMVPTank"
 	{
-		"de"		"sm_stats_tank - Tank · Schaden, Zeit."
+		"de"		"sm_stats_tank - Halbzeit · Tank (Schaden, Zeit)."
 	}
 
 	"HelpCommandMVPHelp"
@@ -177,91 +177,91 @@
 	"HistoryTitleCampaignMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"de"		"{1} - Campaign -- Versuche {2} -- {3}"
+		"de"		"{1} - Kampagne · Rundenübersicht -- Versuch {2} -- {3}"
 	}
 
 	"HistoryTitleCampaignAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"de"		"{1} - Campaign -- Versuche {2} -- Alle Karten"
+		"de"		"{1} - Kampagne · Rundenübersicht -- Versuch {2} -- Alle Karten"
 	}
 
 	"HistoryTitleSeriesMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"de"		"{1} - Runde · Fähigkeiten -- Serien {2} -- {3}"
+		"de"		"{1} - Rundenübersicht -- Serie {2} -- {3}"
 	}
 
 	"HistoryTitleSeriesAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"de"		"{1} - Runde · Fähigkeiten -- Serien {2} -- Alle Karten"
+		"de"		"{1} - Rundenübersicht -- Serie {2} -- Alle Karten"
 	}
 
 	"HistoryTitleScavengeMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"de"		"{1} - Scavenge · Zeit -- Match {2} -- {3}"
+		"de"		"{1} - Scavenge · Halbzeit -- Match {2} -- {3}"
 	}
 
 	"HistoryTitleScavengeAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"de"		"{1} - Scavenge · Zeit -- Match {2} -- Alle Karten"
+		"de"		"{1} - Scavenge · Halbzeit -- Match {2} -- Alle Karten"
 	}
 
 	"HistoryTitleSurvivalMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"de"		"{1} - Survival · Versuche · Fähigkeiten -- Set {2} -- {3}"
+		"de"		"{1} - Survival · Versuch -- Serie {2} -- {3}"
 	}
 
 	"HistoryTitleSurvivalAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"de"		"{1} - Survival · Versuche · Fähigkeiten -- Set {2} -- Alle Karten"
+		"de"		"{1} - Survival · Versuch -- Serie {2} -- Alle Karten"
 	}
 
 	"HistoryTitleSessionMap"
 	{
 		"#format"	"{1:s},{2:d},{3:s}"
-		"de"		"{1} - Runde · Fähigkeiten -- Sitzung {2} -- {3}"
+		"de"		"{1} - Rundenübersicht -- Sitzung {2} -- {3}"
 	}
 
 	"HistoryTitleSessionAll"
 	{
 		"#format"	"{1:s},{2:d}"
-		"de"		"{1} - Runde · Fähigkeiten -- Sitzung {2} -- Alle Karten"
+		"de"		"{1} - Rundenübersicht -- Sitzung {2} -- Alle Karten"
 	}
 
 	"HistorySummaryCampaign"
 	{
 		"#format"	"{1:d}"
-		"de"		"Kampagnenbeiträge: {1}"
+		"de"		"Kampagne · Einträge: {1}"
 	}
 
 	"HistorySummarySeries"
 	{
 		"#format"	"{1:d}"
-		"de"		"Serien · Runde: {1}"
+		"de"		"Serie · Runden: {1}"
 	}
 
 	"HistorySummaryScavenge"
 	{
 		"#format"	"{1:d}"
-		"de"		"Scavenge · Spielte Halbzeiten: {1}"
+		"de"		"Scavenge · Halbzeit: {1}"
 	}
 
 	"HistorySummarySurvival"
 	{
 		"#format"	"{1:d},{2:s}"
-		"de"		"Survival · Versuche: {1} | Der beste Zeitpunkt: {2}"
+		"de"		"Survival · Versuch: {1} | Bestzeit: {2}"
 	}
 
 	"HistorySummaryGeneric"
 	{
 		"#format"	"{1:d}"
-		"de"		"Einträge in der Geschichte: {1}"
+		"de"		"Einträge: {1}"
 	}
 
 	"HistoryCampaignScore"
@@ -350,7 +350,7 @@
 	"PanelTitleConsumableStats"
 	{
 		"#format"	"{1:s},{2:d}"
-		"de"		"{1} - Verbrauchsmaterialien -- Runde {2}"
+		"de"		"{1} - Verbrauchsgegenstände -- Runde {2}"
 	}
 
 	"PanelTitleSupportStats"
@@ -410,19 +410,19 @@
 	"PanelTotalsMolotov"
 	{
 		"#format"	"{1:d},{2:d}"
-		"de"		"Gesamtsumme: Werfe {1} | Angezündete Zombies {2}"
+		"de"		"Gesamtsumme · Würfe: {1} | Angezündete Zombies {2}"
 	}
 
 	"PanelTotalsBile"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
-		"de"		"Gesamtsumme: Werfe {1} | Spieler · Bile {2} | Tank · Bile {3}"
+		"de"		"Gesamtsumme · Würfe: {1} | Spieler · Bile {2} | Tank · Bile {3}"
 	}
 
 	"PanelTotalsPipe"
 	{
 		"#format"	"{1:d}"
-		"de"		"Gesamtsumme: Werfe {1}"
+		"de"		"Gesamtsumme · Würfe: {1}"
 	}
 
 	"PanelTotalsConsumables"
@@ -635,7 +635,7 @@
 
 	"ColumnCount"
 	{
-		"de"		"Werfe"
+		"de"		"Würfe"
 	}
 
 	"ColumnTotal"

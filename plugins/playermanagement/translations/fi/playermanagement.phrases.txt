@@ -12,7 +12,7 @@
 
 	"NoSnoop"
 	{
-		"fi"		"Tank — {red}Älä vakoile toista joukkuetta{default}!"
+		"fi"		"{red}Et voi siirtyä katsojaksi Tankin ollessa pelissä{default}!"
 	}
 
 	"BecomeSpectator"
@@ -22,7 +22,7 @@
 
 	"WhileCapped"
 	{
-		"fi"		"{red}Et voi siirtyä katsojan tilaan kiinnitettynä{default}!"
+		"fi"		"{red}Et voi siirtyä katsojaksi, kun olet erikoistartunnan saaneen otteessa{default}!"
 	}
 
 	"FixBot"

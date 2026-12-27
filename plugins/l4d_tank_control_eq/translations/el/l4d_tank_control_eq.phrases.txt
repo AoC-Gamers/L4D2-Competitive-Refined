@@ -7,12 +7,12 @@
 
 	"Refilled"
 	{
-		"el"		"{default}({green}%N{default}) {olive}Έλεγχος {red}100％"
+		"el"		"{default}({green}%N{default}) {olive}Η μπάρα ελέγχου γέμισε ξανά{default}."
 	}
 
 	"RefilledBot"
 	{
-		"el"		"{olive}Έλεγχος {red}100％"
+		"el"		"{olive}Η μπάρα ελέγχου γέμισε ξανά{default}."
 	}
 
 	"TagSelection"
@@ -22,12 +22,12 @@
 
 	"YouBecomeTank"
 	{
-		"el"		"{green}Το επόμενο {default}({red}Tank{default}): Εσύ!"
+		"el"		"{green}Θα παίξεις ως {red}Tank{default}!"
 	}
 
 	"BecomeTank"
 	{
-		"el"		"{red}Tank {default}— Το επόμενο: {olive}%N{default}!"
+		"el"		"{olive}%N {default}θα παίξει ως {red}Tank{default}!"
 	}
 
 	"TagControl"
@@ -37,16 +37,16 @@
 
 	"InvalidTarget"
 	{
-		"el"		"{default}Tank — Αποτυχημένη μεταφορά"
+		"el"		"{default}Δεν μπορείς να δώσεις το Tank σε αυτόν τον παίκτη."
 	}
 
 	"NoInfected"
 	{
-		"el"		"{olive}%N {default}— Παράδοση ✗ (Απαιτούμενη ομάδα: Μολυσμένοι) (Tank)."
+		"el"		"{olive}%N {default}δεν είναι στους μολυσμένους και δεν μπορεί να πάρει το Tank."
 	}
 
 	"HintText"
 	{
-		"el"		"Έλεγχος: 100％"
+		"el"		"Η μπάρα ελέγχου γέμισε ξανά"
 	}
 }

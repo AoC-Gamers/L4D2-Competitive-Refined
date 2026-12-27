@@ -1,5 +1,9 @@
 # L4D2 Jockey Skeet changelog
 
+## 1.4.6 — 2026-12-26
+
+- Identify who landed the Skeet and who controlled the Jockey. Install the updated phrase files with the plugin.
+
 ## 1.4.5 — 2026-12-26
 
 - Add 27 languages for all 3 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

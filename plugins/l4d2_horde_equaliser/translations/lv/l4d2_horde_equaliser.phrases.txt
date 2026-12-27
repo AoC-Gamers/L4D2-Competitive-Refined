@@ -7,7 +7,7 @@
 
 	"NoCommonRemaining"
 	{
-		"lv"		"{red}Nav palicis kopīgs inficēts cilvēks{default}!"
+		"lv"		"{red}Parasto inficēto vairs nav{default}!"
 	}
 
 	"CommonRemaining"
@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"lv"		"{blue}ierobežota horde{default}: {olive}%i{default} CI. Pievilc uz priekšu vai gaidīt, kad tas beigsies!"
+		"lv"		"{blue}Orda{default}: {olive}%i{default} CI. Dodieties tālāk vai pagaidiet, līdz bars izklīst!"
 	}
 }

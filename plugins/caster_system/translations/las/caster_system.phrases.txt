@@ -27,7 +27,7 @@
 
 	"CasterReconnect"
 	{
-		"las"		"Vuelve a conectarte para aplicar los ajustes de addons para casters."
+		"las"		"Vuelve a conectarte para aplicar los cambios en los addons de los casters."
 	}
 
 	"CasterPlay"

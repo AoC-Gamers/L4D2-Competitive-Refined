@@ -7,7 +7,7 @@
 
 	"NoCommonRemaining"
 	{
-		"pl"		"{red}Nie zostało żadnych zakażonych{default}!"
+		"pl"		"{red}Nie ma już zwykłych zarażonych{default}!"
 	}
 
 	"CommonRemaining"
@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"pl"		"{blue}Ograniczona horda{default}: {olive}%i{default} CI. Przesunąć do przodu lub poczekać aż się skończy!"
+		"pl"		"{blue}Horda{default}: {olive}%i{default} CI. Ruszajcie dalej lub przeczekajcie hordę!"
 	}
 }

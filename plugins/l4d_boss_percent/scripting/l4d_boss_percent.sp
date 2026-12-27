@@ -31,7 +31,7 @@ out what's going on :D Kinda makes my other plugins look bad huh :/
 #include <readyup>
 #include <witch_and_tankifier>
 
-#define PLUGIN_VERSION "3.4.4"
+#define PLUGIN_VERSION "3.4.5"
 
 public Plugin myinfo =
 {

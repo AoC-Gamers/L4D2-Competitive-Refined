@@ -7,7 +7,7 @@
 
 	"NoCommonRemaining"
 	{
-		"el"		"{red}Δεν έχουν μείνει κοινοί μολυσμένοι{default}!"
+		"el"		"{red}Δεν έμειναν κοινοί μολυσμένοι{default}!"
 	}
 
 	"CommonRemaining"
@@ -17,6 +17,6 @@
 
 	"FiniteEventStarted"
 	{
-		"el"		"{blue}Περιορισμένη ορδή{default}: {olive}%i{default} CI. Προχωρήστε ή περιμένετε να τελειώσει!"
+		"el"		"{blue}Ορδή{default}: {olive}%i{default} CI. Προχωρήστε ή περιμένετε να περάσει η ορδή!"
 	}
 }

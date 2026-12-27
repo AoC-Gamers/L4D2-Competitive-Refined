@@ -114,7 +114,7 @@
 
 	"TeamWiped"
 	{
-		"vi"		"{olive}Đội bị loại{default}"
+		"vi"		"{olive}Wipe{default}"
 	}
 
 	"BonusDepleted"

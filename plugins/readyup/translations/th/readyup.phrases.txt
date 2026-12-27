@@ -24,7 +24,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"th"		"[{olive}Readyup{default}] เวลาจนถึงการโหวตครั้งต่อไป: {blue}{1} s{default}."
+		"th"		"{blue}[{default}ReadyUp{blue}] {default}เริ่มโหวตได้อีกครั้งใน {blue}{1}{default} วินาที."
 	}
 
 	"Player marked unready"
@@ -53,12 +53,12 @@
 
 	"HintReady"
 	{
-		"th"		"คุณพร้อมแล้ว.\nยังไม่พร้อม: !unready / F2"
+		"th"		"คุณพร้อมแล้ว\nยกเลิก: !unready / F2"
 	}
 
 	"HintUnready"
 	{
-		"th"		"คุณยังไม่พร้อม.\nพร้อม: !ready / F1"
+		"th"		"คุณยังไม่พร้อม\nพร้อม: !ready / F1"
 	}
 
 	"LiveCountdownBegin"
@@ -69,7 +69,7 @@
 	"LiveCountdown"
 	{
 		"#format"	"{1:d}"
-		"th"		"เกมเริ่มใน: {1}\nยกเลิก: !unready / F2"
+		"th"		"เกมเริ่มใน {1} วินาที\nยกเลิก: !unready / F2"
 	}
 
 	"LiveCountdownCancelled"
@@ -90,7 +90,7 @@
 	"AutoStartCountdown"
 	{
 		"#format"	"{1:d}"
-		"th"		"เกมเริ่มใน: {1}"
+		"th"		"เกมเริ่มใน {1} วินาที"
 	}
 
 	"AutoStartWaiting"

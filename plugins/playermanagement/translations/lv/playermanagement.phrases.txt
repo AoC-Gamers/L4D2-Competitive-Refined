@@ -12,7 +12,7 @@
 
 	"NoSnoop"
 	{
-		"lv"		"Tank — {red}Nespiežot otru komandu{default}!"
+		"lv"		"{red}Kamēr spēlē ir Tank, nevari pāriet pie skatītājiem{default}!"
 	}
 
 	"BecomeSpectator"
@@ -22,7 +22,7 @@
 
 	"WhileCapped"
 	{
-		"lv"		"{red}Jūs nevarat pārvietot skatītāju režīmā, kamēr esat piestiprināts{default}!"
+		"lv"		"{red}Nevari pāriet pie skatītājiem, kamēr tevi tur īpašais inficētais{default}!"
 	}
 
 	"FixBot"

@@ -22,7 +22,7 @@
 
 	"PauseDelay"
 	{
-		"bg"		"{blue}ПАУЗА{default}: {olive}%d"
+		"bg"		"{blue}Пауза след{default} {olive}%d{default} сек."
 	}
 
 	"ServerPaused"
@@ -192,7 +192,7 @@
 
 	"CountdownReadyDelay"
 	{
-		"bg"		"{blue}Играта продължава след{default}: {olive}%d{default}…"
+		"bg"		"{blue}Играта продължава след{default} {olive}%d{default} сек…"
 	}
 
 	"CountdownCancelled"
@@ -207,7 +207,7 @@
 
 	"CallvoteNoExploit"
 	{
-		"bg"		"Просто си смени отбора."
+		"bg"		"Току-що смени отбора. Изчакай няколко секунди, преди да гласуваш."
 	}
 
 	"CallvoteCannotTargetAdmin"

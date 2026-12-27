@@ -3,12 +3,12 @@
 	"UncommonBlocked"
 	{
 		"#format"	"{1:s},{2:d}"
-		"pt_p"		"Infectado incomum '{1}' bloqueado. Sinalizador: {2}."
+		"pt_p"		"Infetado incomum '{1}' bloqueado. Sinalizador: {2}."
 	}
 
 	"UncommonUnblocked"
 	{
 		"#format"	"{1:s},{2:d}"
-		"pt_p"		"Infectado incomum '{1}' liberado. Sinalizador: {2}."
+		"pt_p"		"Infetado incomum '{1}' permitido. Sinalizador: {2}."
 	}
 }

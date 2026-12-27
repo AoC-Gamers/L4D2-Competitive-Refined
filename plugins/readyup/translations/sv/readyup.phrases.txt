@@ -24,7 +24,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"sv"		"[{olive}Readyup{default}] Tiden tills nästa omröstning: {blue}{1} s{default}."
+		"sv"		"{blue}[{default}ReadyUp{blue}] {default}Nästa omröstning om {blue}{1}{default} sek."
 	}
 
 	"Player marked unready"
@@ -53,12 +53,12 @@
 
 	"HintReady"
 	{
-		"sv"		"Du är redo.\nInte redo: !unready / F2"
+		"sv"		"Du är redo.\nAvbryt: !unready / F2"
 	}
 
 	"HintUnready"
 	{
-		"sv"		"Du är inte redo.\nRedo: !ready / F1"
+		"sv"		"Du är inte redo än.\nRedo: !ready / F1"
 	}
 
 	"LiveCountdownBegin"
@@ -69,7 +69,7 @@
 	"LiveCountdown"
 	{
 		"#format"	"{1:d}"
-		"sv"		"Start om: {1}\nAvbryt: !unready / F2"
+		"sv"		"Start om {1} sek.\nAvbryt: !unready / F2"
 	}
 
 	"LiveCountdownCancelled"
@@ -90,7 +90,7 @@
 	"AutoStartCountdown"
 	{
 		"#format"	"{1:d}"
-		"sv"		"Start om: {1}"
+		"sv"		"Start om {1} sek."
 	}
 
 	"AutoStartWaiting"

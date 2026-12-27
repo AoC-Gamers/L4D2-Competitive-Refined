@@ -7,17 +7,17 @@
 
 	"TankPlay"
 	{
-		"fi"		"Tank — {blue}Ordi pysähtyi{default}. Etäisyys, kunnes lauma palaa: {blue}%0.1f%%{default}."
+		"fi"		"Tank — {blue}Lauma on tauolla{default}. Lauma palaa, kun etenette vielä {blue}%0.1f%%{default}."
 	}
 
 	"UntilHordeStarts"
 	{
-		"fi"		"Etäisyys, kunnes lauma lähtee: {blue}%0.1f%%{default}…"
+		"fi"		"Lauma palaa, kun etenette vielä {blue}%0.1f%%{default}."
 	}
 
 	"HordeResumed"
 	{
-		"fi"		"{blue}Heimo on palannut{default} ({green}%i%%{default}). Edistyminen vahvistaa sitä."
+		"fi"		"Lauma palasi {green}%i%%{default} vahvuudella. Mitä pidemmälle etenette, sitä vahvemmaksi se käy."
 	}
 
 	"HordeStrength"

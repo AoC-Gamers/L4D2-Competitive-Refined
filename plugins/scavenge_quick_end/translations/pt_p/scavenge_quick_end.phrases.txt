@@ -41,6 +41,6 @@
 
 	"RoundEndEarly_Type3"
 	{
-		"pt_p"		"Fim da ronda! Os {blue}sobreviventes{default} resistiram mais tempo ou os {red}infectados{default} não pontuaram na ronda anterior."
+		"pt_p"		"Fim da ronda! Os {blue}sobreviventes{default} resistiram mais tempo ou os {red}infetados{default} não pontuaram na ronda anterior."
 	}
 }

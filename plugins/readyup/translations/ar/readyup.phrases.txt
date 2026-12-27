@@ -24,7 +24,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"ar"		"[{olive}Readyup{default}] الوقت حتى التصويت القادم: {blue}{1} s{default}."
+		"ar"		"{blue}[{default}ReadyUp{blue}] {default}يمكنك بدء تصويت جديد بعد {blue}{1}{default} ث."
 	}
 
 	"Player marked unready"
@@ -53,12 +53,12 @@
 
 	"HintReady"
 	{
-		"ar"		"أنت جاهز.\nغير جاهز: !unready / F2"
+		"ar"		"أنت جاهز.\nإلغاء: !unready / F2"
 	}
 
 	"HintUnready"
 	{
-		"ar"		"أنت غير جاهز.\nجاهز: !ready / F1"
+		"ar"		"لست جاهزًا بعد.\nجاهز: !ready / F1"
 	}
 
 	"LiveCountdownBegin"
@@ -69,7 +69,7 @@
 	"LiveCountdown"
 	{
 		"#format"	"{1:d}"
-		"ar"		"تبدأ المباراة خلال: {1}\nإلغاء: !unready / F2"
+		"ar"		"تبدأ المباراة خلال {1} ث\nإلغاء: !unready / F2"
 	}
 
 	"LiveCountdownCancelled"
@@ -90,7 +90,7 @@
 	"AutoStartCountdown"
 	{
 		"#format"	"{1:d}"
-		"ar"		"تبدأ المباراة خلال: {1}"
+		"ar"		"تبدأ المباراة خلال {1} ث"
 	}
 
 	"AutoStartWaiting"

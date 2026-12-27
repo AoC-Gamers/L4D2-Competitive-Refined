@@ -12,7 +12,7 @@
 
 	"NoSnoop"
 	{
-		"he"		"Tank — {red}אל תרגל את הקבוצה האחרת{default}!"
+		"he"		"{red}אי אפשר לעבור לצפייה כשה־Tank במשחק{default}!"
 	}
 
 	"BecomeSpectator"
@@ -22,7 +22,7 @@
 
 	"WhileCapped"
 	{
-		"he"		"{red}אינך יכול לעבור למצב צופה בזמן שאתה קשור{default}!"
+		"he"		"{red}אי אפשר לעבור לצפייה כשנגוע מיוחד מחזיק אותך{default}!"
 	}
 
 	"FixBot"

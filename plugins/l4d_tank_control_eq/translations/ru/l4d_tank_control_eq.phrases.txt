@@ -7,12 +7,12 @@
 
 	"Refilled"
 	{
-		"ru"		"{default}({green}%N{default}) {olive}Контроль {red}100％"
+		"ru"		"{default}({green}%N{default}) {olive}Шкала контроля снова заполнена{default}."
 	}
 
 	"RefilledBot"
 	{
-		"ru"		"{olive}Контроль {red}100％"
+		"ru"		"{olive}Шкала контроля снова заполнена{default}."
 	}
 
 	"TagSelection"
@@ -22,12 +22,12 @@
 
 	"YouBecomeTank"
 	{
-		"ru"		"{green}Следующий {default}({red}Tank{default}): Ты!"
+		"ru"		"{green}Вы будете играть за {red}Танка{default}!"
 	}
 
 	"BecomeTank"
 	{
-		"ru"		"{red}Tank {default}— Следующий: {olive}%N{default}!"
+		"ru"		"{olive}%N {default}будет играть за {red}Танка{default}!"
 	}
 
 	"TagControl"
@@ -37,16 +37,16 @@
 
 	"InvalidTarget"
 	{
-		"ru"		"{default}Tank — Перевод не удался"
+		"ru"		"{default}Этому игроку нельзя передать Танка."
 	}
 
 	"NoInfected"
 	{
-		"ru"		"{olive}%N {default}— Передача ✗ (Требуется команда: Заражённые) (Tank)."
+		"ru"		"{olive}%N {default}не в команде заражённых. Передать Танка нельзя."
 	}
 
 	"HintText"
 	{
-		"ru"		"Контроль: 100％"
+		"ru"		"Шкала контроля снова заполнена"
 	}
 }

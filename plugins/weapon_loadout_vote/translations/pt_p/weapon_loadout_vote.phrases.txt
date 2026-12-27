@@ -17,7 +17,7 @@
 
 	"VoteExpired"
 	{
-		"pt_p"		"{blue}[{green}Zone{blue}]{default} O ReadyUp terminou antes de a votação passar."
+		"pt_p"		"{blue}[{green}Zone{blue}]{default} A votação não passou antes do fim do ReadyUp."
 	}
 
 	"WelcomeHunters"

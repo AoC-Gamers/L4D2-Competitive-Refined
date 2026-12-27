@@ -23,7 +23,7 @@
 
 	"RequiredPlayers"
 	{
-		"las"		"No puedes poner menos slots que el mínimo de jugadores del modo."
+		"las"		"El límite de slots no puede ser menor que la cantidad de jugadores que exige el modo."
 	}
 
 	"SlotsUsage"

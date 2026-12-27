@@ -12,32 +12,32 @@
 
 	"ForbidAddons"
 	{
-		"vi"		"Các tiện ích bổ sung cho các nhà bình luận: {green}Tắt{default}."
+		"vi"		"Add-on cho bình luận viên: {green}bị cấm{default}."
 	}
 
 	"AllowAddons"
 	{
-		"vi"		"Các tiện ích bổ sung cho các nhà bình luận: {green}Bật{default}."
+		"vi"		"Add-on cho bình luận viên: {green}được phép{default}."
 	}
 
 	"Reconnect"
 	{
-		"vi"		"Kết nối lại với máy chủ trong 3 s."
+		"vi"		"Bạn sẽ kết nối lại sau 3 giây."
 	}
 
 	"CasterReconnect"
 	{
-		"vi"		"Kết nối lại để áp dụng các cài đặt mới cho commentator."
+		"vi"		"Kết nối lại để áp dụng cài đặt add-on dành cho bình luận viên."
 	}
 
 	"CasterPlay"
 	{
-		"vi"		"Bỏ chế độ bình luận trước khi chơi."
+		"vi"		"Hủy đăng ký bình luận viên trước khi chơi."
 	}
 
 	"UseNoCast"
 	{
-		"vi"		"Bỏ chế độ bình luận: {green}!uncast{default}"
+		"vi"		"Hủy đăng ký bình luận viên: {green}!uncast{default}"
 	}
 
 	"AuthIdError"
@@ -184,17 +184,17 @@
 
 	"SelfRegDisabled"
 	{
-		"vi"		"Người bình luận không thể tự đăng ký."
+		"vi"		"Đã tắt tính năng tự đăng ký bình luận viên."
 	}
 
 	"WhitelistEmpty"
 	{
-		"vi"		"Danh sách các nhà bình luận được ủy quyền trống. Liên hệ với người quản trị để đăng ký."
+		"vi"		"Danh sách bình luận viên được phép đang trống. Hãy liên hệ quản trị viên."
 	}
 
 	"SelfRegWhitelistNotFound"
 	{
-		"vi"		"Chỉ có những người bình luận được ủy quyền mới có thể đăng ký."
+		"vi"		"Bạn phải có tên trong danh sách bình luận viên được phép. Hãy liên hệ quản trị viên."
 	}
 
 	"SelfRegCasterFound"
@@ -214,7 +214,7 @@
 
 	"UnRegCasterNonAdmin"
 	{
-		"vi"		"Chỉ người quản trị mới có thể xóa các bình luận khác. Bỏ chế độ bình luận: !uncast"
+		"vi"		"Chỉ quản trị viên mới có thể hủy đăng ký của bình luận viên khác. Hủy đăng ký bình luận viên: {green}!uncast{default} (không kèm tham số)"
 	}
 
 	"KickSpecsAdmin"
@@ -230,7 +230,7 @@
 
 	"KickSpecsVoteSpec"
 	{
-		"vi"		"Người xem không thể bỏ phiếu để loại bỏ người xem khác."
+		"vi"		"Khán giả không thể mở bỏ phiếu đuổi khán giả khác."
 	}
 
 	"VoteInProgress"
@@ -241,7 +241,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"vi"		"Thời gian cho đến cuộc bỏ phiếu tiếp theo: {1} s."
+		"vi"		"Có thể bỏ phiếu lại sau {blue}{1}{default} giây."
 	}
 
 	"KickSpecsVoteTitle"
@@ -261,12 +261,12 @@
 
 	"MenuActive"
 	{
-		"vi"		"Những người bình luận tích cực"
+		"vi"		"Bình luận viên đang hoạt động"
 	}
 
 	"MenuAllowed"
 	{
-		"vi"		"Các nhà bình luận được ủy quyền"
+		"vi"		"Bình luận viên được phép"
 	}
 
 	"MenuRegister"

@@ -7,17 +7,17 @@
 
 	"TankPlay"
 	{
-		"el"		"Tank — {blue}Η ορδή σταμάτησε{default}. Απόσταση μέχρι να επιστρέψει η σμήνος: {blue}%0.1f%%{default}."
+		"el"		"Tank — {blue}Η ορδή σταμάτησε προσωρινά{default}. Η ορδή επιστρέφει αν προχωρήσετε ακόμα {blue}%0.1f%%{default}."
 	}
 
 	"UntilHordeStarts"
 	{
-		"el"		"Απόσταση μέχρι να ξεκινήσει η σμήνος: {blue}%0.1f%%{default}…"
+		"el"		"Η ορδή επιστρέφει αν προχωρήσετε ακόμα {blue}%0.1f%%{default}."
 	}
 
 	"HordeResumed"
 	{
-		"el"		"{blue}Η σμήνος επέστρεψε{default} ({green}%i%%{default}). Η πρόοδος την κάνει πιο δυνατή."
+		"el"		"Η ορδή επέστρεψε με ισχύ {green}%i%%{default}. Όσο προχωράτε, τόσο δυναμώνει."
 	}
 
 	"HordeStrength"

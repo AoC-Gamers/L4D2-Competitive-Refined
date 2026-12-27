@@ -64,7 +64,7 @@
 
 	"ConsoleNotInTeam"
 	{
-		"vi"		"Nhóm cần thiết: Người sống sót."
+		"vi"		"Người chơi phải thuộc phe sống sót."
 	}
 
 	"ConsoleAddedItem"

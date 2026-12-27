@@ -12,32 +12,32 @@
 
 	"ForbidAddons"
 	{
-		"sv"		"Tillägg för kommentatorer: {green}Av{default}."
+		"sv"		"Tillägg för kommentatorer: {green}förbjudna{default}."
 	}
 
 	"AllowAddons"
 	{
-		"sv"		"Tillägg för kommentatorer: {green}På{default}."
+		"sv"		"Tillägg för kommentatorer: {green}tillåtna{default}."
 	}
 
 	"Reconnect"
 	{
-		"sv"		"Återanslutning till servern i 3 s."
+		"sv"		"Du ansluts igen om 3 sekunder."
 	}
 
 	"CasterReconnect"
 	{
-		"sv"		"Anslut om för att tillämpa de nya inställningarna för kommentatorer."
+		"sv"		"Anslut igen för att aktivera inställningarna för kommentatorernas tillägg."
 	}
 
 	"CasterPlay"
 	{
-		"sv"		"Lämna kommentatorläge innan du spelar."
+		"sv"		"Avregistrera dig som kommentator innan du spelar."
 	}
 
 	"UseNoCast"
 	{
-		"sv"		"Lämna kommentatorläge: {green}!uncast{default}"
+		"sv"		"Avregistrera dig som kommentator: {green}!uncast{default}"
 	}
 
 	"AuthIdError"
@@ -184,17 +184,17 @@
 
 	"SelfRegDisabled"
 	{
-		"sv"		"Kommentatorer kan inte registrera sig."
+		"sv"		"Det går inte att registrera sig själv som kommentator."
 	}
 
 	"WhitelistEmpty"
 	{
-		"sv"		"Listan över godkända kommentatorer är tom. Kontakta en administratör för att registrera."
+		"sv"		"Listan över godkända kommentatorer är tom. Kontakta en administratör."
 	}
 
 	"SelfRegWhitelistNotFound"
 	{
-		"sv"		"Endast godkända kommentatorer kan registrera sig."
+		"sv"		"Du måste finnas med på listan över godkända kommentatorer. Kontakta en administratör."
 	}
 
 	"SelfRegCasterFound"
@@ -214,7 +214,7 @@
 
 	"UnRegCasterNonAdmin"
 	{
-		"sv"		"Endast administratörer kan ta bort andra kommentatorer. Lämna kommentatorläge: !uncast"
+		"sv"		"Bara administratörer kan avregistrera andra kommentatorer. Avregistrera dig som kommentator: {green}!uncast{default} (utan argument)"
 	}
 
 	"KickSpecsAdmin"
@@ -230,7 +230,7 @@
 
 	"KickSpecsVoteSpec"
 	{
-		"sv"		"Tittare kan inte rösta för att avlägsna andra åskådare."
+		"sv"		"Åskådare kan inte starta en omröstning om att sparka ut andra åskådare."
 	}
 
 	"VoteInProgress"
@@ -241,7 +241,7 @@
 	"VoteDelay"
 	{
 		"#format"	"{1:d}"
-		"sv"		"Tiden tills nästa omröstning: {1} s."
+		"sv"		"Nästa omröstning om {blue}{1}{default} sek."
 	}
 
 	"KickSpecsVoteTitle"
@@ -266,7 +266,7 @@
 
 	"MenuAllowed"
 	{
-		"sv"		"Tillåtna kommentatorer"
+		"sv"		"Godkända kommentatorer"
 	}
 
 	"MenuRegister"

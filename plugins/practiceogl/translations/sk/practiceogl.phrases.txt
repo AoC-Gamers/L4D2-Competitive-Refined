@@ -64,7 +64,7 @@
 
 	"ConsoleNotInTeam"
 	{
-		"sk"		"Požadovaný tím: Preživší."
+		"sk"		"Hráč musí byť v tíme preživších."
 	}
 
 	"ConsoleAddedItem"
