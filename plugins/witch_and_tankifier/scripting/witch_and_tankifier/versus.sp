@@ -25,14 +25,23 @@ enum struct VersusRules
 
 VersusRules g_Rules;
 ConVar g_ConfigPath;
+ConVar g_GameMode;
 char g_ConfigPathBeforePause[PLATFORM_MAX_PATH];
+char g_ModeBeforePause[64];
 ArrayList g_WitchMapFlows;
 bool g_WitchBlockedByTank;
 
 void RegisterVersusConfig()
 {
 	g_ConfigPath = CreateConVar("sm_tankifier_config_path", "", "Standalone Versus rules relative to SourceMod. Empty disables the file.");
-	g_ConfigPath.AddChangeHook(ConfigPathChanged);
+	g_GameMode = FindConVar("mp_gamemode");
+	g_ConfigPath.AddChangeHook(VersusSettingChanged);
+	g_GameMode.AddChangeHook(VersusSettingChanged);
+	g_hVsBossFlowMin.AddChangeHook(VersusSettingChanged);
+	g_hVsBossFlowMax.AddChangeHook(VersusSettingChanged);
+	g_hCvarTankCanSpawn.AddChangeHook(VersusSettingChanged);
+	g_hCvarWitchCanSpawn.AddChangeHook(VersusSettingChanged);
+	g_hCvarWitchAvoidTank.AddChangeHook(VersusSettingChanged);
 	RegServerCmd("reload_tankifier_config", ReloadFromServer);
 	RegAdminCmd("sm_reload_tankifier", ReloadConfigCommand, ADMFLAG_CONFIG);
 	RegServerCmd("force_tank_map", ForceBossCommand);
@@ -48,26 +57,53 @@ bool CanLoadVersusRules()
 
 void ClearVersusRules()
 {
+	g_Runtime.needsRulesSync = false;
 	CancelPendingForce();
 	g_Rules.Close();
 	delete g_WitchMapFlows;
 	g_WitchBlockedByTank = false;
 }
 
-void ConfigPathChanged(ConVar convar, const char[] oldValue, const char[] newValue)
+void VersusSettingChanged(ConVar convar, const char[] oldValue, const char[] newValue)
 {
-	ApplyConfigPath(newValue);
+	if (!g_Runtime.configured || g_Runtime.mode != GAMEMODE_VERSUS)
+		return;
+
+	if (convar == g_ConfigPath || convar == g_GameMode)
+	{
+		if (g_Runtime.competitive)
+			return;
+		InvalidateVersusRules(convar == g_GameMode);
+	}
+	g_Runtime.needsFlowSync = true;
+	g_Runtime.syncQueued = true;
+}
+
+void InvalidateVersusRules(bool modeChanged)
+{
+	ClearVersusRules();
+	g_Runtime.needsRulesSync = true;
+	// Left 4 DHooks only reports base mode changes. Never carry a pending
+	// round roll into a different Versus variant on the same map.
+	if (modeChanged && g_Runtime.roundStarted)
+	{
+		g_Runtime.roundStarted = false;
+		g_Runtime.lateLoad = true;
+		if (g_Runtime.pendingAdjustment != Adjustment_None)
+			g_Runtime.pendingAdjustment = Adjustment_Rebuild;
+	}
 }
 
 void ResumeVersusConfig()
 {
 	// SourceMod skips ConVar callbacks while the plugin is paused.
-	char path[PLATFORM_MAX_PATH];
+	char path[PLATFORM_MAX_PATH], mode[sizeof(g_ModeBeforePause)];
 	g_ConfigPath.GetString(path, sizeof(path));
-	if (StrEqual(path, g_ConfigPathBeforePause))
-		return;
-
-	ApplyConfigPath(path);
+	g_GameMode.GetString(mode, sizeof(mode));
+	bool modeChanged = !StrEqual(mode, g_ModeBeforePause);
+	if (modeChanged || !StrEqual(path, g_ConfigPathBeforePause))
+		InvalidateVersusRules(modeChanged);
+	SyncVersusRules();
 }
 
 void CancelPendingForce()
@@ -81,18 +117,12 @@ void CancelPendingForce()
 		delete g_Runtime.adjustTimer;
 }
 
-void ApplyConfigPath(const char[] newValue)
+void SyncVersusRules()
 {
-	// A profile can restore the empty path and reapply the same file in one
-	// pass. Rebuild both sets from the final settings before the next use.
-	CancelPendingForce();
-	g_Rules.Close();
-	delete g_WitchMapFlows;
-	if (!CanLoadVersusRules())
+	if (!g_Runtime.needsRulesSync || !CanLoadVersusRules())
 		return;
-	if (newValue[0])
-		LoadVersusRules();
-	g_Runtime.needsFlowSync = true;
+	g_Runtime.needsRulesSync = false;
+	LoadVersusRules();
 }
 
 bool ReadPercent(KeyValues kv, const char[] key, int &value, int minimum = 0)
@@ -217,6 +247,7 @@ Action ReloadConfigCommand(int client, int args)
 	if (CanLoadVersusRules() && LoadVersusRules())
 	{
 		CancelPendingForce();
+		g_Runtime.needsRulesSync = false;
 		g_Runtime.needsFlowSync = true;
 		ReplyToCommand(client, "%T", "RulesReloaded", client);
 	}
@@ -230,6 +261,8 @@ Action ForceBossCommand(int args)
 	if (!IsSupportedMode(L4D_GetGameModeType()))
 		return Plugin_Handled;
 
+	// Commands can follow a path assignment in the same configuration file.
+	SyncVersusRules();
 	if (g_Rules.staticMaps == null || !CanLoadVersusRules() || !CanControlBossFlow())
 	{
 		PrintToServer("[Tankifier] Force commands require configured standalone Versus and L4D2Lib.");

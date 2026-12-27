@@ -12,25 +12,33 @@ Server commands include `reset_static_maps`, `static_tank_map`, `static_witch_ma
 
 Public API files include [witch_and_tankifier.inc](scripting/include/witch_and_tankifier.inc).
 
-Required providers include Left 4 DHooks, DHooks, SDK Hooks and SDK Tools. Confogl is optional. Standalone maps initialize after server configuration. Competitive profiles wait for Confogl readiness.
+Required providers include Left 4 DHooks, DHooks, SDK Hooks and SDK Tools. Confogl is optional. Tankifier does not require a game mode loader or its API. Standalone maps initialize after server configuration. Competitive profiles wait for Confogl readiness.
 
 Only the Coop and Versus base modes reported by Left 4 DHooks are supported. Realism uses Coop. In Survival, Scavenge and unknown modes, Tankifier stays loaded with its API registered. It detaches Coop hooks, cancels pending adjustments and leaves spawns and Director flows untouched, even when L4D2Lib is present and both spawn toggles are off. Boss queries and setters return false. Confogl can still stage static map settings during profile loading and clear them on unload.
 
 A switch back to Coop or Versus resumes the corresponding logic on the same map once configuration permits it. Only a Versus round start can trigger a fresh automatic roll.
 
+## Versus settings and library changes
+
+Tankifier tracks L4D2Lib through SourceMod library events. It watches `mp_gamemode`, `sm_tankifier_config_path`, `versus_boss_flow_min`, `versus_boss_flow_max`, `sm_tank_can_spawn`, `sm_witch_can_spawn` and `sm_witch_avoid_tank_spawn`. This also covers changes between variants with the same Versus base mode. A mode change discards the previous variant's pending roll. Changing the rules path cancels pending force commands and keeps any round adjustment for the same mode.
+
+Library registration can precede the provider's own map initialization. Tankifier batches changes until `OnGameFrame` and reads the final values once, even when a profile clears and reapplies a path. While that work is queued, flow validation and percentage setters return false. An explicit rules command in the same CFG can read the new file immediately. With no queued changes the frame callback only checks a flag.
+
+A standalone server can apply boss settings independently of other plugins. An unrelated profile failure does not block Tankifier. Confogl retains authority over competitive setup, including the temporary absence of its library during plugin replacement.
+
 ## L4D2Lib by mode
 
-Coop runs without `l4d2lib.smx`. The build still uses its header. In Versus, load [L4D2Lib](../l4d2lib/README.md) before Tankifier so the first half uses the map-specific flow limits and the `tank_ban_flow` and `witch_ban_flow` sections. If the provider is missing when the adjustment runs, Tankifier logs an error and leaves both flows unchanged. Once L4D2Lib is available, the next configuration pass, flow query, percentage setter or `sm_tank_witch_debug_info` rebuilds the intervals on demand. Recovery does not replay the missed roll. A setter still applies the requested change after validation.
+Coop runs without `l4d2lib.smx`. The build still uses its header. Versus needs [L4D2Lib](../l4d2lib/README.md) for map-specific limits and bans. If the adjustment timer expires before the library loads, Tankifier leaves the Director untouched and keeps the pending round or rebuild. Enable `sm_tank_witch_debug` to log the wait. Library registration resumes the work even if no ConVar changes. Once survivors have left the starting area, a delayed automatic roll becomes a passive rebuild. The second half never receives a fresh roll.
 
-A late load in Versus or a same-map switch into Versus schedules an interval rebuild after 0.5 seconds. A `round_start` observed in Coop belongs to that mode alone. For each boss marked static, Tankifier clears the Director's flow percentage and spawn flag in both halves. The map still controls the static spawn. A static Tank therefore leaves the full set of map-allowed Witch percentages available. All other bosses keep their existing percentages and spawn flags in each half. A Versus `round_start` replaces a pending rebuild with the usual round adjustment. Confogl readiness still gates initialization.
+A late load in Versus or a standalone same-map switch into Versus schedules an interval rebuild after 0.5 seconds. A `round_start` observed in Coop belongs to that mode alone. For each boss marked static, Tankifier clears the Director's flow percentage and spawn flag in both halves. The map still controls the static spawn. A static Tank therefore leaves the full set of map-allowed Witch percentages available. All other bosses keep their existing percentages and spawn flags in each half. A Versus `round_start` replaces a pending rebuild with the usual round adjustment. Confogl readiness still gates initialization.
 
-When Confogl configuration spans several mode changes on the same map, Tankifier tracks the last mode and discards round starts from previous modes. On returning to Versus, it keeps percentage writes blocked until the profile is ready. If no new Versus round has started, it rebuilds the intervals at readiness without rerolling either boss. If L4D2Lib is still missing, the first query or setter after it loads performs the rebuild.
+When Confogl configuration spans several mode changes on the same map, Tankifier tracks the last mode and discards round starts from previous modes. On returning to Versus, it keeps percentage writes blocked until the profile is ready. If no new Versus round has started, it rebuilds the intervals at readiness without rerolling either boss. If L4D2Lib is still missing, its arrival queues a rebuild.
 
-A pause cancels the timer and preserves the pending adjustment. If the timer expires during Confogl setup, Tankifier also defers the adjustment until readiness. On resume it checks L4D2Lib and Confogl again to recover missed callbacks. Once the map is ready, Tankifier reattaches Coop hooks or resumes pending Versus work. Completed adjustments never run twice.
+A pause cancels the timer and preserves the pending adjustment. If the timer expires during profile setup, Tankifier also defers the adjustment until readiness. On resume it checks L4D2Lib and Confogl again to recover missed callbacks. Once the map is ready, Tankifier reattaches Coop hooks or resumes pending Versus work. Completed adjustments never run twice.
 
 On resume, Tankifier checks the map name and the newest SourceMod map history entry. A level change discards the previous rules, pending commands and Coop reservations. Detecting a reload of the same map requires map history. If the pause covered standalone configuration, Tankifier initializes on the active map and rebuilds Versus intervals without rerolling live percentages. A profile still loading through Confogl must first reach readiness.
 
-Standalone Versus compares `sm_tankifier_config_path` with its value before the pause. If Game Mode Loader changed the path, Tankifier applies the final path before resuming a round adjustment or rebuilding intervals. An empty path removes standalone file rules. An unchanged path preserves overrides.
+Standalone Versus compares the mode and rules path with their values before the pause. A change reloads the rules before the next adjustment. An empty path disables file rules. Unchanged settings preserve overrides. Flow limits are refreshed on resume.
 
 ## Static bosses in Versus
 
@@ -88,7 +96,7 @@ With a file active, the server commands `force_tank_map <percent>`, `force_witch
 
 After a successful command adjustment, `L4D2_OnBossFlowsForced()` signals that both flows and spawn flags are ready to read. A disabled boss has a cleared flag. Regular round starts, passive interval rebuilds and failed adjustments do not fire this forward.
 
-When Tankifier finishes a Versus round adjustment interrupted by a plugin pause, it fires `L4D2_OnBossFlowsResumed()` after writing both bosses. A force command applied in the same adjustment fires only `L4D2_OnBossFlowsForced()`. Neither forward fires for an interval rebuild or a failed adjustment.
+When Tankifier finishes a Versus round adjustment deferred by a plugin pause, profile setup or a late map provider, it fires `L4D2_OnBossFlowsResumed()` after writing both bosses. A force command applied in the same adjustment fires only `L4D2_OnBossFlowsForced()`. Neither forward fires for an interval rebuild or a failed adjustment.
 
 A passive rebuild fires `L4D2_OnStaticBossFlowsCleared(bool tank, bool witch)` once if it clears a nonzero Director flow or a pending spawn flag for a static boss in either half. The two arguments identify the affected bosses. Listeners can keep the other boss's cached percentage. This also applies when the first query after a rules reload triggers the rebuild.
 
@@ -107,7 +115,7 @@ Each reservation holds two Fisher–Yates choices, a potential swap and a Tank c
 - When a rejected or excluded final entry exhausts the roster inside `GetThreatType`, selection continues in the same area. Tankifier restores the original threshold of 75 before the shuffle and applies the new pending decision immediately if reachable. A temporary threshold of 100 or 0 controls only the Tank roll. The original comparison is restored on return.
 - A gap consumes a zone. A rejected or excluded candidate consumes only a slot. The Director retains script vetoes, forced encounters, placement and eligibility. A failed placement can generate a new Tank check for the same slot without replacing the remaining queue. Active finales bypass roster writes and Tank checks.
 
-When Coop pauses or switches to Versus, Survival or Scavenge on the same map, Tankifier saves the current roster unless selection or a placement retry is in progress. The snapshot survives switches between these modes, pauses in Survival or Scavenge and delayed Coop initialization during Confogl setup.
+When Coop pauses or switches to Versus, Survival or Scavenge on the same map, Tankifier saves the current roster unless selection or a placement retry is in progress. The snapshot survives switches between these modes, pauses in Survival or Scavenge and delayed Coop initialization during profile setup.
 
 When the Coop hooks return, Tankifier reuses the pending Tank check, all 32 reservations and the queue position without drawing again only if the Director pointer, roster order and index still match. A Coop or Versus round start, map end, match unload, unknown mode or pause in Versus invalidates the snapshot. A shuffle that restores the same order and index while the hooks are detached is indistinguishable from an unchanged roster.
 

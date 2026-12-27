@@ -1,5 +1,10 @@
 # Tank and Witch ifier! changelog
 
+## 2.5.6 — 2026-12-27
+
+- Wait for L4D2Lib through SourceMod library events when a server wakes from hibernation or switches to Versus. Resume pending work without a game mode loader dependency. Preserve Confogl readiness checks.
+- Refresh Versus intervals when flow settings change. Cancel stale force commands on a rules change and prevent an old round roll from carrying into a new variant or a live game.
+
 ## 2.5.5 — 2026-12-26
 
 - Add 27 languages for all 6 phrases. Install the updated `translations/` directory to cover all 33 SourceMod language codes.

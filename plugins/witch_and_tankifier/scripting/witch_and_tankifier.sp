@@ -26,7 +26,7 @@
 public Plugin myinfo = {
 	name = "Tank and Witch ifier!",
 	author = "CanadaRox, Sir, devilesk, Derpduck, Forgetest, AoC-Gamers",
-	version = "2.5.5",
+	version = "2.5.6",
 	description = "Controls Versus boss flow and preselects Coop threat rosters and Tank checks",
 	url = "https://github.com/devilesk/rl4d2l-plugins"
 };
@@ -83,6 +83,8 @@ enum struct PluginRuntimeState
 	bool competitive;
 	bool roundStarted;
 	bool lateLoad;
+	bool syncQueued;
+	bool needsRulesSync;
 	bool needsFlowSync;
 	bool resumeCoop;
 	int mode;
@@ -127,7 +129,6 @@ public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max
 
 public void OnPluginStart() {
 	LoadTranslations("witch_and_tankifier.phrases");
-	RegisterVersusConfig();
 	g_hCvarDebug = CreateConVar("sm_tank_witch_debug", "0", "Tank and Witch ifier debug mode", FCVAR_DONTRECORD, true, 0.0, true, 1.0);
 	g_hCvarTankCanSpawn = CreateConVar("sm_tank_can_spawn", "1", "Tank and Witch ifier enables tanks to spawn", FCVAR_NOTIFY, true, 0.0, true, 1.0);
 	g_hCvarWitchCanSpawn = CreateConVar("sm_witch_can_spawn", "1", "Tank and Witch ifier enables witches to spawn", FCVAR_NOTIFY, true, 0.0, true, 1.0);
@@ -136,6 +137,7 @@ public void OnPluginStart() {
 	g_hVsBossBuffer = FindConVar("versus_boss_buffer");
 	g_hVsBossFlowMax = FindConVar("versus_boss_flow_max");
 	g_hVsBossFlowMin = FindConVar("versus_boss_flow_min");
+	RegisterVersusConfig();
 
 	hStaticTankMaps = new StringMap();
 	hStaticWitchMaps = new StringMap();
@@ -244,8 +246,16 @@ public void OnLibraryAdded(const char[] name)
 {
 	if (StrEqual(name, CONFOGL_LIBRARY))
 		g_Runtime.hasConfogl = true;
-	else if (StrEqual(name, L4D2LIB_LIBRARY))
+	else if (StrEqual(name, L4D2LIB_LIBRARY) && !g_Runtime.hasL4D2Lib)
+	{
 		g_Runtime.hasL4D2Lib = true;
+		// A late provider can still be waiting for its own OnMapStart.
+		if (g_Runtime.configured && g_Runtime.mode == GAMEMODE_VERSUS)
+		{
+			g_Runtime.needsFlowSync = true;
+			g_Runtime.syncQueued = true;
+		}
+	}
 }
 
 public void OnLibraryRemoved(const char[] name)
@@ -267,6 +277,8 @@ public void OnConfigsExecuted()
 
 public void LGO_OnMatchModeReady(const char[] config)
 {
+	// Confogl has already applied its MapInfo and ConVars.
+	g_Runtime.syncQueued = false;
 	InitializeMode(L4D_GetGameModeType(), true);
 }
 
@@ -307,8 +319,7 @@ void InitializeMode(int mode, bool competitive = false)
 			if (competitive && !g_Runtime.competitive)
 			{
 				g_Runtime.competitive = true;
-				if (g_Rules.staticMaps != null)
-					ClearVersusRules();
+				ClearVersusRules();
 				// The selected MapInfo can change even without standalone rules.
 				if (mode == GAMEMODE_VERSUS)
 					g_Runtime.needsFlowSync = true;
@@ -388,6 +399,7 @@ void ResetMode(int nextMode = GAMEMODE_UNKNOWN)
 	// same map must not reroll flows until Versus starts its own round.
 	g_Runtime.roundStarted = false;
 	g_Runtime.lateLoad = nextMode == GAMEMODE_VERSUS;
+	g_Runtime.syncQueued = false;
 	g_Runtime.needsFlowSync = false;
 	g_Runtime.resumeCoop = false;
 
@@ -419,7 +431,10 @@ public void OnPluginPauseChange(bool paused)
 	if (paused)
 	{
 		if (g_Runtime.configured && g_Runtime.mode == GAMEMODE_VERSUS && !g_Runtime.competitive)
+		{
 			g_ConfigPath.GetString(g_ConfigPathBeforePause, sizeof(g_ConfigPathBeforePause));
+			g_GameMode.GetString(g_ModeBeforePause, sizeof(g_ModeBeforePause));
+		}
 		g_Runtime.resumeCoop = g_Runtime.configured && g_Runtime.mode == GAMEMODE_COOP;
 		if (g_Runtime.resumeCoop)
 			SuspendCoopDecision();
@@ -448,8 +463,13 @@ public void OnPluginPauseChange(bool paused)
 		return;
 
 	int mode = L4D_GetGameModeType();
-	if (mode == g_Runtime.mode && CanLoadVersusRules())
-		ResumeVersusConfig();
+	if (mode == GAMEMODE_VERSUS && mode == g_Runtime.mode)
+	{
+		// Flow limits and even the MapInfo provider may have changed while paused.
+		g_Runtime.needsFlowSync = true;
+		if (CanLoadVersusRules())
+			ResumeVersusConfig();
+	}
 	InitializeMode(mode);
 }
 
@@ -497,48 +517,77 @@ void DeferAdjustment()
 		g_Runtime.pendingAdjustment = Adjustment_ResumedRound;
 }
 
+// Coalesce library and ConVar changes outside their callbacks. A provider
+// can arrive without any config changes or a subsequent round_start.
+public void OnGameFrame()
+{
+	if (!g_Runtime.syncQueued)
+		return;
+	g_Runtime.syncQueued = false;
+	if (!g_Runtime.configured || g_Runtime.mode != GAMEMODE_VERSUS
+		|| L4D_GetGameModeType() != GAMEMODE_VERSUS || !LGO_CanInitializeMap(g_Runtime.hasConfogl))
+		return;
+
+	SyncVersusRules();
+	if (!g_Runtime.hasL4D2Lib || g_Runtime.adjustTimer != null)
+		return;
+	if (g_Runtime.pendingAdjustment != Adjustment_None || g_Runtime.pendingForce)
+		ApplyPendingAdjustment();
+	else
+		SyncFlowIntervals();
+}
+
 Action AdjustBossFlow(Handle timer) {
 	if (timer == null || timer != g_Runtime.adjustTimer)
 		return Plugin_Stop;
 	g_Runtime.adjustTimer = null;
-	// The profile can start loading after this timer was scheduled. Keep the
-	// pending work for InitializeMode without polling or writing to the Director.
-	if (!LGO_CanInitializeMap(g_Runtime.hasConfogl))
+	// Hibernation can make the timer expire before MapInfo becomes available.
+	if (!g_Runtime.hasL4D2Lib || g_Runtime.syncQueued || !LGO_CanInitializeMap(g_Runtime.hasConfogl))
 	{
+		if (!g_Runtime.hasL4D2Lib)
+		{
+			CancelPendingForce();
+			g_Runtime.needsFlowSync = true;
+			PrintDebug("Waiting for L4D2Lib before adjusting Versus boss flows.");
+		}
 		DeferAdjustment();
 		return Plugin_Stop;
 	}
+	ApplyPendingAdjustment();
+	return Plugin_Stop;
+}
+
+void ApplyPendingAdjustment()
+{
 	FlowAdjustment adjustment = g_Runtime.pendingAdjustment;
 	bool forced = g_Runtime.pendingForce;
 	g_Runtime.pendingAdjustment = Adjustment_None;
 	g_Runtime.pendingForce = false;
 	if (!g_Runtime.configured || g_Runtime.mode != GAMEMODE_VERSUS || L4D_GetGameModeType() != GAMEMODE_VERSUS)
-		return Plugin_Stop;
+		return;
 
 	if (forced && (g_Rules.staticMaps == null || !CanLoadVersusRules()))
-		return Plugin_Stop;
-	bool rebuildOnly = !forced && adjustment == Adjustment_Rebuild;
+		return;
+	// Never replay a delayed roll after survivors have left the start area.
+	bool rebuildOnly = !forced && (adjustment == Adjustment_Rebuild
+		|| (adjustment == Adjustment_ResumedRound && L4D_HasAnySurvivorLeftSafeArea()));
 	if (!rebuildOnly && InSecondHalfOfRound())
-		return Plugin_Stop;
+		return;
 
-	if (UpdateFlowIntervals(rebuildOnly))
+	UpdateFlowIntervals(rebuildOnly);
+	if (forced || (!rebuildOnly && adjustment == Adjustment_ResumedRound))
 	{
-		if (forced || adjustment == Adjustment_ResumedRound)
-		{
-			Call_StartForward(forced ? g_hBossFlowsForced : g_hBossFlowsResumed);
-			Call_Finish();
-		}
-		PrintDebugInfoDump();
+		Call_StartForward(forced ? g_hBossFlowsForced : g_hBossFlowsResumed);
+		Call_Finish();
 	}
-	return Plugin_Stop;
+	PrintDebugInfoDump();
 }
 
-// Library callbacks only record availability. Recover at configuration or
-// first use, without polling or replaying a missed roll in a live round.
+// A query can rebuild stale intervals, but must never replay a round roll.
 bool SyncFlowIntervals()
 {
 	// Even a zero-percent setter can write both halves before intervals exist.
-	if (!g_Runtime.configured || g_Runtime.mode != GAMEMODE_VERSUS || !g_Runtime.hasL4D2Lib
+	if (g_Runtime.syncQueued || !g_Runtime.configured || g_Runtime.mode != GAMEMODE_VERSUS || !g_Runtime.hasL4D2Lib
 		|| L4D_GetGameModeType() != GAMEMODE_VERSUS || !LGO_CanInitializeMap(g_Runtime.hasConfogl))
 		return false;
 	if (!g_Runtime.needsFlowSync)
@@ -546,23 +595,15 @@ bool SyncFlowIntervals()
 	if (g_Runtime.adjustTimer != null || (!g_Runtime.roundStarted && !g_Runtime.lateLoad))
 		return false;
 
-	return UpdateFlowIntervals(true);
+	UpdateFlowIntervals(true);
+	return true;
 }
 
-bool UpdateFlowIntervals(bool rebuildOnly)
+void UpdateFlowIntervals(bool rebuildOnly)
 {
 	hValidTankFlows.Clear();
 	hValidWitchFlows.Clear();
 	delete g_WitchMapFlows;
-
-	// The provider can disappear while the round-start timer is pending.
-	// Never roll flows without the current map's restrictions.
-	if (!g_Runtime.hasL4D2Lib)
-	{
-		g_Runtime.needsFlowSync = true;
-		LogError("L4D2Lib is required for boss flow adjustment. Leaving Director flows unchanged.");
-		return false;
-	}
 
 	g_Runtime.needsFlowSync = false;
 	bool wasBlocked = g_WitchBlockedByTank;
@@ -690,7 +731,6 @@ bool UpdateFlowIntervals(bool rebuildOnly)
 		Call_PushCell(clearedWitch);
 		Call_Finish();
 	}
-	return true;
 }
 
 // ======================================
@@ -907,6 +947,7 @@ Action Reset_Command(int args) {
 		g_Runtime.needsFlowSync = true;
 	hStaticTankMaps.Clear();
 	hStaticWitchMaps.Clear();
+	SyncVersusRules();
 	if (g_Rules.staticMaps != null && CanLoadVersusRules())
 	{
 		CancelPendingForce();
@@ -1101,7 +1142,7 @@ int Native_SetWitchPercent(Handle plugin, int numParams) {
 
 bool IsStaticInMapInfo(const char[] map, const char[] key)
 {
-	if (!map[0] || !CanControlBossFlow() || !LGO_CanInitializeMap(g_Runtime.hasConfogl))
+	if (!map[0] || g_Runtime.syncQueued || !CanControlBossFlow() || !LGO_CanInitializeMap(g_Runtime.hasConfogl))
 		return false;
 
 	// Keep the active-map fast path and support providers predating L4D2Lib 3.4.0.

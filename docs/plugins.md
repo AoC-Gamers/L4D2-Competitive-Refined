@@ -267,7 +267,7 @@ The initial import used the source at [SirPlease revision 85139a24](https://gith
 | [`optional/visualise_impacts.smx`](../plugins/visualise_impacts/README.md) | `1.7.3` | — |
 | [`optional/weapon_loadout_vote.smx`](../plugins/weapon_loadout_vote/README.md) | `2.3.8` | — |
 | [`optional/witch_allow_in_safezone.smx`](../plugins/witch_allow_in_safezone/README.md) | `1.1` | — |
-| [`optional/witch_and_tankifier.smx`](../plugins/witch_and_tankifier/README.md) | `2.5.5` | `witch_and_tankifier.inc` |
+| [`optional/witch_and_tankifier.smx`](../plugins/witch_and_tankifier/README.md) | `2.5.6` | `witch_and_tankifier.inc` |
 | [`optional/Witch_Double_Startle_Fix.smx`](../plugins/Witch_Double_Startle_Fix/README.md) | `1.0` | — |
 | [`optional/witch_glow.smx`](../plugins/witch_glow/README.md) | `1.1` | — |
 | [`optional/witch_prevent_target_loss.smx`](../plugins/witch_prevent_target_loss/README.md) | `1.1.1` | — |

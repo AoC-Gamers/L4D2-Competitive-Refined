@@ -12,8 +12,8 @@
 forward void L4D2_OnBossFlowsForced();
 
 /**
- * Fired after a Versus round adjustment interrupted by a plugin pause
- * writes both flows. Force commands have their own notification.
+ * Fired after a deferred Versus round adjustment writes both flows.
+ * Force commands have their own notification.
  */
 forward void L4D2_OnBossFlowsResumed();
 
